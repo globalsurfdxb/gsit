@@ -1,5 +1,5 @@
 import { portfolioData } from "@/app/components/common/data";
-import type { FilterCatalogueData } from "./Sections/FilterCatalogue";
+import type { FilterCatalogueData } from "@/app/components/common/Sections/FilterCatalogue";
 import { SWITCH_IMG, SWITCH_STORE, switchFootNote } from "@/app/components/CiscoProduct/products/switches-shared";
 
 // Generated from cisco-network-switches.html (Cisco pages dev pack)

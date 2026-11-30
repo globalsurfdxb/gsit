@@ -1,8 +1,8 @@
-import type { BentoData } from "@/app/components/BarcoPartnerDubai/Sections/OverviewBento";
+import type { BentoData } from "@/app/components/common/Sections/OverviewBento";
 import type { FeatureGridData } from "@/app/components/CiscoProduct/Sections/FeatureGrid";
-import type { FilterCatalogueData } from "@/app/components/CiscoNetworkSwitches/Sections/FilterCatalogue";
-import type { OptionCardsData } from "@/app/components/FortinetFirewallProducts/Sections/OptionCards";
-import { enquiryHref as enq, type EnquiryTabsData } from "@/app/components/FortinetFirewallProducts/Sections/enquiry";
+import type { FilterCatalogueData } from "@/app/components/common/Sections/FilterCatalogue";
+import type { OptionCardsData } from "@/app/components/common/Sections/OptionCards";
+import { enquiryHref as enq, type EnquiryTabsData } from "@/app/components/common/Sections/enquiry";
 import { FAP_IMG as IMG_DIR, FAP_STORE as STORE } from "@/app/components/FortinetProduct/products/fortiap-shared";
 
 // Generated from 04-FortiAP-Wireless/fortinet-fortiap-products.html (Fortinet pages pack)

@@ -1,14 +1,14 @@
 import FaqSection from "@/app/components/common/Faq/FaqSection";
-import ServicesGrid, { type ServicesDataType } from "@/app/components/BarcoPartnerDubai/Sections/ServicesGrid";
-import ProductHero, { type ProductHeroData } from "./Sections/ProductHero";
-import Quals from "./Sections/Quals";
+import ServicesGrid, { type ServicesDataType } from "@/app/components/common/Sections/ServicesGrid";
+import ProductHero, { type ProductHeroData } from "@/app/components/common/Sections/ProductHero";
+import Quals from "@/app/components/common/Sections/Quals";
 import PackageContents, { type PackageDataType } from "./Sections/PackageContents";
 import PlatformCards, { type PlatformDataType } from "./Sections/PlatformCards";
 import StoryBlock, { type StoryDataType } from "./Sections/StoryBlock";
-import SpecGroups, { type SpecGroupsDataType } from "./Sections/SpecGroups";
-import RelatedProducts, { type RelatedDataType } from "./Sections/RelatedProducts";
-import EnquiryForm, { type EnquiryDataType } from "./Sections/EnquiryForm";
-import type { Platform, RoomSize } from "@/app/components/YealinkVideoConferencing/Sections/ProductCatalogue";
+import SpecGroups, { type SpecGroupsDataType } from "@/app/components/common/Sections/SpecGroups";
+import RelatedProducts, { type RelatedDataType } from "@/app/components/common/Sections/RelatedProducts";
+import EnquiryForm, { type EnquiryDataType } from "@/app/components/common/Sections/EnquiryForm";
+import type { Platform, RoomSize } from "@/app/components/common/Sections/ProductCatalogue";
 import { qualsData, enquiryDefaults, footNote } from "./shared";
 
 // Shared layout for single Yealink product pages. Each product supplies its own data file in ./products.

@@ -1,5 +1,5 @@
 import { portfolioData } from "@/app/components/common/data";
-import type { CatalogueProduct, Platform } from "./Sections/ProductCatalogue";
+import type { CatalogueProduct, Platform } from "@/app/components/common/Sections/ProductCatalogue";
 import { yealinkProducts } from "@/app/components/YealinkProduct/products";
 import { touchConsoleProducts } from "@/app/components/YealinkProduct/products/touch-consoles";
 import { presentationProducts } from "@/app/components/YealinkProduct/products/wireless-presentation";

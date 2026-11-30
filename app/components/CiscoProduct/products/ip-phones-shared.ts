@@ -1,4 +1,4 @@
-import type { RelatedDataType } from "@/app/components/YealinkProduct/Sections/RelatedProducts";
+import type { RelatedDataType } from "@/app/components/common/Sections/RelatedProducts";
 
 // Content shared by the Cisco IP phone product pages (/store/ip-phones/cisco/*)
 

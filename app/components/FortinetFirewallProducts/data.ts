@@ -1,10 +1,10 @@
 import { portfolioData } from "@/app/components/common/data";
-import type { FilterCatalogueData } from "@/app/components/CiscoNetworkSwitches/Sections/FilterCatalogue";
+import type { FilterCatalogueData } from "@/app/components/common/Sections/FilterCatalogue";
 import { FG_IMG, FG_STORE, FG_CURRENT_MODELS } from "@/app/components/FortinetProduct/products/fortigate-shared";
 import type { FgaasData } from "./Sections/FgaasBlock";
 import type { OlderModelsData } from "./Sections/OlderModels";
-import type { BundleCardsData } from "./Sections/BundleCards";
-import { enquiryHref as enq, type EnquiryTabsData } from "./Sections/enquiry";
+import type { BundleCardsData } from "@/app/components/common/Sections/BundleCards";
+import { enquiryHref as enq, type EnquiryTabsData } from "@/app/components/common/Sections/enquiry";
 
 // Generated from 01-FortiGate-Firewalls/fortinet-firewall-products.html (Fortinet pages pack)
 

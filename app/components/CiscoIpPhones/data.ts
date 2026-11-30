@@ -1,5 +1,5 @@
 import { portfolioData } from "@/app/components/common/data";
-import type { FirewallCatalogueData } from "@/app/components/CiscoFirewallProducts/Sections/FirewallCatalogue";
+import type { FirewallCatalogueData } from "@/app/components/common/Sections/FirewallCatalogue";
 import { IP_PHONE_IMG, IP_PHONE_STORE } from "@/app/components/CiscoProduct/products/ip-phones-shared";
 
 // Generated from cisco-ip-phones.html (Cisco pages dev pack)

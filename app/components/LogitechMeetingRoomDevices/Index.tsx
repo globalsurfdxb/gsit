@@ -1,11 +1,11 @@
 import BannerMain, { type FeatureItem } from "@/app/components/common/Banner/BannerMain";
 import FaqSection from "@/app/components/common/Faq/FaqSection";
 // Sections shared with the Barco and Yealink partner pages
-import OverviewBento, { type BentoData } from "@/app/components/BarcoPartnerDubai/Sections/OverviewBento";
-import ServicesGrid, { type ServicesDataType } from "@/app/components/BarcoPartnerDubai/Sections/ServicesGrid";
-import ProcedureSteps, { type ProcedureDataType } from "@/app/components/BarcoPartnerDubai/Sections/ProcedureSteps";
-import BarcoCta, { type CtaDataType } from "@/app/components/BarcoPartnerDubai/Sections/BarcoCta";
-import WhyPartner, { type WhyPartnerDataType } from "@/app/components/YealinkPartnerDubai/Sections/WhyPartner";
+import OverviewBento, { type BentoData } from "@/app/components/common/Sections/OverviewBento";
+import ServicesGrid, { type ServicesDataType } from "@/app/components/common/Sections/ServicesGrid";
+import ProcedureSteps, { type ProcedureDataType } from "@/app/components/common/Sections/ProcedureSteps";
+import BarcoCta, { type CtaDataType } from "@/app/components/common/Sections/BarcoCta";
+import WhyPartner, { type WhyPartnerDataType } from "@/app/components/common/Sections/WhyPartner";
 import RangeTabs, { type RangeTabsData } from "./Sections/RangeTabs";
 import FeatureOutcomes, { type FeatureOutcomesData } from "./Sections/FeatureOutcomes";
 import {

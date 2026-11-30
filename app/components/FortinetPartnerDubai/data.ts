@@ -1,8 +1,8 @@
 import { portfolioData } from "@/app/components/common/data";
-import type { BentoData } from "@/app/components/BarcoPartnerDubai/Sections/OverviewBento";
-import type { FamilyGroupsData } from "@/app/components/CiscoPartnerDubai/Sections/FamilyGroups";
-import type { BundleCardsData } from "@/app/components/FortinetFirewallProducts/Sections/BundleCards";
-import { enquiryHref as enq, type EnquiryTabsData } from "@/app/components/FortinetFirewallProducts/Sections/enquiry";
+import type { BentoData } from "@/app/components/common/Sections/OverviewBento";
+import type { FamilyGroupsData } from "@/app/components/common/Sections/FamilyGroups";
+import type { BundleCardsData } from "@/app/components/common/Sections/BundleCards";
+import { enquiryHref as enq, type EnquiryTabsData } from "@/app/components/common/Sections/enquiry";
 import { FG_CURRENT_MODELS } from "@/app/components/FortinetProduct/products/fortigate-shared";
 
 // Generated from 00-Partner-Hub/fortinet-partner-in-dubai.html (Fortinet pages pack)

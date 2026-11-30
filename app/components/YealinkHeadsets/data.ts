@@ -3,7 +3,7 @@ import { yealinkBadge } from "@/app/components/YealinkVideoConferencing/data";
 import type { YealinkProductData } from "@/app/components/YealinkProduct/Index";
 import { wirelessHeadsetProducts, wiredHeadsetProducts } from "@/app/components/YealinkProduct/products/headsets";
 import { speakerphoneProducts } from "@/app/components/YealinkProduct/products/speakerphones";
-import type { CataloguePhone } from "@/app/components/YealinkIpPhones/Sections/PhoneCatalogue";
+import type { CataloguePhone } from "@/app/components/common/Sections/PhoneCatalogue";
 
 const STORE = "/yealink/headset";
 const SPEAKERPHONE_STORE = "/yealink/speakerphone";

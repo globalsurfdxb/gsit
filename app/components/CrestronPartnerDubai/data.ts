@@ -18,7 +18,7 @@ export const bannerData = {
   description:
     "GS IT is a Crestron Certified Integrated Partner in Dubai. We design, install, programme and support Crestron video conferencing, wireless presentation, room control and AV-over-IP for meeting rooms, boardrooms and training rooms. One touch starts the meeting. One partner owns the result.",
   backgroundImage: `${IMG}/banner.webp`,
-  mobbanner: `${IMG}/banner.webp`,
+  mobbanner: `${IMG}/mobile-banner.webp`, // 716x350, cropped around the touch panel
   buttons: [
     { text: "Explore products", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#range" },
     { text: "Contact us", icon: "", bgButton: "bg-white", dark: false, href: CONTACT_URL },

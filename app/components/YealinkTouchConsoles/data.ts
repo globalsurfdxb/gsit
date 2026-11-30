@@ -2,7 +2,7 @@ import { portfolioData } from "@/app/components/common/data";
 import { yealinkBadge } from "@/app/components/YealinkVideoConferencing/data";
 import { touchConsoleProducts } from "@/app/components/YealinkProduct/products/touch-consoles";
 import { CONSOLE_STORE } from "@/app/components/YealinkProduct/shared";
-import type { CataloguePhone } from "@/app/components/YealinkIpPhones/Sections/PhoneCatalogue";
+import type { CataloguePhone } from "@/app/components/common/Sections/PhoneCatalogue";
 
 const IMG = "/assets/images/yealink-touch-consoles";
 const DEMO_URL = "/yealink-product-demo";

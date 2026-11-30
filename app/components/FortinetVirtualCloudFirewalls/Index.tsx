@@ -1,15 +1,15 @@
 import BannerMain, { type FeatureItem } from "@/app/components/common/Banner/BannerMain";
 import FaqSection from "@/app/components/common/Faq/FaqSection";
 // Sections shared with the Barco partner pages
-import OverviewBento from "@/app/components/BarcoPartnerDubai/Sections/OverviewBento";
-import ProcedureSteps, { type ProcedureDataType } from "@/app/components/BarcoPartnerDubai/Sections/ProcedureSteps";
+import OverviewBento from "@/app/components/common/Sections/OverviewBento";
+import ProcedureSteps, { type ProcedureDataType } from "@/app/components/common/Sections/ProcedureSteps";
 // Feature cards with the page design's own SVG icons (shared with the product pages)
 import FeatureGrid from "@/app/components/CiscoProduct/Sections/FeatureGrid";
 // Shared with the FortiGate category page
-import OptionCards from "@/app/components/FortinetFirewallProducts/Sections/OptionCards";
-import PlatformChips from "@/app/components/FortinetFirewallProducts/Sections/PlatformChips";
-import BundleCards from "@/app/components/FortinetFirewallProducts/Sections/BundleCards";
-import EnquiryTabs from "@/app/components/FortinetFirewallProducts/Sections/EnquiryTabs";
+import OptionCards from "@/app/components/common/Sections/OptionCards";
+import PlatformChips from "@/app/components/common/Sections/PlatformChips";
+import BundleCards from "@/app/components/common/Sections/BundleCards";
+import EnquiryTabs from "@/app/components/common/Sections/EnquiryTabs";
 import {
   bannerData,
   whyData,

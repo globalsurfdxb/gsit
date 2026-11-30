@@ -12,7 +12,7 @@ import PartnerGroups, { type PartnerGroupsData } from "@/app/components/common/A
 import ProblemSolution, { type ProblemsDataType } from "@/app/components/common/AvSections/ProblemSolution";
 import WhyChooseUs, { type WhyDataType } from "@/app/components/common/AvSections/WhyChooseUs";
 import DeploymentStages, { type DeploymentDataType } from "@/app/components/common/AvSections/DeploymentStages";
-import RelatedCards, { type RelatedCardsData } from "@/app/components/CrisisRoomAv/Sections/RelatedCards";
+import RelatedCards, { type RelatedCardsData } from "@/app/components/common/Sections/RelatedCards";
 import OperatingModes, { type OperatingModesData } from "./Sections/OperatingModes";
 import SystemTabs, { type SystemTabsData } from "./Sections/SystemTabs";
 import rawData from "./data.json";

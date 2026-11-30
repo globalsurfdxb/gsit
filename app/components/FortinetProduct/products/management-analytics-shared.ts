@@ -1,5 +1,5 @@
-import type { QualItem } from "@/app/components/YealinkProduct/Sections/Quals";
-import { enquiryHref as enq, type EnquiryTabsData } from "@/app/components/FortinetFirewallProducts/Sections/enquiry";
+import type { QualItem } from "@/app/components/common/Sections/Quals";
+import { enquiryHref as enq, type EnquiryTabsData } from "@/app/components/common/Sections/enquiry";
 
 // Content shared by the Fortinet management and analytics product pages (/store/network-security/fortinet/*)
 

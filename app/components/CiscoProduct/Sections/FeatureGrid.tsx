@@ -1,6 +1,6 @@
 /* eslint-disable @next/next/no-img-element */
 import SectionHeader from "@/app/components/common/Heading/SectionHeader";
-import SvgIcon from "./SvgIcon";
+import SvgIcon from "@/app/components/common/Sections/SvgIcon";
 import { platformLogos } from "../shared";
 
 export type PlatformKey = keyof typeof platformLogos;
