@@ -1,8 +1,8 @@
-import type { BentoData } from "@/app/components/BarcoPartnerDubai/Sections/OverviewBento";
+import type { BentoData } from "@/app/components/common/Sections/OverviewBento";
 import type { FeatureGridData } from "@/app/components/CiscoProduct/Sections/FeatureGrid";
-import type { ProductCardsData } from "@/app/components/FortinetFirewallProducts/Sections/ProductCards";
-import type { OptionCardsData } from "@/app/components/FortinetFirewallProducts/Sections/OptionCards";
-import { enquiryHref as enq, type EnquiryTabsData } from "@/app/components/FortinetFirewallProducts/Sections/enquiry";
+import type { ProductCardsData } from "@/app/components/common/Sections/ProductCards";
+import type { OptionCardsData } from "@/app/components/common/Sections/OptionCards";
+import { enquiryHref as enq, type EnquiryTabsData } from "@/app/components/common/Sections/enquiry";
 import { EPS_IMG as IMG_DIR, EPS_STORE as STORE } from "@/app/components/FortinetProduct/products/endpoint-sase-shared";
 
 // Generated from 06-Endpoint-Data-and-SASE/fortinet-endpoint-sase.html (Fortinet pages pack)

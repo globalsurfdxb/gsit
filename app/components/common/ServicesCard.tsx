@@ -47,7 +47,7 @@ export default function ServicesCard({ data, subtitleClass, variant }: WifiServi
                   src={item.image}
                   alt={item.imageAlt || item.title}
                   fill
-                  sizes="110px"
+                  sizes=""
                   className="object-cover"
                 />
               </div>

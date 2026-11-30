@@ -1,6 +1,6 @@
 import { ArrowRight } from "lucide-react";
 import SectionHeader from "@/app/components/common/Heading/SectionHeader";
-import SvgIcon from "@/app/components/LogitechProduct/Sections/SvgIcon";
+import SvgIcon from "@/app/components/common/Sections/SvgIcon";
 
 export interface FeatureOutcomesData {
   tag: string;

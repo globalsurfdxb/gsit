@@ -1,5 +1,5 @@
 import SectionHeader from "@/app/components/common/Heading/SectionHeader";
-import CompareTable, { type CompareDataType } from "@/app/components/BarcoClickShareConference/Sections/CompareTable";
+import CompareTable, { type CompareDataType } from "@/app/components/common/Sections/CompareTable";
 
 export interface CompareSectionData {
   tag: string;

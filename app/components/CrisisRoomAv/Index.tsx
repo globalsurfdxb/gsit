@@ -15,7 +15,7 @@ import RoomSystems, { type RoomSystemsData } from "./Sections/RoomSystems";
 import ComponentTabs, { type ComponentTabsData } from "./Sections/ComponentTabs";
 import Capabilities, { type CapabilitiesData } from "./Sections/Capabilities";
 import AmcSection, { type AmcData } from "./Sections/AmcSection";
-import RelatedCards, { type RelatedCardsData } from "./Sections/RelatedCards";
+import RelatedCards, { type RelatedCardsData } from "@/app/components/common/Sections/RelatedCards";
 import rawData from "./data.json";
 
 const data = fillPortfolio(rawData);

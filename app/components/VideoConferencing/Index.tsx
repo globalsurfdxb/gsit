@@ -4,12 +4,9 @@ import Overview from "./Sections/Overview";
 import OurCustomizedSolutions from "./Sections/OurCustomizedSolutions";
 import Deplyentprocedure from "@/app/components/common/Numbox/NumberBox";
 import TechnicalCapabilities from "@/app/components/common/IconCardGrid";
-import Testimonials from "../common/Testimonials";
-import TechPartners from "@/app/components/common/PartnersSlider";
-import PlatformCompatibilitySection from "./Sections/PlatformCompatibilitySection";
-import BusinessOutcomes from "../common/Boxgrid/GridwithImageCard";
+import Testimonials from "../common/Testimonials"; 
 import FooterCta from "../common/Banner/FooterCta";
-import Theproblem from "../common/IconCardGrid";
+// import Theproblem from "../common/IconCardGrid";
 import FaqSection from "@/app/components/common/Faq/FaqSection";
 import TechnicalComponents from "../common/ServicesCard";
 import WhyChooseUs from "../common/WhyChooseUsSection";
@@ -19,15 +16,12 @@ import { TrustedbyData, testimonialsData } from "@/app/components/common/data";
 import {
   bannerData,
   rightFitData,
-  probData,
+  // probData,
   whyChooseUsData,
   smarterEquipmentData,
-  approachData,
-  platformCompatibilityData,
-  serverChoicesData,
+  approachData, 
   techData,
-  videoConferencingItems,
-  logoData,
+  videoConferencingItems, 
   partnersData,
   recomData,
   faqHeaderData,
@@ -36,7 +30,7 @@ import {
   challengesData,
   amcData,
 } from "./data";
-import AuthorisedPartners from "./Sections/AuthorisedPartners";
+import AuthorisedPartners from "@/app/components/common/Sections/AuthorisedPartners";
 import ChallengesSection from "./Sections/Challenges";
 import AVAMCSection from "./Sections/AvAmcSection";
 const Index = () => {
@@ -102,6 +96,7 @@ const Index = () => {
         approachData={approachData}
         variant={"subtitleBorder"}
         subtitleClass="max-w[200ch]"
+         gridclass = "grid-cols-1 md:grid-cols-2 lg:grid-cols-4  "
       />
       <AVAMCSection
         tag={amcData.tag}

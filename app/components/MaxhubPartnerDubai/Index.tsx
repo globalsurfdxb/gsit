@@ -1,9 +1,9 @@
 import BannerMain from "@/app/components/common/Banner/BannerMain";
 import FaqSection from "@/app/components/common/Faq/FaqSection";
 // Sections shared with the Barco, Biamp and Fortinet partner pages
-import OverviewBento from "@/app/components/BarcoPartnerDubai/Sections/OverviewBento";
-import ProcedureSteps from "@/app/components/BarcoPartnerDubai/Sections/ProcedureSteps";
-import BarcoCta from "@/app/components/BarcoPartnerDubai/Sections/BarcoCta";
+import OverviewBento from "@/app/components/common/Sections/OverviewBento";
+import ProcedureSteps from "@/app/components/common/Sections/ProcedureSteps";
+import BarcoCta from "@/app/components/common/Sections/BarcoCta";
 // Icon card grid shared with the product pages
 import FeatureGrid from "@/app/components/CiscoProduct/Sections/FeatureGrid";
 import ProductRange from "./Sections/ProductRange";

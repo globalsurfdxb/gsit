@@ -1,13 +1,13 @@
 import BannerMain, { type FeatureItem } from "@/app/components/common/Banner/BannerMain";
-import OverviewBento, { type BentoData } from "@/app/components/BarcoPartnerDubai/Sections/OverviewBento";
-import ProductFamilies, { type RangeData } from "@/app/components/BarcoPartnerDubai/Sections/ProductFamilies";
-import ProblemSolution, { type ProblemsDataType } from "@/app/components/BarcoPartnerDubai/Sections/ProblemSolution";
-import ProcedureSteps, { type ProcedureDataType } from "@/app/components/BarcoPartnerDubai/Sections/ProcedureSteps";
+import OverviewBento, { type BentoData } from "@/app/components/common/Sections/OverviewBento";
+import ProductFamilies, { type RangeData } from "@/app/components/common/Sections/ProductFamilies";
+import ProblemSolution, { type ProblemsDataType } from "@/app/components/common/Sections/ProblemSolution";
+import ProcedureSteps, { type ProcedureDataType } from "@/app/components/common/Sections/ProcedureSteps";
  
 import FaqSection  from '@/app/components/common/Faq/FaqSection';
-import BarcoCta, { type CtaDataType } from "@/app/components/BarcoPartnerDubai/Sections/BarcoCta";
+import BarcoCta, { type CtaDataType } from "@/app/components/common/Sections/BarcoCta";
 import { procedureData } from "@/app/components/BarcoPartnerDubai/data";
-import CompareTable, { type CompareDataType } from "./Sections/CompareTable";
+import CompareTable, { type CompareDataType } from "@/app/components/common/Sections/CompareTable";
 import {
   bannerData,
   overviewData,

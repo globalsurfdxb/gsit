@@ -2,7 +2,7 @@ import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import SectionHeader from "@/app/components/common/Heading/SectionHeader";
 import CustomButton from "@/app/components/common/CustomButton";
-import SvgIcon from "@/app/components/CiscoProduct/Sections/SvgIcon";
+import SvgIcon from "@/app/components/common/Sections/SvgIcon";
 
 export interface FgaasData {
   tag: string;

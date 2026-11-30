@@ -1,12 +1,12 @@
 import BannerMain, { type FeatureItem } from "@/app/components/common/Banner/BannerMain";
 import FaqSection from "@/app/components/common/Faq/FaqSection";
 // Sections shared with the Barco partner pages
-import ServicesGrid, { type ServicesDataType } from "@/app/components/BarcoPartnerDubai/Sections/ServicesGrid";
-import ProcedureSteps, { type ProcedureDataType } from "@/app/components/BarcoPartnerDubai/Sections/ProcedureSteps";
-import BarcoCta, { type CtaDataType } from "@/app/components/BarcoPartnerDubai/Sections/BarcoCta";
+import ServicesGrid, { type ServicesDataType } from "@/app/components/common/Sections/ServicesGrid";
+import ProcedureSteps, { type ProcedureDataType } from "@/app/components/common/Sections/ProcedureSteps";
+import BarcoCta, { type CtaDataType } from "@/app/components/common/Sections/BarcoCta";
 // Sections shared with the Cisco firewall category page
-import WaysCards, { type WaysDataType } from "@/app/components/CiscoFirewallProducts/Sections/WaysCards";
-import FirewallCatalogue from "@/app/components/CiscoFirewallProducts/Sections/FirewallCatalogue";
+import WaysCards, { type WaysDataType } from "@/app/components/common/Sections/WaysCards";
+import FirewallCatalogue from "@/app/components/common/Sections/FirewallCatalogue";
 import {
   bannerData,
   waysData,

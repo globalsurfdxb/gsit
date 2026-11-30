@@ -1,14 +1,14 @@
 import BannerMain, { type FeatureItem } from "@/app/components/common/Banner/BannerMain";
 import FaqSection from "@/app/components/common/Faq/FaqSection";
 // Sections shared with the Barco and Cisco partner pages
-import OverviewBento from "@/app/components/BarcoPartnerDubai/Sections/OverviewBento";
-import ServicesGrid, { type ServicesDataType } from "@/app/components/BarcoPartnerDubai/Sections/ServicesGrid";
-import ProcedureSteps, { type ProcedureDataType } from "@/app/components/BarcoPartnerDubai/Sections/ProcedureSteps";
-import WhyMetrics, { type WhyDataType } from "@/app/components/BarcoPartnerDubai/Sections/WhyMetrics";
-import FamilyGroups from "@/app/components/CiscoPartnerDubai/Sections/FamilyGroups";
+import OverviewBento from "@/app/components/common/Sections/OverviewBento";
+import ServicesGrid, { type ServicesDataType } from "@/app/components/common/Sections/ServicesGrid";
+import ProcedureSteps, { type ProcedureDataType } from "@/app/components/common/Sections/ProcedureSteps";
+import WhyMetrics, { type WhyDataType } from "@/app/components/common/Sections/WhyMetrics";
+import FamilyGroups from "@/app/components/common/Sections/FamilyGroups";
 // Shared with the Fortinet category pages
-import BundleCards from "@/app/components/FortinetFirewallProducts/Sections/BundleCards";
-import EnquiryTabs from "@/app/components/FortinetFirewallProducts/Sections/EnquiryTabs";
+import BundleCards from "@/app/components/common/Sections/BundleCards";
+import EnquiryTabs from "@/app/components/common/Sections/EnquiryTabs";
 import {
   bannerData,
   whyFortinetData,

@@ -1,12 +1,12 @@
 import BannerMain, { type FeatureItem } from "@/app/components/common/Banner/BannerMain";
-import OverviewBento, { type BentoData } from "./Sections/OverviewBento";
-import ProductFamilies, { type RangeData } from "./Sections/ProductFamilies";
+import OverviewBento, { type BentoData } from "@/app/components/common/Sections/OverviewBento";
+import ProductFamilies, { type RangeData } from "@/app/components/common/Sections/ProductFamilies";
 import FaqSection  from '@/app/components/common/Faq/FaqSection';
-import ServicesGrid, { type ServicesDataType } from "./Sections/ServicesGrid";
-import ProblemSolution, { type ProblemsDataType } from "./Sections/ProblemSolution";
-import ProcedureSteps, { type ProcedureDataType } from "./Sections/ProcedureSteps";
-import WhyMetrics, { type WhyDataType } from "./Sections/WhyMetrics"; 
-import BarcoCta, { type CtaDataType } from "./Sections/BarcoCta";
+import ServicesGrid, { type ServicesDataType } from "@/app/components/common/Sections/ServicesGrid";
+import ProblemSolution, { type ProblemsDataType } from "@/app/components/common/Sections/ProblemSolution";
+import ProcedureSteps, { type ProcedureDataType } from "@/app/components/common/Sections/ProcedureSteps";
+import WhyMetrics, { type WhyDataType } from "@/app/components/common/Sections/WhyMetrics"; 
+import BarcoCta, { type CtaDataType } from "@/app/components/common/Sections/BarcoCta";
 import {
   bannerData,
   overviewData,

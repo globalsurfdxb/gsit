@@ -1,5 +1,5 @@
 import { portfolioData } from "@/app/components/common/data";
-import type { FilterCatalogueData } from "@/app/components/CiscoNetworkSwitches/Sections/FilterCatalogue";
+import type { FilterCatalogueData } from "@/app/components/common/Sections/FilterCatalogue";
 import { AP_IMG, AP_STORE, apFootNote } from "@/app/components/CiscoProduct/products/access-points-shared";
 
 // Generated from cisco-wireless-access-points.html (Cisco pages dev pack)

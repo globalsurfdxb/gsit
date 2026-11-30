@@ -1,12 +1,12 @@
 import BannerMain, { type FeatureItem } from "@/app/components/common/Banner/BannerMain";
 import FaqSection from "@/app/components/common/Faq/FaqSection";
 // Sections shared with the Barco partner pages
-import OverviewBento, { type BentoData } from "@/app/components/BarcoPartnerDubai/Sections/OverviewBento";
-import ServicesGrid, { type ServicesDataType } from "@/app/components/BarcoPartnerDubai/Sections/ServicesGrid";
-import ProcedureSteps, { type ProcedureDataType } from "@/app/components/BarcoPartnerDubai/Sections/ProcedureSteps";
-import WhyMetrics, { type WhyDataType } from "@/app/components/BarcoPartnerDubai/Sections/WhyMetrics";
-import BarcoCta, { type CtaDataType } from "@/app/components/BarcoPartnerDubai/Sections/BarcoCta";
-import FamilyGroups, { type FamilyGroupsData } from "./Sections/FamilyGroups";
+import OverviewBento, { type BentoData } from "@/app/components/common/Sections/OverviewBento";
+import ServicesGrid, { type ServicesDataType } from "@/app/components/common/Sections/ServicesGrid";
+import ProcedureSteps, { type ProcedureDataType } from "@/app/components/common/Sections/ProcedureSteps";
+import WhyMetrics, { type WhyDataType } from "@/app/components/common/Sections/WhyMetrics";
+import BarcoCta, { type CtaDataType } from "@/app/components/common/Sections/BarcoCta";
+import FamilyGroups, { type FamilyGroupsData } from "@/app/components/common/Sections/FamilyGroups";
 import {
   bannerData,
   overviewData,

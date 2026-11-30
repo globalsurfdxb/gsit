@@ -8,7 +8,7 @@ import { TrustedbyData, testimonialsData } from "@/app/components/common/data";
 import ChallengesTable, { type ChallengesTableData } from "@/app/components/common/AvSections/ChallengesTable";
 import WhyChooseUs, { type WhyDataType } from "@/app/components/common/AvSections/WhyChooseUs";
 import RunOfShow, { type RunOfShowData } from "./Sections/RunOfShow";
-import AuthorisedPartners, { type CategoryLogos } from "@/app/components/VideoConferencing/Sections/AuthorisedPartners";
+import AuthorisedPartners, { type CategoryLogos } from "@/app/components/common/Sections/AuthorisedPartners";
 import { type DeploymentDataType } from "@/app/components/common/AvSections/DeploymentStages";
 import HowWeWork from "@/app/components/common/AvSections/HowWeWork";
 import FaqSection from "@/app/components/common/Faq/FaqSection";

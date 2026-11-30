@@ -1,7 +1,7 @@
 import { portfolioData } from "@/app/components/common/data";
 import { yealinkBadge } from "@/app/components/YealinkVideoConferencing/data";
 import { ipPhoneProducts } from "@/app/components/YealinkProduct/products/ip-phones";
-import type { CataloguePhone } from "./Sections/PhoneCatalogue";
+import type { CataloguePhone } from "@/app/components/common/Sections/PhoneCatalogue";
 
 const IMG = "/assets/images/yealink/ip-phones";
 const STORE = "/yealink/ip-phone";

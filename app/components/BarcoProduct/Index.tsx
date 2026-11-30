@@ -1,11 +1,11 @@
 import BannerMain, { type FeatureItem } from "@/app/components/common/Banner/BannerMain";
-import ProblemSolution, { type ProblemsDataType } from "@/app/components/BarcoPartnerDubai/Sections/ProblemSolution";
-import ProcedureSteps, { type ProcedureDataType } from "@/app/components/BarcoPartnerDubai/Sections/ProcedureSteps";
+import ProblemSolution, { type ProblemsDataType } from "@/app/components/common/Sections/ProblemSolution";
+import ProcedureSteps, { type ProcedureDataType } from "@/app/components/common/Sections/ProcedureSteps";
 import FaqSection from "@/app/components/common/Faq/FaqSection";
-import BarcoCta, { type CtaDataType } from "@/app/components/BarcoPartnerDubai/Sections/BarcoCta";
+import BarcoCta, { type CtaDataType } from "@/app/components/common/Sections/BarcoCta";
 import { procedureData } from "@/app/components/BarcoPartnerDubai/data";
 import SpecStrip, { type SpecDataType } from "./Sections/SpecStrip";
-import FeatureCards, { type FeatureDataType } from "./Sections/FeatureCards";
+import FeatureCards, { type FeatureDataType } from "@/app/components/common/Sections/FeatureCards";
 import CompareSection, { type CompareSectionData } from "./Sections/CompareSection";
 import FullSpecs, { type FullSpecsDataType } from "./Sections/FullSpecs";
 

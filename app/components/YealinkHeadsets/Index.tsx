@@ -1,11 +1,11 @@
 import BannerMain, { type FeatureItem } from "@/app/components/common/Banner/BannerMain";
 import FaqSection from "@/app/components/common/Faq/FaqSection";
 // Sections shared with the Barco partner and Yealink video conferencing pages
-import ServicesGrid, { type ServicesDataType } from "@/app/components/BarcoPartnerDubai/Sections/ServicesGrid";
-import ProcedureSteps, { type ProcedureDataType } from "@/app/components/BarcoPartnerDubai/Sections/ProcedureSteps";
-import BarcoCta, { type CtaDataType } from "@/app/components/BarcoPartnerDubai/Sections/BarcoCta";
-import WaysCards, { type WaysDataType } from "@/app/components/YealinkVideoConferencing/Sections/WaysCards";
-import PhoneCatalogue, { type PhoneCatalogueDataType } from "@/app/components/YealinkIpPhones/Sections/PhoneCatalogue";
+import ServicesGrid, { type ServicesDataType } from "@/app/components/common/Sections/ServicesGrid";
+import ProcedureSteps, { type ProcedureDataType } from "@/app/components/common/Sections/ProcedureSteps";
+import BarcoCta, { type CtaDataType } from "@/app/components/common/Sections/BarcoCta";
+import WaysCards, { type WaysDataType } from "@/app/components/common/Sections/WaysCards";
+import PhoneCatalogue, { type PhoneCatalogueDataType } from "@/app/components/common/Sections/PhoneCatalogue";
 import { bannerData, waysData, catalogueData, featuresData, procedureData, faqHeaderData, ctaData, footNote } from "./data";
 
 const Index = () => (

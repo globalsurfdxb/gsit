@@ -1,5 +1,5 @@
 import SectionHeader from "@/app/components/common/Heading/SectionHeader";
-import SvgIcon from "@/app/components/CiscoProduct/Sections/SvgIcon";
+import SvgIcon from "@/app/components/common/Sections/SvgIcon";
 
 export interface KpiTrustData {
   tag: string;
