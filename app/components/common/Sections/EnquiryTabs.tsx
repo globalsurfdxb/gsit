@@ -5,6 +5,9 @@ import { ArrowRight, CheckCircle2, ChevronDown } from "lucide-react";
 import SectionTag from "@/app/components/common/SectionTag";
 import HeadingTag from "@/app/components/common/HeadingTag";
 import { useLenis, type LenisContextType } from "@/app/components/common/Layout/LenisProvider";
+import { submitFormElement } from "@/app/lib/form-submissions";
+import FieldError from "@/app/components/common/forms/FieldError";
+import { fieldErrorsFrom, formErrorMessage, validateContact, validateNumberControls } from "@/app/lib/form-validation";
 
 // Types and the enquiryHref() link helper live in ./enquiry (a plain module, so server data files can use them)
 import type { EnquiryField, EnquiryOption, EnquiryTabsData } from "./enquiry";
@@ -33,9 +36,10 @@ export default function EnquiryTabs({ data, id = "start" }: { data: EnquiryTabsD
   const [tab, setTab] = useState(data.tabs[0].value);
   const [values, setValues] = useState<Record<string, string>>(data.initial ?? {});
   const [source, setSource] = useState(""); // which button opened the form
-  const [errors, setErrors] = useState<Record<string, string>>({});
+  const [errors, setErrors] = useState<Partial<Record<string, string>>>({});
   const [status, setStatus] = useState<Status>("idle");
   const [doneText, setDoneText] = useState("");
+  const [submitError, setSubmitError] = useState("");
   const nameRef = useRef<HTMLInputElement>(null);
   const formRef = useRef<HTMLFormElement>(null);
   const prefilled = useRef<{ field: string; value: string } | null>(null); // model set by the last button click
@@ -66,6 +70,8 @@ export default function EnquiryTabs({ data, id = "start" }: { data: EnquiryTabsD
 
   const set = (name: string, value: string) => {
     setValues((v) => ({ ...v, [name]: value }));
+    setSubmitError("");
+    setStatus("idle");
     if (errors[name])
       setErrors((cur) => {
         const rest = { ...cur };
@@ -123,33 +129,34 @@ export default function EnquiryTabs({ data, id = "start" }: { data: EnquiryTabsD
   async function onSubmit(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
     const form = e.currentTarget;
-    const errs: Record<string, string> = {};
-    for (const c of CONTACT) {
-      const v = (values[c.name] ?? "").trim();
-      if (!v) errs[c.name] = "Required";
-      else if (c.type === "email" && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)) errs[c.name] = "Enter a valid email";
-      else if (c.type === "tel" && v.replace(/\D/g, "").length < 7) errs[c.name] = "Enter a valid phone number";
-    }
+    const errs = {
+      ...validateContact(values, { phoneRequired: true }),
+      ...validateNumberControls(form),
+    };
     setErrors(errs);
-    const first = CONTACT.find((c) => errs[c.name]);
-    if (first) {
-      (form.elements.namedItem(first.name) as HTMLElement | null)?.focus();
+    const firstInvalidField = fields.find((field) => errs[field.name])?.name ?? CONTACT.find((field) => errs[field.name])?.name;
+    if (firstInvalidField) {
+      (form.elements.namedItem(firstInvalidField) as HTMLElement | null)?.focus();
       return;
     }
 
-    const body = new FormData(form);
-    for (const [k, v] of [...body.entries()]) if (v === "") body.delete(k); // send only what was filled in
     setStatus("sending");
+    setSubmitError("");
     try {
-      const res = await fetch(data.endpoint, { method: "POST", body });
-      if (!res.ok) throw new Error("Request failed");
+      await submitFormElement(form, {
+        category: "product_enquiry",
+        formKey: "fortinet_tabbed_enquiry",
+      });
       const firstName = (values.name ?? "").trim().split(" ")[0];
       setDoneText(
         `Thank you, ${firstName}. A GS IT ${data.engineer ?? "security engineer"} will review your ${current.doneName} request and contact you at ${values.email}.`,
       );
       setStatus("done");
-    } catch {
+    } catch (cause) {
       setStatus("error");
+      const nextErrors = fieldErrorsFrom(cause);
+      setErrors(nextErrors);
+      setSubmitError(Object.keys(nextErrors).length ? "" : formErrorMessage(cause, data.errorText));
     }
   }
 
@@ -217,9 +224,12 @@ export default function EnquiryTabs({ data, id = "start" }: { data: EnquiryTabsD
             placeholder={f.placeholder}
             autoComplete="off"
             {...(f.type === "number" ? { min: 1, inputMode: "numeric" as const } : {})}
+            aria-invalid={errors[f.name] ? true : undefined}
+            aria-describedby={f.type === "number" ? `${fid}-err` : undefined}
             className={input}
           />
         )}
+        {f.type === "number" && <FieldError id={`${fid}-err`} message={errors[f.name]} />}
       </div>
     );
   };
@@ -366,7 +376,7 @@ export default function EnquiryTabs({ data, id = "start" }: { data: EnquiryTabsD
                 {CONTACT.map((c) => (
                   <div key={c.name} className="grid content-start gap-1.5">
                     <label htmlFor={`${id}-${c.name}`} className={labelCls}>
-                      {c.label} <span className="text-[#c41a1a]" aria-hidden="true">*</span>
+                      {c.label}{c.name !== "company" && <span className="text-[#c41a1a]" aria-hidden="true"> *</span>}
                     </label>
                     <input
                       ref={c.name === "name" ? nameRef : undefined}
@@ -375,18 +385,14 @@ export default function EnquiryTabs({ data, id = "start" }: { data: EnquiryTabsD
                       type={c.type}
                       autoComplete={c.autoComplete}
                       placeholder={"placeholder" in c ? c.placeholder : undefined}
-                      required
+                      required={c.name !== "company"}
                       value={values[c.name] ?? ""}
                       onChange={(e) => set(c.name, e.target.value)}
                       aria-invalid={errors[c.name] ? true : undefined}
-                      aria-describedby={errors[c.name] ? `${id}-${c.name}-err` : undefined}
+                      aria-describedby={`${id}-${c.name}-err`}
                       className={input}
                     />
-                    {errors[c.name] && (
-                      <span id={`${id}-${c.name}-err`} className="text-[13px] text-[#c41a1a]">
-                        {errors[c.name]}
-                      </span>
-                    )}
+                    <FieldError id={`${id}-${c.name}-err`} message={errors[c.name]} />
                   </div>
                 ))}
                 <div className="grid gap-1.5 sm:col-span-2">
@@ -425,9 +431,9 @@ export default function EnquiryTabs({ data, id = "start" }: { data: EnquiryTabsD
                 <p className="text-[13px] text-paragraph">{data.smallText}</p>
               </div>
 
-              {status === "error" && (
+              {status === "error" && !Object.keys(errors).length && (
                 <p role="alert" className="rounded-[10px] border border-[#f3c9c9] bg-[#fdf3f3] px-4 py-3 text-[14.5px] text-[#c41a1a]">
-                  {data.errorText}
+                  {submitError || data.errorText}
                 </p>
               )}
             </form>

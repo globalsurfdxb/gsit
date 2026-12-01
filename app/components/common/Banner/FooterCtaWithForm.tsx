@@ -12,6 +12,10 @@ import SectionTag from "@/app/components/common/SectionTag";
 import HeadingTag from "@/app/components/common/HeadingTag";
 import CustomButton from "../CustomButton";
 import { ChevronDown } from "lucide-react";
+import { submitFormSubmission } from "@/app/lib/form-submissions";
+import FieldError from "@/app/components/common/forms/FieldError";
+import { contactFieldForName, fieldErrorsFrom, type ContactField, type FormFieldErrors } from "@/app/lib/form-validation";
+import type { FormKey } from "@/app/types/formSubmission";
 
 export interface FeatureItem {
   backgroundImage: string;
@@ -56,6 +60,7 @@ interface ctaProps {
   sectionspace?: string;
   /** Set to null to hide the form */
   form?: CallbackFormData | null;
+  formKey?: FormKey;
   onSubmit?: (values: FormValues) => void | Promise<void>;
 }
 
@@ -107,6 +112,7 @@ export default function FooterCtaWithForm({
   descclass,
   sectionspace = "",
   form = defaultForm,
+  formKey = "it_amc_footer_callback",
   onSubmit,
 }: ctaProps) {
   const [isMobile, setIsMobile] = useState(false);
@@ -114,6 +120,9 @@ export default function FooterCtaWithForm({
   const fields = form ? form.fields ?? defaultFields(form.userOptions) : [];
   const [values, setValues] = useState<FormValues>(() => emptyValues(fields));
   const [submitting, setSubmitting] = useState(false);
+  const [submitMessage, setSubmitMessage] = useState("");
+  const [submitError, setSubmitError] = useState(false);
+  const [fieldErrors, setFieldErrors] = useState<FormFieldErrors>({});
   const reduceMotion = useReducedMotion();
   const sourceRef = useRef<HTMLDivElement>(null);
 
@@ -154,15 +163,51 @@ export default function FooterCtaWithForm({
 
   const handleChange =
     (key: string) =>
-    (e: React.ChangeEvent<HTMLInputElement | HTMLSelectElement | HTMLTextAreaElement>) =>
+    (e: React.ChangeEvent<HTMLInputElement | HTMLSelectElement | HTMLTextAreaElement>) => {
       setValues((prev) => ({ ...prev, [key]: e.target.value }));
+      const contactField = contactFieldForName(key);
+      if (contactField && contactField !== "company") {
+        setFieldErrors((current) => ({ ...current, [contactField]: undefined }));
+      }
+      setSubmitMessage("");
+      setSubmitError(false);
+    };
 
   const handleSubmit = async (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();
     setSubmitting(true);
+    setSubmitMessage("");
+    setSubmitError(false);
+    setFieldErrors({});
     try {
+      const contact = {
+        name: values.name ?? "",
+        email: values.email ?? "",
+        phone: values.phone ?? "",
+        company: values.company ?? "",
+      };
+      const answers = Object.entries(values)
+        .filter(([key, value]) => !["name", "email", "phone", "company"].includes(key.toLowerCase()) && value !== "")
+        .map(([key, value]) => ({
+          key,
+          label: fields.find((field) => field.name === key)?.label ?? key,
+          value,
+        }));
+      await submitFormSubmission({
+        category: "callback_request",
+        formKey,
+        pageUrl: window.location.href,
+        contact,
+        answers,
+      });
       await onSubmit?.(values);
       setValues(emptyValues(fields));
+      setSubmitMessage("Thanks, your request has been received.");
+    } catch (cause) {
+      const errors = fieldErrorsFrom(cause);
+      setFieldErrors(errors);
+      setSubmitError(true);
+      setSubmitMessage(Object.keys(errors).length ? "" : cause instanceof Error ? cause.message : "We could not send your request. Please try again.");
     } finally {
       setSubmitting(false);
     }
@@ -311,10 +356,15 @@ export default function FooterCtaWithForm({
                 {fields.map((field) => {
                   const id = `cb-${field.name}`;
                   const value = values[field.name] ?? "";
+                  const mappedField = contactFieldForName(field.name);
+                  const required = mappedField !== "company" && field.required;
+                  const label = mappedField === "company" ? field.label.replace(/\s*\*\s*$/, "") : field.label;
+                  const errorField = mappedField && mappedField !== "company" ? mappedField as ContactField : null;
+                  const errorId = `${id}-error`;
                   return (
                     <div key={field.name} className={field.half ? "" : "sm:col-span-2"}>
                       <label htmlFor={id} className={labelClass}>
-                        {field.label}
+                        {label}
                       </label>
 
                       {field.type === "select" ? (
@@ -322,14 +372,16 @@ export default function FooterCtaWithForm({
                           <select
                             id={id}
                             name={field.name}
-                            required={field.required}
+                            required={required}
                             value={value}
                             onChange={handleChange(field.name)}
+                            aria-invalid={Boolean(errorField && fieldErrors[errorField])}
+                            aria-describedby={errorField ? errorId : undefined}
                             className={`${fieldClass} appearance-none pr-10 cursor-pointer ${
                               value ? "" : "text-paragraph"
                             }`}
                           >
-                            <option value="" disabled={field.required}>
+                            <option value="" disabled={required}>
                               {field.placeholder ?? "Select an option"}
                             </option>
                             {(field.options ?? []).map((opt) => (
@@ -347,11 +399,13 @@ export default function FooterCtaWithForm({
                         <textarea
                           id={id}
                           name={field.name}
-                          required={field.required}
+                          required={required}
                           rows={field.rows ?? 3}
                           placeholder={field.placeholder}
                           value={value}
                           onChange={handleChange(field.name)}
+                          aria-invalid={Boolean(errorField && fieldErrors[errorField])}
+                          aria-describedby={errorField ? errorId : undefined}
                           className={textareaClass}
                         />
                       ) : (
@@ -359,14 +413,17 @@ export default function FooterCtaWithForm({
                           id={id}
                           name={field.name}
                           type={field.type}
-                          required={field.required}
+                          required={required}
                           autoComplete={field.autoComplete}
                           placeholder={field.placeholder}
                           value={value}
                           onChange={handleChange(field.name)}
+                          aria-invalid={Boolean(errorField && fieldErrors[errorField])}
+                          aria-describedby={errorField ? errorId : undefined}
                           className={fieldClass}
                         />
                       )}
+                      {errorField && <FieldError id={errorId} message={fieldErrors[errorField]} />}
                     </div>
                   );
                 })}
@@ -384,6 +441,11 @@ export default function FooterCtaWithForm({
                 >
                   {submitting ? "Sending..." : form.submitText}
                 </motion.button>
+                {submitMessage && (
+                  <p role={submitError ? "alert" : "status"} className={`sm:col-span-2 text-sm ${submitError ? "text-red-600" : "text-green-700"}`}>
+                    {submitMessage}
+                  </p>
+                )}
               </div>
             </motion.form>
           )}
