@@ -8,6 +8,8 @@ import CustomButton from "@/app/components/common/CustomButton";
 import SectionTag from "@/app/components/common/SectionTag";
 import HeadingTag from "@/app/components/common/HeadingTag";
 import { submitFormSubmission } from "@/app/lib/form-submissions";
+import FieldError from "@/app/components/common/forms/FieldError";
+import { fieldErrorsFrom, type FormFieldErrors } from "@/app/lib/form-validation";
 import type { FormKey } from "@/app/types/formSubmission";
 
 /* ----------------------------- types ----------------------------- */
@@ -105,18 +107,26 @@ export default function BannerWithForm({
   const [submitting, setSubmitting] = useState(false);
   const [submitMessage, setSubmitMessage] = useState("");
   const [submitError, setSubmitError] = useState(false);
+  const [fieldErrors, setFieldErrors] = useState<FormFieldErrors>({});
   const reduceMotion = useReducedMotion();
 
   const handleChange =
     (key: keyof FormValues) =>
-    (e: React.ChangeEvent<HTMLInputElement | HTMLSelectElement>) =>
+    (e: React.ChangeEvent<HTMLInputElement | HTMLSelectElement>) => {
       setValues((prev) => ({ ...prev, [key]: e.target.value }));
+      if (key === "name" || key === "email" || key === "phone") {
+        setFieldErrors((current) => ({ ...current, [key]: undefined }));
+      }
+      setSubmitMessage("");
+      setSubmitError(false);
+    };
 
   const handleSubmit = async (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();
     setSubmitting(true);
     setSubmitMessage("");
     setSubmitError(false);
+    setFieldErrors({});
     try {
       await submitFormSubmission({
         category: "callback_request",
@@ -128,9 +138,11 @@ export default function BannerWithForm({
       await onSubmit?.(values);
       setValues({ name: "", email: "", phone: "", users: "" });
       setSubmitMessage("Thanks, your request has been received.");
-    } catch {
+    } catch (cause) {
+      const errors = fieldErrorsFrom(cause);
+      setFieldErrors(errors);
       setSubmitError(true);
-      setSubmitMessage("We could not send your request. Please try again.");
+      setSubmitMessage(Object.keys(errors).length ? "" : cause instanceof Error ? cause.message : "We could not send your request. Please try again.");
     } finally {
       setSubmitting(false);
     }
@@ -260,8 +272,11 @@ export default function BannerWithForm({
                   autoComplete="name"
                   value={values.name}
                   onChange={handleChange("name")}
+                  aria-invalid={Boolean(fieldErrors.name)}
+                  aria-describedby="cb-name-error"
                   className={fieldClass}
                 />
+                <FieldError id="cb-name-error" message={fieldErrors.name} />
               </div>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
@@ -276,8 +291,11 @@ export default function BannerWithForm({
                     autoComplete="email"
                     value={values.email}
                     onChange={handleChange("email")}
+                    aria-invalid={Boolean(fieldErrors.email)}
+                    aria-describedby="cb-email-error"
                     className={fieldClass}
                   />
+                  <FieldError id="cb-email-error" message={fieldErrors.email} />
                 </div>
                 <div>
                   <label htmlFor="cb-phone" className={labelClass}>
@@ -290,8 +308,11 @@ export default function BannerWithForm({
                     autoComplete="tel"
                     value={values.phone}
                     onChange={handleChange("phone")}
+                    aria-invalid={Boolean(fieldErrors.phone)}
+                    aria-describedby="cb-phone-error"
                     className={fieldClass}
                   />
+                  <FieldError id="cb-phone-error" message={fieldErrors.phone} />
                 </div>
               </div>
 

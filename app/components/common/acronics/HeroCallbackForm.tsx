@@ -3,6 +3,8 @@
 import { useState, type FormEvent } from "react";
 import { ChevronDown } from "lucide-react";
 import { submitFormElement } from "@/app/lib/form-submissions";
+import FieldError from "@/app/components/common/forms/FieldError";
+import { fieldErrorsFrom, type FormFieldErrors } from "@/app/lib/form-validation";
 
 export interface HeroFormData {
   title: string;
@@ -25,12 +27,16 @@ const inputCls =
 
 export default function HeroCallbackForm({ data }: { data: HeroFormData }) {
   const [status, setStatus] = useState<Status>("idle");
+  const [errorMessage, setErrorMessage] = useState("");
+  const [fieldErrors, setFieldErrors] = useState<FormFieldErrors>({});
   const { labels, placeholders } = data;
 
   async function onSubmit(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
     const form = e.currentTarget; // capture before the await
     setStatus("sending");
+    setErrorMessage("");
+    setFieldErrors({});
     try {
       await submitFormElement(form, {
         category: "callback_request",
@@ -38,8 +44,11 @@ export default function HeroCallbackForm({ data }: { data: HeroFormData }) {
       });
       form.reset();
       setStatus("success");
-    } catch {
+    } catch (cause) {
       setStatus("error");
+      const errors = fieldErrorsFrom(cause);
+      setFieldErrors(errors);
+      setErrorMessage(Object.keys(errors).length ? "" : cause instanceof Error ? cause.message : data.errorText);
     }
   }
 
@@ -57,17 +66,20 @@ export default function HeroCallbackForm({ data }: { data: HeroFormData }) {
       </div>
 
       <div className="flex flex-col gap-4">
-        <Field id="hf-name" label={labels.name}>
-          <input id="hf-name" name="name" type="text" autoComplete="name" placeholder={placeholders.name} className={inputCls} />
+        <Field id="hf-name" label={`${labels.name}*`}>
+          <input id="hf-name" name="name" type="text" autoComplete="name" required aria-invalid={Boolean(fieldErrors.name)} aria-describedby="hf-name-error" onChange={() => { setFieldErrors((current) => ({ ...current, name: undefined })); setStatus("idle"); setErrorMessage(""); }} placeholder={placeholders.name} className={inputCls} />
+          <FieldError id="hf-name-error" message={fieldErrors.name} />
         </Field>
         <Field id="hf-email" label={`${labels.email}*`}>
-          <input id="hf-email" name="email" type="email" autoComplete="email" required placeholder={placeholders.email} className={inputCls} />
+          <input id="hf-email" name="email" type="email" autoComplete="email" required aria-invalid={Boolean(fieldErrors.email)} aria-describedby="hf-email-error" onChange={() => { setFieldErrors((current) => ({ ...current, email: undefined })); setStatus("idle"); setErrorMessage(""); }} placeholder={placeholders.email} className={inputCls} />
+          <FieldError id="hf-email-error" message={fieldErrors.email} />
         </Field>
         <Field id="hf-phone" label={labels.phone}>
-          <input id="hf-phone" name="phone" type="tel" autoComplete="tel" placeholder={placeholders.phone} className={inputCls} />
+          <input id="hf-phone" name="phone" type="tel" autoComplete="tel" aria-invalid={Boolean(fieldErrors.phone)} aria-describedby="hf-phone-error" onChange={() => { setFieldErrors((current) => ({ ...current, phone: undefined })); setStatus("idle"); setErrorMessage(""); }} placeholder={placeholders.phone} className={inputCls} />
+          <FieldError id="hf-phone-error" message={fieldErrors.phone} />
         </Field>
-        <Field id="hf-company" label={`${labels.company}*`}>
-          <input id="hf-company" name="company" type="text" autoComplete="organization" required className={inputCls} />
+        <Field id="hf-company" label={labels.company}>
+          <input id="hf-company" name="company" type="text" autoComplete="organization" className={inputCls} />
         </Field>
         <Field id="hf-interest" label={labels.interest}>
           <div className="relative">
@@ -92,7 +104,7 @@ export default function HeroCallbackForm({ data }: { data: HeroFormData }) {
         </button>
         <p aria-live="polite" className="text-[14px]">
           {status === "success" && <span className="mt-3 block text-[#0A7A1E]">{data.successText}</span>}
-          {status === "error" && <span className="mt-3 block text-colorred">{data.errorText}</span>}
+          {status === "error" && !Object.keys(fieldErrors).length && <span className="mt-3 block text-colorred">{errorMessage || data.errorText}</span>}
         </p>
       </div>
     </form>

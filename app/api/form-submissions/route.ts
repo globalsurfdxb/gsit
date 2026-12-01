@@ -2,6 +2,7 @@ import { NextRequest, NextResponse } from "next/server";
 import { connectDB } from "@/lib/db/connect";
 import FormSubmission from "@/app/models/FormSubmission";
 import { FORM_KEY_CATEGORIES, type CreateFormSubmissionInput, type FormAnswer } from "@/app/types/formSubmission";
+import { OPTIONAL_PHONE_FORM_KEYS, validateContact, validateNumericAnswers } from "@/app/lib/form-validation";
 
 function cleanString(value: unknown, maxLength = 500) {
   return typeof value === "string" ? value.trim().slice(0, maxLength) : "";
@@ -51,13 +52,33 @@ export async function POST(request: NextRequest) {
       company: cleanString(contactInput.company, 200),
     };
 
-    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(contact.email)) {
-      return NextResponse.json({ message: "A valid email address is required" }, { status: 400 });
+    const contactErrors = validateContact(contact, {
+      phoneRequired: !OPTIONAL_PHONE_FORM_KEYS.has(formKey),
+    });
+    if (Object.keys(contactErrors).length > 0) {
+      return NextResponse.json(
+        {
+          message: "Please correct your contact details.",
+          errors: Object.entries(contactErrors).map(([field, message]) => ({ field, message })),
+        },
+        { status: 400 },
+      );
     }
 
     const answers = Array.isArray(body.answers) ? body.answers : [];
     if (answers.length > 100 || !answers.every(isAnswer)) {
       return NextResponse.json({ message: "Invalid form answers" }, { status: 400 });
+    }
+
+    const answerErrors = validateNumericAnswers(formKey, answers);
+    if (Object.keys(answerErrors).length > 0) {
+      return NextResponse.json(
+        {
+          message: "Please correct the highlighted fields.",
+          errors: Object.entries(answerErrors).map(([field, message]) => ({ field, message })),
+        },
+        { status: 400 },
+      );
     }
 
     const payload = {

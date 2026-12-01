@@ -3,6 +3,8 @@
 import { useState } from "react";
 import { ChevronDown } from "lucide-react"; 
 import { submitFormElement } from "@/app/lib/form-submissions";
+import FieldError from "@/app/components/common/forms/FieldError";
+import { fieldErrorsFrom, type FormFieldErrors } from "@/app/lib/form-validation";
 
 const inputClass =
   "w-full rounded-[10px] border border-[#E5E5E5] bg-white px-3 py-[5px] text-sm text-gray-800 outline-none transition-colors placeholder:text-gray-400 focus:border-blue-600 focus:ring-2 focus:ring-blue-600/15";
@@ -33,12 +35,16 @@ type Status = "idle" | "sending" | "success" | "error";
 
 export default function CallbackForm({ data }: { data: CallbackFormData }) {
   const [status, setStatus] = useState<Status>("idle");
+  const [errorMessage, setErrorMessage] = useState("");
+  const [fieldErrors, setFieldErrors] = useState<FormFieldErrors>({});
   const { labels } = data;
 
   async function onSubmit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();
     const form = e.currentTarget; // capture before the await
     setStatus("sending");
+    setErrorMessage("");
+    setFieldErrors({});
 
     try {
       await submitFormElement(form, {
@@ -47,8 +53,11 @@ export default function CallbackForm({ data }: { data: CallbackFormData }) {
       });
       form.reset();
       setStatus("success");
-    } catch {
+    } catch (cause) {
       setStatus("error");
+      const errors = fieldErrorsFrom(cause);
+      setFieldErrors(errors);
+      setErrorMessage(Object.keys(errors).length ? "" : cause instanceof Error ? cause.message : data.errorText);
     }
   }
 
@@ -61,7 +70,8 @@ export default function CallbackForm({ data }: { data: CallbackFormData }) {
 
       <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
         <Field label={labels.name} htmlFor="cb-name">
-          <input id="cb-name" name="Name" type="text" required className={inputClass} />
+          <input id="cb-name" name="Name" type="text" required aria-invalid={Boolean(fieldErrors.name)} aria-describedby="cb-name-error" onChange={() => { setFieldErrors((current) => ({ ...current, name: undefined })); setStatus("idle"); setErrorMessage(""); }} className={inputClass} />
+          <FieldError id="cb-name-error" message={fieldErrors.name} />
         </Field>
 
         <Field label={labels.company} htmlFor="cb-company">
@@ -69,11 +79,13 @@ export default function CallbackForm({ data }: { data: CallbackFormData }) {
         </Field>
 
         <Field label={labels.email} htmlFor="cb-email">
-          <input id="cb-email" name="EmailId" type="email" required className={inputClass} />
+          <input id="cb-email" name="EmailId" type="email" required aria-invalid={Boolean(fieldErrors.email)} aria-describedby="cb-email-error" onChange={() => { setFieldErrors((current) => ({ ...current, email: undefined })); setStatus("idle"); setErrorMessage(""); }} className={inputClass} />
+          <FieldError id="cb-email-error" message={fieldErrors.email} />
         </Field>
 
         <Field label={labels.phone} htmlFor="cb-phone">
-          <input id="cb-phone" name="Phone" type="tel" required className={inputClass} />
+          <input id="cb-phone" name="Phone" type="tel" required aria-invalid={Boolean(fieldErrors.phone)} aria-describedby="cb-phone-error" onChange={() => { setFieldErrors((current) => ({ ...current, phone: undefined })); setStatus("idle"); setErrorMessage(""); }} className={inputClass} />
+          <FieldError id="cb-phone-error" message={fieldErrors.phone} />
         </Field>
 
         <Field label={labels.contract} htmlFor="cb-contract">
@@ -123,7 +135,7 @@ export default function CallbackForm({ data }: { data: CallbackFormData }) {
 
       <p aria-live="polite" className="  text-sm">
         {status === "success" && <span className="text-green-700 mt-3 block">{data.successText}</span>}
-        {status === "error" && <span className="text-red-600 mt-3 block">{data.errorText}</span>}
+        {status === "error" && !Object.keys(fieldErrors).length && <span className="text-red-600 mt-3 block">{errorMessage || data.errorText}</span>}
       </p>
     </form>
   );

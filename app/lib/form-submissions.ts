@@ -5,28 +5,19 @@ import type {
   FormContact,
   FormKey,
 } from "@/app/types/formSubmission";
+import {
+  FormValidationError,
+  OPTIONAL_PHONE_FORM_KEYS,
+  contactFieldForName,
+  validateContact,
+  validateNumberControls,
+  validateNumericAnswers,
+  type FormFieldErrors,
+} from "@/app/lib/form-validation";
 
 const API_URL = "/api/form-submissions";
 
-const CONTACT_KEYS: Record<string, keyof FormContact> = {
-  name: "name",
-  fullname: "name",
-  email: "email",
-  workemail: "email",
-  emailid: "email",
-  phone: "phone",
-  phonenumber: "phone",
-  mobilenumber: "phone",
-  company: "company",
-  companyname: "company",
-  organization: "company",
-};
-
 const INTERNAL_FIELDS = new Set(["page", "referralpageurl", "popup"]);
-
-function normalizedKey(value: string) {
-  return value.replace(/[^a-zA-Z0-9]/g, "").toLowerCase();
-}
 
 function fieldLabel(name: string, control?: Element | null) {
   const associatedLabels = control && "labels" in control
@@ -56,14 +47,14 @@ function normalizeContact(values: Record<string, string[]>, form: HTMLFormElemen
       (element) => "type" in element && element.type === "checkbox",
     );
     const value = hasCheckboxes || valuesForField.length > 1 ? valuesForField : valuesForField[0] ?? "";
-    const key = normalizedKey(name);
-    const contactKey = CONTACT_KEYS[key];
+    const contactKey = contactFieldForName(name);
+    const normalizedName = name.replace(/[^a-zA-Z0-9]/g, "").toLowerCase();
 
     if (contactKey) {
       contact[contactKey] = Array.isArray(value) ? value[0] ?? "" : value;
       continue;
     }
-    if (INTERNAL_FIELDS.has(key) || value === "") continue;
+    if (INTERNAL_FIELDS.has(normalizedName) || value === "") continue;
 
     const control = controls.find((element) => "checked" in element && element.checked) ?? controls[0] ?? null;
 
@@ -84,6 +75,14 @@ export async function submitFormElement(
   }
 
   const { contact, answers } = normalizeContact(grouped, form);
+  const fieldErrors = {
+    ...validateContact(contact, {
+      phoneRequired: !OPTIONAL_PHONE_FORM_KEYS.has(metadata.formKey),
+    }),
+    ...validateNumberControls(form),
+  };
+  if (Object.keys(fieldErrors).length > 0) throw new FormValidationError(fieldErrors);
+
   return submitFormSubmission({
     ...metadata,
     pageUrl: window.location.href,
@@ -95,6 +94,14 @@ export async function submitFormElement(
 export async function submitFormSubmission(
   payload: CreateFormSubmissionInput,
 ) {
+  const fieldErrors = {
+    ...validateContact(payload.contact ?? {}, {
+      phoneRequired: !OPTIONAL_PHONE_FORM_KEYS.has(payload.formKey),
+    }),
+    ...validateNumericAnswers(payload.formKey, payload.answers ?? []),
+  };
+  if (Object.keys(fieldErrors).length > 0) throw new FormValidationError(fieldErrors);
+
   const response = await fetch(API_URL, {
     method: "POST",
     headers: { "Content-Type": "application/json" },
@@ -103,7 +110,19 @@ export async function submitFormSubmission(
 
   if (!response.ok) {
     const result = await response.json().catch(() => null);
-    throw new Error(result?.message ?? "Unable to submit this form");
+    const fieldErrors: FormFieldErrors = {};
+    if (Array.isArray(result?.errors)) {
+      for (const error of result.errors as { field?: unknown; message?: unknown }[]) {
+        if (
+          typeof error.field === "string" && error.field.length <= 100 &&
+          typeof error.message === "string"
+        ) {
+          fieldErrors[error.field] = error.message;
+        }
+      }
+    }
+    if (Object.keys(fieldErrors).length > 0) throw new FormValidationError(fieldErrors);
+    throw new Error(result?.message || "Unable to submit this form");
   }
 
   return response.json();

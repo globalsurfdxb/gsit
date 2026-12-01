@@ -6,6 +6,14 @@ import SectionTag from "@/app/components/common/SectionTag";
 import { useSyncedModel } from "./ModelSync";
 import HeadingTag from "@/app/components/common/HeadingTag";
 import { submitFormElement } from "@/app/lib/form-submissions";
+import FieldError from "@/app/components/common/forms/FieldError";
+import {
+  contactFieldForName,
+  fieldErrorsFrom,
+  formErrorMessage,
+  type ContactField,
+  type FormFieldErrors,
+} from "@/app/lib/form-validation";
 
 export interface EnquiryDataType {
   tag: string;
@@ -53,6 +61,8 @@ const iconBase = "pointer-events-none absolute left-3.5 size-[18px] text-[#8a97a
 
 export default function EnquiryForm({ data }: { data: EnquiryDataType }) {
   const [status, setStatus] = useState<Status>("idle");
+  const [errorMessage, setErrorMessage] = useState("");
+  const [fieldErrors, setFieldErrors] = useState<FormFieldErrors>({});
   const options = (data.select?.options ?? []).map((o) => (typeof o === "string" ? { value: o, label: o } : o));
   const [selected, setSelected] = useSyncedModel(options.map((o) => o.value));
 
@@ -60,6 +70,8 @@ export default function EnquiryForm({ data }: { data: EnquiryDataType }) {
     e.preventDefault();
     const form = e.currentTarget; // capture before the await
     setStatus("sending");
+    setErrorMessage("");
+    setFieldErrors({});
     try {
       await submitFormElement(form, {
         category: "product_enquiry",
@@ -67,8 +79,11 @@ export default function EnquiryForm({ data }: { data: EnquiryDataType }) {
       });
       form.reset();
       setStatus("success");
-    } catch {
+    } catch (cause) {
       setStatus("error");
+      const nextErrors = fieldErrorsFrom(cause);
+      setFieldErrors(nextErrors);
+      setErrorMessage(Object.keys(nextErrors).length ? "" : formErrorMessage(cause, data.errorText));
     }
   }
 
@@ -115,11 +130,15 @@ export default function EnquiryForm({ data }: { data: EnquiryDataType }) {
 
               {FIELDS.map((f) => {
                 const Icon = f.icon;
+                const mappedKey = contactFieldForName(f.name);
+                const required = mappedKey !== "company" && f.required;
+                const errorKey = mappedKey && mappedKey !== "company" ? mappedKey as ContactField : null;
+                const fieldErrorId = `enq-${f.name}-error`;
                 return (
                   <div key={f.name} className="grid gap-1.5">
                     <label htmlFor={`enq-${f.name}`} className="text-[14px] font-medium text-[#111]">
                       {f.label}
-                      {f.required && <span className="ml-0.5 text-[#c41a1a]" aria-hidden>*</span>}
+                      {required && <span className="ml-0.5 text-[#c41a1a]" aria-hidden>*</span>}
                     </label>
                     <div className="group relative flex items-center">
                       <Icon strokeWidth={1} className={iconBase} aria-hidden />
@@ -129,10 +148,17 @@ export default function EnquiryForm({ data }: { data: EnquiryDataType }) {
                         type={f.type}
                         autoComplete={f.autoComplete}
                         placeholder={f.placeholder}
-                        required={f.required}
+                        required={required}
+                        aria-invalid={Boolean(errorKey && fieldErrors[errorKey])}
+                        aria-describedby={errorKey ? fieldErrorId : undefined}
+                        onChange={() => {
+                          if (errorKey) setFieldErrors((current) => ({ ...current, [errorKey]: undefined }));
+                          setStatus("idle");
+                        }}
                         className={inputBase}
                       />
                     </div>
+                    <FieldError id={fieldErrorId} message={errorKey ? fieldErrors[errorKey] : undefined} />
                   </div>
                 );
               })}
@@ -188,9 +214,9 @@ export default function EnquiryForm({ data }: { data: EnquiryDataType }) {
                 <p className="text-[13px] text-paragraph">We only use your details to reply to this enquiry.</p>
               </div>
 
-              {status === "error" && (
+              {status === "error" && !Object.keys(fieldErrors).length && (
                 <p role="alert" className="rounded-[10px] border border-[#f3c9c9] bg-[#fdf3f3] px-4 py-3 text-[14.5px] text-[#c41a1a] sm:col-span-2">
-                  {data.errorText}
+                  {errorMessage || data.errorText}
                 </p>
               )}
             </form>

@@ -428,7 +428,7 @@ export default function FormSubmissionsPage() {
                   </a>
                 </section>
 
-                <section>
+                <section className="rounded-xl bg-[#f2f7ff] p-4">
                   <h3 className="mb-2 text-sm font-semibold text-gray-900">Contact</h3>
                   <dl className="grid gap-2 sm:grid-cols-2">
                     {[
@@ -437,7 +437,7 @@ export default function FormSubmissionsPage() {
                       ["Email", selectedSubmission.contact.email],
                       ["Phone", selectedSubmission.contact.phone],
                     ].filter(([, value]) => value).map(([label, value]) => (
-                      <div key={label} className="rounded-lg border border-gray-100 p-3">
+                      <div key={label} className="rounded-lg border border-blue-100 bg-white p-3">
                         <dt className="text-xs font-medium text-gray-500">{label}</dt>
                         <dd className="mt-1 break-words text-sm text-gray-900">{value}</dd>
                       </div>
@@ -445,14 +445,14 @@ export default function FormSubmissionsPage() {
                   </dl>
                 </section>
 
-                <section>
+                <section className="rounded-xl bg-[#f5f7fa] p-4">
                   <h3 className="mb-2 text-sm font-semibold text-gray-900">Form answers</h3>
                   {selectedSubmission.answers.length === 0 ? (
                     <p className="rounded-lg bg-gray-50 p-4 text-sm text-gray-500">No additional answers were submitted.</p>
                   ) : (
                     <dl className="grid gap-2">
                       {selectedSubmission.answers.map((answer, index) => (
-                        <div key={`${answer.key}-${index}`} className="rounded-lg border border-gray-100 p-3">
+                        <div key={`${answer.key}-${index}`} className="rounded-lg border border-slate-200 bg-white p-3">
                           <dt className="text-xs font-medium text-gray-500">{answer.label || answer.key}</dt>
                           <dd className="mt-1 whitespace-pre-wrap break-words text-sm text-gray-900">{displayAnswer(answer.value)}</dd>
                         </div>

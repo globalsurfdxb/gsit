@@ -4,6 +4,8 @@ import { useEffect, useRef, useState, type FormEvent } from "react";
 import { ArrowRight, X } from "lucide-react";
 import { popups, type PopupField } from "./popupConfig";
 import { submitFormElement } from "@/app/lib/form-submissions";
+import FieldError from "@/app/components/common/forms/FieldError";
+import { contactFieldForName, fieldErrorsFrom, type FormFieldErrors } from "@/app/lib/form-validation";
 
 const OPEN_EVENT = "popup:open";
 
@@ -16,25 +18,35 @@ const fieldCls =
   "w-full rounded-lg border border-[#D3D3D3] bg-white px-4 text-[16px] text-paragraph outline-none focus:border-primary focus:ring-1 ";
 const labelCls = "block mb-2 text-[14px] text-paragraph";
 
-function Field({ f, preset }: { f: PopupField; preset?: string }) {
+function Field({ f, preset, errors, onChange }: {
+  f: PopupField;
+  preset?: string;
+  errors: FormFieldErrors;
+  onChange: (field: keyof FormFieldErrors) => void;
+}) {
   const id = `popup-${f.name}`;
+  const mappedField = contactFieldForName(f.name);
+  const required = mappedField !== "company" && f.required;
+  const errorField = mappedField && mappedField !== "company" ? mappedField : null;
+  const errorId = `${id}-error`;
   return (
     <div className={f.half ? "" : "sm:col-span-2"}>
       <label htmlFor={id} className={labelCls}>
-        {f.label}
-        {f.required && "*"}
+        {mappedField === "company" ? f.label.replace(/\s*\*\s*$/, "") : f.label}
+        {required && "*"}
       </label>
       {f.type === "select" ? (
-        <select id={id} name={f.name} defaultValue={preset} required={f.required} className={`${fieldCls} h-[50px]`}>
+        <select id={id} name={f.name} defaultValue={preset} required={required} aria-invalid={Boolean(errorField && errors[errorField])} aria-describedby={errorField ? errorId : undefined} onChange={() => errorField && onChange(errorField)} className={`${fieldCls} h-[50px]`}>
           {f.options?.map((o) => (
             <option key={o} value={o}>{o}</option>
           ))}
         </select>
       ) : f.type === "textarea" ? (
-        <textarea id={id} name={f.name} defaultValue={preset} required={f.required} placeholder={f.placeholder} rows={4} className={`${fieldCls} py-3`} />
+        <textarea id={id} name={f.name} defaultValue={preset} required={required} placeholder={f.placeholder} rows={4} className={`${fieldCls} py-3`} />
       ) : (
-        <input id={id} name={f.name} type={f.type} defaultValue={preset} required={f.required} placeholder={f.placeholder} className={`${fieldCls} h-[50px]`} />
+        <input id={id} name={f.name} type={f.type} defaultValue={preset} required={required} placeholder={f.placeholder} aria-invalid={Boolean(errorField && errors[errorField])} aria-describedby={errorField ? errorId : undefined} onChange={() => errorField && onChange(errorField)} className={`${fieldCls} h-[50px]`} />
       )}
+      {errorField && <FieldError id={errorId} message={errors[errorField]} />}
     </div>
   );
 }
@@ -43,6 +55,8 @@ export default function PopupHost() {
   const dialogRef = useRef<HTMLDialogElement>(null);
   const [active, setActive] = useState<{ id: string; preset: Record<string, string>; n: number } | null>(null);
   const [status, setStatus] = useState<"idle" | "sending" | "done" | "error">("idle");
+  const [errorMessage, setErrorMessage] = useState("");
+  const [fieldErrors, setFieldErrors] = useState<FormFieldErrors>({});
 
   const config = active ? popups[active.id] : null;
 
@@ -51,6 +65,8 @@ export default function PopupHost() {
     const open = (id: string, preset: Record<string, string> = {}) => {
       if (!popups[id]) return;
       setStatus("idle");
+      setFieldErrors({});
+      setErrorMessage("");
       setActive((prev) => ({ id, preset, n: (prev?.n ?? 0) + 1 }));
     };
 
@@ -102,14 +118,19 @@ export default function PopupHost() {
     e.preventDefault();
     if (!config || !active) return;
     setStatus("sending");
+    setErrorMessage("");
+    setFieldErrors({});
     try {
       await submitFormElement(e.currentTarget, {
         category: "general_enquiry",
         formKey: "general_enquiry_popup",
       });
       setStatus("done");
-    } catch {
+    } catch (cause) {
       setStatus("error");
+      const errors = fieldErrorsFrom(cause);
+      setFieldErrors(errors);
+      setErrorMessage(Object.keys(errors).length ? "" : cause instanceof Error ? cause.message : "Something went wrong. Please try again.");
     }
   }
 
@@ -151,7 +172,17 @@ export default function PopupHost() {
               className="mt-8 grid grid-cols-1 sm:grid-cols-2 gap-5"
             >
               {config.fields.map((f) => (
-                <Field key={f.name} f={f} preset={active.preset[f.name]} />
+                <Field
+                  key={f.name}
+                  f={f}
+                  preset={active.preset[f.name]}
+                  errors={fieldErrors}
+                  onChange={(field) => {
+                    setFieldErrors((current) => ({ ...current, [field]: undefined }));
+                    setStatus("idle");
+                    setErrorMessage("");
+                  }}
+                />
               ))}
 
               <button
@@ -163,9 +194,9 @@ export default function PopupHost() {
                 <ArrowRight className="h-5 w-5" />
               </button>
 
-              {status === "error" && (
+              {status === "error" && !Object.keys(fieldErrors).length && (
                 <p role="alert" className="sm:col-span-2 text-[14px] text-colorred">
-                  Something went wrong. Please try again.
+                  {errorMessage}
                 </p>
               )}
             </form>

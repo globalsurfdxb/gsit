@@ -424,7 +424,7 @@ export const ctaData = {
         options: ["Under 1.5 m", "1.5 to 3 m", "3 to 6 m", "Over 6 m"],
       },
       { name: "name", label: "Full name", type: "text", required: true, autoComplete: "name" },
-      { name: "company", label: "Company", type: "text", required: true, autoComplete: "organization" },
+      { name: "company", label: "Company", type: "text", autoComplete: "organization" },
       { name: "email", label: "Work email", type: "email", required: true, autoComplete: "email" },
       { name: "phone", label: "Phone", type: "tel", required: true, autoComplete: "tel", placeholder: "+971" },
       {
