@@ -5,6 +5,7 @@ import { ArrowRight, CheckCircle2, ChevronDown } from "lucide-react";
 import SectionTag from "@/app/components/common/SectionTag";
 import HeadingTag from "@/app/components/common/HeadingTag";
 import { useLenis, type LenisContextType } from "@/app/components/common/Layout/LenisProvider";
+import { submitFormElement } from "@/app/lib/form-submissions";
 
 // Types and the enquiryHref() link helper live in ./enquiry (a plain module, so server data files can use them)
 import type { EnquiryField, EnquiryOption, EnquiryTabsData } from "./enquiry";
@@ -136,12 +137,12 @@ export default function EnquiryTabs({ data, id = "start" }: { data: EnquiryTabsD
       return;
     }
 
-    const body = new FormData(form);
-    for (const [k, v] of [...body.entries()]) if (v === "") body.delete(k); // send only what was filled in
     setStatus("sending");
     try {
-      const res = await fetch(data.endpoint, { method: "POST", body });
-      if (!res.ok) throw new Error("Request failed");
+      await submitFormElement(form, {
+        category: "product_enquiry",
+        formKey: "fortinet_tabbed_enquiry",
+      });
       const firstName = (values.name ?? "").trim().split(" ")[0];
       setDoneText(
         `Thank you, ${firstName}. A GS IT ${data.engineer ?? "security engineer"} will review your ${current.doneName} request and contact you at ${values.email}.`,

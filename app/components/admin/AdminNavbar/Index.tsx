@@ -16,6 +16,7 @@ import {
   LayoutGrid,
   Settings,
   Phone,
+  Inbox,
 } from "lucide-react";
 
 type Category = { _id: string; title: string; slug: string };
@@ -78,6 +79,16 @@ const AdminNavbar = () => {
     //   ],
     // },
     // { name: "Settings", href: "/admin/settings", icon: Settings },
+    {
+      name: "Enquiries",
+      href: "/admin/enquiries",
+      icon: Inbox,
+      hasChild: true,
+      children: [
+        { name: "Dashboard", href: "/admin/enquiries" },
+        { name: "Submissions", href: "/admin/form-submissions" },
+      ],
+    },
     { name: "Services", href: "/admin/services", icon: Briefcase },
     {
       name: "Common",

@@ -2,6 +2,7 @@
 
 import { useState, type FormEvent } from "react";
 import { ChevronDown } from "lucide-react";
+import { submitFormElement } from "@/app/lib/form-submissions";
 
 export interface HeroFormData {
   title: string;
@@ -31,8 +32,10 @@ export default function HeroCallbackForm({ data }: { data: HeroFormData }) {
     const form = e.currentTarget; // capture before the await
     setStatus("sending");
     try {
-      const res = await fetch(data.endpoint, { method: "POST", body: new FormData(form) });
-      if (!res.ok) throw new Error("Request failed");
+      await submitFormElement(form, {
+        category: "callback_request",
+        formKey: "acronis_callback",
+      });
       form.reset();
       setStatus("success");
     } catch {

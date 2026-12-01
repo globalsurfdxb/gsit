@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState, type FormEvent } from "react";
 import { ChevronDown } from "lucide-react";
+import { submitFormElement } from "@/app/lib/form-submissions";
 
 export interface DemoFormData {
   endpoint: string;
@@ -107,8 +108,10 @@ export default function DemoForm({ data }: { data: DemoFormData }) {
     setMessage("");
     setStatus("sending");
     try {
-      const res = await fetch(data.endpoint, { method: "POST", body: new FormData(form) });
-      if (!res.ok) throw new Error("Request failed");
+      await submitFormElement(form, {
+        category: "demo_request",
+        formKey: "barco_demo_request",
+      });
       setStatus("done");
     } catch {
       setStatus("error");

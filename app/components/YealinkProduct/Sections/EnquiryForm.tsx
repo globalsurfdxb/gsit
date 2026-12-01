@@ -5,6 +5,7 @@ import { ArrowRight, Building2, CheckCircle2, Mail, MessageSquare, Phone, User, 
 import SectionTag from "@/app/components/common/SectionTag";
 import { useSyncedModel } from "./ModelSync";
 import HeadingTag from "@/app/components/common/HeadingTag";
+import { submitFormElement } from "@/app/lib/form-submissions";
 
 export interface EnquiryDataType {
   tag: string;
@@ -60,8 +61,10 @@ export default function EnquiryForm({ data }: { data: EnquiryDataType }) {
     const form = e.currentTarget; // capture before the await
     setStatus("sending");
     try {
-      const res = await fetch(data.endpoint, { method: "POST", body: new FormData(form) });
-      if (!res.ok) throw new Error("Request failed");
+      await submitFormElement(form, {
+        category: "product_enquiry",
+        formKey: "product_enquiry",
+      });
       form.reset();
       setStatus("success");
     } catch {

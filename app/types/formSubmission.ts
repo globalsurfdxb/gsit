@@ -1,0 +1,73 @@
+export const FORM_CATEGORIES = [
+  "general_enquiry",
+  "product_enquiry",
+  "callback_request",
+  "demo_request",
+  "consultation_request",
+] as const;
+
+export type FormCategory = (typeof FORM_CATEGORIES)[number];
+
+export const FORM_KEY_CATEGORIES = {
+  general_enquiry_popup: "general_enquiry",
+  acronis_callback: "callback_request",
+  product_enquiry: "product_enquiry",
+  fortinet_tabbed_enquiry: "product_enquiry",
+  barco_demo_request: "demo_request",
+  it_amc_hero_callback: "callback_request",
+  new_office_hero_callback: "callback_request",
+  it_amc_footer_callback: "callback_request",
+  meeting_room_consultation: "consultation_request",
+  it_amc_switching_callback: "callback_request",
+} as const satisfies Record<string, FormCategory>;
+
+export type FormKey = keyof typeof FORM_KEY_CATEGORIES;
+
+export const FORM_SUBMISSION_STATUSES = [
+  "new",
+  "in_progress",
+  "contacted",
+  "closed",
+] as const;
+
+export type FormSubmissionStatus = (typeof FORM_SUBMISSION_STATUSES)[number];
+
+export interface FormContact {
+  name: string;
+  email: string;
+  phone: string;
+  company: string;
+}
+
+export type FormAnswerValue = string | number | boolean | string[] | null;
+
+export interface FormAnswer {
+  key: string;
+  label: string;
+  value: FormAnswerValue;
+}
+
+export type FormAnswers = FormAnswer[];
+
+/** Shape of a saved public form submission. */
+export interface FormSubmission {
+  category: FormCategory;
+  formKey: FormKey;
+  /** Full page URL at the time of submission. */
+  pageUrl: string;
+  contact: FormContact;
+  /** Form-specific values such as product, message, preferred date, or model. */
+  answers: FormAnswers;
+  status: FormSubmissionStatus;
+  submittedAt: Date;
+  updatedAt: Date;
+}
+
+/** Accepted input for creating a submission; status and timestamps are server-managed. */
+export interface CreateFormSubmissionInput {
+  category: FormCategory;
+  formKey: FormKey;
+  pageUrl: string;
+  contact?: Partial<FormContact>;
+  answers?: FormAnswers;
+}

@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { ChevronDown } from "lucide-react"; 
+import { submitFormElement } from "@/app/lib/form-submissions";
 
 const inputClass =
   "w-full rounded-[10px] border border-[#E5E5E5] bg-white px-3 py-[5px] text-sm text-gray-800 outline-none transition-colors placeholder:text-gray-400 focus:border-blue-600 focus:ring-2 focus:ring-blue-600/15";
@@ -40,11 +41,10 @@ export default function CallbackForm({ data }: { data: CallbackFormData }) {
     setStatus("sending");
 
     try {
-      const res = await fetch(data.endpoint, {
-        method: "POST",
-        body: new FormData(form),
+      await submitFormElement(form, {
+        category: "callback_request",
+        formKey: "it_amc_switching_callback",
       });
-      if (!res.ok) throw new Error("Request failed");
       form.reset();
       setStatus("success");
     } catch {

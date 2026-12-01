@@ -12,6 +12,8 @@ import SectionTag from "@/app/components/common/SectionTag";
 import HeadingTag from "@/app/components/common/HeadingTag";
 import CustomButton from "../CustomButton";
 import { ChevronDown } from "lucide-react";
+import { submitFormSubmission } from "@/app/lib/form-submissions";
+import type { FormKey } from "@/app/types/formSubmission";
 
 export interface FeatureItem {
   backgroundImage: string;
@@ -56,6 +58,7 @@ interface ctaProps {
   sectionspace?: string;
   /** Set to null to hide the form */
   form?: CallbackFormData | null;
+  formKey?: FormKey;
   onSubmit?: (values: FormValues) => void | Promise<void>;
 }
 
@@ -107,6 +110,7 @@ export default function FooterCtaWithForm({
   descclass,
   sectionspace = "",
   form = defaultForm,
+  formKey = "it_amc_footer_callback",
   onSubmit,
 }: ctaProps) {
   const [isMobile, setIsMobile] = useState(false);
@@ -114,6 +118,8 @@ export default function FooterCtaWithForm({
   const fields = form ? form.fields ?? defaultFields(form.userOptions) : [];
   const [values, setValues] = useState<FormValues>(() => emptyValues(fields));
   const [submitting, setSubmitting] = useState(false);
+  const [submitMessage, setSubmitMessage] = useState("");
+  const [submitError, setSubmitError] = useState(false);
   const reduceMotion = useReducedMotion();
   const sourceRef = useRef<HTMLDivElement>(null);
 
@@ -160,9 +166,35 @@ export default function FooterCtaWithForm({
   const handleSubmit = async (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();
     setSubmitting(true);
+    setSubmitMessage("");
+    setSubmitError(false);
     try {
+      const contact = {
+        name: values.name ?? "",
+        email: values.email ?? "",
+        phone: values.phone ?? "",
+        company: values.company ?? "",
+      };
+      const answers = Object.entries(values)
+        .filter(([key, value]) => !["name", "email", "phone", "company"].includes(key.toLowerCase()) && value !== "")
+        .map(([key, value]) => ({
+          key,
+          label: fields.find((field) => field.name === key)?.label ?? key,
+          value,
+        }));
+      await submitFormSubmission({
+        category: "callback_request",
+        formKey,
+        pageUrl: window.location.href,
+        contact,
+        answers,
+      });
       await onSubmit?.(values);
       setValues(emptyValues(fields));
+      setSubmitMessage("Thanks, your request has been received.");
+    } catch {
+      setSubmitError(true);
+      setSubmitMessage("We could not send your request. Please try again.");
     } finally {
       setSubmitting(false);
     }
@@ -384,6 +416,11 @@ export default function FooterCtaWithForm({
                 >
                   {submitting ? "Sending..." : form.submitText}
                 </motion.button>
+                {submitMessage && (
+                  <p role={submitError ? "alert" : "status"} className={`sm:col-span-2 text-sm ${submitError ? "text-red-600" : "text-green-700"}`}>
+                    {submitMessage}
+                  </p>
+                )}
               </div>
             </motion.form>
           )}

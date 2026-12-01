@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState, type FormEvent } from "react";
 import { ArrowRight, X } from "lucide-react";
 import { popups, type PopupField } from "./popupConfig";
+import { submitFormElement } from "@/app/lib/form-submissions";
 
 const OPEN_EVENT = "popup:open";
 
@@ -102,10 +103,10 @@ export default function PopupHost() {
     if (!config || !active) return;
     setStatus("sending");
     try {
-      const data = new FormData(e.currentTarget);
-      data.append("popup", active.id);
-      const res = await fetch(config.submitUrl, { method: "POST", body: data });
-      if (!res.ok) throw new Error();
+      await submitFormElement(e.currentTarget, {
+        category: "general_enquiry",
+        formKey: "general_enquiry_popup",
+      });
       setStatus("done");
     } catch {
       setStatus("error");

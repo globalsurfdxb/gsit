@@ -4,6 +4,7 @@ import { useState } from "react";
 import Image from "next/image";
 import { ChevronDown } from "lucide-react";
 import SectionHeader from "@/app/components/common/Heading/SectionHeader";
+import { submitFormElement } from "@/app/lib/form-submissions";
 
 export interface StepItem {
   num: string;
@@ -55,7 +56,7 @@ export interface ConsultationData {
 const defaultFields = (form: ConsultationData["form"]): FormFieldConfig[] => [
   { name: "name", label: "Full name", type: "text" },
   { name: "company", label: "Company", type: "text" },
-  { name: "email", label: "Work email", type: "email" },
+  { name: "email", label: "Work email", type: "email", required: true },
   { name: "phone", label: "Phone", type: "tel" },
   { name: "contract", label: "Current contract ends (optional)", type: "select", options: form.contractOptions ?? [] },
   { name: "users", label: "Number of users", type: "select", options: form.usersOptions ?? [] },
@@ -94,10 +95,21 @@ export default function ConsultationSection({
     e: React.ChangeEvent<HTMLInputElement | HTMLSelectElement | HTMLTextAreaElement>
   ) => setForm((prev) => ({ ...prev, [e.target.name]: e.target.value }));
 
-  const handleSubmit = (e: React.FormEvent<HTMLFormElement>) => {
+  const [submitStatus, setSubmitStatus] = useState<"idle" | "sending" | "success" | "error">("idle");
+
+  const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
-    // TODO: connect to API
-    console.log(form);
+    setSubmitStatus("sending");
+    try {
+      await submitFormElement(e.currentTarget, {
+        category: "consultation_request",
+        formKey: "meeting_room_consultation",
+      });
+      setSubmitStatus("success");
+      setForm(Object.fromEntries(fields.map((field) => [field.name, ""])));
+    } catch {
+      setSubmitStatus("error");
+    }
   };
 
   return (
@@ -226,12 +238,15 @@ export default function ConsultationSection({
               <div className="sm:col-span-2 pt-1">
                 <button
                   type="submit"
-                  className="w-full h-[45px] 3xl:h-[50px] rounded-full text-white text-[14px] lg:text-16 font-medium cursor-pointer transition-opacity hover:opacity-90"
+                  disabled={submitStatus === "sending"}
+                  className="w-full h-[45px] 3xl:h-[50px] rounded-full text-white text-[14px] lg:text-16 font-medium cursor-pointer transition-opacity hover:opacity-90 disabled:opacity-60"
                   style={{ backgroundImage: "linear-gradient(90deg, #114A9F 0%, #0A3274 100%)" }}
                 >
-                  {data.form.button}
+                  {submitStatus === "sending" ? "Sending..." : data.form.button}
                 </button>
               </div>
+              {submitStatus === "success" && <p role="status" className="sm:col-span-2 text-sm text-green-700">Thanks, your request has been received.</p>}
+              {submitStatus === "error" && <p role="alert" className="sm:col-span-2 text-sm text-red-600">We could not send your request. Please try again.</p>}
             </form>
           </div>
         </div>

@@ -7,6 +7,8 @@ import { ChevronDown } from "lucide-react";
 import CustomButton from "@/app/components/common/CustomButton";
 import SectionTag from "@/app/components/common/SectionTag";
 import HeadingTag from "@/app/components/common/HeadingTag";
+import { submitFormSubmission } from "@/app/lib/form-submissions";
+import type { FormKey } from "@/app/types/formSubmission";
 
 /* ----------------------------- types ----------------------------- */
 
@@ -47,6 +49,7 @@ interface BannerWithFormProps {
   bannerData: BannerFormItem;
   descstyle?: string;
   classpointdes?: string;
+  formKey: FormKey;
   onSubmit?: (values: FormValues) => void | Promise<void>;
 }
 
@@ -90,6 +93,7 @@ export default function BannerWithForm({
   bannerData,
   descstyle,
   classpointdes,
+  formKey,
   onSubmit,
 }: BannerWithFormProps) {
   const [values, setValues] = useState<FormValues>({
@@ -99,6 +103,8 @@ export default function BannerWithForm({
     users: "",
   });
   const [submitting, setSubmitting] = useState(false);
+  const [submitMessage, setSubmitMessage] = useState("");
+  const [submitError, setSubmitError] = useState(false);
   const reduceMotion = useReducedMotion();
 
   const handleChange =
@@ -109,9 +115,22 @@ export default function BannerWithForm({
   const handleSubmit = async (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();
     setSubmitting(true);
+    setSubmitMessage("");
+    setSubmitError(false);
     try {
+      await submitFormSubmission({
+        category: "callback_request",
+        formKey,
+        pageUrl: window.location.href,
+        contact: { name: values.name, email: values.email, phone: values.phone },
+        answers: [{ key: "users", label: "Number of users", value: values.users }],
+      });
       await onSubmit?.(values);
       setValues({ name: "", email: "", phone: "", users: "" });
+      setSubmitMessage("Thanks, your request has been received.");
+    } catch {
+      setSubmitError(true);
+      setSubmitMessage("We could not send your request. Please try again.");
     } finally {
       setSubmitting(false);
     }
@@ -315,6 +334,11 @@ export default function BannerWithForm({
               >
                 {submitting ? "Sending..." : form.submitText}
               </motion.button>
+              {submitMessage && (
+                <p role={submitError ? "alert" : "status"} className={`text-sm ${submitError ? "text-red-600" : "text-green-700"}`}>
+                  {submitMessage}
+                </p>
+              )}
             </div>
           </motion.form>
         </motion.div>
