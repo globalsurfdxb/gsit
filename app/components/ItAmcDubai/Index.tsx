@@ -70,7 +70,7 @@ const Index = () => {
   return (
     <>
       {/* section 1 */}
-      <BannerWithForm bannerData={BannerFormItem} descstyle="max-w-[56ch]" />
+      <BannerWithForm bannerData={BannerFormItem} formKey="it_amc_hero_callback" descstyle="max-w-[56ch]" />
       {/* section 2 */}
       <TrustedBy TrustedbyData={TrustedbyData} />
 
@@ -157,6 +157,7 @@ const Index = () => {
       {/* section 21 */}
       <ExpertRecommendations
         data={recomData}
+        formKey="it_amc_footer_callback"
         descclass="max-w-full"
         sectionspace="pt-[393px] pb-4 md:py-82 2xl:py-[100px]  3xl:py-[199.5px]"
       />

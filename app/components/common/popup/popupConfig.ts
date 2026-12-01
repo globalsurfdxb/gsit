@@ -36,10 +36,10 @@ export const popups: Record<string, PopupConfig> = {
           "Backup health review",
         ],
       },
-      { name: "name", label: "Name", type: "text", half: true },
+      { name: "name", label: "Name", type: "text", required: true, half: true },
       { name: "email", label: "Email", type: "email", required: true, half: true },
       { name: "phone", label: "Phone", type: "tel", half: true },
-      { name: "company", label: "Company name", type: "text", required: true, half: true },
+      { name: "company", label: "Company name", type: "text", half: true },
     ],
   },
 

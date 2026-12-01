@@ -1,0 +1,59 @@
+import mongoose, { Schema } from "mongoose";
+import type { FormAnswer, FormContact, FormSubmission as FormSubmissionType } from "@/app/types/formSubmission";
+import { FORM_KEY_CATEGORIES, FORM_SUBMISSION_STATUSES } from "@/app/types/formSubmission";
+
+const FormContactSchema = new Schema<FormContact>(
+  {
+    name: { type: String, default: "", trim: true },
+    email: { type: String, default: "", trim: true, lowercase: true },
+    phone: { type: String, default: "", trim: true },
+    company: { type: String, default: "", trim: true },
+  },
+  { _id: false },
+);
+
+const FormAnswerSchema = new Schema<FormAnswer>(
+  {
+    key: { type: String, required: true, trim: true },
+    label: { type: String, required: true, trim: true },
+    value: { type: Schema.Types.Mixed, required: true },
+  },
+  { _id: false },
+);
+
+const FormSubmissionSchema = new Schema<FormSubmissionType>(
+  {
+    category: {
+      type: String,
+      enum: [...new Set(Object.values(FORM_KEY_CATEGORIES))],
+      required: true,
+      index: true,
+    },
+    formKey: {
+      type: String,
+      enum: Object.keys(FORM_KEY_CATEGORIES),
+      required: true,
+      trim: true,
+      index: true,
+    },
+    pageUrl: { type: String, required: true, trim: true, index: true },
+    contact: { type: FormContactSchema, default: () => ({}) },
+    answers: { type: [FormAnswerSchema], default: [] },
+    status: {
+      type: String,
+      enum: FORM_SUBMISSION_STATUSES,
+      default: "new",
+      index: true,
+    },
+  },
+  {
+    timestamps: { createdAt: "submittedAt", updatedAt: "updatedAt" },
+    minimize: false,
+  },
+);
+
+FormSubmissionSchema.index({ submittedAt: -1 });
+FormSubmissionSchema.index({ category: 1, submittedAt: -1 });
+
+export default mongoose.models.FormSubmission ||
+  mongoose.model<FormSubmissionType>("FormSubmission", FormSubmissionSchema);
