@@ -1,5 +1,5 @@
 import { portfolioData } from "@/app/components/common/data";
-import type { FirewallCatalogueData } from "@/app/components/CiscoFirewallProducts/Sections/FirewallCatalogue";
+import type { FirewallCatalogueData } from "@/app/components/common/Sections/FirewallCatalogue";
 import { RT_IMG, RT_STORE, rtFootNote } from "@/app/components/CiscoProduct/products/routers-shared";
 
 // Generated from cisco-network-routers.html (Cisco pages dev pack)

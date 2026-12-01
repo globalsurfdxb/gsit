@@ -1,5 +1,5 @@
 import { portfolioData } from "@/app/components/common/data";
-import type { FirewallCatalogueData } from "@/app/components/CiscoFirewallProducts/Sections/FirewallCatalogue";
+import type { FirewallCatalogueData } from "@/app/components/common/Sections/FirewallCatalogue";
 import { VC_IMG, VC_STORE } from "@/app/components/CiscoProduct/products/video-conferencing-shared";
 
 // Generated from cisco-video-conferencing.html (Cisco pages dev pack)

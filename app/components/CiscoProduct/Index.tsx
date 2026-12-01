@@ -1,18 +1,18 @@
 import FaqSection from "@/app/components/common/Faq/FaqSection";
 // Sections shared with the Yealink product pages
-import ProductHero, { type ProductHeroData } from "@/app/components/YealinkProduct/Sections/ProductHero";
-import Quals, { type QualItem } from "@/app/components/YealinkProduct/Sections/Quals";
-import SpecGroups, { type SpecGroupsDataType } from "@/app/components/YealinkProduct/Sections/SpecGroups";
-import RelatedProducts, { type RelatedDataType } from "@/app/components/YealinkProduct/Sections/RelatedProducts";
-import EnquiryForm, { type EnquiryDataType } from "@/app/components/YealinkProduct/Sections/EnquiryForm";
-import CompareModels, { type CompareModelsData } from "@/app/components/YealinkProduct/Sections/CompareModels";
-import { ModelSync } from "@/app/components/YealinkProduct/Sections/ModelSync";
+import ProductHero, { type ProductHeroData } from "@/app/components/common/Sections/ProductHero";
+import Quals, { type QualItem } from "@/app/components/common/Sections/Quals";
+import SpecGroups, { type SpecGroupsDataType } from "@/app/components/common/Sections/SpecGroups";
+import RelatedProducts, { type RelatedDataType } from "@/app/components/common/Sections/RelatedProducts";
+import EnquiryForm, { type EnquiryDataType } from "@/app/components/common/Sections/EnquiryForm";
+import CompareModels, { type CompareModelsData } from "@/app/components/common/Sections/CompareModels";
+import { ModelSync } from "@/app/components/common/Sections/ModelSync";
 import { qualsData, enquiryDefaults } from "@/app/components/YealinkProduct/shared";
 import FeatureGrid, { type FeatureGridData } from "./Sections/FeatureGrid";
 import OverviewBlock, { type OverviewData } from "./Sections/OverviewBlock";
 import ModelsTabs, {type ModelsData} from "./Sections/ModelsTabs";
-import EnquiryTabs from "@/app/components/FortinetFirewallProducts/Sections/EnquiryTabs";
-import type { EnquiryTabsData } from "@/app/components/FortinetFirewallProducts/Sections/enquiry";
+import EnquiryTabs from "@/app/components/common/Sections/EnquiryTabs";
+import type { EnquiryTabsData } from "@/app/components/common/Sections/enquiry";
 import { footNote } from "./shared";
 
 // Shared layout for single Logitech product pages. Each product supplies its own data file in ./products.

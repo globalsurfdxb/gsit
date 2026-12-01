@@ -1,8 +1,8 @@
-import type { BentoData } from "@/app/components/BarcoPartnerDubai/Sections/OverviewBento";
+import type { BentoData } from "@/app/components/common/Sections/OverviewBento";
 import type { FeatureGridData } from "@/app/components/CiscoProduct/Sections/FeatureGrid";
-import type { FilterCatalogueData } from "@/app/components/CiscoNetworkSwitches/Sections/FilterCatalogue";
-import type { OptionCardsData } from "@/app/components/FortinetFirewallProducts/Sections/OptionCards";
-import { enquiryHref as enq, type EnquiryTabsData } from "@/app/components/FortinetFirewallProducts/Sections/enquiry";
+import type { FilterCatalogueData } from "@/app/components/common/Sections/FilterCatalogue";
+import type { OptionCardsData } from "@/app/components/common/Sections/OptionCards";
+import { enquiryHref as enq, type EnquiryTabsData } from "@/app/components/common/Sections/enquiry";
 import { FS_IMG, FS_STORE } from "@/app/components/FortinetProduct/products/fortiswitch-shared";
 
 // Generated from 03-FortiSwitch/fortinet-fortiswitch-products.html (Fortinet pages pack)

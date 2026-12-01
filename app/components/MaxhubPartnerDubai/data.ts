@@ -1,9 +1,9 @@
 import { portfolioData } from "@/app/components/common/data";
 import type { FeatureItem } from "@/app/components/common/Banner/BannerMain";
-import type { BentoData } from "@/app/components/BarcoPartnerDubai/Sections/OverviewBento";
+import type { BentoData } from "@/app/components/common/Sections/OverviewBento";
 import type { FeatureGridData } from "@/app/components/CiscoProduct/Sections/FeatureGrid";
-import type { ProcedureDataType } from "@/app/components/BarcoPartnerDubai/Sections/ProcedureSteps";
-import type { CtaDataType } from "@/app/components/BarcoPartnerDubai/Sections/BarcoCta";
+import type { ProcedureDataType } from "@/app/components/common/Sections/ProcedureSteps";
+import type { CtaDataType } from "@/app/components/common/Sections/BarcoCta";
 import type { ProductRangeData } from "./Sections/ProductRange";
 import type { SoftwareGridData } from "./Sections/SoftwareGrid";
 import type { KpiTrustData } from "./Sections/KpiTrust";

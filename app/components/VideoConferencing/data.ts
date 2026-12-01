@@ -50,7 +50,7 @@ export const rightFitData = {
     },
     {
       titleLine1: "Right Sized",
-      titleLine2: "to Each Space.",
+      titleLine2: "to Each Space",
       description:
         "Displays, mics, and cameras match the exact room size for optimal audio visuals. ",
       featured: false,
@@ -74,7 +74,7 @@ export const rightFitData = {
     },
     {
       titleLine1: "Easy to Use",
-      titleLine2: "Without IT Support",
+      titleLine2: "Without Expert Support",
       description:
         "Simple touch controls and straightforward guides let staff run meetings smoothly. ",
       featured: false,
@@ -155,9 +155,9 @@ export const probData = {
 
 export const videoConferencingItems = {
   tag: "Our Customized Solutions",
-  heading: "Video Conferencing \n Designed for Every Workspace   ",
+  heading: "Video Conferencing \n Designed for Every Workspace",
   subhead:
-    "Different Environments Require Different Conferencing Approaches. GS IT Delivers Video Conferencing Solutions That Align With Room Size, User Expectations, And Collaboration Needs.",
+    "Different environments require different conferencing approaches. GS IT delivers video conferencing devices that align with room size, user expectations, and collaboration needs.",
   highlightLast: 4,
   items: [
     {
@@ -174,7 +174,7 @@ export const videoConferencingItems = {
         "Echo tuned to the room ",
         "One-touch join ",
       ],
-      image: "/assets/images/video-conf/custom-solution/huddle-room.jpg",
+      image: "/assets/images/video-conf/custom-solution/huddle-room.jpeg",
     },
     {
       id: "small-office",
@@ -186,11 +186,11 @@ export const videoConferencingItems = {
       description:
         "Video conferencing systems that help growing teams connect with clients and remote staff without complexity.",
       tags: [
-        "Group & speaker framing",
-        "Calendar-linked",
+        "Group and speaker framing",
         "Extension mic for far seats",
+        "Split screen",
       ],
-      image: "/assets/images/video-conf/custom-solution/small-meeting.jpg",
+      image: "/assets/images/video-conf/custom-solution/small-meeting.jpeg",
     },
     {
       id: "mid-boardroom",
@@ -201,8 +201,8 @@ export const videoConferencingItems = {
       people: "9–12 People",
       description:
         "Designed for structured discussions where clear communication and dependable room coverage are essential.",
-      tags: ["PTZ or dual cameras", "Table or ceiling mics", "Dual displays"],
-      image: "/assets/images/video-conf/custom-solution/medium-conference.jpg",
+      tags: ["PTZ or dual cameras", "Table or ceiling mics", "All-in-one display"],
+      image: "/assets/images/video-conf/custom-solution/medium-conference.jpeg",
     },
     {
       id: "large-rooms",
@@ -214,11 +214,11 @@ export const videoConferencingItems = {
       description:
         "Multi-camera systems and distributed audio ensure every participant can be seen and heard across larger spaces.",
       tags: [
-        "Wide-angle & tracking cameras",
-        "Distributed speaker & mic arrays",
-        "Interactive displays & LED walls",
+        "Mic-based speaker tracking",
+        "DSP-based audio system",
+        "Advanced control system",
       ],
-      image: "/assets/images/video-conf/custom-solution/large-room.jpg",
+      image: "/assets/images/video-conf/custom-solution/large-room.jpeg",
     },
     {
       id: "training",
@@ -230,11 +230,11 @@ export const videoConferencingItems = {
       description:
         "Designed for instructor-led sessions where clear presentation delivery and audience participation matter equally.",
       tags: [
-        "Presenter-tracking cameras",
-        "Room-wide audio coverage",
-        "Interactive content sharing",
+        "Presenter and audience tracking",
+        "Audience microphones",
+        "Live streaming & recording",
       ],
-      image: "/assets/images/video-conf/custom-solution/training.jpg",
+      image: "/assets/images/video-conf/custom-solution/training.jpeg",
     },
     // {
     //   id: "hybrid",
@@ -266,42 +266,42 @@ export const smarterEquipmentData = {
     "GS IT supplies and installs the full range of hardware that makes a video conferencing system function as intended. Each category below is available individually or as part of a complete conference room audio video solution.",
   items: [
     {
-      image: "/assets/images/video-conf/tech-components/ptz-camers.jpg",
+      image: "/assets/images/video-conf/tech-components/ptz-camers.jpeg",
       imageAlt: "PTZ conference room camera",
       title: "PTZ & Wide-Angle Cameras",
       description:
         "Pan-tilt-zoom and fixed-angle conference cameras matched to the room's seating count and depth.",
     },
     {
-      image: "/assets/images/video-conf/tech-components/room-audio.jpg",
+      image: "/assets/images/video-conf/tech-components/room-audio.jpeg",
       imageAlt: "Room audio and microphone array pucks",
       title: "Room Audio & Microphone Arrays",
       description:
         "Advanced ceiling and table mic systems with DSP processing for clear voice capture across the room. ",
     },
     {
-      image: "/assets/images/video-conf/tech-components/video-bar.jpg",
+      image: "/assets/images/video-conf/tech-components/video-bar.jpeg",
       imageAlt: "Video bar mounted below a display for a compact meeting space",
       title: "Video Bars for Compact Spaces",
       description:
         "All-in-one camera, microphone and speaker units that suit huddle and small rooms up to around eight seats.",
     },
     {
-      image: "/assets/images/video-conf/tech-components/wireless-byod.jpg",
+      image: "/assets/images/video-conf/tech-components/wireless-byod.jpeg",
       imageAlt: "Wireless video conferencing presentation puck",
       title: "Wireless Sharing & BYOD ",
       description:
         "Cable-free content sharing from any device on a segmented network without drivers or app installation.",
     },
     {
-      image: "/assets/images/video-conf/tech-components/controll-system.jpg",
+      image: "/assets/images/video-conf/tech-components/controll-system.jpeg",
       imageAlt: "Control Systems",
       title: "Control Systems",
       description:
         "One touch panel runs cameras, displays, audio and lighting, with presets programmed for each room by our in-house team.",
     },
     {
-      image: "/assets/images/video-conf/tech-components/all-in-one.jpg",
+      image: "/assets/images/video-conf/tech-components/all-in-one-1.jpeg",
       imageAlt: "All-in-One Display Solutions",
       title: "All-in-One Display Solutions",
       description:
@@ -357,84 +357,84 @@ export const approachData = {
   data: [
     {
       number: "01",
-      title: "Site Assessment & System Design",
+      title: "Site Survey & Video Readiness Check",
       description:
-        "We measure room acoustics, test network drops, and evaluate existing video call issues.",
+        "We check camera sightlines, microphone coverage, screen size and network capacity in each room, and confirm which platforms your team uses.",
     },
     {
       number: "02",
       title: "System Design & Quote",
       description:
-        "Our engineering plans detail camera angles, microphone coverage, displays, and pricing.",
+        "Camera positions, microphone coverage, displays and platform are specified room by room in a clear quotation.",
     },
     {
       number: "03",
-      title: "Authorized Supply",
+      title: "On-Site Device Demo",
       description:
-        "Platform-certified hardware sourced via authorized channels, with manufacturer warranty.",
+        "We bring the proposed video bar, camera or audio kit to your room and run a live test call, so you see and hear it before you approve.",
     },
     {
       number: "04",
-      title: "Installation & Cabling",
+      title: "Authorized Supply",
       description:
-        "Mounts, wiring, and audiovisual components are deployed in alignment with fit-out plans.",
+        "Once you approve the demo and quote, we order platform-certified hardware through authorised channels, with full manufacturer warranty.",
     },
     {
       number: "05",
-      title: "Platform & Network Setup",
+      title: "Installation & Cabling",
       description:
-        "Engineers configure room calendars, network quality settings, and DSP audio parameters.",
+        "Cameras, microphones, displays and cabling installed neatly and coordinated with your fit-out team.",
     },
     {
       number: "06",
+      title: "Platform & Network Setup",
+      description:
+        "Room accounts, calendars, device management, DSP tuning, quality of service and firewall rules configured.",
+    },
+    {
+      number: "07",
       title: "Test Calls & Training",
       description:
-        "End-to-end audio checks validate AV performance before staff training and IT handover.",
+        "Every room tested on real calls from every seat. Staff are trained in the room and IT gets admin training.",
     },
   ],
   handoverData: {
     tag: "At Handover",
     heading: "What you receive",
     subhead:
-      "Detailed handover documentation equips administrators and staff to manage installed room technology confidently.",
+      "Every project closes with documentation, tested rooms and trained people, so your team is never dependent on memory.",
     items: [
       {
         id: "av-schematics",
         icon: "/assets/images/video-conf/process/schematic.svg",
         title: "AV Schematics & Drawings",
         description:
-          "As-built system diagrams map all power and signal routes.",
+          "How every room is built, wired and connected",
       },
       {
         id: "equipment-register",
         icon: "/assets/images/video-conf/process/equipment.svg",
         title: "Equipment & Account Register",
-        description: "Complete list of hardware models, firmware, and logins.",
+        description: "Every device, model, firmware version and room account",
       },
       {
         id: "test-call-report",
         icon: "/assets/images/video-conf/process/test-call.svg",
-        title: "Test Call Report",
+        title: "Warranty report",
         description:
-          "Signed commissioning logs confirm speech and video quality.",
-      },
-      {
-        id: "quick-start-guides",
-        icon: "/assets/images/video-conf/process/quick-start.svg",
-        title: "Quick-Start Guides",
-        description: "How to join, share, and call, one guide for each room.",
-      },
+          "Warranty details for every device, with model, serial number and cover period",
+      }, 
       {
         id: "staff-training",
         icon: "/assets/images/video-conf/process/training.svg",
         title: "Staff & Admin Training",
-        description: "Hands-on guidance for your end users and IT managers.",
+        description: "For the people who use the rooms and the IT team that manages them",
       },
       {
         id: "amc-contract",
         icon: "/assets/images/video-conf/process/av-amc.svg",
         title: "AV AMC contract",
-        description: "24/7 remote help desk and SLA-backed on-site support.",
+        description: "24/7 remote help desk access and SLA-backed on-site support",
       },
     ],
   },
@@ -670,7 +670,7 @@ export const logoData = [
 export const techPartnerData = [
   {
     id: "video-room",
-    title: "Video & room systems",
+    title: "Video & All-in-One Bars",
     logos: [
       { src: "/assets/images/meetingroom/tecpartner10.svg", alt: "Yealink" },
 
@@ -688,7 +688,7 @@ export const techPartnerData = [
   },
   {
     id: "audio-dsp",
-    title: "Audio & DSP",
+    title: "Audio Systems",
     logos: [
       { src: "/assets/images/meetingroom/tecpartner2.svg", alt: "QSC" },
       {
@@ -699,17 +699,17 @@ export const techPartnerData = [
         src: "/assets/images/video-conf/tech-partner/sennheiser.svg",
         alt: "Sennheiser",
       },
-      {
-        src: "/assets/images/video-conf/tech-partner/clearone.svg",
-        alt: "ClearOne",
-      },
+      // {
+      //   src: "/assets/images/video-conf/tech-partner/clearone.svg",
+      //   alt: "ClearOne",
+      // },
       { src: "/assets/images/meetingroom/tecpartner7.svg", alt: "Biamp" },
       {
         src: "/assets/images/video-conf/tech-partner/yamaha.svg",
         alt: "Yamaha",
       },
       { src: "/assets/images/video-conf/tech-partner/jbl.svg", alt: "JBL" },
-      { src: "/assets/images/video-conf/tech-partner/bose.svg", alt: "Bose" },
+      // { src: "/assets/images/video-conf/tech-partner/bose.svg", alt: "Bose" },
     ],
   },
   {
@@ -724,10 +724,10 @@ export const techPartnerData = [
         src: "/assets/images/video-conf/tech-partner/onescreen.svg",
         alt: "OneScreen",
       },
-      {
-        src: "/assets/images/video-conf/tech-partner/maxhub.svg",
-        alt: "Maxhub",
-      },
+      // {
+      //   src: "/assets/images/video-conf/tech-partner/maxhub.svg",
+      //   alt: "Maxhub",
+      // },
       {
         src: "/assets/images/video-conf/tech-partner/samsung.svg",
         alt: "Samsung",
@@ -742,7 +742,7 @@ export const techPartnerData = [
   },
   {
     id: "control-systems",
-    title: "Control systems",
+    title: "Control Systems",
     logos: [
       {
         src: "/assets/images/video-conf/tech-partner/crestron.svg",
@@ -961,13 +961,13 @@ export const recomData = {
   heading: "Ready to upgrade your \n video conferencing setup? ",
   highlightLast: 8,
   description:
-    "Tell us about your space and requirements. We will scope the right solution, provide a detailed quote, and get your system live without disrupting your operations. ",
+    "Tell us about your rooms and the platform you use. A GS AV engineer will assess them, recommend the right system for each one, and send a clear, itemized quote.",
 
   cta: "Get a free site assessment",
   points: [
     "Authorized Partner Sourcing ",
-    "Transparent Cost Scoping ",
-    "Multi-Space Project Capability ",
+    "Platform-Certified Hardware ",
+    "Multi-Room Project Capability ",
     "UAE-Wide AMC Coverage",
   ],
 };
@@ -1034,7 +1034,7 @@ export const faqHeaderData = {
       question:
         "What is included in GS IT's AMC for video conferencing systems?",
       answer:
-        "The AMC covers scheduled preventive maintenance visits, firmware management, remote diagnostics, and priority on-site response for critical faults. Clients in Dubai receive same-day or next-business-morning attendance for failures affecting rooms scheduled for important calls. ",
+        "GS IT's AMC covers scheduled maintenance visits, firmware management, remote diagnostics, and priority on-site response for critical faults. Clients in Dubai receive same-day or next-business-morning attendance for failures affecting rooms scheduled for important calls.",
     },
   ],
 };

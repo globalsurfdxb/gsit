@@ -7,7 +7,7 @@ import ProblemSolutionSection from "./Sections/ProblemSolutionSection";
 import CapabilitiesSection from "./Sections/CapabilitiesSection";
 import RoomConfigTabsSection from "./Sections/RoomConfigTabsSection";
 import RoomWalkthroughSection from "./Sections/RoomWalkthroughSection";
-import ExpertRecommendations from "./Sections/ExpertRecommendations";
+import ExpertRecommendations from "@/app/components/common/Sections/ExpertRecommendations";
 import DeploymentProcessSection from "./Sections/DeploymentProcessSection";
 import SupportAfterGoLiveSection from "./Sections/SupportAfterGoLiveSection";
 import WhatWeOffers from "@/app/components/common/TabCard/GridCard";

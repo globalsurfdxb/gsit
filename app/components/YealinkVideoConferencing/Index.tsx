@@ -1,11 +1,11 @@
 import BannerMain, { type FeatureItem } from "@/app/components/common/Banner/BannerMain";
 import FaqSection from "@/app/components/common/Faq/FaqSection";
 // Sections shared with the Barco partner pages
-import ServicesGrid, { type ServicesDataType } from "@/app/components/BarcoPartnerDubai/Sections/ServicesGrid";
-import ProcedureSteps, { type ProcedureDataType } from "@/app/components/BarcoPartnerDubai/Sections/ProcedureSteps";
-import BarcoCta, { type CtaDataType } from "@/app/components/BarcoPartnerDubai/Sections/BarcoCta";
-import WaysCards, { type WaysDataType } from "./Sections/WaysCards";
-import ProductCatalogue, { type CatalogueDataType } from "./Sections/ProductCatalogue";
+import ServicesGrid, { type ServicesDataType } from "@/app/components/common/Sections/ServicesGrid";
+import ProcedureSteps, { type ProcedureDataType } from "@/app/components/common/Sections/ProcedureSteps";
+import BarcoCta, { type CtaDataType } from "@/app/components/common/Sections/BarcoCta";
+import WaysCards, { type WaysDataType } from "@/app/components/common/Sections/WaysCards";
+import ProductCatalogue, { type CatalogueDataType } from "@/app/components/common/Sections/ProductCatalogue";
 import { bannerData, waysData, catalogueData, featuresData, procedureData, faqHeaderData, ctaData, footNote } from "./data";
 
 const Index = () => (

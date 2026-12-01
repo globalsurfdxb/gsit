@@ -1,7 +1,7 @@
 "use client";
 
 import { useLayoutEffect, useRef, useState } from "react";
-import SvgIcon from "./SvgIcon";
+import SvgIcon from "@/app/components/common/Sections/SvgIcon";
 
 // Column steps tried in order: four per row, then three, then one item per line
 const STEPS = [

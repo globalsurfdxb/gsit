@@ -1,9 +1,9 @@
-import type { BentoData } from "@/app/components/BarcoPartnerDubai/Sections/OverviewBento";
+import type { BentoData } from "@/app/components/common/Sections/OverviewBento";
 import type { FeatureGridData } from "@/app/components/CiscoProduct/Sections/FeatureGrid";
-import type { OptionCardsData } from "@/app/components/FortinetFirewallProducts/Sections/OptionCards";
-import type { PlatformChipsData } from "@/app/components/FortinetFirewallProducts/Sections/PlatformChips";
-import type { BundleCardsData } from "@/app/components/FortinetFirewallProducts/Sections/BundleCards";
-import { enquiryHref as enq, type EnquiryTabsData } from "@/app/components/FortinetFirewallProducts/Sections/enquiry";
+import type { OptionCardsData } from "@/app/components/common/Sections/OptionCards";
+import type { PlatformChipsData } from "@/app/components/common/Sections/PlatformChips";
+import type { BundleCardsData } from "@/app/components/common/Sections/BundleCards";
+import { enquiryHref as enq, type EnquiryTabsData } from "@/app/components/common/Sections/enquiry";
 
 // Generated from 02-Virtual-and-Cloud-Firewalls/fortinet-virtual-cloud-firewalls.html (Fortinet pages pack)
 
