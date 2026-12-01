@@ -2,6 +2,10 @@ import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   /* config options here */
+  // app/global-not-found.tsx: 404 page for unmatched URLs (needed because the app has two root layouts)
+  experimental: {
+    globalNotFound: true,
+  },
     images: {
     dangerouslyAllowSVG: true,
     domains: ["dl.dropboxusercontent.com"],
@@ -59,6 +63,20 @@ const nextConfig: NextConfig = {
         ["/yeastar/meeting-room-scheduler/ds7315", "/meeting-room"],
         ["/get-a-quote-yeastar", "/yeastar-partner-dubai"],
         ["/yeastar-product-demo", "/yeastar-partner-dubai"],
+        // Old Synology range and series pages go to the partner page
+        ["/synology-products", "/synology-partner-dubai"],
+        ["/xs-series", "/synology-partner-dubai"],
+        ["/plus-series", "/synology-partner-dubai"],
+        ["/value-series", "/synology-partner-dubai"],
+        ["/j-series", "/synology-partner-dubai"],
+        ["/synology-nas", "/synology-partner-dubai"],
+        ["/synology-solutions", "/synology-partner-dubai"],
+        // Older IdeaHub models go to their current replacements
+        ["/store/interactive-display/huawei/ideahub-es2-plus", "/store/interactive-display/huawei/ideahub-es3"],
+        ["/store/interactive-display/huawei/ideahub-es2", "/store/interactive-display/huawei/ideahub-es3"],
+        ["/store/interactive-display/huawei/ideahub-s2", "/store/interactive-display/huawei/ideahub-s3"],
+        ["/store/interactive-display/huawei/ideahub-b2", "/store/interactive-display/huawei/ideahub-b3"],
+        ["/store/interactive-display/huawei/ideahub-board-2", "/store/interactive-display/huawei/ideahub-board-3-pro"],
       ].map(([source, destination]) => ({
         source,
         destination,

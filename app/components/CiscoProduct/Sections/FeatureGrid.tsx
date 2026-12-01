@@ -1,6 +1,7 @@
 /* eslint-disable @next/next/no-img-element */
 import SectionHeader from "@/app/components/common/Heading/SectionHeader";
 import SvgIcon from "@/app/components/common/Sections/SvgIcon";
+import CustomButton from "@/app/components/common/CustomButton";
 import { platformLogos } from "../shared";
 
 export type PlatformKey = keyof typeof platformLogos;
@@ -23,7 +24,7 @@ export interface FeatureGridData {
   platforms?: { title: string; logos: PlatformKey[] }; // certified platform logos under the grid
   columns?: 2 | 4; // two or four cards per row on wide screens (default three)
   diagram?: { svg: string; label: string }; // inline SVG drawing above the cards; label is its text description
-  note?: { title: string; text: string }; // highlight box under the cards
+  note?: { title: string; text: string; icon?: string; button?: { text: string; href: string } }; // highlight box under the cards; icon and button optional
 }
 
 interface Props {
@@ -102,10 +103,28 @@ export default function FeatureGrid({ data, variant, subtitleClass }: Props) {
         </div>
 
         {note && (
+          note.button || note.icon ? (
+            // Band with an icon and a link button, e.g. "Need servers as well as storage?"
+            <div className="mt-3 flex flex-col items-start gap-4 rounded-2xl bg-linear-to-r from-[#eef4fd] to-[#eaf1fc] p-5 md:flex-row md:items-center md:gap-6 md:px-7 md:py-6">
+              {note.icon && (
+                <span className="grid size-[58px] flex-none place-items-center rounded-[10px] bg-white text-primary">
+                  <SvgIcon markup={note.icon} className="size-6" />
+                </span>
+              )}
+              <div className="min-w-0 flex-1">
+                <h3 className="mb-1 text-[22px] font-normal leading-[1.3] tracking-[-0.02em] text-primary">{note.title}</h3>
+                <p className="text-16 text-paragraph">{note.text}</p>
+              </div>
+              {note.button && (
+                <CustomButton text={note.button.text} icon="ArrowRight" bgButton="bg-primary" dark href={note.button.href} />
+              )}
+            </div>
+          ) : (
           <div className="mt-3 grid items-center gap-4 rounded-2xl bg-linear-to-r from-[#eef4fd] to-[#eaf1fc] p-5 lg:grid-cols-[auto_minmax(0,1fr)] lg:gap-x-[clamp(40px,5vw,80px)] lg:px-[30px] lg:py-[22px]">
             <h3 className="text-[clamp(19px,0.5vw_+_15px,22px)] font-medium text-[#111] lg:whitespace-nowrap">{note.title}</h3>
             <p className="text-16 text-paragraph">{note.text}</p>
           </div>
+          )
         )}
 
         {platforms && (

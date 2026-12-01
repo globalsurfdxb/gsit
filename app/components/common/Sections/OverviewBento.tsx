@@ -20,6 +20,8 @@ export interface BentoData {
   highlightLast: number;
   subhead: string;
   data: BentoTile[];
+  // "four": four tiles, the first spanning two rows and the last two columns (e.g. Synology partner page)
+  layout?: "four";
 }
 
 interface Props {
@@ -41,11 +43,13 @@ export default function OverviewBento({ data, variant, subtitleClass }: Props) {
           {data.data.map((tile, i) => {
             const isPhoto = tile.variant === "photo";
             const isDark = tile.variant === "dark";
+            const span =
+              data.layout === "four" ? (i === 0 ? "lg:row-span-2" : i === data.data.length - 1 ? "lg:col-span-2" : "") : "";
 
             return (
               <article
                 key={i}
-                className={`min-w-0 rounded-2xl ${
+                className={`min-w-0 rounded-2xl ${span} ${
                   isPhoto
                     ? "overflow-hidden border border-[#efefef] bg-white"
                     : `flex flex-col justify-between gap-5 p-6 ${isDark ? DARK : LIGHT}`
