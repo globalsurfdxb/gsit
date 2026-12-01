@@ -40,7 +40,7 @@ export interface FilterCatalogueData {
   products: FilterProduct[];
   linkLabel?: string; // card link text, defaults to "View product"
   // Optional "need help?" card, always shown after the products
-  helpCard?: { tag: string; title: string; text: string; image: string; imageHref?: string; button: { text: string; href: string } };
+  helpCard?: { tag: string; title: string; text: string; image?: string; imageHref?: string; button: { text: string; href: string } }; // image optional: text-only card without it
   // Optional segmented buttons above the results that pick one option of a group (or none for "all")
   quick?: { group: string; label: string; all: string; options: { value: string; label: string }[] };
 }
@@ -243,8 +243,8 @@ export default function FilterCatalogue({
                 {shown.map(renderCard)}
                 {help && (
                   <article className="flex min-w-0 flex-col overflow-hidden rounded-2xl border border-[#c7d9fb] bg-linear-to-b from-[#eef4fd] to-[#f6f9ff]">
-                    {/* The image links only when the data gives it a link of its own */}
-                    {help.imageHref ? (
+                    {/* The image links only when the data gives it a link of its own; no image gives a text-only card */}
+                    {!help.image ? null : help.imageHref ? (
                       <Link href={help.imageHref} tabIndex={-1} aria-hidden="true" className={`relative block ${imageAspect} border-b border-[#dfe8f7] bg-[#e3e6ea]`}>
                         <Image src={help.image} alt="" fill sizes="(min-width: 1280px) 30vw, (min-width: 640px) 50vw, 100vw" className="object-cover" />
                       </Link>
