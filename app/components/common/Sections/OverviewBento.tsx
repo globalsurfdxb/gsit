@@ -21,7 +21,8 @@ export interface BentoData {
   subhead: string;
   data: BentoTile[];
   // "four": four tiles, the first spanning two rows and the last two columns (e.g. Synology partner page)
-  layout?: "four";
+  // "five": five tiles, the first spanning two rows beside a 2×2 grid (e.g. AV consulting page)
+  layout?: "four" | "five";
 }
 
 interface Props {
@@ -39,12 +40,23 @@ export default function OverviewBento({ data, variant, subtitleClass }: Props) {
       <div className="container">
         <SectionHeader data={data} variant={variant} subtitleClass={subtitleClass} />
 
-        <div className="mt-52 grid gap-3 lg:grid-cols-[1.25fr_1fr_1fr] lg:auto-rows-[minmax(300px,auto)]">
+        <div
+          className={`mt-52 grid gap-3 ${
+            data.layout === "five"
+              ? "md:grid-cols-2 lg:grid-cols-[1.1fr_1fr_1fr] lg:auto-rows-[minmax(230px,auto)]"
+              : "lg:grid-cols-[1.25fr_1fr_1fr] lg:auto-rows-[minmax(300px,auto)]"
+          }`}
+        >
           {data.data.map((tile, i) => {
             const isPhoto = tile.variant === "photo";
             const isDark = tile.variant === "dark";
+            const last = i === data.data.length - 1;
             const span =
-              data.layout === "four" ? (i === 0 ? "lg:row-span-2" : i === data.data.length - 1 ? "lg:col-span-2" : "") : "";
+              data.layout === "four"
+                ? i === 0 ? "lg:row-span-2" : last ? "lg:col-span-2" : ""
+                : data.layout === "five"
+                  ? i === 0 ? "md:col-span-2 lg:col-span-1 lg:row-span-2" : ""
+                  : "";
 
             return (
               <article
