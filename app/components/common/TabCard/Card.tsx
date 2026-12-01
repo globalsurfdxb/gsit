@@ -64,8 +64,10 @@ export default function Card({ data, cta, gridcount = "3", border = true }: Card
         gridColsMap[gridcount] || gridColsMap["4"]
       } gap-6 lg:gap-7.5 2xl:gap-y-10 3xl:gap-y-52`}
     >
-      {data.map((item, index) => (
-        <Link key={item.id ?? index} href={item.url || "#"} className="group flex flex-col">
+      {data.map((item, index) => {
+        // Cards without a url are plain blocks: no link, no arrow and no hover effects
+        const linked = !!item.url;
+        const body = (
           <div className="flex flex-col justify-between h-full">
             <div>
               <div
@@ -94,12 +96,14 @@ export default function Card({ data, cta, gridcount = "3", border = true }: Card
                   {item.titleLine2 && <span className="block">{item.titleLine2}</span>}
                 </h3>
 
-                <span className="shrink-0 w-10.5 h-10.5 border border-[#EBF2FD] rounded-lg flex items-center justify-center transition-colors text-primary group-hover:text-white bg-[#F5F9FC] group-hover:bg-[linear-gradient(135deg,#1A2E6E_0%,#1A3FA0_100%)]">
-                  <ArrowRight
-                    strokeWidth={1}
-                    className="w-6 h-6 group-hover:-rotate-45 transition-transform duration-300"
-                  />
-                </span>
+                {linked && (
+                  <span className="shrink-0 w-10.5 h-10.5 border border-[#EBF2FD] rounded-lg flex items-center justify-center transition-colors text-primary group-hover:text-white bg-[#F5F9FC] group-hover:bg-[linear-gradient(135deg,#1A2E6E_0%,#1A3FA0_100%)]">
+                    <ArrowRight
+                      strokeWidth={1}
+                      className="w-6 h-6 group-hover:-rotate-45 transition-transform duration-300"
+                    />
+                  </span>
+                )}
               </div>
             </div>
             <div>
@@ -117,8 +121,18 @@ export default function Card({ data, cta, gridcount = "3", border = true }: Card
               </p>
             </div>
           </div>
-        </Link>
-      ))}
+        );
+
+        return linked ? (
+          <Link key={item.id ?? index} href={item.url!} className="group flex flex-col">
+            {body}
+          </Link>
+        ) : (
+          <div key={item.id ?? index} className="flex flex-col">
+            {body}
+          </div>
+        );
+      })}
 
       {cta && (
         <div className="bg-[#F5F9FC] rounded-2xl p-6 flex flex-col">

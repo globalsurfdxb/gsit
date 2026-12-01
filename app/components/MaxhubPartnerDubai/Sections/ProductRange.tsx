@@ -21,7 +21,7 @@ export interface ProductRangeData {
   heading: string;
   highlightLast: number;
   subhead: string;
-  tabs: { label: string; items: RangeProduct[] }[];
+  tabs: { label: string; items: RangeProduct[]; note?: { label: string; text: string } }[]; // note: line under the cards, e.g. warranty
 }
 
 interface Props {
@@ -97,7 +97,7 @@ export default function ProductRange({ data, variant, subtitleClass }: Props) {
                   </span>
                   <p className="text-[14.5px] text-paragraph">{p.text}</p>
                   <div className="mt-auto flex flex-wrap gap-[5px] pt-1">
-                    {[p.room, ...p.caps].map((c) => (
+                    {[p.room, ...p.caps].filter(Boolean).map((c) => (
                       <span key={c} className="whitespace-nowrap rounded-full border border-[#dce5f5] bg-white px-[9px] py-1 text-[11.5px] font-medium leading-[1.35] text-primary">
                         {c}
                       </span>
@@ -106,6 +106,11 @@ export default function ProductRange({ data, variant, subtitleClass }: Props) {
                 </div>
               </Link>
             ))}
+            {t.note && (
+              <p className="col-span-full mt-1 rounded-[14px] bg-linear-to-r from-[#eef4fd] to-[#eaf1fc] px-6 py-4 text-[15px] text-paragraph">
+                <b className="font-medium text-[#111]">{t.note.label}:</b> {t.note.text}
+              </p>
+            )}
           </div>
         ))}
       </div>

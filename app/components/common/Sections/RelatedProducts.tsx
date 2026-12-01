@@ -47,7 +47,7 @@ export default function RelatedProducts({ data, variant, subtitleClass }: Props)
                     src={it.image}
                     alt=""
                     loading="lazy"
-                    className="h-full w-full object-contain mix-blend-multiply transition-[scale] duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-105 motion-reduce:transition-none motion-reduce:group-hover:scale-100"
+                    className="h-full w-full rounded-2xl object-contain mix-blend-multiply transition-[scale] duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-105 motion-reduce:transition-none motion-reduce:group-hover:scale-100"
                   />
                 </div>
                 <div className="flex flex-1 flex-col gap-3 px-4 pb-4 pt-3.5">

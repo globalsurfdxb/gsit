@@ -13,7 +13,7 @@ export interface EnquiryOption {
 export interface EnquiryField {
   name: string; // form field name sent to the endpoint
   label: string;
-  type: "select" | "text" | "number" | "month";
+  type: "select" | "text" | "number" | "month" | "textarea";
   show: string[]; // tabs this field appears on
   full?: boolean; // span both columns
   empty?: string; // select: label of the blank first option
@@ -50,6 +50,7 @@ export interface EnquiryTabsData {
   hidden?: Record<string, string>; // more hidden fields sent with the form, e.g. { product_page: "FortiSwitch 124G" }
   linkFields?: string[]; // fields a link can fill (enquiryHref fields option); a link that does not set one clears it
   glance?: { strong: string; text: string }; // optional line under the CTA note, e.g. "Fortinet Authorized Partner · ..."
+  image?: string; // optional background photo: the copy sits on a white fade and the form on a frosted card (AV consulting page)
   endpoint: string;
   submitText: string;
   sendingText: string;
