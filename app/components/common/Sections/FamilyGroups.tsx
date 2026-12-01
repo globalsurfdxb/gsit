@@ -14,7 +14,8 @@ export interface Family {
   title: string;
   lead: string;
   // links: parts of the text that link to a product page, e.g. { text: "40F", href: "/store/..." }
-  categories: { title: string; text: string; links?: { text: string; href: string }[] }[];
+  // kicker: small uppercase label above the title, e.g. "Office access"
+  categories: { kicker?: string; title: string; text: string; links?: { text: string; href: string }[] }[];
   foot?: { label: string; chips: string[] }; // e.g. "Ranges:" with Meraki, Catalyst...
   link?: { text: string; href: string };
   enquire?: { text: string; href: string }; // second button, e.g. "Ask about it"; shows both as buttons
@@ -26,7 +27,8 @@ export interface FamilyGroupsData {
   highlightLast: number;
   subhead: string;
   data: Family[];
-  platforms?: { strong: string; text: string; chips: string[] };
+  // Band under the cards: chips (e.g. platform names) and/or a button (e.g. "Talk to an expert")
+  platforms?: { strong: string; text: string; chips?: string[]; button?: { text: string; href: string } };
   navLabel?: string; // aria-label of the jump links, defaults to "Cisco product families"
   mediaClass?: string; // photo box, defaults to "aspect-video"
 }
@@ -115,7 +117,14 @@ export default function FamilyGroups({ data, variant, subtitleClass }: Props) {
                       key={cat.title}
                       className="grid min-w-0 gap-1 rounded-xl border border-[#e3e8f0] bg-[#fcfcfc] px-4 py-3.5"
                     >
-                      <h4 className="text-[16px] font-medium tracking-[-0.02em] text-primary">{cat.title}</h4>
+                      <h4 className="text-[16px] font-medium tracking-[-0.02em] text-primary">
+                        {cat.kicker && (
+                          <small className="mb-0.5 block text-[12px] font-medium uppercase tracking-[0.06em] text-paragraph">
+                            {cat.kicker}
+                          </small>
+                        )}
+                        {cat.title}
+                      </h4>
                       <p className="text-[14px] leading-normal text-paragraph">{linkify(cat.text, cat.links)}</p>
                     </li>
                   ))}
@@ -172,11 +181,14 @@ export default function FamilyGroups({ data, variant, subtitleClass }: Props) {
               <strong className="font-medium text-[#111]">{platforms.strong}</strong> {platforms.text}
             </p>
             <div className="flex flex-wrap gap-2.5">
-              {platforms.chips.map((c) => (
+              {platforms.chips?.map((c) => (
                 <span key={c} className="rounded-lg bg-white px-4 py-2.5 text-16 font-medium tracking-[-0.01em] text-[#111]">
                   {c}
                 </span>
               ))}
+              {platforms.button && (
+                <CustomButton text={platforms.button.text} icon="ArrowRight" bgButton="bg-primary" dark href={platforms.button.href} />
+              )}
             </div>
           </div>
         )}

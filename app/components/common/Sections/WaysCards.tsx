@@ -1,9 +1,12 @@
 import Link from "next/link";
 import SectionHeader from "@/app/components/common/Heading/SectionHeader";
+import CustomButton from "@/app/components/common/CustomButton";
+import SvgIcon from "@/app/components/common/Sections/SvgIcon";
 
 export interface WayItem {
   dark?: boolean;
-  kicker: string;
+  icon?: string; // inner SVG markup for an icon chip at the top of the card
+  kicker?: string;
   title: string;
   text: string;
   points: string[];
@@ -16,6 +19,7 @@ export interface WaysDataType {
   highlightLast: number;
   subhead: string;
   data: WayItem[];
+  buttons?: { text: string; icon: string; bgButton: string; dark: boolean; href: string }[]; // under the cards
 }
 
 interface Props {
@@ -36,7 +40,14 @@ export default function WaysCards({ data, variant, subtitleClass }: Props) {
         <div className={`mt-52 grid gap-3 ${data.data.length === 2 ? "min-[900px]:grid-cols-2" : "min-[900px]:grid-cols-3"}`}>
           {data.data.map((way) => (
             <article key={way.title} className={`flex min-w-0 flex-col gap-3 rounded-2xl px-6 py-[26px] ${way.dark ? DARK : LIGHT}`}>
-              <span className={`text-[13px] font-medium uppercase tracking-[0.06em] ${way.dark ? "text-white" : "text-primary"}`}>{way.kicker}</span>
+              {way.icon && (
+                <span className="grid size-11 place-items-center rounded-lg border border-[#ebf2fd] bg-[#eef5ff] text-primary">
+                  <SvgIcon markup={way.icon} className="size-5.5" />
+                </span>
+              )}
+              {way.kicker && (
+                <span className={`text-[13px] font-medium uppercase tracking-[0.06em] ${way.dark ? "text-white" : "text-primary"}`}>{way.kicker}</span>
+              )}
               <h3 className={`text-[22px] font-medium leading-[1.3] tracking-[-0.03em] ${way.dark ? "text-white" : "text-[#111]"}`}>{way.title}</h3>
               <p className={`text-16 ${way.dark ? "text-white/80" : "text-paragraph"}`}>{way.text}</p>
               <ul className="mt-1 grid list-none gap-2 p-0 text-16">
@@ -55,6 +66,14 @@ export default function WaysCards({ data, variant, subtitleClass }: Props) {
             </article>
           ))}
         </div>
+
+        {data.buttons && (
+          <div className="mt-5 flex flex-wrap gap-4">
+            {data.buttons.map((b) => (
+              <CustomButton key={b.text} text={b.text} icon={b.icon} bgButton={b.bgButton} dark={b.dark} href={b.href} />
+            ))}
+          </div>
+        )}
       </div>
     </section>
   );
