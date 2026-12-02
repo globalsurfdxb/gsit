@@ -1,560 +1,304 @@
- import { portfolioData } from "../common/data";
+ import { contactData } from "../common/data";
 
 export const bannerData = {
-  tag: "Structured Cabling Solutions  ·  Dubai, UAE ",
-  heading: "Structured Cabling Solution to \n Meet All Your Infrastructure Demands",
-  highlightLast: 5,
-  description: "GS IT delivers ISO standard structured cabling solutions that create organized, high-performance network infrastructure for businesses across the UAE with every connection built to last. ",
-  backgroundImage: "/assets/images/structured-cabling/banner.jpeg", 
-  mobbanner: "/assets/images/structured-cabling/structured-cabling.jpeg", 
-  points:[
-   { value: `${portfolioData.years}+ `, desc:"Years Serving UAE Business"},
-   { value: `${portfolioData.clients}+ `, desc:"Clients Across UAE "},
-   { value: `ISO/IEC `, desc:"11801 & TIA/EIA compliant "},
-   { value: `${portfolioData.google_score} `, desc:"Google Review "}
-  ],
+  tag: "Certification-Tested Cabling · Dubai, UAE · Since 2013",
+  heading: "Structured Cabling Company in Dubai",
+  highlightLast: 3,
+  subheading: "Tested link by link. Documented port by port.",
+  description:
+    "GS IT equips UAE offices, industrial warehouses and commercial spaces with Cat6, Cat6A and fiber optic network infrastructure through initial design, installation, testing and documentation.",
+  backgroundImage: "/assets/images/structured-cabling/banner.jpeg",
+  mobbanner: "/assets/images/structured-cabling/mob-banner.jpeg",
+   bullets: ["Standards-based designs", "Documented handover", "Dubai & UAE projects"],
   buttons: [
     {
-      text: "Explore our solutions",
+      text: "Book a free space survey",
       icon: "/assets/images/icons/fullarrow.svg",
       bgButton: "bg-primary",
       dark: true,
-      href: "/",
-    } ,
-
+      href: "#contact",
+    },
     {
-      text: "Talk to our experts ",
+      text: "Compare cable types",
       icon: "/assets/images/icons/fullarrow.svg",
       bgButton: "bg-white",
       dark: false,
-      href: "/",
-    } 
+      href: "#cable-types",
+    },
   ],
 };   
-  export const elvOverviewData = {
-  tag: "What is structured cabling?",
-  heading: "The Backbone of \n Every Connected Building",
-  highlightLast: 5,
-  subhead:
-    "A structured cabling system is a standardized, organized system of cables and hardware that creates a reliable physical network for voice, data cabling, video, and building management, all running through a single, coherent infrastructure. Each component works together to keep your network organized and easy to maintain. The diagram below illustrates how the structured cabling architecture from the entrance facility to the work area outlets creates one unified network infrastructure.",
-  image : "/assets/images/structured-cabling/s-cabling.jpeg",
-    networkStep: [
-   {
-     number: "01",
-     title: "Entrance Facility (EF)",
-     description:
-       "Where carrier services enter the building the demarcation point and protection.",
-   },
-   {
-     number: "02",
-     title: "Equipment Room (MDF)",
-     description: "Houses core switches and the main cross-connect for the whole site.",
-   },
-   {
-     number: "03",
-     title: "Backbone Cabling",
-     description: "Fiber/copper risers linking the MDF to each floor's telecom room.",
-   },
-   {
-     number: "04",
-     title: "Telecom Room (IDF)",
-     description: "Floor distributor the horizontal cross-connect and patch panels.",
-   },
-   {
-     number: "05",
-     title: "Horizontal Cabling",
-     description: "Twisted-pair runs (<90 m) from the IDF to each work-area outlet.",
-   },
-   {
-     number: "06",
-     title: "Work Area",
-     description: "The outlet and patch cord connecting the user's device to the network.",
-   },
- ]
-};
-export const  longtermValueData = {
-  tag: "LONG-TERM VALUE ",
-  heading: "Built Once. Ready for Years.",
-  highlightLast: 3, 
-  image: "/assets/images/structured-cabling/main.jpeg",
+// "What is structured cabling?" intro, shown after Trusted By
+export const whatIsCablingData = {
+  tag: "The Foundation of Your Business Network",
+  heading: "What Is\n Structured Cabling?",
+  highlightLast: 2,
+  subheading: "Unified network infrastructure for business connectivity.",
+  paragraphs: [
+    {
+      text: "Structured cabling is an organized system of copper and fiber optic cables, outlets, patch panels and racks that connects computers, servers, Wi-Fi, CCTV, IP phones and access control within a unified network layout.",
+    },
+    {
+      text: "GS IT designs and installs structured cabling systems compliant with ANSI/TIA-568 and ISO/IEC 11801 standards for offices, warehouses and commercial facilities in Dubai and across the UAE. Our team plans layouts to support connected systems, including switching and routing, Wi-Fi, CCTV and access control.",
+      links: [
+        { text: "switching and routing", href: "/switching-routing" },
+        { text: "Wi-Fi", href: "/wi-fi-solutions" },
+        { text: "CCTV", href: "/cctv-installation-and-maintenance" },
+        { text: "access control", href: "/elv" },
+      ],
+    },
+  ],
   cards: [
-    {
-      id: "design",
-      titleLine1: "Future-",
-      titleLine2: "Ready Design",
-      description: "A well designed cabling plant that supports technology upgrades without recabling, protecting your capital investment. ",
-      highlighted: true,
-    },
-    {
-      id: "spaces",
-      titleLine1: "Vendor-",
-      titleLine2: "Neutral Infrastructure",
-      description: "Supports any network equipment brand, Cisco, Huawei, Ubiquiti, so you are never locked into a single vendor. ",
-    },
-    {
-      id: "support",
-      titleLine1: "Reduced Downtime & ",
-      titleLine2: "Troubleshooting",
-      description: "Labelled, documented, and tested runs make fault-finding fast, minutes instead of hours when network issues arise.",
-    },
-    {
-      id: "future",
-      titleLine1: "Supports Higher ",
-      titleLine2: "Bandwidth Demands",
-      description: "From 1G to 10G and beyond, the right cabling category ensures your infrastructure is ready for PoE, Wi-Fi 6, and beyond. ",
-    },
+    { icon: "Wifi", title: "Survey & design", text: "Stable connections across all business systems." },
+    { icon: "Wrench", title: "Easy Troubleshooting", text: "Organized and clearly labeled network cables." },
+    { icon: "Scaling", title: "Scalable Infrastructure", text: "Designed to support future expansion and technology upgrades." },
+    { icon: "Toolbox", title: "Simplified Maintenance", text: "Easier network management with proper documentation." },
   ],
 };
-export const cablingservicesData = {
-  tag: "Our cabling services",
-  heading: "End-to-End Cabling \n for Every Requirement",
+
+// "Complete Structured Cabling Services", shown after the "What Is Structured Cabling?" intro (BenefitGrid)
+export const servicesProvideData = {
+  tag: "What We Provide",
+  heading: "Complete\n Structured Cabling Services",
   highlightLast: 3,
-  subhead:
-    "From a single floor plate to a multi-building campus, GS IT designs and delivers structured cabling systems that meet TIA/EIA and ISO/IEC 11801 standards. As one of the leading structured cabling installation companies in Dubai, serving businesses across the region, we provide certified installation, warranty support, and complete documentation.",
-  description: "",
-  cardsitem: [
-    {
-      image: "/assets/images/structured-cabling/office-cabling.jpeg",
-      titleLine1: "Office Cabling",
-      titleLine2: "",
-      description:
-        "Structured Cat6/Cat6A cabling, patch panels, and labeling for zero-downtime workspaces.",
-      highlighted: true,
-      href: "",
-    },
-    {
-      image: "/assets/images/structured-cabling/wifi-cabling.jpeg",
-      titleLine1: "WiFi Cabling",
-      titleLine2: "",
-      description:
-        "Access point cabling and network connectivity for floor-wide wireless coverage.",
-      highlighted: false,
-      href: "",
-    },
-    {
-      image: "/assets/images/structured-cabling/cctv-cabling.jpeg",
-      titleLine1: "CCTV Cabling",
-      titleLine2: "",
-      description:
-        "CCTV camera cabling with power and network connections for reliable 24/7 surveillance.",
-      highlighted: false,
-      href: "",
-    },
-    {
-      image: "/assets/images/structured-cabling/telephonic-cabling.jpeg",
-      titleLine1: "Telephonic Cabling",
-      titleLine2: "",
-      description:
-        "PBX and extension wiring designed for consistent, drop-free call performance.",
-      highlighted: false,
-      href: "",
-    },
-    {
-      image: "/assets/images/structured-cabling/villa-cabling.jpeg",
-      titleLine1: "Villa Cabling",
-      titleLine2: "",
-      description:
-        "Concealed in-wall wiring for smart locks, lighting, and home-automation panels.",
-      highlighted: false,
-      href: "",
-    },
-    {
-      image: "/assets/images/structured-cabling/optic-fiber-splicing.jpeg",
-      titleLine1: "Optic Fiber Splicing",
-      titleLine2: "",
-      description:
-        "Securely spliced single-mode/multi-mode fiber for low-loss, gigabit-speed transmission.",
-      highlighted: false,
-      href: "",
-    },
-    {
-      image: "/assets/images/structured-cabling/audio-video-cabling.jpeg",
-      titleLine1: "Audio/Video Cabling",
-      titleLine2: "",
-      description:
-        "HDMI, speaker, and AV network cabling synced for lag-free presentations and playback.",
-      highlighted: false,
-      href: "",
-    },
-    {
-      image: "/assets/images/structured-cabling/data-centers-cabling.jpeg",
-      titleLine1: "Data Centers Cabling",
-      titleLine2: "",
-      description:
-        "Rack-to-rack structured cabling built for high-density loads and future scaling.",
-      highlighted: false,
-      href: "",
-    },
-    {
-      image: "/assets/images/structured-cabling/warehouse-cabling.jpeg",
-      titleLine1: "Warehouse Cabling",
-      titleLine2: "",
-      description:
-        "Conduit-protected cabling built for dust, heat, and heavy-machinery environments.",
-      highlighted: false,
-      href: "",
-    },
-    {
-      image: "/assets/images/structured-cabling/cable-rearrangement.jpeg",
-      titleLine1: "Cable Rearrangement",
-      titleLine2: "",
-      description:
-        "Re-terminated, re-labeled, and re-routed cabling for audits and easy fault tracing.",
-      highlighted: false,
-      href: "",
-    },
-  ],
-};// data/cablingUpgradeData.ts
- 
-export const cablingUpgradeData= {
-  tag: "WHEN IT IS NEEDED",
-  heading: "Common Reasons \n Businesses Upgrade Their Cabling",
-  highlightLast: 4,
-  reasons: [
-    "Opening a new office, branch, warehouse or commercial facility",
-    "Experiencing recurring connectivity or physical-layer faults",
-    "Relocating an existing workplace",
-    "Expanding network capacity or preparing for higher bandwidth",
-    "Adding Wi-Fi access points, CCTV cameras or access control",
-    "Reorganising network or server rooms",
-    "Replacing undocumented or point-to-point cabling",
-    "Preparing a building for fit-out, handover or technology upgrades",
-  ],
-  backgroundImage: "/assets/images/structured-cabling/ctabanner.jpeg",
-};
-export const technologyoptionsData = {
-  tag: "ABOUT THIS SERVICE ",
-  heading: "Upgrade to IP Telephony \n That Works the Way Your Business Does.  ",
-  highlightLast: 7,  
-  subhead: "At GS IT, IP phone deployment is a managed transition. We assess your existing infrastructure, design a telephony architecture that fits your team size and call volumes, supply certified hardware, and configure every extension. Businesses in Dubai get a working phone system on day one, backed by SLA response and ongoing management. ",
-  headers : {
-    scenario: "What GS IT Provides ", 
-    with: "What It Does  ",
-  },
-   table: [ 
-  {
-    scenario: "IP Phone Installation ", 
-    with: "Complete installation and configuration regardless of the scale of the infrastructure setup "
-  }, 
-  {
-    scenario: "Call Routing and IVR ", 
-    with: "Filters incoming calls with recorded voice prompts and automated information exchange "
-  }, 
-  {
-    scenario: "PoE Support ", 
-    with: "Both power and data delivered through a single Ethernet cable, reducing hardware requirements "
-  }, 
-  {
-    scenario: "Secure Communication", 
-    with: "SIP and SRTP protocols encrypting all voice and video transmissions."
-  }, 
-  {
-    scenario: "Consultation and Support", 
-    with: "Remote support, maintenance, and troubleshooting with thorough pre-deployment consultation."
-  },  
-]
-};
- 
-
-export const technologyOptionsTableData = {
-  tag: "TECHNOLOGY OPTIONS",
-  heading: "Cat6, Cat6A and Fibre: \n Choosing the Right Medium",
-  highlightLast: 4,
-  subhead:
-    "The correct choice depends on bandwidth, distance, device requirements, containment, interference conditions, project lifespan and budget. A site survey and approved design should determine the final specification.",
-   
-  columns: [
-    { key: "media", label: "Media" },
-    { key: "maxSpeed", label: "Max Speed" },
-    { key: "bandwidth", label: "Bandwidth" },
-    { key: "maxDistance", label: "Max Distance" },
-    { key: "typicalUse", label: "Typical use" },
-  ],
-  rows: [
-    {
-      media: "Cat6",
-      maxSpeed: "1 Gb (10 Gb ≤55 m)",
-      bandwidth: "250 MHz",
-      maxDistance: "100 m",
-      typicalUse: "Standard desk drops",
-    },
-    {
-      media: "Cat6A",
-      maxSpeed: "10 Gb",
-      bandwidth: "500 MHz",
-      maxDistance: "100 m",
-      typicalUse: "Wi-Fi APs, high-PoE, new builds",
-    },
-    {
-      media: "Cat7 / 7A",
-      maxSpeed: "10 Gb",
-      bandwidth: "600-1000 MHz",
-      maxDistance: "100 m",
-      typicalUse: "Shielded, high-EMI environments",
-    },
-    {
-      media: "OM4 MMF",
-      maxSpeed: "100 Gb",
-      bandwidth: "--",
-      maxDistance: "150 m @100G",
-      typicalUse: "In-building fiber backbone",
-    },
-    {
-      media: "OS2 SMF",
-      maxSpeed: "400 Gb+",
-      bandwidth: "--",
-      maxDistance: "up to 10 km",
-      typicalUse: "Campus / building-to-building",
-    },
-  ],
-};
-
- 
-export const StandardsComplianceData  = {
-   
-    tag: "TECHNOLOGY OPTIONS",
-    heading: "Standards & Compliance",
-    highlightLast: 1,
-    subhead:
-      "Structured cabling is defined by a small family of standards. Designing and certifying to them is what makes a plant vendor-neutral, warrantable and inspection-ready.",
- 
+  subhead: "Reliable structured cabling solutions designed to support high-density business data traffic and system connectivity.",
   items: [
-    {
-      title: "ANSI/TIA-568",
-      description:
-        "The core commercial cabling standard — topology, media, distances, performance.",
-    },
-    {
-      title: "ISO/IEC 11801",
-      description: "The international equivalent — Class D-II links, global projects.",
-    },
-    {
-      title: "TIA-569 / 606",
-      description: "Pathways & spaces (569) and labelling / administration (606).",
-    },
-    {
-      title: "TIA-942",
-      description: "Data-center infrastructure — the Tier ratings for redundancy.",
-    },
+    { icon: "BookUser", title: "Site Survey & Cabling Design", text: "Point counts, outlet layouts, cable routes, rack planning and an itemized bill of quantities before work begins." },
+    { icon: "Award", title: "Copper Network Cabling (Cat6 & Cat6A)", text: "Category 6 and 6A installations connect desk workstations, IP phones, printers and wireless network access points." },
+    { icon: "CalendarCheck", title: "Fiber Optic & Backbone Cabling", text: "Single-mode and multimode fiber for building and floor backbones, with splicing, termination and testing." },
+    { icon: "FileCheck", title: "Server Room & Data Center Cabling", text: "Organized rack interconnects, overhead cable management and high-density patching for server environments." },
+    { icon: "Earth", title: "Network Points & Data Outlets", text: "Wall-mounted RJ45 sockets, floor box module terminations and labeled wall plates positioned near equipment." },
+    { icon: "CircleDollarSign", title: "Patch Panels & Network Racks", text: "Server cabinet mounting, rack-to-rack interconnecting, clean cable dress work and modular panel terminations." },
+    { icon: "FileCheck", title: "Cable Containment & Pathways", text: "Heavy-duty trunking, tray routing and conduit systems that organize data cables along ceiling and floor voids." },
+    { icon: "Earth", title: "Testing & Certification", text: "Fluke copper link certification, fiber loss testing (OTDR where specified), port-by-port schematic labeling and final handover reports." },
+    { icon: "CircleDollarSign", title: "Cabling Upgrades & Maintenance", text: "Tracing existing network links, replacing damaged runs, adding extra data points and reorganizing rack cabling." },
   ],
 };
-export const howweworkData = {
-  tag: "HOW WE WORK",
-  heading: "From Site Survey to \n Signed-Off Installation",
+
+// "When to upgrade your cabling", shown after "Complete Structured Cabling Services" (common NumberedReasons)
+export const upgradeMilestonesData = {
+  tag: "When to Upgrade Your Cabling",
+  heading: "Built for Every\n Business Milestone",
   highlightLast: 2,
   subhead:
-    "A straightforward five-step process from your first call to a fully certified, documented cabling plant, with zero surprises.",
-  data: [
-    {
-      number: "01",
-      title: "Site Survey",
-      description:
-        "We visit your site to understand floor plans, cable routes, user density, equipment locations, and future growth plans.",
-    },
-    {
-      number: "02",
-      title: "Design & BOQ",
-      description:
-        "Our engineers produce a detailed design drawing, cable schedule, and bill of quantities with standard and premium material options.",
-    },
-    {
-      number: "03",
-      title: "Installation",
-      description:
-        "Our certified cabling team installs the approved design, neat, trunked, and labelled at every run. Work phased around business hours where needed.",
-    },
-    {
-      number: "04",
-      title: "Testing & Certification",
-      description:
-        "Every port is tested with Fluke Tier 2 equipment. OTDR traces for all fiber runs. Full pass/fail report generated for your records.",
-    },
-    {
-      number: "05",
-      title: "Handover & Docs",
-      description:
-        "As-built drawings, test reports, cable schedule, and warranty certificates handed over. We remain available for any post-installation queries.",
-    },
+    "A properly planned cabling system prevents rework and makes future changes easier. We help businesses build the right foundation before ceilings close, equipment moves or teams grow.",
+  button: { text: "Discuss your project", href: "#contact" },
+  items: [
+    { title: "New Office or Facility", text: "Install network points, racks and backbone connections before move-in." },
+    { title: "Office Relocation or Expansion", text: "Extend and reorganize cabling for new desks, rooms and floors." },
+    { title: "Slow or Unreliable Connections", text: "Find faults in terminations, links, patching and aging cable." },
+    { title: "Higher Bandwidth Needs", text: "Assess Cat6A upgrades or fiber for 10G uplinks, newer access points and higher-power PoE." },
+    { title: "More CCTV, Wi-Fi or Access Control", text: "Add planned Ethernet drops for connected building systems." },
+    { title: "Network Room Clean-Up", text: "Re-label, re-patch and document busy racks for easier support." },
   ],
 };
-export const IndustriesHeaderData = {
-  tag: "INDUSTRIES WE SERVE",
-  heading: "Cabling Solutions Across \nEvery Sector",
+
+// "Choose the right technology" Cat6 / Cat6A / Fiber tabs, shown after "When to upgrade" (common OptionTabsCard)
+export const cableChoiceData = {
+  tag: "Choose the Right Technology",
+  heading: "Cat6, Cat6A or\n Fiber Optic?",
   highlightLast: 2,
   subhead:
-    "From corporate headquarters to hospitality, healthcare, and logistics. GS IT's team brings deep expertise in structured cabling in Dubai, as one of the trusted networking cabling companies in Dubai, understanding the unique requirements of each environment.",
-  data: [
+    "Cable selection depends on transmission distance, bandwidth, connected equipment and future growth needs. For most new offices in Dubai, we recommend Cat6A cabling to workstations and access points, with fiber backbones between floors and network rooms.",
+  note: "Our team recommends cabling according to the approved network design, building conditions and project budget.",
+  tabs: [
     {
-      icon: "Hotel",
-      title: "Corporate Offices",
-      description:
-        "Structured cabling services for modern office connectivity, communication, and network performance.",
-      href: "",
+      label: "Cat 6",
+      title: "Cat6 Network Cabling",
+      badge: "Everyday desks",
+      text: "Copper cabling rated to 250 MHz that suits devices needing up to 1 Gb/s. The TDRA Buildings Telecommunications Network Specifications Manual (V3.0) sets Cat6 as the minimum for building cabling in new developments, with Cat6A as an option.",
+      stats: [
+        { label: "Typical capability", value: "1 Gb/s to 100 m" },
+        { label: "Common application", value: "Desks, phones, printers" },
+      ],
+      bestFit: {
+        label: "Best fit",
+        text: "Workstations, IP phones, printers and cameras that do not need 10 Gb/s at the outlet. 10 Gb/s over Cat6 reaches only about 37–55 m, depending on alien crosstalk.",
+      },
     },
     {
-      icon: "Handshake",
-      title: "Hospitality & Hotels",
-      description:
-        "Reliable network cabling solutions for hotels, resorts, and guest connectivity requirements.",
-      href: "",
+      label: "Cat6A",
+      title: "Cat6A Cabling",
+      badge: "Default for new offices",
+      text: "Copper cabling rated to 500 MHz that carries 10 Gb/s over the full 100 m channel and handles higher-power PoE with less heat build-up.",
+      stats: [
+        { label: "Typical capability", value: "10 Gb/s to 100 m" },
+        { label: "Common application", value: "Desks, Wi-Fi, PoE devices" },
+      ],
+      bestFit: {
+        label: "Best fit",
+        text: "New offices, Wi-Fi access points, PoE cameras and buildings expected to stay in use for 10 years or more. ANSI/TIA-568.1-E-1 requires at least two Category 6A or higher cables to each access point. The thicker cable needs larger trays and conduits.",
+      },
     },
     {
-      icon: "ShoppingCart",
-      title: "Retail & Malls",
-      description:
-        "Scalable cabling infrastructure for retail operations, security systems, and wireless connectivity.",
-      href: "",
-    },
-    {
-      icon: "Hospital",
-      title: "Healthcare",
-      description:
-        "Secure and efficient cabling solutions designed for healthcare facilities and critical communication networks.",
-      href: "",
-    },
-    {
-      icon: "Database",
-      title: "Data Centers",
-      description:
-        "High-performance structured cabling systems for organized and reliable data center connectivity.",
-      href: "",
-    },
-    {
-      icon: "Warehouse",
-      title: "Logistics & Warehousing",
-      description:
-        "Durable network cabling solutions supporting warehouse operations, connectivity, and surveillance systems.",
-      href: "",
-    },
-    {
-      icon: "Landmark",
-      title: "Government & Public Sector",
-      description:
-        "High-security, standards-compliant cabling for government offices and public building network upgrades.",
-      href: "",
+      label: "Fiber Optic",
+      title: "Fiber Optic Cabling",
+      badge: "Backbone ready",
+      text: "Optical cabling for high-speed backbones, longer links and connections between network rooms or buildings.",
+      stats: [
+        { label: "Typical capability", value: "Optics-dependent" },
+        { label: "Common application", value: "Backbone links" },
+      ],
+      bestFit: {
+        label: "Best fit",
+        text: "Floor-to-floor connections, MDF/IDF links, data rooms and building-to-building links. OM4 multimode carries 10 Gb/s up to 400 m; OS2 single-mode serves building entry and operator fiber. Distance depends on fiber and transceiver type.",
+      },
     },
   ],
-  industryCTA: {
-    title: "Your Industry",
-    description: "Don't you see yours ? 1500+ clients across every sector. Let's talk",
-    href: "/",
+  footnote:
+    "Cat8 connects short server-to-switch links in data rooms up to 30 m. Cat7 and Cat7A are ISO/IEC 11801 categories (Class F and FA channels), not TIA categories, and are rarely specified for standard office spaces. Standard copper channels operate within a 100 m total limit, formed by a 90 m permanent link and 10 m of patch cords, as defined in ANSI/TIA-568 and ISO/IEC 11801.",
+};
+
+// "Quality you can verify" with an example test report card, shown after the cable choice tabs (common ReportCardSection)
+export const qualityVerifyData = {
+  tag: "Quality You Can Verify",
+  heading: "Installed Right.\n Tested to Perform.",
+  highlightLast: 3,
+  subhead:
+    "Connectivity alone does not prove a link meets its category standards. Certification testing checks installed links against specified technical benchmarks, such as Cat6A permanent link limits, and confirms pass or fail status. GS IT conducts required performance testing and provides full documentation for future troubleshooting and expansion.",
+  checks: ["Copper link certification", "Fiber loss / OTDR testing", "Data point & port labeling", "As-built handover records"],
+  report: {
+    title: "Copper Cabling Test Report",
+    subtitle: "Example layout · Cat6A permanent link",
+    status: "Pass",
+    rows: [
+      { label: "Wire map", result: "Pass" },
+      { label: "Length", result: "Pass" },
+      { label: "Insertion loss", result: "Pass" },
+      { label: "NEXT / PS NEXT", result: "Pass" },
+      { label: "Return loss", result: "Pass" },
+    ],
   },
 };
-export const whyGsitData = {
-  tag: "WHY GS IT",
-  heading: "What Makes \nOur Cabling Different",
-  highlightLast: 3,
-  subhead:
-    `GS IT has been installing network infrastructure across the UAE since 2011. Here is what ${portfolioData.years}+ years of field experience means for your project.`,
-  servicesData: [
-    {
-      icon: "BookUser",
-      title: "In-House Engineers Only",
-      description:
-        "No subcontracting. Every installation is completed by GS IT engineers, ensuring consistent quality, safety, and accountability.",
-      href: "#",
-      featured: true,
-    },
-    {
-      icon: "Award",
-      title: "Tier 2 Certified Testing",
-      description:
-        "Every installed network cable is professionally tested, certified, and delivered with performance verification reports.",
-      href: "#",
-      featured: false,
-    },
-    {
-      icon: "CalendarCheck",
-      title: "Delivered on Schedule",
-      description:
-        "Daily project coordination keeps cabling installations aligned with fit-out and construction timelines.",
-      href: "#",
-      featured: false,
-    },
-    {
-      icon: "FileCheckCorner",
-      title: "Full Documentation Handover",
-      description:
-        "Complete drawings, cable schedules, and test reports are provided after successful project completion.",
-      href: "#",
-      featured: false,
-    },
-    {
-      icon: "/assets/images/structured-cabling/refresh.svg",
-      title: "360° IT Infrastructure Partner",
-      description:
-        "GS IT delivers cabling, networking, CCTV, Wi-Fi, and IT infrastructure solutions under one partner.",
-      href: "#",
-      featured: false,
-    },
-    {
-      icon: "CircleDollarSign",
-      title: "Transparent Pricing",
-      description:
-        "Detailed BOQs with clear pricing ensure complete cost visibility without unexpected charges.",
-      href: "#",
-      featured: false,
-    },
-  ],
-}; 
 
-export const trackRecordData = {
-  tag: "OUR PERFORMANCE",
-  heading: "A Proven Track Record \nAcross the UAE",
+// "Project handover" documents and warranty, shown after "Quality you can verify" (common IconCardsFeatured)
+export const handoverData = {
+  tag: "Project Handover",
+  heading: "Structured Cabling\n Testing & Project Handover",
+  highlightLast: 4,
+  subheading: "Every connection tested. Every port documented.",
+  description:
+    "GS IT provides testing, labeling and documentation at handover, so your IT team can identify connections, troubleshoot issues and plan future network expansion with confidence.",
+  cards: [
+    { icon: "FileText", title: "Cable Test Reports", text: "Copper certification and fiber optic test results that verify cabling performance." },
+    { icon: "DraftingCompass", title: "As-Built Drawings", text: "Documented cable routes, outlet locations and network layouts." },
+    {
+      icon: "FileBadge",
+      title: "Manufacturer-Backed Cabling Warranty",
+      text: "Eligible structured cabling installations may qualify for manufacturer-backed system warranties of up to 25 years, subject to approved products, certified installation, testing and manufacturer registration.",
+      note: "Warranty availability and coverage are confirmed based on the selected cabling system and project requirements.",
+      tall: true,
+    },
+    { icon: "Layers", title: "Cable Labeling & Rack Details", text: "Clearly identified cables, outlets and patch panel ports, with rack elevations." },
+    { icon: "ShieldCheck", title: "Project Sign-Off & Warranty", text: "Completion report, confirmed scope and applicable warranty documents." },
+  ],
+};
+
+// "Why choose GS IT" with headline figures, shown after the handover section (common WhyStatsGrid)
+export const whyChooseData = {
+  tag: "Why Choose GS IT",
+  heading: "More Than Cables.\n Complete IT Infrastructure.",
   highlightLast: 3,
   subhead:
-    "GS IT holds an extensive portfolio of network cabling in Dubai services and projects, serving businesses throughout Dubai and other Emirates of UAE. We pride ourselves on delivering structured cabling services in Dubai with high system uptime accuracy. Our team collaborates closely with clients to design custom structured wiring solutions, troubleshoot issues, and ensure a seamless operational environment.",
+    "GS IT, a brand of Global Surf IT Infrastructure, brings together cabling, switching and routing, Wi-Fi, CCTV, access control and AV expertise. That means fewer coordination gaps between your network infrastructure and the systems it needs to serve.",
   stats: [
+    { value: "1000+", label: "Data cabling projects" },
+    { value: "150+", label: "Fiber optic projects" },
+    { value: "300+", label: "Network & server rooms" },
+  ],
+  items: [
+    { icon: "Workflow", title: "Integrated Expertise", text: "Network, wireless, security and AV infrastructure planned together." },
+    { icon: "PackageCheck", title: "Standards-Led Delivery", text: "Design and installation aligned to the applicable cabling specification." },
+    { icon: "ShieldCheck", title: "Documented Handover", text: "Point labels, test reports and agreed as-built information." },
+    { icon: "Headset", title: "Ongoing Support", text: "Help with additional points, repairs, upgrades and rack changes." },
+  ],
+};
+
+// "What affects structured cabling cost", shown after "Why choose GS IT" (common WhyStatsGrid with a button and row dividers)
+export const pricingFactorsData = {
+  tag: "Project Pricing",
+  heading: "What Affects\n Structured Cabling Cost in Dubai?",
+  highlightLast: 5,
+  subhead: "Accurate cabling estimates depend on the overall network requirements and scale of your business in the UAE.",
+  button: { text: "Request an itemized BOQ", href: "#contact" },
+  dividers: true,
+  items: [
+    { icon: "Building2", title: "Number of Data Points", text: "How many workstations and devices need wired connections?" },
+    { icon: "Cable", title: "Cabling Type", text: "Cat6, Cat6A and fiber materials have different specifications." },
+    { icon: "Route", title: "Site & Cable Routes", text: "Distances, containment, access conditions and installation complexity." },
+    { icon: "Radio", title: "Testing & Handover", text: "Certification scope, documentation and warranty requirements." },
+  ],
+};
+
+// "Cabling types we provide" in three numbered groups, shown after "Project pricing" (common GroupedCards).
+// Add an href to a card when its own page exists; the card then links there and shows an arrow.
+const SC_IMG = "/assets/images/structured-cabling";
+export const cablingTypesData = {
+  tag: "Cabling Types We Provide",
+  heading: "Structured Cabling\n for Every Requirement",
+  highlightLast: 3,
+  subhead:
+    "Find your project by the building, the system you are connecting or the work needed on existing cabling. The same standards, testing and documentation apply to all of them.",
+  groups: [
     {
-      value: "150",
-      suffix: "+",
-      title: "Optic Fiber Cabling Projects",
-      description:
-        "Smart cabling solutions with round-the-clock management and support on optic fiber cabling, splicing, and termination.",
+      title: "By Building",
+      cards: [
+        { image: `${SC_IMG}/office-cabling.jpeg`,href:"#", title: "Office Cabling", text: "Desks, meeting rooms and access points" },
+        { image: `${SC_IMG}/warehouse-cabling.jpeg`,href:"#", title: "Warehouse Cabling", text: "Long runs, fibre and protected containment" },
+        { image: `${SC_IMG}/data-centre-cabling1.jpeg`,href:"#", title: "Data Centre Cabling", text: "High-density copper and fibre between racks" },
+        { image: `${SC_IMG}/villa-cabling.jpeg`,href:"#", title: "Villa Cabling", text: "Concealed cabling with minimal building work" },
+      ],
     },
     {
-      value: "100",
-      suffix: "+",
-      title: "Network and Server Room Setup Projects",
-      description:
-        "Extensive experience with design and installation of network and server room setups across Dubai, UAE.",
+      title: "By Connected System",
+      cards: [
+        { image: `${SC_IMG}/wifi-cabling.jpeg`,href:"#", title: "Wi-Fi Cabling", text: "PoE cabling to every access point" },
+        { image: `${SC_IMG}/cctv-cabling.jpeg`,href:"#", title: "CCTV Cabling", text: "PoE cabling for IP cameras" },
+        { image: `${SC_IMG}/telephone-cabling.jpeg`,href:"#", title: "Telephone Cabling", text: "IP, digital and analogue phone systems" },
+        { image: `${SC_IMG}/av-cabling.jpeg`,href:"#", title: "Audio/Video Cabling", text: "HDMI, speaker and AV-over-IP links" },
+      ],
     },
     {
-      value: "200",
-      suffix: "+",
-      title: "Data Cabling Projects",
-      description:
-        "A leading structured cabling service provider with expertise in designing and installing high-performance data cabling systems.",
+      title: "Fiber and existing cabling",
+      cards: [
+        { image: `${SC_IMG}/opticfibresplicing.jpeg`,href:"#", title: "Optic Fibre Splicing", text: "Fusion splicing, termination and loss testing" },
+        { image: `${SC_IMG}/cable-rearrangement-repair.jpeg`,href:"#", title: "Cable Rearrangement & Repair", text: "Fault fixing, re-labelling and rack tidy-ups" },
+      ],
     },
   ],
 };
-  export const partnersData = {
-  tag: " Technology Partnership",
-  heading: "Trusted Brands. \n Proven Technology ",
-  highlightLast: 2 , 
-  };
-  export const logoData= [
-  { src: "/assets/images/structured-cabling/partner1.svg", alt: "" },
-  { src: "/assets/images/structured-cabling/partner2.svg", alt: "" },
-  { src: "/assets/images/structured-cabling/partner3.svg", alt: "" },
-  { src: "/assets/images/structured-cabling/partner4.svg", alt: "" },
-  { src: "/assets/images/structured-cabling/partner5.svg", alt: "" },
-  { src: "/assets/images/structured-cabling/partner6.svg", alt: "" },
-  { src: "/assets/images/structured-cabling/partner7.svg", alt: "" },
-  { src: "/assets/images/structured-cabling/partner8.svg", alt: "" },
-  { src: "/assets/images/structured-cabling/partner9.svg", alt: "" },
-  { src: "/assets/images/structured-cabling/partner10.svg", alt: "" },   
-]  ; 
-export const recomData = {
-    backgroundImage: "/assets/images/structured-cabling/footerbanner.jpeg", 
-  mobbanner: "/assets/images/structured-cabling/mobfooterbanner.jpg", 
-  tag: "",
-  heading: "Ready to build a cabling system \n that lasts?",
-    highlightLast: 9,
-  description: "Get a free site assessment and no-obligation quotation from GS IT's structured cabling team. We will survey your premises, design the right system, and give you a detailed BOQ within 48 hours.",
- cta: "Get a free site assessment",
- }; 
 
+// Closing CTA banner (common FooterCta). Index wraps it in id="contact", the target of the "#contact" buttons on this page.
+export const ctaBannerData = {
+  backgroundImage: `${SC_IMG}/ctabanner.jpeg`,
+  mobbanner: `${SC_IMG}/mob-ctabanner.jpeg`,
+  tag: "Planning a Structured Cabling Project?",
+  heading: "Plan the Cabling Once & Build\n Everything Else on It.",
+  highlightLast: 10,
+  description:
+    "Send us your floor plan or describe the space. A GS IT engineer will survey it, count the points and send an itemized BOQ within 48 hours of the survey.",
+  points: ["Floor plan or floor area", "Desks, rooms and devices", "Wi-Fi, CCTV and access-control needs", "Fit-out timeline"],
+  cta: "Request a site survey",
+  ctaHref: "/contact-it-services-dubai",
+  secondaryCta: contactData.phone,
+  secondaryCtaHref: contactData.phoneHref,
+  secondaryIcon: "Phone",
+};
+
+// "Cabling & test brands" logos, shown after "Project pricing" (common PartnersSlider / TechPartners)
+export const partnersData = {
+  tag: "Technology Partnership",
+  heading: "Cabling & Test Brands We Work With",
+  highlightLast: 7,
+};
+export const logoData = [
+  { src: `${SC_IMG}/cl1.svg`, alt: "CommScope" },
+  { src: `${SC_IMG}/cl2.svg`, alt: "R&M" },
+  { src: `${SC_IMG}/cl3.svg`, alt: "Legrand" },
+  { src: `${SC_IMG}/cl4.svg`, alt: "Panduit" },
+  { src: `${SC_IMG}/cl5.svg`, alt: "Schneider Electric" },
+];
+
+// FAQs (restored from the previous version of the page), shown above the closing CTA banner
 export const faqHeaderData = {
   tag: "FAQs",
   heading: "Frequently Asked Questions ",
@@ -601,37 +345,4 @@ export const faqHeaderData = {
     answer: "Structured cabling offers a standardized, organized, and reliable infrastructure that supports high-speed data transmission, significantly reducing network downtime and maintenance costs. Its primary advantages include high flexibility for moves, adds, and changes, enhanced scalability to support future technology upgrades, and improved, cleaner, and more aesthetic organization of data centers and office spaces.",
   },
 ],
-};
-export const BusinessImpactData = {
-  tag: "Related services",
-  heading: "Complete Your \n Network Infrastructure",
-  highlightLast: 2, 
-  subhead: "As a full-service structured cabling company in Dubai, GS IT goes beyond cabling to deliver complete IT infrastructure across the UAE. Our network cabling services in Dubai are complemented by a full suite of solutions to support your operations end to end.",
-  table: [
-   {
-    icon: "Wifi",
-    title: "Wi-Fi & Network Design",
-    description: "Wireless survey, AP placement, and managed network infrastructure on top of your cabling plant.",
-    href: "",
-  }, 
-   {
-    icon: "ShieldCheck",
-    title: "SIRA CCTV Systems",
-    description: "IP CCTV design, installation, and SIRA compliance for Dubai running over your structured cabling backbone.",
-    href: "",
-  }, 
-   {
-    icon: "DoorClosedLocked",
-    title: "Door Access Control",
-    description: "IP based access control systems with card readers, biometrics, and remote management, cabled and commissioned by GS IT.",
-    href: "",
-  }, 
-   {
-    icon: "Toolbox",
-    title: "IT AMC Services",
-    description: "Annual maintenance contracts for your network and IT infrastructure, keeping your cabling plant and devices running at peak.",
-    href: "",
-  },   
-],
- 
 };

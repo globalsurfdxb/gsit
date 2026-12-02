@@ -10,7 +10,7 @@ export interface Family {
   jumpLabel?: string; // omit to leave the family out of the jump links
   image?: string; // omit for a text-only card
   alt?: string;
-  tag: string;
+  tag?: string; // small label above the title; omit for none
   title: string;
   lead: string;
   // links: parts of the text that link to a product page, e.g. { text: "40F", href: "/store/..." }
@@ -69,17 +69,19 @@ export default function FamilyGroups({ data, variant, subtitleClass }: Props) {
       <div className="container">
         <SectionHeader data={data} variant={variant} subtitleClass={subtitleClass} />
 
-        <nav aria-label={data.navLabel ?? "Cisco product families"} className="mt-5 flex flex-wrap gap-2">
-          {data.data.filter((f) => f.jumpLabel).map((f) => (
-            <a
-              key={f.id}
-              href={`#${f.id}`}
-              className="rounded-3xl border border-[#ebf2fd] bg-[#eef5ff] px-3.5 py-1.5 text-[14px] text-primary transition-colors duration-300 hover:border-primary"
-            >
-              {f.jumpLabel}
-            </a>
-          ))}
-        </nav>
+        {data.data.some((f) => f.jumpLabel) && (
+          <nav aria-label={data.navLabel ?? "Cisco product families"} className="mt-5 flex flex-wrap gap-2">
+            {data.data.filter((f) => f.jumpLabel).map((f) => (
+              <a
+                key={f.id}
+                href={`#${f.id}`}
+                className="rounded-3xl border border-[#ebf2fd] bg-[#eef5ff] px-3.5 py-1.5 text-[14px] text-primary transition-colors duration-300 hover:border-primary"
+              >
+                {f.jumpLabel}
+              </a>
+            ))}
+          </nav>
+        )}
 
         <div className="mt-52 grid gap-3 lg:grid-cols-2 lg:gap-4">
           {data.data.map((f) => (
@@ -105,9 +107,11 @@ export default function FamilyGroups({ data, variant, subtitleClass }: Props) {
               )}
 
               <div className="flex min-w-0 flex-1 flex-col gap-2.5 p-4 md-6 xl:px-8 xl:pb-[30px] xl:pt-7">
-                <span className="self-start rounded-sm border border-[#ebf2fd] bg-[#eef5ff] px-2 py-0.5 text-[12px] uppercase tracking-[0.06em] text-primary">
-                  {f.tag}
-                </span>
+                {f.tag && (
+                  <span className="self-start rounded-sm border border-[#ebf2fd] bg-[#eef5ff] px-2 py-0.5 text-[12px] uppercase tracking-[0.06em] text-primary">
+                    {f.tag}
+                  </span>
+                )}
                 <h3 className="text-[22px] font-medium leading-[1.3] tracking-[-0.03em] text-[#111]">{f.title}</h3>
                 <p className="text-16 text-paragraph">{f.lead}</p>
 
