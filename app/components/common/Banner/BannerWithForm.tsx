@@ -158,7 +158,7 @@ export default function BannerWithForm({
           <Image src={bannerData.mobbanner} width={300} height={400} alt="" className="w-full rounded-t-2xl" />
           <div
             aria-hidden="true"
-            className="pointer-events-none absolute inset-0"
+            className="pointer-events-none absolute inset-0 bottom-[-1px]"
             style={{
               backgroundImage:
                 "linear-gradient(0deg, rgb(255, 255, 255) 1%, rgb(255 255 255 / 0%) 25%, rgb(255 255 255 / 0%) 60%)",

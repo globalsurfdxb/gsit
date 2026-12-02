@@ -1,3 +1,4 @@
+import Link from "next/link";
 import SectionHeader from "@/app/components/common/Heading/SectionHeader";
 import CustomButton from "@/app/components/common/CustomButton";
 
@@ -8,7 +9,8 @@ export interface ProcessOutputsData {
   subhead: string;
   outputLabel: string; // e.g. "Output"
   steps: { title: string; text: string; output: string }[];
-  note?: { text: string; button?: { text: string; href: string } }; // tinted band under the steps (AV installation page)
+  // Tinted band under the steps. An optional inline link replaces "{link}" in the text.
+  note?: { text: string; link?: { text: string; href: string }; button?: { text: string; href: string } };
 }
 
 interface Props {
@@ -42,7 +44,19 @@ export default function ProcessOutputs({ data, variant, subtitleClass }: Props) 
 
         {data.note && (
           <div className="mt-52 flex flex-col items-start gap-5 rounded-2xl bg-bgF5F9FC p-6 lg:flex-row lg:items-center lg:justify-between lg:gap-10">
-            <p className="max-w-[80ch] text-18 text-paragraph">{data.note.text}</p>
+            <p className="max-w-[80ch] text-18 text-paragraph">
+              {data.note.link && data.note.text.includes("{link}") ? (
+                <>
+                  {data.note.text.split("{link}")[0]}
+                  <Link href={data.note.link.href} className="text-[#111] underline underline-offset-2 hover:text-primary">
+                    {data.note.link.text}
+                  </Link>
+                  {data.note.text.split("{link}")[1]}
+                </>
+              ) : (
+                data.note.text
+              )}
+            </p>
             {data.note.button && (
               <CustomButton text={data.note.button.text} icon="ArrowRight" bgButton="bg-primary" dark href={data.note.button.href} className="shrink-0" />
             )}

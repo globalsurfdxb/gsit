@@ -1,0 +1,616 @@
+{
+  "bannerData": {
+    "tag": "AV services · Dubai",
+    "heading": "AV programming in Dubai\n so every room starts with one touch",
+    "highlightLast": 7,
+    "description": "Installed equipment only becomes a working room once it is programmed. GS IT's AV programming team writes the control, audio and video logic behind your touch panels, so your people start meetings, share content and switch rooms without calling IT.",
+    "backgroundImage": "/assets/images/av-programming/banner.jpeg",
+    "mobbanner": "/assets/images/av-programming/mobbanner.jpeg",
+    "buttons": [
+      {
+        "text": "Explore what we program",
+        "icon": "ArrowRight",
+        "bgButton": "bg-primary",
+        "dark": true,
+        "href": "#programming"
+      },
+      {
+        "text": "Talk to an AV programmer",
+        "icon": "ArrowRight",
+        "bgButton": "bg-white",
+        "dark": false,
+        "href": "#enq=expert&src=Hero%3A+Talk+to+a+programmer"
+      }
+    ],
+    "points": [
+      {
+        "value": "{years}+ years",
+        "desc": "delivering AV in the UAE"
+      },
+      {
+        "value": "1,500+",
+        "desc": "clients served"
+      },
+      {
+        "value": "{employees}+",
+        "desc": "in-house specialists"
+      },
+      {
+        "value": "Certified",
+        "desc": "Crestron, AMX and Biamp programming credentials"
+      }
+    ]
+  },
+  "overviewData": {
+    "tag": "Why programming matters",
+    "heading": "The hardware fills the room.\n Programming decides how it works.",
+    "highlightLast": 5,
+    "subhead": "Two rooms with identical equipment can feel completely different. In one, a meeting starts from a single button. In the other, people hunt for remotes, the wrong input shows and the remote side cannot hear. The difference is the programming.",
+    "layout": "five",
+    "data": [
+      {
+        "variant": "dark",
+        "title": "The part your people touch",
+        "dim": "Programming is the user experience",
+        "text": [
+          "Every button on the panel, every preset and every automatic action is written by a programmer. Get it right and nobody notices the technology. Get it wrong and every meeting starts late."
+        ]
+      },
+      {
+        "variant": "light",
+        "title": "One touch to start",
+        "dim": "Control",
+        "text": [
+          "Displays, camera, audio and lights set for the meeting from one button."
+        ]
+      },
+      {
+        "variant": "light",
+        "title": "Clear on both ends",
+        "dim": "Audio",
+        "text": [
+          "Microphones, echo cancellation and levels tuned for the room and remote side."
+        ]
+      },
+      {
+        "variant": "light",
+        "title": "Right image, right screen",
+        "dim": "Video",
+        "text": [
+          "Sources routed automatically, in one room or across a building."
+        ]
+      },
+      {
+        "variant": "light",
+        "title": "Same in every room",
+        "dim": "Consistency",
+        "text": [
+          "A standard interface so staff know any room the moment they walk in."
+        ]
+      }
+    ]
+  },
+  "installationData": {
+    "tag": "What we program",
+    "heading": "Control, audio and video,\n programmed as one system",
+    "highlightLast": 4,
+    "subhead": "Our programmers work across the control, audio and signal layers of an AV system, then connect it to your meeting platform, calendar and building systems where they allow it.",
+    "groups": [
+      {
+        "label": "Control system programming",
+        "items": [
+          {
+            "title": "Touch panel interfaces",
+            "text": "Custom layouts for touch panels and keypads, designed around what each room is used for."
+          },
+          {
+            "title": "One-touch macros",
+            "text": "Start, share and shut down sequences that switch every device in the right order."
+          },
+          {
+            "title": "Room combining",
+            "text": "Divisible rooms that join and split from the panel, with audio and video following."
+          }
+        ]
+      },
+      {
+        "label": "Audio and DSP programming",
+        "items": [
+          {
+            "title": "DSP configuration",
+            "text": "Gain structure, routing, echo cancellation and noise reduction set in the audio processor."
+          },
+          {
+            "title": "Microphone coverage",
+            "text": "Automixing and microphone zones so every seat is heard, and the empty ones are not."
+          },
+          {
+            "title": "Presets and zones",
+            "text": "Simple presets for presentations, video calls and events, recalled from the panel."
+          }
+        ]
+      },
+      {
+        "label": "Video and signal routing",
+        "items": [
+          {
+            "title": "Matrix and AV-over-IP",
+            "text": "Switching and AV-over-IP distribution programmed to send any source to any display."
+          },
+          {
+            "title": "Video walls and layouts",
+            "text": "Wall processors and saved layouts for control rooms, lobbies and event spaces."
+          },
+          {
+            "title": "Wireless presentation",
+            "text": "Wireless sharing that switches the display automatically when someone connects."
+          }
+        ]
+      },
+      {
+        "label": "Platform and building integration",
+        "items": [
+          {
+            "title": "Meeting platforms",
+            "text": "Rooms set up for Microsoft Teams, Zoom or your platform, controlled from the same panel."
+          },
+          {
+            "title": "Room scheduling",
+            "text": "Booking panels linked to your calendar, with rooms that wake up for booked meetings."
+          },
+          {
+            "title": "Lighting, blinds and more",
+            "text": "Lighting scenes, blinds and other building systems linked in where their interfaces allow."
+          }
+        ]
+      }
+    ],
+    "logos": {
+      "text": "Platforms our programmers work on. We program to the system in your room, or recommend one when the design is still open.",
+      "brands": [
+        {
+          "name": "Crestron",
+          "logo": "/assets/images/partners/crestron.webp"
+        },
+        {
+          "name": "AMX",
+          "logo": "/assets/images/partners/amx.webp"
+        },
+        {
+          "name": "Biamp",
+          "logo": "/assets/images/partners/biamp.webp"
+        },
+        {
+          "name": "Q-SYS",
+          "logo": "/assets/images/partners/q-sys.webp"
+        }
+      ]
+    },
+    "note": {
+      "title": "Already have a system that frustrates people?",
+      "text": "We can review and reprogram an existing setup: fix unreliable sequences, simplify a confusing panel, add video conferencing or bring older rooms onto your current standard.",
+      "button": {
+        "text": "Ask about reprogramming",
+        "href": "#enq=reprogram&src=Programming%3A+reprogram+existing"
+      }
+    }
+  },
+  "principlesData": {
+    "tag": "How rooms behave",
+    "heading": "Programmed for people,\n not for AV experts",
+    "highlightLast": 4,
+    "subhead": "The best-programmed room is the one nobody needs training for. These principles shape every interface and sequence we write.",
+    "items": [
+      {
+        "icon": "FileText",
+        "title": "Few, clear choices",
+        "text": "The panel shows what this room needs, in plain words. Advanced settings stay out of the way."
+      },
+      {
+        "icon": "CircleCheck",
+        "title": "Visible feedback",
+        "text": "Buttons show what is on, sharing or muted, so nobody has to guess the room's state."
+      },
+      {
+        "icon": "PanelsTopLeft",
+        "title": "One standard layout",
+        "text": "The same layout across rooms and sites, so staff move between them without relearning."
+      },
+      {
+        "icon": "Timer",
+        "title": "Rooms that reset",
+        "text": "Shutdown timers and a reset to defaults, so every meeting starts from the same known state."
+      },
+      {
+        "icon": "ShieldCheck",
+        "title": "Protected settings",
+        "text": "Technical and admin settings behind a PIN, so a tap in the wrong place cannot break the room."
+      },
+      {
+        "icon": "Handshake",
+        "title": "Ready for support",
+        "text": "Systems documented and, where your platform supports it, monitored, so issues are found and fixed faster."
+      }
+    ]
+  },
+  "useCasesData": {
+    "tag": "Use cases",
+    "heading": "AV programming\n for every type of space",
+    "highlightLast": 5,
+    "subhead": "Each space is programmed around how it is used, who uses it and how often. Pick a space to start your request.",
+    "linkText": "Plan this space",
+    "columns": 3,
+    "spaces": [
+      {
+        "title": "Meeting and boardrooms",
+        "text": "One-touch video meetings, content sharing and presets for executive presentations.",
+        "href": "#enq=new&src=Environment%3A+Meeting+and+boardrooms&f_space_type=Meeting+and+boardrooms"
+      },
+      {
+        "title": "Training and conference rooms",
+        "text": "Presenter and audience audio, multiple displays and divisible room combining.",
+        "href": "#enq=new&src=Environment%3A+Training+and+conference+rooms&f_space_type=Training+and+conference+rooms"
+      },
+      {
+        "title": "Huddle and collaboration spaces",
+        "text": "Simple, automatic rooms that start when someone shares or a booked call begins.",
+        "href": "#enq=new&src=Environment%3A+Huddle+and+collaboration+spaces&f_space_type=Huddle+and+collaboration+spaces"
+      },
+      {
+        "title": "Auditoriums and event spaces",
+        "text": "Show presets for audio, projection, cameras and lighting, run by your events team.",
+        "href": "#enq=new&src=Environment%3A+Auditoriums+and+event+spaces&f_space_type=Auditoriums+and+event+spaces"
+      },
+      {
+        "title": "Command and control rooms",
+        "text": "Video wall layouts and source routing that operators change in seconds.",
+        "href": "#enq=new&src=Environment%3A+Command+and+control+rooms&f_space_type=Command+and+control+rooms"
+      },
+      {
+        "title": "Multi-room and multi-site estates",
+        "text": "One programming standard rolled out across floors, buildings and locations.",
+        "href": "#enq=multi&src=Environment%3A+Multiple+rooms+or+sites&f_space_type=Multiple+rooms+or+sites",
+        "linkText": "Plan a rollout"
+      }
+    ]
+  },
+  "processData": {
+    "tag": "How we work",
+    "heading": "Our AV programming process,\n from brief to handover",
+    "highlightLast": 3,
+    "subhead": "You agree how the room should behave before a line of code is written. Each stage ends with something you can check.",
+    "outputLabel": "Output",
+    "steps": [
+      {
+        "title": "Requirements and room functions",
+        "text": "We review the AV design and equipment, and agree with you what each room must do and who will use it.",
+        "output": "Agreed functional brief"
+      },
+      {
+        "title": "Interface design and sign-off",
+        "text": "Panel layouts and key sequences are drafted and shared for your approval before programming starts.",
+        "output": "Approved interface design"
+      },
+      {
+        "title": "Programming",
+        "text": "Our programmers write the control, DSP and routing configuration for your specific equipment.",
+        "output": "Room programs ready to load"
+      },
+      {
+        "title": "On-site commissioning and tuning",
+        "text": "Programs are loaded and tested on site, and audio is tuned to the room once installation is complete.",
+        "output": "Tuned, working system"
+      },
+      {
+        "title": "User testing and adjustments",
+        "text": "Your team tries real meeting scenarios. We adjust labels, sequences and levels based on what they find.",
+        "output": "Room signed off by users"
+      },
+      {
+        "title": "Handover and documentation",
+        "text": "Your team is walked through the essentials, and system documentation is handed over for support.",
+        "output": "Documented room, ready to use"
+      }
+    ],
+    "note": {
+      "text": "No design yet? {link} and get 2D drawings, with 3D on request.",
+      "link": {
+        "text": "Start with AV consulting",
+        "href": "/av-consulting-design"
+      },
+      "button": {
+        "text": "Need installation too? See AV installation & integration",
+        "href": "/av-installation-integration"
+      }
+    }
+  },
+  "whyGsitData": {
+    "tag": "Why GS IT",
+    "heading": "One partner.\n Every layer of your IT.",
+    "highlightLast": 5,
+    "subhead": "AV programming increasingly lives on your network, your calendar and your meeting platform. GS IT brings {years}+ years of UAE experience across AV, networking and IT, so your rooms are programmed to fit the systems around them.",
+    "points": [
+      {
+        "title": "Specialists",
+        "kicker": "A dedicated programming team",
+        "text": "Programming is handled by certified programmers, working alongside our separate installation and audio teams on one project plan."
+      },
+      {
+        "title": "AV + IT",
+        "kicker": "Programmed with your IT team",
+        "text": "Devices configured for your network and security policies, with AV traffic separated where your network needs it."
+      },
+      {
+        "title": "After handover",
+        "kicker": "Support as rooms change",
+        "text": "Ongoing technical support to adjust programming as your teams, platforms and spaces change."
+      }
+    ],
+    "certs": {
+      "title": "Certifications and partnerships",
+      "text": "Partner status and credentials held across our AV programming and audio teams.",
+      "logos": [
+        {
+          "src": "/assets/images/av-consulting-design/partner6.svg",
+          "alt": "Crestron Certified Integrated Partner"
+        },
+        {
+          "src": "/assets/images/av-consulting-design/partner1.svg",
+          "alt": "Certified Crestron Programmer"
+        },
+        {
+          "src": "/assets/images/av-consulting-design/partner4.svg",
+          "alt": "AMX Certified Expert (ACE)"
+        },
+        {
+          "src": "/assets/images/av-consulting-design/partner5.svg",
+          "alt": "AVIXA Certified Technology Specialist (CTS)"
+        },
+        {
+          "src": "/assets/images/av-consulting-design/partner3.svg",
+          "alt": "AVIXA Network Professional (ANP)"
+        },
+        {
+          "src": "/assets/images/av-consulting-design/partner2.svg",
+          "alt": "Biamp Certified Technician"
+        }
+      ]
+    }
+  },
+  "faqHeaderData": {
+    "tag": "FAQs",
+    "heading": "AV programming questions\n answered",
+    "highlightLast": 1,
+    "faqData": [
+      {
+        "question": "What is AV programming?",
+        "answer": "AV programming is the configuration and code that makes AV equipment work as one system. It covers the control system behind your touch panels, the audio processor settings, how video is routed and how the room connects to your meeting platform and building systems."
+      },
+      {
+        "question": "Which control systems do you program?",
+        "answer": "Our programmers hold Crestron, AMX and Biamp certifications and program control, DSP and routing on those platforms. Tell us what is in your rooms and we will confirm the right programmer for it."
+      },
+      {
+        "question": "Can you reprogram a system another company installed?",
+        "answer": "Yes, in most cases. We review the existing equipment and any programming files available, then fix, extend or rewrite the programming as needed. Where original files are not available, we can write new programs for the existing hardware if the equipment supports it."
+      },
+      {
+        "question": "Do you program DSP and audio systems?",
+        "answer": "Yes. We configure audio processors for gain structure, echo cancellation, noise reduction, automixing and presets, then tune them on site so in-room and remote participants hear clearly."
+      },
+      {
+        "question": "Can you design a custom touch panel interface?",
+        "answer": "Yes. Interfaces are designed around how each room is used, shared with you for approval, and kept consistent across rooms so staff do not need to relearn them."
+      },
+      {
+        "question": "Will the programmed system work with Microsoft Teams or Zoom?",
+        "answer": "Yes. Rooms are set up for Microsoft Teams, Zoom or your chosen platform, with meeting controls available from the same room interface where the equipment supports it."
+      },
+      {
+        "question": "Can AV control link to lighting, blinds or room booking?",
+        "answer": "Yes, where those systems offer a compatible control interface. Common examples are lighting scenes for meetings, blinds for presentations and scheduling panels that follow your calendar."
+      },
+      {
+        "question": "Can you standardise programming across multiple rooms or sites?",
+        "answer": "Yes. We build a standard interface and set of sequences, then roll it out across rooms and locations, adjusting only for each room's equipment and size."
+      },
+      {
+        "question": "How long does AV programming take?",
+        "answer": "It depends on the number of rooms, the equipment, the integrations required and how much interface design is needed. You receive a timeline with the proposal, aligned to the installation programme."
+      },
+      {
+        "question": "What affects the cost of AV programming?",
+        "answer": "The control platform, number and type of rooms, interface complexity, integrations with other systems and whether existing programming is being reused. Share your requirements and we will prepare a proposal."
+      }
+    ]
+  },
+  "ctaData": {
+    "tag": "Get started",
+    "heading": "Get your AV system\n programmed to just work",
+    "highlightLast": 4,
+    "image": "/assets/images/av-programming/ctaanner.jpeg",
+    "steps": [
+      "Tell us about your rooms, equipment and what they need to do.",
+      "Our AV programming team reviews your design, equipment list or existing system.",
+      "You receive a proposal with the programming scope, deliverables and timeline."
+    ],
+    "note": "Clicked a button elsewhere on this page? The form is already filled in with what you picked.",
+    "glance": {
+      "strong": "AV programming services in Dubai",
+      "text": "· 1,500+ UAE clients · {years}+ years. Programming, integration and support from one accountable partner."
+    },
+    "legend": "What do you need?",
+    "tabs": [
+      {
+        "value": "new",
+        "label": "New system programming",
+        "title": "Program a new AV system",
+        "pickName": "New system programming",
+        "doneName": "AV programming"
+      },
+      {
+        "value": "reprogram",
+        "label": "Reprogram existing system",
+        "title": "Reprogram an existing AV system",
+        "pickName": "Reprogram existing",
+        "doneName": "reprogramming"
+      },
+      {
+        "value": "multi",
+        "label": "Multiple rooms or sites",
+        "title": "Program AV across multiple rooms or sites",
+        "pickName": "Multiple rooms or sites",
+        "doneName": "multi-room programming"
+      },
+      {
+        "value": "expert",
+        "label": "Talk to a programmer",
+        "title": "Talk to an AV programmer",
+        "pickName": "Talk to a programmer",
+        "doneName": "consultation"
+      }
+    ],
+    "fields": [
+      {
+        "name": "space_type",
+        "label": "Type of space",
+        "type": "select",
+        "show": [
+          "new",
+          "reprogram",
+          "multi"
+        ],
+        "full": true,
+        "empty": "Not sure yet",
+        "options": [
+          "Meeting and boardrooms",
+          "Training and conference rooms",
+          "Huddle and collaboration spaces",
+          "Auditoriums and event spaces",
+          "Command and control rooms",
+          "Multiple rooms or sites"
+        ]
+      },
+      {
+        "name": "rooms",
+        "label": "Number of rooms",
+        "type": "select",
+        "show": [
+          "new",
+          "reprogram",
+          "multi"
+        ],
+        "empty": "Select",
+        "options": [
+          "1",
+          "2 to 5",
+          "6 to 15",
+          "16 to 50",
+          "Over 50"
+        ]
+      },
+      {
+        "name": "control_platform",
+        "label": "Control platform",
+        "type": "select",
+        "show": [
+          "new",
+          "reprogram",
+          "multi"
+        ],
+        "empty": "Not sure yet",
+        "options": [
+          "Crestron",
+          "AMX",
+          "Biamp",
+          "Q-SYS",
+          "Other or mixed"
+        ]
+      },
+      {
+        "name": "sites",
+        "label": "Number of locations",
+        "type": "number",
+        "show": [
+          "multi"
+        ],
+        "placeholder": "2"
+      },
+      {
+        "name": "equipment_status",
+        "label": "Equipment status",
+        "type": "select",
+        "show": [
+          "new",
+          "multi"
+        ],
+        "empty": "Select",
+        "options": [
+          "Design and equipment list ready",
+          "Equipment already installed",
+          "No design yet"
+        ]
+      },
+      {
+        "name": "meeting_platform",
+        "label": "Meeting platform",
+        "type": "select",
+        "show": [
+          "new",
+          "reprogram",
+          "multi"
+        ],
+        "empty": "Not sure yet",
+        "options": [
+          "Microsoft Teams",
+          "Zoom",
+          "Webex",
+          "Google Meet",
+          "More than one"
+        ]
+      },
+      {
+        "name": "timeline",
+        "label": "Target completion",
+        "type": "select",
+        "show": [
+          "new",
+          "reprogram",
+          "multi"
+        ],
+        "empty": "Not fixed yet",
+        "options": [
+          "Within 1 month",
+          "1 to 3 months",
+          "3 to 6 months",
+          "Over 6 months"
+        ]
+      },
+      {
+        "name": "current_setup",
+        "label": "What does the system do today, and what should change?",
+        "type": "textarea",
+        "show": [
+          "reprogram"
+        ],
+        "full": true,
+        "placeholder": "e.g. Crestron panel is confusing and video calls often fail to start"
+      }
+    ],
+    "linkFields": [
+      "space_type"
+    ],
+    "detailsTitle": "Your details",
+    "messageLabel": "Anything else we should know?",
+    "messagePlaceholder": "Location, equipment brands, integrations you need",
+    "page": "av-programming",
+    "endpoint": "/api/lets-talk",
+    "submitText": "Get consultation",
+    "sendingText": "Sending…",
+    "smallText": "A GS IT AV programming specialist will review your request and reply with next steps.",
+    "errorText": "Sorry, your request did not send. Please try again, or call +971 4 578 6518.",
+    "doneTitle": "Thank you. Your request is in.",
+    "engineer": "AV specialist",
+    "againText": "Send another request"
+  }
+}

@@ -137,7 +137,7 @@ export default function ConsultationSection({
           <Image src={data.mobileimage || data.backgroundImage} width={716} height={450} sizes="100vw" alt="" className="w-full" />
           <div
             aria-hidden="true"
-            className="pointer-events-none absolute inset-0"
+            className="pointer-events-none absolute inset-0 bottom-[-1px]"
             style={{
               backgroundImage:
                 "linear-gradient(0deg, rgb(255, 255, 255) 0%, rgb(255 255 255 / 78%) 16%, rgb(255 255 255 / 0%) 44%)",

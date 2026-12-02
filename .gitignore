@@ -15,6 +15,7 @@
 
 # next.js
 /.next/
+/.reference-images/
 /out/
 
 # production

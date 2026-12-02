@@ -46,6 +46,14 @@ export const presentationCrumbs = [
   { label: "Yealink wireless presentation", href: PRESENTATION_CATEGORY_URL },
 ];
 
+// Room scheduling panels and sensors sit under STORE, but their breadcrumb points to the room scheduling category
+export const ROOM_SCHEDULING_CATEGORY_URL = "/yealink-room-scheduling";
+
+export const roomSchedulingCrumbs = [
+  { label: "GS IT Store", href: "" },
+  { label: "Yealink room scheduling", href: ROOM_SCHEDULING_CATEGORY_URL },
+];
+
 export const heroButtons = [
   { text: "Make an enquiry", icon: "ArrowRight", bgButton: "bg-primary", dark: true, href: "#enquiry" },
   { text: "Free consultation", icon: "", bgButton: "bg-white", dark: false, href: DEMO_URL },
