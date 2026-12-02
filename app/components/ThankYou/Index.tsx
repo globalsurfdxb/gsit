@@ -7,7 +7,7 @@ export default function ThankYou() {
       className="grid min-h-[clamp(460px,42vw,780px)] place-items-center rounded-2xl bg-white bg-cover bg-center px-4 py-82"
       style={{ backgroundImage: "url(/assets/images/banner-thankyou.jpeg)" }}
     >
-      <div className="grid max-w-[64ch] justify-items-center text-center">
+      <div className="grid max-w-[70ch] justify-items-center text-center">
         <h1 className="bg-linear-[90deg,#114a9f_0%,#1f5ab8_45%,#6f9ff0_100%] bg-clip-text pb-3 text-[clamp(64px,7vw,120px)] font-normal leading-none tracking-[-0.05em] text-transparent">
           Thank you
         </h1>
