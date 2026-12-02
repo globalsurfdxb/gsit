@@ -1,4 +1,4 @@
-import { portfolioData } from "@/app/components/common/data";
+import { portfolioData, contactData } from "@/app/components/common/data";
 import type { BentoData } from "@/app/components/common/Sections/OverviewBento";
 import type { FamilyGroupsData } from "@/app/components/common/Sections/FamilyGroups";
 import type { WaysDataType } from "@/app/components/common/Sections/WaysCards";
@@ -280,7 +280,7 @@ export const enquiryData: EnquiryTabsData = {
   submitText: "Send request",
   sendingText: "Sending…",
   smallText: "A GS IT engineer will review your request and reply with next steps.",
-  errorText: "Sorry, your request did not send. Please try again, or call +971 4 578 6518.",
+  errorText: `Sorry, your request did not send. Please try again, or call ${contactData.phone}.`,
   doneTitle: "Thank you. Your request is in.",
   engineer: "engineer",
   againText: "Send another request",

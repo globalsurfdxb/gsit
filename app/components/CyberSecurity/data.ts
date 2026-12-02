@@ -18,7 +18,7 @@ export const bannerData = {
       icon: "/assets/images/icons/fullarrow.svg",
       bgButton: "bg-primary",
       dark: true,
-      href: "/",
+      href: "#services",
     },
     {
       text: "Get Free Consultation",
@@ -309,3 +309,87 @@ export const faqHeaderData = {
   },   
 ]
 };
+// Core services section: six categories as tabs, each with its service cards. `icon` keys are in Sections/serviceIcons.tsx.
+export const servicesData = {
+  tag: "Core Cybersecurity Services",
+  heading: "Total Cyber Risk\n Coverage for Businesses",
+  highlightLast: 3,
+  subhead:
+    "22 services across six areas, each one closing a specific gap in your organization. Start with the area that worries you most, or let us cover all six under one accountable team.",
+  note: { text: "Not sure where to start?", link: "Book a security assessment", href: "#contact", after: "and we will map your gaps first." },
+  linkLabel: "Explore service",
+  categories: [
+    {
+      id: "network",
+      name: "Network & Application Security",
+      title: "Secure Every Way In",
+      description: "Control traffic at your network edge, in the cloud, and in front of the applications your customers and teams rely on.",
+      services: [
+        { icon: "firewall", title: "Next-Generation Firewall", href: "/next-generation-firewall", text: "Advanced firewall protection that monitors, filters, and blocks cyber threats to keep your network secure." },
+        { icon: "cloudFirewall", title: "Cloud Firewall", href: "/cloud-firewall", text: "Firewall protection for your cloud workloads, managed under the same security policies as your office network." },
+        { icon: "waf", title: "Web Application Firewall (WAF)", href: "/web-application-firewall", text: "Shields your websites, portals, and APIs from injection attacks, malicious bots, and traffic floods." },
+        { icon: "ai", title: "AI Application Security", href: "/ai-application-security", text: "Protects the AI tools and apps your teams use from prompt injection, data leakage, and misuse." },
+      ],
+    },
+    {
+      id: "endpoint",
+      name: "Endpoint & Email Security",
+      title: "Protect Every Device and Inbox",
+      description: "Phishing emails and compromised laptops are the most common ways in. Secure both, wherever your people work.",
+      services: [
+        { icon: "endpoint", title: "Endpoint Security & EDR", href: "/endpoint-security-edr", text: "Protects laptops, desktops, and servers from malware, ransomware, and unauthorized access, with threat detection and response built in." },
+        { icon: "email", title: "Email Security", href: "/email-security", text: "Prevents phishing, spam, and malicious emails from reaching your users and compromising data." },
+        { icon: "mdm", title: "Device Management (MDM / UEM)", href: "/device-management-mdm-uem", text: "Enrol, configure, and secure company and personal devices from one console, so business data stays protected on any device." },
+      ],
+    },
+    {
+      id: "identity",
+      name: "Identity & Access",
+      title: "Right People. Right Access.",
+      description: "Most breaches use a valid login. Control who gets in, what they can reach, and how they connect from outside the office.",
+      services: [
+        { icon: "iam", title: "IAM & MFA", href: "/iam-mfa", text: "Controls user access to systems and data with secure authentication, multi-factor sign-in, and role-based permissions." },
+        { icon: "pam", title: "Privileged Access (PAM)", href: "/privileged-access-management", text: "Locks down admin accounts, the credentials attackers want most, with approved, time-limited, and recorded access." },
+        { icon: "remote", title: "Secure Remote Access (VPN / ZTNA)", href: "/secure-remote-access", text: "Gives remote staff and vendors access to only the apps they need, verified on every connection, without exposing your whole network." },
+      ],
+    },
+    {
+      id: "detect",
+      name: "Detect & Respond",
+      title: "See It Early. Act Fast.",
+      description: "Find weaknesses before attackers do, and catch the ones already inside before data moves.",
+      services: [
+        { icon: "soc", title: "Managed SOC & MDR", href: "/managed-soc-mdr", text: "24/7 security monitoring and rapid threat response delivered by cybersecurity experts who investigate and contain threats for you." },
+        { icon: "xdr", title: "XDR Solutions", href: "/xdr-solutions", text: "Connects signals from endpoints, email, network, and cloud in one platform, so an attack shows up as one story, not scattered alerts." },
+        { icon: "vapt", title: "Security Testing (VAPT)", href: "/vapt", text: "Controlled attacks on your network and applications that show exactly where an attacker could get in, and how to close it." },
+        { icon: "vuln", title: "Vulnerability Management", href: "/vulnerability-management", text: "Continuously identify and fix security weaknesses before they can be exploited." },
+      ],
+    },
+    {
+      id: "data",
+      name: "Data Protection & Recovery",
+      title: "Keep It In. Get It Back.",
+      description: "Stop sensitive data leaking out, keep it unreadable if a device goes missing, and restore quickly when something fails.",
+      services: [
+        { icon: "dlp", title: "Data Loss Prevention (DLP)", href: "/data-loss-prevention", text: "Stops sensitive data leaving your business through email, cloud apps, or USB, whether by accident or on purpose." },
+        { icon: "encryption", title: "Device & Data Encryption", href: "/device-data-encryption", text: "Secures sensitive data on devices and in storage, so it stays unreadable if lost or stolen." },
+        { icon: "backup", title: "Backup as a Service", href: "/backup-as-a-service", text: "Safeguards critical business data with automated, monitored backups we manage and test for you." },
+        { icon: "dr", title: "Disaster Recovery & Business Continuity", href: "/disaster-recovery-business-continuity", text: "Rapid restoration of your systems and data after any failure, with defined recovery targets and a plan your team can follow." },
+      ],
+    },
+    {
+      id: "compliance",
+      name: "Compliance & Governance",
+      title: "Prove Your Controls Work.",
+      description: "Show regulators, auditors, and clients that your security, data, and AI use meet the rules, with senior leadership to own it.",
+      services: [
+        { icon: "grc", title: "Cybersecurity Compliance & GRC", href: "/cybersecurity-compliance-grc", text: "We audit your environment against UAE regulatory requirements and international frameworks, then build the governance to stay compliant." },
+        { icon: "aiGov", title: "AI Governance & Compliance", href: "/ai-governance-compliance", text: "Policies, risk assessments, and controls for how your business uses AI, aligned with UAE guidance and auditable as adoption scales." },
+        { icon: "privacy", title: "Privacy & Data Protection", href: "/privacy-data-protection", text: "Maps where personal data lives and how it is handled, aligned with UAE data protection law (PDPL)." },
+        { icon: "vciso", title: "Virtual CISO (vCISO)", href: "/virtual-ciso", text: "Senior security leadership on demand: strategy, board reporting, and risk decisions, without a full-time hire." },
+      ],
+    },
+  ],
+};
+
+export type ServicesData = typeof servicesData;

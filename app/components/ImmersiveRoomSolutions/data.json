@@ -942,8 +942,8 @@
     ],
     "cta": "hello@gs-it.ae",
     "ctaHref": "mailto:hello@gs-it.ae",
-    "secondaryCta": "+971 4 578 6518",
-    "secondaryCtaHref": "tel:+97145786518",
+    "secondaryCta": "{phone}",
+    "secondaryCtaHref": "{phone_href}",
     "form": {
       "title": "Request a Call Back",
       "subtitle": "Let's discuss your immersive room project",
