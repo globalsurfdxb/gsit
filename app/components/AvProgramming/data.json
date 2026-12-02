@@ -1,0 +1,675 @@
+{
+  "bannerData": {
+    "tag": "AV services · Dubai",
+    "heading": "AV programming in Dubai\n so every room starts with one touch",
+    "highlightLast": 7,
+    "description": "Installed equipment only becomes a working room once it is programmed. GS IT's AV programming team writes the control, audio and video logic behind your touch panels, so your people start meetings, share content and switch rooms without calling IT.",
+    "backgroundImage": "/assets/images/av-programming/banner.jpeg",
+    "mobbanner": "/assets/images/av-programming/mobbanner.jpeg",
+    "buttons": [
+      {
+        "text": "Explore what we program",
+        "icon": "ArrowRight",
+        "bgButton": "bg-primary",
+        "dark": true,
+        "href": "#services"
+      },
+      {
+        "text": "Talk to an AV Programmer",
+        "icon": "ArrowRight",
+        "bgButton": "bg-white",
+        "dark": false,
+        "href": "#enq=expert&src=Hero%3A+Talk+to+an+AV+Programmer"
+      }
+    ],
+    "points": [
+      {
+        "value": "{years}+ years",
+        "desc": "delivering AV in the UAE"
+      },
+      {
+        "value": "1,500+",
+        "desc": "clients served"
+      },
+      {
+        "value": "{employees}+",
+        "desc": "in-house specialists"
+      },
+      {
+        "value": "Certified",
+        "desc": "Crestron, AMX and Biamp programming credentials"
+      }
+    ]
+  },
+  "overviewData": {
+    "tag": "Why programming matters",
+    "heading": "The hardware fills the room.\n Programming decides how it works.",
+    "highlightLast": 5,
+    "subhead": "Two rooms with identical equipment can feel completely different. In one, a meeting starts from a single button. In the other, people hunt for remotes, the wrong input shows and the remote side cannot hear. The difference is the programming.",
+    "layout": "five",
+    "data": [
+      {
+        "variant": "dark",
+        "title": "The part your people touch",
+        "dim": "Programming is the user experience",
+        "text": [
+          "Every button on the panel, every preset and every automatic action is written by a programmer. Get it right and nobody notices the technology. Get it wrong and every meeting starts late."
+        ]
+      },
+      {
+        "variant": "light",
+        "title": "One touch to start",
+        "dim": "Control",
+        "text": [
+          "Displays, camera, audio and lights set for the meeting from one button."
+        ]
+      },
+      {
+        "variant": "light",
+        "title": "Clear on both ends",
+        "dim": "Audio",
+        "text": [
+          "Microphones, echo cancellation and levels tuned for the room and remote side."
+        ]
+      },
+      {
+        "variant": "light",
+        "title": "Right image, right screen",
+        "dim": "Video",
+        "text": [
+          "Sources routed automatically, in one room or across a building."
+        ]
+      },
+      {
+        "variant": "light",
+        "title": "Same in every room",
+        "dim": "Consistency",
+        "text": [
+          "A standard interface so staff know any room the moment they walk in."
+        ]
+      }
+    ]
+  },
+  "installationData": {
+    "tag": "What we program",
+    "heading": "Control, audio and video,\n programmed as one system",
+    "highlightLast": 4,
+    "subhead": "Our programmers work across the control, audio and signal layers of an AV system, then connect it to your meeting platform, calendar and building systems where they allow it.",
+    "groups": [
+      {
+        "label": "Control system programming",
+        "items": [
+          {
+            "title": "Touch panel interfaces",
+            "text": "Custom layouts for touch panels and keypads, designed around what each room is used for."
+          },
+          {
+            "title": "One-touch macros",
+            "text": "Start, share and shut down sequences that switch every device in the right order."
+          },
+          {
+            "title": "Room combining",
+            "text": "Divisible rooms that join and split from the panel, with audio and video following."
+          }
+        ]
+      },
+      {
+        "label": "Audio and DSP programming",
+        "items": [
+          {
+            "title": "DSP configuration",
+            "text": "Gain structure, routing, echo cancellation and noise reduction set in the audio processor."
+          },
+          {
+            "title": "Microphone coverage",
+            "text": "Automixing and microphone zones so every seat is heard, and the empty ones are not."
+          },
+          {
+            "title": "Presets and zones",
+            "text": "Simple presets for presentations, video calls and events, recalled from the panel."
+          }
+        ]
+      },
+      {
+        "label": "Video and signal routing",
+        "items": [
+          {
+            "title": "Matrix and AV-over-IP",
+            "text": "Switching and AV-over-IP distribution programmed to send any source to any display."
+          },
+          {
+            "title": "Video walls and layouts",
+            "text": "Wall processors and saved layouts for control rooms, lobbies and event spaces."
+          },
+          {
+            "title": "Wireless presentation",
+            "text": "Wireless sharing that switches the display automatically when someone connects."
+          }
+        ]
+      },
+      {
+        "label": "Platform and building integration",
+        "items": [
+          {
+            "title": "Meeting platforms",
+            "text": "Rooms set up for Microsoft Teams, Zoom or your platform, controlled from the same panel."
+          },
+          {
+            "title": "Room scheduling",
+            "text": "Booking panels linked to your calendar, with rooms that wake up for booked meetings."
+          },
+          {
+            "title": "Lighting, blinds and more",
+            "text": "Lighting scenes, blinds and other building systems linked in where their interfaces allow."
+          }
+        ]
+      }
+    ],
+    "logos": {
+      "text": "Platforms our programmers work on. We program to the system in your room, or recommend one when the design is still open.",
+      "brands": [
+        {
+          "name": "Biamp",
+          "logo": "/assets/images/partners/biamp.webp"
+        },
+        {
+          "name": "Crestron",
+          "logo": "/assets/images/partners/crestron.webp"
+        },
+        {
+          "name": "AMX",
+          "logo": "/assets/images/partners/amx.webp"
+        },
+        {
+          "name": "Q-SYS",
+          "logo": "/assets/images/partners/q-sys.webp"
+        }
+      ]
+    },
+    "note": {
+      "title": "Already have a system that frustrates people?",
+      "text": "We can review and reprogram an existing setup: fix unreliable sequences, simplify a confusing panel, add video conferencing or bring older rooms onto your current standard.",
+      "button": {
+        "text": "Ask about reprogramming",
+        "href": "#enq=upgrade&src=Programming%3A+reprogramming"
+      }
+    }
+  },
+  "integrationData": {
+    "tag": "AV integration",
+    "heading": "AV integration,\n so every device works as one system",
+    "highlightLast": 7,
+    "subhead": "Once equipment is in place, our AV programming team connects and configures it: how signals are routed, how audio is processed, what the touch panel does and how the room joins your meetings and your network.",
+    "groups": [
+      {
+        "label": "Signal routing and switching",
+        "items": [
+          {
+            "title": "Source routing",
+            "text": "Laptops, room PCs and media players routed to the right display, in one room or many."
+          },
+          {
+            "title": "Switching and AV over IP",
+            "text": "Matrix switchers or AV-over-IP distribution configured for the size of the system."
+          },
+          {
+            "title": "Wireless presentation",
+            "text": "Wireless sharing set up so guests and staff can present without cables."
+          }
+        ]
+      },
+      {
+        "label": "Audio processing",
+        "items": [
+          {
+            "title": "DSP configuration",
+            "text": "Audio processors configured for gain, routing, echo cancellation and noise reduction."
+          },
+          {
+            "title": "Microphone and speaker tuning",
+            "text": "Levels and coverage adjusted so in-room and remote participants hear clearly."
+          },
+          {
+            "title": "Zones and presets",
+            "text": "Divisible rooms and multi-zone spaces set up with simple presets."
+          }
+        ]
+      },
+      {
+        "label": "Control and user experience",
+        "items": [
+          {
+            "title": "Control system programming",
+            "text": "Touch panels and keypads programmed to manage displays, sources, audio and meetings."
+          },
+          {
+            "title": "One-touch meetings",
+            "text": "Start, join and end meetings from one interface, with consistent layouts across rooms."
+          },
+          {
+            "title": "Room scheduling panels",
+            "text": "Booking panels linked to your calendar, so rooms show who has them and when."
+          }
+        ]
+      },
+      {
+        "label": "Platform and IT integration",
+        "items": [
+          {
+            "title": "Meeting platform",
+            "text": "Cameras, audio and displays set up for Microsoft Teams, Zoom or your chosen platform."
+          },
+          {
+            "title": "Network configuration",
+            "text": "AV devices configured with your IT team, with AV traffic separated where your network needs it."
+          },
+          {
+            "title": "Existing equipment",
+            "text": "Equipment you already own integrated where compatibility and infrastructure allow."
+          }
+        ]
+      }
+    ],
+    "note": {
+      "title": "Already have equipment installed?",
+      "text": "We can integrate or reprogram an existing setup: add video conferencing, replace a failing control system or bring several rooms onto one consistent interface.",
+      "button": {
+        "text": "Ask about integrating existing AV",
+        "href": "#enq=upgrade&src=Integration%3A+existing+equipment"
+      }
+    }
+  },
+  "useCasesData": {
+    "tag": "Use cases",
+    "heading": "AV installation & integration\n for different environments",
+    "highlightLast": 3,
+    "subhead": "Each space is installed and integrated around its size, usage, equipment, connectivity and the way teams use it. Pick a space to start your request.",
+    "linkText": "Plan this space",
+    "columns": 3,
+    "spaces": [
+      {
+        "title": "Meeting and boardrooms",
+        "text": "Displays, conferencing and room control integrated for one-touch meetings and presentations.",
+        "href": "#enq=new&src=Environment%3A+Meeting+and+boardrooms&f_space_type=Meeting+and+boardrooms"
+      },
+      {
+        "title": "Training and conference rooms",
+        "text": "Presenter audio, content sharing and displays that reach larger groups.",
+        "href": "#enq=new&src=Environment%3A+Training+and+conference+rooms&f_space_type=Training+and+conference+rooms"
+      },
+      {
+        "title": "Huddle and collaboration spaces",
+        "text": "Simple, connected setups for quick discussions, hybrid meetings and team collaboration.",
+        "href": "#enq=new&src=Environment%3A+Huddle+and+collaboration+spaces&f_space_type=Huddle+and+collaboration+spaces"
+      },
+      {
+        "title": "Auditoriums and event spaces",
+        "text": "Large displays, projection, microphones and sound systems for presentations and events.",
+        "href": "#enq=new&src=Environment%3A+Auditoriums+and+event+spaces&f_space_type=Auditoriums+and+event+spaces"
+      },
+      {
+        "title": "Command and control rooms",
+        "text": "Video walls, video feeds and audio integrated for monitoring and coordinated operations.",
+        "href": "#enq=new&src=Environment%3A+Command+and+control+rooms&f_space_type=Command+and+control+rooms"
+      },
+      {
+        "title": "Corporate offices and reception areas",
+        "text": "Digital signage, background audio and displays for shared workplace and visitor spaces.",
+        "href": "#enq=multi&src=Environment%3A+Offices+and+reception+areas&f_space_type=Offices+and+reception+areas"
+      }
+    ]
+  },
+  "processData": {
+    "tag": "How we work",
+    "heading": "Our AV installation & integration process,\n from site to handover",
+    "highlightLast": 4,
+    "subhead": "Six organised stages, coordinated with your fit-out programme, keep every room on track and limit disruption to your teams. Each stage ends with something you can check.",
+    "outputLabel": "Output",
+    "steps": [
+      {
+        "title": "Site survey and coordination",
+        "text": "We review the space, equipment locations and fit-out programme, and share AV requirements with your interior and MEP teams.",
+        "output": "Agreed positions and requirements"
+      },
+      {
+        "title": "Preparation and interior modifications",
+        "text": "Backing, containment, ceiling and joinery cutouts and floor box positions prepared at the right stage of the fit-out.",
+        "output": "Site ready for equipment"
+      },
+      {
+        "title": "Installation and mounting",
+        "text": "Displays, speakers, cameras, microphones and racks mounted, positioned and finished cleanly.",
+        "output": "Equipment in place"
+      },
+      {
+        "title": "Cabling and connections",
+        "text": "Cables, interfaces and network links run, terminated and tested to TIA/EIA standards.",
+        "output": "Tested cabling"
+      },
+      {
+        "title": "Integration and programming",
+        "text": "Our AV programming team configures routing, audio processing, control and platform settings so the room works as one system.",
+        "output": "One working system"
+      },
+      {
+        "title": "Testing, commissioning and handover",
+        "text": "Audio, video, control and connectivity checked room by room, then your team is walked through the essential functions.",
+        "output": "Commissioned room, ready to use"
+      }
+    ],
+    "note": {
+      "text": "Our consultants plan the room and give you 2D drawings, with 3D on request, before installation starts.",
+      "button": {
+        "text": "No design yet? Start with AV consulting",
+        "href": "/av-consulting-design"
+      }
+    }
+  },
+  "whyGsitData": {
+    "tag": "Why GS IT",
+    "heading": "One partner.\n Every layer of your IT.",
+    "highlightLast": 5,
+    "subhead": "For organisations looking for AV integrators in Dubai, the difference is what sits behind the AV. GS IT brings {years}+ years of UAE experience across AV, networking and IT, so your rooms fit the infrastructure they run on.",
+    "points": [
+      {
+        "title": "AV + IT",
+        "kicker": "Experience across business technology",
+        "text": "Installations that fit your existing network, security policies and collaboration tools, not just the room."
+      },
+      {
+        "title": "Start to finish",
+        "kicker": "Dedicated teams for each stage",
+        "text": "Installation, AV programming and audio work handled by specialist teams, managed as one project from site survey to handover."
+      },
+      {
+        "title": "After handover",
+        "kicker": "Support beyond installation",
+        "text": "Ongoing technical support to keep rooms dependable and adapt them as your workplace changes."
+      }
+    ],
+    "certs": {
+      "title": "Certifications and partnerships",
+      "text": "Credentials held across our AV installation, programming and audio teams.",
+      "logos": [
+        {
+          "src": "/assets/images/av-consulting-design/partner5.svg",
+          "alt": "AVIXA CTS"
+        },
+        {
+          "src": "/assets/images/av-consulting-design/partner3.svg",
+          "alt": "AVIXA ANP"
+        },
+        {
+          "src": "/assets/images/av-consulting-design/partner4.svg",
+          "alt": "AMX Certified Expert"
+        },
+        {
+          "src": "/assets/images/av-consulting-design/partner2.svg",
+          "alt": "Biamp Certified Technician"
+        },
+        {
+          "src": "/assets/images/av-consulting-design/partner1.svg",
+          "alt": "Certified Crestron Programmer"
+        },
+        {
+          "src": "/assets/images/av-consulting-design/partner6.svg",
+          "alt": "Crestron Certified Integrated Partner"
+        }
+      ]
+    }
+  },
+  "faqHeaderData": {
+    "tag": "FAQs",
+    "heading": "AV installation & integration questions\n answered",
+    "highlightLast": 6,
+    "faqData": [
+      {
+        "question": "What is the difference between AV installation and AV integration?",
+        "answer": "AV installation puts equipment in place: mounting displays, speakers, cameras and microphones, making the interior modifications they need, and running and terminating cabling. AV integration connects and programs that equipment so it works as one system, covering signal routing, audio processing, control programming and setup with your meeting platform and network."
+      },
+      {
+        "question": "What does AV installation include?",
+        "answer": "Depending on the project: equipment mounting and positioning, interior modifications such as ceiling and joinery cutouts, cable routes and containment, device connections, testing and handover."
+      },
+      {
+        "question": "Do you handle interior modifications for AV?",
+        "answer": "Yes. We make the modifications AV equipment needs, such as ceiling and wall cutouts, table and joinery cutouts for connectivity boxes, and concealed cable routes, and we coordinate backing, power, data and containment with your interior and fit-out contractors."
+      },
+      {
+        "question": "When should AV installation start during a fit-out?",
+        "answer": "AV requirements should be shared before ceilings, partitions and joinery are closed, so backing, containment and cutouts are built in. Equipment is then installed once the space is ready, typically towards the end of the fit-out."
+      },
+      {
+        "question": "What does AV integration include?",
+        "answer": "Signal routing and switching, audio processing and microphone tuning, control system programming, room scheduling panels, and configuration with your meeting platform and network. When comparing audio visual integration companies in Dubai, check their experience with the rooms and systems you need."
+      },
+      {
+        "question": "Can you integrate our existing AV equipment?",
+        "answer": "Yes, where device compatibility, connections and infrastructure support it. We review what you have, then integrate, reprogram or replace only what is needed."
+      },
+      {
+        "question": "Will the AV system work with our network and IT policies?",
+        "answer": "Yes. AV devices are configured with your IT team to fit your network and security policies, with AV traffic separated where your network needs it."
+      },
+      {
+        "question": "What is included in a meeting room AV installation and integration?",
+        "answer": "Usually displays, audio, a video conferencing system, connectivity, cabling and control, installed into the room and integrated so meetings start from one interface."
+      },
+      {
+        "question": "How long does AV installation and integration take?",
+        "answer": "It depends on project scope, room size, equipment, interior modifications, site conditions and integration complexity. You receive a timeline with the proposal, aligned to your fit-out programme."
+      },
+      {
+        "question": "Does GS IT support installations across multiple locations?",
+        "answer": "Yes. Multi-location projects are planned around each site's requirements, infrastructure and schedule, with a consistent setup and interface across rooms."
+      },
+      {
+        "question": "What affects the cost of AV installation and integration?",
+        "answer": "Equipment selection, room size, mounting and interior modification requirements, cabling, system complexity, programming and overall scope. Share your requirements and we will prepare a proposal."
+      }
+    ]
+  },
+  "ctaData": {
+    "tag": "Get started",
+    "heading": "Get your AV system\n installed & integrated",
+    "highlightLast": 7,
+    "image": "/assets/images/av-installation-integration/ctabanner.jpeg",
+    "steps": [
+      "Tell us about your spaces, equipment, fit-out stage and timeline.",
+      "Our AV team reviews your requirements and, where needed, your drawings or site.",
+      "You receive a proposal with the installation scope, deliverables and timeline."
+    ],
+    "note": "Clicked a button elsewhere on this page? The form is already filled in with what you picked.",
+    "glance": {
+      "strong": "AV installation & integration in Dubai",
+      "text": "· 1,500+ UAE clients · {years}+ years. Installation, integration and support from one accountable partner."
+    },
+    "legend": "What do you need?",
+    "tabs": [
+      {
+        "value": "new",
+        "label": "New installation",
+        "title": "Plan a new AV installation",
+        "pickName": "New installation",
+        "doneName": "AV installation"
+      },
+      {
+        "value": "upgrade",
+        "label": "Integrate or upgrade existing",
+        "title": "Integrate or upgrade existing AV",
+        "pickName": "Integrate or upgrade",
+        "doneName": "AV integration"
+      },
+      {
+        "value": "multi",
+        "label": "Multiple locations",
+        "title": "Plan AV across multiple locations",
+        "pickName": "Multiple locations",
+        "doneName": "multi-location AV"
+      },
+      {
+        "value": "expert",
+        "label": "Talk to an expert",
+        "title": "Talk to an AV specialist",
+        "pickName": "Talk to an expert",
+        "doneName": "consultation"
+      }
+    ],
+    "fields": [
+      {
+        "name": "space_type",
+        "label": "Type of space",
+        "type": "select",
+        "show": [
+          "new",
+          "upgrade",
+          "multi"
+        ],
+        "full": true,
+        "empty": "Not sure yet",
+        "options": [
+          "Meeting and boardrooms",
+          "Training and conference rooms",
+          "Huddle and collaboration spaces",
+          "Auditoriums and event spaces",
+          "Command and control rooms",
+          "Offices and reception areas",
+          "Mixed, several space types"
+        ]
+      },
+      {
+        "name": "rooms",
+        "label": "Number of rooms",
+        "type": "select",
+        "show": [
+          "new",
+          "upgrade",
+          "multi"
+        ],
+        "empty": "Select",
+        "options": [
+          "1",
+          "2 to 5",
+          "6 to 15",
+          "16 to 50",
+          "Over 50"
+        ]
+      },
+      {
+        "name": "sites",
+        "label": "Number of locations",
+        "type": "number",
+        "show": [
+          "multi"
+        ],
+        "placeholder": "2"
+      },
+      {
+        "name": "design_status",
+        "label": "Do you have an AV design?",
+        "type": "select",
+        "show": [
+          "new",
+          "multi"
+        ],
+        "empty": "Select",
+        "options": [
+          "Yes, design and equipment list ready",
+          "Yes, equipment already purchased",
+          "No, we need a design first"
+        ]
+      },
+      {
+        "name": "platform",
+        "label": "Meeting platform",
+        "type": "select",
+        "show": [
+          "new",
+          "upgrade",
+          "multi"
+        ],
+        "empty": "Not sure yet",
+        "options": [
+          "Microsoft Teams",
+          "Zoom",
+          "Webex",
+          "Google Meet",
+          "More than one"
+        ]
+      },
+      {
+        "name": "site_status",
+        "label": "Site status",
+        "type": "select",
+        "show": [
+          "new",
+          "upgrade",
+          "multi"
+        ],
+        "empty": "Select",
+        "options": [
+          "Fit-out not started",
+          "Fit-out underway",
+          "Space finished and in use"
+        ]
+      },
+      {
+        "name": "fitout",
+        "label": "Interior fit-out",
+        "type": "select",
+        "show": [
+          "new",
+          "multi"
+        ],
+        "empty": "Select",
+        "options": [
+          "Fit-out contractor appointed",
+          "Fit-out contractor not appointed yet",
+          "No fit-out, existing space"
+        ]
+      },
+      {
+        "name": "timeline",
+        "label": "Target completion",
+        "type": "select",
+        "show": [
+          "new",
+          "upgrade",
+          "multi"
+        ],
+        "empty": "Not fixed yet",
+        "options": [
+          "Within 1 month",
+          "1 to 3 months",
+          "3 to 6 months",
+          "Over 6 months"
+        ]
+      },
+      {
+        "name": "current_setup",
+        "label": "What equipment is there today, and what should it do?",
+        "type": "textarea",
+        "show": [
+          "upgrade"
+        ],
+        "full": true,
+        "placeholder": "e.g. existing display and speakers, want Teams video conferencing and one-touch control"
+      }
+    ],
+    "linkFields": [
+      "space_type"
+    ],
+    "detailsTitle": "Your details",
+    "messageLabel": "Anything else we should know?",
+    "messagePlaceholder": "Location, room sizes, users, existing equipment",
+    "page": "av-integration-installation",
+    "endpoint": "/api/lets-talk",
+    "submitText": "Get consultation",
+    "sendingText": "Sending…",
+    "smallText": "A GS IT AV specialist will review your request and reply with next steps.",
+    "errorText": "Sorry, your request did not send. Please try again, or call +971 4 578 6518.",
+    "doneTitle": "Thank you. Your request is in.",
+    "engineer": "AV specialist",
+    "againText": "Send another request"
+  }
+}

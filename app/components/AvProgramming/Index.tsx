@@ -1,0 +1,34 @@
+import BannerMain, { type FeatureItem as BannerData } from "@/app/components/common/Banner/BannerMain";
+import OverviewBento, { type BentoData } from "@/app/components/common/Sections/OverviewBento";
+import TrustedBy from "@/app/components/common/TrustedBy";
+import { TrustedbyData } from "@/app/components/common/data";
+// Column layout shared with the AV consulting page
+import FactorGroups, { type FactorGroupsData } from "@/app/components/AvConsultingDesign/Sections/FactorGroups";
+import SpaceCards, { type SpaceCardsData } from "@/app/components/AvConsultingDesign/Sections/SpaceCards";
+import ProcessOutputs, { type ProcessOutputsData } from "@/app/components/AvConsultingDesign/Sections/ProcessOutputs";
+import WhyCertified, { type WhyCertifiedData } from "@/app/components/AvConsultingDesign/Sections/WhyCertified";
+import FaqSection from "@/app/components/common/Faq/FaqSection";
+import EnquiryTabs from "@/app/components/common/Sections/EnquiryTabs";
+import type { EnquiryTabsData } from "@/app/components/common/Sections/enquiry";
+import { fillPortfolio } from "@/app/components/common/fillPortfolio";
+import rawData from "./data.json";
+
+const data = fillPortfolio(rawData);
+
+// AV installation & integration services page. Same layout family as the AV consulting page.
+const Index = () => (
+  <>
+    <BannerMain bannerData={data.bannerData as BannerData} descstyle="max-w-[62ch]" desktopOverlay />
+    <TrustedBy TrustedbyData={TrustedbyData} />
+    <OverviewBento data={data.overviewData as BentoData} variant={"subtitleBorder"} subtitleClass="max-w-[110ch]" />
+    <FactorGroups id="services" data={data.installationData as FactorGroupsData} variant={"subtitle"} subtitleClass="max-w-[110ch]" />
+    <FactorGroups data={data.integrationData as FactorGroupsData} variant={"default"} subtitleClass="max-w-[60ch]" />
+    <SpaceCards data={data.useCasesData as SpaceCardsData} variant={"default"} subtitleClass="max-w-[60ch]" />
+    <ProcessOutputs data={data.processData as ProcessOutputsData} variant={"subtitleBorder"} subtitleClass="max-w-[110ch]" />
+    <WhyCertified data={data.whyGsitData as WhyCertifiedData} variant={"default"} subtitleClass="max-w-[60ch]" />
+    <FaqSection faqHeaderData={data.faqHeaderData} faqData={data.faqHeaderData.faqData} variant={"default"} numberOfListLeft={5} />
+    <EnquiryTabs id="contact" data={data.ctaData as EnquiryTabsData} />
+  </>
+);
+
+export default Index;

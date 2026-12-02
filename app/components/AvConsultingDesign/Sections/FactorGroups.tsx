@@ -1,3 +1,4 @@
+/* eslint-disable @next/next/no-img-element */
 import SectionHeader from "@/app/components/common/Heading/SectionHeader";
 import CustomButton from "@/app/components/common/CustomButton";
 
@@ -7,19 +8,21 @@ export interface FactorGroupsData {
   highlightLast: number;
   subhead: string;
   groups: { label: string; items: { title: string; text: string }[] }[];
+  logos?: { text: string; brands: { name: string; logo: string }[] }; // platform logo strip under the columns (AV programming page)
   note?: { title?: string; text: string; button?: { text: string; href: string } }; // tinted band under the columns (AV installation page)
 }
 
 interface Props {
+  id?: string; // anchor for in-page links, e.g. a hero button
   data: FactorGroupsData;
   variant: "default" | "defaultBorder" | "subtitle" | "subtitleBorder";
   subtitleClass?: string;
 }
 
 // Design factors in columns: a group label chip, then each factor's title and one line
-export default function FactorGroups({ data, variant, subtitleClass }: Props) {
+export default function FactorGroups({ id, data, variant, subtitleClass }: Props) {
   return (
-    <section className="rounded-2xl bg-white py-82">
+    <section id={id} className="scroll-mt-4 rounded-2xl bg-white py-82">
       <div className="container">
         <SectionHeader data={data} variant={variant} subtitleClass={subtitleClass} />
 
@@ -36,6 +39,19 @@ export default function FactorGroups({ data, variant, subtitleClass }: Props) {
             </div>
           ))}
         </div>
+
+        {data.logos && (
+          <div className="mt-52 grid items-center gap-6 rounded-2xl bg-linear-to-r from-[#eef4fd] to-[#eaf1fc] p-6 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.4fr)] lg:gap-10">
+            <p className="max-w-[60ch] text-18 text-paragraph">{data.logos.text}</p>
+            <div className="grid grid-cols-2 items-center gap-x-6 gap-y-4 sm:grid-cols-4">
+              {data.logos.brands.map((b) => (
+                <div key={b.name} className="grid h-14 place-items-center">
+                  <img src={b.logo} alt={b.name} loading="lazy" className="h-auto max-h-10 w-auto max-w-full" />
+                </div>
+              ))}
+            </div>
+          </div>
+        )}
 
         {data.note && (
           <div className="mt-52 flex flex-col items-start gap-5 rounded-2xl bg-bgF5F9FC p-6 lg:flex-row lg:items-center lg:justify-between lg:gap-10">
