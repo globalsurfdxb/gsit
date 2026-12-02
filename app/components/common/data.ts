@@ -14,6 +14,8 @@ export const contactData = {
   phoneHref: "tel:+97145786518",
   email: "hello@gs-it.ae",
   emailHref: "mailto:hello@gs-it.ae",
+  address: ["GS IT (Global Surf IT Infrastructure)", "SIT Tower, Dubai Silicon Oasis", "P.O. Box 13653, Dubai, UAE"],
+  hours: ["Monday – Friday: 8:30am to 5:30pm", "Remote Support: Available 24/7"],
 };
  export const statsData = [
   { value: `${portfolioData.years}+`, label: "Years", description: "Serving the UAE businesses" },

@@ -3,7 +3,7 @@ import SectionHeader from "@/app/components/common/Heading/SectionHeader";
 export interface WhyItem {
   value: string;
   title: string;
-  text: string;
+  text?: string; // optional: a figure and its title are enough
 }
 
 export interface WhyDataType {
@@ -33,7 +33,7 @@ export default function WhyMetrics({ data, variant, subtitleClass }: Props) {
                 {item.value}
               </b>
               <h3 className="text-[18px] font-medium tracking-[-0.03em] text-[#111]">{item.title}</h3>
-              <p className="text-16 text-paragraph">{item.text}</p>
+              {item.text && <p className="text-16 text-paragraph">{item.text}</p>}
             </div>
           ))}
         </div>

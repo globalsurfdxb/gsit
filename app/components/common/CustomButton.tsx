@@ -4,6 +4,7 @@ import { useState, Fragment } from "react";
 import Link from "next/link";
 import { ArrowRight, CornerRightDown } from "lucide-react";  
 import { useLenis, type LenisContextType } from "@/app/components/common/Layout/LenisProvider";
+import LucideIcon from "@/app/components/common/LucideIcon";
 
 interface ButtonProps {
   text?: string;
@@ -14,6 +15,7 @@ interface ButtonProps {
   dark?: boolean;
   hoverBg?: string;
   className?:string
+  leadingIcon?: string; // lucide icon name shown before the text, e.g. "Phone"
 }
 
 function parseUppercaseTags(text: string) {
@@ -36,6 +38,7 @@ export default function CustomButton({
   text = "Button",
   href = "#",
   icon = "",
+  leadingIcon,
   hoverScroll = false,
   bgButton = "bg-primary",
   dark = false,
@@ -92,6 +95,7 @@ export default function CustomButton({
         } ${isPressed ? "opacity-100 scale-100" : "opacity-0 scale-75"}`}
       />
 
+      {leadingIcon && <LucideIcon name={leadingIcon} className="relative z-10 size-5 shrink-0" strokeWidth={1.2} />}
       <span className="first-letter:uppercase relative z-10 transition-colors duration-300 btntext text-18 !leading-[1] lg:!leading-[1.445] font-[500] lg:font-light">
         {parseUppercaseTags(text)}
       </span>
