@@ -5,7 +5,7 @@ import type { CataloguePhone } from "@/app/components/common/Sections/PhoneCatal
 const DEMO_URL = "/yealink-product-demo";
 const CONTACT_URL = "/contact-it-services-dubai";
 // Accessories have no product pages: every card asks for a quote
-const QUOTE_URL = "/get-a-quote-yealink-accessory";
+const QUOTE_URL = "/get-a-quote-yealink";
 const IMG = "/assets/images/yealink/accessories";
 
 export const bannerData = {
@@ -62,7 +62,12 @@ export const waysData = {
 };
 
 // "Used with" filter: room, phone, dect. "Type" filter: mic, sharing, module, connectivity.
-const accessory = (slug: string, a: Omit<CataloguePhone, "image" | "href">): CataloguePhone => ({ ...a, image: `${IMG}/${slug}.webp`, href: QUOTE_URL });
+// Each card's "Ask for a quote" opens the quote form with that accessory already ticked
+const accessory = (slug: string, a: Omit<CataloguePhone, "image" | "href">): CataloguePhone => ({
+  ...a,
+  image: `${IMG}/${slug}.webp`,
+  href: `${QUOTE_URL}?product=${encodeURIComponent(a.title)}`,
+});
 
 const accessories: CataloguePhone[] = [
   accessory("yealink-vcm36-w", {

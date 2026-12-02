@@ -1,4 +1,4 @@
-import { portfolioData } from "../common/data";
+import { portfolioData, contactData } from "../common/data";
 
 export interface ComparisonRow {
   id: string;
@@ -1683,8 +1683,8 @@ export const gettingStartedData = {
       number: "01",
       title: "Free Consultation",
       description:
-        "Call +971 4 578 6518 or submit the form. We discuss your setup, team size, and goals, then map what your business needs.",
-      phoneLink: "+97145786518",
+        `Call ${contactData.phone} or submit the form. We discuss your setup, team size, and goals, then map what your business needs.`,
+      phoneLink: contactData.phoneTel,
     },
     {
       id: "step-2",

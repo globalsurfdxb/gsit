@@ -4,6 +4,7 @@ import type { FilterCatalogueData } from "@/app/components/common/Sections/Filte
 import type { OptionCardsData } from "@/app/components/common/Sections/OptionCards";
 import { enquiryHref as enq, type EnquiryTabsData } from "@/app/components/common/Sections/enquiry";
 import { WL_IMG, wlHref } from "@/app/components/HuaweiProduct/products/wlan-shared";
+import { contactData } from "@/app/components/common/data";
 
 // Generated from huawei-partner-dubai/huawei-wlan-solutions/index.html
 
@@ -279,7 +280,7 @@ export const enquiryData: EnquiryTabsData = {
   submitText: "Send request",
   sendingText: "Sending…",
   smallText: "A GS IT network engineer will review your request and reply with next steps.",
-  errorText: "Sorry, your request did not send. Please try again, or call +971 4 578 6518.",
+  errorText: `Sorry, your request did not send. Please try again, or call ${contactData.phone}.`,
   doneTitle: "Thank you. Your request is in.",
   engineer: "network engineer",
   againText: "Send another request",

@@ -5,6 +5,16 @@
   projects: "4500",
   google_score:"4.8"
 }  
+
+// GS IT contact details used across pages. Change the number here and every page follows.
+// JSON data files use the {phone} and {phone_href} tokens instead (filled by fillPortfolio).
+export const contactData = {
+  phone: "+971 4 578 6518", // as displayed
+  phoneTel: "+97145786518", // digits only, for building links
+  phoneHref: "tel:+97145786518",
+  email: "hello@gs-it.ae",
+  emailHref: "mailto:hello@gs-it.ae",
+};
  export const statsData = [
   { value: `${portfolioData.years}+`, label: "Years", description: "Serving the UAE businesses" },
   { value: `${portfolioData.clients}+`, label: "Clients", description: "From SMEs to enterprises" },
