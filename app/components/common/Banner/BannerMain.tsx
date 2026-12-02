@@ -42,6 +42,7 @@ export interface FeatureItem {
   backgroundImage: string;
   backgroundImageAlt?: string;
   mobbanner: string;
+  mobbannerAlt?: string;
   keypoints?: string[]; // shown as a checklist under the description
   buttons: ButtonItem[];
   points?: PointsItem[];
@@ -150,7 +151,7 @@ export default function BannerMain({
       {/* Phones: image on top, fading into the content below. Tablet and up use the background image. */}
       {!productShot && bannerData.mobbanner && (
         <div className="relative md:hidden ">
-          <Image src={bannerData.mobbanner} width={300} height={400} alt="" className="w-full rounded-t-2xl " />
+          <Image src={bannerData.mobbanner} width={300} height={400} alt={bannerData.mobbannerAlt ?? ""} className="w-full rounded-t-2xl " />
           <div
             aria-hidden="true"
             className="pointer-events-none absolute inset-0 bottom-[-1px]"

@@ -219,7 +219,13 @@ export default function HowWeWork({
           <div className="mt-52 flex flex-col items-start justify-between gap-6 rounded-2xl bg-[#F5F8FC] p-6 lg:flex-row lg:items-center">
             <div className="min-w-0 flex-1">
               <h3 className="text-24 font-medium tracking-[-0.03em] text-primary">{after.title}</h3>
-              <p className="mt-3 text-18 text-paragraph">{withPlaceholders(after.text)}</p>
+              <p className="mt-3 text-18 text-paragraph">
+                {after.text.includes("<a ") ? (
+                  <span dangerouslySetInnerHTML={{ __html: after.text }} />
+                ) : (
+                  withPlaceholders(after.text)
+                )}
+              </p>
             </div>
             <CustomButton text={after.button} icon="ArrowRight" bgButton="bg-primary" dark href={after.href} className="shrink-0" />
           </div>

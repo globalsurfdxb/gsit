@@ -6,6 +6,7 @@
     "description": "GS IT designs and installs immersive room solutions that turn walls and floors into one responsive space. Guests step into your story while your staff runs each visit via intuitive controls.",
     "backgroundImage": "/assets/images/immersive-room/banner.jpeg",
     "mobbanner": "/assets/images/immersive-room/20.jpeg",
+    "mobbannerAlt": "Visitor experiencing an immersive projection room",
     "buttons": [
       {
         "text": "Explore room types",
@@ -63,12 +64,12 @@
       {
         "type": "image",
         "image": "/assets/images/immersive-room/overview1.jpeg",
-        "title": ""
+        "title": "Visitors exploring an immersive room with wall projections"
       },
       {
         "type": "image",
         "image": "/assets/images/immersive-room/overview2.jpeg",
-        "title": ""
+        "title": "Visitors viewing colourful projections in an immersive room"
       },
       {
         "type": "card",
@@ -134,7 +135,7 @@
         "image": "/assets/images/immersive-room/one.jpeg",
         "alt": "Single feature wall immersive room: one large projected image in front of the visitor",
         "disp": "A single wall in wide format",
-        "proj": "Blended projection or a fine-pitch LED wall",
+        "proj": "Blended projection or a fine-pitch <a href='/video-wall-solutions' class='font-semibold no-underline text-primary transition-colors duration-200 hover:text-[#4578FF]'>LED wall</a>",
         "sens": "Touch sensing on the wall as an option",
         "aud": "Stereo sound with one-touch tablet control",
         "fit": "Lobbies and brand walls in sales galleries. It adds an immersive moment to an existing space with little disruption."
@@ -471,7 +472,7 @@
           },
           "solution": {
             "title": "One contract covering AV, IT & content",
-            "text": "GS IT delivers the AV, network cabling, and content integration under one agreement.",
+            "text": "GS IT delivers the AV, <a href='/structured-cabling-company' class='font-semibold no-underline text-primary transition-colors duration-200 hover:text-[#4578FF]'>network cabling</a>, and content integration under one agreement.",
             "tagline": "One point of contact for support"
           }
         }
@@ -874,7 +875,7 @@
     ],
     "after": {
       "title": "After handover", 
-      "text": "Immersive rooms integrate edge-blended projectors, playback servers, and interactive sensors that may drift over time. An AV AMC is mandatory to maintain optical accuracy and protect your investment.",
+      "text": "Immersive rooms integrate edge-blended projectors, playback servers, and interactive sensors that may drift over time. An <a href='/it-amc-dubai' class='font-semibold no-underline text-primary transition-colors duration-200 hover:text-[#4578FF]'>AV AMC</a> is mandatory to maintain optical accuracy and protect your investment.",
       "button": "Learn more about AV AMC",
       "href": "#contact"
     }
@@ -981,22 +982,22 @@
         {
           "title": "Boardroom AV",
           "description": "Executive rooms with clear audio at each seat.",
-          "href": "/"
+          "href": "/boardroom-av-solutions"
         },
         {
           "title": "Video Conferencing",
           "description": "Meeting rooms that join calls with a single tap.",
-          "href": "/"
+          "href": "/video-conferencing-solutions"
         },
         {
           "title": "Structured Cabling",
           "description": "Copper and fiber cabling tested to standards.",
-          "href": "/"
+          "href": "/structured-cabling-company"
         },
         {
           "title": "Network Infrastructure",
           "description": "Switching and Wi-Fi sized for heavy video traffic.",
-          "href": "/"
+          "href": "/switching-and-routing-solutions"
         }
       ]
     },
@@ -1014,7 +1015,7 @@
       "system":
         "Occupancy detection activates the AV rack from standby and triggers the opening scene.",
       "image": "/assets/images/immersive-room/rt1.jpeg",
-      "alt": "Visitor walking into a three-wall projection room showing a coastal scene"
+      "alt": "Visitor entering an immersive room with coastal projections"
     },
     {
       "label": "Welcome",
@@ -1023,7 +1024,7 @@
       "system":
         "Show control triggers a named scene: lighting, content and audio change together.",
       "image": "/assets/images/immersive-room/rt2.jpeg",
-      "alt": "Host greeting a visitor beside the touch panel in the projection room"
+      "alt": "Host demonstrating immersive room controls"
     },
     {
       "label": "Full Surround",
@@ -1032,7 +1033,7 @@
       "system":
         "Media servers play synchronized outputs. Blending and warping merge every projector into one picture.",
       "image": "/assets/images/immersive-room/rt3.jpeg",
-      "alt": "Visitor standing in the centre of the room as the coastal scene wraps all three surfaces in bright daylight"
+      "alt": "Visitor experiencing panoramic coastal projections"
     },
     {
       "label": "Touch & Explore",
@@ -1041,7 +1042,7 @@
       "system":
         "Depth cameras or LiDAR sensors map each gesture and pass it to the media server in real time.",
       "image": "/assets/images/immersive-room/rt4.jpeg",
-      "alt": "Visitor touching the side wall and triggering a ripple effect on the projected scene"
+      "alt": "Visitor interacting with a projected display"
     },
     {
       "label": "Sound That Moves",
@@ -1050,7 +1051,7 @@
       "system":
         "Audio processing places sound across zoned speakers to match the action on the walls.",
       "image": "/assets/images/immersive-room/rt5.jpeg",
-      "alt": "A wave crashing on the left wall with sound travelling from the nearby speaker as the visitor watches"
+      "alt": "Ocean wave projection inside an immersive room"
     },
     {
       "label": "Exit & Insight",
@@ -1059,7 +1060,7 @@
       "system":
         "Supported platforms record each session's dwell time and touch activity for later review.",
       "image": "/assets/images/immersive-room/rt6.jpeg",
-      "alt": "One visitor walking out while a colleague reviews visitor analytics on the wall-mounted touch panel"
+      "alt": "Visitor reviewing an immersive room experience"
     }
   ]
 }

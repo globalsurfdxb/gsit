@@ -26,7 +26,6 @@ const jsonLd = [
     {
         "@context": "https://schema.org",
         "@type": "FAQPage",
-        "@id": `${pageUrl}#faq`,
         mainEntity: faqHeaderData.faqData.map((faq) => ({
             "@type": "Question",
             name: faq.question,
