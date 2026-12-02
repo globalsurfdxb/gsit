@@ -4,6 +4,7 @@ import TrustedBy from "@/app/components/common/TrustedBy";
 import { TrustedbyData } from "@/app/components/common/data";
 // Column layout shared with the AV consulting page
 import FactorGroups, { type FactorGroupsData } from "@/app/components/AvConsultingDesign/Sections/FactorGroups";
+import BenefitGrid, { type BenefitGridData } from "@/app/components/AvConsultingDesign/Sections/BenefitGrid";
 import SpaceCards, { type SpaceCardsData } from "@/app/components/AvConsultingDesign/Sections/SpaceCards";
 import ProcessOutputs, { type ProcessOutputsData } from "@/app/components/AvConsultingDesign/Sections/ProcessOutputs";
 import WhyCertified, { type WhyCertifiedData } from "@/app/components/AvConsultingDesign/Sections/WhyCertified";
@@ -21,9 +22,9 @@ const Index = () => (
     <BannerMain bannerData={data.bannerData as BannerData} descstyle="max-w-[62ch]" desktopOverlay />
     <TrustedBy TrustedbyData={TrustedbyData} />
     <OverviewBento data={data.overviewData as BentoData} variant={"subtitleBorder"} subtitleClass="max-w-[110ch]" />
-    <FactorGroups id="services" data={data.installationData as FactorGroupsData} variant={"subtitle"} subtitleClass="max-w-[110ch]" />
-    <FactorGroups data={data.integrationData as FactorGroupsData} variant={"default"} subtitleClass="max-w-[60ch]" />
-    <SpaceCards data={data.useCasesData as SpaceCardsData} variant={"default"} subtitleClass="max-w-[60ch]" />
+    <FactorGroups id="programming" data={data.installationData as FactorGroupsData} variant={"subtitle"} subtitleClass="max-w-[110ch]" />
+    <BenefitGrid data={data.principlesData as BenefitGridData} variant={"default"} subtitleClass="max-w-[56ch] lg:max-w-[40ch] 3xl:max-w-[60ch]" />
+     <SpaceCards data={data.useCasesData as SpaceCardsData} variant={"default"} subtitleClass="max-w-[60ch]" />
     <ProcessOutputs data={data.processData as ProcessOutputsData} variant={"subtitleBorder"} subtitleClass="max-w-[110ch]" />
     <WhyCertified data={data.whyGsitData as WhyCertifiedData} variant={"default"} subtitleClass="max-w-[60ch]" />
     <FaqSection faqHeaderData={data.faqHeaderData} faqData={data.faqHeaderData.faqData} variant={"default"} numberOfListLeft={5} />
