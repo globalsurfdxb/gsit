@@ -60,7 +60,7 @@ export const rightFitData = {
     {
       titleLine1: "Designed for",
       titleLine2: "Long-Term Value",
-      "description": "Equipment selected with compatibility, maintenance and future upgrades in mind to protect your investment.",
+      "description": "Equipment selected with compatibility, <a href='/it-amc-dubai' class='font-medium no-underline text-primary transition-colors duration-200 hover:text-[#4578FF]'>maintenance</a> and future upgrades in mind to protect your investment.",
       "featured": false,
       "pattern": false
     },
@@ -97,7 +97,7 @@ export const rightFitData = {
         "Turn a compact room into a ready-to-use space for quick catch-ups, interviews and focused hybrid calls.",
       idealFor: "Daily stand-ups, interviews, quick client calls",
       image: "/assets/images/meetingroom/rc1.jpeg", // update path / CDN
-      imageAlt: "Huddle room with wall display and video bar",
+      imageAlt: "Huddle room setup with video conferencing display and integrated audio",
       features: [
         { icon: "/assets/images/icons/userroundgroup.svg", title: "Make room for people", text: "Keep the table clear and equipment compact." },
         { icon: "Laptop", title: "Include remote colleagues", text: "Frame seats close to the screen and capture quiet voices." },
@@ -134,7 +134,7 @@ export const rightFitData = {
         "A room for five to eight people to share updates, meet customers and work through ideas together.",
       idealFor: "Team meetings, project reviews, client discussions",
       image: "/assets/images/meetingroom/rc2.jpeg",
-      imageAlt: "Small meeting room with oval table and wall display",
+      imageAlt: "Small meeting room with conference table and wall-mounted display",
       features: [
         { icon: "Volume2", title: "Hear the whole table", text: "Make voices clear at both the near and far seats." },
         { icon: "Cable", title: "Welcome guests easily", text: "Support the way staff and visiting presenters connect." },
@@ -156,7 +156,7 @@ export const rightFitData = {
         {
           title: "Brainstorming & project reviews",
           text: "A small project team shares designs, compares ideas and works through feedback on the same screen.",
-          support: "Easy content sharing, with an interactive display and saved whiteboard notes when annotation is part of the work.",
+          support: "Easy content sharing, with an <a href='/interactive-display-solutions' class='font-medium no-underline text-primary transition-colors duration-200 hover:text-[#4578FF]'>interactive display</a> and saved whiteboard notes when annotation is part of the work.",
         },
       ],
     },
@@ -170,7 +170,7 @@ export const rightFitData = {
         "A room for nine to twelve people to review work across departments, present to stakeholders and run collaborative sessions.",
       idealFor: "Department meetings, hybrid workshops, presentations",
       image: "/assets/images/meetingroom/rc3.jpeg",
-      imageAlt: "Medium conference room with long table and wall display",
+      imageAlt: "Medium conference room with integrated meeting room technology",
       features: [
         { icon: "Armchair", title: "Reach every seat", text: "Plan microphone coverage for a longer table." },
         { icon: "/assets/images/icons/scale.svg", title: "Keep faces and content visible", text: "Balance camera framing with presentation sightlines." },
@@ -206,7 +206,7 @@ export const rightFitData = {
         "A boardroom for thirteen to twenty people, built for leadership discussions, formal reviews and meetings across locations.",
       idealFor: "Board meetings, leadership reviews, executive presentations",
       image: "/assets/images/meetingroom/rc4.jpeg",
-      imageAlt: "Boardroom with long table and dual wall displays",
+      imageAlt: "Executive boardroom with dual displays and video conferencing equipment",
       features: [
         { icon: "Volume2", title: "Give every voice equal presence", text: "Cover long tables and quieter speakers consistently." },
         { icon: "MonitorCheck", title: "Make remote attendance natural", text: "Plan camera views for the table, speaker and presentation." },
@@ -242,7 +242,7 @@ export const rightFitData = {
         "For audiences of twenty-one or more, or rooms with changing layouts, start with how the space will be used.",
       idealFor: "Town halls & presentations, large-scale training sessions",
       image: "/assets/images/meetingroom/rc5.jpeg",
-      imageAlt: "Training room with tables, wall display and ceiling projector",
+      imageAlt: "Training room with presentation display and ceiling projector",
       features: [
         { icon: "AudioLines", title: "Reach the back of the room", text: "Keep speech clear and content readable for the full audience." },
         { icon: "Blend", title: "Connect presenters and participants", text: "Support questions as well as the presentation." },
@@ -402,7 +402,7 @@ export const roomWalkthroughData = {
     "Experience a modern meeting room setup and see how technology works at every stage.", 
   image: "/assets/images/meetingroom/roomw.jpeg", 
   imageAlt:
-    "Isometric view of a modern boardroom with display screens and conferencing equipment",
+    "New Office IT Setup in Dubai",
   steps: [
     {
       label: "Outside the door",
@@ -470,7 +470,7 @@ items: [
   {
     icon: "CalendarSearch",
     title: "Calendar-synced scheduling",
-    text: "Door panels sync with Microsoft 365 or Google Workspace, and occupancy sensors release no-show bookings.",
+    text: "Door panels sync with <a href='/microsoft-365-migration-service' class='font-medium no-underline text-primary transition-colors duration-200 hover:text-[#4578FF]'>Microsoft 365</a> or Google Workspace, and occupancy sensors release no-show bookings.",
     outcome: "No double bookings, and real data on how rooms are used.",
   },
   {
@@ -482,7 +482,7 @@ items: [
   {
     icon: "Cast",
     title: "Wireless sharing and BYOD",
-    text: "Share a screen without cables or apps, or run the call from your own laptop on the room's camera and mics.",
+    text: "<a href='/wireless-presentation' class='font-medium no-underline text-primary transition-colors duration-200 hover:text-[#4578FF]'>Share a screen without cables or apps</a>, or run the call from your own laptop on the room's camera and mics.",
     outcome: "Presenters switch in seconds, with no cable hunt.",
   },
   {
@@ -783,7 +783,7 @@ export const whyChooseUsData = {
       { icon: "ShieldCheck", title: "Tested system", description: "Racks and rooms tested before you use them" },
       { icon: "FileText", title: "User manuals", description: "For the people who use and manage the rooms" },
       { icon: "User", title: "Staff & admin training", description: "For the people who use and manage the rooms" },
-      { icon: "Headset", title: "AV AMC contract", description: "Get 24/7 remote help desk access and SLA-backed onsite support with AMC." },
+      { icon: "Headset", title: "AV AMC contract", description: "Get 24/7 <a href='/remote-it-support-dubai' class='font-medium no-underline text-primary transition-colors duration-200 hover:text-[#4578FF]'>remote help desk</a> access and SLA-backed onsite support with AMC." },
     ],
   },
 };

@@ -5,10 +5,12 @@ import { useEffect, useState } from "react";
 import SectionTag from "@/app/components/common/SectionTag";
 import HeadingTag from "@/app/components/common/HeadingTag"; 
 import CustomButton from "../CustomButton";
+import Image from "next/image";
  
 
 export interface FeatureItem { 
     backgroundImage: string;
+    backgroundImageAlt?: string;
     mobbanner: string;
     tag: string;
     heading: string;
@@ -42,16 +44,25 @@ export default function FooterCta({ data,descclass ,sectionspace="" }: ctaProps)
   return (
     <section
       className={`min-h-[60dvh] xl:min-h-[81.913dvh] flex items-center   w-full bg-cover  rounded-2xl relative overflow-hidden   ${isMobile ? 'bg-top':'bg-right'}`}
-    style={{
+    style={data.backgroundImageAlt ? undefined : {
         backgroundImage: `url('${isMobile ? data.mobbanner : data.backgroundImage}')`,
       }}
     >  
+      {data.backgroundImageAlt && (
+        <Image
+          src={isMobile ? data.mobbanner : data.backgroundImage}
+          alt={data.backgroundImageAlt}
+          fill
+          sizes="100vw"
+          className={`object-cover ${isMobile ? "object-top" : "object-right"}`}
+        />
+      )}
       {/* White behind the text, fading to transparent on the right (desktop) */}
       <div className="hidden md:block absolute inset-0 bg-linear-to-r from-white from-40% via-white/80 via-60% to-transparent" />
        
      <div className="md:hidden absolute rounded-2xl bottom-[-1px] h-[70%] w-full bg-[linear-gradient(0deg,#fff_0%,#ffffffc7_50.61%,#ffffffc9_39.61%,#fff0_88.38%)]"
      ></div>
-      <div className="container  rounded-2xl">
+      <div className="container relative z-[1] rounded-2xl">
         <div className="" >
           <div className={`${sectionspace} py-52 relative w-fit`}>
             <div className="relative flex flex-col gap-6 2xl:gap-6">

@@ -54,7 +54,11 @@ export default function ProcessStepCard({ step, hasUrl, boxheight }: ProcessStep
             hasUrl ? "group-hover:text-primary" : ""
           }`}
         >
-          {step.description}
+          {step.description.includes("<a ") ? (
+            <span dangerouslySetInnerHTML={{ __html: step.description }} />
+          ) : (
+            step.description
+          )}
         </p>
       </div>
     </div>

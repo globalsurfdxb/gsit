@@ -40,6 +40,7 @@ export interface FeatureItem {
   description: string;
   bannercta?: string;
   backgroundImage: string;
+  backgroundImageAlt?: string;
   mobbanner: string;
   keypoints?: string[]; // shown as a checklist under the description
   buttons: ButtonItem[];
@@ -166,9 +167,20 @@ export default function BannerMain({
         style={
           productShot
             ? undefined
-            : ({ "--banner-bg": `url('${bannerData.backgroundImage}')` } as React.CSSProperties)
+            : bannerData.backgroundImageAlt
+              ? undefined
+              : ({ "--banner-bg": `url('${bannerData.backgroundImage}')` } as React.CSSProperties)
         }
       >
+      {!productShot && bannerData.backgroundImageAlt && (
+        <Image
+          src={bannerData.backgroundImage}
+          alt={bannerData.backgroundImageAlt}
+          fill
+          sizes="100vw"
+          className="hidden rounded-2xl object-cover object-right md:block"
+        />
+      )}
       {productShot ? (
         <div
           aria-hidden="true"
@@ -207,7 +219,7 @@ export default function BannerMain({
 
       
       <div
-        className={`container rounded-b-2xl lg:rounded-b-2xl md:!bg-none md:!bg-transparent ${productShot ? "" : darkMode ? "bg-[#0f4aa0]" : "bg-white"}`}
+        className={`container relative z-[1] rounded-b-2xl lg:rounded-b-2xl md:!bg-none md:!bg-transparent ${productShot ? "" : darkMode ? "bg-[#0f4aa0]" : "bg-white"}`}
         style={{
           backgroundImage: productShot
             ? "none"

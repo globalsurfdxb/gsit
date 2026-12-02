@@ -50,7 +50,7 @@ export const BannerFormItem = {
     "From structured cabling and endpoint security to meeting room AV, we precisely manage every project phase through planning, supply, installation, testing, and handover. Once live, our ongoing AMC plans protect your workplace with uninterrupted IT operations.",
   ],
   image: "/assets/images/new-office-it-setup/main.jpeg",
-  imageAlt: "Modern open-plan office with workstations and greenery",
+  imageAlt: "New Office IT Setup Soutions",
 };
 export const servicesGridData = {
   tag: "Our Services",
@@ -319,52 +319,62 @@ faqData: [
   {
     question: "What does a new office IT setup include?",
     answer:
-      "A new office IT setup in Dubai typically includes structured cabling, secure Wi-Fi, network infrastructure, workstation installation, firewall protection, cloud or server integration, IP telephony, CCTV, and access control systems. GS IT also covers planning, implementation, testing, and ongoing support, helping businesses build a reliable and scalable IT environment from day one.",
+      "A complete new office IT setup covers planning and design, structured cabling, network switching, Wi-Fi, firewall and internet, servers or cloud services, laptops and other endpoints, IP telephony, meeting-room AV, and CCTV and access control where required. It also includes the configuration, integration, testing, documentation, and handover that turn installed equipment into a working office.",
   },
   {
-    question: "Does GS IT help relocate our existing office IT setup?",
+    question: "What should be planned before setting up IT for a new office?",
     answer:
-      "Yes, GS IT provides office IT relocation services in Dubai for businesses moving to a new workspace. This includes safely disconnecting systems, relocating servers and network equipment, reinstalling hardware, reconfiguring networks, and testing performance. The focus is on minimizing downtime and ensuring business continuity during the office move.",
+      "Before setting up office IT in Dubai, plan headcount and growth, the floor plan and desk layout, comms-room location, power and cooling, internet providers, meeting spaces, security zones, the cloud and identity platform, and which existing equipment will be reused. Settling these decisions early ensures the new office IT infrastructure setup accounts for proper cable routes and rack capacity before the fit-out design is frozen.",
   },
   {
-    question: "What industries do you serve for office IT setup?",
+    question: "When should we bring an IT partner into a new office project?",
     answer:
-      "GS IT delivers office IT setup services for a wide range of industries, including healthcare, education, hospitality, banking, retail, real estate, warehousing, and manufacturing. Each business IT setup is designed to industry-specific needs, ensuring secure connectivity, smooth communication, regulatory compliance, and dependable day-to-day operations.",
+      "As early as possible, ideally when the floor plan is still being finalized. Cable containment, floor boxes, comms-room ventilation, and power are far easier to plan when designing an IT setup for new office spaces than trying to retrofit them after ceilings and partitions are built.",
   },
   {
-    question: "Can you help relocate or upgrade an existing office IT system?",
+    question: "Who should manage a complete office technology deployment?",
     answer:
-      "Yes, GS IT helps businesses relocate, modernize, or upgrade their existing office IT infrastructure. Services may include server upgrades, Wi-Fi optimization, network enhancements, cybersecurity improvements, and cloud integration. Whether expanding or moving offices, GS IT ensures your IT systems remain efficient, secure, and ready for future growth.",
+      "One accountable partner should manage the entire office technology setup, ideally brought on board before fit-out plans are finalized. That partner owns the architecture, coordinates the specialist trades and signs off end-to-end testing, which closes the integration gaps that occur when cabling, networking, AV, and security are sourced from separate vendors.",
   },
   {
-    question: "How long does a new office IT setup take in Dubai?",
+    question: "How long does a new office IT setup take?",
     answer:
-      "The timeline for a new office IT setup in Dubai depends on the office size, number of employees, and technical requirements. Small office installations may take only a few days, while larger setups require more planning and deployment time. GS IT evaluates your requirements to provide a realistic project timeline.",
+      "It depends on office size, the systems involved, equipment lead times, the ISP connection date, and the fit-out program. GS IT confirms a schedule after the site survey and aligns the office IT setup schedule to your target move-in date.",
   },
   {
-    question: "Do you provide end-to-end office IT setup services?",
+    question: "What is the cost of setting up branch office IT in Dubai?",
     answer:
-      "Yes, GS IT offers end-to-end office IT setup services in Dubai, covering everything from consultation and infrastructure planning to networking, structured cabling, cybersecurity, cloud solutions, and post-installation support. Businesses benefit from a single IT partner that manages the complete setup process efficiently and professionally.",
+      "The cost of setting up branch office IT in Dubai depends on user count, floor area, required hardware redundancy, and specific security or AV standards. When setting up a branch office in Dubai, specialized office IT solutions are tailored to your spatial layout, existing corporate standards, and operational scale.",
   },
   {
-    question: "Can you set up Wi-Fi and network security for a new office?",
+    question: "What are the key things required for new office IT setup projects?",
     answer:
-      "Absolutely. GS IT provides secure Wi-Fi setup and network security solutions for new offices in Dubai. Services include wireless network planning, firewall configuration, secure authentication, encryption, and threat prevention. This helps businesses maintain fast, reliable internet access while protecting sensitive company data from cyber threats.",
+      "The primary things required for new office IT setup success include approved floor plans, ISP Internet delivery, structured network cabling, secure rack containment, endpoint hardware, and coordinated project management across all tech trades.",
   },
   {
-    question: "How often should office IT systems be upgraded?",
+    question: "What should be tested before an office goes live?",
     answer:
-      "Most office IT systems should be reviewed every 3–5 years, depending on business growth and technology demands. Hardware upgrades, software updates, and cybersecurity improvements should happen regularly to maintain performance and security. A proactive IT infrastructure upgrade helps reduce downtime and supports long-term productivity.",
+      "An office IT setup Dubai deployment requires rigorous validation: test every cabling point, Wi-Fi coverage across the floor, internet speed and failover, firewall rules, printing, voice calls, video conferencing, CCTV recording, door access, and a full employee sign-in on a real device. Testing should mirror how people will use the office on their first day.",
   },
   {
-    question: "Does GS IT provide setups for small offices and startups?",
+    question: "What documentation do we receive at handover?",
     answer:
-      "Yes, GS IT offers office IT setup solutions for small businesses and startups in Dubai. Services are scalable and designed to match your budget, covering networking, secure Wi-Fi, communication systems, cybersecurity, and IT infrastructure. The setup can also grow alongside your business as operational needs expand.",
+      "A comprehensive handover pack with as-built drawings, rack layouts, the IP and VLAN plan, an asset register, configuration records, and admin credentials delivered securely. This ensures your team or a support partner can manage your new office IT setup smoothly following go-live.",
   },
   {
-    question: "Is cybersecurity included in GS IT office setup IT packages?",
+    question: "Is a new office IT setup different from IT relocation?",
     answer:
-      "Yes, cybersecurity is an important part of GS IT’s office IT setup services. Packages may include firewall installation, secure Wi-Fi, access controls, antivirus protection, and data security measures. Businesses can also choose advanced cybersecurity solutions to strengthen protection against evolving digital threats and operational risks.",
+      "Yes. A new office setup designs and builds the technology environment for a space, while IT relocation focuses on moving existing equipment and systems with minimal downtime. Many moves need both: a new design for the new space, and a planned move of the equipment worth keeping.",
+  },
+  {
+    question: "Do CCTV systems in a new Dubai office need SIRA approval?",
+    answer:
+      "Depending on the type of premises, CCTV and security systems in Dubai may need to meet SIRA requirements. GS IT's SIRA-approved engineers design and install CCTV to those requirements where they apply, as part of the same project as the network.",
+  },
+  {
+    question: "What happens after the office goes live?",
+    answer:
+      "Your in-house team can run the office using the handover pack, or GS IT can continue to support it. Ongoing support is arranged separately, for example through an IT AMC.",
   },
 ],
 };

@@ -11,7 +11,7 @@ import FaqSection from "@/app/components/common/Faq/FaqSection";
 import TechnicalComponents from "../common/ServicesCard";
 import WhyChooseUs from "../common/WhyChooseUsSection";
 
-import { TrustedbyData, testimonialsData } from "@/app/components/common/data";
+import { testimonialsData } from "@/app/components/common/data";
 
 import {
   bannerData,
@@ -29,6 +29,7 @@ import {
   AvCertificateData,
   challengesData,
   amcData,
+  videoConferencingTrustedByData,
 } from "./data";
 import AuthorisedPartners from "@/app/components/common/Sections/AuthorisedPartners";
 import ChallengesSection from "./Sections/Challenges";
@@ -45,7 +46,7 @@ const Index = () => {
           "pt-[320px]   pb-4 md:py-[82px]  lg:py-[80px] 2xl:py-[128px]  3xl:py-[130px]"
         }
       />
-      <TrustedBy TrustedbyData={TrustedbyData} />
+      <TrustedBy TrustedbyData={videoConferencingTrustedByData} />
       <Overview rightFitData={rightFitData} variant={"subtitleBorder"} />
 
       <OurCustomizedSolutions
