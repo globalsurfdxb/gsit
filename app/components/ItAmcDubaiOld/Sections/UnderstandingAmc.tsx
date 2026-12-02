@@ -3,6 +3,7 @@
 import SectionTag from "@/app/components/common/SectionTag";
 import HeadingTag from "@/app/components/common/HeadingTag";  
 
+import Link from "next/link";
 import Image from "next/image";
 import VideoPlayer from "@/app/components/common/VideoPlayer";
 import { useRef, useEffect, useState } from "react";
@@ -18,7 +19,12 @@ interface vdata {
  tag: string;
     heading: string;
     highlightLast: number;
-    description: string;
+    description: {
+        beforeLink: string;
+        linkText: string;
+        linkHref: string;
+        afterLink: string;
+    };
     image: string;
     imageAlt: string;
     stats: {
@@ -67,8 +73,13 @@ export default function UnderstandingAmc({ data,videodata}: SliderKnowledgeInsig
                 />
               </div>
               <p className="text-paragraph text-18 max-w-[64ch]">
-                {data.description}
+                {data.description.beforeLink}
+                <Link href={data.description.linkHref}>
+                  {data.description.linkText}
+                </Link>
+                {data.description.afterLink}
               </p>
+             
             </div>
             <VideoPlayer {...videodata} />
           </div>

@@ -3,12 +3,14 @@
 import SectionTag from "@/app/components/common/SectionTag";
 import HeadingTag from "@/app/components/common/HeadingTag";
 
+import Link from "next/link";
 import Image, { StaticImageData } from "next/image";
 import VideoPlayer from "@/app/components/common/VideoPlayer";
 import { useRef, useEffect, useState } from "react";
 interface vdata {
   thumbnail: string;
   mobthumbnail: string;
+  mobthumbnailAlt?: string;
   videoUrl: string;
   label: string;
 }
@@ -17,7 +19,12 @@ interface BlogCardProps {
   tag: string;
   heading: string;
   highlightLast: number;
-  description: string;
+  description: {
+    beforeLink: string;
+    linkText: string;
+    linkHref: string;
+    afterLink: string;
+  };
   image: string;
   imageAlt: string;
   stats: {
@@ -71,7 +78,16 @@ export default function UnderstandingAmc({
                   titlebrake="lg:hidden"
                 />
               </div>
-              <p className="text-paragraph text-18">{data.description}</p>
+              <p className="text-paragraph text-18">
+                {data.description.beforeLink}
+                <Link
+                  href={data.description.linkHref}
+                  className="font-medium text-primary underline-offset-2 hover:opacity-80"
+                >
+                  {data.description.linkText}
+                </Link>
+                {data.description.afterLink}
+              </p>
             </div>
 
             <div className="flex w-full min-w-0 flex-1">

@@ -47,7 +47,10 @@ const ServiceSubCard: React.FC<{ card: FeatureCard }> = ({ card }) => {
           <h4 className="text-[18px] font-medium text-primary tracking-[-0.03em] leading-[1.7777]">
             {card.title}
           </h4>
-          <p className="text-18  text-paragraph">{card.description}</p>
+          <p
+            className="text-18 text-paragraph"
+            dangerouslySetInnerHTML={{ __html: card.description }}
+          />
         </div>
         <hr className="text-color-border my-3 lg:my-4" />
         <ul className="flex flex-col gap-4">
