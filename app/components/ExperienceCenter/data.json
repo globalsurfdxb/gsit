@@ -512,8 +512,8 @@
     ],
     "cta": "Book a consultation",
     "ctaHref": "mailto:hello@gs-it.ae",
-    "secondaryCta": "+971 4 578 6518",
-    "secondaryCtaHref": "tel:+97145786518"
+    "secondaryCta": "{phone}",
+    "secondaryCtaHref": "{phone_href}"
   },
 
   "relatedData": {

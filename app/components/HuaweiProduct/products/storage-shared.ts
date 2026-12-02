@@ -1,5 +1,6 @@
 import type { QualItem } from "@/app/components/common/Sections/Quals";
 import { enquiryHref as enq, type EnquiryTabsData } from "@/app/components/common/Sections/enquiry";
+import { contactData } from "@/app/components/common/data";
 
 // Content shared by the Huawei data storage pages (/store/storage/huawei/*)
 
@@ -115,7 +116,7 @@ export const stEnquiry = (o: { page: string; product: string; heading: string; h
     submitText: "Send request",
     sendingText: "Sending…",
     smallText: "A GS IT storage engineer will review your request and reply with next steps.",
-    errorText: "Sorry, your request did not send. Please try again, or call +971 4 578 6518.",
+    errorText: `Sorry, your request did not send. Please try again, or call ${contactData.phone}.`,
     doneTitle: "Thank you. Your request is in.",
     engineer: "storage engineer",
     againText: "Send another request",

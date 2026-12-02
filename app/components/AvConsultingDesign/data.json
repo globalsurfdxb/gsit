@@ -666,7 +666,7 @@
     "submitText": "Send request",
     "sendingText": "Sending…",
     "smallText": "A GS IT AV consultant will review your request and reply with next steps.",
-    "errorText": "Sorry, your request did not send. Please try again, or call +971 4 578 6518.",
+    "errorText": "Sorry, your request did not send. Please try again, or call {phone}.",
     "doneTitle": "Thank you. Your request is in.",
     "engineer": "AV consultant",
     "againText": "Send another request"

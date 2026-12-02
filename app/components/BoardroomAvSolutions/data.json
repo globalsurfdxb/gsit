@@ -951,8 +951,8 @@
     ],
     "cta": "Talk to an AV specialist",
     "ctaHref": "/",
-    "secondaryCta": "+971 4 578 6518",
-    "secondaryCtaHref": "tel:+97145786518"
+    "secondaryCta": "{phone}",
+    "secondaryCtaHref": "{phone_href}"
   },
   "relatedServicesData": {
     "tag": "Related Services",

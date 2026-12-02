@@ -1,4 +1,4 @@
- import { portfolioData } from "../common/data";
+ import { portfolioData, contactData } from "../common/data";
 
 export const bannerData = {
   tag: "Meeting Room Solutions Dubai, UAE · Since 2013 ",
@@ -843,8 +843,8 @@ export const consultationData = {
   ],
   contact: {
     prefix: "Prefer to talk now?",
-    phone: "+971 4 578 6518",
-    phoneHref: "tel:+97145786518",
+    phone: contactData.phone,
+    phoneHref: contactData.phoneHref,
     email: "hello@gs-it.ae",
   },
   form: {

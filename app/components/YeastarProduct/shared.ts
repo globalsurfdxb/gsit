@@ -1,3 +1,4 @@
+import { contactData } from "@/app/components/common/data";
 // Content shared by every Yeastar product page
 
 export const STORE = "/store/ip-pbx/yeastar";
@@ -39,7 +40,7 @@ export const ctaDefaults = {
   highlightLast: 1,
   button: { text: "Book a Consultation", href: "/contact-it-services-dubai" },
   contacts: [
-    { icon: "Phone", label: "Call our Dubai office", value: "+971 4 578 6518", href: "tel:+97145786518" },
+    { icon: "Phone", label: "Call our Dubai office", value: contactData.phone, href: contactData.phoneHref },
     { icon: "Mail", label: "Email the team", value: "hello@gs-it.ae", href: "mailto:hello@gs-it.ae" },
     { icon: "MapPin", label: "Visit us", value: "SIT Tower, Dubai Silicon Oasis" },
   ],
