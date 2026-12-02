@@ -59,8 +59,14 @@ export const sectionthreeData = {
   tag: "Understanding 360° IT AMC Dubai",
   heading: "One Contract One Partner.\n Complete Peace of Mind.",
   highlightLast: 4,
-  description:
-    "An IT Annual Maintenance Contract (AMC) is a structured support agreement that keeps your entire IT infrastructure running smoothly. Servers, networking, end-user devices, firewalls, and cloud platforms are maintained, monitored, and supported year around for a single predictable monthly fee. No surprise invoices, no chasing vendors, no gaps in coverage.",
+  description: {
+    beforeLink:
+      "An IT Annual Maintenance Contract (AMC) is a structured support agreement that keeps your entire IT infrastructure running smoothly. Servers, networking, end-user devices, ",
+    linkText: "firewalls",
+    linkHref: "/next-generation-firewall",
+    afterLink:
+      ", and cloud platforms are maintained, monitored, and supported year around for a single predictable monthly fee. No surprise invoices, no chasing vendors, no gaps in coverage.",
+  },
   image: "/assets/images/itamc/uit.jpg",
   imageAlt: "GS IT team member at work",
   stats: [
@@ -68,7 +74,7 @@ export const sectionthreeData = {
       id: 1,
       type: "image" as const,
       image: "/assets/images/itamc/amc-team.jpg",
-      alt: "Global Surf IT team",
+      alt: "GS IT IT AMC support team providing technical assistance",
     },
     {
       id: 2,
@@ -98,7 +104,7 @@ export const sectionthreeData = {
       id: 6,
       type: "image" as const,
       image: "/assets/images/itamc/amc-team-2.jpg",
-      alt: "Global Surf IT engineers",
+      alt: "IT support engineers managing business IT systems",
     },
   ],
 };
@@ -215,7 +221,7 @@ export const AMC_DOMAINS_DATA = {
         {
           title: "Cloud & Cybersecurity",
           description:
-            "Administration and protection of cloud platforms, identities, endpoints, email and core cybersecurity controls under one managed framework.",
+            "Administration and protection of cloud platforms, identities, <a href='/endpoint-security' class='font-medium text-primary  underline-offset-2 hover:opacity-80'>endpoints</a>, <a href='/email-security' class='font-medium text-primary underline-offset-2 hover:opacity-80'>email</a> and core cybersecurity controls under one managed framework.",
           features: [
             "Microsoft 365",
             "Cloud Services",
@@ -378,6 +384,7 @@ export const onePartnerData = {
     {
       id: "gs-it",
       logo: "/assets/images/gs-logos/gs-it.svg",
+      alt: "GS IT Logo",
       title: "Managed IT Services",
       description: "Helpdesk, infrastructure, servers and day-to-day support",
       gradient:
@@ -386,6 +393,7 @@ export const onePartnerData = {
     {
       id: "gs-av",
       logo: "/assets/images/gs-logos/gs-av.svg",
+      alt: "GS AV Logo",
       title: "Enterprise Audio-Visual",
       description: "Meeting rooms, displays and conferencing systems",
       gradient:
@@ -394,6 +402,7 @@ export const onePartnerData = {
     {
       id: "gs-security",
       logo: "/assets/images/gs-logos/gs-it-security.svg",
+      alt: "GS IT Security Logo",
       title: "ELV & Physical Security",
       description: "Network security and SIRA-approved ELV systems.",
       gradient:
@@ -402,6 +411,7 @@ export const onePartnerData = {
     {
       id: "gs-digital",
       logo: "/assets/images/gs-logos/gs-digital.svg",
+      alt: "GS Digital Logo",
       title: "Digital Transformation",
       description: "Digital assets, business application and AI",
       gradient:
@@ -419,6 +429,7 @@ export const onePartnerData = {
 export const videoData = {
   thumbnail: "/assets/images/itamc/video-thumb.jpeg",
   mobthumbnail: "/assets/images/itamc/mob-video-thumb.jpg",
+  mobthumbnailAlt: "IT AMC engineer monitoring business server infrastructure",
   videoUrl: "/assets/videos/itamcmain.mp4",
   // videoUrl: "https://www.youtube.com/embed/2kVbUEsn8uk?si=wc77rvXdgdY6whzA",
   label: "Watch The IT AMC Overview",
@@ -759,11 +770,11 @@ export const pricingData = [
   },
 ];
 export const TrustedbyData = [
-  { src: "/assets/images/itamc/partner1.svg", alt: "" },
-  { src: "/assets/images/itamc/partner2.svg", alt: "" },
-  { src: "/assets/images/itamc/partner3.svg", alt: "" },
+  { src: "/assets/images/itamc/partner1.svg", alt: "Partner company logo" },
+  { src: "/assets/images/itamc/partner2.svg", alt: "Partner company logo" },
+  { src: "/assets/images/itamc/partner3.svg", alt: "Partner company logo" },
   { src: "/assets/images/itamc/partner4.svg", alt: "" },
-  { src: "/assets/images/itamc/partner5.svg", alt: "" },
+  { src: "/assets/images/itamc/partner5.svg", alt: "Partner company logo" },
   { src: "/assets/images/itamc/partner6.svg", alt: "" },
   { src: "/assets/images/itamc/partner7.svg", alt: "" },
   { src: "/assets/images/itamc/partner8.svg", alt: "" },
@@ -911,6 +922,7 @@ export const SectionNineData = {
 export const seeITData = {
   thumbnail: "/assets/images/itamc/itamcthumb2.jpg",
   mobthumbnail: "/assets/images/itamc/itamcthumb2mob.jpg",
+  mobthumbnailAlt: "IT AMC engineer inspecting server and network equipment",
   videoUrl: "/assets/videos/itamc.mp4",
   // videoUrl: "https://www.youtube.com/embed/2kVbUEsn8uk?si=wc77rvXdgdY6whzA",
   label: "See Our IT AMC in Action",
@@ -1106,13 +1118,13 @@ export const relatedServicesHeaderData = {
     {
       icon: "BriefcaseBusiness",
       title: "Managed IT Services",
-      href: "/services/managed-it",
+      href: "/managed-it-services-dubai",
       featured: true,
     },
     {
       icon: "ShieldCheck",
       title: "Cybersecurity Solutions",
-      href: "/services/cybersecurity",
+      href: "/cyber-security-solutions-dubai",
       featured: false,
     },
     {
@@ -1124,7 +1136,7 @@ export const relatedServicesHeaderData = {
     {
       icon: "Cloud",
       title: "Cloud Solutions",
-      href: "/services/cloud",
+      href: "/azure-cloud-solutions",
       featured: false,
     },
   ],
@@ -1261,7 +1273,8 @@ export const teamAccreditationData = {
     {
       id: "av-engineers",
       title: "AV Engineers",
-      description: "Meeting rooms, displays and conferencing",
+      description:
+        "<a href='/meeting-room-solutions' class='font-medium text-primary hover:opacity-80'>Meeting rooms</a>, displays and <a href='/video-conferencing-solutions' class='font-medium text-primary underline underline-offset-2 hover:opacity-80'>conferencing</a>",
       icon:"/assets/images/itamc/engineers/av-engineer.svg"
     },
     {
@@ -1303,92 +1316,92 @@ export const teamAccreditationData = {
     partners: [
       {
         id: "p-1",
-        name: "Microsoft Certified Professional",
+        name: "Microsoft Certified Professional accreditation",
         imageSrc: "/assets/images/itamc/certificates/Frame 7.svg",
       },
       {
         id: "p-2",
-        name: "Cisco Certified",
+        name: "Cisco Certified networking accreditation",
         imageSrc: "/assets/images/itamc/certificates/Frame 5.svg",
       },
       {
         id: "p-3",
-        name: "Dell Technologies Partner",
+        name: "Dell Technologies Partner accreditation",
         imageSrc: "/assets/images/itamc/certificates/Frame 16.svg",
       },
       {
         id: "p-4",
-        name: "SIRA Approved",
+        name: "SIRA-approved security systems accreditation",
         imageSrc: "/assets/images/itamc/certificates/Frame 3.svg",
       },
       {
         id: "p-5",
-        name: "Huawei HCIE",
+        name: "Huawei Certified ICT Expert accreditation",
         imageSrc: "/assets/images/itamc/certificates/Frame 8.svg",
       },
       {
         id: "p-6",
-        name: "Cisco CCNA",
+        name: "Cisco Certified Network Associate accreditation",
         imageSrc: "/assets/images/itamc/certificates/Frame 12.svg",
       },
       {
         id: "p-7",
-        name: "Sophos Endpoint & SASE Partner",
+        name: "Sophos Endpoint and SASE Partner certification",
         imageSrc: "/assets/images/itamc/certificates/Frame 13.svg",
       },
       {
         id: "p-8",
-        name: "Q-SYS Certified",
+        name: "Q-SYS Certified AV professional accreditation",
         imageSrc: "/assets/images/itamc/certificates/Frame 14.svg",
       },
       {
         id: "p-9",
-        name: "Crestron Certified Programmer",
+        name: "Crestron Certified Programmer accreditation",
         imageSrc: "/assets/images/itamc/certificates/Frame 1.svg",
       },
       {
         id: "p-10",
-        name: "Partner Badge 10",
+        name: "Quest Security Guardian - Certified Professional badge",
         imageSrc: "/assets/images/itamc/certificates/Frame 4.svg",
       },
       {
         id: "p-11",
-        name: "Partner Badge 11",
+        name: "Yealink Pro Audio Technician Certification",
         imageSrc: "/assets/images/itamc/certificates/Frame 9.svg",
       },
       {
         id: "p-12",
-        name: "Sophos Platform Partner",
+        name: "Sophos Platform Partner certification",
         imageSrc: "/assets/images/itamc/certificates/Frame 10.svg",
       },
       {
         id: "p-13",
-        name: "Partner Badge 13",
+        name: "Acronis Academy Cloud Tech Professional Microsoft 365 certification",
         imageSrc: "/assets/images/itamc/certificates/Frame 2.svg",
       },
       {
         id: "p-14",
-        name: "Partner Badge 14",
+        name: "HPE Aruba Networking Certified Associate – Network Security certification",
         imageSrc: "/assets/images/itamc/certificates/Frame 6.svg",
       },
       {
         id: "p-15",
-        name: "Sophos Firewall Architect",
+        name: "Sophos Firewall Architect certification",
         imageSrc: "/assets/images/itamc/certificates/Frame 11.svg",
       },
       {
         id: "p-16",
-        name: "Fortinet Certified Professional",
+        name: "Fortinet Certified Professional accreditation",
         imageSrc: "/assets/images/itamc/certificates/Frame-18.svg",
       },
       {
         id: "p-17",
-        name: "Partner Badge 17",
+        name: "Acronis Cloud Tech Associate Advanced Security certification",
         imageSrc: "/assets/images/itamc/certificates/Frame 17.svg",
       },
       {
         id: "p-18",
-        name: "Microsoft Azure Certified",
+        name: "Microsoft Azure Certified accreditation",
         imageSrc: "/assets/images/itamc/certificates/Frame 15.svg",
       },
     ],
