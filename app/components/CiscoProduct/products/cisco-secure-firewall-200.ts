@@ -5,11 +5,11 @@ import { STORE, storeCrumbs, heroButtons } from "../shared";
 export const firewall200: LogitechProductData = {
   slug: "cisco-secure-firewall-200",
   seo: {
-    title: "Logitech MeetUp 2 Dubai | All-in-One Compact Video Bar | GS IT",
-    description: "An all-in-one USB video bar for huddle and small rooms with a 4K camera, six beamforming microphones and AI audio and video features.",
+    title: "Buy Cisco Secure Firewall 200 Series in Dubai | GS IT",
+    description: "Buy Cisco Secure Firewall 200 Series firewalls in Dubai: fanless desktop units with SD-WAN, intrusion prevention and VPN.",
   },
-  name: "Logitech MeetUp 2",
-  sku: "960-001681",
+  name: "Secure Firewall 200 Series",
+  sku: "",
   image: "",
  heroData: {
   crumbs: [
