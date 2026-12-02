@@ -100,7 +100,7 @@ export default function OverviewBento({ data, variant, subtitleClass }: Props) {
                     <span className={`block ${isDark ? "opacity-70" : "opacity-50"}`}>{tile.dim}</span>
                   </h3>
                   {tile.text.map((t, j) => (
-                    <p key={j} className={`text-16 ${isDark ? "text-white/80" : "text-paragraph"}`}>
+                    <p key={j} className={`text-16 ${isDark ? "text-white/80" : "text-paragraphlte"}`}>
                       {t}
                     </p>
                   ))}
