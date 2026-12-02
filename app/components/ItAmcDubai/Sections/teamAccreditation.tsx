@@ -189,6 +189,7 @@ export const TeamAccreditationSection: React.FC<
                     <Image
                       src={role.icon}
                       alt=""
+                      aria-hidden="true"
                       width={32}
                       height={32}
                       className="h-8 w-8"
@@ -207,9 +208,10 @@ export const TeamAccreditationSection: React.FC<
                 <h3 className="mb-2 md:3 text-24-medium tracking-[-0.03em] text-primary md:mb-4">
                   {role.title}
                 </h3>
-                <p className="m-0 max-w-[339px] text-18 leading-[1.444] text-paragraph ">
-                  {role.description}
-                </p>
+                <p
+                  className="m-0 max-w-[339px] text-18 leading-[1.444] text-paragraph"
+                  dangerouslySetInnerHTML={{ __html: role.description }}
+                />
               </li>
             );
           })}

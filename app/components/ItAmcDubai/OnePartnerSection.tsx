@@ -6,6 +6,7 @@ import Image from "next/image";
 export interface PartnerCard {
   id: string;
   logo: string;
+  alt: string;
   title: string;
   description: string;
   gradient: string;
@@ -63,7 +64,7 @@ export const OnePartnerSection: React.FC<OnePartnerSectionProps> = ({
               <div className="w-full ">
                 <Image
                   src={card.logo}
-                  alt={card.title}
+                  alt={card.alt}
                   width={32}
                   height={32}
                   className="w-auto h-[32px] "

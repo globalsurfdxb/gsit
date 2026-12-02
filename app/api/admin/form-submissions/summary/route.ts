@@ -10,20 +10,59 @@ export async function GET(request: NextRequest) {
 
   try {
     await connectDB();
-    const [total, groupedStatuses, groupedCategories, topPages, recent] = await Promise.all([
-      FormSubmission.countDocuments(),
-      FormSubmission.aggregate([{ $group: { _id: "$status", count: { $sum: 1 } } }]),
-      FormSubmission.aggregate([{ $group: { _id: "$category", count: { $sum: 1 } } }]),
+    const params = request.nextUrl.searchParams;
+    const start = params.get("start");
+    const end = params.get("end");
+    const bucket = params.get("bucket") === "month" ? "month" : "day";
+    const datePattern = /^\d{4}-\d{2}-\d{2}$/;
+    if (!start || !end || !datePattern.test(start) || !datePattern.test(end)) {
+      return NextResponse.json({ message: "A valid start and end date are required" }, { status: 400 });
+    }
+    const startDate = new Date(`${start}T00:00:00.000Z`);
+    const endDate = new Date(`${end}T00:00:00.000Z`);
+    if (
+      !Number.isFinite(startDate.valueOf()) ||
+      !Number.isFinite(endDate.valueOf()) ||
+      startDate.toISOString().slice(0, 10) !== start ||
+      endDate.toISOString().slice(0, 10) !== end ||
+      startDate > endDate
+    ) {
+      return NextResponse.json({ message: "The selected date range is invalid" }, { status: 400 });
+    }
+    const exclusiveEnd = new Date(endDate);
+    exclusiveEnd.setUTCDate(exclusiveEnd.getUTCDate() + 1);
+    const match = { submittedAt: { $gte: startDate, $lt: exclusiveEnd } };
+    const dateFormat = bucket === "month" ? "%Y-%m" : "%Y-%m-%d";
+    const [total, groupedStatuses, groupedCategories, topPages, recent, timeline, topProducts] = await Promise.all([
+      FormSubmission.countDocuments(match),
+      FormSubmission.aggregate([{ $match: match }, { $group: { _id: "$status", count: { $sum: 1 } } }]),
+      FormSubmission.aggregate([{ $match: match }, { $group: { _id: "$category", count: { $sum: 1 } } }]),
       FormSubmission.aggregate([
+        { $match: match },
         { $group: { _id: "$pageUrl", count: { $sum: 1 } } },
         { $sort: { count: -1, _id: 1 } },
         { $limit: 5 },
       ]),
-      FormSubmission.find()
+      FormSubmission.find(match)
         .select("category formKey pageUrl contact.name contact.email status submittedAt")
         .sort({ submittedAt: -1 })
         .limit(8)
         .lean(),
+      FormSubmission.aggregate([
+        { $match: match },
+        { $group: { _id: { $dateToString: { format: dateFormat, date: "$submittedAt", timezone: "UTC" } }, count: { $sum: 1 } } },
+        { $sort: { _id: 1 } },
+      ]),
+      FormSubmission.aggregate([
+        { $match: match },
+        { $unwind: "$answers" },
+        { $unwind: "$answers.value" },
+        { $match: { "answers.key": { $regex: "^(product|interest|model)", $options: "i" }, "answers.value": { $type: "string" } } },
+        { $group: { _id: { $trim: { input: "$answers.value" } }, count: { $sum: 1 } } },
+        { $match: { _id: { $ne: "" } } },
+        { $sort: { count: -1, _id: 1 } },
+        { $limit: 5 },
+      ]),
     ]);
 
     const statuses = Object.fromEntries(groupedStatuses.map((item) => [item._id, item.count]));
@@ -34,6 +73,8 @@ export async function GET(request: NextRequest) {
       statuses,
       categories,
       topPages: topPages.map((item) => ({ pageUrl: item._id, count: item.count })),
+      timeline: timeline.map((item) => ({ date: item._id, count: item.count })),
+      topProducts: topProducts.map((item) => ({ name: item._id, count: item.count })),
       recent,
     });
   } catch (error) {

@@ -20,6 +20,7 @@ interface sectionSixData {
 interface seeitDatatype {
    thumbnail: string;
     mobthumbnail: string;
+    mobthumbnailAlt?: string;
     videoUrl: string;
     label: string;
 }
