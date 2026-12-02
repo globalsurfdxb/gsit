@@ -45,6 +45,7 @@ export default function EnquiryTabs({ data, id = "start" }: { data: EnquiryTabsD
   const prefilled = useRef<{ field: string; value: string } | null>(null); // model set by the last button click
 
   const current = data.tabs.find((t) => t.value === tab)!;
+  const photo = !!data.image; // background-photo layout
   const fields = data.fields.filter(
     (f) =>
       f.show.includes(tab) &&
@@ -203,6 +204,16 @@ export default function EnquiryTabs({ data, id = "start" }: { data: EnquiryTabsD
             </select>
             <ChevronDown aria-hidden="true" strokeWidth={1} className="pointer-events-none absolute right-3.5 top-1/2 size-[18px] -translate-y-1/2 text-[#8a97ad]" />
           </div>
+        ) : f.type === "textarea" ? (
+          <textarea
+            id={fid}
+            name={f.name}
+            rows={2}
+            value={value}
+            onChange={(e) => set(f.name, e.target.value)}
+            placeholder={f.placeholder}
+            className={`${input} resize-y`}
+          />
         ) : (
           <input
             id={fid}
@@ -224,7 +235,18 @@ export default function EnquiryTabs({ data, id = "start" }: { data: EnquiryTabsD
   };
 
   return (
-    <section id={id} aria-labelledby={`${id}-heading`} className="scroll-mt-8 rounded-2xl bg-white py-82">
+    <section
+      id={id}
+      aria-labelledby={`${id}-heading`}
+      className={`scroll-mt-8 rounded-2xl bg-white py-82 ${photo ? "relative isolate overflow-hidden" : ""}`}
+    >
+      {photo && (
+        <>
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src={data.image} alt="" aria-hidden="true" loading="lazy" className="absolute inset-0 -z-10 hidden h-full w-full object-cover lg:block" />
+          <div aria-hidden="true" className="absolute inset-0 -z-10 hidden bg-linear-to-r from-white from-35% via-white/85 via-50% to-white/0 lg:block" />
+        </>
+      )}
       <div className="container grid items-start gap-8 lg:grid-cols-[1fr_1.2fr] lg:gap-14">
         {/* CTA copy */}
         <div className="grid gap-4 lg:sticky lg:top-8">
@@ -232,24 +254,50 @@ export default function EnquiryTabs({ data, id = "start" }: { data: EnquiryTabsD
           <div id={`${id}-heading`}>
             <HeadingTag as="h2" text={data.heading} highlightLast={data.highlightLast} />
           </div>
-          <ol className="mt-2 grid list-none gap-2.5 p-0">
-            {data.steps.map((step, i) => (
-              <li key={i} className="grid grid-cols-[28px_1fr] items-start gap-3 text-[15.5px] text-paragraph">
-                <b className="grid size-7 place-items-center rounded-lg bg-primary text-[13px] font-medium text-white">{i + 1}</b>
-                <span>{step}</span>
-              </li>
-            ))}
-          </ol>
-          <p className="mt-1 border-t border-[#e3e8f0] pt-4 text-[14.5px] text-paragraph">{data.note}</p>
-          {data.glance && (
-            <p className="rounded-xl bg-bgF5F9FC px-4 py-3 text-[14.5px] text-paragraph">
-              <b className="font-medium text-[#111]">{data.glance.strong}</b> {data.glance.text}
-            </p>
+          {photo ? (
+            <>
+              {/* Large step numbers, then the note above a rule and a plain glance line */}
+              <ol className="mt-4 grid max-w-[46ch] list-none gap-5 p-0">
+                {data.steps.map((step, i) => (
+                  <li key={i} className="grid grid-cols-[auto_1fr] items-baseline gap-3 text-18 text-primary">
+                    <b className="text-[24px] font-normal">{String(i + 1).padStart(2, "0")}</b>
+                    <span>{step}</span>
+                  </li>
+                ))}
+              </ol>
+              <p className="mt-2 border-b border-[#d3d3d3] pb-4 text-18 text-primary">{data.note}</p>
+              {data.glance && (
+                <p className="text-18 text-paragraph">
+                  <b className="font-medium text-[#111]">{data.glance.strong}</b> {data.glance.text}
+                </p>
+              )}
+            </>
+          ) : (
+            <>
+              <ol className="mt-2 grid list-none gap-2.5 p-0">
+                {data.steps.map((step, i) => (
+                  <li key={i} className="grid grid-cols-[28px_1fr] items-start gap-3 text-[15.5px] text-paragraph">
+                    <b className="grid size-7 place-items-center rounded-lg bg-primary text-[13px] font-medium text-white">{i + 1}</b>
+                    <span>{step}</span>
+                  </li>
+                ))}
+              </ol>
+              <p className="mt-1 border-t border-[#e3e8f0] pt-4 text-[14.5px] text-paragraph">{data.note}</p>
+              {data.glance && (
+                <p className="rounded-xl bg-bgF5F9FC px-4 py-3 text-[14.5px] text-paragraph">
+                  <b className="font-medium text-[#111]">{data.glance.strong}</b> {data.glance.text}
+                </p>
+              )}
+            </>
           )}
         </div>
 
         {/* Form card */}
-        <div className="rounded-2xl border border-[#ebf2fd] bg-[#f6fbff] p-5 sm:p-7 lg:p-8">
+        <div
+          className={`rounded-2xl p-5 sm:p-7 lg:p-8 ${
+            photo ? "border border-white/70 bg-white/80 backdrop-blur-md" : "border border-[#ebf2fd] bg-[#f6fbff]"
+          }`}
+        >
           {status === "done" ? (
             <div role="status" className="grid justify-items-start gap-4 py-6">
               <span className="grid size-12 place-items-center rounded-full bg-[#eef8f0] text-[#0a7a1e]">
@@ -268,7 +316,10 @@ export default function EnquiryTabs({ data, id = "start" }: { data: EnquiryTabsD
           ) : (
             <form ref={formRef} onSubmit={onSubmit} noValidate aria-labelledby={`${id}-form-title`} className="grid gap-5">
               <div className="flex flex-wrap items-center justify-between gap-3">
-                <h3 id={`${id}-form-title`} className="text-[20px] font-medium tracking-[-0.02em] text-[#111]">
+                <h3
+                  id={`${id}-form-title`}
+                  className={photo ? "text-24 font-normal tracking-[-0.02em] text-primary" : "text-[20px] font-medium tracking-[-0.02em] text-[#111]"}
+                >
                   {current.title}
                 </h3>
                 {source && (
@@ -366,14 +417,16 @@ export default function EnquiryTabs({ data, id = "start" }: { data: EnquiryTabsD
               ))}
               <input type="hidden" name="source_button" value={source} />
 
-              <div className="flex flex-col gap-3 sm:flex-row sm:items-center">
+              <div className={photo ? "grid gap-3 text-center" : "flex flex-col gap-3 sm:flex-row sm:items-center"}>
                 <button
                   type="submit"
                   disabled={status === "sending"}
-                  className="inline-flex w-full shrink-0 items-center justify-center gap-2 whitespace-nowrap rounded-[15px] border border-primary bg-primary px-7 py-3.5 text-16 font-medium text-white transition-colors hover:bg-[#152d7a] disabled:cursor-wait disabled:opacity-60 sm:w-auto"
+                  className={`inline-flex w-full shrink-0 items-center justify-center gap-2 whitespace-nowrap rounded-[15px] border border-primary bg-primary px-7 py-3.5 text-16 font-medium text-white transition-colors hover:bg-[#152d7a] disabled:cursor-wait disabled:opacity-60 ${
+                    photo ? "" : "sm:w-auto"
+                  }`}
                 >
                   {status === "sending" ? data.sendingText : data.submitText}
-                  <ArrowRight strokeWidth={1} className="size-5" aria-hidden="true" />
+                  {!photo && <ArrowRight strokeWidth={1} className="size-5" aria-hidden="true" />}
                 </button>
                 <p className="text-[13px] text-paragraph">{data.smallText}</p>
               </div>
