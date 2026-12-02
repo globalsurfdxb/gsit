@@ -31,6 +31,7 @@ export interface PhoneCatalogueDataType {
   };
   countLabel?: string; // "Showing 3 of 13 <countLabel>", default "new phones"
   bestForLabel?: string; // label before each card's bestFor line, default "Best for"
+  linkLabel?: string; // link at the foot of each card, default "View product"
   empty: { text: string; link: string; href: string };
   data: CataloguePhone[];
 }
@@ -146,7 +147,7 @@ export default function PhoneCatalogue({ data, variant, subtitleClass }: Props) 
                         <b className="font-medium text-[#111]">{data.bestForLabel ?? "Best for"}</b> {p.bestFor}
                       </p>
                       <Link href={p.href} className="mt-auto inline-flex items-center gap-1.5 pt-2 text-[14.5px] font-medium text-primary hover:underline">
-                        View product <ArrowRight strokeWidth={1} className="size-4" />
+                        {data.linkLabel ?? "View product"} <ArrowRight strokeWidth={1} className="size-4" />
                       </Link>
                     </div>
                   </article>

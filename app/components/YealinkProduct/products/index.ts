@@ -30,6 +30,10 @@ import { uvc40E2 } from "./yealink-uvc40-e2";
 import { uvc86 } from "./yealink-uvc86";
 import { mvcS50MicrosoftTeamsSystem } from "./yealink-mvc-s50-microsoft-teams-system";
 import { mvcS80MicrosoftTeamsSystem } from "./yealink-mvc-s80-microsoft-teams-system";
+import { roompanelE2 } from "./yealink-roompanel-e2";
+import { roompanelPlusE2 } from "./yealink-roompanel-plus-e2";
+import { roomsensor } from "./yealink-roomsensor";
+import { roomsensorPro } from "./yealink-roomsensor-pro";
 
 // Every Yealink product page, keyed by its URL slug. Add new products here.
 export const yealinkProducts: Record<string, YealinkProductData> = {
@@ -64,4 +68,8 @@ export const yealinkProducts: Record<string, YealinkProductData> = {
   [uvc40E2.slug]: uvc40E2,
   [uvc86.slug]: uvc86,
   [mvcS80MicrosoftTeamsSystem.slug]: mvcS80MicrosoftTeamsSystem,
+  [roompanelE2.slug]: roompanelE2,
+  [roompanelPlusE2.slug]: roompanelPlusE2,
+  [roomsensor.slug]: roomsensor,
+  [roomsensorPro.slug]: roomsensorPro,
 };

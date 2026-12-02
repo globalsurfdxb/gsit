@@ -153,7 +153,7 @@ export default function BannerMain({
           <Image src={bannerData.mobbanner} width={300} height={400} alt="" className="w-full rounded-t-2xl " />
           <div
             aria-hidden="true"
-            className="pointer-events-none absolute inset-0"
+            className="pointer-events-none absolute inset-0 bottom-[-1px]"
             style={{
               backgroundImage: darkMode
                 ? "linear-gradient(0deg, #0f4aa0 0%, #0f4aa0a6 25%, #0f4aa000 60%)"

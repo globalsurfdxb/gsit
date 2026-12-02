@@ -1,0 +1,929 @@
+{
+  "bannerData": {
+    "tag": "AV services · Dubai",
+    "heading": "AV annual maintenance contract in Dubai \n so your rooms keep working like day one",
+    "highlightLast": 8,
+    "description": "Your AV worked perfectly at handover. An AV AMC from GS IT keeps it that way: a dedicated AV engineer who knows your rooms, scheduled preventive maintenance, helpdesk support and onsite fixes, all under one annual contract.",
+    "backgroundImage": "/assets/images/av-annual-maintenance/banner.jpeg",
+    "mobbanner": "/assets/images/av-annual-maintenance/mob-banner.jpeg",
+    "buttons": [
+      {
+        "text": "Compare AMC plans",
+        "icon": "ArrowRight",
+        "bgButton": "bg-primary",
+        "dark": true,
+        "href": "#plans"
+      },
+      {
+        "text": "Request an AMC proposal",
+        "icon": "ArrowRight",
+        "bgButton": "bg-white",
+        "dark": false,
+        "href": "#enq=new&src=Hero%3A+Request+an+AMC+proposal"
+      }
+    ],
+    "points": [
+      {
+        "value": "{years}+ years",
+        "desc": "delivering AV in the UAE"
+      },
+      {
+        "value": "1,500+",
+        "desc": "clients served"
+      },
+      {
+        "value": "{employees}+",
+        "desc": "in-house specialists"
+      },
+      {
+        "value": "10 minutes",
+        "desc": "remote response target on every AMC ticket"
+      }
+    ]
+  },
+  "overviewData": {
+    "tag": "Why AV needs an AMC",
+    "heading": "AV rarely breaks on day one.\n It drifts after handover.",
+    "highlightLast": 4,
+    "subhead": "A platform update changes a camera driver. A microphone battery holds half its charge. A setting gets changed and never changed back. None of it shows at handover. All of it shows in the middle of an important meeting.",
+    "layout": "five",
+    "data": [
+      {
+        "variant": "dark",
+        "title": "Fewer failures in front of people",
+        "dim": "Why maintenance matters",
+        "text": [
+          "A failed room is rarely an expensive repair. It is a board call that starts late, a client who cannot hear you, or an event that runs on backup. Preventive maintenance finds those faults first, and turns unplanned AV costs into one predictable annual fee."
+        ]
+      },
+      {
+        "variant": "light",
+        "title": "Platform updates",
+        "dim": "Software",
+        "text": [
+          "Teams, Zoom and device firmware change often. Untested updates break working rooms."
+        ]
+      },
+      {
+        "variant": "light",
+        "title": "Wear and consumables",
+        "dim": "Hardware",
+        "text": [
+          "Lamps, batteries, cables and connectors degrade with daily use."
+        ]
+      },
+      {
+        "variant": "light",
+        "title": "Configuration drift",
+        "dim": "Settings",
+        "text": [
+          "Well-meant changes to audio or control settings undo the original tuning."
+        ]
+      },
+      {
+        "variant": "light",
+        "title": "Network changes",
+        "dim": "Infrastructure",
+        "text": [
+          "AV runs on your network. A switch or VLAN change can take a room offline."
+        ]
+      }
+    ]
+  },
+  "coverageData": {
+    "tag": "What's covered",
+    "heading": "One contract.\n Everything your rooms need.",
+    "highlightLast": 4,
+    "subhead": "Every AV AMC covers the approved devices in your rooms, confirmed during an onboarding site audit. These are the services that come with it.",
+    "tabs": [
+      {
+        "icon": "CalendarCheck",
+        "title": "Preventive maintenance",
+        "text": "Find faults before your users do.",
+        "items": [
+          {
+            "title": "Scheduled site visits",
+            "text": "Onsite visits to inspect, test and service every approved device."
+          },
+          {
+            "title": "Remote health checks",
+            "text": "Regular remote checks that catch faults between visits."
+          },
+          {
+            "title": "Configuration backups",
+            "text": "Control and audio settings backed up, so a failed unit is restored fast."
+          }
+        ]
+      },
+      {
+        "icon": "Headset",
+        "title": "Support and issue fixing",
+        "text": "Fast help, remote first, onsite when needed.",
+        "items": [
+          {
+            "title": "Helpdesk support",
+            "text": "Report issues by call, live chat, WhatsApp, email or portal."
+          },
+          {
+            "title": "Remote diagnosis",
+            "text": "Response and troubleshooting within 10 minutes, by priority."
+          },
+          {
+            "title": "Onsite issue fixing",
+            "text": "An engineer attends site when a remote fix is not enough."
+          }
+        ]
+      },
+      {
+        "icon": "Users",
+        "title": "Dedicated GS IT team",
+        "text": "A named engineer, backed by our AV team.",
+        "items": [
+          {
+            "title": "Dedicated AV engineer",
+            "text": "A named engineer who learns your rooms, devices and users."
+          },
+          {
+            "title": "Team lead escalation",
+            "text": "A clear path to the AV team lead and management."
+          },
+          {
+            "title": "Consultation and training",
+            "text": "Free AV consultation and user training for your team."
+          }
+        ]
+      },
+      {
+        "icon": "FileText",
+        "title": "Governance and reporting",
+        "text": "A clear record of every room and ticket.",
+        "items": [
+          {
+            "title": "Inventory and labelling",
+            "text": "Every approved device recorded and labelled in an asset register."
+          },
+          {
+            "title": "Monthly reports",
+            "text": "Ticket summaries, asset and visit reports, full support history."
+          },
+          {
+            "title": "OEM coordination",
+            "text": "Warranty and repair claims handled with manufacturers for you."
+          }
+        ]
+      }
+    ],
+    "equipment": {
+      "title": "Equipment we maintain",
+      "text": "From the display wall to the rack behind it. Models and quantities are confirmed during the site audit.",
+      "items": [
+        "Projectors and displays",
+        "Video walls and LED",
+        "Video conferencing",
+        "Control systems and touch panels",
+        "DSP and audio processing",
+        "Loudspeakers and amplifiers",
+        "Dante and AVB audio networks",
+        "Signal extension and AV-over-IP",
+        "KVM and remote access",
+        "Media servers",
+        "Lighting and show control",
+        "Racks, mounts and cabling"
+      ]
+    },
+    "note": {
+      "strong": "Clear scope from day one.",
+      "text": "Electrical works, new installations, and hardware, software or subscriptions are quoted separately. Devices or rooms added later are evaluated and added by agreement.",
+      "button": {
+        "text": "What is not included",
+        "href": "#faq-scope"
+      }
+    }
+  },
+  "plansData": {
+    "tag": "AMC plans",
+    "heading": "Three plans.\n Pick the cover your rooms need.",
+    "highlightLast": 6,
+    "subhead": "Every plan includes a dedicated AV engineer, helpdesk and remote support, AV inventory and monthly reporting. They differ in how often we visit and how much onsite cover you get.",
+    "plans": [
+      {
+        "title": "Basic",
+        "text": "For rooms in steady, moderate use that need planned care and reliable support.",
+        "rows": [
+          {
+            "label": "Preventive visits",
+            "value": "Quarterly"
+          },
+          {
+            "label": "Remote health checks",
+            "value": "Monthly"
+          },
+          {
+            "label": "Onsite issue-fix visits",
+            "value": "Up to 2 a month"
+          },
+          {
+            "label": "Helpdesk hours",
+            "value": "8/5"
+          }
+        ],
+        "button": {
+          "text": "Get a Basic quote",
+          "href": "#enq=new&src=Plans%3A+Basic&f_plan=Basic"
+        }
+      },
+      {
+        "title": "Standard",
+        "text": "For busy meeting spaces that need more frequent care, audits and client portal access.",
+        "rows": [
+          {
+            "label": "Preventive visits",
+            "value": "Every 2 months"
+          },
+          {
+            "label": "Remote health checks",
+            "value": "Twice a month"
+          },
+          {
+            "label": "Onsite issue-fix visits",
+            "value": "Up to 4 a month"
+          },
+          {
+            "label": "Helpdesk hours",
+            "value": "8/5"
+          }
+        ],
+        "button": {
+          "text": "Get a Standard quote",
+          "href": "#enq=new&src=Plans%3A+Standard&f_plan=Standard"
+        }
+      },
+      {
+        "title": "Premium",
+        "dark": true,
+        "text": "For boardrooms, auditoriums and control rooms where AV cannot fail.",
+        "rows": [
+          {
+            "label": "Preventive visits",
+            "value": "Monthly"
+          },
+          {
+            "label": "Remote health checks",
+            "value": "Weekly"
+          },
+          {
+            "label": "Onsite issue-fix visits",
+            "value": "Unlimited"
+          },
+          {
+            "label": "Helpdesk hours",
+            "value": "Extended"
+          }
+        ],
+        "button": {
+          "text": "Get a Premium quote",
+          "href": "#enq=new&src=Plans%3A+Premium&f_plan=Premium"
+        }
+      }
+    ],
+    "compare": {
+      "title": "Compare every feature, plan by plan",
+      "featureLabel": "Feature",
+      "rows": [
+        {
+          "group": "Support coverage"
+        },
+        {
+          "label": "Helpdesk support hours",
+          "values": [
+            "8/5",
+            "8/5",
+            "Extended"
+          ]
+        },
+        {
+          "label": "Onsite issue-fix visits",
+          "values": [
+            "Up to 2 a month",
+            "Up to 4 a month",
+            "Unlimited"
+          ]
+        },
+        {
+          "label": "Remote support",
+          "values": [
+            "✓",
+            "✓",
+            "✓"
+          ]
+        },
+        {
+          "label": "Live chat and WhatsApp",
+          "values": [
+            "✓",
+            "✓",
+            "✓"
+          ]
+        },
+        {
+          "label": "Dedicated AV engineer",
+          "values": [
+            "✓",
+            "✓",
+            "✓"
+          ]
+        },
+        {
+          "label": "Account manager",
+          "values": [
+            "✓",
+            "✓",
+            "✓"
+          ]
+        },
+        {
+          "label": "Helpdesk team, call and email support",
+          "values": [
+            "✓",
+            "✓",
+            "✓"
+          ]
+        },
+        {
+          "label": "Team lead escalation",
+          "values": [
+            "–",
+            "✓",
+            "✓"
+          ]
+        },
+        {
+          "group": "Access and tools"
+        },
+        {
+          "label": "Helpdesk portal and ticket creation",
+          "values": [
+            "✓",
+            "✓",
+            "✓"
+          ]
+        },
+        {
+          "label": "Client portal access",
+          "values": [
+            "–",
+            "✓",
+            "✓"
+          ]
+        },
+        {
+          "label": "Predefined ticket templates",
+          "values": [
+            "–",
+            "✓",
+            "✓"
+          ]
+        },
+        {
+          "label": "Knowledge base",
+          "values": [
+            "–",
+            "✓",
+            "✓"
+          ]
+        },
+        {
+          "label": "AV inventory register",
+          "values": [
+            "–",
+            "✓",
+            "✓"
+          ]
+        },
+        {
+          "group": "Preventive checks"
+        },
+        {
+          "label": "Maintenance of onboarded AV scope",
+          "values": [
+            "✓",
+            "✓",
+            "✓"
+          ]
+        },
+        {
+          "label": "AV audit and gap assessment",
+          "values": [
+            "–",
+            "✓",
+            "✓"
+          ]
+        },
+        {
+          "label": "Preventive maintenance visit",
+          "values": [
+            "Quarterly",
+            "Every 2 months",
+            "Monthly"
+          ]
+        },
+        {
+          "label": "Remote AV health checks",
+          "values": [
+            "Monthly",
+            "Twice a month",
+            "Weekly"
+          ]
+        },
+        {
+          "label": "Control system backup checks",
+          "values": [
+            "Monthly",
+            "Twice a month",
+            "Weekly"
+          ]
+        },
+        {
+          "label": "AV inventory and asset labelling",
+          "values": [
+            "✓",
+            "✓",
+            "✓"
+          ]
+        },
+        {
+          "group": "Reporting and governance"
+        },
+        {
+          "label": "Monthly ticket summary report",
+          "values": [
+            "✓",
+            "✓",
+            "✓"
+          ]
+        },
+        {
+          "label": "AV assets report",
+          "values": [
+            "–",
+            "✓",
+            "✓"
+          ]
+        },
+        {
+          "label": "Onsite visit report",
+          "values": [
+            "–",
+            "✓",
+            "✓"
+          ]
+        },
+        {
+          "label": "AV audit report",
+          "values": [
+            "–",
+            "–",
+            "✓"
+          ]
+        },
+        {
+          "label": "User satisfaction survey",
+          "values": [
+            "–",
+            "✓",
+            "✓"
+          ]
+        },
+        {
+          "label": "Quarterly AV review and consultation",
+          "values": [
+            "–",
+            "–",
+            "✓"
+          ]
+        }
+      ],
+      "note": "8/5 means business-hours support. Premium includes unlimited onsite issue-fix visits where remote resolution is not possible. All plans run on a 12-month contract."
+    }
+  },
+  "serviceLevelsData": {
+    "tag": "Service levels",
+    "heading": "10 minutes to respond.\n Onsite by priority.",
+    "highlightLast": 3,
+    "subhead": "Every ticket gets a remote response within 10 minutes. When a fix needs hands on the equipment, onsite attendance follows the priority of the issue.",
+    "sla": {
+      "title": "Response targets",
+      "columns": [
+        "Priority",
+        "Remote response",
+        "Onsite attendance"
+      ],
+      "rows": [
+        {
+          "priority": "High",
+          "level": "high",
+          "text": "Total AV system down",
+          "remote": "10 minutes",
+          "onsite": "4 hours"
+        },
+        {
+          "priority": "Medium",
+          "level": "medium",
+          "text": "Several devices or peripherals affected",
+          "remote": "10 minutes",
+          "onsite": "8 hours"
+        },
+        {
+          "priority": "Low",
+          "level": "low",
+          "text": "One or two devices affected",
+          "remote": "10 minutes",
+          "onsite": "1 day"
+        }
+      ],
+      "note": "Remote response means acknowledgement and troubleshooting. Resolution depends on site access, device condition and spare part availability."
+    },
+    "escalation": {
+      "title": "Escalation path",
+      "levels": [
+        {
+          "code": "L1",
+          "title": "Your dedicated AV engineer",
+          "text": "Call, live chat, WhatsApp, email or portal"
+        },
+        {
+          "code": "L2",
+          "title": "AV team lead",
+          "text": "Call or email"
+        },
+        {
+          "code": "L3",
+          "title": "Department head and management",
+          "text": "Call or email"
+        }
+      ]
+    }
+  },
+  "useCasesData": {
+    "tag": "Spaces we maintain",
+    "heading": "AV maintenance\n for every type of space",
+    "highlightLast": 5,
+    "subhead": "One AMC can cover every AV space you run, whether that is one office or many. Pick a space to start your request.",
+    "linkText": "Cover this space",
+    "columns": 3,
+    "spaces": [
+      {
+        "title": "Meeting and boardrooms",
+        "text": "Video meetings, content sharing and control kept working for every booking.",
+        "href": "#enq=new&src=Space%3A+Meeting+and+boardrooms&f_space_type=Meeting+and+boardrooms"
+      },
+      {
+        "title": "Training and conference rooms",
+        "text": "Presenter audio, multiple displays and divisible rooms checked and tuned.",
+        "href": "#enq=new&src=Space%3A+Training+and+conference+rooms&f_space_type=Training+and+conference+rooms"
+      },
+      {
+        "title": "Auditoriums and event spaces",
+        "text": "Sound, projection, lighting and microphones ready before every event.",
+        "href": "#enq=new&src=Space%3A+Auditoriums+and+event+spaces&f_space_type=Auditoriums+and+event+spaces"
+      },
+      {
+        "title": "Video walls and LED displays",
+        "text": "Panels, processors and layouts maintained for lobbies, retail and digital signage.",
+        "href": "#enq=new&src=Space%3A+Video+walls+and+LED+displays&f_space_type=Video+walls+and+LED+displays"
+      },
+      {
+        "title": "Command and control rooms",
+        "text": "Always-on environments where downtime is not an option.",
+        "href": "#enq=new&src=Space%3A+Command+and+control+rooms&f_space_type=Command+and+control+rooms"
+      },
+      {
+        "title": "Multi-room and multi-site estates",
+        "text": "One contract and one standard of care across floors, buildings and locations.",
+        "href": "#enq=multi&src=Space%3A+Multiple+rooms+or+sites&f_space_type=Multiple+rooms+or+sites",
+        "linkText": "Plan multi-site cover"
+      }
+    ]
+  },
+  "processData": {
+    "tag": "How it works",
+    "heading": "From plan selection\n to AV go-live",
+    "highlightLast": 3,
+    "subhead": "Onboarding gives your engineer a full record of your rooms. After go-live, every request follows the same clear path to closure.",
+    "outputLabel": "Output",
+    "steps": [
+      {
+        "title": "Plan selection",
+        "text": "You choose Basic, Standard or Premium, and the service agreement is finalised.",
+        "output": "Signed 12-month agreement"
+      },
+      {
+        "title": "Site audit and onboarding",
+        "text": "We record and label every approved device, and activate portal access and the escalation matrix.",
+        "output": "AV inventory and asset labels"
+      },
+      {
+        "title": "Service go-live",
+        "text": "Preventive visits, health checks, tickets and reporting begin on your plan's schedule.",
+        "output": "Active AMC and visit schedule"
+      },
+      {
+        "title": "Ticket raised",
+        "text": "Your team reports an issue by portal, email, chat, call or WhatsApp.",
+        "output": "Logged ticket with an owner"
+      },
+      {
+        "title": "Remote diagnosis, then onsite fix",
+        "text": "We respond and troubleshoot remotely first. An engineer attends site when needed, with the team lead joining if required.",
+        "output": "Issue fixed or escalated"
+      },
+      {
+        "title": "Closure and reporting",
+        "text": "Tickets close with resolution notes, and everything rolls into your monthly report.",
+        "output": "Monthly AV report"
+      }
+    ],
+    "note": {
+      "text": "No design yet? {link} and get 2D drawings, with 3D on request.",
+      "link": {
+        "text": "Start with AV consulting",
+        "href": "/av-consulting-design"
+      },
+      "button": {
+        "text": "Planning a new project? See AV installation & integration",
+        "href": "/av-installation-integration"
+      }
+    }
+  },
+  "whyGsitData": {
+    "tag": "Why GS IT",
+    "heading": "One partner.\n Every layer of your IT.",
+    "highlightLast": 5,
+    "subhead": "Your AV AMC is delivered by GS IT's in-house AV team, with network, cybersecurity, cloud and ELV specialists on hand when your AV depends on them. {years}+ years in the UAE, one accountable partner.",
+    "points": [
+      {
+        "title": "Named",
+        "kicker": "An engineer who knows your setup",
+        "text": "Your dedicated engineer learns your rooms and users, with a backup engineer during annual leave."
+      },
+      {
+        "title": "AV + IT",
+        "kicker": "The whole fault, not half of it",
+        "text": "Our network team supports AV-over-IP, VLANs and secure device access, so faults that cross AV and IT get fixed in one place."
+      },
+      {
+        "title": "In-house",
+        "kicker": "Repairs at our own centre",
+        "text": "Faulty components can be repaired at the GS IT Test and Repair Centre, with OEM claims handled for you."
+      }
+    ],
+    "certs": {
+      "title": "Certifications and partnerships",
+      "text": "Partner status and credentials held across our AV engineering, programming and audio teams.",
+      "logos": [
+        {
+          "src": "/assets/images/av-consulting-design/partner6.svg",
+          "alt": "Crestron Certified Integrated Partner"
+        },
+        {
+          "src": "/assets/images/av-consulting-design/partner1.svg",
+          "alt": "Certified Crestron Programmer"
+        },
+        {
+          "src": "/assets/images/av-consulting-design/partner4.svg",
+          "alt": "AMX Certified Expert (ACE)"
+        },
+        {
+          "src": "/assets/images/av-consulting-design/partner5.svg",
+          "alt": "AVIXA Certified Technology Specialist (CTS)"
+        },
+        {
+          "src": "/assets/images/av-consulting-design/partner3.svg",
+          "alt": "AVIXA Network Professional (ANP)"
+        },
+        {
+          "src": "/assets/images/av-consulting-design/partner2.svg",
+          "alt": "Biamp Certified Technician"
+        }
+      ]
+    }
+  },
+  "faqHeaderData": {
+    "tag": "FAQs",
+    "heading": "AV AMC questions\n answered",
+    "highlightLast": 1,
+    "faqData": [
+      {
+        "question": "What is an AV annual maintenance contract?",
+        "answer": "An AV AMC is a 12-month service agreement covering preventive maintenance, helpdesk support, onsite issue fixing and reporting for your audio-visual systems. It keeps meeting rooms, boardrooms, auditoriums and display systems working the way they did at handover."
+      },
+      {
+        "question": "Is an AV AMC mandatory after my project?",
+        "answer": "No. The AV AMC is an optional add-on after project handover. You can take it for planned, prioritised care, or contact us for support as and when you need it."
+      },
+      {
+        "question": "What is the difference between Basic, Standard and Premium?",
+        "answer": "All three include a dedicated AV engineer, helpdesk and remote support, asset labelling and monthly reporting. Higher plans add more frequent preventive visits and health checks, more onsite issue-fix visits, client portal access and deeper reporting. Premium adds monthly visits, weekly checks, unlimited onsite fixes, an AV audit report and quarterly AV reviews."
+      },
+      {
+        "question": "How fast do you respond to AV issues?",
+        "answer": "Every ticket gets a remote response within 10 minutes. Onsite attendance targets are 4 hours when the whole AV system is down, 8 hours when several devices are affected, and 1 day for issues affecting one or two devices."
+      },
+      {
+        "question": "What is not included in the AMC?",
+        "answer": "Electrical works and cabling, new AV installations, upgrades or room expansions, devices not listed in the approved scope, and third-party software licences or subscriptions. These are quoted separately when you need them."
+      },
+      {
+        "question": "Can you maintain AV systems another company installed?",
+        "answer": "Yes. We start with a site audit to record and label the approved devices, then support them under your plan. Manufacturer warranty on products not supplied by GS IT stays with the original supplier."
+      },
+      {
+        "question": "How is an AMC different from the manufacturer warranty?",
+        "answer": "A warranty replaces faulty hardware. It does not test your rooms, check your configurations, train your users or send an engineer. An AMC covers all of that, and we coordinate warranty and repair claims with manufacturers for you."
+      },
+      {
+        "question": "Does the AMC include replacement parts?",
+        "answer": "Maintenance, support and onsite fixing are included. Replacement parts and new hardware are quoted separately, and faulty components can often be repaired at the GS IT Test and Repair Centre."
+      },
+      {
+        "question": "Is user training included?",
+        "answer": "Yes. Every plan includes AV user training and free AV consultation, so your team gets more from the rooms they use every day."
+      },
+      {
+        "question": "What affects the cost of an AV AMC?",
+        "answer": "The plan you choose, the number and type of devices and rooms, and the number of locations. Share your setup and we will prepare a proposal with all three plans priced for your rooms."
+      }
+    ]
+  },
+  "ctaData": {
+    "tag": "Get started",
+    "heading": "Keep your AV rooms\n working like day one",
+    "highlightLast": 4,
+    "image": "/assets/images/av-annual-maintenance/ctabanner.jpeg",
+    "steps": [
+      "Tell us about your rooms, equipment and how critical they are.",
+      "Our AV team reviews your setup and recommends the right plan.",
+      "You receive a proposal with the approved device scope and all three plans priced."
+    ],
+    "note": "Clicked a button elsewhere on this page? The form is already filled in with what you picked.",
+    "glance": {
+      "strong": "AV AMC in Dubai",
+      "text": "· 1,500+ UAE clients · {years}+ years. Maintenance, support and upgrades from one accountable partner."
+    },
+    "legend": "What do you need?",
+    "tabs": [
+      {
+        "value": "new",
+        "label": "New AV AMC",
+        "title": "Request an AV AMC proposal",
+        "pickName": "New AV AMC",
+        "doneName": "AV AMC"
+      },
+      {
+        "value": "renew",
+        "label": "Renew or extend an AMC",
+        "title": "Renew or extend your AV AMC",
+        "pickName": "Renew or extend",
+        "doneName": "AMC renewal"
+      },
+      {
+        "value": "multi",
+        "label": "Multiple rooms or sites",
+        "title": "AV AMC for multiple rooms or sites",
+        "pickName": "Multiple rooms or sites",
+        "doneName": "multi-site AMC"
+      },
+      {
+        "value": "expert",
+        "label": "Talk to an AV specialist",
+        "title": "Talk to an AV specialist",
+        "pickName": "Talk to an AV specialist",
+        "doneName": "consultation"
+      }
+    ],
+    "fields": [
+      {
+        "name": "space_type",
+        "label": "Type of space",
+        "type": "select",
+        "show": [
+          "new",
+          "renew",
+          "multi"
+        ],
+        "full": true,
+        "empty": "Not sure yet",
+        "options": [
+          "Meeting and boardrooms",
+          "Training and conference rooms",
+          "Auditoriums and event spaces",
+          "Video walls and LED displays",
+          "Command and control rooms",
+          "Multiple rooms or sites"
+        ]
+      },
+      {
+        "name": "plan",
+        "label": "Plan of interest",
+        "type": "select",
+        "show": [
+          "new",
+          "renew",
+          "multi"
+        ],
+        "empty": "Not sure yet",
+        "options": [
+          "Basic",
+          "Standard",
+          "Premium"
+        ]
+      },
+      {
+        "name": "rooms",
+        "label": "Number of AV rooms",
+        "type": "select",
+        "show": [
+          "new",
+          "renew",
+          "multi"
+        ],
+        "empty": "Select",
+        "options": [
+          "1",
+          "2 to 5",
+          "6 to 15",
+          "16 to 50",
+          "Over 50"
+        ]
+      },
+      {
+        "name": "sites",
+        "label": "Number of locations",
+        "type": "number",
+        "show": [
+          "multi"
+        ],
+        "placeholder": "2"
+      },
+      {
+        "name": "installed_by",
+        "label": "Installed by",
+        "type": "select",
+        "show": [
+          "new",
+          "multi"
+        ],
+        "empty": "Select",
+        "options": [
+          "GS IT",
+          "Project in progress with GS IT",
+          "Another integrator",
+          "Not sure"
+        ]
+      },
+      {
+        "name": "start",
+        "label": "Cover needed from",
+        "type": "select",
+        "show": [
+          "new",
+          "renew",
+          "multi"
+        ],
+        "empty": "Not fixed yet",
+        "options": [
+          "Immediately",
+          "Within 1 month",
+          "1 to 3 months",
+          "At project handover"
+        ]
+      },
+      {
+        "name": "current_setup",
+        "label": "Current contract and what you would like to change",
+        "type": "textarea",
+        "show": [
+          "renew"
+        ],
+        "full": true,
+        "placeholder": "e.g. AMC ends in March, we have added 6 meeting rooms since"
+      }
+    ],
+    "linkFields": [
+      "space_type",
+      "plan"
+    ],
+    "detailsTitle": "Your details",
+    "messageLabel": "Anything else we should know?",
+    "messagePlaceholder": "Location, equipment brands, rooms that cannot fail",
+    "page": "av-amc",
+    "endpoint": "/api/lets-talk",
+    "submitText": "Get my AMC proposal",
+    "sendingText": "Sending…",
+    "smallText": "A GS IT AV specialist will review your request and reply with next steps.",
+    "errorText": "Sorry, your request did not send. Please try again, or call +971 4 578 6518.",
+    "doneTitle": "Thank you. Your request is in.",
+    "engineer": "AV specialist",
+    "againText": "Send another request"
+  }
+}
