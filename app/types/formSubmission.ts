@@ -10,6 +10,7 @@ export type FormCategory = (typeof FORM_CATEGORIES)[number];
 
 export const FORM_KEY_CATEGORIES = {
   general_enquiry_popup: "general_enquiry",
+  contact_page: "general_enquiry",
   acronis_callback: "callback_request",
   product_enquiry: "product_enquiry",
   fortinet_tabbed_enquiry: "product_enquiry",
