@@ -64,6 +64,15 @@ interface BannerProps {
   // Full-width overlay on every desktop size (md and up, including 3xl),
   // replacing the default overlay that is hidden from 3xl.
   desktopOverlay?: boolean;
+  // Optional content ordering and marker styles used by service-page heroes.
+  // Defaults preserve the existing banner layout on all current pages.
+  bannerCtaBeforeDescription?: boolean;
+  bannerCtaClassName?: string;
+  keypointsAfterButtons?: boolean;
+  keypointsStyle?: "check" | "bullet";
+  keypointsColumns?: 2 | 4;
+  keypointTextClassName?: string;
+  descriptionClassName?: string;
   // Show backgroundImage whole, in a framed box (right side on desktop, top on
   // mobile) instead of as a full-bleed photo. For product cut-out shots.
   productShot?: boolean;
@@ -138,10 +147,39 @@ export default function BannerMain({
   contentMaxWidth,
   darkMode = false,
   desktopOverlay = false,
+  bannerCtaBeforeDescription = false,
+  bannerCtaClassName = "",
+  keypointsAfterButtons = false,
+  keypointsStyle = "check",
+  keypointsColumns = 2,
+  keypointTextClassName = "",
+  descriptionClassName = "",
   productShot = false,
 }: BannerProps) {
   const descW = parseMaxW(descstyle);
   const keypoints = (bannerData.keypoints ?? []).filter((p) => p.trim() !== "");
+  const keypointList = keypoints.length > 0 ? (
+    <ul
+      className={`mt-5 xl:mt-52 grid w-fit gap-2 md:gap-x-6 md:gap-y-[42px] ${
+        keypointsColumns === 4 ? "grid-cols-2 lg:grid-cols-4" : "grid-cols-1 md:grid-cols-2"
+      }`}
+    >
+      {keypoints.map((point, i) => (
+        <li key={i} className={`flex gap-2 ${keypointsStyle === "bullet" ? "items-start" : "items-center"}`}>
+          {keypointsStyle === "bullet" ? (
+            <span aria-hidden="true" className="mt-[8px] size-1.5 shrink-0 rounded-full bg-primary" />
+          ) : (
+            <span aria-hidden="true" className="flex h-5 w-5 min-w-5 items-center justify-center rounded-full bg-primary">
+              <svg width="8" height="6" viewBox="0 0 8 6" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M0.75 2.75L2.75 4.75L6.75 0.75" stroke="white" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+              </svg>
+            </span>
+          )}
+          <span className={`${darkMode ? "!text-white" : "text-primary"} text-18 ${keypointTextClassName}`}>{point}</span>
+        </li>
+      ))}
+    </ul>
+  ) : null;
 
   const sourceRef = useRef<HTMLDivElement>(null);
 
@@ -276,38 +314,28 @@ export default function BannerMain({
                   titlebrake="hidden "
                 />
               </div>
-              <p
-                className={`${descW.rest} ${descW.hasMaxW ? "cms-maxw" : ""} ${darkMode ? "!text-white" : "text-paragraph"} lg:text-paragraph text-[16px]  lg:text-[18px] 3xl:text-[24px] leading-[1.625] lg:leading-[1.778] 3xl:leading-[1.334] tracking-[-3%] `}
-                style={descW.style as React.CSSProperties}
-              >
-                {bannerData.description}
-              </p>
-              {bannerData.bannercta && (
+              {bannerCtaBeforeDescription && bannerData.bannercta && (
                 <div>
-                  <p className="text-18 font-medium text-primary tracking-[-3%] mt-4 lg:mt-6 py-[3px]">
+                  <p className={`text-18 font-medium text-primary tracking-[-3%] py-[3px] ${bannerCtaBeforeDescription ? "mb-2 lg:mb-4" : ""} ${bannerCtaClassName}`}>
                     {bannerData.bannercta}
                   </p>
                 </div>
               )}
-              {/* Optional checklist of short selling points (empty strings are skipped) */}
-              {keypoints.length > 0 && (
-                <ul className="mt-5 xl:mt-10.5 grid grid-cols-1 md:grid-cols-2 w-fit gap-2 md:gap-x-6 md:gap-y-4">
-                  {keypoints.map((point, i) => (
-                    <li key={i} className="flex items-center gap-2">
-                      <span
-                        aria-hidden="true"
-                        className="flex h-5 w-5 min-w-5 items-center justify-center rounded-full bg-primary"
-                      >
-                        <svg width="8" height="6" viewBox="0 0 8 6" fill="none" xmlns="http://www.w3.org/2000/svg">
-                          <path d="M0.75 2.75L2.75 4.75L6.75 0.75" stroke="white" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
-                        </svg>
-                      </span>
-                      <span className={`${darkMode ? "!text-white" : "text-primary"} text-18`}>{point}</span>
-                    </li>
-                  ))}
-                </ul>
+              <p
+                className={`${descW.rest} ${descW.hasMaxW ? "cms-maxw" : ""} ${darkMode ? "!text-white" : "text-paragraph"} lg:text-paragraph text-[16px]  lg:text-[18px] 3xl:text-[24px] leading-[1.625] lg:leading-[1.778] 3xl:leading-[1.334] tracking-[-3%] ${descriptionClassName}`}
+                style={descW.style as React.CSSProperties}
+              >
+                {bannerData.description}
+              </p>
+              {!bannerCtaBeforeDescription && bannerData.bannercta && (
+                <div>
+                  <p className={`text-18 font-medium text-primary tracking-[-3%] mt-4 lg:mt-6 py-[3px] ${bannerCtaClassName}`}>
+                    {bannerData.bannercta}
+                  </p>
+                </div>
               )}
-              <div className="flex flex-col-reverse md:block">
+              {!keypointsAfterButtons && keypointList}
+              <div className={`flex ${keypointsAfterButtons ? "flex-col" : "flex-col-reverse"} md:block`}>
                 <div className="flex flex-col md:flex-row items-center gap-4 pt-52">
                   {bannerData.buttons.map((btn, i) => (
                     <CustomButton
@@ -321,6 +349,7 @@ export default function BannerMain({
                     />
                   ))}
                 </div>
+                {keypointsAfterButtons && keypointList}
                 {bannerData.points && bannerData.points.length > 1 && (
                   <div className="mt-52"> 
                     <div className={` ${
