@@ -340,7 +340,10 @@ export default function EnquiryTabs({ data, id = "start" }: { data: EnquiryTabsD
                 )}
               </div>
 
-              {/* Tabs: each one shows its own fields below */}
+              {/* Tabs: each one shows its own fields below. A single-tab form skips the picker and sends its type hidden. */}
+              {data.tabs.length === 1 ? (
+                <input type="hidden" name="enquiry_type" value={tab} />
+              ) : (
               <fieldset className="grid gap-2.5">
                 <legend className={`${labelCls} mb-2.5`}>{data.legend}</legend>
                 <div className="flex flex-wrap gap-2">
@@ -366,6 +369,7 @@ export default function EnquiryTabs({ data, id = "start" }: { data: EnquiryTabsD
                   ))}
                 </div>
               </fieldset>
+              )}
 
               <div className="grid gap-4 sm:grid-cols-2">
                 {fields.map(renderField)}

@@ -1,0 +1,656 @@
+{
+  "kind": "wifi",
+  "slug": "u7-long-range",
+  "name": "Ubiquiti U7 Long-Range",
+  "short": "U7 Long-Range",
+  "model": "U7 Long-Range",
+  "seo": {
+    "title": "Ubiquiti U7 Long-Range (U7-LR) Access Point in Dubai | GS IT",
+    "description": "It is a WiFi 7 access point aimed at extended signal range, working on the 5 GHz and 2.4 GHz bands. Supplied and configured in Dubai by GS IT.",
+    "imageAlt": "Ubiquiti U7 Long-Range facing forward, white finish"
+  },
+  "hero": {
+    "tag": "Flagship WiFi 7 Access Point",
+    "description": "It is a WiFi 7 access point aimed at extended signal range, working on the 5 GHz and 2.4 GHz bands.",
+    "gallery": [
+      {
+        "src": "/assets/images/ubiquiti/wifi/ubiquiti-u7-long-range-facing-forward-white-finish.webp",
+        "alt": "Ubiquiti U7 Long-Range facing forward, white finish"
+      },
+      {
+        "src": "/assets/images/ubiquiti/wifi/ubiquiti-u7-long-range-tilted-to-one-side.webp",
+        "alt": "Ubiquiti U7 Long-Range tilted to one side"
+      },
+      {
+        "src": "/assets/images/ubiquiti/wifi/ubiquiti-u7-long-range-thin-side-profile-of-the-ubiquiti-u7-long-range.webp",
+        "alt": "Thin side profile of the Ubiquiti U7 Long-Range"
+      },
+      {
+        "src": "/assets/images/ubiquiti/wifi/ubiquiti-u7-long-range-rear-face-of-the-ubiquiti-u7-long-range.webp",
+        "alt": "Rear face of the Ubiquiti U7 Long-Range"
+      }
+    ],
+    "keys": [
+      {
+        "label": "WiFi standard",
+        "value": "WiFi 7"
+      },
+      {
+        "label": "Spatial streams",
+        "value": "5"
+      },
+      {
+        "label": "Coverage area",
+        "value": "160 m² (1,750 ft²)"
+      },
+      {
+        "label": "Max. client count",
+        "value": "300+"
+      },
+      {
+        "label": "Uplink",
+        "value": "2.5 GbE"
+      },
+      {
+        "label": "Power method",
+        "value": "PoE"
+      }
+    ],
+    "about": [
+      {
+        "label": "Compact 175.7 mm Body",
+        "text": "The housing measures ⌀175.7 × 43 mm and weighs 448 g (15.8 oz)."
+      },
+      {
+        "label": "UniFi App Support",
+        "text": "Phone management needs mobile app version 10.20.2 on iOS or 10.21.7 on Android, or later."
+      },
+      {
+        "label": "Wide Temperature Tolerance",
+        "text": "It runs in ambient temperatures of −30 to 50 °C (−22 to 122 °F)."
+      }
+    ]
+  },
+  "bands": {
+    "tag": "Radio Performance",
+    "heading": "Top Speeds\n at 5 GHz & 2.4 GHz",
+    "highlightLast": 6,
+    "subhead": "The 5 GHz radio carries three of the five streams and the higher published peak.",
+    "bands": [
+      {
+        "band": "5 GHz",
+        "rate": "4.3 Gbps",
+        "rateLabel": "Max. data rate at 160 MHz",
+        "use": "Connects most WiFi 5 and WiFi 6 phones, laptops and tablets.",
+        "specs": [
+          {
+            "label": "Antenna gain",
+            "value": "6 dBi"
+          },
+          {
+            "label": "Max. TX power",
+            "value": "27 dBm"
+          }
+        ],
+        "mimo": "3 × 3 MU-MIMO",
+        "main": true
+      },
+      {
+        "band": "2.4 GHz",
+        "rate": "688 Mbps",
+        "rateLabel": "Max. data rate at 40 MHz",
+        "use": "Supports legacy WiFi 4 devices and simple gadgets limited to 2.4 GHz.",
+        "specs": [
+          {
+            "label": "Antenna gain",
+            "value": "4 dBi"
+          },
+          {
+            "label": "Max. TX power",
+            "value": "26 dBm"
+          }
+        ],
+        "mimo": "2 × 2 MU-MIMO"
+      }
+    ],
+    "note": "Each figure above is a published maximum for its band. Real-world throughput depends on client devices and the site."
+  },
+  "design": {
+    "tag": "Design & Connections",
+    "heading": "The Physical Side\n of the U7 Long-Range",
+    "highlightLast": 4,
+    "background": "/assets/images/ubiquiti/wifi/ubiquiti-wifi-section-background.webp",
+    "paragraphs": [
+      "Data and power reach the unit on one Ethernet cable."
+    ],
+    "media": [
+      {
+        "image": "/assets/images/ubiquiti/wifi/ubiquiti-u7-long-range-underside-of-the-ubiquiti-u7-long-range-with-its-2-5-gbe-rj45-port.webp",
+        "alt": "Underside of the Ubiquiti U7 Long-Range with its 2.5 GbE RJ45 port",
+        "width": 1000,
+        "height": 637,
+        "leads": [
+          {
+            "text": "2.5 GbE RJ45 port",
+            "top": "59.6%",
+            "right": "68.2%"
+          }
+        ]
+      }
+    ],
+    "ports": [
+      {
+        "value": "2.5 GbE",
+        "label": "RJ45 uplink port"
+      },
+      {
+        "value": "PoE",
+        "label": "Powered through the same RJ45 port"
+      }
+    ],
+    "list": [
+      {
+        "text": "Power draw peaks at 14 W on a 42.5–57 V DC supply."
+      },
+      {
+        "text": "The enclosure is polycarbonate with aluminum alloy."
+      },
+      {
+        "text": "Its mounting plate combines polycarbonate with galvanized steel (SGCC)."
+      },
+      {
+        "text": "White or blue light comes from the system LED."
+      },
+      {
+        "text": "Humidity tolerance is 5 to 95% noncondensing."
+      }
+    ]
+  },
+  "features": {
+    "tag": "Wireless Features",
+    "heading": "Roaming Tools\n That Guide Each Client",
+    "highlightLast": 4,
+    "subhead": "UniFi Network manages how clients find, join and move between access points.",
+    "items": [
+      {
+        "icon": "<path d=\"M4 17h11M4 17l3-3M4 17l3 3\"/><path d=\"M20 7H9M20 7l-3-3M20 7l-3 3\"/>",
+        "title": "802.11r Roaming",
+        "description": "Supported clients can use 802.11r when switching to a neighbouring access point."
+      },
+      {
+        "icon": "<circle cx=\"12\" cy=\"10\" r=\"3\"/><path d=\"M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z\"/>",
+        "title": "802.11k Reports",
+        "description": "802.11k shares details of neighbouring access points with devices."
+      },
+      {
+        "icon": "<path d=\"M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0\"/><circle cx=\"16\" cy=\"6\" r=\"2\"/><circle cx=\"10\" cy=\"12\" r=\"2\"/><circle cx=\"18\" cy=\"18\" r=\"2\"/>",
+        "title": "802.11v Guidance",
+        "description": "Through 802.11v, the network can steer a client toward a different access point."
+      },
+      {
+        "icon": "<path d=\"M3 6h18M3 12h12M3 18h6\"/><path d=\"m17 15 3 3-3 3\"/>",
+        "title": "Band Steering",
+        "description": "Band steering can shift capable clients between the 5 GHz and 2.4 GHz bands."
+      },
+      {
+        "icon": "<path d=\"M3 20V10M8 20V4M13 20v-7M18 20V8\"/>",
+        "title": "Advanced Radio Management",
+        "description": "The radios support Advanced Radio Management in UniFi Network."
+      },
+      {
+        "icon": "<circle cx=\"5\" cy=\"12\" r=\"2.5\"/><circle cx=\"19\" cy=\"6\" r=\"2.5\"/><circle cx=\"19\" cy=\"18\" r=\"2.5\"/><path d=\"m7.3 11 9.4-4M7.3 13l9.4 4\"/>",
+        "title": "Wireless Meshing",
+        "description": "Meshing allows the U7 Long-Range to reach the network over a wireless link."
+      }
+    ]
+  },
+  "policies": {
+    "tag": "Guest Access & Policies",
+    "heading": "Control Over\n Who Joins Which SSID",
+    "highlightLast": 4,
+    "subhead": "Visitor hotspots and staff networks can each follow their own login and limit settings.",
+    "cards": [
+      {
+        "kicker": "Captive hotspot portal",
+        "title": "Hotspot Login Choices",
+        "items": [
+          "Your branding can appear on the hotspot landing page.",
+          "Visitors can enter a voucher code to get online.",
+          "Payment-based authentication lets a hotspot sell access.",
+          "A single password can also open the hotspot.",
+          "Third-party portals connect through external portal server support."
+        ]
+      },
+      {
+        "kicker": "Network policies",
+        "title": "Separation & Limits",
+        "items": [
+          "Guest network isolation stops visitors from reaching internal systems.",
+          "Each person or device group can get a unique key with PPSK.",
+          "Client device isolation prevents connected devices from seeing one another.",
+          "RadSec carries RADIUS authentication over TLS.",
+          "RADIUS can also assign each user a VLAN dynamically.",
+          "WiFi speed limits and schedules apply per network.",
+          "Devices set up for Passpoint (Hotspot 2.0) can connect automatically."
+        ]
+      }
+    ]
+  },
+  "specs": {
+    "tag": "Specifications",
+    "heading": "Reference Data\n for the U7 Long-Range",
+    "highlightLast": 4,
+    "subhead": "Mount choice, PoE budget and band planning all rely on these figures.",
+    "note": "Performance figures are the maximum published values for the U7 Long-Range.",
+    "datasheet": "/assets/datasheets/ubiquiti/wifi/Ubiquiti_U7_Long_Range_Data_Sheet.pdf",
+    "panes": [
+      {
+        "label": "Overview",
+        "columns": [
+          [
+            {
+              "title": "Overview",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Dimensions",
+                  "value": "⌀175.7 × 43 mm (⌀6.9 × 1.7 in)"
+                },
+                {
+                  "label": "WiFi Standard",
+                  "value": "WiFi 7"
+                },
+                {
+                  "label": "Spatial Streams",
+                  "value": "5"
+                },
+                {
+                  "label": "Coverage Area",
+                  "value": "160 m² (1,750 ft²)"
+                },
+                {
+                  "label": "Max. Client Count",
+                  "value": "300+"
+                },
+                {
+                  "label": "Uplink",
+                  "value": "2.5 GbE"
+                },
+                {
+                  "label": "Mounting",
+                  "value": "Ceiling, Wall (Plastic mounting plate included)"
+                },
+                {
+                  "label": "Power Method",
+                  "value": "PoE"
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "label": "Performance",
+        "columns": [
+          [
+            {
+              "title": "MIMO",
+              "open": true,
+              "rows": [
+                {
+                  "label": "5 GHz",
+                  "value": "3 × 3 (DL/UL MU-MIMO)"
+                },
+                {
+                  "label": "2.4 GHz",
+                  "value": "2 × 2 (DL/UL MU-MIMO)"
+                }
+              ]
+            },
+            {
+              "title": "Max. Data Rate",
+              "open": true,
+              "rows": [
+                {
+                  "label": "5 GHz",
+                  "value": "4.3 Gbps (BW160)"
+                },
+                {
+                  "label": "2.4 GHz",
+                  "value": "688 Mbps (BW40)"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "title": "Antenna Gain",
+              "open": true,
+              "rows": [
+                {
+                  "label": "5 GHz",
+                  "value": "6 dBi"
+                },
+                {
+                  "label": "2.4 GHz",
+                  "value": "4 dBi"
+                }
+              ]
+            },
+            {
+              "title": "Max. TX Power",
+              "open": true,
+              "rows": [
+                {
+                  "label": "5 GHz",
+                  "value": "27 dBm"
+                },
+                {
+                  "label": "2.4 GHz",
+                  "value": "26 dBm"
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "label": "Supported Data Rates",
+        "columns": [
+          [
+            {
+              "title": "Supported Data Rates",
+              "open": true,
+              "rows": [
+                {
+                  "label": "802.11be (WiFi 7)",
+                  "value": "7.3 Mbps to 4.3 Gbps (MCS0 - MCS13 NSS1/2/3, EHT 20/40/80/160)"
+                },
+                {
+                  "label": "802.11ax (WiFi 6)",
+                  "value": "7.3 Mbps to 3.6 Gbps (MCS0 - MCS11 NSS1/2/3, HE 20/40/80/160)"
+                },
+                {
+                  "label": "802.11ac (WiFi 5)",
+                  "value": "6.5 Mbps to 2.6 Gbps (MCS0 - MCS9 NSS1/2/3, VHT 20/40/80/160)"
+                },
+                {
+                  "label": "802.11n",
+                  "value": "6.5 Mbps to 450 Mbps (MCS0 - MCS23, HT 20/40)"
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "label": "Features",
+        "columns": [
+          [
+            {
+              "title": "Features",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Wireless Meshing",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Band Steering",
+                  "value": "Supported"
+                },
+                {
+                  "label": "802.11v BSS Transition Management",
+                  "value": "Supported"
+                },
+                {
+                  "label": "802.11r Fast Roaming",
+                  "value": "Supported"
+                },
+                {
+                  "label": "802.11k Radio Resource Management (RRM)",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Advanced Radio Management",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Passpoint (Hotspot 2.0)",
+                  "value": "Supported"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "title": "Captive Hotspot Portal",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Custom Branding Landing Page",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Voucher Authentication",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Payment-Based Authentication",
+                  "value": "Supported"
+                },
+                {
+                  "label": "External Portal Server Support",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Password Authentication",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Guest Network Isolation",
+                  "value": "Supported"
+                }
+              ]
+            },
+            {
+              "title": "Network Policies",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Private Pre-Shared Key (PPSK)",
+                  "value": "Supported"
+                },
+                {
+                  "label": "WiFi Speed Limiting",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Client Device Isolation",
+                  "value": "Supported"
+                },
+                {
+                  "label": "WiFi Schedules",
+                  "value": "Supported"
+                },
+                {
+                  "label": "RADIUS over TLS (RadSec)",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Dynamic RADIUS-assigned VLAN",
+                  "value": "Supported"
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "label": "Hardware",
+        "columns": [
+          [
+            {
+              "title": "Hardware",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Max. Power Consumption",
+                  "value": "14 W"
+                },
+                {
+                  "label": "Supported Voltage Range",
+                  "value": "42.5–57 V DC"
+                },
+                {
+                  "label": "Networking Interface",
+                  "value": "(1) 2.5 GbE RJ45 port"
+                },
+                {
+                  "label": "Weight",
+                  "value": "448 g (15.8 oz)"
+                },
+                {
+                  "label": "Management",
+                  "value": "Ethernet"
+                },
+                {
+                  "label": "Enclosure Material",
+                  "value": "Polycarbonate, aluminum alloy"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "title": "Hardware (cont.)",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Mount Material",
+                  "value": "Polycarbonate, galvanized steel (SGCC)"
+                },
+                {
+                  "label": "LEDs",
+                  "value": "System: White/Blue"
+                },
+                {
+                  "label": "Channel Bandwidth",
+                  "value": "HT 20/40, VHT 20/40/80/160, HE 20/40/80/160, EHT 20/40/80/160 (MHz)"
+                },
+                {
+                  "label": "Ambient Operating Temperature",
+                  "value": "−30 to 50 °C (−22 to 122 °F)"
+                },
+                {
+                  "label": "Ambient Operating Humidity",
+                  "value": "5 to 95% noncondensing"
+                },
+                {
+                  "label": "Certifications",
+                  "value": "CE"
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "label": "Software",
+        "columns": [
+          [
+            {
+              "title": "Software",
+              "open": true,
+              "rows": [
+                {
+                  "label": "UniFi Network",
+                  "value": "Version 9.1.120 and later"
+                },
+                {
+                  "label": "Mobile App",
+                  "value": "iOS version 10.20.2 and later; Android version 10.21.7 and later"
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  "faq": {
+    "tag": "FAQs",
+    "heading": "Common U7 Long-Range Queries",
+    "highlightLast": 1,
+    "items": [
+      {
+        "question": "Does the U7 Long-Range have a 6 GHz radio?",
+        "answer": "No. It covers 5 GHz and 2.4 GHz, using 3 × 3 and 2 × 2 MU-MIMO."
+      },
+      {
+        "question": "What power does it need?",
+        "answer": "Standard PoE is enough, with a maximum draw of 14 W."
+      },
+      {
+        "question": "Why choose it over the U7 Lite?",
+        "answer": "The U7 Lite has four streams and covers 115 m². The Long-Range has five streams, covers 160 m² and supports 300+ clients."
+      },
+      {
+        "question": "What mount comes in the box?",
+        "answer": "A plastic mounting plate comes with it, for ceiling or wall use."
+      },
+      {
+        "question": "What temperatures can it operate in?",
+        "answer": "Operation is supported in ambient temperatures between −30 °C and 50 °C (−22 °F and 122 °F)."
+      },
+      {
+        "question": "Which UniFi Network version is required?",
+        "answer": "Version 9.1.120 or later is required for adoption."
+      },
+      {
+        "question": "Can it connect wirelessly?",
+        "answer": "Wireless meshing is supported, so an uplink over WiFi is possible when the unit has power."
+      },
+      {
+        "question": "Who looks after warranty replacements?",
+        "answer": "GS IT raises claims with Ubiquiti and arranges replacement units for as long as the manufacturer warranty is active."
+      }
+    ]
+  },
+  "related": {
+    "tag": "Related Products",
+    "heading": "Models Worth Comparing",
+    "highlightLast": 1,
+    "subhead": "Some add 6 GHz, others trade in a quicker uplink or a slimmer housing.",
+    "items": [
+      {
+        "slug": "u7-lite",
+        "title": "U7 Lite",
+        "text": "4-stream WiFi 7, Flagship",
+        "image": "/assets/images/ubiquiti/wifi/ubiquiti-u7-lite.webp"
+      },
+      {
+        "slug": "u7-pro",
+        "title": "U7 Pro",
+        "text": "6-stream WiFi 7, Flagship",
+        "image": "/assets/images/ubiquiti/wifi/ubiquiti-u7-pro-max.webp"
+      },
+      {
+        "slug": "u7-pro-xg",
+        "title": "U7 Pro XG",
+        "text": "6-stream WiFi 7, Flagship",
+        "image": "/assets/images/ubiquiti/wifi/ubiquiti-u7-pro-xg-2.webp"
+      },
+      {
+        "slug": "u6-pro",
+        "title": "U6 Pro",
+        "text": "6-stream WiFi 6, Flagship",
+        "image": "/assets/images/ubiquiti/wifi/ubiquiti-u7-pro-max.webp"
+      }
+    ]
+  },
+  "enquiry": {
+    "heading": "Get a quote\n for the U7 Long-Range",
+    "highlightLast": 4
+  }
+}

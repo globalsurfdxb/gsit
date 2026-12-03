@@ -1,0 +1,689 @@
+{
+  "kind": "switch",
+  "slug": "usw-pro-xg-10-poe",
+  "name": "Ubiquiti Pro XG 10 PoE",
+  "short": "Pro XG 10 PoE",
+  "model": "Pro XG 10 PoE",
+  "seo": {
+    "title": "Ubiquiti Pro XG 10 PoE (USW-Pro-XG-10-PoE) in Dubai | GS IT",
+    "description": "Ten 10 GbE ports with PoE+++ make the Pro XG 10 PoE a compact rack switch for high-power, high-speed devices. Supplied and configured in Dubai by GS IT.",
+    "imageAlt": "Pro XG 10 PoE front with ten 10 GbE PoE+++ jacks and a pair of SFP+ ports"
+  },
+  "hero": {
+    "tag": "Professional Series",
+    "description": "Ten 10 GbE ports with PoE+++ make the Pro XG 10 PoE a compact rack switch for high-power, high-speed devices.",
+    "gallery": [
+      {
+        "src": "/assets/images/ubiquiti/switches/ubiquiti-usw-pro-xg-10-poe-pro-xg-10-poe-front-with-ten-10-gbe-poe-plus-plus-plus-jacks-and-a-pai.webp",
+        "alt": "Pro XG 10 PoE front with ten 10 GbE PoE+++ jacks and a pair of SFP+ ports"
+      },
+      {
+        "src": "/assets/images/ubiquiti/switches/ubiquiti-pro-xg-10-poe-side-elevation.webp",
+        "alt": "Ubiquiti Pro XG 10 PoE side elevation"
+      },
+      {
+        "src": "/assets/images/ubiquiti/switches/ubiquiti-usw-pro-xg-10-poe-back-of-the-ubiquiti-pro-xg-10-poe-with-power-inputs.webp",
+        "alt": "Back of the Ubiquiti Pro XG 10 PoE with power inputs"
+      },
+      {
+        "src": "/assets/images/ubiquiti/switches/ubiquiti-pro-xg-10-poe-at-a-three-quarter-view.webp",
+        "alt": "Ubiquiti Pro XG 10 PoE at a three-quarter view"
+      }
+    ],
+    "keys": [
+      {
+        "label": "Form factor",
+        "value": "1U rack mount"
+      },
+      {
+        "label": "10 GbE PoE+++ ports",
+        "value": "10"
+      },
+      {
+        "label": "10G SFP+ ports",
+        "value": "2"
+      },
+      {
+        "label": "Total PoE availability",
+        "value": "400 W"
+      },
+      {
+        "label": "Switching capacity",
+        "value": "240 Gbps"
+      },
+      {
+        "label": "Redundancy",
+        "value": "DC power backup"
+      }
+    ],
+    "about": [],
+    "sku": "USW-Pro-XG-10-PoE",
+    "chips": [
+      "10 GbE PoE+++",
+      "Etherlighting",
+      "Touchscreen & AR"
+    ]
+  },
+  "panels": {
+    "tag": "Front & Rear Panels",
+    "heading": "10 GbE PoE+++ Copper\n Plus SFP+ Uplink Ports",
+    "highlightLast": 4,
+    "subhead": "All ten RJ45 ports combine 10 GbE speed with PoE+++ output. Beside them sit two SFP+ uplink ports and the 1.3-inch touchscreen.",
+    "image": {
+      "src": "/assets/images/ubiquiti/switches/ubiquiti-usw-pro-xg-10-poe-labelled-pro-xg-10-poe-panels-with-port-display-and-power-callouts.webp",
+      "alt": "Labelled Pro XG 10 PoE panels with port, display and power callouts",
+      "width": 1400,
+      "height": 891
+    },
+    "cards": [
+      {
+        "icon": "<path d=\"M4 16a8 8 0 1 1 16 0\"/><path d=\"m12 16 4-5\"/>",
+        "title": "10 × 10 GbE PoE+++",
+        "text": "Each port runs at 10G, 5G, 2.5G, 1G or 100M and delivers PoE+++ at up to 90 W."
+      },
+      {
+        "icon": "<path d=\"M12 19V5M6 11l6-6 6 6\"/>",
+        "title": "2 × 10G SFP+",
+        "text": "The two SFP+ ports negotiate 10G or 1G uplink speeds."
+      },
+      {
+        "icon": "<rect x=\"6\" y=\"3\" width=\"12\" height=\"18\" rx=\"2.5\"/><path d=\"M10 17h4\"/>",
+        "title": "1.3\" Touchscreen",
+        "text": "Status and setup are available on the built-in touchscreen and through AR management."
+      },
+      {
+        "icon": "<path d=\"M9 3v5M15 3v5M7 8h10v3a5 5 0 0 1-10 0z\"/><path d=\"M12 16v5\"/>",
+        "title": "550 W Supply, RPS Input",
+        "text": "A USP RPS provides DC backup alongside the 550 W supply built into the unit."
+      }
+    ]
+  },
+  "perf": {
+    "tag": "Performance & Scale",
+    "heading": "Speed Figures\n & Address Table Sizes",
+    "highlightLast": 4,
+    "subhead": "Multi-gig devices drawing high-power PoE need a switch with matching speed and enough room in its tables.",
+    "groups": [
+      {
+        "label": "Speed & Buffering",
+        "stats": [
+          {
+            "value": "240 Gbps",
+            "label": "Switching capacity"
+          },
+          {
+            "value": "120 Gbps",
+            "label": "Total non-blocking throughput"
+          },
+          {
+            "value": "179 Mpps",
+            "label": "Forwarding rate"
+          },
+          {
+            "value": "2 MB",
+            "label": "Packet buffer size"
+          }
+        ]
+      },
+      {
+        "label": "Network Scale",
+        "stats": [
+          {
+            "value": "1,000",
+            "label": "Supported VLANs"
+          },
+          {
+            "value": "32,000",
+            "label": "MAC address table size"
+          },
+          {
+            "value": "256",
+            "label": "IPv4 static routes"
+          },
+          {
+            "value": "128",
+            "label": "IPv4 access lists"
+          },
+          {
+            "value": "128",
+            "label": "MAC access lists"
+          }
+        ]
+      }
+    ]
+  },
+  "features": {
+    "tag": "Network Features",
+    "heading": "UniFi Controls\n for High-Speed Ports",
+    "highlightLast": 3,
+    "subhead": "Routing, AV tuning and port security are configured centrally in UniFi Network.",
+    "items": [
+      {
+        "icon": "<circle cx=\"6\" cy=\"6\" r=\"2.5\"/><circle cx=\"18\" cy=\"18\" r=\"2.5\"/><path d=\"M8.5 6H15a3 3 0 0 1 0 6H9a3 3 0 0 0 0 6h6.5\"/>",
+        "title": "Inter-VLAN Routing",
+        "description": "The switch routes between VLANs and supports static routes. DHCP requests can be answered by the switch or relayed onward."
+      },
+      {
+        "icon": "<path d=\"M4 10v4M8 7v10M12 4v16M16 8v8M20 11v2\"/>",
+        "title": "AV & Multicast",
+        "description": "Pro AV profiles target Dante, NDI and similar systems. IGMP snooping with querier support handles multicast."
+      },
+      {
+        "icon": "<rect x=\"5\" y=\"10\" width=\"14\" height=\"10\" rx=\"2\"/><path d=\"M8 10V7a4 4 0 0 1 8 0v3\"/>",
+        "title": "Port Protection",
+        "description": "Port isolation and MAC-based ACLs separate devices. 802.1X control checks each connection."
+      },
+      {
+        "icon": "<path d=\"M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6S2 12 2 12z\"/><circle cx=\"12\" cy=\"12\" r=\"2.5\"/>",
+        "title": "Status & Diagnostics",
+        "description": "Etherlighting is supported on Ethernet and SFP+ ports. Mirroring of port traffic assists with packet analysis."
+      }
+    ]
+  },
+  "specs": {
+    "tag": "Specifications",
+    "heading": "USW-Pro-XG-10-PoE at a Glance",
+    "highlightLast": 3,
+    "subhead": "The published specs for the Pro XG 10 PoE are grouped by topic.",
+    "note": "Performance figures are the maximum published values for the Pro XG 10 PoE.",
+    "datasheet": "/assets/datasheets/ubiquiti/switches/Ubiquiti_Pro_XG_10_PoE_Data_Sheet.pdf",
+    "panes": [
+      {
+        "label": "Overview",
+        "columns": [
+          [
+            {
+              "title": "Overview",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Dimensions",
+                  "value": "442.4 × 285 × 44 mm; (17.4 × 11.2 × 1.7 in)"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "title": "Port Layout",
+              "open": true,
+              "rows": [
+                {
+                  "label": "10 GbE RJ45",
+                  "value": "10 (All PoE+++); (10G/5G/2.5G/1G/100M)"
+                },
+                {
+                  "label": "10G SFP+",
+                  "value": "2; (10G/1G)"
+                },
+                {
+                  "label": "Max. PoE Output",
+                  "value": "Up to PoE+++"
+                },
+                {
+                  "label": "Total PoE Availability",
+                  "value": "400 W"
+                },
+                {
+                  "label": "Redundancy",
+                  "value": "DC Power Backup"
+                },
+                {
+                  "label": "Layer 3",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Form Factor",
+                  "value": "Rack mount (1U)"
+                },
+                {
+                  "label": "Etherlighting™",
+                  "value": "Supported"
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "label": "Performance",
+        "columns": [
+          [
+            {
+              "title": "Performance",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Switching Capacity",
+                  "value": "240 Gbps"
+                },
+                {
+                  "label": "Total Non-Blocking Throughput",
+                  "value": "120 Gbps"
+                },
+                {
+                  "label": "Forwarding Rate",
+                  "value": "179 Mpps"
+                },
+                {
+                  "label": "Supported VLANs",
+                  "value": "1,000"
+                },
+                {
+                  "label": "MAC Address Table Size",
+                  "value": "32,000"
+                },
+                {
+                  "label": "IPv4 Static Routes",
+                  "value": "256"
+                },
+                {
+                  "label": "Packet Buffer Size",
+                  "value": "2 MB"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "title": "Access Lists",
+              "open": true,
+              "rows": [
+                {
+                  "label": "IPv4",
+                  "value": "128"
+                },
+                {
+                  "label": "MAC",
+                  "value": "128"
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "label": "Layer 3 Features",
+        "columns": [
+          [
+            {
+              "title": "Layer 3 Features",
+              "open": true,
+              "rows": [
+                {
+                  "label": "DHCP Server (Local Networks)",
+                  "value": "Supported"
+                },
+                {
+                  "label": "DHCP Relay",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Inter-VLAN Routing (Local Networks)",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Static Routing (Local Networks)",
+                  "value": "Supported"
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "label": "Layer 2 Features",
+        "columns": [
+          [
+            {
+              "title": "Layer 2 Features",
+              "open": true,
+              "rows": [
+                {
+                  "label": "LACP Port Aggregation",
+                  "value": "Supported"
+                },
+                {
+                  "label": "STP & RSTP",
+                  "value": "Supported"
+                },
+                {
+                  "label": "QoS (DSCP)",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Pro AV Profiles (Play, Dante, Q-SYS, NDI, SDVoE, Shure, AES67, Crestron)",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Advanced IGMP Configuration (Querier, Fast Leave, Router Port)",
+                  "value": "Supported"
+                },
+                {
+                  "label": "IGMP Snooping",
+                  "value": "Supported"
+                },
+                {
+                  "label": "802.1X Control",
+                  "value": "Supported"
+                },
+                {
+                  "label": "MAC-Based ACLs & Device Isolation",
+                  "value": "Supported"
+                },
+                {
+                  "label": "DHCP Snooping & Guarding",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Egress Rate Limit",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Flow Control",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Storm Control",
+                  "value": "Supported"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "title": "Layer 2 Features (cont.)",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Multicast & Broadcast Rate Limiting",
+                  "value": "Supported"
+                },
+                {
+                  "label": "MAC Address Blocking",
+                  "value": "Supported"
+                },
+                {
+                  "label": "IP-Based ACLs & Network Isolation",
+                  "value": "Supported"
+                },
+                {
+                  "label": "MAC-Based Port Restriction",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Port Isolation",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Port Mirroring",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Jumbo Frames",
+                  "value": "Supported"
+                },
+                {
+                  "label": "LLDP-MED",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Voice VLAN",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Loop Protection",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Virtual Network Override",
+                  "value": "Supported"
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "label": "Hardware",
+        "columns": [
+          [
+            {
+              "title": "PoE Ports",
+              "open": true,
+              "rows": [
+                {
+                  "label": "PoE+++",
+                  "value": "10"
+                }
+              ]
+            },
+            {
+              "title": "Max. PoE Wattage per Port by PSE",
+              "open": true,
+              "rows": [
+                {
+                  "label": "PoE",
+                  "value": "15.4 W"
+                },
+                {
+                  "label": "PoE+",
+                  "value": "30 W"
+                },
+                {
+                  "label": "PoE++",
+                  "value": "60 W"
+                },
+                {
+                  "label": "PoE+++",
+                  "value": "90 W"
+                },
+                {
+                  "label": "Max. Power Consumption",
+                  "value": "65 W (Excluding PoE output); 520 W (Including PoE output)"
+                },
+                {
+                  "label": "Power Method",
+                  "value": "(1) Universal input, 100–240 V AC, 50/60 Hz; (1) USP RPS DC input"
+                },
+                {
+                  "label": "Power Input Method",
+                  "value": "AC input"
+                },
+                {
+                  "label": "Power Supply",
+                  "value": "AC/DC, internal, 550 W"
+                },
+                {
+                  "label": "Supported Voltage Range",
+                  "value": "100–240 V AC"
+                },
+                {
+                  "label": "Management",
+                  "value": "Ethernet; AR"
+                },
+                {
+                  "label": "Weight",
+                  "value": "Without mounting brackets: 4.6 kg (10.14 lb); With mounting brackets: 4.7 kg (10.36 lb)"
+                },
+                {
+                  "label": "Enclosure Material",
+                  "value": "SGCC steel"
+                },
+                {
+                  "label": "Mount Material",
+                  "value": "SGCC steel"
+                },
+                {
+                  "label": "Supported Rack Depth",
+                  "value": "400–1200 mm; (15.7–47.2 in)"
+                },
+                {
+                  "label": "LCM Display",
+                  "value": "1.3\" touchscreen"
+                },
+                {
+                  "label": "ESD Protection",
+                  "value": "Air: ± 30 kV, contact: ± 30 kV"
+                },
+                {
+                  "label": "Ambient Operating Temperature",
+                  "value": "−5 to 40 °C (23 to 104 °F)"
+                },
+                {
+                  "label": "Ambient Operating Humidity",
+                  "value": "10 to 90% noncondensing"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "title": "Etherlighting™",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Ethernet",
+                  "value": "Supported"
+                },
+                {
+                  "label": "SFP+",
+                  "value": "Supported"
+                }
+              ]
+            },
+            {
+              "title": "LEDs",
+              "open": true,
+              "rows": [
+                {
+                  "label": "RPS",
+                  "value": "Supported"
+                },
+                {
+                  "label": "System",
+                  "value": "Supported"
+                },
+                {
+                  "label": "NDAA Compliant",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Certifications",
+                  "value": "CE, FCC, IC, Anatel: 05660–25–08356"
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "label": "Software",
+        "columns": [
+          [
+            {
+              "title": "Software",
+              "open": true,
+              "rows": [
+                {
+                  "label": "UniFi Network",
+                  "value": "Version 9.1.120 and later"
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  "accessories": {
+    "tag": "Optional Accessories",
+    "heading": "Ball-Bearing Rails\n for Simpler Installation",
+    "highlightLast": 3,
+    "subhead": "A sliding rail kit is available for mounting this switch in a four-post rack.",
+    "items": [
+      {
+        "image": "/assets/images/ubiquiti/switches/ubiquiti-usw-pro-hd-24-poe-unifi-sliding-rack-rails-accessory.webp",
+        "alt": "UniFi Sliding Rack Rails kit",
+        "title": "UniFi Sliding Rack Rails",
+        "text": "The kit fits square-hole four-post racks and has a 45 kg weight capacity.",
+        "enquire": true
+      }
+    ]
+  },
+  "faq": {
+    "tag": "FAQs",
+    "heading": "Common Questions on the Pro XG 10 PoE",
+    "highlightLast": 5,
+    "items": [
+      {
+        "question": "What devices suit the Pro XG 10 PoE?",
+        "answer": "It is aimed at rooms with a handful of powered devices that need multi-gig links and high-wattage PoE, all in a single rack unit."
+      },
+      {
+        "question": "How much PoE is available?",
+        "answer": "A 400 W budget is shared across the ports, with up to 90 W available to any single port."
+      },
+      {
+        "question": "Do all RJ45 ports support 10 GbE?",
+        "answer": "Yes. All ten RJ45 ports reach 10G and can also run at 5G, 2.5G, 1G or 100M."
+      },
+      {
+        "question": "What are the uplink options?",
+        "answer": "Two SFP+ ports provide 10G or 1G uplinks. Etherlighting covers these ports as well as the copper ports."
+      },
+      {
+        "question": "Is DC backup supported?",
+        "answer": "Backup is available by connecting a USP RPS to the DC input, while LEDs on the switch show RPS and system status."
+      },
+      {
+        "question": "What is the power draw?",
+        "answer": "Draw is 65 W without PoE output and 520 W including it, from an internal 550 W supply."
+      },
+      {
+        "question": "What rack depth does it need?",
+        "answer": "Racks 400–1200 mm deep are supported, and the unit weighs 4.6 kg before brackets are fitted."
+      },
+      {
+        "question": "Which UniFi Network version supports it?",
+        "answer": "UniFi Network 9.1.120 or later is required, and the switch can be managed over Ethernet or through AR."
+      }
+    ]
+  },
+  "related": {
+    "tag": "Related Products",
+    "heading": "Other Multi-Gig PoE Switches",
+    "highlightLast": 2,
+    "subhead": "These alternatives combine PoE with ports faster than 1 GbE.",
+    "items": [
+      {
+        "slug": "usw-pro-xg-24-poe",
+        "title": "Pro XG 24 PoE",
+        "text": "Professional Series",
+        "image": "/assets/images/ubiquiti/switches/ubiquiti-pro-xg-24-poe.webp"
+      },
+      {
+        "slug": "usw-flex-2-5g-8-poe",
+        "title": "Flex 2.5G PoE",
+        "text": "Compact Series",
+        "image": "/assets/images/ubiquiti/switches/ubiquiti-flex-2-5g-poe.webp"
+      },
+      {
+        "slug": "usw-enterprise-8-poe",
+        "title": "Enterprise 8 PoE (Vintage)",
+        "text": "Enterprise Series",
+        "image": "/assets/images/ubiquiti/switches/ubiquiti-enterprise-8-poe-vintage.webp"
+      },
+      {
+        "slug": "usw-pro-hd-24-poe",
+        "title": "Pro HD 24 PoE",
+        "text": "Professional Series",
+        "image": "/assets/images/ubiquiti/switches/ubiquiti-pro-hd-24-poe.webp"
+      }
+    ]
+  },
+  "enquiry": {
+    "heading": "Get a quote\n for the Pro XG 10 PoE",
+    "highlightLast": 6
+  }
+}

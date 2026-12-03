@@ -1,0 +1,715 @@
+{
+  "kind": "wifi",
+  "slug": "swiss-army-knife-ultra",
+  "name": "Ubiquiti Swiss Army Knife Ultra",
+  "short": "Swiss Army Knife Ultra",
+  "model": "Swiss Army Knife Ultra",
+  "seo": {
+    "title": "Ubiquiti Swiss Army Knife Ultra (UK-Ultra) in Dubai | GS IT",
+    "description": "At 137 × 84 × 34 mm, this access point suits corridors, balconies and poles where a larger unit would be awkward to mount. Available in Dubai from GS IT.",
+    "imageAlt": "Ubiquiti Swiss Army Knife Ultra viewed head-on"
+  },
+  "hero": {
+    "tag": "Compact Indoor/Outdoor WiFi 5 Access Point",
+    "description": "At 137 × 84 × 34 mm, this access point suits corridors, balconies and poles where a larger unit would be awkward to mount.",
+    "gallery": [
+      {
+        "src": "/assets/images/ubiquiti/wifi/ubiquiti-swiss-army-knife-ultra-viewed-head-on.webp",
+        "alt": "Ubiquiti Swiss Army Knife Ultra viewed head-on"
+      },
+      {
+        "src": "/assets/images/ubiquiti/wifi/ubiquiti-swiss-army-knife-ultra-swiss-army-knife-ultra-turned-to-one-side.webp",
+        "alt": "Swiss Army Knife Ultra turned to one side"
+      },
+      {
+        "src": "/assets/images/ubiquiti/wifi/ubiquiti-swiss-army-knife-ultra-narrow-edge-of-the-swiss-army-knife-ultra.webp",
+        "alt": "Narrow edge of the Swiss Army Knife Ultra"
+      },
+      {
+        "src": "/assets/images/ubiquiti/wifi/ubiquiti-swiss-army-knife-ultra-back-plate-of-the-swiss-army-knife-ultra.webp",
+        "alt": "Back plate of the Swiss Army Knife Ultra"
+      }
+    ],
+    "keys": [
+      {
+        "label": "WiFi standard",
+        "value": "WiFi 5"
+      },
+      {
+        "label": "Spatial streams",
+        "value": "4"
+      },
+      {
+        "label": "Coverage area",
+        "value": "115 m² (1,250 ft²)"
+      },
+      {
+        "label": "Max. client count",
+        "value": "200+"
+      },
+      {
+        "label": "Uplink",
+        "value": "GbE"
+      },
+      {
+        "label": "Weatherproofing",
+        "value": "IPX6"
+      }
+    ],
+    "about": [
+      {
+        "label": "External Antenna Ready",
+        "text": "Two RP-SMA connectors take optional external antennas when a link needs longer range."
+      },
+      {
+        "label": "Mesh Signal LEDs",
+        "text": "Four blue LEDs indicate mesh signal, and a separate white and blue LED shows power."
+      },
+      {
+        "label": "Flexible Placement",
+        "text": "Ceiling, wall and pole mounting are supported, while table placement needs an accessory."
+      }
+    ]
+  },
+  "bands": {
+    "tag": "Radio Performance",
+    "heading": "Dual-Band WiFi 5\n at Up to 866.7 Mbps",
+    "highlightLast": 5,
+    "subhead": "A pair of 2 × 2 radios splits the four spatial streams evenly across the bands.",
+    "bands": [
+      {
+        "band": "5 GHz",
+        "rate": "866.7 Mbps",
+        "rateLabel": "Max. data rate at 80 MHz",
+        "use": "Connects most WiFi 5 and WiFi 6 devices.",
+        "specs": [
+          {
+            "label": "Antenna gain",
+            "value": "6.1 dBi"
+          },
+          {
+            "label": "Max. TX power",
+            "value": "20 dBm"
+          },
+          {
+            "label": "Max. BSSIDs",
+            "value": "8"
+          }
+        ],
+        "mimo": "2 × 2 DL MU-MIMO",
+        "main": true
+      },
+      {
+        "band": "2.4 GHz",
+        "rate": "300 Mbps",
+        "rateLabel": "Max. data rate at 40 MHz",
+        "use": "Supports legacy WiFi 4 devices and simple gadgets limited to 2.4 GHz.",
+        "specs": [
+          {
+            "label": "Antenna gain",
+            "value": "4.7 dBi"
+          },
+          {
+            "label": "Max. TX power",
+            "value": "20 dBm"
+          },
+          {
+            "label": "Max. BSSIDs",
+            "value": "8"
+          }
+        ],
+        "mimo": "2 × 2 DL MU-MIMO"
+      }
+    ],
+    "note": "Each figure above is a published maximum for its band. Real-world throughput depends on client devices and the site."
+  },
+  "design": {
+    "tag": "Design & Connections",
+    "heading": "Small Footprint,\n IPX6 Weather Protection",
+    "highlightLast": 3,
+    "background": "/assets/images/ubiquiti/wifi/ubiquiti-wifi-section-background.webp",
+    "paragraphs": [
+      "At 200 km/h, the wind load on the unit is 33.2 N (7.5 lbf at 125 mph)."
+    ],
+    "media": [
+      {
+        "image": "/assets/images/ubiquiti/wifi/ubiquiti-swiss-army-knife-ultra-swiss-army-knife-ultra-base-from-both-ends-showing-its-antenna-connect.webp",
+        "alt": "Swiss Army Knife Ultra base from both ends, showing its antenna connectors, Ethernet port and reset button",
+        "width": 1540,
+        "height": 609,
+        "leads": [
+          {
+            "text": "RP-SMA connectors",
+            "top": "calc((100% - var(--pb)) * .64)",
+            "left": "32.7%"
+          },
+          {
+            "text": "GbE PoE in RJ45 port",
+            "top": "calc((100% - var(--pb)) * .46)",
+            "left": "78.8%"
+          },
+          {
+            "text": "Reset button",
+            "top": "calc((100% - var(--pb)) * .13)",
+            "left": "75.4%"
+          }
+        ]
+      }
+    ],
+    "ports": [
+      {
+        "value": "GbE",
+        "label": "RJ45 port for PoE power and network data"
+      },
+      {
+        "value": "2 × RP-SMA",
+        "label": "Antenna inputs for optional long-range external antennas"
+      }
+    ],
+    "list": [
+      {
+        "text": "PoE supplies power within a 44–57 V DC range."
+      },
+      {
+        "text": "Peak power draw is 8 W."
+      },
+      {
+        "text": "Mounts are included, and a desktop stand is optional."
+      },
+      {
+        "text": "Pole mounting suits diameters of 25–50 mm."
+      },
+      {
+        "text": "The housing is UV-stabilized polycarbonate rated IPX6."
+      },
+      {
+        "text": "Its ambient operating range is −40 to 60 °C (−40 to 140 °F)."
+      }
+    ]
+  },
+  "features": {
+    "tag": "Wireless Features",
+    "heading": "Handover, Steering\n & Mesh Connectivity",
+    "highlightLast": 3,
+    "subhead": "Roaming and mesh settings follow the rest of your UniFi Network deployment.",
+    "items": [
+      {
+        "icon": "<circle cx=\"5\" cy=\"12\" r=\"2.5\"/><circle cx=\"19\" cy=\"6\" r=\"2.5\"/><circle cx=\"19\" cy=\"18\" r=\"2.5\"/><path d=\"m7.3 11 9.4-4M7.3 13l9.4 4\"/>",
+        "title": "Wireless Meshing",
+        "description": "Meshing gives the unit a wireless uplink where cabling is not practical."
+      },
+      {
+        "icon": "<path d=\"M4 17h11M4 17l3-3M4 17l3 3\"/><path d=\"M20 7H9M20 7l-3-3M20 7l-3 3\"/>",
+        "title": "Roaming Standards",
+        "description": "802.11r and 802.11k are supported for quicker moves between access points."
+      },
+      {
+        "icon": "<circle cx=\"12\" cy=\"12\" r=\"8.5\"/><circle cx=\"12\" cy=\"12\" r=\"4\"/><path d=\"M12 3.5V2M12 22v-1.5M3.5 12H2M22 12h-1.5\"/>",
+        "title": "Transition Management",
+        "description": "With 802.11v, clients can receive suggestions on which access point to join."
+      },
+      {
+        "icon": "<path d=\"M3 6h18M3 12h12M3 18h6\"/><path d=\"m17 15 3 3-3 3\"/>",
+        "title": "Band Steering",
+        "description": "Devices with dual-band radios can be nudged onto the band that fits them."
+      },
+      {
+        "icon": "<path d=\"M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0\"/><circle cx=\"16\" cy=\"6\" r=\"2\"/><circle cx=\"10\" cy=\"12\" r=\"2\"/><circle cx=\"18\" cy=\"18\" r=\"2\"/>",
+        "title": "Advanced Radio Management",
+        "description": "Advanced Radio Management can be used with this access point."
+      },
+      {
+        "icon": "<path d=\"M2 9a15 15 0 0 1 20 0M5.5 12.5a10 10 0 0 1 13 0M9 16a5 5 0 0 1 6 0\"/><circle cx=\"12\" cy=\"19\" r=\"1\"/>",
+        "title": "8 BSSIDs per Radio",
+        "description": "Separate SSIDs for guests, staff and connected devices can run side by side."
+      }
+    ]
+  },
+  "policies": {
+    "tag": "Guest Access & Policies",
+    "heading": "Sign-In Pages\n & Network Controls",
+    "highlightLast": 3,
+    "subhead": "A captive portal handles visitors. Network policies set limits for everyone else.",
+    "cards": [
+      {
+        "kicker": "Captive hotspot portal",
+        "title": "How Visitors Sign In",
+        "items": [
+          "The landing page supports custom branding.",
+          "Guests can enter a voucher code or a password.",
+          "Payment-based authentication is available.",
+          "External portal servers are supported.",
+          "On the guest network, visitors cannot reach internal devices."
+        ]
+      },
+      {
+        "kicker": "Network policies",
+        "title": "Controls for Each SSID",
+        "items": [
+          "PPSK lets one SSID carry many individual passwords.",
+          "RADIUS over TLS (RadSec) secures authentication traffic.",
+          "Dynamic RADIUS-assigned VLANs place users on the right network.",
+          "Client device isolation, speed limits and schedules are included.",
+          "Compatible devices can sign in automatically through Passpoint."
+        ]
+      }
+    ]
+  },
+  "specs": {
+    "tag": "Specifications",
+    "heading": "Physical, Power\n & Wireless Ratings",
+    "highlightLast": 3,
+    "subhead": "Antenna connectors, mounting sizes and power needs are all covered here for site planning.",
+    "note": "Performance figures are the maximum published values for the Swiss Army Knife Ultra.",
+    "datasheet": "/assets/datasheets/ubiquiti/wifi/Ubiquiti_Swiss_Army_Knife_Ultra_Data_Sheet.pdf",
+    "panes": [
+      {
+        "label": "Overview",
+        "columns": [
+          [
+            {
+              "title": "Overview",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Dimensions",
+                  "value": "137 × 84 × 34 mm (5.4 × 3.3 × 1.3 in)"
+                },
+                {
+                  "label": "WiFi Standard",
+                  "value": "WiFi 5"
+                },
+                {
+                  "label": "Spatial Streams",
+                  "value": "4"
+                },
+                {
+                  "label": "Coverage Area",
+                  "value": "115 m² (1,250 ft²)"
+                },
+                {
+                  "label": "Max. Client Count",
+                  "value": "200+"
+                },
+                {
+                  "label": "Uplink",
+                  "value": "GbE"
+                },
+                {
+                  "label": "Mounting",
+                  "value": "Ceiling, Wall, Pole, Table (with accessory) (Mounts included. Desktop stand optional.)"
+                },
+                {
+                  "label": "Weatherproofing",
+                  "value": "IPX6"
+                },
+                {
+                  "label": "Power Method",
+                  "value": "PoE"
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "label": "Performance",
+        "columns": [
+          [
+            {
+              "title": "MIMO",
+              "open": true,
+              "rows": [
+                {
+                  "label": "5 GHz",
+                  "value": "2 × 2 (DL MU-MIMO)"
+                },
+                {
+                  "label": "2.4 GHz",
+                  "value": "2 × 2 (DL MU-MIMO)"
+                }
+              ]
+            },
+            {
+              "title": "Max. Data Rate",
+              "open": true,
+              "rows": [
+                {
+                  "label": "5 GHz",
+                  "value": "866.7 Mbps (BW80)"
+                },
+                {
+                  "label": "2.4 GHz",
+                  "value": "300 Mbps (BW40)"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "title": "Antenna Gain",
+              "open": true,
+              "rows": [
+                {
+                  "label": "5 GHz",
+                  "value": "6.1 dBi"
+                },
+                {
+                  "label": "2.4 GHz",
+                  "value": "4.7 dBi"
+                }
+              ]
+            },
+            {
+              "title": "Max. TX Power",
+              "open": true,
+              "rows": [
+                {
+                  "label": "5 GHz",
+                  "value": "20 dBm"
+                },
+                {
+                  "label": "2.4 GHz",
+                  "value": "20 dBm"
+                }
+              ]
+            },
+            {
+              "title": "Other",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Max. BSSIDs",
+                  "value": "8 per Radio"
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "label": "Supported Data Rates",
+        "columns": [
+          [
+            {
+              "title": "Supported Data Rates",
+              "open": true,
+              "rows": [
+                {
+                  "label": "802.11ac (WiFi 5)",
+                  "value": "6.5 Mbps to 866.7 Mbps (MCS0 - MCS9 NSS1/2, VHT 20/40/80)"
+                },
+                {
+                  "label": "802.11n",
+                  "value": "6.5 Mbps to 300 Mbps (MCS0 - MCS15, HT 20/40)"
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "label": "Features",
+        "columns": [
+          [
+            {
+              "title": "Features",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Wireless Meshing",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Band Steering",
+                  "value": "Supported"
+                },
+                {
+                  "label": "802.11v BSS Transition Management",
+                  "value": "Supported"
+                },
+                {
+                  "label": "802.11r Fast Roaming",
+                  "value": "Supported"
+                },
+                {
+                  "label": "802.11k Radio Resource Management (RRM)",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Advanced Radio Management",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Passpoint (Hotspot 2.0)",
+                  "value": "Supported"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "title": "Captive Hotspot Portal",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Custom Branding Landing Page",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Voucher Authentication",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Payment-Based Authentication",
+                  "value": "Supported"
+                },
+                {
+                  "label": "External Portal Server Support",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Password Authentication",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Guest Network Isolation",
+                  "value": "Supported"
+                }
+              ]
+            },
+            {
+              "title": "Network Policies",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Private Pre-Shared Key (PPSK)",
+                  "value": "Supported"
+                },
+                {
+                  "label": "WiFi Speed Limiting",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Client Device Isolation",
+                  "value": "Supported"
+                },
+                {
+                  "label": "WiFi Schedules",
+                  "value": "Supported"
+                },
+                {
+                  "label": "RADIUS over TLS (RadSec)",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Dynamic RADIUS-assigned VLAN",
+                  "value": "Supported"
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "label": "Hardware",
+        "columns": [
+          [
+            {
+              "title": "Hardware",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Max. Power Consumption",
+                  "value": "8 W"
+                },
+                {
+                  "label": "Supported Voltage Range",
+                  "value": "44–57 V DC"
+                },
+                {
+                  "label": "Networking Interface",
+                  "value": "(1) GbE RJ45 port"
+                },
+                {
+                  "label": "Weight",
+                  "value": "173 g (6.1 oz)"
+                },
+                {
+                  "label": "Wind Loading",
+                  "value": "33.2 N at 200 km/h (7.5 lbf at 125 mph)"
+                },
+                {
+                  "label": "Pole Mount Diameter",
+                  "value": "25–50 mm (1–2 in)"
+                },
+                {
+                  "label": "Antennas",
+                  "value": "(1) Internal antenna; (2) RP-SMA connectors"
+                },
+                {
+                  "label": "Management",
+                  "value": "Ethernet"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "title": "Hardware (cont.)",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Enclosure Material",
+                  "value": "UV-stabilized polycarbonate"
+                },
+                {
+                  "label": "Mount Material",
+                  "value": "Polycarbonate, SGCC steel, plastic"
+                },
+                {
+                  "label": "LEDs",
+                  "value": "(1) Power: White/Blue; (4) Mesh Signal: Blue"
+                },
+                {
+                  "label": "Channel Bandwidth",
+                  "value": "HT 20/40, VHT 20/40/80"
+                },
+                {
+                  "label": "Operating Frequency",
+                  "value": "2400–2483.5 MHz; 5150–5850 MHz"
+                },
+                {
+                  "label": "Ambient Operating Temperature",
+                  "value": "−40 to 60 °C (−40 to 140 °F)"
+                },
+                {
+                  "label": "Ambient Operating Humidity",
+                  "value": "5 to 95% noncondensing"
+                },
+                {
+                  "label": "Certifications",
+                  "value": "CE"
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "label": "Software",
+        "columns": [
+          [
+            {
+              "title": "Software",
+              "open": true,
+              "rows": [
+                {
+                  "label": "UniFi Network",
+                  "value": "Version 7.5.187 and later"
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  "accessories": {
+    "tag": "Optional Accessories",
+    "heading": "Power & Surge\n Protection Add-Ons",
+    "highlightLast": 2,
+    "subhead": "Both items help when the Swiss Army Knife Ultra is installed away from a PoE switch or on an exposed cable run.",
+    "items": [
+      {
+        "image": "/assets/images/ubiquiti/wifi/ubiquiti-poe-adapter-15w-with-two-rj45-ports.webp",
+        "alt": "Ubiquiti PoE Adapter (15W) with two RJ45 ports",
+        "sku": "U-PoE",
+        "title": "PoE Adapter (15W)",
+        "text": "Use this adapter to power the access point where the network switch has no PoE output."
+      },
+      {
+        "image": "/assets/images/ubiquiti/wifi/ubiquiti-ethernet-surge-protection-outdoor-protector.webp",
+        "alt": "Ubiquiti outdoor Ethernet surge protector",
+        "sku": "ETH-SP-G2",
+        "title": "Ethernet Surge Protection Outdoor",
+        "text": "Fit it on exposed cabling so the access point has protection from Ethernet surges."
+      }
+    ]
+  },
+  "faq": {
+    "tag": "FAQs",
+    "heading": "Questions About the UK-Ultra",
+    "highlightLast": 2,
+    "items": [
+      {
+        "question": "How is the Swiss Army Knife Ultra powered?",
+        "answer": "PoE powers the unit within a 44–57 V DC range, and it draws up to 8 W. Switches without PoE can be paired with the optional PoE Adapter (15W)."
+      },
+      {
+        "question": "Can I connect external antennas?",
+        "answer": "Yes. The unit has one internal antenna, plus two RP-SMA connectors for optional external ones."
+      },
+      {
+        "question": "Where can it be mounted?",
+        "answer": "Ceiling, wall, pole and table mounting are supported, with mounts included. Table use needs an accessory, and a desktop stand is optional."
+      },
+      {
+        "question": "How weather-resistant is it?",
+        "answer": "The housing is rated IPX6, and the ambient operating range is −40 to 60 °C (−40 to 140 °F)."
+      },
+      {
+        "question": "What coverage and client count does it offer?",
+        "answer": "Each unit covers 115 m² (1,250 ft²) and supports 200+ clients at most."
+      },
+      {
+        "question": "Can it work as a mesh access point?",
+        "answer": "Mesh operation is supported, which lets the unit uplink wirelessly when no data cable is available."
+      },
+      {
+        "question": "Which UniFi Network release do I need?",
+        "answer": "Management needs UniFi Network 7.5.187 or a later version."
+      },
+      {
+        "question": "Is an annual maintenance contract available?",
+        "answer": "An optional AMC from GS IT covers firmware updates, help with user questions, fault fixes and a 10-minute remote response on critical issues."
+      }
+    ]
+  },
+  "related": {
+    "tag": "Related Products",
+    "heading": "Other Outdoor WiFi Options",
+    "highlightLast": 2,
+    "subhead": "Several options here offer more streams, a newer WiFi standard or both.",
+    "items": [
+      {
+        "slug": "u7-pro-outdoor",
+        "title": "U7 Pro Outdoor",
+        "text": "6-stream WiFi 7, Outdoor",
+        "image": "/assets/images/ubiquiti/wifi/ubiquiti-u7-pro-outdoor.webp"
+      },
+      {
+        "slug": "u7-outdoor",
+        "title": "U7 Outdoor",
+        "text": "4-stream WiFi 7, Outdoor",
+        "image": "/assets/images/ubiquiti/wifi/ubiquiti-u7-outdoor.webp"
+      },
+      {
+        "slug": "u6-mesh",
+        "title": "U6 Mesh",
+        "text": "6-stream WiFi 6, Outdoor",
+        "image": "/assets/images/ubiquiti/wifi/ubiquiti-u6-mesh.webp"
+      },
+      {
+        "slug": "ac-mesh",
+        "title": "AC Mesh",
+        "text": "4-stream WiFi 5, Outdoor",
+        "image": "/assets/images/ubiquiti/wifi/ubiquiti-ac-mesh.webp"
+      }
+    ]
+  },
+  "enquiry": {
+    "heading": "Get a quote\n for the Swiss Army Knife Ultra",
+    "highlightLast": 6
+  }
+}

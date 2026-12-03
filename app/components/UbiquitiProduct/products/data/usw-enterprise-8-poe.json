@@ -1,0 +1,614 @@
+{
+  "kind": "switch",
+  "slug": "usw-enterprise-8-poe",
+  "name": "Ubiquiti Enterprise 8 PoE",
+  "short": "Enterprise 8 PoE",
+  "model": "Enterprise 8 PoE",
+  "seo": {
+    "title": "Ubiquiti Enterprise 8 PoE Switch in Dubai | GS IT",
+    "description": "The Enterprise 8 PoE is a compact desktop switch with eight 2.5 GbE PoE+ ports and two 10G SFP+ uplinks. Supplied and configured in Dubai by GS IT.",
+    "imageAlt": "Front of the Ubiquiti Enterprise 8 PoE with eight RJ45 ports, two SFP+ ports and a touchscreen"
+  },
+  "hero": {
+    "tag": "Enterprise Series",
+    "description": "The Enterprise 8 PoE is a compact desktop switch with eight 2.5 GbE PoE+ ports and two 10G SFP+ uplinks.",
+    "gallery": [
+      {
+        "src": "/assets/images/ubiquiti/switches/ubiquiti-usw-enterprise-8-poe-front-of-the-ubiquiti-enterprise-8-poe-with-eight-rj45-ports-two-sfp-p.webp",
+        "alt": "Front of the Ubiquiti Enterprise 8 PoE with eight RJ45 ports, two SFP+ ports and a touchscreen"
+      },
+      {
+        "src": "/assets/images/ubiquiti/switches/ubiquiti-usw-enterprise-8-poe-back-of-the-ubiquiti-enterprise-8-poe-desktop-switch.webp",
+        "alt": "Back of the Ubiquiti Enterprise 8 PoE desktop switch"
+      },
+      {
+        "src": "/assets/images/ubiquiti/switches/ubiquiti-enterprise-8-poe-viewed-at-an-angle-from-the-left.webp",
+        "alt": "Ubiquiti Enterprise 8 PoE viewed at an angle from the left"
+      },
+      {
+        "src": "/assets/images/ubiquiti/switches/ubiquiti-enterprise-8-poe-viewed-at-an-angle-from-the-right.webp",
+        "alt": "Ubiquiti Enterprise 8 PoE viewed at an angle from the right"
+      }
+    ],
+    "keys": [
+      {
+        "label": "Form factor",
+        "value": "Compact desktop"
+      },
+      {
+        "label": "2.5 GbE PoE+ ports",
+        "value": "8"
+      },
+      {
+        "label": "10G SFP+ ports",
+        "value": "2"
+      },
+      {
+        "label": "Total PoE availability",
+        "value": "120 W"
+      },
+      {
+        "label": "Switching capacity",
+        "value": "80 Gbps"
+      },
+      {
+        "label": "Layer 3",
+        "value": "Supported"
+      }
+    ],
+    "about": [],
+    "sku": "USW-Enterprise-8-PoE",
+    "chips": [
+      "Touchscreen Display",
+      "Layer 3 Switching",
+      "2.5 GbE PoE+"
+    ]
+  },
+  "panels": {
+    "tag": "Front & Rear Panels",
+    "heading": "2.5 GbE PoE+ Ports\n With 10G SFP+ Uplinks",
+    "highlightLast": 4,
+    "subhead": "The panels bring together eight copper access ports, two SFP+ uplinks, a touchscreen and the AC power input on a compact desktop chassis.",
+    "image": {
+      "src": "/assets/images/ubiquiti/switches/ubiquiti-usw-enterprise-8-poe-labelled-panel-views-of-the-ubiquiti-enterprise-8-poe-showing-ports-to.webp",
+      "alt": "Labelled panel views of the Ubiquiti Enterprise 8 PoE showing ports, touchscreen and power input",
+      "width": 1400,
+      "height": 960
+    },
+    "cards": [
+      {
+        "icon": "<rect x=\"3\" y=\"7\" width=\"18\" height=\"10\" rx=\"1.5\"/><path d=\"M7 11h2M11 11h2M15 11h2M7 14h10\"/>",
+        "title": "8 × 2.5 GbE PoE+",
+        "text": "Each RJ45 port runs at 2.5 GbE and can supply PoE+ at up to 32 W from a shared 120 W budget."
+      },
+      {
+        "icon": "<path d=\"M12 19V5M6 11l6-6 6 6\"/>",
+        "title": "2 × 10G SFP+",
+        "text": "These two SFP+ ports carry 10G or 1G fibre uplinks."
+      },
+      {
+        "icon": "<rect x=\"6\" y=\"3\" width=\"12\" height=\"18\" rx=\"2.5\"/><path d=\"M10 17h4\"/>",
+        "title": "1.3\" Touchscreen",
+        "text": "A 1.3-inch touchscreen is built into the front, and AR switch management is also supported."
+      },
+      {
+        "icon": "<path d=\"M9 3v5M15 3v5M7 8h10v3a5 5 0 0 1-10 0z\"/><path d=\"M12 16v5\"/>",
+        "title": "Internal 150 W Supply",
+        "text": "Power comes from an internal 150 W supply that accepts universal 100–240 V AC input."
+      }
+    ]
+  },
+  "perf": {
+    "tag": "Performance & Scale",
+    "heading": "Switching Speed\n & Address Capacity",
+    "highlightLast": 3,
+    "subhead": "Switching speed and table capacity together show how far the Enterprise 8 PoE can grow with the devices on your network.",
+    "groups": [
+      {
+        "label": "Speed & Buffering",
+        "stats": [
+          {
+            "value": "80 Gbps",
+            "label": "Switching capacity"
+          },
+          {
+            "value": "40 Gbps",
+            "label": "Total non-blocking throughput"
+          },
+          {
+            "value": "60 Mpps",
+            "label": "Forwarding rate"
+          },
+          {
+            "value": "1.5 MB",
+            "label": "Packet buffer size"
+          }
+        ]
+      },
+      {
+        "label": "Network Scale",
+        "stats": [
+          {
+            "value": "1,000",
+            "label": "Supported VLANs"
+          },
+          {
+            "value": "16,000",
+            "label": "MAC address table size"
+          },
+          {
+            "value": "256",
+            "label": "IPv4 static routes"
+          },
+          {
+            "value": "12",
+            "label": "IPv4 access lists"
+          },
+          {
+            "value": "10",
+            "label": "MAC access lists"
+          }
+        ]
+      }
+    ]
+  },
+  "features": {
+    "tag": "Network Features",
+    "heading": "Layer 3 Routing\n & Access Security",
+    "highlightLast": 3,
+    "subhead": "With routing and access controls on the switch itself, traffic between device groups stays organised and under your control.",
+    "items": [
+      {
+        "icon": "<circle cx=\"6\" cy=\"6\" r=\"2.5\"/><circle cx=\"18\" cy=\"18\" r=\"2.5\"/><path d=\"M8.5 6H15a3 3 0 0 1 0 6H9a3 3 0 0 0 0 6h6.5\"/>",
+        "title": "Layer 3 Routing",
+        "description": "Inter-VLAN routing and static routing run on the switch itself. A built-in DHCP server can hand out addresses too."
+      },
+      {
+        "icon": "<rect x=\"5\" y=\"10\" width=\"14\" height=\"10\" rx=\"2\"/><path d=\"M8 10V7a4 4 0 0 1 8 0v3\"/>",
+        "title": "Access Control",
+        "description": "802.1X control and MAC- or IP-based ACLs decide which devices can connect. DHCP snooping and MAC address blocking add further protection."
+      },
+      {
+        "icon": "<path d=\"M3 7h13M3 12h18M3 17h9\"/><path d=\"m14 4 3 3-3 3\"/>",
+        "title": "Multicast & Traffic",
+        "description": "IGMP snooping and advanced IGMP settings handle multicast streams. Storm control, egress rate limits and flow control are available for busy links."
+      },
+      {
+        "icon": "<path d=\"M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6z\"/><path d=\"m9 12 2 2 4-4\"/>",
+        "title": "Redundancy & Diagnostics",
+        "description": "LACP and STP/RSTP support redundant links between switches. Port mirroring copies traffic for analysis, and loop protection is built in."
+      }
+    ]
+  },
+  "specs": {
+    "tag": "Specifications",
+    "heading": "USW-Enterprise-8-PoE at a Glance",
+    "highlightLast": 3,
+    "subhead": "The tables below cover hardware, Layer 2, Layer 3 and software details for the Enterprise 8 PoE.",
+    "note": "Performance figures are the maximum published values for the Enterprise 8 PoE (Vintage).",
+    "datasheet": "/assets/datasheets/ubiquiti/switches/Ubiquiti_Enterprise_8_PoE_Vintage_Data_Sheet.pdf",
+    "panes": [
+      {
+        "label": "Overview",
+        "columns": [
+          [
+            {
+              "title": "Overview",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Dimensions",
+                  "value": "200 × 248 × 44 mm; (7.9 × 9.8 × 1.7 in)"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "title": "Port Layout",
+              "open": true,
+              "rows": [
+                {
+                  "label": "2.5 GbE RJ45",
+                  "value": "8 (All PoE+)"
+                },
+                {
+                  "label": "10G SFP+",
+                  "value": "2; (10G/1G)"
+                },
+                {
+                  "label": "Max. PoE Output",
+                  "value": "Up to PoE+"
+                },
+                {
+                  "label": "Total PoE Availability",
+                  "value": "120 W"
+                },
+                {
+                  "label": "Layer 3",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Form Factor",
+                  "value": "Compact desktop"
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "label": "Performance",
+        "columns": [
+          [
+            {
+              "title": "Performance",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Switching Capacity",
+                  "value": "80 Gbps"
+                },
+                {
+                  "label": "Total Non-Blocking Throughput",
+                  "value": "40 Gbps"
+                },
+                {
+                  "label": "Forwarding Rate",
+                  "value": "60 Mpps"
+                },
+                {
+                  "label": "Supported VLANs",
+                  "value": "1,000"
+                },
+                {
+                  "label": "MAC Address Table Size",
+                  "value": "16,000"
+                },
+                {
+                  "label": "IPv4 Static Routes",
+                  "value": "256"
+                },
+                {
+                  "label": "Packet Buffer Size",
+                  "value": "1.5 MB"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "title": "Access Lists",
+              "open": true,
+              "rows": [
+                {
+                  "label": "IPv4",
+                  "value": "12"
+                },
+                {
+                  "label": "MAC",
+                  "value": "10"
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "label": "Layer 3 Features",
+        "columns": [
+          [
+            {
+              "title": "Layer 3 Features",
+              "open": true,
+              "rows": [
+                {
+                  "label": "DHCP Server (Local Networks)",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Inter-VLAN Routing (Local Networks)",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Static Routing (Local Networks)",
+                  "value": "Supported"
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "label": "Layer 2 Features",
+        "columns": [
+          [
+            {
+              "title": "Layer 2 Features",
+              "open": true,
+              "rows": [
+                {
+                  "label": "LACP Port Aggregation",
+                  "value": "Supported"
+                },
+                {
+                  "label": "STP & RSTP",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Advanced IGMP Configuration (Querier, Fast Leave, Router Port)",
+                  "value": "Supported"
+                },
+                {
+                  "label": "IGMP Snooping",
+                  "value": "Supported"
+                },
+                {
+                  "label": "802.1X Control",
+                  "value": "Supported"
+                },
+                {
+                  "label": "MAC-Based ACLs & Device Isolation",
+                  "value": "Supported"
+                },
+                {
+                  "label": "DHCP Snooping & Guarding",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Egress Rate Limit",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Flow Control",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Storm Control",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Multicast & Broadcast Rate Limiting",
+                  "value": "Supported"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "title": "Layer 2 Features (cont.)",
+              "open": true,
+              "rows": [
+                {
+                  "label": "MAC Address Blocking",
+                  "value": "Supported"
+                },
+                {
+                  "label": "IP-Based ACLs & Network Isolation",
+                  "value": "Supported"
+                },
+                {
+                  "label": "MAC-Based Port Restriction",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Port Isolation",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Port Mirroring",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Jumbo Frames",
+                  "value": "Supported"
+                },
+                {
+                  "label": "LLDP-MED",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Voice VLAN",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Loop Protection",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Virtual Network Override",
+                  "value": "Supported"
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "label": "Hardware",
+        "columns": [
+          [
+            {
+              "title": "PoE Ports",
+              "open": true,
+              "rows": [
+                {
+                  "label": "PoE+",
+                  "value": "8"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "title": "Max. PoE Wattage per Port by PSE",
+              "open": true,
+              "rows": [
+                {
+                  "label": "PoE+",
+                  "value": "32 W"
+                },
+                {
+                  "label": "Max. Power Consumption",
+                  "value": "30 W (Excluding PoE Output); 150 W (Including PoE Output)"
+                },
+                {
+                  "label": "Power Method",
+                  "value": "Universal input, 100–240 V AC, 50/60 Hz"
+                },
+                {
+                  "label": "Power Input Method",
+                  "value": "AC input"
+                },
+                {
+                  "label": "Power Supply",
+                  "value": "AC/DC, internal, 150 W"
+                },
+                {
+                  "label": "Supported Voltage Range",
+                  "value": "100–240 V AC"
+                },
+                {
+                  "label": "Management",
+                  "value": "Ethernet; AR"
+                },
+                {
+                  "label": "Heat Dissipation",
+                  "value": "102.4 BTU/hr (Excluding PoE Output)"
+                },
+                {
+                  "label": "Weight",
+                  "value": "2.4 kg (5.3 lb)"
+                },
+                {
+                  "label": "Enclosure Material",
+                  "value": "Polycarbonate"
+                },
+                {
+                  "label": "Mount Material",
+                  "value": "Polycarbonate"
+                },
+                {
+                  "label": "LCM Display",
+                  "value": "1.3\" touchscreen"
+                },
+                {
+                  "label": "ESD Protection",
+                  "value": "Air: ± 16 kV, contact: ± 12 kV"
+                },
+                {
+                  "label": "Ambient Operating Temperature",
+                  "value": "−5 to 45 °C (23 to 113 °F)"
+                },
+                {
+                  "label": "Ambient Operating Humidity",
+                  "value": "10 to 90% noncondensing"
+                },
+                {
+                  "label": "NDAA Compliant",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Certifications",
+                  "value": "CE, FCC, IC, Anatel: 06645–23–08356"
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "label": "Software",
+        "columns": [
+          [
+            {
+              "title": "Software",
+              "open": true,
+              "rows": [
+                {
+                  "label": "UniFi Network",
+                  "value": "Version 6.3.51 and later"
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  "faq": {
+    "tag": "FAQs",
+    "heading": "Common Questions on the Enterprise 8 PoE (Vintage)",
+    "highlightLast": 5,
+    "items": [
+      {
+        "question": "What kind of switch is the Enterprise 8 PoE?",
+        "answer": "It is a compact Layer 3 desktop switch that pairs eight 2.5 GbE PoE+ ports with two 10G SFP+ uplinks, with a 1.3-inch touchscreen built in."
+      },
+      {
+        "question": "How much PoE power is available?",
+        "answer": "Up to 120 W can be shared across the eight PoE+ ports, and any single port can draw as much as 32 W from that budget."
+      },
+      {
+        "question": "Does it handle routing between VLANs?",
+        "answer": "Yes. Inter-VLAN routing, static routing and a DHCP server all run on the switch, with room for up to 256 static IPv4 routes."
+      },
+      {
+        "question": "What speeds do the SFP+ ports support?",
+        "answer": "Both SFP+ ports accept 10G or 1G modules, which makes them suited to fibre uplinks toward an aggregation switch or gateway."
+      },
+      {
+        "question": "How is the switch powered?",
+        "answer": "Power comes from an internal 150 W supply with a universal 100–240 V AC input. Consumption is 30 W without PoE output and up to 150 W with it."
+      },
+      {
+        "question": "How large is the switch?",
+        "answer": "At 200 × 248 × 44 mm and 2.4 kg, the polycarbonate chassis is sized for a desk or shelf."
+      },
+      {
+        "question": "Which UniFi Network version is required?",
+        "answer": "You will need UniFi Network 6.3.51 or later to adopt and manage this model."
+      },
+      {
+        "question": "What help does GS IT give after installation?",
+        "answer": "While the unit is under manufacturer warranty, GS IT raises any claim with Ubiquiti and arranges the replacement. Our standard service also records warranty dates and reminds you before they expire."
+      }
+    ]
+  },
+  "related": {
+    "tag": "Related Products",
+    "heading": "More UniFi PoE Switches",
+    "highlightLast": 2,
+    "subhead": "These models also power devices over PoE, covering a range of sizes, port counts and speeds.",
+    "items": [
+      {
+        "slug": "usw-enterprise-24-poe",
+        "title": "Enterprise 24 PoE (Vintage)",
+        "text": "Enterprise Series",
+        "image": "/assets/images/ubiquiti/switches/ubiquiti-enterprise-24-poe-vintage.webp"
+      },
+      {
+        "slug": "usw-pro-xg-10-poe",
+        "title": "Pro XG 10 PoE",
+        "text": "Professional Series",
+        "image": "/assets/images/ubiquiti/switches/ubiquiti-pro-xg-10-poe.webp"
+      },
+      {
+        "slug": "usw-flex-2-5g-8-poe",
+        "title": "Flex 2.5G PoE",
+        "text": "Compact Series",
+        "image": "/assets/images/ubiquiti/switches/ubiquiti-flex-2-5g-poe.webp"
+      },
+      {
+        "slug": "usw-lite-8-poe",
+        "title": "Lite 8 PoE",
+        "text": "Compact Series",
+        "image": "/assets/images/ubiquiti/switches/ubiquiti-lite-8-poe.webp"
+      }
+    ]
+  },
+  "enquiry": {
+    "heading": "Get a quote\n for the Enterprise 8 PoE",
+    "highlightLast": 5
+  }
+}

@@ -1,0 +1,626 @@
+{
+  "kind": "switch",
+  "slug": "usw-pro-xg-aggregation",
+  "name": "Ubiquiti Pro XG Aggregation",
+  "short": "Pro XG Aggregation",
+  "model": "Pro XG Aggregation",
+  "seo": {
+    "title": "Ubiquiti Pro XG Aggregation Switch in Dubai | GS IT",
+    "description": "With 32 SFP28 ports at up to 25G, the Pro XG Aggregation forms a high-bandwidth core for large UniFi networks. Supplied and configured in Dubai by GS IT.",
+    "imageAlt": "Ubiquiti Pro XG Aggregation front with 32 SFP28 ports and a touchscreen"
+  },
+  "hero": {
+    "tag": "Professional Series",
+    "description": "With 32 SFP28 ports at up to 25G, the Pro XG Aggregation forms a high-bandwidth core for large UniFi networks.",
+    "gallery": [
+      {
+        "src": "/assets/images/ubiquiti/switches/ubiquiti-pro-xg-aggregation-front-with-32-sfp28-ports-and-a-touchscree.webp",
+        "alt": "Ubiquiti Pro XG Aggregation front with 32 SFP28 ports and a touchscreen"
+      },
+      {
+        "src": "/assets/images/ubiquiti/switches/ubiquiti-usw-pro-xg-aggregation-pro-xg-aggregation-edge-view-showing-its-slim-1u-height.webp",
+        "alt": "Pro XG Aggregation edge view showing its slim 1U height"
+      },
+      {
+        "src": "/assets/images/ubiquiti/switches/ubiquiti-pro-xg-aggregation-rear-with-power-inputs.webp",
+        "alt": "Ubiquiti Pro XG Aggregation rear with power inputs"
+      },
+      {
+        "src": "/assets/images/ubiquiti/switches/ubiquiti-pro-xg-aggregation-from-a-raised-angle.webp",
+        "alt": "Ubiquiti Pro XG Aggregation from a raised angle"
+      }
+    ],
+    "keys": [
+      {
+        "label": "Form factor",
+        "value": "1U rack mount"
+      },
+      {
+        "label": "25G SFP28 ports",
+        "value": "32"
+      },
+      {
+        "label": "Switching capacity",
+        "value": "1.6 Tbps"
+      },
+      {
+        "label": "Forwarding rate",
+        "value": "1.2 Bpps"
+      },
+      {
+        "label": "Layer 3",
+        "value": "Supported"
+      },
+      {
+        "label": "Redundancy",
+        "value": "DC power backup"
+      }
+    ],
+    "about": [],
+    "sku": "USW-Pro-XG-Aggregation",
+    "chips": [
+      "32 × 25G SFP28",
+      "Etherlighting",
+      "Touchscreen & AR"
+    ]
+  },
+  "panels": {
+    "tag": "Front & Rear Panels",
+    "heading": "25G SFP28\n Fibre on Every Network Port",
+    "highlightLast": 5,
+    "subhead": "All thirty-two network ports are SFP28 ports, with a small touchscreen beside them on the front panel.",
+    "image": {
+      "src": "/assets/images/ubiquiti/switches/ubiquiti-usw-pro-xg-aggregation-pro-xg-aggregation-diagram-labelling-the-sfp28-ports-display-and-rear.webp",
+      "alt": "Pro XG Aggregation diagram labelling the SFP28 ports, display and rear power connections",
+      "width": 1400,
+      "height": 892
+    },
+    "cards": [
+      {
+        "icon": "<circle cx=\"5\" cy=\"12\" r=\"2\"/><circle cx=\"19\" cy=\"6\" r=\"2\"/><circle cx=\"19\" cy=\"18\" r=\"2\"/><path d=\"M7 12h4l6-6M11 12l6 6\"/>",
+        "title": "32 × 25G SFP28",
+        "text": "Each port accepts 25G, 10G or 1G connections for links to gateways and access switches."
+      },
+      {
+        "icon": "<path d=\"M9 18h6M10 21h4\"/><path d=\"M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2V16h5v-.1c0-.8.4-1.5 1-2A6 6 0 0 0 12 3z\"/>",
+        "title": "Etherlighting on SFP28",
+        "text": "Port lighting through Etherlighting is supported on all of the SFP28 ports."
+      },
+      {
+        "icon": "<rect x=\"6\" y=\"3\" width=\"12\" height=\"18\" rx=\"2.5\"/><path d=\"M10 17h4\"/>",
+        "title": "1.3\" Touchscreen",
+        "text": "The built-in 1.3-inch touchscreen supports on-device checks and AR switch management."
+      },
+      {
+        "icon": "<path d=\"M13 3 5 13h6l-1 8 8-10h-6z\"/>",
+        "title": "AC With RPS Backup",
+        "text": "A 200 W internal supply can be backed up through the USP RPS DC input."
+      }
+    ]
+  },
+  "perf": {
+    "tag": "Performance & Scale",
+    "heading": "Terabit Switching\n With Deep Packet Buffers",
+    "highlightLast": 4,
+    "subhead": "Terabit-class capacity and an 8 MB buffer suit traffic arriving from many access switches.",
+    "groups": [
+      {
+        "label": "Speed & Buffering",
+        "stats": [
+          {
+            "value": "1.6 Tbps",
+            "label": "Switching capacity"
+          },
+          {
+            "value": "800 Gbps",
+            "label": "Total non-blocking throughput"
+          },
+          {
+            "value": "1.2 Bpps",
+            "label": "Forwarding rate"
+          },
+          {
+            "value": "8 MB",
+            "label": "Packet buffer size"
+          }
+        ]
+      },
+      {
+        "label": "Network Scale",
+        "stats": [
+          {
+            "value": "1,000",
+            "label": "Supported VLANs"
+          },
+          {
+            "value": "32,000",
+            "label": "MAC address table size"
+          },
+          {
+            "value": "512",
+            "label": "IPv4 static routes"
+          },
+          {
+            "value": "256",
+            "label": "IPv4 access lists"
+          },
+          {
+            "value": "256",
+            "label": "MAC access lists"
+          }
+        ]
+      }
+    ]
+  },
+  "features": {
+    "tag": "Network Features",
+    "heading": "Core Routing\n & Fabric Protection",
+    "highlightLast": 3,
+    "subhead": "Routing, AV presets and Layer 2 safeguards for the aggregation layer are handled in UniFi Network.",
+    "items": [
+      {
+        "icon": "<circle cx=\"6\" cy=\"6\" r=\"2.5\"/><circle cx=\"18\" cy=\"18\" r=\"2.5\"/><path d=\"M8.5 6H15a3 3 0 0 1 0 6H9a3 3 0 0 0 0 6h6.5\"/>",
+        "title": "Static & Inter-VLAN Routing",
+        "description": "Inter-VLAN routing runs on the switch, with up to 512 IPv4 static routes. DHCP is available in server and relay modes."
+      },
+      {
+        "icon": "<path d=\"M4 10v4M8 7v10M12 4v16M16 8v8M20 11v2\"/>",
+        "title": "AV Network Profiles",
+        "description": "Presets for NDI, Dante, Shure, SDVoE, AES67, Q-SYS, Crestron and Play simplify AV setups. Querier and fast-leave options refine IGMP behaviour."
+      },
+      {
+        "icon": "<rect x=\"5\" y=\"10\" width=\"14\" height=\"10\" rx=\"2\"/><path d=\"M8 10V7a4 4 0 0 1 8 0v3\"/>",
+        "title": "Access Rules",
+        "description": "Access control relies on 802.1X, MAC-based ACLs and IP-based ACLs. Snooping and guarding stop unwanted DHCP servers."
+      },
+      {
+        "icon": "<path d=\"m12 3 9 5-9 5-9-5z\"/><path d=\"m3 13 9 5 9-5\"/>",
+        "title": "Redundant Links",
+        "description": "LACP bundles several SFP28 links into one logical uplink. STP/RSTP and loop protection keep backup paths free of loops."
+      }
+    ]
+  },
+  "specs": {
+    "tag": "Specifications",
+    "heading": "USW-Pro-XG-Aggregation at a Glance",
+    "highlightLast": 3,
+    "subhead": "Port, performance, feature and hardware data for the Pro XG Aggregation are set out here.",
+    "note": "Performance figures are the maximum published values for the Pro XG Aggregation.",
+    "datasheet": "/assets/datasheets/ubiquiti/switches/Ubiquiti_Pro_XG_Aggregation_Data_Sheet.pdf",
+    "panes": [
+      {
+        "label": "Overview",
+        "columns": [
+          [
+            {
+              "title": "Overview",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Dimensions",
+                  "value": "442.4 × 43.7 × 480 mm; (17.4 × 1.7 × 18.9 in)"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "title": "Port Layout",
+              "open": true,
+              "rows": [
+                {
+                  "label": "25G SFP28",
+                  "value": "32; (25G/10G/1G)"
+                },
+                {
+                  "label": "Redundancy",
+                  "value": "DC Power Backup"
+                },
+                {
+                  "label": "Layer 3",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Form Factor",
+                  "value": "Rack Mount (1U)"
+                },
+                {
+                  "label": "Etherlighting™",
+                  "value": "Supported"
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "label": "Performance",
+        "columns": [
+          [
+            {
+              "title": "Performance",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Switching Capacity",
+                  "value": "1.6 Tbps"
+                },
+                {
+                  "label": "Total Non-Blocking Throughput",
+                  "value": "800 Gbps"
+                },
+                {
+                  "label": "Forwarding Rate",
+                  "value": "1.2 Bpps"
+                },
+                {
+                  "label": "Supported VLANs",
+                  "value": "1,000"
+                },
+                {
+                  "label": "MAC Address Table Size",
+                  "value": "32,000"
+                },
+                {
+                  "label": "IPv4 Static Routes",
+                  "value": "512"
+                },
+                {
+                  "label": "Packet Buffer Size",
+                  "value": "8 MB"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "title": "Access Lists",
+              "open": true,
+              "rows": [
+                {
+                  "label": "IPv4",
+                  "value": "256"
+                },
+                {
+                  "label": "MAC",
+                  "value": "256"
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "label": "Layer 3 Features",
+        "columns": [
+          [
+            {
+              "title": "Layer 3 Features",
+              "open": true,
+              "rows": [
+                {
+                  "label": "DHCP Server (Local Networks)",
+                  "value": "Supported"
+                },
+                {
+                  "label": "DHCP Relay",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Inter-VLAN Routing (Local Networks)",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Static Routing (Local Networks)",
+                  "value": "Supported"
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "label": "Layer 2 Features",
+        "columns": [
+          [
+            {
+              "title": "Layer 2 Features",
+              "open": true,
+              "rows": [
+                {
+                  "label": "LACP Port Aggregation",
+                  "value": "Supported"
+                },
+                {
+                  "label": "STP & RSTP",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Pro AV Profiles (Play, Dante, Q-SYS, NDI, SDVoE, Shure, AES67, Crestron)",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Advanced IGMP Configuration (Querier, Fast Leave, Router Port)",
+                  "value": "Supported"
+                },
+                {
+                  "label": "IGMP Snooping",
+                  "value": "Supported"
+                },
+                {
+                  "label": "802.1X Control",
+                  "value": "Supported"
+                },
+                {
+                  "label": "MAC-Based ACLs & Device Isolation",
+                  "value": "Supported"
+                },
+                {
+                  "label": "DHCP Snooping & Guarding",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Egress Rate Limit",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Flow Control",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Storm Control",
+                  "value": "Supported"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "title": "Layer 2 Features (cont.)",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Multicast & Broadcast Rate Limiting",
+                  "value": "Supported"
+                },
+                {
+                  "label": "MAC Address Blocking",
+                  "value": "Supported"
+                },
+                {
+                  "label": "IP-Based ACLs & Network Isolation",
+                  "value": "Supported"
+                },
+                {
+                  "label": "MAC-Based Port Restriction",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Port Isolation",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Port Mirroring",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Jumbo Frames",
+                  "value": "Supported"
+                },
+                {
+                  "label": "LLDP-MED",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Voice VLAN",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Loop Protection",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Virtual Network Override",
+                  "value": "Supported"
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "label": "Hardware",
+        "columns": [
+          [
+            {
+              "title": "Hardware",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Max. Power Consumption",
+                  "value": "200 W"
+                },
+                {
+                  "label": "Power Method",
+                  "value": "(1) Universal input, 100–240 V AC, 50/60 Hz; (1) USP RPS DC input"
+                },
+                {
+                  "label": "Power Input Method",
+                  "value": "AC input"
+                },
+                {
+                  "label": "Power Supply",
+                  "value": "AC/DC, internal, 200 W"
+                },
+                {
+                  "label": "Supported Voltage Range",
+                  "value": "100–240 V AC"
+                },
+                {
+                  "label": "Management",
+                  "value": "Ethernet; AR"
+                },
+                {
+                  "label": "Heat Dissipation",
+                  "value": "682 BTU/hr"
+                },
+                {
+                  "label": "Weight",
+                  "value": "Without mounting bracket: 7.1 kg (15.7 lbs); With mounting bracket: 7.2 kg (15.9 lbs)"
+                },
+                {
+                  "label": "Enclosure Material",
+                  "value": "SGCC steel"
+                },
+                {
+                  "label": "Mount Material",
+                  "value": "SGCC steel"
+                },
+                {
+                  "label": "Supported Rack Depth",
+                  "value": "482.6 mm (19 in) four-post racks; Posts depths ranging from 600 to 1,066 mm (23.6–42 in)"
+                },
+                {
+                  "label": "LCM Display",
+                  "value": "1.3\" touchscreen"
+                },
+                {
+                  "label": "ESD Protection",
+                  "value": "Air: ± 12 kV, contact: ± 8 kV"
+                },
+                {
+                  "label": "Ambient Operating Temperature",
+                  "value": "−5 to 40 °C (23 to 104 °F)"
+                },
+                {
+                  "label": "Ambient Operating Humidity",
+                  "value": "10 to 90% noncondensing"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "title": "Etherlighting™",
+              "open": true,
+              "rows": [
+                {
+                  "label": "SFP28",
+                  "value": "Supported"
+                }
+              ]
+            },
+            {
+              "title": "LEDs",
+              "open": true,
+              "rows": [
+                {
+                  "label": "RPS",
+                  "value": "Supported"
+                },
+                {
+                  "label": "NDAA Compliant",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Certifications",
+                  "value": "CE, FCC, IC, Anatel: 05977–25–08356"
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  "accessories": {
+    "tag": "Optional Accessories",
+    "heading": "Sliding Rail Kit\n for Easier Rack Servicing",
+    "highlightLast": 4,
+    "subhead": "A sliding rail kit makes it easier to service this 480 mm-deep chassis in a four-post rack.",
+    "items": [
+      {
+        "image": "/assets/images/ubiquiti/switches/ubiquiti-usw-pro-hd-24-poe-unifi-sliding-rack-rails-accessory.webp",
+        "alt": "UniFi Sliding Rack Rails for four-post racks",
+        "title": "UniFi Sliding Rack Rails",
+        "text": "Ball-bearing rails slide the switch out of four-post racks between 600 and 1066 mm deep, and they carry up to 45 kg.",
+        "enquire": true
+      }
+    ]
+  },
+  "faq": {
+    "tag": "FAQs",
+    "heading": "Common Questions on the Pro XG Aggregation",
+    "highlightLast": 4,
+    "items": [
+      {
+        "question": "What is the Pro XG Aggregation designed for?",
+        "answer": "It serves the aggregation or core layer of a UniFi network, linking gateways and access switches over 25G fibre and routing traffic between VLANs."
+      },
+      {
+        "question": "How many SFP28 ports does it have?",
+        "answer": "There are 32 SFP28 ports in total, and each one accepts 25G, 10G or 1G modules."
+      },
+      {
+        "question": "What switching capacity is published?",
+        "answer": "Switching capacity reaches 1.6 Tbps, with 800 Gbps of non-blocking throughput and a forwarding rate of 1.2 Bpps."
+      },
+      {
+        "question": "Can it route between VLANs?",
+        "answer": "Yes. Inter-VLAN and static routing are supported together with a DHCP server and relay. Its route table holds up to 512 static IPv4 entries."
+      },
+      {
+        "question": "Is a redundant power source supported?",
+        "answer": "You can connect a USP RPS to the DC input as a backup for the internal 200 W supply, and an LED on the switch shows RPS status."
+      },
+      {
+        "question": "Which racks is it compatible with?",
+        "answer": "Designed for 19-inch four-post racks, it needs posts 600 to 1,066 mm apart, the same range covered by the UniFi Sliding Rack Rails."
+      },
+      {
+        "question": "Does it include Etherlighting?",
+        "answer": "Etherlighting is supported on its SFP28 ports, and the switch also has a 1.3-inch touchscreen with AR management."
+      },
+      {
+        "question": "Can GS IT supply and support this switch?",
+        "answer": "As an Authorized Ubiquiti Partner, GS IT supplies the switch once you approve the proposal. During the manufacturer warranty, we also handle claims and replacements with Ubiquiti."
+      }
+    ]
+  },
+  "related": {
+    "tag": "Related Products",
+    "heading": "Fibre & Multi-Gig Switch Options",
+    "highlightLast": 2,
+    "subhead": "These switches either aggregate fibre links or connect access devices at multi-gig speeds.",
+    "items": [
+      {
+        "slug": "usw-pro-aggregation",
+        "title": "Hi-Capacity Aggregation",
+        "text": "Professional Series",
+        "image": "/assets/images/ubiquiti/switches/ubiquiti-hi-capacity-aggregation.webp"
+      },
+      {
+        "slug": "usw-aggregation",
+        "title": "Aggregation",
+        "text": "Value Series",
+        "image": "/assets/images/ubiquiti/switches/ubiquiti-usw-pro-xg-aggregation-ubiquiti-aggregation-thumb.webp"
+      },
+      {
+        "slug": "usw-pro-xg-48-poe",
+        "title": "Pro XG 48 PoE",
+        "text": "Professional Series",
+        "image": "/assets/images/ubiquiti/switches/ubiquiti-pro-xg-48-poe.webp"
+      },
+      {
+        "slug": "usw-pro-xg-24",
+        "title": "Pro XG 24",
+        "text": "Professional Series",
+        "image": "/assets/images/ubiquiti/switches/ubiquiti-pro-xg-24.webp"
+      }
+    ]
+  },
+  "enquiry": {
+    "heading": "Get a quote\n for the Pro XG Aggregation",
+    "highlightLast": 5
+  }
+}

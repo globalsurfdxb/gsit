@@ -1,0 +1,493 @@
+{
+  "bannerData": {
+    "tag": "Your IT Moved, Reconnected & Ready for Use · Dubai, UAE",
+    "heading": "Office IT Relocation Services in Dubai",
+    "highlightLast": 3,
+    "description": "As IT relocation specialists, GS IT's team takes full ownership of your technical transition, protecting critical data and maintaining infrastructure stability.",
+    "backgroundImage": "/assets/images/it-relocation/banner.jpeg",
+    "mobbanner": "/assets/images/it-relocation/mob-banner.jpeg",
+    "buttons": [
+      {
+        "text": "Explore our services",
+        "icon": "ArrowRight",
+        "bgButton": "bg-primary",
+        "dark": true,
+        "href": "#services"
+      },
+      {
+        "text": "Book a consultation",
+        "icon": "ArrowRight",
+        "hoverScroll": true,
+        "bgButton": "bg-white",
+        "dark": false,
+        "href": "#contact"
+      }
+    ],
+    "points": [
+      {
+        "value": "{years}+ Years",
+        "desc": "Serving Businesses Across the UAE"
+      },
+      {
+        "value": "End-to-End",
+        "desc": "From Site Survey to Go-Live Testing"
+      },
+      {
+        "value": "After-Hours",
+        "desc": "Cutovers Planned Around Your Work Week"
+      },
+      {
+        "value": "Documented",
+        "desc": "Asset Register & Port Maps at Handover"
+      }
+    ]
+  },
+  "overviewData": {
+    "tag": "Overview",
+    "heading": "End-to-End IT Relocation \n Managed by Technical Experts",
+    "highlightLast": 4,
+    "subhead": "GS IT's office IT relocation services cover the physical move and the technical restart at your new address in the UAE.",
+    "items": [
+      {
+        "type": "card",
+        "icon": "Blocks",
+        "title": "Engineer-\nLed Planning",
+        "description": "Experienced technicians evaluate existing server architecture to execute a predictable infrastructure transfer."
+      },
+      {
+        "type": "card",
+        "icon": "PackageCheck",
+        "title": "No Packing\nLeft to the Staff",
+        "description": "Workspace disconnections fall entirely on our crews, leaving employees free to focus on regular daily work."
+      },
+      {
+        "type": "image",
+        "image": "/assets/images/it-relocation/main1.jpeg",
+        "title": ""
+      },
+      {
+        "type": "image",
+        "image": "/assets/images/it-relocation/main2.jpeg",
+        "title": ""
+      },
+      {
+        "type": "card",
+        "icon": "MonitorCog",
+        "title": "Timed to\nYour Calendar",
+        "description": "Scheduled during evening hours or weekends, infrastructure cutovers protect standard daytime business activity."
+      },
+      {
+        "type": "card",
+        "icon": "HardDrive",
+        "title": "Low-Friction\nSystem Upgrades",
+        "description": "Technicians identify ageing firewalls or switches to upgrade while equipment racks are open during the move."
+      }
+    ]
+  },
+  "servicesData": {
+    "tag": "Our Services",
+    "heading": "Strategic IT Moving \n Services Designed for Continuity",
+    "highlightLast": 4,
+    "subhead": "Our IT relocation services keep your business applications operational across locations.",
+    "servicesData": [
+      {
+        "icon": "Speech",
+        "title": "IT Consultation & Professional Advice",
+        "description": "Engineers evaluate present setup details to decide which assets to move or retire.",
+        "featured": false,
+        "href": ""
+      },
+      {
+        "icon": "Radio",
+        "title": "Data Center Relocation",
+        "description": "Mission-critical systems transfer to new facilities following a controlled sequence.",
+        "featured": false,
+        "href": ""
+      },
+      {
+        "icon": "Server",
+        "title": "Server Room Relocation",
+        "description": "Racks and servers shift to destination rooms without altering original settings.",
+        "featured": false,
+        "href": ""
+      },
+      {
+        "icon": "Truck",
+        "title": "IT Equipment & Transportation",
+        "description": "Padded vehicles transport custom anti-static containers safely across locations.",
+        "featured": false,
+        "href": ""
+      },
+      {
+        "icon": "Cable",
+        "title": "Structured Cabling & Connectivity",
+        "description": "New data cables and network ports are fully patched and tested prior to delivery.",
+        "featured": false,
+        "href": ""
+      },
+      {
+        "icon": "ShieldCheck",
+        "title": "Decommissioning & Secure Disposal",
+        "description": "Retiring hardware undergoes thorough data wiping while audit logs record process.",
+        "featured": false,
+        "href": ""
+      }
+    ]
+  },
+  "moveTypesData": {
+    "tag": "Move Types",
+    "heading": "IT Relocation Support for \n Different Types of Office Moves",
+    "highlightLast": 5,
+    "subhead": "We scope IT relocation & office moves around where you are moving and which systems must stay online.",
+    "servicesData": [
+      {
+        "icon": "Building2",
+        "title": "Full Office Relocation",
+        "description": "Your complete IT setup moves to a new building with cutover set for quiet hours.",
+        "featured": false,
+        "href": ""
+      },
+      {
+        "icon": "Layers",
+        "title": "Floor or Unit Change",
+        "description": "Moves within the same tower still need fresh port maps and a full network test run.",
+        "featured": false,
+        "href": ""
+      },
+      {
+        "icon": "Merge",
+        "title": "Office Consolidation",
+        "description": "Two or more sites merge into one office with shared servers and a single network.",
+        "featured": false,
+        "href": ""
+      },
+      {
+        "icon": "Building",
+        "title": "New Office IT Setup",
+        "description": "A new branch is linked to your main site with secure connectivity and shared access.",
+        "featured": false,
+        "href": ""
+      },
+      {
+        "icon": "Server",
+        "title": "Server Room Move Only",
+        "description": "Only the server room or rack relocates while desks and users stay where they are.",
+        "featured": false,
+        "href": ""
+      },
+      {
+        "icon": "PackageMinus",
+        "title": "Downsizing to a Smaller Office",
+        "description": "Surplus hardware is retired and the kit you keep is consolidated into fewer racks.",
+        "featured": false,
+        "href": ""
+      }
+    ]
+  },
+  "cutoverData": {
+    "tag": "Cutover Options",
+    "heading": "Choosing a Cutover \n Approach for Your IT Office Move",
+    "highlightLast": 6,
+    "subhead": "Select the cutover strategy based on your team's allowable downtime. Below are the primary relocation models we plan and execute. ",
+    "columns": [
+      {
+        "key": "approach",
+        "label": "Approach"
+      },
+      {
+        "key": "suits",
+        "label": "Suits"
+      },
+      {
+        "key": "how",
+        "label": "How It Runs"
+      },
+      {
+        "key": "downtime",
+        "label": "Staff Downtime"
+      }
+    ],
+    "rows": [
+      {
+        "approach": "Single Weekend Cutover",
+        "suits": "Small or mid-sized offices with a single server room",
+        "how": "Systems shut down Friday evening and are fully operational by Monday morning",
+        "downtime": "Confined to non-working weekend hours"
+      },
+      {
+        "approach": "Phased by Department",
+        "suits": "Businesses where some teams cannot pause work",
+        "how": "Departments relocate in scheduled stages, keeping core shared systems live throughout",
+        "downtime": "Brief downtime windows for each migrating team"
+      },
+      {
+        "approach": "Parallel Running",
+        "suits": "Businesses with client systems online 24/7",
+        "how": "The new site is configured and verified while the old site keeps running",
+        "downtime": "Minimal disruption during the final cutover"
+      }
+    ],
+    "cta": {
+      "title": "Which moving approach suits your operational timeline?",
+      "description": "We can match your systems to the right cutover, customizing the schedule to your exact infrastructure demands.",
+      "button": "Discuss cutover options",
+      "href": "#contact"
+    }
+  },
+  "processData": {
+    "tag": "How We Deliver",
+    "heading": "Our IT Office Relocation \n Process from Survey to Go-Live",
+    "highlightLast": 5,
+    "subhead": "Experienced teams at GS IT coordinate each stage of your move to protect core business operations.",
+    "data": [
+      {
+        "number": "01",
+        "title": "Site Survey & Audit",
+        "description": "We audit both sites and record your hardware with its cabling and network links."
+      },
+      {
+        "number": "02",
+        "title": "Move Plan & Schedule",
+        "description": "A written plan sets the move order with downtime windows and a named owner per task."
+      },
+      {
+        "number": "03",
+        "title": "Backup & Labelling",
+        "description": "Data is backed up and verified while each device and cable gets a matching label tag."
+      },
+      {
+        "number": "04",
+        "title": "Shutdown & Transport",
+        "description": "Systems are shut down in order then packed and moved in padded and secured vehicles."
+      },
+      {
+        "number": "05",
+        "title": "Reinstallation & Setup",
+        "description": "Racks and desks are set up to the plan and network settings restored from backups."
+      },
+      {
+        "number": "06",
+        "title": "Testing & Handover",
+        "description": "Logins and core apps are tested before staff arrive and you receive updated records."
+      }
+    ],
+    "cta": {
+      "title": "Ready to secure long-term uptime for your new workplace setup?",
+      "description": "Transitioning to our annual AMC gives your workplace proactive helpdesk, preventive upkeep, and fast local resolution.",
+      "button": "View GS IT AMC plans",
+      "href": "/it-amc-dubai"
+    }
+  },
+  "useCasesData": {
+    "tag": "Use Cases",
+    "heading": "Solutions \n Tuned to Your Industry",
+    "highlightLast": 4,
+    "subhead": "The same platform, tuned differently, covers operations from a single support desk to a nationwide, multi-brand contact center.",
+    "data": [
+      {
+        "icon": "Banknote",
+        "title": "Banks & Financial Services",
+        "description": "Voice biometrics and full audit trails support secure, regulated customer verification.",
+        "href": ""
+      },
+      {
+        "icon": "Landmark",
+        "title": "Government Services",
+        "description": "Multilingual AI agents and IVR handle high call volumes for public service lines around the clock.",
+        "href": ""
+      },
+      {
+        "icon": "ShoppingCart",
+        "title": "Retail & E-Commerce",
+        "description": "Omnichannel support across WhatsApp, chat, and voice manages order status, returns, and campaigns.",
+        "href": ""
+      },
+      {
+        "icon": "Hospital",
+        "title": "Healthcare & Clinics",
+        "description": "Appointment booking and reminders through AI voice agents reduce no-shows and front-desk load.",
+        "href": ""
+      },
+      {
+        "icon": "House",
+        "title": "Real Estate",
+        "description": "Intelligent routing connects leads to the right agent by property, language, and location.",
+        "href": ""
+      },
+      {
+        "icon": "HeartHandshake",
+        "title": "Hospitality & Travel",
+        "description": "24/7 multilingual booking and support across voice and digital channels for global guests.",
+        "href": ""
+      },
+      {
+        "icon": "RadioTower",
+        "title": "Telecom & Utilities",
+        "description": "High-volume billing and support queries deflected through AI self-service, with smooth handoff to agents.",
+        "href": ""
+      }
+    ],
+    "industryCTA": {
+      "title": "Your Environment",
+      "description": "Find the right call center approach for your workflows and customer needs.",
+      "href": "#contact"
+    }
+  },
+  "readinessData": {
+    "tag": "Move Readiness",
+    "heading": "New Site Readiness & \n Go-Live Checks for Your IT Move",
+    "highlightLast": 6,
+    "subhead": "A new office must be ready before equipment arrives. We confirm these points first and test the rest after.",
+    "columns": [
+      {
+        "title": "Before Equipment Arrives (NEW SITE)",
+        "items": [
+          "Dedicated power circuits and UPS runtime confirmed for server racks",
+          "Server room cooling capacity measured against total hardware heat load",
+          "Cabling runs certified with desk data ports patched and mapped correctly",
+          "Internet line speed verified against contract specs",
+          "Transport paths, loading bays, and service lifts cleared for heavy racks",
+          "Server room door access control and physical locks activated on site"
+        ]
+      },
+      {
+        "title": "Before Staff Log In (GO-LIVE)",
+        "items": [
+          "User credentials and department shared drives verified for initial access",
+          "Outbound and inbound email flow tested across desktop and mobile devices",
+          "Local network printers mapped and tested on staff endpoints",
+          "Core business applications load at standard speeds",
+          "VPN connectivity and remote access authenticated outside office networks",
+          "VoIP desk phones registered, directing incoming calls to correct extensions"
+        ]
+      }
+    ]
+  },
+  "whyData": {
+    "tag": "Why Choose Us",
+    "heading": "An IT Relocation Partner \n Who Protects Your Ongoing Operations",
+    "highlightLast": 5,
+    "subhead": "As one of the experienced IT relocation companies in Dubai, GS IT delivers strict operational control and technical expertise for complex office transitions.",
+    "points": [
+      {
+        "title": "IT, AV, ELV & Security Expertise",
+        "description": "Our team manages core networking, audio-visual systems, CCTV, and cloud migrations."
+      },
+      {
+        "title": "Familiar With UAE Buildings",
+        "description": "We secure necessary permits and approve work windows with site management early."
+      },
+      {
+        "title": "In-House Cabling & Network",
+        "description": "Dedicated engineers handle physical cabling and network configuration throughout."
+      },
+      {
+        "title": "Telecom Line Coordination",
+        "description": "Engineers coordinate with local telecom providers to transfer data lines on schedule."
+      },
+      {
+        "title": "Secure Data Hardware Transit",
+        "description": "Server drives holding sensitive company data stay secure during transit to the new site."
+      },
+      {
+        "title": "Clear Post-Move Support",
+        "description": "Fixes linked to the move are included in the scope, with long-term care via AMC plans."
+      }
+    ]
+  },
+  "reviewsHeader": {
+    "tag": "Client Reviews",
+    "heading": "Trusted by \n 1,500+ Dubai Businesses",
+    "highlightLast": 3
+  },
+  "partnersHeader": {
+    "tag": "Our Partners",
+    "heading": "Brands We Integrate",
+    "highlightLast": 1
+  },
+  "partnersLogos": [
+    {
+      "src": "/assets/images/ip-phone/partner1.svg",
+      "alt": "Yeastar"
+    },
+    {
+      "src": "/assets/images/ip-phone/partner2.svg",
+      "alt": "Avaya"
+    },
+    {
+      "src": "/assets/images/ip-phone/partner3.svg",
+      "alt": "Yealink"
+    },
+    {
+      "src": "/assets/images/ip-phone/partner4.svg",
+      "alt": "3CX"
+    },
+    {
+      "src": "/assets/images/ip-phone/partner5.svg",
+      "alt": "Cisco"
+    }
+  ],
+  "ctaData": {
+    "backgroundImage": "/assets/images/it-relocation/ctabanner.jpeg",
+    "mobbanner": "/assets/images/it-relocation/cta-banner.jpeg",
+    "tag": "Plan the Wired Foundation",
+    "heading": "Shifting offices in the UAE? \n Plan the IT side with us.",
+    "highlightLast": 11,
+    "description": "Share a few details about your current office and the new address. Our IT relocation specialists will take your systems from one site to the other securely.",
+    "points": [
+      "Thorough Planning & Site Survey",
+      "Secure Packing & Transportation",
+      "Reconnection & Testing",
+      "Handover With Updated Records"
+    ],
+    "cta": "Book a Consultation",
+    "ctaHref": "mailto:hello@gs-it.ae"
+  },
+  "faqHeaderData": {
+    "tag": "FAQs",
+    "heading": "Common Questions on \n IT Office Relocation",
+    "highlightLast": 3,
+    "faqData": [
+      {
+        "question": "How long does an office IT relocation take in Dubai?",
+        "answer": "An office IT relocation in Dubai typically takes a single weekend for small or mid-sized spaces. Preparation begins several weeks prior to ensure cabling and internet connections are ready on time. Larger projects involving server rooms or multiple floors move in phased stages."
+      },
+      {
+        "question": "How far in advance should we plan our IT office move?",
+        "answer": "An IT office move project plan should be drafted immediately after signing your new lease. ISP activation and cabling require ample lead time for scheduling. Planning early establishes task sequencing and secures a realistic cutover date."
+      },
+      {
+        "question": "Can you move our IT before the new office fit-out is finished?",
+        "answer": "Hardware can be transferred as soon as the server room and cabling paths are complete. Painting and furniture assembly can proceed around the technology setup. Racks remain sealed and protected until dust-producing work on site ends."
+      },
+      {
+        "question": "Can you relocate our IT between Dubai and other emirates?",
+        "answer": "Yes, our office relocation IT services manage moves between Dubai and other emirates like Abu Dhabi or Sharjah. Transport timing is factored into the cutover schedule. The same engineering team conducts the initial survey and final reinstallation."
+      },
+      {
+        "question": "Will our phone numbers stay the same after the move?",
+        "answer": "Phone numbers are generally retained when moving lines through your current telecom provider. Your provider confirms eligibility upon receiving the transfer request. Once approved, we reconfigure the PBX, so extensions and direct lines function properly."
+      },
+      {
+        "question": "How is our data protected during IT equipment relocation?",
+        "answer": "Data is protected by backing up every server and verifying backups prior to shutdown. During IT equipment relocation, storage drives remain under the direct supervision of our technical staff. System checks confirm file accessibility after bootup."
+      },
+      {
+        "question": "Do you handle IT moves for small offices with a few workstations?",
+        "answer": "Yes, our IT office relocation services accommodate small offices as well as larger facilities. Relocating a few desks, routers, and printers often wraps up in one evening. Standard labeling and post-move testing apply to keep the startup straightforward."
+      },
+      {
+        "question": "Can you work alongside our general office movers?",
+        "answer": "Yes, our IT relocation specialists coordinate directly with general furniture movers or third-party logistics teams. While standard removal teams move desks and furniture, specialized IT equipment moving companies like ours handle the safe shutdown, packing, and setup of sensitive hardware on the same schedule."
+      },
+      {
+        "question": "What should we look for when comparing IT relocation companies in the UAE?",
+        "answer": "Select IT relocation companies that manage site surveys, planning, and system reinstallation together. Reliable providers evaluate both locations and supply a written execution plan. They must also perform complete network testing before project sign-off."
+      },
+      {
+        "question": "Do you provide IT support after the relocation is complete?",
+        "answer": "Yes, post-move support covers any immediate issues arising from IT relocation & office moves. Ongoing daily maintenance and system monitoring require a separate IT AMC contract, which many clients adopt after completing their office IT relocation services."
+      }
+    ]
+  }
+}

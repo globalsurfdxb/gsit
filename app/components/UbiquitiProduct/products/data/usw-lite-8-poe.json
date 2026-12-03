@@ -1,0 +1,559 @@
+{
+  "kind": "switch",
+  "slug": "usw-lite-8-poe",
+  "name": "Ubiquiti Lite 8 PoE",
+  "short": "Lite 8 PoE",
+  "model": "Lite 8 PoE",
+  "seo": {
+    "title": "Ubiquiti Lite 8 PoE (USW-Lite-8-PoE) Switch in Dubai | GS IT",
+    "description": "This eight-port Gigabit switch supplies PoE+ to four devices from a small desktop chassis. Supplied and configured in Dubai and across the UAE by GS IT.",
+    "imageAlt": "Lite 8 PoE front with eight RJ45 ports"
+  },
+  "hero": {
+    "tag": "Compact Series",
+    "description": "This eight-port Gigabit switch supplies PoE+ to four devices from a small desktop chassis.",
+    "gallery": [
+      {
+        "src": "/assets/images/ubiquiti/switches/ubiquiti-usw-lite-8-poe-lite-8-poe-front-with-eight-rj45-ports.webp",
+        "alt": "Lite 8 PoE front with eight RJ45 ports"
+      },
+      {
+        "src": "/assets/images/ubiquiti/switches/ubiquiti-usw-lite-8-poe-lite-8-poe-from-its-narrow-side.webp",
+        "alt": "Lite 8 PoE from its narrow side"
+      },
+      {
+        "src": "/assets/images/ubiquiti/switches/ubiquiti-usw-lite-8-poe-lite-8-poe-back-panel-with-dc-power-jack.webp",
+        "alt": "Lite 8 PoE back panel with DC power jack"
+      },
+      {
+        "src": "/assets/images/ubiquiti/switches/ubiquiti-usw-lite-8-poe-lite-8-poe-set-at-an-angle.webp",
+        "alt": "Lite 8 PoE set at an angle"
+      }
+    ],
+    "keys": [
+      {
+        "label": "Form factor",
+        "value": "Desktop or wall"
+      },
+      {
+        "label": "1 GbE RJ45 ports",
+        "value": "8"
+      },
+      {
+        "label": "PoE+ ports",
+        "value": "4"
+      },
+      {
+        "label": "Total PoE availability",
+        "value": "52 W"
+      },
+      {
+        "label": "Switching capacity",
+        "value": "16 Gbps"
+      },
+      {
+        "label": "Weight",
+        "value": "295 g"
+      }
+    ],
+    "about": [],
+    "sku": "USW-Lite-8-PoE",
+    "chips": [
+      "4 PoE+ Ports",
+      "Desk or Wall Mount"
+    ]
+  },
+  "panels": {
+    "tag": "Front & Rear Panels",
+    "heading": "Gigabit RJ45\n Ports With PoE+ Support",
+    "highlightLast": 4,
+    "subhead": "All eight network ports are on the front, and DC power enters at the back.",
+    "image": {
+      "src": "/assets/images/ubiquiti/switches/ubiquiti-usw-lite-8-poe-lite-8-poe-labelled-front-ports-and-rear-power-jack.webp",
+      "alt": "Lite 8 PoE labelled front ports and rear power jack",
+      "width": 1400,
+      "height": 1052
+    },
+    "cards": [
+      {
+        "icon": "<path d=\"M13 3 5 13h6l-1 8 8-10h-6z\"/>",
+        "title": "4 × 1 GbE PoE+",
+        "text": "Each of these four ports can provide PoE+ up to 30 W, from a 52 W budget."
+      },
+      {
+        "icon": "<rect x=\"3\" y=\"7\" width=\"18\" height=\"10\" rx=\"1.5\"/><path d=\"M7 11h2M11 11h2M15 11h2M7 14h10\"/>",
+        "title": "4 × 1 GbE",
+        "text": "Four more Gigabit ports carry data without PoE, at 1G, 100M or 10M."
+      },
+      {
+        "icon": "<path d=\"M9 3v5M15 3v5M7 8h10v3a5 5 0 0 1-10 0z\"/><path d=\"M12 16v5\"/>",
+        "title": "External 60 W Adapter",
+        "text": "Power comes from an included AC/DC adapter on a 50–57 V DC input."
+      }
+    ]
+  },
+  "perf": {
+    "tag": "Performance & Scale",
+    "heading": "Desktop Speeds\n & Address Limits",
+    "highlightLast": 3,
+    "subhead": "For a desk or a small room, this compact switch offers the speed and table space a small group of devices needs.",
+    "groups": [
+      {
+        "label": "Speed & Buffering",
+        "stats": [
+          {
+            "value": "16 Gbps",
+            "label": "Switching capacity"
+          },
+          {
+            "value": "8 Gbps",
+            "label": "Total non-blocking throughput"
+          },
+          {
+            "value": "12 Mpps",
+            "label": "Forwarding rate"
+          },
+          {
+            "value": "0.5 MB",
+            "label": "Packet buffer size"
+          }
+        ]
+      },
+      {
+        "label": "Network Scale",
+        "stats": [
+          {
+            "value": "1,000",
+            "label": "Supported VLANs"
+          },
+          {
+            "value": "8,000",
+            "label": "MAC address table size"
+          },
+          {
+            "value": "128",
+            "label": "IPv4 access lists"
+          },
+          {
+            "value": "128",
+            "label": "MAC access lists"
+          }
+        ]
+      }
+    ]
+  },
+  "features": {
+    "tag": "Network Features",
+    "heading": "Managed Tools\n Beyond Basic Switching",
+    "highlightLast": 3,
+    "subhead": "UniFi Network adds management, security and VLAN tools to this small switch.",
+    "items": [
+      {
+        "icon": "<rect x=\"5\" y=\"10\" width=\"14\" height=\"10\" rx=\"2\"/><path d=\"M8 10V7a4 4 0 0 1 8 0v3\"/>",
+        "title": "Security",
+        "description": "Networks and devices are kept apart with IP-based ACLs and device isolation. MAC address blocking denies specific hardware."
+      },
+      {
+        "icon": "<path d=\"M7 18a4 4 0 0 1-.6-8A6 6 0 0 1 18 9a4.5 4.5 0 0 1 0 9z\"/>",
+        "title": "Phones & VLANs",
+        "description": "LLDP-MED and voice VLAN prepare ports for IP phones. Virtual network override sets a VLAN on a chosen port."
+      },
+      {
+        "icon": "<path d=\"M3 7h13M3 12h18M3 17h9\"/><path d=\"m14 4 3 3-3 3\"/>",
+        "title": "Multicast & Limits",
+        "description": "Querier, fast-leave and snooping options shape IGMP traffic. Rate limits keep broadcast floods in check."
+      },
+      {
+        "icon": "<path d=\"m12 3 9 5-9 5-9-5z\"/><path d=\"m3 13 9 5 9-5\"/>",
+        "title": "Stable Links",
+        "description": "STP/RSTP blocks switching loops caused by redundant cabling. LACP aggregation is supported too."
+      }
+    ]
+  },
+  "specs": {
+    "tag": "Specifications",
+    "heading": "USW-Lite-8-PoE at a Glance",
+    "highlightLast": 3,
+    "subhead": "Find the Lite 8 PoE port, power and feature specifications below.",
+    "note": "Performance figures are the maximum published values for the Lite 8 PoE.",
+    "datasheet": "/assets/datasheets/ubiquiti/switches/Ubiquiti_Lite_8_PoE_Data_Sheet.pdf",
+    "panes": [
+      {
+        "label": "Overview",
+        "columns": [
+          [
+            {
+              "title": "Overview",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Dimensions",
+                  "value": "99.6 × 163.7 × 31.7 mm; (4 × 6.4 × 1.3 in)"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "title": "Port Layout",
+              "open": true,
+              "rows": [
+                {
+                  "label": "1 GbE RJ45",
+                  "value": "8 (4 PoE+); (1G/100M/10M)"
+                },
+                {
+                  "label": "Max. PoE Output",
+                  "value": "Up to PoE+"
+                },
+                {
+                  "label": "Total PoE Availability",
+                  "value": "52 W"
+                },
+                {
+                  "label": "Form Factor",
+                  "value": "Compact desktop, wall"
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "label": "Performance",
+        "columns": [
+          [
+            {
+              "title": "Performance",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Switching Capacity",
+                  "value": "16 Gbps"
+                },
+                {
+                  "label": "Total Non-Blocking Throughput",
+                  "value": "8 Gbps"
+                },
+                {
+                  "label": "Forwarding Rate",
+                  "value": "12 Mpps"
+                },
+                {
+                  "label": "Supported VLANs",
+                  "value": "1,000"
+                },
+                {
+                  "label": "MAC Address Table Size",
+                  "value": "8,000"
+                },
+                {
+                  "label": "Packet Buffer Size",
+                  "value": "0.5 MB"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "title": "Access Lists",
+              "open": true,
+              "rows": [
+                {
+                  "label": "IPv4",
+                  "value": "128"
+                },
+                {
+                  "label": "MAC",
+                  "value": "128"
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "label": "Layer 2 Features",
+        "columns": [
+          [
+            {
+              "title": "Layer 2 Features",
+              "open": true,
+              "rows": [
+                {
+                  "label": "LACP Port Aggregation",
+                  "value": "Supported"
+                },
+                {
+                  "label": "STP & RSTP",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Advanced IGMP Configuration (Querier, Fast Leave, Router Port)",
+                  "value": "Supported"
+                },
+                {
+                  "label": "IGMP Snooping",
+                  "value": "Supported"
+                },
+                {
+                  "label": "802.1X Control",
+                  "value": "Supported"
+                },
+                {
+                  "label": "MAC-Based ACLs & Device Isolation",
+                  "value": "Supported"
+                },
+                {
+                  "label": "DHCP Snooping & Guarding",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Egress Rate Limit",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Flow Control",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Storm Control",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Multicast & Broadcast Rate Limiting",
+                  "value": "Supported"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "title": "Layer 2 Features (cont.)",
+              "open": true,
+              "rows": [
+                {
+                  "label": "MAC Address Blocking",
+                  "value": "Supported"
+                },
+                {
+                  "label": "IP-Based ACLs & Network Isolation",
+                  "value": "Supported"
+                },
+                {
+                  "label": "MAC-Based Port Restriction",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Port Isolation",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Port Mirroring",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Jumbo Frames",
+                  "value": "Supported"
+                },
+                {
+                  "label": "LLDP-MED",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Voice VLAN",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Loop Protection",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Virtual Network Override",
+                  "value": "Supported"
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "label": "Hardware",
+        "columns": [
+          [
+            {
+              "title": "PoE Ports",
+              "open": true,
+              "rows": [
+                {
+                  "label": "PoE+",
+                  "value": "4"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "title": "Max. PoE Wattage per Port by PSE",
+              "open": true,
+              "rows": [
+                {
+                  "label": "PoE+",
+                  "value": "30 W"
+                },
+                {
+                  "label": "Max. Power Consumption",
+                  "value": "8 W (Excluding PoE Output); 60 W (Including PoE Output)"
+                },
+                {
+                  "label": "Power Method",
+                  "value": "AC/DC Adapter (included)"
+                },
+                {
+                  "label": "Power Input Method",
+                  "value": "DC input"
+                },
+                {
+                  "label": "Power Supply",
+                  "value": "AC/DC, external, 60 W"
+                },
+                {
+                  "label": "Supported Voltage Range",
+                  "value": "50–57 V DC"
+                },
+                {
+                  "label": "Management",
+                  "value": "Ethernet"
+                },
+                {
+                  "label": "Heat Dissipation",
+                  "value": "27.3 BTU/hr (Excluding PoE Output)"
+                },
+                {
+                  "label": "Weight",
+                  "value": "295 g (10.4 oz)"
+                },
+                {
+                  "label": "Enclosure Material",
+                  "value": "Polycarbonate"
+                },
+                {
+                  "label": "Mount Material",
+                  "value": "Polycarbonate"
+                },
+                {
+                  "label": "Ambient Operating Temperature",
+                  "value": "−15 to 40 °C (5 to 104 °F)"
+                },
+                {
+                  "label": "Ambient Operating Humidity",
+                  "value": "10 to 90% noncondensing"
+                },
+                {
+                  "label": "NDAA Compliant",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Certifications",
+                  "value": "CE, FCC, IC, Anatel: 04479–21–08356"
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "label": "Software",
+        "columns": [
+          [
+            {
+              "title": "Software",
+              "open": true,
+              "rows": [
+                {
+                  "label": "UniFi Network",
+                  "value": "Version 7.2.94 and later"
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  "faq": {
+    "tag": "FAQs",
+    "heading": "Common Questions on the Lite 8 PoE",
+    "highlightLast": 4,
+    "items": [
+      {
+        "question": "How many PoE+ ports does the Lite 8 PoE have?",
+        "answer": "Four of its eight ports supply PoE+, and the other four carry data only."
+      },
+      {
+        "question": "What PoE total is on offer?",
+        "answer": "Up to 52 W is available for powered devices, with each PoE+ port delivering up to 30 W."
+      },
+      {
+        "question": "How is it powered?",
+        "answer": "An included external 60 W AC/DC adapter connects to the DC input, which accepts 50–57 V DC."
+      },
+      {
+        "question": "Is wall mounting possible?",
+        "answer": "Yes. Both wall and desktop installation are supported for its 99.6 × 163.7 × 31.7 mm body."
+      },
+      {
+        "question": "How much power does the switch use?",
+        "answer": "Maximum consumption is 8 W without PoE output and 60 W with it."
+      },
+      {
+        "question": "What does it weigh?",
+        "answer": "Weighing 295 g, the switch has a polycarbonate enclosure that suits desktop or wall installation."
+      },
+      {
+        "question": "Does it support VLANs?",
+        "answer": "It supports up to 1,000 VLANs, along with voice VLAN and virtual network override, and the MAC table holds 8,000 entries."
+      },
+      {
+        "question": "Do you send warranty expiry reminders?",
+        "answer": "Under our standard service, we record warranty and licence end dates and alert you in advance, so GS IT can arrange renewals."
+      }
+    ]
+  },
+  "related": {
+    "tag": "Related Products",
+    "heading": "More Compact Series Switches",
+    "highlightLast": 2,
+    "subhead": "These Compact Series models suit desks, walls and small spaces.",
+    "items": [
+      {
+        "slug": "usw-lite-16-poe",
+        "title": "Lite 16 PoE",
+        "text": "Compact Series",
+        "image": "/assets/images/ubiquiti/switches/ubiquiti-lite-16-poe.webp"
+      },
+      {
+        "slug": "usw-flex",
+        "title": "Flex",
+        "text": "Compact Series",
+        "image": "/assets/images/ubiquiti/switches/ubiquiti-usw-flex-mini-ubiquiti-flex-thumb.webp"
+      },
+      {
+        "slug": "usw-flex-mini",
+        "title": "Flex Mini",
+        "text": "Compact Series",
+        "image": "/assets/images/ubiquiti/switches/ubiquiti-flex-mini.webp"
+      },
+      {
+        "slug": "usw-flex-2-5g-8-poe",
+        "title": "Flex 2.5G PoE",
+        "text": "Compact Series",
+        "image": "/assets/images/ubiquiti/switches/ubiquiti-flex-2-5g-poe.webp"
+      }
+    ]
+  },
+  "enquiry": {
+    "heading": "Get a quote\n for the Lite 8 PoE",
+    "highlightLast": 5
+  }
+}

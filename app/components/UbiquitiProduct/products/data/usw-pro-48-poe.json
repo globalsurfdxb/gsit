@@ -1,0 +1,646 @@
+{
+  "kind": "switch",
+  "slug": "usw-pro-48-poe",
+  "name": "Ubiquiti Pro 48 PoE",
+  "short": "Pro 48 PoE",
+  "model": "Pro 48 PoE",
+  "seo": {
+    "title": "Ubiquiti Pro 48 PoE (USW-Pro-48-PoE) Switch in Dubai | GS IT",
+    "description": "Up to 48 Gigabit devices can draw from a 600 W PoE budget on the Pro 48 PoE. Supplied and configured in Dubai and across the UAE by GS IT.",
+    "imageAlt": "Pro 48 PoE front panel, Gigabit PoE ports filling most of its width"
+  },
+  "hero": {
+    "tag": "Professional Series",
+    "description": "Up to 48 Gigabit devices can draw from a 600 W PoE budget on the Pro 48 PoE.",
+    "gallery": [
+      {
+        "src": "/assets/images/ubiquiti/switches/ubiquiti-usw-pro-48-poe-pro-48-poe-front-panel-gigabit-poe-ports-filling-most-of-its-width.webp",
+        "alt": "Pro 48 PoE front panel, Gigabit PoE ports filling most of its width"
+      },
+      {
+        "src": "/assets/images/ubiquiti/switches/ubiquiti-usw-pro-48-poe-pro-48-poe-seen-from-one-side.webp",
+        "alt": "Pro 48 PoE seen from one side"
+      },
+      {
+        "src": "/assets/images/ubiquiti/switches/ubiquiti-usw-pro-48-poe-pro-48-poe-rear-power-panel.webp",
+        "alt": "Pro 48 PoE rear power panel"
+      },
+      {
+        "src": "/assets/images/ubiquiti/switches/ubiquiti-usw-pro-48-poe-pro-48-poe-shown-at-an-angle.webp",
+        "alt": "Pro 48 PoE shown at an angle"
+      }
+    ],
+    "keys": [
+      {
+        "label": "Form factor",
+        "value": "1U rack mount"
+      },
+      {
+        "label": "1 GbE PoE ports",
+        "value": "48"
+      },
+      {
+        "label": "10G SFP+ ports",
+        "value": "4"
+      },
+      {
+        "label": "Total PoE availability",
+        "value": "600 W"
+      },
+      {
+        "label": "Switching capacity",
+        "value": "176 Gbps"
+      },
+      {
+        "label": "Redundancy",
+        "value": "DC power backup"
+      }
+    ],
+    "about": [],
+    "sku": "USW-Pro-48-PoE",
+    "chips": [
+      "48 PoE Ports",
+      "Layer 3 Switching",
+      "Touchscreen & AR"
+    ]
+  },
+  "panels": {
+    "tag": "Front & Rear Panels",
+    "heading": "Gigabit PoE+ & PoE++\n With 10G SFP+ Uplinks",
+    "highlightLast": 4,
+    "subhead": "Gigabit PoE ports fill most of the front, beside four SFP+ uplinks.",
+    "image": {
+      "src": "/assets/images/ubiquiti/switches/ubiquiti-usw-pro-48-poe-pro-48-poe-labelled-diagram-of-ports-display-and-inputs.webp",
+      "alt": "Pro 48 PoE labelled diagram of ports, display and inputs",
+      "width": 1400,
+      "height": 892
+    },
+    "cards": [
+      {
+        "icon": "<rect x=\"3\" y=\"7\" width=\"18\" height=\"10\" rx=\"1.5\"/><path d=\"M7 11h2M11 11h2M15 11h2M7 14h10\"/>",
+        "title": "40 × 1 GbE PoE+",
+        "text": "Most ports deliver PoE+, each capped at 32 W, from the shared 600 W budget."
+      },
+      {
+        "icon": "<path d=\"M13 3 5 13h6l-1 8 8-10h-6z\"/>",
+        "title": "8 × 1 GbE PoE++",
+        "text": "Higher-power devices can use eight PoE++ ports rated at 60 W."
+      },
+      {
+        "icon": "<path d=\"M12 19V5M6 11l6-6 6 6\"/>",
+        "title": "4 × 10G SFP+",
+        "text": "Its four uplink ports take 10G or 1G modules for fibre connections."
+      },
+      {
+        "icon": "<path d=\"M9 3v5M15 3v5M7 8h10v3a5 5 0 0 1-10 0z\"/><path d=\"M12 16v5\"/>",
+        "title": "660 W Supply, RPS Input",
+        "text": "A USP RPS can connect as DC backup for the internal 660 W supply."
+      }
+    ]
+  },
+  "perf": {
+    "tag": "Performance & Scale",
+    "heading": "Rated Throughput\n & Supported Table Sizes",
+    "highlightLast": 4,
+    "subhead": "This model combines a 4 MB packet buffer with 176 Gbps of switching capacity.",
+    "groups": [
+      {
+        "label": "Speed & Buffering",
+        "stats": [
+          {
+            "value": "176 Gbps",
+            "label": "Switching capacity"
+          },
+          {
+            "value": "88 Gbps",
+            "label": "Total non-blocking throughput"
+          },
+          {
+            "value": "131 Mpps",
+            "label": "Forwarding rate"
+          },
+          {
+            "value": "4 MB",
+            "label": "Packet buffer size"
+          }
+        ]
+      },
+      {
+        "label": "Network Scale",
+        "stats": [
+          {
+            "value": "1,000",
+            "label": "Supported VLANs"
+          },
+          {
+            "value": "16,000",
+            "label": "MAC address table size"
+          },
+          {
+            "value": "256",
+            "label": "IPv4 static routes"
+          },
+          {
+            "value": "128",
+            "label": "IPv4 access lists"
+          },
+          {
+            "value": "128",
+            "label": "MAC access lists"
+          }
+        ]
+      }
+    ]
+  },
+  "features": {
+    "tag": "Network Features",
+    "heading": "Routing & Security\n for Gigabit PoE Access",
+    "highlightLast": 4,
+    "subhead": "Layer 3 features and the complete UniFi Layer 2 toolkit come standard.",
+    "items": [
+      {
+        "icon": "<circle cx=\"6\" cy=\"6\" r=\"2.5\"/><circle cx=\"18\" cy=\"18\" r=\"2.5\"/><path d=\"M8.5 6H15a3 3 0 0 1 0 6H9a3 3 0 0 0 0 6h6.5\"/>",
+        "title": "Routing",
+        "description": "Inter-VLAN routing handles traffic between departments or device groups. DHCP server and relay roles are supported."
+      },
+      {
+        "icon": "<rect x=\"5\" y=\"10\" width=\"14\" height=\"10\" rx=\"2\"/><path d=\"M8 10V7a4 4 0 0 1 8 0v3\"/>",
+        "title": "Access Policies",
+        "description": "802.1X, ACLs and DHCP guarding secure the access layer. Voice VLAN and LLDP-MED help phones land on the right network."
+      },
+      {
+        "icon": "<path d=\"M4 10v4M8 7v10M12 4v16M16 8v8M20 11v2\"/>",
+        "title": "AV Support",
+        "description": "AV profiles target Dante, Shure, Crestron and similar systems. Querier and router-port settings tune IGMP."
+      },
+      {
+        "icon": "<path d=\"m12 3 9 5-9 5-9-5z\"/><path d=\"m3 13 9 5 9-5\"/>",
+        "title": "Redundancy",
+        "description": "LACP groups uplinks for extra capacity. Loops are blocked by STP/RSTP and loop protection."
+      }
+    ]
+  },
+  "specs": {
+    "tag": "Specifications",
+    "heading": "USW-Pro-48-PoE at a Glance",
+    "highlightLast": 3,
+    "subhead": "Below are the published specifications of the Pro 48 PoE, covering hardware, features and software.",
+    "note": "Performance figures are the maximum published values for the Pro 48 PoE.",
+    "datasheet": "/assets/datasheets/ubiquiti/switches/Ubiquiti_Pro_48_PoE_Data_Sheet.pdf",
+    "panes": [
+      {
+        "label": "Overview",
+        "columns": [
+          [
+            {
+              "title": "Overview",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Dimensions",
+                  "value": "442 × 400 × 44 mm; (17.4 × 15.7 × 1.7 in)"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "title": "Port Layout",
+              "open": true,
+              "rows": [
+                {
+                  "label": "1 GbE RJ45",
+                  "value": "48 (40 PoE+; 8 PoE++); (1G/100M/10M)"
+                },
+                {
+                  "label": "10G SFP+",
+                  "value": "4; (10G/1G)"
+                },
+                {
+                  "label": "Max. PoE Output",
+                  "value": "Up to PoE++"
+                },
+                {
+                  "label": "Total PoE Availability",
+                  "value": "600 W"
+                },
+                {
+                  "label": "Redundancy",
+                  "value": "DC Power Backup"
+                },
+                {
+                  "label": "Layer 3",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Form Factor",
+                  "value": "Rack mount (1U)"
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "label": "Performance",
+        "columns": [
+          [
+            {
+              "title": "Performance",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Switching Capacity",
+                  "value": "176 Gbps"
+                },
+                {
+                  "label": "Total Non-Blocking Throughput",
+                  "value": "88 Gbps"
+                },
+                {
+                  "label": "Forwarding Rate",
+                  "value": "131 Mpps"
+                },
+                {
+                  "label": "Supported VLANs",
+                  "value": "1,000"
+                },
+                {
+                  "label": "MAC Address Table Size",
+                  "value": "16,000"
+                },
+                {
+                  "label": "IPv4 Static Routes",
+                  "value": "256"
+                },
+                {
+                  "label": "Packet Buffer Size",
+                  "value": "4 MB"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "title": "Access Lists",
+              "open": true,
+              "rows": [
+                {
+                  "label": "IPv4",
+                  "value": "128"
+                },
+                {
+                  "label": "MAC",
+                  "value": "128"
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "label": "Layer 3 Features",
+        "columns": [
+          [
+            {
+              "title": "Layer 3 Features",
+              "open": true,
+              "rows": [
+                {
+                  "label": "DHCP Server (Local Networks)",
+                  "value": "Supported"
+                },
+                {
+                  "label": "DHCP Relay",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Inter-VLAN Routing (Local Networks)",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Static Routing (Local Networks)",
+                  "value": "Supported"
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "label": "Layer 2 Features",
+        "columns": [
+          [
+            {
+              "title": "Layer 2 Features",
+              "open": true,
+              "rows": [
+                {
+                  "label": "LACP Port Aggregation",
+                  "value": "Supported"
+                },
+                {
+                  "label": "STP & RSTP",
+                  "value": "Supported"
+                },
+                {
+                  "label": "QoS (DSCP)",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Pro AV Profiles (Play, Dante, Q-SYS, NDI, SDVoE, Shure, AES67, Crestron)",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Advanced IGMP Configuration (Querier, Fast Leave, Router Port)",
+                  "value": "Supported"
+                },
+                {
+                  "label": "IGMP Snooping",
+                  "value": "Supported"
+                },
+                {
+                  "label": "802.1X Control",
+                  "value": "Supported"
+                },
+                {
+                  "label": "MAC-Based ACLs & Device Isolation",
+                  "value": "Supported"
+                },
+                {
+                  "label": "DHCP Snooping & Guarding",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Egress Rate Limit",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Flow Control",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Storm Control",
+                  "value": "Supported"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "title": "Layer 2 Features (cont.)",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Multicast & Broadcast Rate Limiting",
+                  "value": "Supported"
+                },
+                {
+                  "label": "MAC Address Blocking",
+                  "value": "Supported"
+                },
+                {
+                  "label": "IP-Based ACLs & Network Isolation",
+                  "value": "Supported"
+                },
+                {
+                  "label": "MAC-Based Port Restriction",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Port Isolation",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Port Mirroring",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Jumbo Frames",
+                  "value": "Supported"
+                },
+                {
+                  "label": "LLDP-MED",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Voice VLAN",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Loop Protection",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Virtual Network Override",
+                  "value": "Supported"
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "label": "Hardware",
+        "columns": [
+          [
+            {
+              "title": "PoE Ports",
+              "open": true,
+              "rows": [
+                {
+                  "label": "PoE+",
+                  "value": "40"
+                },
+                {
+                  "label": "PoE++",
+                  "value": "8"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "title": "Max. PoE Wattage per Port by PSE",
+              "open": true,
+              "rows": [
+                {
+                  "label": "PoE",
+                  "value": "15.4 W"
+                },
+                {
+                  "label": "PoE+",
+                  "value": "32 W"
+                },
+                {
+                  "label": "PoE++",
+                  "value": "60 W"
+                },
+                {
+                  "label": "Max. Power Consumption",
+                  "value": "60 W (Excluding PoE Output); 660 W (Including PoE Output)"
+                },
+                {
+                  "label": "Power Method",
+                  "value": "(1) Universal input, 100–240 V AC, 50/60 Hz; (1) USP RPS DC input"
+                },
+                {
+                  "label": "Power Input Method",
+                  "value": "AC input"
+                },
+                {
+                  "label": "Power Supply",
+                  "value": "AC/DC, internal, 660 W"
+                },
+                {
+                  "label": "Supported Voltage Range",
+                  "value": "100–240 V AC"
+                },
+                {
+                  "label": "Management",
+                  "value": "Ethernet; AR"
+                },
+                {
+                  "label": "Heat Dissipation",
+                  "value": "204.7 BTU/hr (Excluding PoE Output)"
+                },
+                {
+                  "label": "Weight",
+                  "value": "Without mounting brackets: 6.2 kg (13.7 lb); With mounting brackets: 6.3 kg (13.9 lb)"
+                },
+                {
+                  "label": "Enclosure Material",
+                  "value": "SGCC steel"
+                },
+                {
+                  "label": "Mount Material",
+                  "value": "SGCC steel"
+                },
+                {
+                  "label": "Supported Rack Depth",
+                  "value": "400–1200 mm; (15.7–47.2 in)"
+                },
+                {
+                  "label": "LCM Display",
+                  "value": "1.3\" touchscreen"
+                },
+                {
+                  "label": "ESD Protection",
+                  "value": "Air: ± 16 kV, contact: ± 12 kV"
+                },
+                {
+                  "label": "Ambient Operating Temperature",
+                  "value": "−5 to 40 °C (23 to 104 °F)"
+                },
+                {
+                  "label": "Ambient Operating Humidity",
+                  "value": "10 to 90% noncondensing"
+                },
+                {
+                  "label": "NDAA Compliant",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Certifications",
+                  "value": "CE, FCC, IC, Anatel: 13790–20–08356"
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "label": "Software",
+        "columns": [
+          [
+            {
+              "title": "Software",
+              "open": true,
+              "rows": [
+                {
+                  "label": "UniFi Network",
+                  "value": "Version 5.10.5 and later"
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  "faq": {
+    "tag": "FAQs",
+    "heading": "Common Questions on the Pro 48 PoE",
+    "highlightLast": 4,
+    "items": [
+      {
+        "question": "How many PoE++ ports does the Pro 48 PoE have?",
+        "answer": "Eight ports support PoE++ and the other 40 support PoE+, so all 48 Gigabit ports can power devices."
+      },
+      {
+        "question": "How much PoE power does the switch provide?",
+        "answer": "In total, 600 W is available for PoE devices, supplied by an internal 660 W power supply."
+      },
+      {
+        "question": "What is the per-port PoE limit?",
+        "answer": "PoE++ ports deliver up to 60 W and PoE+ ports up to 32 W. Standard 15.4 W PoE devices are supported too."
+      },
+      {
+        "question": "Are there 10G uplinks?",
+        "answer": "Yes. Four SFP+ ports provide uplinks at 10G or 1G, and switching capacity reaches 176 Gbps."
+      },
+      {
+        "question": "Does it support Pro AV profiles?",
+        "answer": "Its Pro AV profiles cover Crestron, AES67, Shure, SDVoE, NDI, Q-SYS, Dante and Play. For multicast, advanced IGMP settings are also available."
+      },
+      {
+        "question": "How much heat does it give off?",
+        "answer": "Heat dissipation is 204.7 BTU/hr excluding PoE output, which matches its 60 W draw without PoE."
+      },
+      {
+        "question": "What UniFi Network release is needed?",
+        "answer": "UniFi Network 5.10.5 or later is required, and the switch can also be managed through AR on its touchscreen."
+      },
+      {
+        "question": "Can GS IT track our warranty dates?",
+        "answer": "Under our standard service, we log your warranty and licence dates, remind you before each one expires and can handle the renewals."
+      }
+    ]
+  },
+  "related": {
+    "tag": "Related Products",
+    "heading": "More 48 & 24-Port PoE Switches",
+    "highlightLast": 2,
+    "subhead": "These switches offer PoE in similar 1U rack-mount formats, with different speeds and budgets.",
+    "items": [
+      {
+        "slug": "usw-pro-24-poe",
+        "title": "Pro 24 PoE",
+        "text": "Professional Series",
+        "image": "/assets/images/ubiquiti/switches/ubiquiti-pro-24-poe.webp"
+      },
+      {
+        "slug": "usw-pro-max-48-poe",
+        "title": "Pro Max 48 PoE",
+        "text": "Professional Series",
+        "image": "/assets/images/ubiquiti/switches/ubiquiti-pro-max-48-poe.webp"
+      },
+      {
+        "slug": "usw-48-poe",
+        "title": "Standard 48 PoE",
+        "text": "Value Series",
+        "image": "/assets/images/ubiquiti/switches/ubiquiti-standard-48-poe.webp"
+      },
+      {
+        "slug": "usw-enterprise-48-poe",
+        "title": "Enterprise 48 PoE (Vintage)",
+        "text": "Enterprise Series",
+        "image": "/assets/images/ubiquiti/switches/ubiquiti-enterprise-48-poe-vintage.webp"
+      }
+    ]
+  },
+  "enquiry": {
+    "heading": "Get a quote\n for the Pro 48 PoE",
+    "highlightLast": 5
+  }
+}

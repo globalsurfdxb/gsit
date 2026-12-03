@@ -1,0 +1,688 @@
+{
+  "kind": "wifi",
+  "slug": "wifi-basestation-xg",
+  "name": "Ubiquiti WiFi BaseStation XG",
+  "short": "WiFi BaseStation XG",
+  "model": "WiFi BaseStation XG",
+  "seo": {
+    "title": "Ubiquiti WiFi BaseStation XG (UWB-XG) in Dubai | GS IT",
+    "description": "Aimed at large, crowded venues, the WiFi BaseStation XG combines three 5 GHz radios with a selectable beamforming antenna. Available in Dubai from GS IT.",
+    "imageAlt": "Front panel of the Ubiquiti WiFi BaseStation XG"
+  },
+  "hero": {
+    "tag": "Mega Capacity WiFi 5 Access Point",
+    "description": "Aimed at large, crowded venues, the WiFi BaseStation XG combines three 5 GHz radios with a selectable beamforming antenna.",
+    "gallery": [
+      {
+        "src": "/assets/images/ubiquiti/wifi/ubiquiti-wifi-basestation-xg-front-panel-of-the-ubiquiti-wifi-basestation-xg.webp",
+        "alt": "Front panel of the Ubiquiti WiFi BaseStation XG"
+      },
+      {
+        "src": "/assets/images/ubiquiti/wifi/ubiquiti-wifi-basestation-xg-turned-at-an-angle.webp",
+        "alt": "Ubiquiti WiFi BaseStation XG turned at an angle"
+      },
+      {
+        "src": "/assets/images/ubiquiti/wifi/ubiquiti-wifi-basestation-xg-narrow-side-of-the-ubiquiti-wifi-basestation-xg.webp",
+        "alt": "Narrow side of the Ubiquiti WiFi BaseStation XG"
+      },
+      {
+        "src": "/assets/images/ubiquiti/wifi/ubiquiti-wifi-basestation-xg-back-of-the-ubiquiti-wifi-basestation-xg-panel.webp",
+        "alt": "Back of the Ubiquiti WiFi BaseStation XG panel"
+      }
+    ],
+    "keys": [
+      {
+        "label": "WiFi standard",
+        "value": "WiFi 5"
+      },
+      {
+        "label": "Spatial streams",
+        "value": "12"
+      },
+      {
+        "label": "Coverage area",
+        "value": "465 m² (5,000 ft²)"
+      },
+      {
+        "label": "Max. client count",
+        "value": "1,500+"
+      },
+      {
+        "label": "Uplink",
+        "value": "10 GbE"
+      },
+      {
+        "label": "Power method",
+        "value": "PoE++"
+      }
+    ],
+    "about": [
+      {
+        "label": "IP67 Weatherproof Housing",
+        "text": "The enclosure carries an IP67 weatherproofing rating."
+      },
+      {
+        "label": "Wall & Pole Mounts Included",
+        "text": "Both mounts come in the box, and VESA mounting is an option."
+      },
+      {
+        "label": "Bluetooth Management",
+        "text": "Setup and management work over Bluetooth as well as Ethernet."
+      }
+    ]
+  },
+  "bands": {
+    "tag": "Radio Performance",
+    "heading": "Capacity Spread\n Across the 5 GHz Bands",
+    "highlightLast": 5,
+    "subhead": "A published peak of 1.7 Gbps applies to each band on an 80 MHz channel.",
+    "bands": [
+      {
+        "band": "5 GHz",
+        "rate": "1.7 Gbps",
+        "rateLabel": "Max. data rate at 80 MHz",
+        "use": "Shares a busy venue's devices with the high-band and vertical-band radios.",
+        "specs": [
+          {
+            "label": "Antenna gain",
+            "value": "15 / 10 dBi"
+          },
+          {
+            "label": "Max. TX power",
+            "value": "25 dBm"
+          },
+          {
+            "label": "Max. BSSIDs",
+            "value": "8"
+          }
+        ],
+        "role": "Low Band",
+        "mimo": "4 × 4 DL MU-MIMO",
+        "main": true
+      },
+      {
+        "band": "5 GHz",
+        "rate": "1.7 Gbps",
+        "rateLabel": "Max. data rate at 80 MHz",
+        "use": "Takes on another share of the crowd in large, busy spaces.",
+        "specs": [
+          {
+            "label": "Antenna gain",
+            "value": "15 / 10 dBi"
+          },
+          {
+            "label": "Max. TX power",
+            "value": "25 dBm"
+          },
+          {
+            "label": "Max. BSSIDs",
+            "value": "8"
+          }
+        ],
+        "role": "Vertical Band",
+        "mimo": "4 × 4 DL MU-MIMO"
+      },
+      {
+        "band": "5 GHz",
+        "rate": "1.7 Gbps",
+        "rateLabel": "Max. data rate at 80 MHz",
+        "use": "Serves the larger part of a crowded room, splitting the load with the low-band radio.",
+        "specs": [
+          {
+            "label": "Antenna gain",
+            "value": "15 / 10 dBi"
+          },
+          {
+            "label": "Max. TX power",
+            "value": "25 dBm"
+          },
+          {
+            "label": "Max. BSSIDs",
+            "value": "8"
+          }
+        ],
+        "role": "High Band",
+        "mimo": "4 × 4 DL MU-MIMO"
+      }
+    ],
+    "note": "Each figure above is a published maximum for its band. Real-world throughput depends on client devices and the site."
+  },
+  "design": {
+    "tag": "Design & Connections",
+    "heading": "Panel Housing\n With a 10 GbE Uplink",
+    "highlightLast": 5,
+    "background": "/assets/images/ubiquiti/wifi/ubiquiti-wifi-section-background.webp",
+    "paragraphs": [
+      "Data and PoE++ power both reach the panel over Ethernet."
+    ],
+    "media": [
+      {
+        "image": "/assets/images/ubiquiti/wifi/ubiquiti-wifi-basestation-xg-fixed-to-a-pole-with-its-included-mount.webp",
+        "alt": "Ubiquiti WiFi BaseStation XG fixed to a pole with its included mount",
+        "width": 685,
+        "height": 732,
+        "leads": [
+          {
+            "text": "Integrated antenna array",
+            "top": "31.8%",
+            "left": "73.4%"
+          },
+          {
+            "text": "Pole mount",
+            "top": "67.3%",
+            "right": "87.9%"
+          }
+        ]
+      }
+    ],
+    "ports": [
+      {
+        "value": "1/10 GbE",
+        "label": "ICM Ethernet port"
+      },
+      {
+        "value": "GbE",
+        "label": "RJ45 port"
+      }
+    ],
+    "list": [
+      {
+        "text": "Maximum power consumption is 31 W, on a 44–57 V DC input."
+      },
+      {
+        "text": "The unit weighs 3.2 kg (7.1 lb)."
+      },
+      {
+        "text": "Polycarbonate and aluminum alloy make up the enclosure."
+      },
+      {
+        "text": "Poles of 25–76 mm (1–3 in) in diameter are supported."
+      },
+      {
+        "text": "Ambient temperature tolerance runs −40 to 70 °C (−40 to 158 °F)."
+      }
+    ]
+  },
+  "features": {
+    "tag": "Wireless Features",
+    "heading": "Client Hand-Off\n Between Access Points",
+    "highlightLast": 3,
+    "subhead": "On a large site, these tools guide each device to a suitable access point.",
+    "items": [
+      {
+        "icon": "<path d=\"M4 17h11M4 17l3-3M4 17l3 3\"/><path d=\"M20 7H9M20 7l-3-3M20 7l-3 3\"/>",
+        "title": "Fast Roaming",
+        "description": "With 802.11r, supported devices reconnect faster when they move."
+      },
+      {
+        "icon": "<circle cx=\"12\" cy=\"10\" r=\"3\"/><path d=\"M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z\"/>",
+        "title": "Neighbour Reports",
+        "description": "Through 802.11k, clients can learn about access points close by."
+      },
+      {
+        "icon": "<path d=\"M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0\"/><circle cx=\"16\" cy=\"6\" r=\"2\"/><circle cx=\"10\" cy=\"12\" r=\"2\"/><circle cx=\"18\" cy=\"18\" r=\"2\"/>",
+        "title": "Transition Management",
+        "description": "802.11v allows UniFi Network to steer a client toward another access point."
+      },
+      {
+        "icon": "<path d=\"M3 20V10M8 20V4M13 20v-7M18 20V8\"/>",
+        "title": "Advanced Radio Management",
+        "description": "Channel and power planning can use Advanced Radio Management."
+      },
+      {
+        "icon": "<circle cx=\"5\" cy=\"12\" r=\"2.5\"/><circle cx=\"19\" cy=\"6\" r=\"2.5\"/><circle cx=\"19\" cy=\"18\" r=\"2.5\"/><path d=\"m7.3 11 9.4-4M7.3 13l9.4 4\"/>",
+        "title": "Wireless Meshing",
+        "description": "Wireless meshing gives a powered unit an uplink without a cable."
+      },
+      {
+        "icon": "<path d=\"M2 9a15 15 0 0 1 20 0M5.5 12.5a10 10 0 0 1 13 0M9 16a5 5 0 0 1 6 0\"/><circle cx=\"12\" cy=\"19\" r=\"1\"/>",
+        "title": "SSID Capacity",
+        "description": "Each radio supports as many as 8 BSSIDs."
+      }
+    ]
+  },
+  "policies": {
+    "tag": "Guest Access & Policies",
+    "heading": "Visitor Hotspots\n & Network Protections",
+    "highlightLast": 3,
+    "subhead": "Event guests and staff can join separate networks with different sign-in rules.",
+    "cards": [
+      {
+        "kicker": "Captive hotspot portal",
+        "title": "Hotspot Sign-In Options",
+        "items": [
+          "The venue’s logo and colours can be shown at sign-in.",
+          "Guests can be given voucher codes.",
+          "Paid WiFi is available through payment-based authentication.",
+          "A password can control hotspot entry.",
+          "External portal servers can run the sign-in step."
+        ]
+      },
+      {
+        "kicker": "Network policies",
+        "title": "Protections for Each SSID",
+        "items": [
+          "Guest network isolation separates visitors from internal systems.",
+          "Connected clients can be kept apart through client device isolation.",
+          "WiFi schedules turn networks on and off at set times.",
+          "RadSec protects RADIUS authentication with TLS.",
+          "RADIUS can assign users to VLANs as they connect.",
+          "Passpoint (Hotspot 2.0) offers automatic sign-in for enrolled devices."
+        ]
+      }
+    ]
+  },
+  "specs": {
+    "tag": "Specifications",
+    "heading": "BaseStation XG\n Figures in Full",
+    "highlightLast": 3,
+    "subhead": "Mounting loads, PoE++ budgets and radio planning all draw on these figures.",
+    "note": "Performance figures are the maximum published values for the WiFi BaseStation XG.",
+    "datasheet": "/assets/datasheets/ubiquiti/wifi/Ubiquiti_WiFi_BaseStation_XG_Data_Sheet.pdf",
+    "panes": [
+      {
+        "label": "Overview",
+        "columns": [
+          [
+            {
+              "title": "Overview",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Dimensions",
+                  "value": "471.1 × 257.5 × 94.3 mm (18.6 × 10.1 × 3.7 in)"
+                },
+                {
+                  "label": "WiFi Standard",
+                  "value": "WiFi 5"
+                },
+                {
+                  "label": "Spatial Streams",
+                  "value": "12"
+                },
+                {
+                  "label": "Coverage Area",
+                  "value": "465 m² (5,000 ft²)"
+                },
+                {
+                  "label": "Max. Client Count",
+                  "value": "1,500+"
+                },
+                {
+                  "label": "Uplink",
+                  "value": "10 GbE"
+                },
+                {
+                  "label": "Mounting",
+                  "value": "Wall, Pole (Mounts included. VESA mounting optional.)"
+                },
+                {
+                  "label": "Weatherproofing",
+                  "value": "IP67"
+                },
+                {
+                  "label": "Power Method",
+                  "value": "PoE++"
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "label": "Performance",
+        "columns": [
+          [
+            {
+              "title": "MIMO (5 GHz)",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Low Band",
+                  "value": "4 × 4 (DL MU-MIMO)"
+                },
+                {
+                  "label": "Vertical Band",
+                  "value": "4 × 4 (DL MU-MIMO)"
+                },
+                {
+                  "label": "High Band",
+                  "value": "4 × 4 (DL MU-MIMO)"
+                }
+              ]
+            },
+            {
+              "title": "Max. Data Rate (5 GHz)",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Low Band",
+                  "value": "1.7 Gbps (BW80)"
+                },
+                {
+                  "label": "Vertical Band",
+                  "value": "1.7 Gbps (BW80)"
+                },
+                {
+                  "label": "High Band",
+                  "value": "1.7 Gbps (BW80)"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "title": "Antenna Gain (5 GHz)",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Directional internal",
+                  "value": "15 dBi, 50° × 50°; 10 dBi, 90° × 90°"
+                }
+              ]
+            },
+            {
+              "title": "Other",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Max. TX Power (5 GHz)",
+                  "value": "25 dBm"
+                },
+                {
+                  "label": "Max. BSSIDs",
+                  "value": "8 per Radio"
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "label": "Supported Data Rates",
+        "columns": [
+          [
+            {
+              "title": "Supported Data Rates",
+              "open": true,
+              "rows": [
+                {
+                  "label": "802.11ac (WiFi 5)",
+                  "value": "6.5 Mbps to 1.7 Gbps (MCS0 - MCS9 NSS1/2/3/4, VHT 20/40/80)"
+                },
+                {
+                  "label": "802.11n",
+                  "value": "6.5 Mbps to 600 Mbps (MCS0 - MCS23, HT 20/40)"
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "label": "Features",
+        "columns": [
+          [
+            {
+              "title": "Features",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Wireless Meshing",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Band Steering",
+                  "value": "Supported"
+                },
+                {
+                  "label": "802.11v BSS Transition Management",
+                  "value": "Supported"
+                },
+                {
+                  "label": "802.11r Fast Roaming",
+                  "value": "Supported"
+                },
+                {
+                  "label": "802.11k Radio Resource Management (RRM)",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Advanced Radio Management",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Passpoint (Hotspot 2.0)",
+                  "value": "Supported"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "title": "Captive Hotspot Portal",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Custom Branding Landing Page",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Voucher Authentication",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Payment-Based Authentication",
+                  "value": "Supported"
+                },
+                {
+                  "label": "External Portal Server Support",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Password Authentication",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Guest Network Isolation",
+                  "value": "Supported"
+                }
+              ]
+            },
+            {
+              "title": "Network Policies",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Client Device Isolation",
+                  "value": "Supported"
+                },
+                {
+                  "label": "WiFi Schedules",
+                  "value": "Supported"
+                },
+                {
+                  "label": "RADIUS over TLS (RadSec)",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Dynamic RADIUS-assigned VLAN",
+                  "value": "Supported"
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "label": "Hardware",
+        "columns": [
+          [
+            {
+              "title": "Hardware",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Max. Power Consumption",
+                  "value": "31 W"
+                },
+                {
+                  "label": "Includes PoE Adapter",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Supported Voltage Range",
+                  "value": "44–57 V DC"
+                },
+                {
+                  "label": "Networking Interface",
+                  "value": "(1) GbE RJ45 port; (1) 1/10 GbE ICM Ethernet port"
+                },
+                {
+                  "label": "Weight",
+                  "value": "3.2 kg (7.1 lb)"
+                },
+                {
+                  "label": "Pole Mount Diameter",
+                  "value": "25–76 mm (1–3 in)"
+                },
+                {
+                  "label": "Antennas",
+                  "value": "(1) Integrated dual-mode antenna array"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "title": "Hardware (cont.)",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Management",
+                  "value": "Ethernet; Bluetooth"
+                },
+                {
+                  "label": "Enclosure Material",
+                  "value": "Polycarbonate, aluminum alloy"
+                },
+                {
+                  "label": "LEDs",
+                  "value": "System: R/G/B"
+                },
+                {
+                  "label": "Channel Bandwidth",
+                  "value": "HT 20/40, VHT 20/40/80 (MHz)"
+                },
+                {
+                  "label": "Ambient Operating Temperature",
+                  "value": "−40 to 70 °C (−40 to 158 °F)"
+                },
+                {
+                  "label": "Ambient Operating Humidity",
+                  "value": "5 to 95% noncondensing"
+                },
+                {
+                  "label": "Certifications",
+                  "value": "CE"
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "label": "Software",
+        "columns": [
+          [
+            {
+              "title": "Software",
+              "open": true,
+              "rows": [
+                {
+                  "label": "UniFi Network",
+                  "value": "Version 6.0.45 and later"
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  "faq": {
+    "tag": "FAQs",
+    "heading": "WiFi BaseStation XG Q&A",
+    "highlightLast": 1,
+    "items": [
+      {
+        "question": "What kind of site is the WiFi BaseStation XG meant for?",
+        "answer": "It is designed for high-density use at large venues, with a 1,500+ client count over 465 m² (5,000 ft²)."
+      },
+      {
+        "question": "Does it support 2.4 GHz?",
+        "answer": "No. All three radios operate on 5 GHz."
+      },
+      {
+        "question": "What powers the unit?",
+        "answer": "PoE++ supplies power, and the box contains a PoE adapter."
+      },
+      {
+        "question": "Which pole sizes fit the included mount?",
+        "answer": "The pole mount takes diameters of 25–76 mm (1–3 in)."
+      },
+      {
+        "question": "What antenna gain does it offer?",
+        "answer": "Its integrated dual-mode antenna array provides 15 dBi at 50° × 50° or 10 dBi at 90° × 90°."
+      },
+      {
+        "question": "Which UniFi Network version is required?",
+        "answer": "Release 6.0.45 or later is needed for adoption."
+      },
+      {
+        "question": "Which WiFi standard does it use?",
+        "answer": "WiFi 5 (802.11ac), with 802.11n also supported."
+      },
+      {
+        "question": "Who handles warranty issues for the unit?",
+        "answer": "Claims and replacements are taken up with Ubiquiti by GS IT for as long as manufacturer warranty applies."
+      }
+    ]
+  },
+  "related": {
+    "tag": "Related Products",
+    "heading": "Outdoor APs & Bridges",
+    "highlightLast": 2,
+    "subhead": "These models cover outdoor access and building-to-building links.",
+    "items": [
+      {
+        "slug": "e7-campus",
+        "title": "E7 Campus",
+        "text": "Enterprise",
+        "image": "/assets/images/ubiquiti/wifi/ubiquiti-e7-campus.webp"
+      },
+      {
+        "slug": "u7-pro-outdoor",
+        "title": "U7 Pro Outdoor",
+        "text": "Outdoor",
+        "image": "/assets/images/ubiquiti/wifi/ubiquiti-u7-pro-outdoor.webp"
+      },
+      {
+        "slug": "ac-mesh-pro",
+        "title": "AC Mesh Pro",
+        "text": "Outdoor WiFi 5 with six streams",
+        "image": "/assets/images/ubiquiti/wifi/ubiquiti-ac-mesh-pro-access-point-front-view.webp"
+      },
+      {
+        "slug": "ubb",
+        "title": "UBB",
+        "text": "Building-to-Building Bridge",
+        "image": "/assets/images/ubiquiti/wifi/ubiquiti-ubb-bridge-radio-front-view.webp"
+      }
+    ]
+  },
+  "enquiry": {
+    "heading": "Get a quote\n for the WiFi BaseStation XG",
+    "highlightLast": 5
+  }
+}

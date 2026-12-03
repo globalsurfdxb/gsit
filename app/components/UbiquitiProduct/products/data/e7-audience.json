@@ -1,0 +1,1211 @@
+{
+  "kind": "wifi",
+  "slug": "e7-audience",
+  "name": "Ubiquiti E7 Audience",
+  "short": "E7 Audience",
+  "model": "E7 Audience",
+  "seo": {
+    "title": "Ubiquiti E7 Audience WiFi 7 Access Point in Dubai | GS IT",
+    "description": "Designed for high-density spaces, the E7 Audience serves clients on 5 GHz and 6 GHz only, with no 2.4 GHz band. Supplied and configured in Dubai by GS IT.",
+    "imageAlt": "Ubiquiti E7 Audience Indoor viewed straight on"
+  },
+  "hero": {
+    "tag": "Enterprise WiFi 7 Access Point",
+    "description": "Designed for high-density spaces, the E7 Audience serves clients on 5 GHz and 6 GHz only, with no 2.4 GHz band.",
+    "gallery": [
+      {
+        "src": "/assets/images/ubiquiti/wifi/ubiquiti-e7-audience-indoor-viewed-straight-on.webp",
+        "alt": "Ubiquiti E7 Audience Indoor viewed straight on"
+      },
+      {
+        "src": "/assets/images/ubiquiti/wifi/ubiquiti-e7-audience-indoor-turned-to-show-its-depth-and-edge-light.webp",
+        "alt": "Ubiquiti E7 Audience Indoor turned to show its depth and edge light"
+      },
+      {
+        "src": "/assets/images/ubiquiti/wifi/ubiquiti-e7-audience-indoor-in-a-narrow-side-view.webp",
+        "alt": "Ubiquiti E7 Audience Indoor in a narrow side view"
+      },
+      {
+        "src": "/assets/images/ubiquiti/wifi/ubiquiti-e7-audience-rear-of-the-ubiquiti-e7-audience-indoor-with-its-mounting-bracket.webp",
+        "alt": "Rear of the Ubiquiti E7 Audience Indoor with its mounting bracket"
+      },
+      {
+        "src": "/assets/images/ubiquiti/wifi/ubiquiti-e7-audience-viewed-straight-on.webp",
+        "alt": "Ubiquiti E7 Audience viewed straight on"
+      },
+      {
+        "src": "/assets/images/ubiquiti/wifi/ubiquiti-e7-audience-turned-to-show-its-depth-and-edge-light.webp",
+        "alt": "Ubiquiti E7 Audience turned to show its depth and edge light"
+      },
+      {
+        "src": "/assets/images/ubiquiti/wifi/ubiquiti-e7-audience-in-a-narrow-side-view.webp",
+        "alt": "Ubiquiti E7 Audience in a narrow side view"
+      },
+      {
+        "src": "/assets/images/ubiquiti/wifi/ubiquiti-e7-audience-rear-of-the-ubiquiti-e7-audience-with-its-mounting-bracket.webp",
+        "alt": "Rear of the Ubiquiti E7 Audience with its mounting bracket"
+      }
+    ],
+    "keys": [
+      {
+        "label": "WiFi standard",
+        "value": "WiFi 7"
+      },
+      {
+        "label": "Spatial streams",
+        "value": "12"
+      },
+      {
+        "label": "Coverage area",
+        "value": "465 m² (5,000 ft²)"
+      },
+      {
+        "label": "Max. client count",
+        "value": "1500+"
+      },
+      {
+        "label": "Uplink",
+        "value": "10 GbE + 1 GbE"
+      },
+      {
+        "label": "Max. data rate",
+        "value": "11.5 Gbps (6 GHz)"
+      }
+    ],
+    "about": [
+      {
+        "label": "Switchable Beamwidth",
+        "text": "Software can switch the antenna pattern between 50° × 50° and 90° × 90° on both bands."
+      },
+      {
+        "label": "Separate 6 GHz Radios",
+        "text": "Two dedicated radios serve the 6 GHz spectrum on both versions."
+      },
+      {
+        "label": "Managed in UniFi Network",
+        "text": "The access point is adopted, configured and monitored through the UniFi Network application."
+      }
+    ],
+    "models": [
+      {
+        "value": "E7 Audience Indoor",
+        "label": "E7 Audience Indoor",
+        "gallery": 0,
+        "keys": {}
+      },
+      {
+        "value": "E7 Audience",
+        "label": "E7 Audience",
+        "gallery": 4,
+        "keys": {}
+      }
+    ]
+  },
+  "bands": {
+    "tag": "Radio Performance",
+    "heading": "Beam Patterns,\n Gain & Throughput per Band",
+    "highlightLast": 5,
+    "subhead": "Two 6 GHz radios and one 5 GHz radio share the 12 spatial streams on both versions.",
+    "variants": [
+      {
+        "value": "E7 Audience Indoor",
+        "label": "E7 Audience Indoor",
+        "bands": [
+          {
+            "band": "6 GHz",
+            "rate": "11.5 Gbps",
+            "rateLabel": "Max. data rate at 320 MHz",
+            "use": "Shares phones and laptops in a crowded room with its paired high-band radio.",
+            "specs": [
+              {
+                "label": "Antenna gain",
+                "value": "15 / 11 dBi"
+              },
+              {
+                "label": "Beamwidth",
+                "value": "50° × 50° / 90° × 90°"
+              },
+              {
+                "label": "Max. TX power",
+                "value": "30 dBm (36 dBm EIRP)"
+              },
+              {
+                "label": "Max. BSSIDs",
+                "value": "8"
+              }
+            ],
+            "role": "Low Band",
+            "mimo": "4 × 4 MU-MIMO",
+            "main": true
+          },
+          {
+            "band": "6 GHz",
+            "rate": "11.5 Gbps",
+            "rateLabel": "Max. data rate at 320 MHz",
+            "use": "Serves the larger part of a crowded room, splitting the load with the low-band radio.",
+            "specs": [
+              {
+                "label": "Antenna gain",
+                "value": "15 / 11 dBi"
+              },
+              {
+                "label": "Beamwidth",
+                "value": "50° × 50° / 90° × 90°"
+              },
+              {
+                "label": "Max. TX power",
+                "value": "30 dBm (36 dBm EIRP)"
+              },
+              {
+                "label": "Max. BSSIDs",
+                "value": "8"
+              }
+            ],
+            "role": "High Band",
+            "mimo": "4 × 4 MU-MIMO"
+          },
+          {
+            "band": "5 GHz",
+            "rate": "8.6 Gbps",
+            "rateLabel": "Max. data rate at 240 MHz",
+            "use": "Connects most WiFi 5 and WiFi 6 devices that cannot use 6 GHz.",
+            "specs": [
+              {
+                "label": "Antenna gain",
+                "value": "15 / 11 dBi"
+              },
+              {
+                "label": "Beamwidth",
+                "value": "50° × 50° / 90° × 90°"
+              },
+              {
+                "label": "Max. TX power",
+                "value": "30 dBm"
+              },
+              {
+                "label": "Max. BSSIDs",
+                "value": "8"
+              }
+            ],
+            "role": "Single radio",
+            "mimo": "4 × 4 MU-MIMO"
+          }
+        ]
+      },
+      {
+        "value": "E7 Audience",
+        "label": "E7 Audience",
+        "bands": [
+          {
+            "band": "6 GHz",
+            "rate": "11.5 Gbps",
+            "rateLabel": "Max. data rate at 320 MHz",
+            "use": "Shares phones and laptops in a crowded room with its paired full-band radio.",
+            "specs": [
+              {
+                "label": "Antenna gain",
+                "value": "15 / 11 dBi"
+              },
+              {
+                "label": "Beamwidth",
+                "value": "50° × 50° / 90° × 90°"
+              },
+              {
+                "label": "Max. TX power",
+                "value": "30 dBm"
+              },
+              {
+                "label": "Max. BSSIDs",
+                "value": "8"
+              }
+            ],
+            "role": "Low Band",
+            "mimo": "4 × 4 MU-MIMO",
+            "main": true
+          },
+          {
+            "band": "6 GHz",
+            "rate": "11.5 Gbps",
+            "rateLabel": "Max. data rate at 320 MHz",
+            "use": "Gives 6 GHz devices access to channels across the entire band.",
+            "specs": [
+              {
+                "label": "Antenna gain",
+                "value": "15 / 11 dBi"
+              },
+              {
+                "label": "Beamwidth",
+                "value": "50° × 50° / 90° × 90°"
+              },
+              {
+                "label": "Max. TX power",
+                "value": "30 dBm"
+              },
+              {
+                "label": "Max. BSSIDs",
+                "value": "8"
+              }
+            ],
+            "role": "Full Band",
+            "mimo": "4 × 4 MU-MIMO"
+          },
+          {
+            "band": "5 GHz",
+            "rate": "8.6 Gbps",
+            "rateLabel": "Max. data rate at 240 MHz",
+            "use": "Connects most WiFi 5 and WiFi 6 devices that cannot use 6 GHz.",
+            "specs": [
+              {
+                "label": "Antenna gain",
+                "value": "15 / 11 dBi"
+              },
+              {
+                "label": "Beamwidth",
+                "value": "50° × 50° / 90° × 90°"
+              },
+              {
+                "label": "Max. TX power",
+                "value": "30 dBm"
+              },
+              {
+                "label": "Max. BSSIDs",
+                "value": "8"
+              }
+            ],
+            "role": "Single radio",
+            "mimo": "4 × 4 MU-MIMO"
+          }
+        ]
+      }
+    ],
+    "bands": [
+      {
+        "band": "6 GHz",
+        "rate": "11.5 Gbps",
+        "rateLabel": "Max. data rate at 320 MHz",
+        "use": "Shares phones and laptops in a crowded room with its paired high-band radio.",
+        "specs": [
+          {
+            "label": "Antenna gain",
+            "value": "15 / 11 dBi"
+          },
+          {
+            "label": "Beamwidth",
+            "value": "50° × 50° / 90° × 90°"
+          },
+          {
+            "label": "Max. TX power",
+            "value": "30 dBm (36 dBm EIRP)"
+          },
+          {
+            "label": "Max. BSSIDs",
+            "value": "8"
+          }
+        ],
+        "role": "Low Band",
+        "mimo": "4 × 4 MU-MIMO",
+        "main": true
+      },
+      {
+        "band": "6 GHz",
+        "rate": "11.5 Gbps",
+        "rateLabel": "Max. data rate at 320 MHz",
+        "use": "Serves the larger part of a crowded room, splitting the load with the low-band radio.",
+        "specs": [
+          {
+            "label": "Antenna gain",
+            "value": "15 / 11 dBi"
+          },
+          {
+            "label": "Beamwidth",
+            "value": "50° × 50° / 90° × 90°"
+          },
+          {
+            "label": "Max. TX power",
+            "value": "30 dBm (36 dBm EIRP)"
+          },
+          {
+            "label": "Max. BSSIDs",
+            "value": "8"
+          }
+        ],
+        "role": "High Band",
+        "mimo": "4 × 4 MU-MIMO"
+      },
+      {
+        "band": "5 GHz",
+        "rate": "8.6 Gbps",
+        "rateLabel": "Max. data rate at 240 MHz",
+        "use": "Connects most WiFi 5 and WiFi 6 devices that cannot use 6 GHz.",
+        "specs": [
+          {
+            "label": "Antenna gain",
+            "value": "15 / 11 dBi"
+          },
+          {
+            "label": "Beamwidth",
+            "value": "50° × 50° / 90° × 90°"
+          },
+          {
+            "label": "Max. TX power",
+            "value": "30 dBm"
+          },
+          {
+            "label": "Max. BSSIDs",
+            "value": "8"
+          }
+        ],
+        "role": "Single radio",
+        "mimo": "4 × 4 MU-MIMO"
+      }
+    ],
+    "note": "Each figure above is a published maximum for its band. Real-world throughput depends on client devices and the site."
+  },
+  "design": {
+    "tag": "Design & Connections",
+    "heading": "Backup Power & Data\n in a 42.2 mm Housing",
+    "highlightLast": 5,
+    "paragraphs": [
+      "The 1 GbE port can take over power and data if the 10 GbE link is interrupted."
+    ],
+    "media": [
+      {
+        "image": "/assets/images/ubiquiti/wifi/ubiquiti-e7-audience-underside-of-the-e7-audience-indoor-showing-the-10-gbe-and-1-gbe-rj45.webp",
+        "alt": "Underside of the E7 Audience Indoor showing the 10 GbE and 1 GbE RJ45 ports",
+        "width": 1127,
+        "height": 134,
+        "leads": [],
+        "model": "E7 Audience Indoor"
+      },
+      {
+        "image": "/assets/images/ubiquiti/wifi/ubiquiti-e7-audience-underside-of-the-e7-audience-showing-the-10-gbe-and-1-gbe-rj45-ports.webp",
+        "alt": "Underside of the E7 Audience showing the 10 GbE and 1 GbE RJ45 ports",
+        "width": 1127,
+        "height": 134,
+        "leads": [],
+        "model": "E7 Audience"
+      }
+    ],
+    "ports": [
+      {
+        "value": "10 GbE",
+        "label": "Primary uplink, with PoE++ input"
+      },
+      {
+        "value": "1 GbE",
+        "label": "Backup link that also accepts PoE++"
+      }
+    ],
+    "list": [
+      {
+        "text": "Maximum power draw is 51 W over PoE++."
+      },
+      {
+        "text": "Pole diameters of 25–76 mm (1–3 in) fit the bracket."
+      },
+      {
+        "text": "The unit weighs 3.2 kg, or 4.2 kg with its mount."
+      },
+      {
+        "text": "Wind loading is 164.75 N at 200 km/h (37 lbf at 125 mph).",
+        "model": "E7 Audience"
+      },
+      {
+        "text": "Its housing uses UV-stabilized polycarbonate and aluminum alloy."
+      },
+      {
+        "text": "Status shows on a system LED in red, green or blue."
+      },
+      {
+        "text": "It runs between −40 and 60 °C (−40 and 140 °F)."
+      }
+    ]
+  },
+  "features": {
+    "tag": "Wireless Features",
+    "heading": "Channel Scanning\n & Fast Client Handover",
+    "highlightLast": 4,
+    "subhead": "UniFi Network uses these functions to manage how clients find and share the E7 Audience radios.",
+    "items": [
+      {
+        "icon": "<path d=\"M3 20V10M8 20V4M13 20v-7M18 20V8\"/>",
+        "title": "Tri-Band Spectral Scanning",
+        "description": "A dedicated scanning radio watches all three bands to help pick cleaner channels."
+      },
+      {
+        "icon": "<path d=\"M4 5h16l-6 7v6l-4 2v-8z\"/>",
+        "title": "PRISM™ 5 GHz Filtering",
+        "description": "High-selectivity filtering on 5 GHz reduces interference from nearby transmitters."
+      },
+      {
+        "icon": "<path d=\"M4 17h11M4 17l3-3M4 17l3 3\"/><path d=\"M20 7H9M20 7l-3-3M20 7l-3 3\"/>",
+        "title": "Fast Client Handover",
+        "description": "Support for 802.11r, 802.11k and 802.11v assists clients moving between access points."
+      },
+      {
+        "icon": "<path d=\"M3 6h18M3 12h12M3 18h6\"/><path d=\"m17 15 3 3-3 3\"/>",
+        "title": "5 GHz & 6 GHz Steering",
+        "description": "Band steering can shift capable devices between the 5 GHz and 6 GHz radios."
+      },
+      {
+        "icon": "<circle cx=\"12\" cy=\"12\" r=\"8.5\"/><path d=\"M12 7v5l3 2\"/>",
+        "title": "DFS Without Delay",
+        "description": "Advanced Radio Management and Zero-Wait DFS assist with channel planning."
+      },
+      {
+        "icon": "<circle cx=\"5\" cy=\"12\" r=\"2.5\"/><circle cx=\"19\" cy=\"6\" r=\"2.5\"/><circle cx=\"19\" cy=\"18\" r=\"2.5\"/><path d=\"m7.3 11 9.4-4M7.3 13l9.4 4\"/>",
+        "title": "Mesh Uplink",
+        "description": "Wireless meshing lets the unit reach the network over the air when configured."
+      }
+    ]
+  },
+  "policies": {
+    "tag": "Guest Access & Policies",
+    "heading": "Sign-In Pages\n & Traffic Controls",
+    "highlightLast": 3,
+    "subhead": "Visitor and staff networks can each have their own login and traffic settings.",
+    "cards": [
+      {
+        "kicker": "Captive hotspot portal",
+        "title": "Visitor Authentication Choices",
+        "items": [
+          "Visitors see a landing page with custom branding.",
+          "Access can be granted with a voucher code or a password.",
+          "Payment-based authentication supports paid WiFi access.",
+          "An external portal server can take over authentication.",
+          "Guest network isolation keeps visitor traffic off internal systems."
+        ]
+      },
+      {
+        "kicker": "Network policies",
+        "title": "Per-Network Security & Limits",
+        "items": [
+          "Private Pre-Shared Keys give each user a unique passphrase on one SSID.",
+          "RADIUS can assign VLANs dynamically, with RadSec for encrypted transport.",
+          "Devices on the same network can be kept from reaching each other.",
+          "Bandwidth caps and on/off schedules are set per WiFi network.",
+          "Passpoint (Hotspot 2.0) supports automatic sign-in on compatible devices."
+        ]
+      }
+    ]
+  },
+  "specs": {
+    "tag": "Specifications",
+    "heading": "Dimensions, Weights\n & Version Requirements",
+    "highlightLast": 3,
+    "subhead": "The two versions share most figures and differ mainly in their second 6 GHz radio and minimum UniFi Network version.",
+    "note": "Performance figures are the maximum published values for the E7 Audience.",
+    "datasheet": "/assets/datasheets/ubiquiti/wifi/Ubiquiti_E7_Audience_Indoor_Data_Sheet.pdf",
+    "panes": [
+      {
+        "label": "E7 Audience Indoor",
+        "model": "E7 Audience Indoor",
+        "columns": [
+          [
+            {
+              "title": "Overview",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Dimensions",
+                  "value": "Device: 474.1 × 239.4 × 42.2 mm (18.7 × 9.4 × 1.7 in); Bracket: 150.4 × 113.6 × 125 mm (5.9 × 4.5 × 4.9 in)"
+                },
+                {
+                  "label": "WiFi Standard",
+                  "value": "WiFi 7"
+                },
+                {
+                  "label": "Spatial Streams",
+                  "value": "12"
+                },
+                {
+                  "label": "Coverage Area",
+                  "value": "465 m² (5,000 ft²)"
+                },
+                {
+                  "label": "Max. Client Count",
+                  "value": "1500+"
+                },
+                {
+                  "label": "Uplink",
+                  "value": "10 GbE, 1 GbE"
+                },
+                {
+                  "label": "Mounting",
+                  "value": "Wall, Pole (Mounts included; VESA optional)"
+                },
+                {
+                  "label": "Power Method",
+                  "value": "PoE++"
+                }
+              ]
+            },
+            {
+              "title": "Performance",
+              "open": true,
+              "rows": [
+                {
+                  "value": "MIMO"
+                },
+                {
+                  "label": "6 GHz",
+                  "value": "Low Band: 4 × 4 (DL/UL MU-MIMO); High Band: 4 × 4 (DL/UL MU-MIMO)"
+                },
+                {
+                  "label": "5 GHz",
+                  "value": "4 × 4 (DL/UL MU-MIMO)"
+                },
+                {
+                  "value": "Max. Data Rate"
+                },
+                {
+                  "label": "6 GHz",
+                  "value": "Low Band: 11.5 Gbps (BW320); High Band: 11.5 Gbps (BW320)"
+                },
+                {
+                  "label": "5 GHz",
+                  "value": "8.6 Gbps (BW240)"
+                },
+                {
+                  "value": "Antenna Gain"
+                },
+                {
+                  "label": "6 GHz",
+                  "value": "Directional internal: 15 dBi, 50° × 50°; Directional internal: 11 dBi, 90° × 90°"
+                },
+                {
+                  "label": "5 GHz",
+                  "value": "Directional internal: 15 dBi, 50° × 50°; Directional internal: 11 dBi, 90° × 90°"
+                },
+                {
+                  "value": "Max. TX Power"
+                },
+                {
+                  "label": "6 GHz",
+                  "value": "Low Band: 30 dBm (36 dBm EIRP); High Band: 30 dBm (36 dBm EIRP)"
+                },
+                {
+                  "label": "5 GHz",
+                  "value": "30 dBm"
+                },
+                {
+                  "value": "Other"
+                },
+                {
+                  "label": "Max. BSSIDs",
+                  "value": "8 per Radio"
+                }
+              ]
+            },
+            {
+              "title": "Supported Data Rates",
+              "open": true,
+              "rows": [
+                {
+                  "label": "802.11be (WiFi 7)",
+                  "value": "7.3 Mbps to 11.5 Gbps (MCS0 - MCS13 NSS1/2/3/4, EHT 20/40/80/160/240/320)"
+                },
+                {
+                  "label": "802.11ax (WiFi 6)",
+                  "value": "7.3 Mbps to 4.8 Gbps (MCS0 - MCS11 NSS1/2/3/4, HE 20/40/80/160)"
+                },
+                {
+                  "label": "802.11ac (WiFi 5)",
+                  "value": "6.5 Mbps to 3.4 Gbps (MCS0 - MCS9 NSS1/2/3/4, VHT 20/40/80/160)"
+                },
+                {
+                  "label": "802.11n",
+                  "value": "6.5 Mbps to 600 Mbps (MCS0 - MCS31, HT 20/40)"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "title": "Features",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Wireless Meshing",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Band Steering",
+                  "value": "Supported"
+                },
+                {
+                  "label": "802.11v BSS Transition Management",
+                  "value": "Supported"
+                },
+                {
+                  "label": "802.11r Fast Roaming",
+                  "value": "Supported"
+                },
+                {
+                  "label": "802.11k Radio Resource Management (RRM)",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Zero-Wait DFS",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Advanced Radio Management",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Real-Time Spectral Analysis",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Passpoint (Hotspot 2.0)",
+                  "value": "Supported"
+                },
+                {
+                  "value": "Captive Hotspot Portal"
+                },
+                {
+                  "label": "Custom Branding Landing Page",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Voucher Authentication",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Payment-Based Authentication",
+                  "value": "Supported"
+                },
+                {
+                  "label": "External Portal Server Support",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Password Authentication",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Guest Network Isolation",
+                  "value": "Supported"
+                },
+                {
+                  "value": "Network Policies"
+                },
+                {
+                  "label": "Private Pre-Shared Key (PPSK)",
+                  "value": "Supported"
+                },
+                {
+                  "label": "WiFi Speed Limiting",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Client Device Isolation",
+                  "value": "Supported"
+                },
+                {
+                  "label": "WiFi Schedules",
+                  "value": "Supported"
+                },
+                {
+                  "label": "RADIUS over TLS (RadSec)",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Dynamic RADIUS-assigned VLAN",
+                  "value": "Supported"
+                }
+              ]
+            },
+            {
+              "title": "Hardware",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Max. Power Consumption",
+                  "value": "51 W"
+                },
+                {
+                  "label": "Supported Voltage Range",
+                  "value": "42.5–57 V DC"
+                },
+                {
+                  "label": "Networking Interface",
+                  "value": "(1) 10 GbE RJ45 port; (1) GbE RJ45 port"
+                },
+                {
+                  "label": "PRISM™ RF Filtering",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Weight",
+                  "value": "Device: 3.2 kg (7.1 lb); With mount: 4.2 kg (9.3 lb)"
+                },
+                {
+                  "label": "Pole Mount Diameter",
+                  "value": "25–76 mm (1–3 in)"
+                },
+                {
+                  "label": "Antennas",
+                  "value": "(1) Internal with directional patterns"
+                },
+                {
+                  "label": "Management",
+                  "value": "Ethernet"
+                },
+                {
+                  "label": "Enclosure Material",
+                  "value": "UV-stabilized polycarbonate, aluminum alloy"
+                },
+                {
+                  "label": "Mount Material",
+                  "value": "Aluminum alloy"
+                },
+                {
+                  "label": "LEDs",
+                  "value": "System: R/G/B"
+                },
+                {
+                  "label": "Channel Bandwidth",
+                  "value": "VHT 20/40/80/160, HE 20/40/80/160, EHT 20/40/80/160/240/320 (MHz)"
+                },
+                {
+                  "label": "Ambient Operating Temperature",
+                  "value": "−40 to 60 °C (−40 to 140 °F)"
+                },
+                {
+                  "label": "Ambient Operating Humidity",
+                  "value": "5 to 95% noncondensing"
+                }
+              ]
+            },
+            {
+              "title": "Software",
+              "open": true,
+              "rows": [
+                {
+                  "label": "UniFi Network",
+                  "value": "Version 10.0.162 and later"
+                },
+                {
+                  "label": "Mobile App (iOS)",
+                  "value": "Version 10.30.2 and later"
+                },
+                {
+                  "label": "Mobile App (Android)",
+                  "value": "Version 10.31.4 and later"
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "label": "E7 Audience",
+        "model": "E7 Audience",
+        "columns": [
+          [
+            {
+              "title": "Overview",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Dimensions",
+                  "value": "Device: 474.1 × 239.4 × 42.2 mm (18.7 × 9.4 × 1.7 in); Bracket: 150.4 × 113.6 × 125 mm (5.9 × 4.5 × 4.9 in)"
+                },
+                {
+                  "label": "WiFi Standard",
+                  "value": "WiFi 7"
+                },
+                {
+                  "label": "Spatial Streams",
+                  "value": "12"
+                },
+                {
+                  "label": "Coverage Area",
+                  "value": "465 m² (5,000 ft²)"
+                },
+                {
+                  "label": "Max. Client Count",
+                  "value": "1500+"
+                },
+                {
+                  "label": "Uplink",
+                  "value": "10 GbE, 1 GbE"
+                },
+                {
+                  "label": "Mounting",
+                  "value": "Wall, Pole (Mounts included; VESA optional)"
+                },
+                {
+                  "label": "Power Method",
+                  "value": "PoE++"
+                }
+              ]
+            },
+            {
+              "title": "Performance",
+              "open": true,
+              "rows": [
+                {
+                  "value": "MIMO"
+                },
+                {
+                  "label": "6 GHz",
+                  "value": "Low Band: 4 × 4 (DL/UL MU-MIMO); Full Band: 4 × 4 (DL/UL MU-MIMO)"
+                },
+                {
+                  "label": "5 GHz",
+                  "value": "4 × 4 (DL/UL MU-MIMO)"
+                },
+                {
+                  "value": "Max. Data Rate"
+                },
+                {
+                  "label": "6 GHz",
+                  "value": "Low Band: 11.5 Gbps (BW320); Full Band: 11.5 Gbps (BW320)"
+                },
+                {
+                  "label": "5 GHz",
+                  "value": "8.6 Gbps (BW240)"
+                },
+                {
+                  "value": "Antenna Gain"
+                },
+                {
+                  "label": "6 GHz",
+                  "value": "Directional internal: 15 dBi, 50° × 50°; Directional internal: 11 dBi, 90° × 90°"
+                },
+                {
+                  "label": "5 GHz",
+                  "value": "Directional internal: 15 dBi, 50° × 50°; Directional internal: 11 dBi, 90° × 90°"
+                },
+                {
+                  "value": "Max. TX Power"
+                },
+                {
+                  "label": "6 GHz",
+                  "value": "Low Band: 30 dBm; Full Band: 30 dBm"
+                },
+                {
+                  "label": "5 GHz",
+                  "value": "30 dBm"
+                },
+                {
+                  "value": "Other"
+                },
+                {
+                  "label": "Max. BSSIDs",
+                  "value": "8 per Radio"
+                }
+              ]
+            },
+            {
+              "title": "Supported Data Rates",
+              "open": true,
+              "rows": [
+                {
+                  "label": "802.11be (WiFi 7)",
+                  "value": "7.3 Mbps to 11.5 Gbps (MCS0 - MCS13 NSS1/2/3/4, EHT 20/40/80/160/240/320)"
+                },
+                {
+                  "label": "802.11ax (WiFi 6)",
+                  "value": "7.3 Mbps to 4.8 Gbps (MCS0 - MCS11 NSS1/2/3/4, HE 20/40/80/160)"
+                },
+                {
+                  "label": "802.11ac (WiFi 5)",
+                  "value": "6.5 Mbps to 3.4 Gbps (MCS0 - MCS9 NSS1/2/3/4, VHT 20/40/80/160)"
+                },
+                {
+                  "label": "802.11n",
+                  "value": "6.5 Mbps to 600 Mbps (MCS0 - MCS31, HT 20/40)"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "title": "Features",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Wireless Meshing",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Band Steering",
+                  "value": "Supported"
+                },
+                {
+                  "label": "802.11v BSS Transition Management",
+                  "value": "Supported"
+                },
+                {
+                  "label": "802.11r Fast Roaming",
+                  "value": "Supported"
+                },
+                {
+                  "label": "802.11k Radio Resource Management (RRM)",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Zero-Wait DFS",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Advanced Radio Management",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Real-Time Spectral Analysis",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Passpoint (Hotspot 2.0)",
+                  "value": "Supported"
+                },
+                {
+                  "value": "Captive Hotspot Portal"
+                },
+                {
+                  "label": "Custom Branding Landing Page",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Voucher Authentication",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Payment-Based Authentication",
+                  "value": "Supported"
+                },
+                {
+                  "label": "External Portal Server Support",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Password Authentication",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Guest Network Isolation",
+                  "value": "Supported"
+                },
+                {
+                  "value": "Network Policies"
+                },
+                {
+                  "label": "Private Pre-Shared Key (PPSK)",
+                  "value": "Supported"
+                },
+                {
+                  "label": "WiFi Speed Limiting",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Client Device Isolation",
+                  "value": "Supported"
+                },
+                {
+                  "label": "WiFi Schedules",
+                  "value": "Supported"
+                },
+                {
+                  "label": "RADIUS over TLS (RadSec)",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Dynamic RADIUS-assigned VLAN",
+                  "value": "Supported"
+                }
+              ]
+            },
+            {
+              "title": "Hardware",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Max. Power Consumption",
+                  "value": "51 W"
+                },
+                {
+                  "label": "Supported Voltage Range",
+                  "value": "42.5–57 V DC"
+                },
+                {
+                  "label": "Networking Interface",
+                  "value": "(1) 10 GbE RJ45 port; (1) GbE RJ45 port"
+                },
+                {
+                  "label": "PRISM™ RF Filtering",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Weight",
+                  "value": "Device: 3.2 kg (7.1 lb); With mount: 4.2 kg (9.3 lb)"
+                },
+                {
+                  "label": "Wind Loading",
+                  "value": "164.75 N at 200 km/h (37 lbf at 125 mph)"
+                },
+                {
+                  "label": "Pole Mount Diameter",
+                  "value": "25–76 mm (1–3 in)"
+                },
+                {
+                  "label": "Antennas",
+                  "value": "(1) Internal with directional patterns"
+                },
+                {
+                  "label": "Management",
+                  "value": "Ethernet"
+                },
+                {
+                  "label": "Enclosure Material",
+                  "value": "UV-stabilized polycarbonate, aluminum alloy"
+                },
+                {
+                  "label": "Mount Material",
+                  "value": "Aluminum alloy"
+                },
+                {
+                  "label": "LEDs",
+                  "value": "System: R/G/B"
+                },
+                {
+                  "label": "Channel Bandwidth",
+                  "value": "VHT 20/40/80/160, HE 20/40/80/160, EHT 20/40/80/160/240/320 (MHz)"
+                },
+                {
+                  "label": "Operating Frequency",
+                  "value": "5150–5850 MHz; 5925–7125 MHz"
+                },
+                {
+                  "label": "Ambient Operating Temperature",
+                  "value": "−40 to 60 °C (−40 to 140 °F)"
+                },
+                {
+                  "label": "Ambient Operating Humidity",
+                  "value": "5 to 95% noncondensing"
+                },
+                {
+                  "label": "Certifications",
+                  "value": "CE"
+                }
+              ]
+            },
+            {
+              "title": "Software",
+              "open": true,
+              "rows": [
+                {
+                  "label": "UniFi Network",
+                  "value": "Version 9.2.87 and later"
+                },
+                {
+                  "label": "Mobile App (iOS)",
+                  "value": "Version 10.24.1 and later"
+                },
+                {
+                  "label": "Mobile App (Android)",
+                  "value": "Version 10.25.2 and later"
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  "accessories": {
+    "tag": "Optional Accessories",
+    "heading": "PoE++ From\n a Standalone Adapter",
+    "highlightLast": 3,
+    "subhead": "Each E7 Audience can draw up to 51 W, so the port feeding it must provide PoE++.",
+    "items": [
+      {
+        "image": "/assets/images/ubiquiti/wifi/ubiquiti-10g-poe-plus-plus-adapter-60w-white-with-rj45-ports-on-top.webp",
+        "alt": "Ubiquiti 10G PoE++ Adapter (60W), white, with RJ45 ports on top",
+        "sku": "UACC-PoE++-10G",
+        "title": "10G PoE++ Adapter (60W)",
+        "text": "It powers the E7 Audience on sites where the network switch has no PoE++ ports.",
+        "enquire": true
+      }
+    ]
+  },
+  "faq": {
+    "tag": "FAQs",
+    "heading": "E7 Audience Questions Answered",
+    "highlightLast": 2,
+    "items": [
+      {
+        "question": "How does the E7 Audience differ from the E7 Audience Indoor?",
+        "answer": "The E7 Audience pairs its low band 6 GHz radio with a full band 6 GHz radio, while the Indoor version uses a high band radio. It also has a published wind loading of 164.75 N at 200 km/h (37 lbf at 125 mph)."
+      },
+      {
+        "question": "Can 2.4 GHz devices connect?",
+        "answer": "Not to this access point. Its radios work on 5 GHz and 6 GHz, so devices limited to 2.4 GHz need another access point nearby."
+      },
+      {
+        "question": "What does switchable beamwidth change?",
+        "answer": "Software selects the antenna pattern. On both bands, the choice is 50° × 50° at 15 dBi or 90° × 90° at 11 dBi."
+      },
+      {
+        "question": "How many clients can one unit handle?",
+        "answer": "A maximum client count of 1500+ applies to each unit, with 465 m² (5,000 ft²) of published coverage."
+      },
+      {
+        "question": "Can the backup port power the unit?",
+        "answer": "Yes. The 1 GbE port accepts PoE++ as well, giving redundancy for both power and data. Maximum consumption is 51 W."
+      },
+      {
+        "question": "Which mounts are in the box?",
+        "answer": "Wall and pole mounts are included, and the pole bracket fits 25–76 mm (1–3 in) diameters. VESA mounting is an optional extra."
+      },
+      {
+        "question": "How much does the E7 Audience weigh?",
+        "answer": "Each version weighs 3.2 kg (7.1 lb) on its own, or 4.2 kg (9.3 lb) with the mount fitted."
+      },
+      {
+        "question": "Which UniFi Network release is required?",
+        "answer": "Version 9.2.87 or later manages the E7 Audience, and version 10.0.162 or later manages the E7 Audience Indoor. On the UniFi mobile app, the minimums are 10.24.1 (iOS) or 10.25.2 (Android) for the E7 Audience, and 10.30.2 (iOS) or 10.31.4 (Android) for the Indoor version."
+      }
+    ]
+  },
+  "related": {
+    "tag": "Related Products",
+    "heading": "Other UniFi Models to Compare",
+    "highlightLast": 2,
+    "subhead": "These UniFi models offer other capacities and form factors for different spaces.",
+    "items": [
+      {
+        "slug": "e7",
+        "title": "E7",
+        "text": "10-stream WiFi 7, Enterprise",
+        "image": "/assets/images/ubiquiti/wifi/ubiquiti-e7-audience-ubiquiti-e7-thumb.webp"
+      },
+      {
+        "slug": "e7-campus",
+        "title": "E7 Campus",
+        "text": "10-stream WiFi 7, Enterprise",
+        "image": "/assets/images/ubiquiti/wifi/ubiquiti-e7-campus.webp"
+      },
+      {
+        "slug": "u7-pro-xgs",
+        "title": "U7 Pro XGS",
+        "text": "WiFi 7, Flagship",
+        "image": "/assets/images/ubiquiti/wifi/ubiquiti-u7-pro-xgs.webp"
+      },
+      {
+        "slug": "wifi-basestation-xg",
+        "title": "WiFi BaseStation XG",
+        "text": "Mega Capacity",
+        "image": "/assets/images/ubiquiti/wifi/ubiquiti-wifi-basestation-xg.webp"
+      }
+    ]
+  },
+  "enquiry": {
+    "heading": "Get a quote\n for the E7 Audience",
+    "highlightLast": 4
+  }
+}

@@ -1,0 +1,562 @@
+{
+  "kind": "switch",
+  "slug": "usw-flex-xg",
+  "name": "Ubiquiti Flex 10 GbE",
+  "short": "Flex 10 GbE",
+  "model": "Flex 10 GbE",
+  "seo": {
+    "title": "Ubiquiti Flex 10 GbE (USW-Flex-XG) Switch in Dubai | GS IT",
+    "description": "Four 10 GbE ports make the Flex 10 GbE a small switch for multi-gig links away from the rack. Supplied and configured in Dubai and across the UAE by GS IT.",
+    "imageAlt": "Flex 10 GbE front with four 10 GbE ports and one Gigabit port"
+  },
+  "hero": {
+    "tag": "Compact Series",
+    "description": "Four 10 GbE ports make the Flex 10 GbE a small switch for multi-gig links away from the rack.",
+    "gallery": [
+      {
+        "src": "/assets/images/ubiquiti/switches/ubiquiti-usw-flex-xg-flex-10-gbe-front-with-four-10-gbe-ports-and-one-gigabit-port.webp",
+        "alt": "Flex 10 GbE front with four 10 GbE ports and one Gigabit port"
+      },
+      {
+        "src": "/assets/images/ubiquiti/switches/ubiquiti-usw-flex-xg-flex-10-gbe-back-with-usb-c-power-input.webp",
+        "alt": "Flex 10 GbE back with USB-C power input"
+      },
+      {
+        "src": "/assets/images/ubiquiti/switches/ubiquiti-usw-flex-xg-flex-10-gbe-angled-from-the-left.webp",
+        "alt": "Flex 10 GbE angled from the left"
+      },
+      {
+        "src": "/assets/images/ubiquiti/switches/ubiquiti-usw-flex-xg-flex-10-gbe-angled-from-the-right.webp",
+        "alt": "Flex 10 GbE angled from the right"
+      }
+    ],
+    "keys": [
+      {
+        "label": "Form factor",
+        "value": "Desktop or wall"
+      },
+      {
+        "label": "10 GbE RJ45 ports",
+        "value": "4"
+      },
+      {
+        "label": "1 GbE RJ45 ports",
+        "value": "1"
+      },
+      {
+        "label": "Power input",
+        "value": "PoE+ or USB-C"
+      },
+      {
+        "label": "Switching capacity",
+        "value": "82 Gbps"
+      },
+      {
+        "label": "Weight",
+        "value": "1.2 kg"
+      }
+    ],
+    "about": [],
+    "sku": "USW-Flex-XG",
+    "chips": [
+      "10 GbE RJ45",
+      "PoE+ or USB-C Power"
+    ]
+  },
+  "panels": {
+    "tag": "Front & Rear Panels",
+    "heading": "10 GbE RJ45 Ports\n & a Gigabit Connection",
+    "highlightLast": 4,
+    "subhead": "All five network ports face forward, with USB-C power at the rear.",
+    "image": {
+      "src": "/assets/images/ubiquiti/switches/ubiquiti-usw-flex-xg-flex-10-gbe-callouts-for-each-port-the-led-reset-button-and-usb-c-powe.webp",
+      "alt": "Flex 10 GbE callouts for each port, the LED, reset button and USB-C power",
+      "width": 1400,
+      "height": 960
+    },
+    "cards": [
+      {
+        "icon": "<path d=\"M4 16a8 8 0 1 1 16 0\"/><path d=\"m12 16 4-5\"/>",
+        "title": "4 × 10 GbE",
+        "text": "Four RJ45 ports provide 10 GbE copper links for multi-gig devices."
+      },
+      {
+        "icon": "<rect x=\"3\" y=\"7\" width=\"18\" height=\"10\" rx=\"1.5\"/><path d=\"M7 11h2M11 11h2M15 11h2M7 14h10\"/>",
+        "title": "1 × 1 GbE",
+        "text": "A single Gigabit port handles 1G, 100M and 10M devices next to the 10 GbE ports."
+      },
+      {
+        "icon": "<rect x=\"7\" y=\"9\" width=\"10\" height=\"6\" rx=\"3\"/><path d=\"M12 3v6M12 15v6\"/>",
+        "title": "PoE+ or USB-C",
+        "text": "Power comes from PoE+ or a 5 V, 5 A USB-C supply."
+      }
+    ]
+  },
+  "perf": {
+    "tag": "Performance & Scale",
+    "heading": "Desktop Speed\n With Room for Many Devices",
+    "highlightLast": 5,
+    "subhead": "Switching capacity of 82 Gbps covers the four 10 GbE ports.",
+    "groups": [
+      {
+        "label": "Speed & Buffering",
+        "stats": [
+          {
+            "value": "82 Gbps",
+            "label": "Switching capacity"
+          },
+          {
+            "value": "41 Gbps",
+            "label": "Total non-blocking throughput"
+          },
+          {
+            "value": "61 Mpps",
+            "label": "Forwarding rate"
+          },
+          {
+            "value": "1.5 MB",
+            "label": "Packet buffer size"
+          }
+        ]
+      },
+      {
+        "label": "Network Scale",
+        "stats": [
+          {
+            "value": "1,000",
+            "label": "Supported VLANs"
+          },
+          {
+            "value": "16,000",
+            "label": "MAC address table size"
+          },
+          {
+            "value": "12",
+            "label": "IPv4 access lists"
+          },
+          {
+            "value": "10",
+            "label": "MAC access lists"
+          }
+        ]
+      }
+    ]
+  },
+  "features": {
+    "tag": "Network Features",
+    "heading": "Full Layer 2\n Management Options",
+    "highlightLast": 2,
+    "subhead": "UniFi Network gives this compact model a wide set of Layer 2 tools.",
+    "items": [
+      {
+        "icon": "<rect x=\"5\" y=\"10\" width=\"14\" height=\"10\" rx=\"2\"/><path d=\"M8 10V7a4 4 0 0 1 8 0v3\"/>",
+        "title": "Authentication",
+        "description": "802.1X control verifies devices before access. MAC-based ACLs and port restriction add finer control."
+      },
+      {
+        "icon": "<path d=\"m12 3 9 5-9 5-9-5z\"/><path d=\"m3 13 9 5 9-5\"/>",
+        "title": "Aggregation & Loops",
+        "description": "LACP can combine links for capacity. Loop protection and STP/RSTP keep the topology loop-free."
+      },
+      {
+        "icon": "<path d=\"M3 7h13M3 12h18M3 17h9\"/><path d=\"m14 4 3 3-3 3\"/>",
+        "title": "Multicast",
+        "description": "IGMP snooping and advanced settings such as querier manage multicast. Storm control limits floods."
+      },
+      {
+        "icon": "<path d=\"M7 18a4 4 0 0 1-.6-8A6 6 0 0 1 18 9a4.5 4.5 0 0 1 0 9z\"/>",
+        "title": "Voice & VLANs",
+        "description": "IP phones are recognised through LLDP-MED and voice VLAN. VLANs can be assigned per port with virtual network override."
+      }
+    ]
+  },
+  "specs": {
+    "tag": "Specifications",
+    "heading": "USW-Flex-XG at a Glance",
+    "highlightLast": 3,
+    "subhead": "The Flex 10 GbE specifications are organised by group.",
+    "note": "Performance figures are the maximum published values for the Flex 10 GbE.",
+    "datasheet": "/assets/datasheets/ubiquiti/switches/Ubiquiti_Flex_10_GbE_Data_Sheet.pdf",
+    "panes": [
+      {
+        "label": "Overview",
+        "columns": [
+          [
+            {
+              "title": "Overview",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Dimensions",
+                  "value": "135 × 185 × 32 mm; (5.3 × 7.3 × 1.3 in)"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "title": "Port Layout",
+              "open": true,
+              "rows": [
+                {
+                  "label": "1 GbE RJ45",
+                  "value": "1; (1G/100M/10M)"
+                },
+                {
+                  "label": "10 GbE RJ45",
+                  "value": "4"
+                },
+                {
+                  "label": "Form Factor",
+                  "value": "Compact desktop, wall"
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "label": "Performance",
+        "columns": [
+          [
+            {
+              "title": "Performance",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Switching Capacity",
+                  "value": "82 Gbps"
+                },
+                {
+                  "label": "Total Non-Blocking Throughput",
+                  "value": "41 Gbps"
+                },
+                {
+                  "label": "Forwarding Rate",
+                  "value": "61 Mpps"
+                },
+                {
+                  "label": "Supported VLANs",
+                  "value": "1,000"
+                },
+                {
+                  "label": "MAC Address Table Size",
+                  "value": "16,000"
+                },
+                {
+                  "label": "Packet Buffer Size",
+                  "value": "1.5 MB"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "title": "Access Lists",
+              "open": true,
+              "rows": [
+                {
+                  "label": "IPv4",
+                  "value": "12"
+                },
+                {
+                  "label": "MAC",
+                  "value": "10"
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "label": "Layer 2 Features",
+        "columns": [
+          [
+            {
+              "title": "Layer 2 Features",
+              "open": true,
+              "rows": [
+                {
+                  "label": "LACP Port Aggregation",
+                  "value": "Supported"
+                },
+                {
+                  "label": "STP & RSTP",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Advanced IGMP Configuration (Querier, Fast Leave, Router Port)",
+                  "value": "Supported"
+                },
+                {
+                  "label": "IGMP Snooping",
+                  "value": "Supported"
+                },
+                {
+                  "label": "802.1X Control",
+                  "value": "Supported"
+                },
+                {
+                  "label": "MAC-Based ACLs & Device Isolation",
+                  "value": "Supported"
+                },
+                {
+                  "label": "DHCP Snooping & Guarding",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Egress Rate Limit",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Flow Control",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Storm Control",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Multicast & Broadcast Rate Limiting",
+                  "value": "Supported"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "title": "Layer 2 Features (cont.)",
+              "open": true,
+              "rows": [
+                {
+                  "label": "MAC Address Blocking",
+                  "value": "Supported"
+                },
+                {
+                  "label": "IP-Based ACLs & Network Isolation",
+                  "value": "Supported"
+                },
+                {
+                  "label": "MAC-Based Port Restriction",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Port Isolation",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Port Mirroring",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Jumbo Frames",
+                  "value": "Supported"
+                },
+                {
+                  "label": "LLDP-MED",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Voice VLAN",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Loop Protection",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Virtual Network Override",
+                  "value": "Supported"
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "label": "Hardware",
+        "columns": [
+          [
+            {
+              "title": "Hardware",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Max. Power Consumption",
+                  "value": "25 W"
+                },
+                {
+                  "label": "Power Method",
+                  "value": "(1) PoE+; (1) USB Type-C, 5 V DC, 5 A"
+                },
+                {
+                  "label": "Power Input Method",
+                  "value": "USB Input; PoE"
+                },
+                {
+                  "label": "Power Supply",
+                  "value": "AC/DC, external, 25 W"
+                },
+                {
+                  "label": "Supported Voltage Range",
+                  "value": "4.8–5.2 V DC/USB; 44–57 V PoE"
+                },
+                {
+                  "label": "Management",
+                  "value": "Ethernet"
+                },
+                {
+                  "label": "Heat Dissipation",
+                  "value": "85.3 BTU/hr"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "title": "Hardware (cont.)",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Weight",
+                  "value": "1.2 kg (2.7 lb)"
+                },
+                {
+                  "label": "Enclosure Material",
+                  "value": "Polycarbonate"
+                },
+                {
+                  "label": "ESD Protection",
+                  "value": "Air: ± 16 kV, contact: ± 12 kV"
+                },
+                {
+                  "label": "Ambient Operating Temperature",
+                  "value": "−5 to 45 °C (23 to 113 °F)"
+                },
+                {
+                  "label": "Ambient Operating Humidity",
+                  "value": "10 to 90% noncondensing"
+                },
+                {
+                  "label": "NDAA Compliant",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Certifications",
+                  "value": "CE, FCC, IC, Anatel: 06606–25–08356"
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "label": "Software",
+        "columns": [
+          [
+            {
+              "title": "Software",
+              "open": true,
+              "rows": [
+                {
+                  "label": "UniFi Network",
+                  "value": "Version 6.1.67 and later"
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  "accessories": {
+    "tag": "Optional Accessories",
+    "heading": "Weighted Table Stand\n for Upright Placement",
+    "highlightLast": 3,
+    "subhead": "One stand accessory pairs with the Flex 10 GbE for desk or shelf placement.",
+    "items": [
+      {
+        "image": "/assets/images/ubiquiti/switches/ubiquiti-usw-flex-xg-unifi-universal-table-stand-with-clamp.webp",
+        "alt": "UniFi Universal Table Stand with clamp",
+        "title": "Universal Table Stand",
+        "text": "Its weighted base and adjustable clamp let the switch stand on a desk or shelf.",
+        "enquire": true
+      }
+    ]
+  },
+  "faq": {
+    "tag": "FAQs",
+    "heading": "Common Questions on the Flex 10 GbE",
+    "highlightLast": 4,
+    "items": [
+      {
+        "question": "What is the Flex 10 GbE for?",
+        "answer": "Use it to bring 10 GbE copper connections to desks or wall locations, with Layer 2 management through UniFi Network."
+      },
+      {
+        "question": "How many multi-gig ports are there?",
+        "answer": "There are four 10 GbE ports and one Gigabit port, all of them RJ45."
+      },
+      {
+        "question": "How is it powered?",
+        "answer": "It accepts PoE+ or a USB-C supply rated 5 V, 5 A, and an external 25 W supply is used for USB-C power."
+      },
+      {
+        "question": "What is its peak draw?",
+        "answer": "The switch draws up to 25 W, which corresponds to 85.3 BTU/hr of heat."
+      },
+      {
+        "question": "Can it be wall-mounted?",
+        "answer": "Yes. Its form factor covers both wall mounting and desktop use, and the Universal Table Stand is available for upright placement."
+      },
+      {
+        "question": "How much traffic can it switch?",
+        "answer": "Switching capacity is 82 Gbps, with a forwarding rate of 61 Mpps."
+      },
+      {
+        "question": "What operating temperature does it support?",
+        "answer": "Operating temperature runs between −5 and 45 °C (23 and 113 °F), at 10 to 90% noncondensing humidity."
+      },
+      {
+        "question": "Who looks after warranty problems?",
+        "answer": "GS IT manages any claim or replacement with Ubiquiti during the manufacturer warranty, and we track licence and warranty dates for you."
+      }
+    ]
+  },
+  "related": {
+    "tag": "Related Products",
+    "heading": "Other Multi-Gig UniFi Switches",
+    "highlightLast": 2,
+    "subhead": "These options add PoE, more ports or rack mounting to multi-gig speeds.",
+    "items": [
+      {
+        "slug": "usw-flex-2-5g-8",
+        "title": "Flex 2.5G",
+        "text": "Compact Series",
+        "image": "/assets/images/ubiquiti/switches/ubiquiti-flex-2-5g.webp"
+      },
+      {
+        "slug": "usw-flex-2-5g-8-poe",
+        "title": "Flex 2.5G PoE",
+        "text": "Compact Series",
+        "image": "/assets/images/ubiquiti/switches/ubiquiti-flex-2-5g-poe.webp"
+      },
+      {
+        "slug": "usw-pro-xg-24",
+        "title": "Pro XG 24",
+        "text": "Professional Series",
+        "image": "/assets/images/ubiquiti/switches/ubiquiti-pro-xg-24.webp"
+      },
+      {
+        "slug": "usw-pro-xg-10-poe",
+        "title": "Pro XG 10 PoE",
+        "text": "Professional Series",
+        "image": "/assets/images/ubiquiti/switches/ubiquiti-pro-xg-10-poe.webp"
+      }
+    ]
+  },
+  "enquiry": {
+    "heading": "Get a quote\n for the Flex 10 GbE",
+    "highlightLast": 5
+  }
+}

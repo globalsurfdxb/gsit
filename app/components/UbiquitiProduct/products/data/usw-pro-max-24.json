@@ -1,0 +1,634 @@
+{
+  "kind": "switch",
+  "slug": "usw-pro-max-24",
+  "name": "Ubiquiti Pro Max 24",
+  "short": "Pro Max 24",
+  "model": "Pro Max 24",
+  "seo": {
+    "title": "Ubiquiti Pro Max 24 (USW-Pro-Max-24) Switch in Dubai | GS IT",
+    "description": "The Pro Max 24 combines sixteen Gigabit ports, eight 2.5 GbE ports and Etherlighting in one Layer 3 rack switch. Supplied and configured in Dubai by GS IT.",
+    "imageAlt": "Pro Max 24 front face: two dozen RJ45 jacks and twin SFP+ slots"
+  },
+  "hero": {
+    "tag": "Professional Series",
+    "description": "The Pro Max 24 combines sixteen Gigabit ports, eight 2.5 GbE ports and Etherlighting in one Layer 3 rack switch.",
+    "gallery": [
+      {
+        "src": "/assets/images/ubiquiti/switches/ubiquiti-usw-pro-max-24-pro-max-24-front-face-two-dozen-rj45-jacks-and-twin-sfp-plus-slots.webp",
+        "alt": "Pro Max 24 front face: two dozen RJ45 jacks and twin SFP+ slots"
+      },
+      {
+        "src": "/assets/images/ubiquiti/switches/ubiquiti-usw-pro-max-24-pro-max-24-viewed-along-its-side.webp",
+        "alt": "Pro Max 24 viewed along its side"
+      },
+      {
+        "src": "/assets/images/ubiquiti/switches/ubiquiti-usw-pro-max-24-pro-max-24-back-panel-connectors.webp",
+        "alt": "Pro Max 24 back panel connectors"
+      },
+      {
+        "src": "/assets/images/ubiquiti/switches/ubiquiti-usw-pro-max-24-pro-max-24-at-an-oblique-angle.webp",
+        "alt": "Pro Max 24 at an oblique angle"
+      }
+    ],
+    "keys": [
+      {
+        "label": "Form factor",
+        "value": "1U rack mount"
+      },
+      {
+        "label": "1 GbE RJ45 ports",
+        "value": "16"
+      },
+      {
+        "label": "2.5 GbE RJ45 ports",
+        "value": "8"
+      },
+      {
+        "label": "10G SFP+ ports",
+        "value": "2"
+      },
+      {
+        "label": "Switching capacity",
+        "value": "112 Gbps"
+      },
+      {
+        "label": "Max. power consumption",
+        "value": "50 W"
+      }
+    ],
+    "about": [],
+    "sku": "USW-Pro-Max-24",
+    "chips": [
+      "Etherlighting",
+      "2.5 GbE Ports",
+      "Layer 3 Switching"
+    ]
+  },
+  "panels": {
+    "tag": "Front & Rear Panels",
+    "heading": "Gigabit & 2.5 GbE\n Ports With SFP+ Uplinks",
+    "highlightLast": 4,
+    "subhead": "Sixteen Gigabit ports, eight 2.5 GbE ports and two SFP+ slots make up the network side.",
+    "image": {
+      "src": "/assets/images/ubiquiti/switches/ubiquiti-usw-pro-max-24-pro-max-24-front-and-rear-diagram-with-callouts.webp",
+      "alt": "Pro Max 24 front and rear diagram with callouts",
+      "width": 1400,
+      "height": 892
+    },
+    "cards": [
+      {
+        "icon": "<rect x=\"3\" y=\"7\" width=\"18\" height=\"10\" rx=\"1.5\"/><path d=\"M7 11h2M11 11h2M15 11h2M7 14h10\"/>",
+        "title": "16 × 1 GbE",
+        "text": "Standard wired devices connect at 1G, 100M or 10M on the sixteen Gigabit ports."
+      },
+      {
+        "icon": "<path d=\"M4 16a8 8 0 1 1 16 0\"/><path d=\"m12 16 4-5\"/>",
+        "title": "8 × 2.5 GbE",
+        "text": "Multi-gig devices get 2.5G links on these eight ports, which also support lower speeds."
+      },
+      {
+        "icon": "<path d=\"M12 19V5M6 11l6-6 6 6\"/>",
+        "title": "2 × 10G SFP+",
+        "text": "Each SFP+ slot supports 10G or 1G uplinks over fibre."
+      },
+      {
+        "icon": "<path d=\"M9 3v5M15 3v5M7 8h10v3a5 5 0 0 1-10 0z\"/><path d=\"M12 16v5\"/>",
+        "title": "60 W Internal Supply",
+        "text": "An internal 60 W supply powers the switch, and the DC input accepts a USP RPS for backup."
+      }
+    ]
+  },
+  "perf": {
+    "tag": "Performance & Scale",
+    "heading": "Speed Limits\n & Address Capacity Figures",
+    "highlightLast": 4,
+    "subhead": "Today's wired devices and those you add later both depend on the switch's speed and on the size of its tables.",
+    "groups": [
+      {
+        "label": "Speed & Buffering",
+        "stats": [
+          {
+            "value": "112 Gbps",
+            "label": "Switching capacity"
+          },
+          {
+            "value": "56 Gbps",
+            "label": "Total non-blocking throughput"
+          },
+          {
+            "value": "83 Mpps",
+            "label": "Forwarding rate"
+          },
+          {
+            "value": "1.5 MB",
+            "label": "Packet buffer size"
+          }
+        ]
+      },
+      {
+        "label": "Network Scale",
+        "stats": [
+          {
+            "value": "1,000",
+            "label": "Supported VLANs"
+          },
+          {
+            "value": "16,000",
+            "label": "MAC address table size"
+          },
+          {
+            "value": "256",
+            "label": "IPv4 static routes"
+          },
+          {
+            "value": "128",
+            "label": "IPv4 access lists"
+          },
+          {
+            "value": "128",
+            "label": "MAC access lists"
+          }
+        ]
+      }
+    ]
+  },
+  "features": {
+    "tag": "Network Features",
+    "heading": "Simple Controls\n for Growing Sites",
+    "highlightLast": 3,
+    "subhead": "Routing and access policies are set up centrally in UniFi Network.",
+    "items": [
+      {
+        "icon": "<circle cx=\"6\" cy=\"6\" r=\"2.5\"/><circle cx=\"18\" cy=\"18\" r=\"2.5\"/><path d=\"M8.5 6H15a3 3 0 0 1 0 6H9a3 3 0 0 0 0 6h6.5\"/>",
+        "title": "Routing Features",
+        "description": "Static routes and inter-VLAN routing keep traffic between subnets on the switch. DHCP serving or relaying can be switched on as needed."
+      },
+      {
+        "icon": "<rect x=\"5\" y=\"10\" width=\"14\" height=\"10\" rx=\"2\"/><path d=\"M8 10V7a4 4 0 0 1 8 0v3\"/>",
+        "title": "Device Control",
+        "description": "MAC-based port restriction allows only approved devices. 802.1X control adds authentication."
+      },
+      {
+        "icon": "<path d=\"M3 7h13M3 12h18M3 17h9\"/><path d=\"m14 4 3 3-3 3\"/>",
+        "title": "Traffic Tools",
+        "description": "Storm control, rate limiting and flow control manage heavy traffic. IGMP snooping limits multicast flooding."
+      },
+      {
+        "icon": "<path d=\"M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6z\"/><path d=\"m9 12 2 2 4-4\"/>",
+        "title": "Network Protection",
+        "description": "Loop protection detects cabling loops. Redundant uplinks are possible with LACP and STP/RSTP."
+      }
+    ]
+  },
+  "specs": {
+    "tag": "Specifications",
+    "heading": "USW-Pro-Max-24 at a Glance",
+    "highlightLast": 3,
+    "subhead": "Specifications for the Pro Max 24 are grouped into the tabs below.",
+    "note": "Performance figures are the maximum published values for the Pro Max 24.",
+    "datasheet": "/assets/datasheets/ubiquiti/switches/Ubiquiti_Pro_Max_24_Data_Sheet.pdf",
+    "panes": [
+      {
+        "label": "Overview",
+        "columns": [
+          [
+            {
+              "title": "Overview",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Dimensions",
+                  "value": "442 × 325 × 44 mm; (17.4 × 12.8 × 1.7 in)"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "title": "Port Layout",
+              "open": true,
+              "rows": [
+                {
+                  "label": "1 GbE RJ45",
+                  "value": "16; (1G/100M/10M)"
+                },
+                {
+                  "label": "2.5 GbE RJ45",
+                  "value": "8; (2.5G/1G/100M/10M)"
+                },
+                {
+                  "label": "10G SFP+",
+                  "value": "2; (10G/1G)"
+                },
+                {
+                  "label": "Redundancy",
+                  "value": "DC Power Backup"
+                },
+                {
+                  "label": "Layer 3",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Form Factor",
+                  "value": "Rack mount (1U)"
+                },
+                {
+                  "label": "Etherlighting™",
+                  "value": "Supported"
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "label": "Performance",
+        "columns": [
+          [
+            {
+              "title": "Performance",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Switching Capacity",
+                  "value": "112 Gbps"
+                },
+                {
+                  "label": "Total Non-Blocking Throughput",
+                  "value": "56 Gbps"
+                },
+                {
+                  "label": "Forwarding Rate",
+                  "value": "83 Mpps"
+                },
+                {
+                  "label": "Supported VLANs",
+                  "value": "1,000"
+                },
+                {
+                  "label": "MAC Address Table Size",
+                  "value": "16,000"
+                },
+                {
+                  "label": "IPv4 Static Routes",
+                  "value": "256"
+                },
+                {
+                  "label": "Packet Buffer Size",
+                  "value": "1.5 MB"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "title": "Access Lists",
+              "open": true,
+              "rows": [
+                {
+                  "label": "IPv4",
+                  "value": "128"
+                },
+                {
+                  "label": "MAC",
+                  "value": "128"
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "label": "Layer 3 Features",
+        "columns": [
+          [
+            {
+              "title": "Layer 3 Features",
+              "open": true,
+              "rows": [
+                {
+                  "label": "DHCP Server (Local Networks)",
+                  "value": "Supported"
+                },
+                {
+                  "label": "DHCP Relay",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Inter-VLAN Routing (Local Networks)",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Static Routing (Local Networks)",
+                  "value": "Supported"
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "label": "Layer 2 Features",
+        "columns": [
+          [
+            {
+              "title": "Layer 2 Features",
+              "open": true,
+              "rows": [
+                {
+                  "label": "LACP Port Aggregation",
+                  "value": "Supported"
+                },
+                {
+                  "label": "STP & RSTP",
+                  "value": "Supported"
+                },
+                {
+                  "label": "QoS (DSCP)",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Pro AV Profiles (Play, Dante, Q-SYS, NDI, SDVoE, Shure, AES67, Crestron)",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Advanced IGMP Configuration (Querier, Fast Leave, Router Port)",
+                  "value": "Supported"
+                },
+                {
+                  "label": "IGMP Snooping",
+                  "value": "Supported"
+                },
+                {
+                  "label": "802.1X Control",
+                  "value": "Supported"
+                },
+                {
+                  "label": "MAC-Based ACLs & Device Isolation",
+                  "value": "Supported"
+                },
+                {
+                  "label": "DHCP Snooping & Guarding",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Egress Rate Limit",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Flow Control",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Storm Control",
+                  "value": "Supported"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "title": "Layer 2 Features (cont.)",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Multicast & Broadcast Rate Limiting",
+                  "value": "Supported"
+                },
+                {
+                  "label": "MAC Address Blocking",
+                  "value": "Supported"
+                },
+                {
+                  "label": "IP-Based ACLs & Network Isolation",
+                  "value": "Supported"
+                },
+                {
+                  "label": "MAC-Based Port Restriction",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Port Isolation",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Port Mirroring",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Jumbo Frames",
+                  "value": "Supported"
+                },
+                {
+                  "label": "LLDP-MED",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Voice VLAN",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Loop Protection",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Virtual Network Override",
+                  "value": "Supported"
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "label": "Hardware",
+        "columns": [
+          [
+            {
+              "title": "Hardware",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Max. Power Consumption",
+                  "value": "50 W"
+                },
+                {
+                  "label": "Power Method",
+                  "value": "(1) Universal input, 100–240 V AC, 50/60 Hz; (1) USP RPS DC input"
+                },
+                {
+                  "label": "Power Input Method",
+                  "value": "AC input"
+                },
+                {
+                  "label": "Power Supply",
+                  "value": "AC/DC, internal, 60 W"
+                },
+                {
+                  "label": "Supported Voltage Range",
+                  "value": "100–240 V AC"
+                },
+                {
+                  "label": "Management",
+                  "value": "Ethernet; AR"
+                },
+                {
+                  "label": "Heat Dissipation",
+                  "value": "170.6 BTU/hr"
+                },
+                {
+                  "label": "Weight",
+                  "value": "Without mounting brackets: 4.2 kg (9.3 lb); With mounting brackets: 4.3 kg (9.5 lb)"
+                },
+                {
+                  "label": "Enclosure Material",
+                  "value": "SGCC steel"
+                },
+                {
+                  "label": "Mount Material",
+                  "value": "SGCC steel"
+                },
+                {
+                  "label": "Supported Rack Depth",
+                  "value": "400–1200 mm; (15.7–47.2 in)"
+                },
+                {
+                  "label": "LCM Display",
+                  "value": "1.3\" touchscreen"
+                },
+                {
+                  "label": "ESD Protection",
+                  "value": "Air: ± 16 kV, contact: ± 12 kV"
+                },
+                {
+                  "label": "Ambient Operating Temperature",
+                  "value": "−5 to 40 °C (23 to 104 °F)"
+                },
+                {
+                  "label": "Ambient Operating Humidity",
+                  "value": "10 to 90% noncondensing"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "title": "Etherlighting™",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Ethernet",
+                  "value": "Supported"
+                },
+                {
+                  "label": "SFP+",
+                  "value": "Supported"
+                },
+                {
+                  "label": "NDAA Compliant",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Certifications",
+                  "value": "CE, FCC, IC, Anatel: 06374–24–08356"
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "label": "Software",
+        "columns": [
+          [
+            {
+              "title": "Software",
+              "open": true,
+              "rows": [
+                {
+                  "label": "UniFi Network",
+                  "value": "Version 8.0.24 and later"
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  "faq": {
+    "tag": "FAQs",
+    "heading": "Common Questions on the Pro Max 24",
+    "highlightLast": 4,
+    "items": [
+      {
+        "question": "Who is the Pro Max 24 for?",
+        "answer": "Sites whose wired endpoints need a mix of Gigabit and multi-gig connections are a good fit. Layer 3 routing and Etherlighting are included too."
+      },
+      {
+        "question": "What uplinks are included?",
+        "answer": "Two SFP+ slots provide the uplinks, each running at 10G or 1G for fibre connections."
+      },
+      {
+        "question": "What VLAN capacity does it have?",
+        "answer": "Up to 1,000 VLANs are supported, along with a MAC address table of 16,000 entries."
+      },
+      {
+        "question": "What is its maximum power consumption?",
+        "answer": "The switch draws no more than 50 W from its internal 60 W supply."
+      },
+      {
+        "question": "Can a backup supply be connected?",
+        "answer": "Yes. A USP RPS can be connected to the DC input as a backup source."
+      },
+      {
+        "question": "Is Etherlighting supported?",
+        "answer": "Etherlighting works on both the copper and SFP+ ports, and there is also a 1.3-inch touchscreen on the front."
+      },
+      {
+        "question": "What does it weigh?",
+        "answer": "Weight is 4.2 kg without brackets and 4.3 kg with them, and the switch suits racks 400–1200 mm deep."
+      },
+      {
+        "question": "How does GS IT help with warranty claims?",
+        "answer": "Our team raises the claim with Ubiquiti and arranges a replacement as long as the manufacturer warranty is valid."
+      }
+    ]
+  },
+  "related": {
+    "tag": "Related Products",
+    "heading": "Nearby Options in UniFi Switching",
+    "highlightLast": 3,
+    "subhead": "Consider these models if you need PoE, more ports or faster copper.",
+    "items": [
+      {
+        "slug": "usw-pro-max-24-poe",
+        "title": "Pro Max 24 PoE",
+        "text": "Professional Series",
+        "image": "/assets/images/ubiquiti/switches/ubiquiti-pro-max-24-poe.webp"
+      },
+      {
+        "slug": "usw-pro-max-48",
+        "title": "Pro Max 48",
+        "text": "Professional Series",
+        "image": "/assets/images/ubiquiti/switches/ubiquiti-pro-max-48.webp"
+      },
+      {
+        "slug": "usw-pro-xg-24",
+        "title": "Pro XG 24",
+        "text": "Professional Series",
+        "image": "/assets/images/ubiquiti/switches/ubiquiti-pro-xg-24.webp"
+      },
+      {
+        "slug": "usw-24-poe",
+        "title": "Standard 24 PoE",
+        "text": "Value Series",
+        "image": "/assets/images/ubiquiti/switches/ubiquiti-standard-24-poe.webp"
+      }
+    ]
+  },
+  "enquiry": {
+    "heading": "Get a quote\n for the Pro Max 24",
+    "highlightLast": 5
+  }
+}

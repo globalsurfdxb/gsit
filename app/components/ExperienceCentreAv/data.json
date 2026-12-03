@@ -1,0 +1,847 @@
+{
+  "bannerData": {
+    "tag": "Experience Centre AV Solutions · Dubai & UAE · Since 2013",
+    "heading": "Experience Centre AV \n Solutions in Dubai",
+    "highlightLast": 3,
+    "description": "Every visitor should follow the story, hear the host and leave convinced. GS IT designs, programs and supports experience centre AV, and runs the cabling, network and security behind it. One team, accountable for every zone.",
+    "backgroundImage": "/assets/images/experience-center/banner.jpeg",
+    "mobbanner": "/assets/images/experience-center/mob-banner.jpeg",
+    "buttons": [
+      {
+        "text": "Book a free site survey",
+        "icon": "ArrowRight",
+        "bgButton": "bg-primary",
+        "dark": true,
+        "href": "#contact"
+      },
+      {
+        "text": "Explore centre types",
+        "icon": "ArrowRight",
+        "hoverScroll": true,
+        "bgButton": "bg-white",
+        "dark": false,
+        "href": "#center-types"
+      }
+    ],
+    "points": [
+      {
+        "value": "{years}+ Years",
+        "desc": "Delivering AV & IT in the UAE"
+      },
+      {
+        "value": "1,500+",
+        "desc": "UAE businesses supported"
+      },
+      {
+        "value": "{employees}+",
+        "desc": "In-house specialists"
+      },
+      {
+        "value": "{google_score}/5",
+        "desc": "Google rating"
+      }
+    ]
+  },
+  "overviewData": {
+    "tag": "Overview",
+    "heading": "Complete AV Systems Integrated \n for Showrooms and Experience Centres",
+    "highlightLast": 5,
+    "subhead": "GS IT plans each experience centre around your audience, your space and the story you need to tell.",
+    "items": [
+      {
+        "type": "image",
+        "image": "/assets/images/experience-center/overview1.jpeg",
+        "title": ""
+      },
+      {
+        "type": "card",
+        "icon": "Palette",
+        "title": "The Story Leads the Design",
+        "description": "Your message and your audience decide what goes in each zone before any hardware is chosen."
+      },
+      {
+        "type": "card",
+        "icon": "Hand",
+        "title": "Interactive by Design",
+        "description": "Touch tables, sensors and content are specified together and tested with the final build."
+      },
+      {
+        "type": "card",
+        "icon": "Users",
+        "title": "One Accountable Team",
+        "description": "The engineers who survey the space also program the centre and stay through handover."
+      },
+      {
+        "type": "card",
+        "icon": "ShieldCheck",
+        "title": "Only the Experience Shows",
+        "description": "Players, racks and cabling sit in joinery and back-of-house, so guests see the story, not the kit."
+      },
+      {
+        "type": "image",
+        "image": "/assets/images/experience-center/overview2.jpeg",
+        "title": ""
+      }
+    ]
+  },
+  "centreTypesData": {
+    "tag": "Centre Types",
+    "heading": "Different Audiences. \n Different Centres.",
+    "highlightLast": 2,
+    "subhead": "A showroom sells one product. A visitor centre informs thousands of walk-ins. Who visits decides how many zones you need and what goes in each. Pick the closest match. Your site survey confirms it.",
+    "tabsLabel": "Centre type",
+    "specs": [
+      {
+        "key": "disp",
+        "icon": "Monitor",
+        "title": "Displays"
+      },
+      {
+        "key": "int",
+        "icon": "Hand",
+        "title": "Interaction"
+      },
+      {
+        "key": "snd",
+        "icon": "Volume2",
+        "title": "Audio"
+      },
+      {
+        "key": "ctl",
+        "icon": "SlidersHorizontal",
+        "title": "Control & Tour"
+      }
+    ],
+    "fitLabel": "Typical fit",
+    "tiers": [
+      {
+        "label": "Showroom",
+        "sub": "3 to 4 zones",
+        "image": "/assets/images/experience-center/centre-type1.jpg",
+        "alt": "Brand showroom with a car on a lit platform, LED wall, touch kiosk and consultation lounge",
+        "disp": "Welcome screen, a brand LED wall and a lit hero product stage",
+        "int": "Touch kiosk beside the hero product, wall touch panel at the entrance",
+        "snd": "Two to three zones, background music plus product audio",
+        "ctl": "One tablet for open, close and launch scenes, with lighting",
+        "fit": "automotive, luxury and retail showrooms. Fewer zones, so every screen has to earn its place next to the product."
+      },
+      {
+        "label": "Sales Gallery",
+        "sub": "5 zones",
+        "image": "/assets/images/experience-center/centre-type2.jpg",
+        "alt": "Real estate sales gallery with a lit scale model, LED city wall, touch table and immersive room entrance",
+        "disp": "Vision wall, projection mapped onto the scale model and an immersive room",
+        "int": "Model touch table to light up units, amenities and views",
+        "snd": "Four to five zones, with directional audio at the model",
+        "ctl": "Guided tour mode linking model, wall and immersive room",
+        "fit": "real estate sales galleries. The model and the immersive room carry the sale, so they get the most planning."
+      },
+      {
+        "label": "Corporate",
+        "sub": "6 to 7 zones",
+        "image": "/assets/images/experience-center/centre-type3.jpg",
+        "alt": "Corporate experience centre with a story LED wall, two touch tables, a glass briefing room and an immersive theatre",
+        "disp": "LED story wall, demo screens per solution and an immersive theatre",
+        "int": "Touch tables and kiosks at each demo, RFID triggers where useful",
+        "snd": "Six to seven zones, briefing room tuned for video calls",
+        "ctl": "Tour mode, audience playlists and briefing room VC on one system",
+        "fit": "technology, energy and corporate solution centres that host clients, partners and delegations every week."
+      },
+      {
+        "label": "Visitor Centre",
+        "sub": "Linear journey",
+        "image": "/assets/images/experience-center/centre-type4.jpg",
+        "alt": "Visitor centre gallery with LED columns, touchscreen exhibit stands and a curved story wall",
+        "disp": "Portrait LED columns along the route and a curved story wall at the end",
+        "int": "Waist-height touchscreen exhibits along both sides of the gallery",
+        "snd": "Zoned audio per exhibit, multi-language options",
+        "ctl": "Self-guided mode with floor wayfinding lights and a host override",
+        "fit": "government vision centres, museums and visitor centres where most guests explore on their own."
+      }
+    ],
+    "industries": [
+      {
+        "title": "Real estate",
+        "text": "sales galleries"
+      },
+      {
+        "title": "Automotive",
+        "text": "brand showrooms"
+      },
+      {
+        "title": "Technology",
+        "text": "solution & innovation centres"
+      },
+      {
+        "title": "Government",
+        "text": "visitor & vision centres"
+      },
+      {
+        "title": "Energy & utilities",
+        "text": "customer centres"
+      },
+      {
+        "title": "Corporate",
+        "text": "executive briefing centres"
+      }
+    ],
+    "rules": [
+      {
+        "title": "Visitor Flow",
+        "text": "The tour order sets where content starts, where audio stops and where hosts stand."
+      },
+      {
+        "title": "Group Size",
+        "text": "Ten guests at a touch table is a different design from two. We size for your busiest visit."
+      },
+      {
+        "title": "Open-Plan Sound",
+        "text": "Zones without walls need directional speakers and careful levels so one demo does not drown out the next."
+      }
+    ],
+    "cta": {
+      "title": "Not sure how to zone your space?",
+      "description": "Send us your floor plan and the story you want guests to leave with. Our engineers will sketch a journey to start from.",
+      "button": "Discuss your centre",
+      "href": "#contact"
+    }
+  },
+  "systemData": {
+    "tag": "The Complete System",
+    "heading": "Every Zone of the Centre. \n One Accountable Team.",
+    "highlightLast": 3,
+    "subhead": "Displays, interaction, control and the infrastructure underneath, delivered end to end. No gaps between content, AV and IT.",
+    "cardData": [
+      {
+        "id": "display-visuals",
+        "label": "Display & Visuals",
+        "cards": [
+          {
+            "titleLine1": "LED Video Walls",
+            "titleLine2": "",
+            "description": "Fine-pitch walls for story and arrival zones.",
+            "image": "/assets/images/experience-center/display-visuals1.jpg",
+            "url": "/videowall-solutions"
+          },
+          {
+            "titleLine1": "Model Projection",
+            "titleLine2": "",
+            "description": "Projection mapped onto scale models and objects.",
+            "image": "/assets/images/experience-center/display-visuals2.jpg",
+            "url": "/projection-mapping"
+          },
+          {
+            "titleLine1": "Specialty Displays",
+            "titleLine2": "",
+            "description": "Transparent, curved and stretched screens.",
+            "image": "/assets/images/experience-center/display-visuals3.jpg",
+            "url": "/interactive-display"
+          },
+          {
+            "titleLine1": "Digital Signage",
+            "titleLine2": "",
+            "description": "Wayfinding and welcome screens on one CMS.",
+            "image": "/assets/images/experience-center/display-visuals4.jpg",
+            "url": "/digital-signage-solutions"
+          }
+        ]
+      },
+      {
+        "id": "interaction-sound",
+        "label": "Interaction & Sound",
+        "cards": [
+          {
+            "titleLine1": "Touch Tables & Kiosks",
+            "titleLine2": "",
+            "description": "Multi-user surfaces for self-guided exploring.",
+            "image": "/assets/images/experience-center/interaction-sound1.jpg",
+            "url": "/digital-kiosk-solutions"
+          },
+          {
+            "titleLine1": "RFID & Object Triggers",
+            "titleLine2": "",
+            "description": "Lift a product or card to start its content.",
+            "image": "/assets/images/experience-center/interaction-sound2.jpg",
+            "url": "/av-programming"
+          },
+          {
+            "titleLine1": "Directional Audio",
+            "titleLine2": "",
+            "description": "Sound beamed to a spot, not the whole floor.",
+            "image": "/assets/images/experience-center/interaction-sound3.jpg",
+            "url": "/av-consulting-design"
+          },
+          {
+            "titleLine1": "Zoned Sound",
+            "titleLine2": "",
+            "description": "Each zone with its own levels and sources.",
+            "image": "/assets/images/experience-center/interaction-sound4.jpg",
+            "url": "/bgm-solutions"
+          }
+        ]
+      },
+      {
+        "id": "control-infrastructure",
+        "label": "Control & Infrastructure",
+        "cards": [
+          {
+            "titleLine1": "Show & Tour Control",
+            "titleLine2": "",
+            "description": "Hosts run every zone from one tablet.",
+            "image": "/assets/images/experience-center/control-infrastructure1.jpg",
+            "url": "/av-programming"
+          },
+          {
+            "titleLine1": "Media & Content Servers",
+            "titleLine2": "",
+            "description": "Synchronised playback and scheduled updates.",
+            "image": "/assets/images/experience-center/control-infrastructure2.jpg",
+            "url": "/av-installation-integration"
+          },
+          {
+            "titleLine1": "Briefing Room VC",
+            "titleLine2": "",
+            "description": "Teams or Zoom for remote stakeholders.",
+            "image": "/assets/images/experience-center/control-infrastructure3.jpg",
+            "url": "/video-conferencing"
+          },
+          {
+            "titleLine1": "Cabling, Network & Power",
+            "titleLine2": "",
+            "description": "Fluke-tested cabling, segmented AV, UPS-backed.",
+            "image": "/assets/images/experience-center/control-infrastructure4.jpg",
+            "url": "/structured-cabling"
+          }
+        ]
+      }
+    ]
+  },
+  "partnersHeader": {
+    "tag": "Our Partners",
+    "heading": "The Platforms \n Behind Every Zone",
+    "highlightLast": 3,
+    "imageSrc": "/assets/images/video-conf/GS.AV.svg",
+    "rightDescription": "We design with the brands your IT team already trusts, chosen for each zone, not for a margin."
+  },
+  "partnersCategories": [
+    {
+      "id": "display",
+      "title": "Projection & display",
+      "logos": [
+        {
+          "src": "/assets/images/partners/barco.svg",
+          "alt": "Barco"
+        },
+        {
+          "src": "/assets/images/video-conf/tech-partner/sony.svg",
+          "alt": "Sony"
+        },
+        {
+          "src": "/assets/images/video-conf/tech-partner/sharp-nec.svg",
+          "alt": "Sharp NEC"
+        },
+        {
+          "src": "/assets/images/video-conf/tech-partner/samsung.svg",
+          "alt": "Samsung"
+        },
+        {
+          "src": "/assets/images/video-conf/tech-partner/lg.svg",
+          "alt": "LG"
+        }
+      ]
+    },
+    {
+      "id": "audio",
+      "title": "Audio & DSP",
+      "logos": [
+        {
+          "src": "/assets/images/meetingroom/tecpartner2.svg",
+          "alt": "QSC"
+        },
+        {
+          "src": "/assets/images/meetingroom/tecpartner7.svg",
+          "alt": "Biamp"
+        },
+        {
+          "src": "/assets/images/video-conf/tech-partner/yamaha.svg",
+          "alt": "Yamaha"
+        },
+        {
+          "src": "/assets/images/video-conf/tech-partner/jbl.svg",
+          "alt": "JBL"
+        }
+      ]
+    },
+    {
+      "id": "control",
+      "title": "Control & signal",
+      "logos": [
+        {
+          "src": "/assets/images/video-conf/tech-partner/crestron.svg",
+          "alt": "Crestron"
+        },
+        {
+          "src": "/assets/images/video-conf/tech-partner/q-sys.svg",
+          "alt": "Q-SYS"
+        },
+        {
+          "src": "/assets/images/video-conf/tech-partner/extron.svg",
+          "alt": "Extron"
+        },
+        {
+          "src": "/assets/images/video-conf/tech-partner/amx.svg",
+          "alt": "AMX"
+        },
+        {
+          "src": "/assets/images/video-conf/tech-partner/kramer.svg",
+          "alt": "Kramer"
+        }
+      ]
+    },
+    {
+      "id": "content",
+      "title": "Content, interactive & media platforms",
+      "logos": [
+        {
+          "src": "/assets/images/video-conf/tech-partner/crestron.svg",
+          "alt": "Crestron"
+        },
+        {
+          "src": "/assets/images/video-conf/tech-partner/q-sys.svg",
+          "alt": "Q-SYS"
+        },
+        {
+          "src": "/assets/images/video-conf/tech-partner/extron.svg",
+          "alt": "Extron"
+        },
+        {
+          "src": "/assets/images/video-conf/tech-partner/amx.svg",
+          "alt": "AMX"
+        },
+        {
+          "src": "/assets/images/video-conf/tech-partner/kramer.svg",
+          "alt": "Kramer"
+        }
+      ]
+    }
+  ],
+  "featuresData": {
+    "tag": "Smart Centre Features",
+    "heading": "Smarter Centres. \n Less Work for Your Hosts.",
+    "highlightLast": 5,
+    "subhead": "Automation in our experience centre AV runs the tour, wakes each zone as visitors arrive and shows which content holds attention.",
+    "servicesData": [
+      {
+        "icon": "SquarePlay",
+        "title": "Guided Tour Mode",
+        "description": "Hosts move every zone on from one tablet.",
+        "featured": false,
+        "href": ""
+      },
+      {
+        "icon": "ListOrdered",
+        "title": "Audience Playlists",
+        "description": "Saved content sets for each visitor type.",
+        "featured": false,
+        "href": ""
+      },
+      {
+        "icon": "Timer",
+        "title": "Self-Guided Mode",
+        "description": "Zones loop and respond between booked tours.",
+        "featured": false,
+        "href": ""
+      },
+      {
+        "icon": "ArrowUp10",
+        "title": "Occupancy Wake",
+        "description": "Zones start as visitors approach.",
+        "featured": false,
+        "href": ""
+      },
+      {
+        "icon": "Hand",
+        "title": "Object Triggers",
+        "description": "Lift a product and its story plays.",
+        "featured": false,
+        "href": ""
+      },
+      {
+        "icon": "FileText",
+        "title": "Central Content",
+        "description": "Every screen updated from one dashboard.",
+        "featured": false,
+        "href": ""
+      },
+      {
+        "icon": "Rss",
+        "title": "Remote Monitoring",
+        "description": "Faults flagged before a VIP tour starts.",
+        "featured": false,
+        "href": ""
+      },
+      {
+        "icon": "ChartPie",
+        "title": "Visitor Analytics",
+        "description": "Footfall and dwell time logged per zone.",
+        "featured": false,
+        "href": ""
+      }
+    ],
+    "footerdata": "*Sensor and analytics features depend on the hardware and content platform chosen for your centre. We confirm what each zone supports during design and set it up at commissioning."
+  },
+  "challengesData": {
+    "tag": "The Problem & Our Solution",
+    "heading": "Six Ways Experience Centres Fail. \n How We Design Them Out.",
+    "highlightLast": 5,
+    "subhead": "Most centres that disappoint were designed zone by zone, by different suppliers. Each problem below has a fix that starts at the survey.",
+    "problemLabel": "The problem",
+    "solutionLabel": "Our solution",
+    "rows": [
+      {
+        "problem": {
+          "title": "Every zone runs on a different system",
+          "text": "One remote for the LED wall, an app for the touch table, a laptop for the theatre. Hosts juggle devices in front of guests.",
+          "tagline": "The tour looks improvised"
+        },
+        "solution": {
+          "title": "One control system for every zone",
+          "text": "Displays, audio, lighting and content are programmed into one tour on one tablet, with a simple fallback per zone.",
+          "tagline": "One tap moves the tour on"
+        }
+      },
+      {
+        "problem": {
+          "title": "Sound bleeds between zones",
+          "text": "Open-plan zones fight each other. The demo in one corner drowns out the host speaking in the next.",
+          "tagline": "Guests miss the key message"
+        },
+        "solution": {
+          "title": "Zoned and directional audio",
+          "text": "Speakers chosen and aimed per zone, levels set on site, and audio that follows the tour instead of playing everywhere at once.",
+          "tagline": "Each zone heard clearly"
+        }
+      },
+      {
+        "problem": {
+          "title": "Content goes stale",
+          "text": "Only the agency or installer can change screens. Old launches and last year's figures stay up for months.",
+          "tagline": "A centre that stops selling"
+        },
+        "solution": {
+          "title": "Your team updates it from one dashboard",
+          "text": "We set up a content workflow and playlists your marketing team runs, with training at handover.",
+          "tagline": "Fresh content on your schedule"
+        }
+      },
+      {
+        "problem": {
+          "title": "Touch screens that do not respond",
+          "text": "Interactive demos lag, freeze or need a restart. Guests tap twice, then stop trying.",
+          "tagline": "The demo becomes the problem"
+        },
+        "solution": {
+          "title": "Hardware sized for the software",
+          "text": "Players and PCs specified to the content's real demands, tested with the final build and watched remotely after launch.",
+          "tagline": "Responsive from the first touch"
+        }
+      },
+      {
+        "problem": {
+          "title": "AV designed after the fit-out",
+          "text": "Walls built before anyone checked mounting loads, cable routes or heat. Displays end up where the joinery allows.",
+          "tagline": "Costly rework and delays"
+        },
+        "solution": {
+          "title": "AV drawings issued to the fit-out team early",
+          "text": "Backing, containment, power and ventilation are agreed with your designer and contractor before walls close.",
+          "tagline": "Displays where the story needs them"
+        }
+      },
+      {
+        "problem": {
+          "title": "AV, content and IT blame each other",
+          "text": "When a screen goes dark before a VIP visit, the agency points at the hardware and the integrator points at the network.",
+          "tagline": "Faults that stay open for weeks"
+        },
+        "solution": {
+          "title": "One team owns the AV and the network",
+          "text": "GS IT produces the content and runs the AV, cabling, network and security. One team works to one specification.",
+          "tagline": "One owner for every fault"
+        }
+      }
+    ]
+  },
+  "reviewsHeader": {
+    "tag": "Client Reviews",
+    "heading": "Trusted by \n 1,500+ UAE Businesses",
+    "highlightLast": 3
+  },
+  "whyData": {
+    "tag": "Why GS IT",
+    "heading": "An Experience Centre Integrator \n That Also Runs Your IT",
+    "highlightLast": 5,
+    "subhead": "An experience centre runs more screens, players and network traffic than most offices. Most faults sit between AV and IT. We own both sides, so nothing falls between them.",
+    "feature": {
+      "title": "One partner. Every zone of the centre.",
+      "text": "A typical experience centre involves an AV integrator, a content agency, a fit-out contractor, a network team and an MEP consultant. With GS IT, it is one contract and one point of accountability, from the content on screen to the cabling behind it.",
+      "layers": [
+        {
+          "label": "Films, motion graphics & interactive apps",
+          "tag": "Content Production Department"
+        },
+        {
+          "label": "Displays, interactives & audio",
+          "tag": "Audio Visual Department"
+        },
+        {
+          "label": "Cabling, Fluke tested",
+          "tag": "ICT Infrastructure Department"
+        },
+        {
+          "label": "Switching & segmentation",
+          "tag": "Network Department"
+        },
+        {
+          "label": "Firewall & secure remote access",
+          "tag": "Cyber Security Department"
+        },
+        {
+          "label": "AMC & SLA-backed support",
+          "tag": "Managed Services Department"
+        }
+      ]
+    },
+    "items": [
+      {
+        "title": "Audience Before Hardware",
+        "description": "Visitors and story mapped before anything is specified."
+      },
+      {
+        "title": "Programming Kept In House",
+        "description": "Our engineers own your tour code. Changes are fast."
+      },
+      {
+        "title": "Content Made In House",
+        "description": "Films and interactive apps built for each zone."
+      },
+      {
+        "title": "Rehearsed Before Approval",
+        "description": "Your hosts run real tours before we close the project."
+      },
+      {
+        "title": "Fit-Out Coordination",
+        "description": "Backing, containment and cooling agreed early."
+      },
+      {
+        "title": "AV AMC Cover",
+        "description": "Preventive visits and SLA-based response after handover."
+      }
+    ]
+  },
+  "deploymentData": {
+    "tag": "How We Work",
+    "heading": "Six Stages. \n Two Approvals. One Team.",
+    "highlightLast": 4,
+    "subhead": "You approve the 2D and 3D design before anything is ordered, and you approve the centre before we close the project. The engineers who survey your space stay with it to handover.",
+    "labels": {
+      "list": "What happens",
+      "you": "Your involvement",
+      "out": "Output of this stage",
+      "time": "Typical duration"
+    },
+    "stages": [
+      {
+        "title": "Discovery & Journey",
+        "summary": "Story, guests and flow mapped",
+        "lead": "We start with who visits, what they should leave believing, and the route that gets them there.",
+        "list": [
+          "Audiences, visit types and group sizes agreed",
+          "Visitor journey and tour order sketched with your team",
+          "Space, ceiling heights and ambient light measured",
+          "Power, cooling, containment and network checked",
+          "Fit-out programme and key dates collected"
+        ],
+        "you": "A workshop with your marketing, facilities and project contacts",
+        "out": "Survey report and a draft zone plan",
+        "time": "Usually one site visit and one workshop"
+      },
+      {
+        "title": "2D & 3D Design",
+        "summary": "Layouts and visuals of every zone",
+        "lead": "You see every zone in 2D and 3D, exactly as it will be built, before a single item is ordered.",
+        "list": [
+          "2D layouts showing every display, speaker and control point",
+          "3D visuals of each zone from the visitor's view",
+          "Control and tour logic defined",
+          "Mounting, power and heat-load details for your fit-out team",
+          "Final bill of materials prepared"
+        ],
+        "you": "Review the 2D and 3D files and approve the design. Nothing is ordered before your approval.",
+        "out": "Approved 2D drawings, 3D visuals and bill of materials",
+        "time": "Moves at the pace of your design approvals",
+        "gate": "Your approval"
+      },
+      {
+        "title": "Fit-Out Modifications",
+        "summary": "Interior adjusted for the AV",
+        "lead": "Your interior team adapts walls, joinery and ceilings to the approved design. We check every detail before content starts.",
+        "list": [
+          "Wall backing and display openings built to our drawings",
+          "Containment, power and data points installed",
+          "Ceiling and acoustic changes for audio zones",
+          "Ventilation for racks and LED walls",
+          "Site checked against the approved 2D and 3D files"
+        ],
+        "you": "Your fit-out contractor works to our drawings",
+        "out": "A space ready for AV, with final screen sizes confirmed",
+        "time": "Follows your fit-out programme"
+      },
+      {
+        "title": "Content Production",
+        "summary": "Films and interactive apps",
+        "lead": "With the space confirmed, our content production department builds content to fit each zone's screens exactly.",
+        "list": [
+          "Storyboards per zone and visitor type",
+          "Films and motion graphics at each display's exact resolution",
+          "Interactive apps for touch tables and kiosks",
+          "Audience playlists set up for each visit type",
+          "Content tested on our playback system before it reaches site"
+        ],
+        "you": "Approve storyboards and final content",
+        "out": "Final content for every zone",
+        "time": "Depends on the number of zones and films"
+      },
+      {
+        "title": "Installation & Programming",
+        "summary": "Workshop rack, then site",
+        "lead": "Racks are built and tested in our workshop, then installed and programmed on site, where separate zones become one tour.",
+        "list": [
+          "Media servers, players and control built in the workshop",
+          "Displays, kiosks, sensors and speakers installed",
+          "Cabling tested and certified to TIA/EIA standards",
+          "Tour mode, scenes and triggers programmed",
+          "Audio levels set and displays colour-matched"
+        ],
+        "you": "Site access, and your IT team available for network settings",
+        "out": "A fully installed and programmed centre",
+        "time": "Depends on zones and lead times"
+      },
+      {
+        "title": "Rehearsal & Handover",
+        "summary": "Live tours, then your approval",
+        "lead": "Your hosts run real tours before we call the project complete.",
+        "list": [
+          "Final content loaded and checked in every zone",
+          "Full tours rehearsed with your hosts",
+          "Every scene and trigger checked against an agreed checklist",
+          "Hosts, marketing and IT trained on site",
+          "Full handover pack delivered"
+        ],
+        "you": "Run rehearsal tours and approve the centre",
+        "out": "Approved handover and complete documentation",
+        "time": "Usually two to three days",
+        "gate": "Your approval"
+      }
+    ],
+    "after": {
+      "title": "After handover",
+      "text": "Early issues are usually small: a new content file or a software update. We stay reachable through the settling-in period. An AV AMC adds monitoring, preventive visits and pre-tour checks.",
+      "button": "Ask about AV AMC",
+      "href": "#contact"
+    }
+  },
+  "faqHeaderData": {
+    "tag": "FAQs",
+    "heading": "Common Questions on \n Experience Centre AV Solutions",
+    "highlightLast": 4,
+    "faqData": [
+      {
+        "question": "How long does an experience centre project take?",
+        "answer": "It depends on the number of zones, the fit-out programme and equipment lead times. AV design should start alongside interior design, not after it. We give you a dated programme after the survey."
+      },
+      {
+        "question": "When should we involve an AV integrator?",
+        "answer": "As soon as the interior concept exists. Display positions, wall backing, containment and cooling are far cheaper to plan than to retrofit once walls are built."
+      },
+      {
+        "question": "Do you create the content as well?",
+        "answer": "Yes. Our content production department creates films, motion graphics and interactive apps sized to each zone's displays. If you already work with an agency, we brief them per zone instead. Either way, we test every piece of content on site before launch."
+      },
+      {
+        "question": "LED or projection for the main story wall?",
+        "answer": "LED suits bright, glass-fronted spaces and close viewing. Projection suits large or curved surfaces and scale models in controlled light. Many centres use both. Light readings at the survey usually settle it."
+      },
+      {
+        "question": "Can we include an immersive room?",
+        "answer": "Yes. An immersive room often forms the high point of the tour. We design it on the same control system, so the host triggers it like any other zone."
+      },
+      {
+        "question": "How do you stop sound bleeding between zones?",
+        "answer": "We plan audio zones with the layout, use directional speakers where zones are open-plan, and tie audio to tour mode so only the active zone plays at full level."
+      },
+      {
+        "question": "Do we need a technician to run tours?",
+        "answer": "No. Hosts run the full tour from a tablet after a short training session. Daily open and close is one button each."
+      },
+      {
+        "question": "Can the centre run without a host?",
+        "answer": "Yes. We program a self-guided mode where zones loop and respond to visitors, and a tour mode for hosted visits. Switching between them takes one tap."
+      },
+      {
+        "question": "Can we update content ourselves?",
+        "answer": "Yes. We set up a content management system and train your team to load and schedule material across every screen, so a launch does not need a callout."
+      },
+      {
+        "question": "Can we add zones later?",
+        "answer": "Yes, if planned for. We size control, network, power and rack space with headroom when you tell us expansion is likely."
+      }
+    ]
+  },
+  "ctaData": {
+    "backgroundImage": "/assets/images/experience-center/cta-banner.jpeg",
+    "mobbanner": "/assets/images/experience-center/mob-cta-banner.jpeg",
+    "tag": "Planning an Experience Centre?",
+    "heading": "Start With Your Audience. \n We'll Build the Centre Around It.",
+    "highlightLast": 10,
+    "description": "Tell us who visits and when you plan to open. An engineer will survey your space and come back with a zoned design sized to it, not a catalogue quote.",
+    "points": [
+      "Free Site Survey and Space Measurement",
+      "Zone Plan Built Around Your Audience",
+      "Content and AV Planned by One Team",
+      "One Team from Drawing Through Handover"
+    ],
+    "cta": "Talk to an AV specialist",
+    "ctaHref": "mailto:hello@gs-it.ae",
+    "secondaryCta": "{phone}",
+    "secondaryCtaHref": "{phone_href}"
+  },
+  "relatedServicesData": {
+    "tag": "Related Services",
+    "heading": "Fully Integrated Experience Centres, \n Zero Handover Gaps",
+    "highlightLast": 3,
+    "subhead": "The services that sit behind an experience centre, delivered by the same team.",
+    "data": [
+      {
+        "title": "Immersive Room AV",
+        "description": "Projection and LED rooms for the tour's high point.",
+        "href": "/immersive-room-solutions"
+      },
+      {
+        "title": "Digital Signage",
+        "description": "Welcome and wayfinding screens on one CMS.",
+        "href": "/digital-signage-solutions"
+      },
+      {
+        "title": "Video Conferencing",
+        "description": "Briefing rooms that connect remote decision-makers.",
+        "href": "/video-conferencing"
+      },
+      {
+        "title": "Network Infrastructure",
+        "description": "Switching sized for heavy video traffic.",
+        "href": "/network-infrastructure"
+      }
+    ]
+  }
+}

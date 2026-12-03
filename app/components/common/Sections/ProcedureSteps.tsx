@@ -39,8 +39,8 @@ export default function ProcedureSteps({ data, variant, subtitleClass, children 
               >
                 {String(i + 1).padStart(2, "0")}
               </span>
-              <h3 className="text-[18px] font-medium leading-[1.35] tracking-[-0.03em] text-[#111]">{step.title}</h3>
-              <p className="text-[14.5px] text-paragraph">{step.text}</p>
+              <h3 className="text-18 font-medium leading-[1.35] tracking-[-0.03em] text-[#111]">{step.title}</h3>
+              <p className="text-18 text-paragraph">{step.text}</p>
             </li>
           ))}
         </ol>

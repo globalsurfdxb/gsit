@@ -20,6 +20,7 @@ export interface ProductHeroData {
   highlightLast: number;
   description: string;
   pills?: string[]; // the first pill is the green "In stock" one
+  chips?: string[]; // neutral highlight chips under the description, e.g. "90 W PoE+++" (Ubiquiti switch pages)
   meta?: { label: string; value: string }[];
   keys?: { label: string; value: string }[]; // key figures in a two-column grid (MAXHUB pages), instead of the meta list
   // Model / size chips above the key figures; picking one swaps the key values listed for it (keyed by key label)
@@ -158,6 +159,16 @@ export default function ProductHero({ data }: { data: ProductHeroData }) {
                 </span>
               ))}
             </div>
+            )}
+
+            {!!data.chips?.length && (
+              <ul className="mt-4 flex flex-wrap gap-2">
+                {data.chips.map((c) => (
+                  <li key={c} className="rounded-full border border-[#dce5f5] bg-bgF5F9FC px-3 py-1 text-[13.5px] font-medium text-primary">
+                    {c}
+                  </li>
+                ))}
+              </ul>
             )}
 
             {data.models && (

@@ -1,0 +1,482 @@
+{
+  "kind": "switch",
+  "slug": "usw-flex",
+  "name": "Ubiquiti Flex",
+  "short": "Flex",
+  "model": "Flex",
+  "seo": {
+    "title": "Ubiquiti Flex (USW-Flex) Switch in Dubai | GS IT",
+    "description": "The Flex is a five-port Gigabit switch powered by PoE++ that can pass PoE+ to four devices. Supplied and configured in Dubai and across the UAE by GS IT.",
+    "imageAlt": "Flex front with five Gigabit ports"
+  },
+  "hero": {
+    "tag": "Compact Series",
+    "description": "The Flex is a five-port Gigabit switch powered by PoE++ that can pass PoE+ to four devices.",
+    "gallery": [
+      {
+        "src": "/assets/images/ubiquiti/switches/ubiquiti-usw-flex-flex-front-with-five-gigabit-ports.webp",
+        "alt": "Flex front with five Gigabit ports"
+      },
+      {
+        "src": "/assets/images/ubiquiti/switches/ubiquiti-usw-flex-flex-from-the-side.webp",
+        "alt": "Flex from the side"
+      },
+      {
+        "src": "/assets/images/ubiquiti/switches/ubiquiti-usw-flex-flex-rear-surface.webp",
+        "alt": "Flex rear surface"
+      },
+      {
+        "src": "/assets/images/ubiquiti/switches/ubiquiti-usw-flex-flex-angled-product-photo.webp",
+        "alt": "Flex angled product photo"
+      }
+    ],
+    "keys": [
+      {
+        "label": "Form factor",
+        "value": "Desktop, wall, pole"
+      },
+      {
+        "label": "1 GbE RJ45 ports",
+        "value": "5"
+      },
+      {
+        "label": "Max. PoE output",
+        "value": "Up to PoE+"
+      },
+      {
+        "label": "Power method",
+        "value": "PoE++"
+      },
+      {
+        "label": "Outdoor ready",
+        "value": "Yes"
+      },
+      {
+        "label": "Weight",
+        "value": "230 g"
+      }
+    ],
+    "about": [],
+    "sku": "USW-Flex",
+    "chips": [
+      "PoE++ Powered",
+      "Outdoor Ready",
+      "Wall & Pole Mount"
+    ]
+  },
+  "panels": {
+    "tag": "Front & Rear Panels",
+    "heading": "Gigabit Ports\n With PoE+ Output",
+    "highlightLast": 3,
+    "subhead": "Five Gigabit RJ45 ports make up the front of this small, outdoor-ready switch.",
+    "image": {
+      "src": "/assets/images/ubiquiti/switches/ubiquiti-usw-flex-flex-labelled-ports-and-poe-supply-callout.webp",
+      "alt": "Flex labelled ports and PoE supply callout",
+      "width": 1400,
+      "height": 572
+    },
+    "cards": [
+      {
+        "icon": "<rect x=\"3\" y=\"7\" width=\"18\" height=\"10\" rx=\"1.5\"/><path d=\"M7 11h2M11 11h2M15 11h2M7 14h10\"/>",
+        "title": "5 × 1 GbE",
+        "text": "The five ports work at 1G, 100M or 10M for wired devices and uplinks."
+      },
+      {
+        "icon": "<path d=\"M13 3 5 13h6l-1 8 8-10h-6z\"/>",
+        "title": "PoE+ Output",
+        "text": "Up to 25 W can be supplied on a PoE+ port, within a total budget of up to 46 W."
+      },
+      {
+        "icon": "<path d=\"M9 3v5M15 3v5M7 8h10v3a5 5 0 0 1-10 0z\"/><path d=\"M12 16v5\"/>",
+        "title": "PoE++ Input",
+        "text": "A PoE++ source powers the switch, and a 60 W PoE adapter gives the full 46 W budget."
+      }
+    ]
+  },
+  "perf": {
+    "tag": "Performance & Scale",
+    "heading": "Speed & Capacity\n for Small Installations",
+    "highlightLast": 3,
+    "subhead": "Its switching capacity is 10 Gbps across five Gigabit ports. It can carry 1,000 VLANs.",
+    "groups": [
+      {
+        "label": "Speed",
+        "stats": [
+          {
+            "value": "10 Gbps",
+            "label": "Switching capacity"
+          },
+          {
+            "value": "5 Gbps",
+            "label": "Total non-blocking throughput"
+          },
+          {
+            "value": "7 Mpps",
+            "label": "Forwarding rate"
+          }
+        ]
+      },
+      {
+        "label": "Network Scale",
+        "stats": [
+          {
+            "value": "1,000",
+            "label": "Supported VLANs"
+          },
+          {
+            "value": "2,000",
+            "label": "MAC address table size"
+          }
+        ]
+      }
+    ]
+  },
+  "features": {
+    "tag": "Network Features",
+    "heading": "Simple Port Management Tools",
+    "highlightLast": 3,
+    "subhead": "A short list of Layer 2 features covers the basics, configured through UniFi Network.",
+    "items": [
+      {
+        "icon": "<path d=\"M3 7h13M3 12h18M3 17h9\"/><path d=\"m14 4 3 3-3 3\"/>",
+        "title": "Traffic Limits",
+        "description": "Bandwidth is shaped with egress limits and flow control. Jumbo frames can be enabled."
+      },
+      {
+        "icon": "<path d=\"M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6S2 12 2 12z\"/><circle cx=\"12\" cy=\"12\" r=\"2.5\"/>",
+        "title": "Isolation & Mirroring",
+        "description": "Port isolation separates connected devices. Traffic on one port can be mirrored to another for inspection."
+      }
+    ]
+  },
+  "specs": {
+    "tag": "Specifications",
+    "heading": "USW-Flex at a Glance",
+    "highlightLast": 3,
+    "subhead": "Below are the published Flex specifications, grouped into overview, performance, features, hardware and software.",
+    "note": "Performance figures are the maximum published values for the Flex.",
+    "datasheet": "/assets/datasheets/ubiquiti/switches/Ubiquiti_Flex_Data_Sheet.pdf",
+    "panes": [
+      {
+        "label": "Overview",
+        "columns": [
+          [
+            {
+              "title": "Overview",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Dimensions",
+                  "value": "122.5 × 107.1 × 28 mm; (4.8 × 4.2 × 1.1 in)"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "title": "Port Layout",
+              "open": true,
+              "rows": [
+                {
+                  "label": "1 GbE RJ45",
+                  "value": "5 (4 PoE+; 1 PoE++); (1G/100M/10M)"
+                },
+                {
+                  "label": "Max. PoE Output",
+                  "value": "Up to PoE+"
+                },
+                {
+                  "label": "Total PoE Availability",
+                  "value": "PoE++/60 W PoE adapter input: 46 W; PoE+ input: 20 W; PoE input: 8 W"
+                },
+                {
+                  "label": "Form Factor",
+                  "value": "Compact desktop, wall, pole"
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "label": "Performance",
+        "columns": [
+          [
+            {
+              "title": "Performance",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Switching Capacity",
+                  "value": "10 Gbps"
+                },
+                {
+                  "label": "Total Non-Blocking Throughput",
+                  "value": "5 Gbps"
+                },
+                {
+                  "label": "Forwarding Rate",
+                  "value": "7 Mpps"
+                },
+                {
+                  "label": "Supported VLANs",
+                  "value": "1,000"
+                },
+                {
+                  "label": "MAC Address Table Size",
+                  "value": "2,000"
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "label": "Layer 2 Features",
+        "columns": [
+          [
+            {
+              "title": "Layer 2 Features",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Egress Rate Limit",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Flow Control",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Port Isolation",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Port Mirroring",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Jumbo Frames",
+                  "value": "Supported"
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "label": "Hardware",
+        "columns": [
+          [
+            {
+              "title": "PoE Ports",
+              "open": true,
+              "rows": [
+                {
+                  "label": "PoE+",
+                  "value": "4"
+                },
+                {
+                  "label": "PoE++",
+                  "value": "1"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "title": "Max. PoE Wattage per Port by PSE",
+              "open": true,
+              "rows": [
+                {
+                  "label": "PoE+",
+                  "value": "25 W"
+                },
+                {
+                  "label": "Max. Power Consumption",
+                  "value": "5 W (Excluding PoE Output); 51 W (Including PoE Output)"
+                },
+                {
+                  "label": "Power Method",
+                  "value": "PoE++"
+                },
+                {
+                  "label": "Power Input Method",
+                  "value": "PoE"
+                },
+                {
+                  "label": "Supported Voltage Range",
+                  "value": "50–57 V PoE"
+                },
+                {
+                  "label": "Management",
+                  "value": "Ethernet"
+                },
+                {
+                  "label": "Heat Dissipation",
+                  "value": "17.1 BTU/hr (Excluding PoE Output)"
+                },
+                {
+                  "label": "Outdoor Ready",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Weight",
+                  "value": "230 g (8.1 oz)"
+                },
+                {
+                  "label": "ESD Protection",
+                  "value": "Air/contact: ± 16 kV"
+                },
+                {
+                  "label": "Ambient Operating Temperature",
+                  "value": "46 W PoE output: −40 to 55 °C (−40 to 131 °F); 25 W PoE output: −40 to 65 °C (−40 to 149 °F)"
+                },
+                {
+                  "label": "Ambient Operating Humidity",
+                  "value": "5 to 95% noncondensing"
+                },
+                {
+                  "label": "NDAA Compliant",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Certifications",
+                  "value": "CE, FCC, IC, Anatel: 14502–20–08356"
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "label": "Software",
+        "columns": [
+          [
+            {
+              "title": "Software",
+              "open": true,
+              "rows": [
+                {
+                  "label": "UniFi Network",
+                  "value": "Version 5.10.3 and later"
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  "accessories": {
+    "tag": "Optional Accessories",
+    "heading": "Enclosures & a Table Stand",
+    "highlightLast": 4,
+    "subhead": "Outdoor housings and a desk stand extend the installation options for the Flex.",
+    "items": [
+      {
+        "image": "/assets/images/ubiquiti/switches/ubiquiti-usw-flex-unifi-flex-utility-enclosure.webp",
+        "alt": "UniFi Flex Utility enclosure",
+        "title": "Flex Utility",
+        "text": "Designed for the Switch Flex, this weatherproof outdoor enclosure includes an adapter.",
+        "enquire": true
+      },
+      {
+        "image": "/assets/images/ubiquiti/switches/ubiquiti-usw-flex-2-5g-8-poe-unifi-flex-utility-pro-outdoor-enclosure.webp",
+        "alt": "UniFi Flex Utility Pro housing",
+        "title": "Flex Utility Pro",
+        "text": "This IPX6 housing mounts on walls or poles and protects the switch outdoors.",
+        "enquire": true
+      },
+      {
+        "image": "/assets/images/ubiquiti/switches/ubiquiti-usw-flex-2-5g-8-poe-unifi-junction-utility-steel-enclosure.webp",
+        "alt": "UniFi Junction Utility box",
+        "title": "Junction Utility",
+        "text": "Switches and accessories fit inside this IP55 steel box, indoors or outdoors.",
+        "enquire": true
+      },
+      {
+        "image": "/assets/images/ubiquiti/switches/ubiquiti-usw-flex-2-5g-8-poe-unifi-universal-table-stand.webp",
+        "alt": "Universal Table Stand for compact UniFi devices",
+        "title": "Universal Table Stand",
+        "text": "Keep the switch standing upright on a desk with this clamp stand.",
+        "enquire": true
+      }
+    ]
+  },
+  "faq": {
+    "tag": "FAQs",
+    "heading": "Common Questions on the Flex",
+    "highlightLast": 2,
+    "items": [
+      {
+        "question": "How is the Flex powered?",
+        "answer": "It runs on PoE++ input, supplied either by a PoE++ switch port or by a 60 W PoE adapter."
+      },
+      {
+        "question": "What PoE output is available?",
+        "answer": "Output depends on the input: 46 W with PoE++ or a 60 W PoE adapter, 20 W with PoE+ and 8 W with PoE."
+      },
+      {
+        "question": "What is the output of a PoE+ port?",
+        "answer": "Each of the four PoE+ output ports can supply up to 25 W, within the total budget set by the power input."
+      },
+      {
+        "question": "Can it be used outdoors?",
+        "answer": "Yes. The Flex is outdoor ready, and the Flex Utility and Flex Utility Pro enclosures are available for outdoor installs."
+      },
+      {
+        "question": "What temperature range applies?",
+        "answer": "With 46 W of PoE output it works at −40 to 55 °C (−40 to 131 °F), and with 25 W at −40 to 65 °C (−40 to 149 °F)."
+      },
+      {
+        "question": "How can it be mounted?",
+        "answer": "Desktop, wall and pole mounting are all supported for its 122.5 × 107.1 × 28 mm body."
+      },
+      {
+        "question": "What does it weigh?",
+        "answer": "Weighing just 230 g, the Flex draws at most 5 W, or 51 W including PoE output."
+      },
+      {
+        "question": "Are licence renewals part of GS IT's service?",
+        "answer": "Tracking, reminders and renewals are included in our standard service. Warranty claims also go to Ubiquiti through GS IT."
+      }
+    ]
+  },
+  "related": {
+    "tag": "Related Products",
+    "heading": "More Flex & Lite Switches",
+    "highlightLast": 3,
+    "subhead": "These are other small UniFi switches with different speeds and power options.",
+    "items": [
+      {
+        "slug": "usw-flex-mini",
+        "title": "Flex Mini",
+        "text": "Compact Series",
+        "image": "/assets/images/ubiquiti/switches/ubiquiti-flex-mini.webp"
+      },
+      {
+        "slug": "usw-lite-8-poe",
+        "title": "Lite 8 PoE",
+        "text": "Compact Series",
+        "image": "/assets/images/ubiquiti/switches/ubiquiti-lite-8-poe.webp"
+      },
+      {
+        "slug": "usw-flex-2-5g-8-poe",
+        "title": "Flex 2.5G PoE",
+        "text": "Compact Series",
+        "image": "/assets/images/ubiquiti/switches/ubiquiti-flex-2-5g-poe.webp"
+      },
+      {
+        "slug": "usw-flex-2-5g-8",
+        "title": "Flex 2.5G",
+        "text": "Compact Series",
+        "image": "/assets/images/ubiquiti/switches/ubiquiti-flex-2-5g.webp"
+      }
+    ]
+  },
+  "enquiry": {
+    "heading": "Get a quote\n for the Flex",
+    "highlightLast": 3
+  }
+}
