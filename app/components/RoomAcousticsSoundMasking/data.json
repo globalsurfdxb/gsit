@@ -1,0 +1,380 @@
+{
+  "bannerData": {
+    "tag": "Room Acoustics and Sound Masking Solutions",
+    "heading": "Quieter Rooms, Clearer Conversations \n Built to Keep Every Space in Focus",
+    "highlightLast": 7,
+    "description": "Design acoustically balanced offices, meeting rooms, and open workspaces with room acoustic treatment and sound masking solutions planned around how your teams work and communicate.",
+    "backgroundImage": "/assets/images/room-acoustics-solutions/banner.jpeg",
+    "mobbanner": "/assets/images/room-acoustics-solutions/mob-banner.jpeg",
+    "buttons": [
+      {
+        "text": "Explore our solutions",
+        "icon": "ArrowRight",
+        "bgButton": "bg-primary",
+        "dark": true,
+        "href": "#solutions"
+      },
+      {
+        "text": "Talk to an expert",
+        "icon": "ArrowRight",
+        "hoverScroll": true,
+        "bgButton": "bg-white",
+        "dark": false,
+        "href": "#contact"
+      }
+    ],
+    "points": [
+      {
+        "value": "{years}+ Years",
+        "desc": "UAE Industry Experience"
+      },
+      {
+        "value": "Multi-Zone",
+        "desc": "Acoustic & Sound Masking"
+      },
+      {
+        "value": "Speech Privacy",
+        "desc": "Reduced Conversation Distractions"
+      },
+      {
+        "value": "Custom Design",
+        "desc": "Space-Specific Acoustic Solutions"
+      }
+    ]
+  },
+  "solutionsData": {
+    "tag": "Room Acoustics & Sound Masking Solutions",
+    "heading": "One Acoustic Environment \n for Every Space in Your Business",
+    "highlightLast": 6,
+    "subhead": "Open offices, glass walled meeting rooms, and busy floor plans can make speech hard to control, whether that means too much noise or not enough privacy. GS IT combines room acoustic treatment with sound masking technology to help you manage both, without disrupting how your space looks or how your teams work.",
+    "items": [
+      {
+        "image": "/assets/images/room-acoustics-solutions/masking-solutions1.jpeg",
+        "imageAlt": "Acoustic wall panel being fitted in an office",
+        "title": "Room Acoustic Treatment",
+        "description": "Acoustic wall panels, ceiling treatments, baffles and other sound-absorbing solutions."
+      },
+      {
+        "image": "/assets/images/room-acoustics-solutions/masking-solutions2.jpeg",
+        "imageAlt": "Office corridor with a sound masking system installed",
+        "title": "Sound Masking Systems",
+        "description": "Background sound systems designed to reduce speech intelligibility and improve privacy."
+      },
+      {
+        "image": "/assets/images/room-acoustics-solutions/masking-solutions3.jpeg",
+        "imageAlt": "Hexagonal acoustic panels on a lounge wall",
+        "title": "Soundproofing & Noise Isolation",
+        "description": "Solutions for reducing sound transmission through walls, ceilings, floors, doors and partitions."
+      },
+      {
+        "image": "/assets/images/room-acoustics-solutions/masking-solutions4.jpeg",
+        "imageAlt": "Glass-walled meeting room with acoustic glazing and doors",
+        "title": "Acoustic Glass & Doors",
+        "description": "Acoustic glazing and doors where external noise control or room-to-room privacy is required."
+      },
+      {
+        "image": "/assets/images/room-acoustics-solutions/masking-solutions5.jpeg",
+        "imageAlt": "Two enclosed acoustic booths with upholstered seating",
+        "title": "Acoustic Pods & Privacy Spaces",
+        "description": "Enclosed or semi-enclosed acoustic spaces for calls, focused work and private conversations."
+      },
+      {
+        "image": "/assets/images/room-acoustics-solutions/masking-solutions6.jpeg",
+        "imageAlt": "Acoustic consultant assessing an acoustic panel",
+        "title": "Acoustic Consultation & Assessment",
+        "description": "Assessments to identify noise, echo, reverberation and speech privacy challenges before selecting suitable acoustic solutions."
+      }
+    ]
+  },
+  "featuresData": {
+    "tag": "Features",
+    "heading": "Acoustic Solutions \n Built for Day to Day Business",
+    "highlightLast": 6,
+    "subhead": "A good acoustic environment is more than quiet walls. It should support how people work, meet, and communicate.",
+    "image": "/assets/images/room-acoustics-solutions/main.jpeg",
+    "imageAlt": "Open office with suspended acoustic ceiling clouds and soft seating",
+    "leftItems": [
+      {
+        "title": "Adaptive\nSound Masking",
+        "description": "Automatically adjust background sound levels to maintain consistent speech privacy as workplace activity and noise levels change."
+      },
+      {
+        "title": "Speech\nPrivacy",
+        "description": "Reduce the intelligibility of nearby conversations to help protect sensitive discussions in shared and open workspaces."
+      },
+      {
+        "title": "Aesthetic\nAcoustic Integration",
+        "description": "Integrate acoustic panels, ceiling baffles, and masking speakers into your interiors without compromising the workspace design."
+      }
+    ],
+    "rightItems": [
+      {
+        "title": "Zone-Based\nSound Control",
+        "description": "Configure and manage different masking levels across open offices, meeting rooms, private offices, and other areas."
+      },
+      {
+        "title": "Advanced\nReverberation Control",
+        "description": "Manage sound reflections and reverberation to improve speech clarity, meeting quality, and overall acoustic comfort."
+      },
+      {
+        "title": "Centralized\nNetwork Management",
+        "description": "Monitor and adjust connected sound masking systems centrally, making it easier to manage acoustic settings as spaces change."
+      }
+    ]
+  },
+  "deliverData": {
+    "tag": "How We Deliver It",
+    "heading": "From Noisy Space to \n Controlled Sound Environment",
+    "highlightLast": 3,
+    "subhead": "Improving room acoustics does not mean redesigning your office. We start with your existing space, understand what is affecting sound, and build the right combination of treatment and masking around it.",
+    "data": [
+      {
+        "number": "01",
+        "title": "Assess",
+        "description": "We survey your space, review layout, materials, glass surfaces, ceiling height, and current noise or privacy concerns."
+      },
+      {
+        "number": "02",
+        "title": "Plan",
+        "description": "We recommend the right mix of acoustic treatment, soundproofing, and sound masking based on how each room is used."
+      },
+      {
+        "number": "03",
+        "title": "Install",
+        "description": "Our team installs acoustic panels, ceiling baffles, isolation measures, and sound masking speakers with minimal disruption to your operations."
+      },
+      {
+        "number": "04",
+        "title": "Test",
+        "description": "Before handover, we measure reverberation, speech privacy, and masking sound levels to confirm the space performs as planned."
+      },
+      {
+        "number": "05",
+        "title": "Support",
+        "description": "After installation, GS IT remains available for adjustments, system tuning, and ongoing technical support as your space changes."
+      }
+    ]
+  },
+  "benefitsData": {
+    "tag": "Benefits",
+    "heading": "Why Businesses Invest in \n Room Acoustics & Sound Masking",
+    "highlightLast": 5,
+    "subhead": "Create quieter, more comfortable workspaces that support employee focus, clearer communication, privacy, productivity, and better everyday workplace experiences.",
+    "servicesData": [
+      {
+        "icon": "AudioLines",
+        "title": "Reduce Noise Distractions",
+        "description": "Minimize unwanted noise and echo to create a quieter, more focused workplace for employees.",
+        "featured": false,
+        "href": ""
+      },
+      {
+        "icon": "Ear",
+        "title": "Protect Confidential Conversations",
+        "description": "Improve speech privacy in meeting rooms, HR offices, and consultation areas with acoustic solutions.",
+        "featured": false,
+        "href": ""
+      },
+      {
+        "icon": "Phone",
+        "title": "Improve Meeting & Call Quality",
+        "description": "Reduce echo and sound reflections for clearer conversations during meetings, calls, and video conferences.",
+        "featured": false,
+        "href": ""
+      },
+      {
+        "icon": "LayoutGrid",
+        "title": "Support Open Office Layouts",
+        "description": "Reduce distractions and improve privacy while keeping open-plan workspaces collaborative, flexible, and comfortable.",
+        "featured": false,
+        "href": ""
+      },
+      {
+        "icon": "Headset",
+        "title": "Support Compliance Requirements",
+        "description": "Address acoustic, privacy, and noise considerations across healthcare, financial, and other regulated environments.",
+        "featured": false,
+        "href": ""
+      },
+      {
+        "icon": "HeartHandshake",
+        "title": "Improve Workplace Comfort",
+        "description": "Create a more comfortable work environment by controlling excessive noise, echo, and reverberation throughout the space.",
+        "featured": false,
+        "href": ""
+      }
+    ]
+  },
+  "useCasesData": {
+    "tag": "Use Cases",
+    "heading": "Acoustic Solutions for \n Different Business Environments",
+    "highlightLast": 3,
+    "subhead": "Room acoustic treatment and sound masking can support businesses with quite different sound and privacy requirements.",
+    "data": [
+      {
+        "icon": "UserStar",
+        "title": "Public Safety & Policing",
+        "description": "Coordinate surveillance, incident monitoring, and emergency response communication. ",
+        "href": ""
+      },
+      {
+        "icon": "Siren",
+        "title": "Emergency Operations Centers",
+        "description": "Connect response teams and systems for coordinated emergency management. ",
+        "href": ""
+      },
+      {
+        "icon": "TrafficCone",
+        "title": "Traffic & Transport Operations",
+        "description": "Monitor traffic, coordinate transport networks, and manage operations. ",
+        "href": ""
+      },
+      {
+        "icon": "Zap",
+        "title": "Utilities & Energy",
+        "description": "Monitor infrastructure, track services, and coordinate operational responses. ",
+        "href": ""
+      },
+      {
+        "icon": "GlobeLock",
+        "title": "Network & Security Operations",
+        "description": "Centralize network monitoring, security alerts, and incident response.",
+        "href": ""
+      },
+      {
+        "icon": "Plane",
+        "title": "Airports & Logistics",
+        "description": "Coordinate airport operations, logistics, and communication across facilities.",
+        "href": ""
+      },
+      {
+        "icon": "HeartPulse",
+        "title": "Healthcare & Campus Facilities",
+        "description": "Manage facility monitoring, security, and communication across campuses.",
+        "href": ""
+      }
+    ],
+    "industryCTA": {
+      "title": "Your Environment",
+      "description": "Have a specific acoustic challenge? Tell us about your space and requirements.",
+      "href": "#contact"
+    }
+  },
+  "whyData": {
+    "tag": "Why GS IT",
+    "heading": "Acoustic Solutions \n Planned Around Your Business",
+    "highlightLast": 4,
+    "subhead": "With {years}+ years of UAE experience, GS IT brings acoustic treatment, sound masking, and wider IT and AV expertise together to deliver spaces that sound as good as they look, today and as your business grows.",
+    "points": [
+      {
+        "title": "Built Around Your Space",
+        "description": "We assess your layout, materials, and how each room is used before recommending a solution, rather than offering a one-size-fits-all package."
+      },
+      {
+        "title": "Works With Your Existing Interior",
+        "description": "Acoustic panels, baffles, and masking speakers are selected and finished to fit your existing design instead of working against it."
+      },
+      {
+        "title": "Help From Design to Installation",
+        "description": "From acoustic assessment to panel installation and masking system configuration, GS IT manages the technical details from start to finish."
+      },
+      {
+        "title": "Consistent Sound, Room to Room",
+        "description": "We plan zone-based masking and treatment, so acoustic performance stays consistent across departments and floors."
+      },
+      {
+        "title": "Easy to Scale as You Grow",
+        "description": "Add treatment or masking coverage to new rooms, floors, or branches as your space and team continue to grow."
+      },
+      {
+        "title": "One IT Partner, Beyond Acoustics",
+        "description": "Your acoustic environment is part of a larger technology setup. GS IT can bring together AV, network, voice, and IT requirements under one technology partner."
+      }
+    ]
+  },
+  "reviewsHeader": {
+    "tag": "Client Reviews",
+    "heading": "Trusted by \n 1,500+ Dubai Businesses",
+    "highlightLast": 3
+  },
+  "partnersHeader": {
+    "tag": "Our Partners",
+    "heading": "Brands We Integrate",
+    "highlightLast": 1
+  },
+  "partnersLogos": [
+    {
+      "src": "/assets/images/partners/barco.svg",
+      "alt": "Barco"
+    },
+    {
+      "src": "/assets/images/video-conf/tech-partner/samsung.svg",
+      "alt": "Samsung"
+    },
+    {
+      "src": "/assets/images/video-conf/tech-partner/sharp-nec.svg",
+      "alt": "Sharp NEC"
+    },
+    {
+      "src": "/assets/images/video-conf/tech-partner/lg.svg",
+      "alt": "LG"
+    }
+  ],
+  "ctaData": {
+    "backgroundImage": "/assets/images/room-acoustics-solutions/cta-banner.jpeg",
+    "mobbanner": "/assets/images/room-acoustics-solutions/cta-mob.jpeg",
+    "tag": "",
+    "heading": "Ready to Create a Quieter, More \n Productive Workspace?",
+    "highlightLast": 8,
+    "description": "Get the right room acoustic and sound masking solution for your business with GS IT.",
+    "cta": "Get Consultation",
+    "ctaHref": "mailto:hello@gs-it.ae"
+  },
+  "faqHeaderData": {
+    "tag": "FAQs",
+    "heading": "Frequently Asked Questions",
+    "highlightLast": 3,
+    "faqData": [
+      {
+        "question": "What is the difference between room acoustic treatment and sound masking?",
+        "answer": "Room acoustic treatment controls how sound behaves inside a room, reducing echo and reverberation using panels, baffles, and absorptive materials. Sound masking adds a subtle background sound to reduce how well nearby conversations can be overheard. GS IT can plan and combine both depending on your space."
+      },
+      {
+        "question": "What is the difference between soundproofing and acoustic treatment?",
+        "answer": "Soundproofing prevents sound from entering or leaving a room, while acoustic treatment improves the sound quality and clarity within the room. GS IT provides both, depending on whether the concern is external noise, internal echo, or both."
+      },
+      {
+        "question": "Do sound masking systems work in open-plan offices?",
+        "answer": "Yes. Sound masking is commonly used in open-plan offices to reduce speech intelligibility between desks and improve concentration and privacy. GS IT can design a masking layout suited to your floor plan and seating arrangement."
+      },
+      {
+        "question": "Will acoustic panels change how our office looks?",
+        "answer": "Acoustic panels, baffles, and masking speakers are available in a range of finishes, colors, and mounting styles, allowing them to blend into your existing interior rather than stand out. GS IT selects options based on your design requirements."
+      },
+      {
+        "question": "Can acoustic treatment help with glass-walled meeting rooms?",
+        "answer": "Yes. Glass surfaces reflect sound and can cause excessive reverberation. GS IT can recommend targeted acoustic panel placement and treatment to improve speech clarity without removing the glass design."
+      },
+      {
+        "question": "How is a sound masking system installed?",
+        "answer": "Sound masking speakers are typically installed above the ceiling or within ceiling tiles and connected through a wired or wireless network, allowing sound levels to be tuned and adjusted by zone. GS IT handles installation, configuration, and tuning."
+      },
+      {
+        "question": "Can these solutions support compliance or confidentiality requirements?",
+        "answer": "Room acoustic treatment and sound masking can support speech privacy needs in environments such as healthcare, financial services, and HR offices. GS IT can plan a solution around your specific privacy or compliance considerations."
+      },
+      {
+        "question": "Is room acoustic treatment suitable for small offices as well as large buildings?",
+        "answer": "Yes. Acoustic solutions can be scaled from a single meeting room to multiple floors or branches. GS IT can start with the areas that need it most and expand coverage as requirements grow."
+      },
+      {
+        "question": "How long does installation typically take?",
+        "answer": "Duration depends on the scope of the project. A single room may take a day or two, while larger commercial installations across multiple floors may take longer. GS IT provides a timeline as part of the assessment and planning stage."
+      },
+      {
+        "question": "How can GS IT help with room acoustics and sound masking?",
+        "answer": "GS IT provides support across acoustic assessment, solution planning, panel and masking system installation, testing, and ongoing support. The solution can be planned around your existing layout, interior design, and business requirements."
+      }
+    ]
+  }
+}

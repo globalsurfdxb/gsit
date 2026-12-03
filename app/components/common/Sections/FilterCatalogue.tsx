@@ -17,12 +17,13 @@ export interface FilterGroup {
 }
 
 export interface FilterProduct {
+  id?: string; // anchor on the card, e.g. for structured-data links to #samsung-hu8000f
   tag: string;
   extraTags?: string[]; // more chips beside the main tag, e.g. "As a service"
   title: string;
   description: string;
   image: string;
-  href: string;
+  href?: string; // product page; without one the card shows no product link, only the Enquire button
   specs: { label: string; value: string }[];
   filters: Record<string, string[]>; // group key -> matching option values
   enquireHref?: string; // per-card Enquire link, overrides the section's enquireHref
@@ -39,6 +40,7 @@ export interface FilterCatalogueData {
   groups: FilterGroup[];
   products: FilterProduct[];
   linkLabel?: string; // card link text, defaults to "View product"
+  enquireLabel?: string; // card enquire button text, defaults to "Enquire"
   // Optional "need help?" card, always shown after the products
   helpCard?: { tag: string; title: string; text: string; image?: string; imageHref?: string; button: { text: string; href: string } }; // image optional: text-only card without it
   // Optional segmented buttons above the results that pick one option of a group (or none for "all")
@@ -125,11 +127,18 @@ export default function FilterCatalogue({
   const renderCard = (p: FilterProduct) => (
     <article
       key={p.title}
+      id={p.id}
       className="flex min-w-0 flex-col overflow-hidden rounded-2xl border border-[#E5E5E5] bg-white transition-colors duration-300 hover:border-primary/40"
     >
-      <Link href={p.href} tabIndex={-1} aria-hidden="true" className={`relative block ${imageAspect} border-b border-[#E5E5E5] bg-[#e3e6ea]`}>
-        <Image src={p.image} alt="" fill sizes="(min-width: 1280px) 30vw, (min-width: 640px) 50vw, 100vw" className="object-cover" />
-      </Link>
+      {p.href ? (
+        <Link href={p.href} tabIndex={-1} aria-hidden="true" className={`relative block ${imageAspect} border-b border-[#E5E5E5] bg-[#e3e6ea]`}>
+          <Image src={p.image} alt="" fill sizes="(min-width: 1280px) 30vw, (min-width: 640px) 50vw, 100vw" className="object-cover" />
+        </Link>
+      ) : (
+        <div className={`relative block ${imageAspect} border-b border-[#E5E5E5] bg-white`}>
+          <Image src={p.image} alt={p.title} fill sizes="(min-width: 1280px) 30vw, (min-width: 640px) 50vw, 100vw" className="object-contain" />
+        </div>
+      )}
       <div className="flex flex-1 flex-col gap-2.5 px-5 pb-[22px] pt-[18px]">
         <div className="flex flex-wrap gap-1.5">
           {[p.tag, ...(p.extraTags ?? [])].map((t) => (
@@ -137,9 +146,13 @@ export default function FilterCatalogue({
           ))}
         </div>
         <h3 className="text-[19px] font-medium leading-[1.3] tracking-[-1%] text-[#1a1a1a]">
-          <Link href={p.href} className="transition-colors hover:text-primary">
-            {p.title}
-          </Link>
+          {p.href ? (
+            <Link href={p.href} className="transition-colors hover:text-primary">
+              {p.title}
+            </Link>
+          ) : (
+            p.title
+          )}
         </h3>
         <p className="text-[14.5px] leading-[1.55] text-paragraph">{p.description}</p>
         <dl className="mt-0.5 grid gap-1.5 border-t border-[#E5E5E5] pt-3 text-14">
@@ -151,15 +164,17 @@ export default function FilterCatalogue({
           ))}
         </dl>
         <div className="mt-auto flex items-center justify-between gap-3 pt-2.5">
-          <Link href={p.href} className="group inline-flex items-center gap-1.5 text-[14.5px] font-medium text-primary hover:underline">
-            {data.linkLabel ?? "View product"}
-            <ArrowRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1" strokeWidth={1} aria-hidden="true" />
-          </Link>
+          {p.href && (
+            <Link href={p.href} className="group inline-flex items-center gap-1.5 text-[14.5px] font-medium text-primary hover:underline">
+              {data.linkLabel ?? "View product"}
+              <ArrowRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1" strokeWidth={1} aria-hidden="true" />
+            </Link>
+          )}
           <Link
             href={p.enquireHref ?? enquireHref}
             className="rounded-full border border-primary px-3.5 py-1.5 text-[14px] font-medium text-primary transition-colors duration-300 hover:bg-bgF5F9FC"
           >
-            Enquire
+            {data.enquireLabel ?? "Enquire"}
           </Link>
         </div>
       </div>

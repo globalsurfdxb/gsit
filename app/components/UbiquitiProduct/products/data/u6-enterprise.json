@@ -1,0 +1,732 @@
+{
+  "kind": "wifi",
+  "slug": "u6-enterprise",
+  "name": "Ubiquiti U6 Enterprise",
+  "short": "U6 Enterprise",
+  "model": "U6 Enterprise",
+  "seo": {
+    "title": "Ubiquiti U6 Enterprise WiFi 6E Access Point in Dubai | GS IT",
+    "description": "For 6 GHz operation in the UAE, the U6 Enterprise needs UniFi Network 8.2.93 or later. Supplied and configured in Dubai and across the UAE by GS IT.",
+    "imageAlt": "Ubiquiti U6 Enterprise shown head-on"
+  },
+  "hero": {
+    "tag": "Flagship WiFi 6E Access Point",
+    "description": "For 6 GHz operation in the UAE, the U6 Enterprise needs UniFi Network 8.2.93 or later.",
+    "gallery": [
+      {
+        "src": "/assets/images/ubiquiti/wifi/ubiquiti-u6-enterprise-shown-head-on.webp",
+        "alt": "Ubiquiti U6 Enterprise shown head-on"
+      },
+      {
+        "src": "/assets/images/ubiquiti/wifi/ubiquiti-u6-enterprise-angled-away-from-the-viewer.webp",
+        "alt": "Ubiquiti U6 Enterprise angled away from the viewer"
+      },
+      {
+        "src": "/assets/images/ubiquiti/wifi/ubiquiti-u6-enterprise-from-the-edge.webp",
+        "alt": "Ubiquiti U6 Enterprise from the edge"
+      },
+      {
+        "src": "/assets/images/ubiquiti/wifi/ubiquiti-u6-enterprise-mounting-face-of-the-ubiquiti-u6-enterprise.webp",
+        "alt": "Mounting face of the Ubiquiti U6 Enterprise"
+      }
+    ],
+    "keys": [
+      {
+        "label": "WiFi standard",
+        "value": "WiFi 6E"
+      },
+      {
+        "label": "Spatial streams",
+        "value": "10"
+      },
+      {
+        "label": "Coverage area",
+        "value": "140 m² (1,500 ft²)"
+      },
+      {
+        "label": "Max. client count",
+        "value": "600+"
+      },
+      {
+        "label": "Uplink",
+        "value": "2.5 GbE"
+      },
+      {
+        "label": "Power method",
+        "value": "PoE+"
+      }
+    ],
+    "about": [
+      {
+        "label": "Pro Mount in the Box",
+        "text": "Ceiling and wall installs are handled by the included Pro Mount."
+      },
+      {
+        "label": "Bluetooth Management",
+        "text": "Management works over Ethernet or Bluetooth."
+      },
+      {
+        "label": "Heat Tolerance to 60 °C",
+        "text": "It can operate in ambient temperatures up to 60 °C (140 °F)."
+      }
+    ]
+  },
+  "bands": {
+    "tag": "Radio Performance",
+    "heading": "How Fast\n Each Band Can Go",
+    "highlightLast": 4,
+    "subhead": "The 6 GHz and 5 GHz radios share the same 4.8 Gbps published peak.",
+    "bands": [
+      {
+        "band": "6 GHz",
+        "rate": "4.8 Gbps",
+        "rateLabel": "Max. data rate at 160 MHz",
+        "use": "Suits recent phones, laptops and tablets made for WiFi 6E or WiFi 7.",
+        "specs": [
+          {
+            "label": "Antenna gain",
+            "value": "6 dBi"
+          },
+          {
+            "label": "Max. TX power",
+            "value": "26 dBm"
+          },
+          {
+            "label": "Max. BSSIDs",
+            "value": "8"
+          }
+        ],
+        "mimo": "4 × 4 MU-MIMO",
+        "main": true
+      },
+      {
+        "band": "5 GHz",
+        "rate": "4.8 Gbps",
+        "rateLabel": "Max. data rate at 160 MHz",
+        "use": "Connects most WiFi 5 and WiFi 6 devices that cannot use 6 GHz.",
+        "specs": [
+          {
+            "label": "Antenna gain",
+            "value": "5.3 dBi"
+          },
+          {
+            "label": "Max. TX power",
+            "value": "26 dBm"
+          },
+          {
+            "label": "Max. BSSIDs",
+            "value": "8"
+          }
+        ],
+        "mimo": "4 × 4 MU-MIMO"
+      },
+      {
+        "band": "2.4 GHz",
+        "rate": "573.5 Mbps",
+        "rateLabel": "Max. data rate at 40 MHz",
+        "use": "Supports legacy WiFi 4 devices and simple gadgets limited to 2.4 GHz.",
+        "specs": [
+          {
+            "label": "Antenna gain",
+            "value": "3.2 dBi"
+          },
+          {
+            "label": "Max. TX power",
+            "value": "22 dBm"
+          },
+          {
+            "label": "Max. BSSIDs",
+            "value": "8"
+          }
+        ],
+        "mimo": "2 × 2 MU-MIMO"
+      }
+    ],
+    "note": "Each figure above is a published maximum for its band. Real-world throughput depends on client devices and the site."
+  },
+  "design": {
+    "tag": "Design & Connections",
+    "heading": "PoE+ Power\n & a 2.5 GbE Uplink",
+    "highlightLast": 5,
+    "background": "/assets/images/ubiquiti/wifi/ubiquiti-wifi-section-background.webp",
+    "paragraphs": [
+      "Network data and PoE+ power enter through one RJ45 port."
+    ],
+    "media": [
+      {
+        "image": "/assets/images/ubiquiti/wifi/ubiquiti-u6-enterprise-from-below-with-its-1-2-5-gbe-rj45-port.webp",
+        "alt": "Ubiquiti U6 Enterprise from below with its 1/2.5 GbE RJ45 port",
+        "width": 1000,
+        "height": 644,
+        "leads": [
+          {
+            "text": "1/2.5 GbE RJ45 port",
+            "top": "62.7%",
+            "left": "49.3%"
+          }
+        ]
+      }
+    ],
+    "ports": [
+      {
+        "value": "2.5 GbE",
+        "label": "Maximum uplink speed"
+      },
+      {
+        "value": "1 GbE",
+        "label": "Lower link speed it accepts"
+      }
+    ],
+    "list": [
+      {
+        "text": "At most it consumes 22 W, over a 44–57 V DC range."
+      },
+      {
+        "text": "The housing is polycarbonate with aluminum."
+      },
+      {
+        "text": "Its mount is stainless steel (SUS304)."
+      },
+      {
+        "text": "Weight is 960 g (2.1 lb), or 1.1 kg (2.4 lb) with the mount."
+      },
+      {
+        "text": "System LED colours are white and blue."
+      }
+    ]
+  },
+  "features": {
+    "tag": "Wireless Features",
+    "heading": "Guiding Clients\n Onto the Right Band",
+    "highlightLast": 4,
+    "subhead": "Roaming support and band control are both managed in UniFi Network.",
+    "items": [
+      {
+        "icon": "<path d=\"M4 17h11M4 17l3-3M4 17l3 3\"/><path d=\"M20 7H9M20 7l-3-3M20 7l-3 3\"/>",
+        "title": "802.11r, k & v",
+        "description": "All three roaming standards are supported to help devices move between access points."
+      },
+      {
+        "icon": "<path d=\"M3 6h18M3 12h12M3 18h6\"/><path d=\"m17 15 3 3-3 3\"/>",
+        "title": "Band Steering",
+        "description": "Clients that support several bands can be shifted to another band."
+      },
+      {
+        "icon": "<path d=\"M2 9a15 15 0 0 1 20 0M5.5 12.5a10 10 0 0 1 13 0M9 16a5 5 0 0 1 6 0\"/><circle cx=\"12\" cy=\"19\" r=\"1\"/>",
+        "title": "6 GHz Radio",
+        "description": "A 4 × 4 radio on 6 GHz serves WiFi 6E clients."
+      },
+      {
+        "icon": "<path d=\"M3 20V10M8 20V4M13 20v-7M18 20V8\"/>",
+        "title": "Advanced Radio Management",
+        "description": "Its radios support Advanced Radio Management."
+      },
+      {
+        "icon": "<circle cx=\"5\" cy=\"12\" r=\"2.5\"/><circle cx=\"19\" cy=\"6\" r=\"2.5\"/><circle cx=\"19\" cy=\"18\" r=\"2.5\"/><path d=\"m7.3 11 9.4-4M7.3 13l9.4 4\"/>",
+        "title": "Wireless Meshing",
+        "description": "Meshing offers a wireless uplink once the unit is powered."
+      },
+      {
+        "icon": "<circle cx=\"12\" cy=\"10\" r=\"3\"/><path d=\"M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z\"/>",
+        "title": "8 BSSIDs per Radio",
+        "description": "Up to 8 BSSIDs are available on each radio."
+      }
+    ]
+  },
+  "policies": {
+    "tag": "Guest Access & Policies",
+    "heading": "Portal Logins\n Beside Per-SSID Rules",
+    "highlightLast": 3,
+    "subhead": "Visitor logins and staff network rules are configured separately for each SSID.",
+    "cards": [
+      {
+        "kicker": "Captive hotspot portal",
+        "title": "Visitor Login Methods",
+        "items": [
+          "A custom-branded landing page can welcome visitors.",
+          "Voucher authentication is one available login method.",
+          "Payment-based authentication supports charging for WiFi.",
+          "Shared-password logins are also supported.",
+          "Third-party login pages can run on an external portal server."
+        ]
+      },
+      {
+        "kicker": "Network policies",
+        "title": "SSID-Level Safeguards",
+        "items": [
+          "Guest network isolation separates visitor devices from the internal LAN.",
+          "PPSK allows a distinct key per user or group.",
+          "Client device isolation keeps neighbouring clients from reaching one another.",
+          "RADIUS over TLS (RadSec) protects authentication traffic.",
+          "VLANs can be assigned dynamically by RADIUS.",
+          "Throughput caps and WiFi schedules can be applied network by network.",
+          "Passpoint (Hotspot 2.0) enables automatic sign-in on compatible devices."
+        ]
+      }
+    ]
+  },
+  "specs": {
+    "tag": "Specifications",
+    "heading": "Documented Detail\n for the U6 Enterprise",
+    "highlightLast": 4,
+    "subhead": "Plan PoE+ budgets and mounting loads using the figures below.",
+    "note": "Performance figures are the maximum published values for the U6 Enterprise.",
+    "datasheet": "/assets/datasheets/ubiquiti/wifi/Ubiquiti_U6_Enterprise_Data_Sheet.pdf",
+    "panes": [
+      {
+        "label": "Overview",
+        "columns": [
+          [
+            {
+              "title": "Overview",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Dimensions",
+                  "value": "⌀220 × 48 mm (⌀8.7 × 1.9 in)"
+                },
+                {
+                  "label": "WiFi Standard",
+                  "value": "WiFi 6E"
+                },
+                {
+                  "label": "Spatial Streams",
+                  "value": "10"
+                },
+                {
+                  "label": "Coverage Area",
+                  "value": "140 m² (1,500 ft²)"
+                },
+                {
+                  "label": "Max. Client Count",
+                  "value": "600+"
+                },
+                {
+                  "label": "Uplink",
+                  "value": "2.5 GbE"
+                },
+                {
+                  "label": "Mounting",
+                  "value": "Ceiling, Wall (Pro Mount included)"
+                },
+                {
+                  "label": "Power Method",
+                  "value": "PoE+"
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "label": "Performance",
+        "columns": [
+          [
+            {
+              "title": "MIMO",
+              "open": true,
+              "rows": [
+                {
+                  "label": "6 GHz",
+                  "value": "4 × 4 (DL/UL MU-MIMO)"
+                },
+                {
+                  "label": "5 GHz",
+                  "value": "4 × 4 (DL/UL MU-MIMO)"
+                },
+                {
+                  "label": "2.4 GHz",
+                  "value": "2 × 2 (DL/UL MU-MIMO)"
+                }
+              ]
+            },
+            {
+              "title": "Max. Data Rate",
+              "open": true,
+              "rows": [
+                {
+                  "label": "6 GHz",
+                  "value": "4.8 Gbps (BW160)"
+                },
+                {
+                  "label": "5 GHz",
+                  "value": "4.8 Gbps (BW160)"
+                },
+                {
+                  "label": "2.4 GHz",
+                  "value": "573.5 Mbps (BW40)"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "title": "Antenna Gain",
+              "open": true,
+              "rows": [
+                {
+                  "label": "6 GHz",
+                  "value": "6 dBi"
+                },
+                {
+                  "label": "5 GHz",
+                  "value": "5.3 dBi"
+                },
+                {
+                  "label": "2.4 GHz",
+                  "value": "3.2 dBi"
+                }
+              ]
+            },
+            {
+              "title": "Max. TX Power",
+              "open": true,
+              "rows": [
+                {
+                  "label": "6 GHz",
+                  "value": "26 dBm"
+                },
+                {
+                  "label": "5 GHz",
+                  "value": "26 dBm"
+                },
+                {
+                  "label": "2.4 GHz",
+                  "value": "22 dBm"
+                }
+              ]
+            },
+            {
+              "title": "Other",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Max. BSSIDs",
+                  "value": "8 per Radio"
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "label": "Supported Data Rates",
+        "columns": [
+          [
+            {
+              "title": "Supported Data Rates",
+              "open": true,
+              "rows": [
+                {
+                  "label": "802.11ax (WiFi 6/6E)",
+                  "value": "7.3 Mbps to 4.8 Gbps (MCS0 - MCS11 NSS1/2/3/4, HE 20/40/80/160)"
+                },
+                {
+                  "label": "802.11ac (WiFi 5)",
+                  "value": "6.5 Mbps to 3.4 Gbps (MCS0 - MCS9 NSS1/2/3/4, VHT 20/40/80/160)"
+                },
+                {
+                  "label": "802.11n",
+                  "value": "6.5 Mbps to 600 Mbps (MCS0 - MCS31, HT 20/40)"
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "label": "Features",
+        "columns": [
+          [
+            {
+              "title": "Features",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Wireless Meshing",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Band Steering",
+                  "value": "Supported"
+                },
+                {
+                  "label": "802.11v BSS Transition Management",
+                  "value": "Supported"
+                },
+                {
+                  "label": "802.11r Fast Roaming",
+                  "value": "Supported"
+                },
+                {
+                  "label": "802.11k Radio Resource Management (RRM)",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Advanced Radio Management",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Passpoint (Hotspot 2.0)",
+                  "value": "Supported"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "title": "Captive Hotspot Portal",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Custom Branding Landing Page",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Voucher Authentication",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Payment-Based Authentication",
+                  "value": "Supported"
+                },
+                {
+                  "label": "External Portal Server Support",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Password Authentication",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Guest Network Isolation",
+                  "value": "Supported"
+                }
+              ]
+            },
+            {
+              "title": "Network Policies",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Private Pre-Shared Key (PPSK)",
+                  "value": "Supported"
+                },
+                {
+                  "label": "WiFi Speed Limiting",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Client Device Isolation",
+                  "value": "Supported"
+                },
+                {
+                  "label": "WiFi Schedules",
+                  "value": "Supported"
+                },
+                {
+                  "label": "RADIUS over TLS (RadSec)",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Dynamic RADIUS-assigned VLAN",
+                  "value": "Supported"
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "label": "Hardware",
+        "columns": [
+          [
+            {
+              "title": "Hardware",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Max. Power Consumption",
+                  "value": "22 W"
+                },
+                {
+                  "label": "Supported Voltage Range",
+                  "value": "44–57 V DC"
+                },
+                {
+                  "label": "Networking Interface",
+                  "value": "(1) 1/2.5 GbE RJ45 port"
+                },
+                {
+                  "label": "Weight",
+                  "value": "Device: 960 g (2.1 lb); With mount: 1.1 kg (2.4 lb)"
+                },
+                {
+                  "label": "Management",
+                  "value": "Ethernet; Bluetooth"
+                },
+                {
+                  "label": "Enclosure Material",
+                  "value": "Polycarbonate, aluminum"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "title": "Hardware (cont.)",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Mount Material",
+                  "value": "Stainless steel (SUS304)"
+                },
+                {
+                  "label": "LEDs",
+                  "value": "System: White/Blue"
+                },
+                {
+                  "label": "Channel Bandwidth",
+                  "value": "HT 20/40, VHT 20/40/80/160, HE 20/40/80/160 (MHz)"
+                },
+                {
+                  "label": "Ambient Operating Temperature",
+                  "value": "−30 to 60 °C (−22 to 140 °F)"
+                },
+                {
+                  "label": "Ambient Operating Humidity",
+                  "value": "5 to 95% noncondensing"
+                },
+                {
+                  "label": "Certifications",
+                  "value": "CE"
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "label": "Software",
+        "columns": [
+          [
+            {
+              "title": "Software",
+              "open": true,
+              "rows": [
+                {
+                  "label": "UniFi Network",
+                  "value": "Version 6.0.45 and later"
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  "accessories": {
+    "tag": "Optional Accessories",
+    "heading": "Extra Mounts\n & a PoE+ Adapter",
+    "highlightLast": 4,
+    "subhead": "Sites without PoE+, or where an arm bracket is needed, can use these parts with the U6 Enterprise.",
+    "items": [
+      {
+        "image": "/assets/images/ubiquiti/wifi/ubiquiti-u6-enterprise-2-5g-poe-plus-adapter-30w-by-ubiquiti.webp",
+        "alt": "2.5G PoE+ Adapter (30W) by Ubiquiti",
+        "sku": "UACC-PoE+-2.5G",
+        "title": "2.5G PoE+ Adapter (30W)",
+        "text": "With a non-PoE switch, the adapter provides the PoE+ the U6 Enterprise requires."
+      },
+      {
+        "image": "/assets/images/ubiquiti/wifi/ubiquiti-u6-enterprise-ap-arm-mount-by-ubiquiti.webp",
+        "alt": "AP Arm Mount by Ubiquiti",
+        "sku": "UACC-AP-AM",
+        "title": "AP Arm Mount",
+        "text": "Use this bracket where an arm-style mount suits the position better."
+      },
+      {
+        "image": "/assets/images/ubiquiti/wifi/ubiquiti-u6-enterprise-flagship-ap-replacement-mounting-system-by-ubiquiti.webp",
+        "alt": "Flagship AP Replacement Mounting System by Ubiquiti",
+        "sku": "U-PRO-MP",
+        "title": "Flagship AP Replacement Mounting System",
+        "text": "This replacement plate fits where the original Pro Mount is missing or broken."
+      }
+    ]
+  },
+  "faq": {
+    "tag": "FAQs",
+    "heading": "U6 Enterprise Buyer Q&A",
+    "highlightLast": 2,
+    "items": [
+      {
+        "question": "Does the U6 Enterprise support 6 GHz in the UAE?",
+        "answer": "Yes. 6 GHz operation in the UAE is supported for indoor use with UniFi Network 8.2.93 or later."
+      },
+      {
+        "question": "Is it a WiFi 7 access point?",
+        "answer": "It is a WiFi 6E model, with 802.11ax on its 6, 5 and 2.4 GHz radios."
+      },
+      {
+        "question": "What kind of PoE does it need?",
+        "answer": "Plan for PoE+, as the access point can draw up to 22 W."
+      },
+      {
+        "question": "How many clients can it handle?",
+        "answer": "Expect a maximum client count of 600+ for a coverage area of 140 m² (1,500 ft²)."
+      },
+      {
+        "question": "How heavy is it with the mount?",
+        "answer": "Together with its Pro Mount, the unit weighs 1.1 kg (2.4 lb)."
+      },
+      {
+        "question": "Which UniFi Network version is the minimum for adoption?",
+        "answer": "Adoption is possible on UniFi Network 6.0.45 and later releases."
+      },
+      {
+        "question": "What does it add over the U6 Pro?",
+        "answer": "Beyond what the U6 Pro offers, it adds a 6 GHz radio, a 2.5 GbE uplink and four more spatial streams."
+      },
+      {
+        "question": "Does GS IT remind us about warranty expiry?",
+        "answer": "Reminders before warranty and licence dates lapse are part of GS IT’s standard service, along with handling the renewals."
+      }
+    ]
+  },
+  "related": {
+    "tag": "Related Products",
+    "heading": "Compare Before You Decide",
+    "highlightLast": 2,
+    "subhead": "These include WiFi 7 models and a lower-capacity WiFi 6 option.",
+    "items": [
+      {
+        "slug": "u7-pro-max",
+        "title": "U7 Pro Max",
+        "text": "8-stream WiFi 7, Flagship",
+        "image": "/assets/images/ubiquiti/wifi/ubiquiti-u7-pro-max.webp"
+      },
+      {
+        "slug": "u7-pro-xgs",
+        "title": "U7 Pro XGS",
+        "text": "8-stream WiFi 7, Flagship",
+        "image": "/assets/images/ubiquiti/wifi/ubiquiti-u7-pro-xgs-2.webp"
+      },
+      {
+        "slug": "e7",
+        "title": "E7",
+        "text": "10-stream WiFi 7, Enterprise",
+        "image": "/assets/images/ubiquiti/wifi/ubiquiti-u6-enterprise-ubiquiti-e7-thumb.webp"
+      },
+      {
+        "slug": "u6-pro",
+        "title": "U6 Pro",
+        "text": "6-stream WiFi 6, Flagship",
+        "image": "/assets/images/ubiquiti/wifi/ubiquiti-u7-pro-max.webp"
+      }
+    ]
+  },
+  "enquiry": {
+    "heading": "Get a quote\n for the U6 Enterprise",
+    "highlightLast": 4
+  }
+}

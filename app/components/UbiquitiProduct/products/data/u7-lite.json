@@ -1,0 +1,690 @@
+{
+  "kind": "wifi",
+  "slug": "u7-lite",
+  "name": "Ubiquiti U7 Lite",
+  "short": "U7 Lite",
+  "model": "U7 Lite",
+  "seo": {
+    "title": "Ubiquiti U7 Lite WiFi 7 Access Point in Dubai | GS IT",
+    "description": "Weighing 313 g (11 oz) and measuring 33 mm deep, it brings WiFi 7 in a low-profile housing. Supplied and configured in Dubai and across the UAE by GS IT.",
+    "imageAlt": "Front of the white Ubiquiti U7 Lite disc"
+  },
+  "hero": {
+    "tag": "Flagship WiFi 7 Access Point",
+    "description": "Weighing 313 g (11 oz) and measuring 33 mm deep, it brings WiFi 7 in a low-profile housing.",
+    "gallery": [
+      {
+        "src": "/assets/images/ubiquiti/wifi/ubiquiti-u7-lite-front-of-the-white-ubiquiti-u7-lite-disc.webp",
+        "alt": "Front of the white Ubiquiti U7 Lite disc"
+      },
+      {
+        "src": "/assets/images/ubiquiti/wifi/ubiquiti-u7-lite-seen-from-a-slight-angle.webp",
+        "alt": "Ubiquiti U7 Lite seen from a slight angle"
+      },
+      {
+        "src": "/assets/images/ubiquiti/wifi/ubiquiti-u7-lite-slim-edge-of-the-ubiquiti-u7-lite.webp",
+        "alt": "Slim edge of the Ubiquiti U7 Lite"
+      },
+      {
+        "src": "/assets/images/ubiquiti/wifi/ubiquiti-u7-lite-back-of-the-ubiquiti-u7-lite-showing-the-mount-area.webp",
+        "alt": "Back of the Ubiquiti U7 Lite showing the mount area"
+      }
+    ],
+    "keys": [
+      {
+        "label": "WiFi standard",
+        "value": "WiFi 7"
+      },
+      {
+        "label": "Spatial streams",
+        "value": "4"
+      },
+      {
+        "label": "Coverage area",
+        "value": "115 m² (1,250 ft²)"
+      },
+      {
+        "label": "Max. client count",
+        "value": "200+"
+      },
+      {
+        "label": "Uplink",
+        "value": "2.5 GbE"
+      },
+      {
+        "label": "Power method",
+        "value": "PoE"
+      }
+    ],
+    "about": [
+      {
+        "label": "Lite Mount Included",
+        "text": "The Lite Mount packed with the unit handles ceilings and walls."
+      },
+      {
+        "label": "UV-Stabilized Housing",
+        "text": "UV-stabilized polycarbonate forms the enclosure."
+      },
+      {
+        "label": "13 W Maximum Draw",
+        "text": "Power consumption tops out at 13 W over PoE."
+      }
+    ]
+  },
+  "bands": {
+    "tag": "Radio Performance",
+    "heading": "Peak Throughput\n by Frequency Band",
+    "highlightLast": 3,
+    "subhead": "Its 5 GHz radio reaches 4.3 Gbps when using a 240 MHz channel.",
+    "bands": [
+      {
+        "band": "5 GHz",
+        "rate": "4.3 Gbps",
+        "rateLabel": "Max. data rate at 240 MHz",
+        "use": "Connects most WiFi 5 and WiFi 6 phones, laptops and tablets.",
+        "specs": [
+          {
+            "label": "Antenna gain",
+            "value": "5 dBi"
+          },
+          {
+            "label": "Max. TX power",
+            "value": "24 dBm"
+          },
+          {
+            "label": "Max. BSSIDs",
+            "value": "8"
+          }
+        ],
+        "mimo": "2 × 2 MU-MIMO",
+        "main": true
+      },
+      {
+        "band": "2.4 GHz",
+        "rate": "688 Mbps",
+        "rateLabel": "Max. data rate at 40 MHz",
+        "use": "Supports legacy WiFi 4 devices and simple gadgets limited to 2.4 GHz.",
+        "specs": [
+          {
+            "label": "Antenna gain",
+            "value": "4 dBi"
+          },
+          {
+            "label": "Max. TX power",
+            "value": "23 dBm"
+          },
+          {
+            "label": "Max. BSSIDs",
+            "value": "8"
+          }
+        ],
+        "mimo": "2 × 2 MU-MIMO"
+      }
+    ],
+    "note": "Each figure above is a published maximum for its band. Real-world throughput depends on client devices and the site."
+  },
+  "design": {
+    "tag": "Design & Connections",
+    "heading": "Small Footprint,\n Full 2.5 GbE Uplink",
+    "highlightLast": 4,
+    "background": "/assets/images/ubiquiti/wifi/ubiquiti-wifi-section-background.webp",
+    "paragraphs": [
+      "Everything connects through one RJ45 port on the back."
+    ],
+    "media": [
+      {
+        "image": "/assets/images/ubiquiti/wifi/ubiquiti-u7-lite-rear-of-the-ubiquiti-u7-lite-with-the-2-5-gbe-rj45-port-visible.webp",
+        "alt": "Rear of the Ubiquiti U7 Lite with the 2.5 GbE RJ45 port visible",
+        "width": 1000,
+        "height": 698,
+        "leads": [
+          {
+            "text": "2.5 GbE RJ45 port",
+            "top": "53%",
+            "right": "67.8%"
+          }
+        ]
+      }
+    ],
+    "ports": [
+      {
+        "value": "2.5 GbE",
+        "label": "Uplink speed of that RJ45 port"
+      },
+      {
+        "value": "PoE",
+        "label": "Power input on the same connection"
+      }
+    ],
+    "list": [
+      {
+        "text": "Input voltage can range across 42.5–57 V DC."
+      },
+      {
+        "text": "UV-stabilized polycarbonate and galvanized steel (SGCC) form the mount."
+      },
+      {
+        "text": "The system LED glows white or blue."
+      },
+      {
+        "text": "Ambient operation spans −30 to 40 °C (−22 to 104 °F)."
+      },
+      {
+        "text": "Relative humidity of 5 to 95% noncondensing is supported."
+      }
+    ]
+  },
+  "features": {
+    "tag": "Wireless Features",
+    "heading": "Tools That Manage\n Client Connections",
+    "highlightLast": 2,
+    "subhead": "Clients get help choosing an access point and a band as they move.",
+    "items": [
+      {
+        "icon": "<path d=\"M4 17h11M4 17l3-3M4 17l3 3\"/><path d=\"M20 7H9M20 7l-3-3M20 7l-3 3\"/>",
+        "title": "Fast Roaming (802.11r)",
+        "description": "Moving devices can switch access points quickly when they support 802.11r."
+      },
+      {
+        "icon": "<circle cx=\"12\" cy=\"10\" r=\"3\"/><path d=\"M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z\"/>",
+        "title": "Nearby AP Details",
+        "description": "With 802.11k, a client receives details of access points within reach."
+      },
+      {
+        "icon": "<path d=\"M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0\"/><circle cx=\"16\" cy=\"6\" r=\"2\"/><circle cx=\"10\" cy=\"12\" r=\"2\"/><circle cx=\"18\" cy=\"18\" r=\"2\"/>",
+        "title": "Transition Hints",
+        "description": "802.11v lets the network point a client toward a better access point."
+      },
+      {
+        "icon": "<path d=\"M3 6h18M3 12h12M3 18h6\"/><path d=\"m17 15 3 3-3 3\"/>",
+        "title": "Band Steering",
+        "description": "Capable clients can be nudged between 5 GHz and 2.4 GHz."
+      },
+      {
+        "icon": "<path d=\"M3 20V10M8 20V4M13 20v-7M18 20V8\"/>",
+        "title": "Radio Management",
+        "description": "UniFi’s Advanced Radio Management applies to this model."
+      },
+      {
+        "icon": "<circle cx=\"5\" cy=\"12\" r=\"2.5\"/><circle cx=\"19\" cy=\"6\" r=\"2.5\"/><circle cx=\"19\" cy=\"18\" r=\"2.5\"/><path d=\"m7.3 11 9.4-4M7.3 13l9.4 4\"/>",
+        "title": "Mesh Links",
+        "description": "A powered U7 Lite can reach the network through a wireless mesh link."
+      }
+    ]
+  },
+  "policies": {
+    "tag": "Guest Access & Policies",
+    "heading": "Visitor Login\n With Rules per Network",
+    "highlightLast": 4,
+    "subhead": "The U7 Lite can serve a branded visitor hotspot while staff networks keep their own controls.",
+    "cards": [
+      {
+        "kicker": "Captive hotspot portal",
+        "title": "How Visitors Sign In",
+        "items": [
+          "Branding on the landing page can match your company style.",
+          "Vouchers are one way for visitors to log in.",
+          "Paid WiFi is possible with payment-based authentication.",
+          "Password authentication suits a simple shared code.",
+          "Sign-in can be handled by an external portal server."
+        ]
+      },
+      {
+        "kicker": "Network policies",
+        "title": "Network-Level Controls",
+        "items": [
+          "Visitors on a guest network can be isolated from internal devices.",
+          "PPSK gives each user group its own passphrase on one SSID.",
+          "Client device isolation blocks device-to-device traffic.",
+          "RadSec secures RADIUS exchanges with TLS.",
+          "Dynamic RADIUS-assigned VLANs can be used for segmentation.",
+          "Per-network speed limits and schedules are available.",
+          "Passpoint (Hotspot 2.0) is supported for automatic joining."
+        ]
+      }
+    ]
+  },
+  "specs": {
+    "tag": "Specifications",
+    "heading": "The U7 Lite\n Line by Line",
+    "highlightLast": 3,
+    "subhead": "Budgeting PoE and choosing mount points start with these numbers.",
+    "note": "Performance figures are the maximum published values for the U7 Lite.",
+    "datasheet": "/assets/datasheets/ubiquiti/wifi/Ubiquiti_U7_Lite_Data_Sheet.pdf",
+    "panes": [
+      {
+        "label": "Overview",
+        "columns": [
+          [
+            {
+              "title": "Overview",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Dimensions",
+                  "value": "⌀171.5 × 33 mm (⌀6.8 × 1.3 in)"
+                },
+                {
+                  "label": "WiFi Standard",
+                  "value": "WiFi 7"
+                },
+                {
+                  "label": "Spatial Streams",
+                  "value": "4"
+                },
+                {
+                  "label": "Coverage Area",
+                  "value": "115 m² (1,250 ft²)"
+                },
+                {
+                  "label": "Max. Client Count",
+                  "value": "200+"
+                },
+                {
+                  "label": "Uplink",
+                  "value": "2.5 GbE"
+                },
+                {
+                  "label": "Mounting",
+                  "value": "Ceiling, Wall (Lite Mount included)"
+                },
+                {
+                  "label": "Power Method",
+                  "value": "PoE"
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "label": "Performance",
+        "columns": [
+          [
+            {
+              "title": "MIMO",
+              "open": true,
+              "rows": [
+                {
+                  "label": "5 GHz",
+                  "value": "2 × 2 (DL/UL MU-MIMO)"
+                },
+                {
+                  "label": "2.4 GHz",
+                  "value": "2 × 2 (DL/UL MU-MIMO)"
+                }
+              ]
+            },
+            {
+              "title": "Max. Data Rate",
+              "open": true,
+              "rows": [
+                {
+                  "label": "5 GHz",
+                  "value": "4.3 Gbps (BW240)"
+                },
+                {
+                  "label": "2.4 GHz",
+                  "value": "688 Mbps (BW40)"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "title": "Antenna Gain",
+              "open": true,
+              "rows": [
+                {
+                  "label": "5 GHz",
+                  "value": "5 dBi"
+                },
+                {
+                  "label": "2.4 GHz",
+                  "value": "4 dBi"
+                }
+              ]
+            },
+            {
+              "title": "Max. TX Power",
+              "open": true,
+              "rows": [
+                {
+                  "label": "5 GHz",
+                  "value": "24 dBm"
+                },
+                {
+                  "label": "2.4 GHz",
+                  "value": "23 dBm"
+                }
+              ]
+            },
+            {
+              "title": "Other",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Max. BSSIDs",
+                  "value": "8 per Radio"
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "label": "Supported Data Rates",
+        "columns": [
+          [
+            {
+              "title": "Supported Data Rates",
+              "open": true,
+              "rows": [
+                {
+                  "label": "802.11be (WiFi 7)",
+                  "value": "7.3 Mbps to 4.3 Gbps (MCS0 - MCS13 NSS1/2, EHT 20/40/80/160/240)"
+                },
+                {
+                  "label": "802.11ax (WiFi 6)",
+                  "value": "7.3 Mbps to 2.4 Gbps (MCS0 - MCS11 NSS1/2, HE 20/40/80/160)"
+                },
+                {
+                  "label": "802.11ac (WiFi 5)",
+                  "value": "6.5 Mbps to 1.7 Gbps (MCS0 - MCS9 NSS1/2, VHT 20/40/80/160)"
+                },
+                {
+                  "label": "802.11n",
+                  "value": "6.5 Mbps to 300 Mbps (MCS0 - MCS15, HT 20/40)"
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "label": "Features",
+        "columns": [
+          [
+            {
+              "title": "Features",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Wireless Meshing",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Band Steering",
+                  "value": "Supported"
+                },
+                {
+                  "label": "802.11v BSS Transition Management",
+                  "value": "Supported"
+                },
+                {
+                  "label": "802.11r Fast Roaming",
+                  "value": "Supported"
+                },
+                {
+                  "label": "802.11k Radio Resource Management (RRM)",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Advanced Radio Management",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Passpoint (Hotspot 2.0)",
+                  "value": "Supported"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "title": "Captive Hotspot Portal",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Custom Branding Landing Page",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Voucher Authentication",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Payment-Based Authentication",
+                  "value": "Supported"
+                },
+                {
+                  "label": "External Portal Server Support",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Password Authentication",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Guest Network Isolation",
+                  "value": "Supported"
+                }
+              ]
+            },
+            {
+              "title": "Network Policies",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Private Pre-Shared Key (PPSK)",
+                  "value": "Supported"
+                },
+                {
+                  "label": "WiFi Speed Limiting",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Client Device Isolation",
+                  "value": "Supported"
+                },
+                {
+                  "label": "WiFi Schedules",
+                  "value": "Supported"
+                },
+                {
+                  "label": "RADIUS over TLS (RadSec)",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Dynamic RADIUS-assigned VLAN",
+                  "value": "Supported"
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "label": "Hardware",
+        "columns": [
+          [
+            {
+              "title": "Hardware",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Max. Power Consumption",
+                  "value": "13 W"
+                },
+                {
+                  "label": "Supported Voltage Range",
+                  "value": "42.5–57 V DC"
+                },
+                {
+                  "label": "Networking Interface",
+                  "value": "(1) 2.5 GbE RJ45 port"
+                },
+                {
+                  "label": "Weight",
+                  "value": "313 g (11 oz)"
+                },
+                {
+                  "label": "Management",
+                  "value": "Ethernet"
+                },
+                {
+                  "label": "Enclosure Material",
+                  "value": "UV-stabilized polycarbonate"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "title": "Hardware (cont.)",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Mount Material",
+                  "value": "UV-stabilized polycarbonate, galvanized steel (SGCC)"
+                },
+                {
+                  "label": "LEDs",
+                  "value": "System: White/Blue"
+                },
+                {
+                  "label": "Channel Bandwidth",
+                  "value": "HT 20/40, VHT 20/40/80/160, HE 20/40/80/160, EHT 20/40/80/160/240 (MHz)"
+                },
+                {
+                  "label": "Ambient Operating Temperature",
+                  "value": "−30 to 40 °C (−22 to 104 °F)"
+                },
+                {
+                  "label": "Ambient Operating Humidity",
+                  "value": "5 to 95% noncondensing"
+                },
+                {
+                  "label": "Certifications",
+                  "value": "CE"
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "label": "Software",
+        "columns": [
+          [
+            {
+              "title": "Software",
+              "open": true,
+              "rows": [
+                {
+                  "label": "UniFi Network",
+                  "value": "Version 9.0.114 and later"
+                },
+                {
+                  "label": "Mobile App",
+                  "value": "iOS version 10.20.2 and later; Android version 10.21.7 and later"
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  "accessories": {
+    "tag": "Optional Accessories",
+    "heading": "Mains Power\n Over the Network Cable",
+    "highlightLast": 4,
+    "subhead": "A U7 Lite on a switch without PoE can still be powered by adding this adapter to the cable run.",
+    "items": [
+      {
+        "image": "/assets/images/ubiquiti/wifi/ubiquiti-2-5g-poe-plus-adapter-30w-in-white.webp",
+        "alt": "Ubiquiti 2.5G PoE+ Adapter (30W) in white",
+        "sku": "UACC-PoE+-2.5G",
+        "title": "2.5G PoE+ Adapter (30W)",
+        "text": "This 30 W PoE+ adapter powers the U7 Lite from a mains socket over the Ethernet cable. Its 2.5G design lines up with the access point’s 2.5 GbE port.",
+        "enquire": true
+      }
+    ]
+  },
+  "faq": {
+    "tag": "FAQs",
+    "heading": "U7 Lite Buying Guide: Q&A",
+    "highlightLast": 2,
+    "items": [
+      {
+        "question": "Is a PoE+ switch needed for the U7 Lite?",
+        "answer": "Plain PoE is sufficient, since the maximum draw is 13 W."
+      },
+      {
+        "question": "Does it support 6 GHz?",
+        "answer": "Only the 5 GHz and 2.4 GHz bands are supported."
+      },
+      {
+        "question": "Why pick the U7 Pro over the U7 Lite?",
+        "answer": "The U7 Pro adds 6 GHz and two more spatial streams, covering 140 m² with 300+ clients. The U7 Lite covers 115 m² with 200+ clients."
+      },
+      {
+        "question": "Which mount is packed with the U7 Lite?",
+        "answer": "Inside the box is a Lite Mount, suitable for ceilings and walls."
+      },
+      {
+        "question": "What is the top 5 GHz data rate?",
+        "answer": "Published maximum on 5 GHz is 4.3 Gbps, using a 240 MHz channel."
+      },
+      {
+        "question": "What UniFi Network release do I need?",
+        "answer": "UniFi Network 9.0.114 or a later release is required."
+      },
+      {
+        "question": "Can the U7 Lite mesh wirelessly?",
+        "answer": "Yes, wireless meshing is supported for a powered unit."
+      },
+      {
+        "question": "Is ongoing support available after installation?",
+        "answer": "Critical issues receive a remote response within 10 minutes under GS IT’s optional AMC, which also covers firmware updates, user support and fault fixing."
+      }
+    ]
+  },
+  "related": {
+    "tag": "Related Products",
+    "heading": "Other Ceiling APs to Consider",
+    "highlightLast": 2,
+    "subhead": "These models add 6 GHz, more streams or a faster uplink compared with the U7 Lite.",
+    "items": [
+      {
+        "slug": "u7-long-range",
+        "title": "U7 Long-Range",
+        "text": "5-stream WiFi 7, Flagship",
+        "image": "/assets/images/ubiquiti/wifi/ubiquiti-u7-long-range-2.webp"
+      },
+      {
+        "slug": "u7-pro",
+        "title": "U7 Pro",
+        "text": "6-stream WiFi 7, Flagship",
+        "image": "/assets/images/ubiquiti/wifi/ubiquiti-u7-pro-max.webp"
+      },
+      {
+        "slug": "u7-pro-xg",
+        "title": "U7 Pro XG",
+        "text": "6-stream WiFi 7, Flagship",
+        "image": "/assets/images/ubiquiti/wifi/ubiquiti-u7-pro-xg-2.webp"
+      },
+      {
+        "slug": "u6-pro",
+        "title": "U6 Pro",
+        "text": "6-stream WiFi 6, Flagship",
+        "image": "/assets/images/ubiquiti/wifi/ubiquiti-u7-pro-max.webp"
+      }
+    ]
+  },
+  "enquiry": {
+    "heading": "Get a quote\n for the U7 Lite",
+    "highlightLast": 4
+  }
+}

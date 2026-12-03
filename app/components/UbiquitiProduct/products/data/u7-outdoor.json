@@ -1,0 +1,725 @@
+{
+  "kind": "wifi",
+  "slug": "u7-outdoor",
+  "name": "Ubiquiti U7 Outdoor",
+  "short": "U7 Outdoor",
+  "model": "U7 Outdoor",
+  "seo": {
+    "title": "Ubiquiti U7 Outdoor WiFi 7 Access Point in Dubai | GS IT",
+    "description": "Wall and pole mounts come in the box for facade or mast installation. Supplied and configured in Dubai and across the UAE by GS IT.",
+    "imageAlt": "Front view of the Ubiquiti U7 Outdoor access point"
+  },
+  "hero": {
+    "tag": "Outdoor WiFi 7 Access Point",
+    "description": "Wall and pole mounts come in the box for facade or mast installation.",
+    "gallery": [
+      {
+        "src": "/assets/images/ubiquiti/wifi/ubiquiti-u7-outdoor-front-view-of-the-ubiquiti-u7-outdoor-access-point.webp",
+        "alt": "Front view of the Ubiquiti U7 Outdoor access point"
+      },
+      {
+        "src": "/assets/images/ubiquiti/wifi/ubiquiti-u7-outdoor-angled-view-of-the-ubiquiti-u7-outdoor-access-point.webp",
+        "alt": "Angled view of the Ubiquiti U7 Outdoor access point"
+      },
+      {
+        "src": "/assets/images/ubiquiti/wifi/ubiquiti-u7-outdoor-side-profile-of-the-ubiquiti-u7-outdoor-access-point.webp",
+        "alt": "Side profile of the Ubiquiti U7 Outdoor access point"
+      },
+      {
+        "src": "/assets/images/ubiquiti/wifi/ubiquiti-u7-outdoor-rear-view-of-the-ubiquiti-u7-outdoor-with-its-mounting-plate.webp",
+        "alt": "Rear view of the Ubiquiti U7 Outdoor with its mounting plate"
+      }
+    ],
+    "keys": [
+      {
+        "label": "WiFi standard",
+        "value": "WiFi 7"
+      },
+      {
+        "label": "Spatial streams",
+        "value": "4"
+      },
+      {
+        "label": "Coverage area",
+        "value": "465 m² (5,000 ft²)"
+      },
+      {
+        "label": "Max. client count",
+        "value": "250+"
+      },
+      {
+        "label": "Uplink",
+        "value": "2.5 GbE"
+      },
+      {
+        "label": "Weatherproofing",
+        "value": "IPX6"
+      }
+    ],
+    "about": [
+      {
+        "label": "Directional & Omni Options",
+        "text": "An integrated directional antenna handles focused coverage, and two external omni antennas are included for a 360° pattern."
+      },
+      {
+        "label": "Wireless Uplink",
+        "text": "Meshing lets the unit reach the network over WiFi where a cable run is impractical."
+      },
+      {
+        "label": "Heat & Cold Rating",
+        "text": "The rated ambient operating range is −30 to 60 °C (−22 to 140 °F)."
+      }
+    ]
+  },
+  "bands": {
+    "tag": "Radio Performance",
+    "heading": "5 GHz & 2.4 GHz\n Gain, Power & Data Rates",
+    "highlightLast": 5,
+    "subhead": "The built-in directional antenna and the external omni antennas carry separate gain figures on each band.",
+    "bands": [
+      {
+        "band": "5 GHz",
+        "rate": "4.3 Gbps",
+        "rateLabel": "Max. data rate at 240 MHz",
+        "use": "Connects most WiFi 5, WiFi 6 and WiFi 7 devices.",
+        "specs": [
+          {
+            "label": "Directional gain",
+            "value": "12.5 dBi (45° × 45°)"
+          },
+          {
+            "label": "Omni gain",
+            "value": "4 dBi (360° × 30°)"
+          },
+          {
+            "label": "Max. TX power",
+            "value": "26 dBm"
+          },
+          {
+            "label": "Max. BSSIDs",
+            "value": "8"
+          }
+        ],
+        "mimo": "2 × 2 MU-MIMO",
+        "main": true
+      },
+      {
+        "band": "2.4 GHz",
+        "rate": "688 Mbps",
+        "rateLabel": "Max. data rate at 40 MHz",
+        "use": "Supports legacy WiFi 4 devices and simple gadgets limited to 2.4 GHz.",
+        "specs": [
+          {
+            "label": "Directional gain",
+            "value": "8 dBi (90° × 90°)"
+          },
+          {
+            "label": "Omni gain",
+            "value": "3 dBi (360° × 30°)"
+          },
+          {
+            "label": "Max. TX power",
+            "value": "23 dBm"
+          },
+          {
+            "label": "Max. BSSIDs",
+            "value": "8"
+          }
+        ],
+        "mimo": "2 × 2 MU-MIMO"
+      }
+    ],
+    "note": "Each figure above is a published maximum for its band. Real-world throughput depends on client devices and the site."
+  },
+  "design": {
+    "tag": "Design & Connections",
+    "heading": "Weatherproof Build\n With One 2.5 GbE PoE+ Port",
+    "highlightLast": 6,
+    "background": "/assets/images/ubiquiti/wifi/ubiquiti-wifi-section-background.webp",
+    "paragraphs": [
+      "A single cable carries power and data to the access point through its PoE+ input."
+    ],
+    "media": [
+      {
+        "image": "/assets/images/ubiquiti/wifi/ubiquiti-u7-outdoor-underside-of-the-ubiquiti-u7-outdoor-showing-its-rj45-port-and-reset-b.webp",
+        "alt": "Underside of the Ubiquiti U7 Outdoor showing its RJ45 port and reset button",
+        "width": 922,
+        "height": 594,
+        "leads": [
+          {
+            "text": "Reset button",
+            "top": "50%"
+          },
+          {
+            "text": "2.5 GbE port",
+            "top": "50%"
+          }
+        ]
+      }
+    ],
+    "ports": [
+      {
+        "value": "2.5 GbE",
+        "label": "RJ45 input that takes PoE+ power and carries network traffic"
+      },
+      {
+        "value": "RP-SMA",
+        "label": "Two connectors for the included external omni antennas"
+      }
+    ],
+    "list": [
+      {
+        "text": "Maximum power consumption is 19 W on a 42.5–57 V DC supply."
+      },
+      {
+        "text": "The pole mount fits pole diameters of 25–60 mm (1–2.36 in)."
+      },
+      {
+        "text": "Wind loading is 74.6 N at 200 km/h (16.8 lbf at 125 mph)."
+      },
+      {
+        "text": "Total weight of the access point is 1.2 kg (2.6 lb)."
+      },
+      {
+        "text": "UV-stabilized polycarbonate and aluminum alloy make up the enclosure."
+      }
+    ]
+  },
+  "features": {
+    "tag": "Wireless Features",
+    "heading": "Mesh Links\n & Client Handover",
+    "highlightLast": 3,
+    "subhead": "UniFi Network decides how devices connect to the U7 Outdoor and how they move on to nearby access points.",
+    "items": [
+      {
+        "icon": "<circle cx=\"5\" cy=\"12\" r=\"2.5\"/><circle cx=\"19\" cy=\"6\" r=\"2.5\"/><circle cx=\"19\" cy=\"18\" r=\"2.5\"/><path d=\"m7.3 11 9.4-4M7.3 13l9.4 4\"/>",
+        "title": "Wireless Meshing",
+        "description": "A wireless link to another UniFi access point can serve as the uplink when no cable reaches the mounting spot."
+      },
+      {
+        "icon": "<path d=\"M4 17h11M4 17l3-3M4 17l3 3\"/><path d=\"M20 7H9M20 7l-3-3M20 7l-3 3\"/>",
+        "title": "Fast Roaming",
+        "description": "Support for 802.11r, 802.11k and 802.11v helps phones and laptops switch between access points."
+      },
+      {
+        "icon": "<path d=\"M3 6h18M3 12h12M3 18h6\"/><path d=\"m17 15 3 3-3 3\"/>",
+        "title": "Band Steering",
+        "description": "Dual-band clients can be moved onto 5 GHz or 2.4 GHz based on network settings."
+      },
+      {
+        "icon": "<circle cx=\"12\" cy=\"12\" r=\"2\"/><path d=\"M8 8a5.7 5.7 0 0 0 0 8M16 8a5.7 5.7 0 0 1 0 8M5 5a10 10 0 0 0 0 14M19 5a10 10 0 0 1 0 14\"/>",
+        "title": "Advanced Radio Management",
+        "description": "Channel and power choices for both radios are handled from UniFi Network."
+      },
+      {
+        "icon": "<path d=\"M2 9a15 15 0 0 1 20 0M5.5 12.5a10 10 0 0 1 13 0M9 16a5 5 0 0 1 6 0\"/><circle cx=\"12\" cy=\"19\" r=\"1\"/>",
+        "title": "Separate Networks",
+        "description": "Up to 8 BSSIDs per radio allow distinct SSIDs for staff, guests and IoT devices."
+      },
+      {
+        "icon": "<rect x=\"9\" y=\"3\" width=\"6\" height=\"18\" rx=\"3\"/><circle cx=\"12\" cy=\"8\" r=\"1\"/><circle cx=\"12\" cy=\"12\" r=\"1\"/><circle cx=\"12\" cy=\"16\" r=\"1\"/>",
+        "title": "Mesh Signal LEDs",
+        "description": "Four blue LEDs on the side of the housing display mesh signal strength."
+      }
+    ]
+  },
+  "policies": {
+    "tag": "Guest Access & Policies",
+    "heading": "Visitor Sign-In\n & Per-Network Rules",
+    "highlightLast": 3,
+    "subhead": "Outdoor areas used by visitors can run a guest network with its own sign-in and limits.",
+    "cards": [
+      {
+        "kicker": "Captive hotspot portal",
+        "title": "Ways Guests Can Connect",
+        "items": [
+          "The sign-in page can show your company branding.",
+          "Vouchers and passwords both work as guest credentials.",
+          "Paid access through payment-based authentication is available.",
+          "Sign-in can be passed to an external portal server.",
+          "Guests are isolated from internal devices on the network."
+        ]
+      },
+      {
+        "kicker": "Network policies",
+        "title": "Rules for Each WiFi Network",
+        "items": [
+          "PPSK assigns separate passwords to users who share one SSID.",
+          "RadSec and dynamic VLAN assignment from RADIUS are available.",
+          "Client device isolation blocks traffic between devices on the same network.",
+          "Speed limits and on/off schedules apply per WiFi network.",
+          "Passpoint (Hotspot 2.0) lets supported devices join automatically."
+        ]
+      }
+    ]
+  },
+  "specs": {
+    "tag": "Specifications",
+    "heading": "Antennas, Power\n & Mounting Details",
+    "highlightLast": 3,
+    "subhead": "Use these values when choosing a mast position or checking switch power.",
+    "note": "Performance figures are the maximum published values for the U7 Outdoor.",
+    "datasheet": "/assets/datasheets/ubiquiti/wifi/Ubiquiti_U7_Outdoor_Data_Sheet.pdf",
+    "panes": [
+      {
+        "label": "Overview",
+        "columns": [
+          [
+            {
+              "title": "Overview",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Dimensions",
+                  "value": "170 × 208 × 54.5 mm (6.7 × 8.2 × 2.1 in)"
+                },
+                {
+                  "label": "WiFi Standard",
+                  "value": "WiFi 7"
+                },
+                {
+                  "label": "Spatial Streams",
+                  "value": "4"
+                },
+                {
+                  "label": "Coverage Area",
+                  "value": "465 m² (5,000 ft²)"
+                },
+                {
+                  "label": "Max. Client Count",
+                  "value": "250+"
+                },
+                {
+                  "label": "Uplink",
+                  "value": "2.5 GbE"
+                },
+                {
+                  "label": "Mounting",
+                  "value": "Wall, Pole (Mounts included)"
+                },
+                {
+                  "label": "Weatherproofing",
+                  "value": "IPX6"
+                },
+                {
+                  "label": "Power Method",
+                  "value": "PoE+"
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "label": "Performance",
+        "columns": [
+          [
+            {
+              "title": "MIMO",
+              "open": true,
+              "rows": [
+                {
+                  "label": "5 GHz",
+                  "value": "2 × 2 (DL/UL MU-MIMO)"
+                },
+                {
+                  "label": "2.4 GHz",
+                  "value": "2 × 2 (DL/UL MU-MIMO)"
+                }
+              ]
+            },
+            {
+              "title": "Max. Data Rate",
+              "open": true,
+              "rows": [
+                {
+                  "label": "5 GHz",
+                  "value": "4.3 Gbps (BW240)"
+                },
+                {
+                  "label": "2.4 GHz",
+                  "value": "688 Mbps (BW40)"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "title": "Antenna Gain",
+              "open": true,
+              "rows": [
+                {
+                  "label": "5 GHz",
+                  "value": "Directional internal: 12.5 dBi, 45° × 45°; External omni: 4 dBi, 360° × 30°"
+                },
+                {
+                  "label": "2.4 GHz",
+                  "value": "Directional internal: 8 dBi, 90° × 90°; External omni: 3 dBi, 360° × 30°"
+                }
+              ]
+            },
+            {
+              "title": "Max. TX Power",
+              "open": true,
+              "rows": [
+                {
+                  "label": "5 GHz",
+                  "value": "26 dBm"
+                },
+                {
+                  "label": "2.4 GHz",
+                  "value": "23 dBm"
+                }
+              ]
+            },
+            {
+              "title": "Other",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Max. BSSIDs",
+                  "value": "8 per Radio"
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "label": "Supported Data Rates",
+        "columns": [
+          [
+            {
+              "title": "Supported Data Rates",
+              "open": true,
+              "rows": [
+                {
+                  "label": "802.11be (WiFi 7)",
+                  "value": "7.3 Mbps to 4.3 Gbps (MCS0 - MCS13 NSS1/2, EHT 20/40/80/160/240)"
+                },
+                {
+                  "label": "802.11ax (WiFi 6)",
+                  "value": "7.3 Mbps to 2.4 Gbps (MCS0 - MCS11 NSS1/2, HE 20/40/80/160)"
+                },
+                {
+                  "label": "802.11ac (WiFi 5)",
+                  "value": "6.5 Mbps to 1.7 Gbps (MCS0 - MCS9 NSS1/2, VHT 20/40/80/160)"
+                },
+                {
+                  "label": "802.11n",
+                  "value": "6.5 Mbps to 300 Mbps (MCS0 - MCS15, HT 20/40)"
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "label": "Features",
+        "columns": [
+          [
+            {
+              "title": "Features",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Wireless Meshing",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Band Steering",
+                  "value": "Supported"
+                },
+                {
+                  "label": "802.11v BSS Transition Management",
+                  "value": "Supported"
+                },
+                {
+                  "label": "802.11r Fast Roaming",
+                  "value": "Supported"
+                },
+                {
+                  "label": "802.11k Radio Resource Management (RRM)",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Advanced Radio Management",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Passpoint (Hotspot 2.0)",
+                  "value": "Supported"
+                }
+              ]
+            },
+            {
+              "title": "Captive Hotspot Portal",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Custom Branding Landing Page",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Voucher Authentication",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Payment-Based Authentication",
+                  "value": "Supported"
+                },
+                {
+                  "label": "External Portal Server Support",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Password Authentication",
+                  "value": "Supported"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "title": "Network Policies",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Guest Network Isolation",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Private Pre-Shared Key (PPSK)",
+                  "value": "Supported"
+                },
+                {
+                  "label": "WiFi Speed Limiting",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Client Device Isolation",
+                  "value": "Supported"
+                },
+                {
+                  "label": "WiFi Schedules",
+                  "value": "Supported"
+                },
+                {
+                  "label": "RADIUS over TLS (RadSec)",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Dynamic RADIUS-assigned VLAN",
+                  "value": "Supported"
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "label": "Hardware",
+        "columns": [
+          [
+            {
+              "title": "Hardware",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Max. Power Consumption",
+                  "value": "19 W"
+                },
+                {
+                  "label": "Supported Voltage Range",
+                  "value": "42.5–57 V DC"
+                },
+                {
+                  "label": "Networking Interface",
+                  "value": "(1) 1/2.5 GbE RJ45 port"
+                },
+                {
+                  "label": "Weight",
+                  "value": "1.2 kg (2.6 lb)"
+                },
+                {
+                  "label": "Wind Loading",
+                  "value": "74.6 N at 200 km/h (16.8 lbf at 125 mph)"
+                },
+                {
+                  "label": "Pole Mount Diameter",
+                  "value": "25–60 mm (1–2.36 in)"
+                },
+                {
+                  "label": "Antennas",
+                  "value": "(1) Directional internal antenna; (2) External omni antennas; (2) RP-SMA connectors for external antenna"
+                },
+                {
+                  "label": "Antenna Beamwidth",
+                  "value": "5 GHz: 45°; 2.4 GHz: 90°"
+                },
+                {
+                  "label": "Management",
+                  "value": "Ethernet"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "title": "Hardware (cont.)",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Enclosure Material",
+                  "value": "UV-stabilized polycarbonate, aluminum alloy"
+                },
+                {
+                  "label": "Mount Material",
+                  "value": "Polycarbonate, SGCC steel"
+                },
+                {
+                  "label": "LEDs",
+                  "value": "(1) Power: White/Blue; (1) System: White/Blue; (4) Mesh Signal: Blue"
+                },
+                {
+                  "label": "Channel Bandwidth",
+                  "value": "HT 20/40, VHT 20/40/80/160, HE 20/40/80/160, EHT 20/40/80/160/240 (MHz)"
+                },
+                {
+                  "label": "Operating Frequency",
+                  "value": "2400–2483.5 MHz; 5150–5850 MHz"
+                },
+                {
+                  "label": "Ambient Operating Temperature",
+                  "value": "−30 to 60 °C (−22 to 140 °F)"
+                },
+                {
+                  "label": "Ambient Operating Humidity",
+                  "value": "5 to 95% noncondensing"
+                },
+                {
+                  "label": "Certifications",
+                  "value": "CE"
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "label": "Software",
+        "columns": [
+          [
+            {
+              "title": "Software",
+              "open": true,
+              "rows": [
+                {
+                  "label": "UniFi Network",
+                  "value": "Version 8.2.93 and later"
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  "accessories": {
+    "tag": "Optional Accessories",
+    "heading": "Power Injector\n & Surge Protection",
+    "highlightLast": 3,
+    "subhead": "Worth adding when the switch cannot supply PoE+ or the outdoor cable run needs surge protection.",
+    "items": [
+      {
+        "image": "/assets/images/ubiquiti/wifi/ubiquiti-2-5g-poe-plus-adapter-30w.webp",
+        "alt": "Ubiquiti 2.5G PoE+ Adapter (30W)",
+        "sku": "UACC-PoE+-2.5G",
+        "title": "2.5G PoE+ Adapter (30W)",
+        "text": "Use this injector where the switch port cannot supply PoE+ to the access point."
+      },
+      {
+        "image": "/assets/images/ubiquiti/wifi/ubiquiti-ethernet-surge-protection-outdoor-10ka.webp",
+        "alt": "Ubiquiti Ethernet Surge Protection Outdoor (10kA)",
+        "sku": "ETH-SP-G2",
+        "title": "Ethernet Surge Protection Outdoor (10kA)",
+        "text": "Fit it on the Ethernet run to shield outdoor equipment from electrical surges."
+      }
+    ]
+  },
+  "faq": {
+    "tag": "FAQs",
+    "heading": "Questions About the U7 Outdoor",
+    "highlightLast": 3,
+    "items": [
+      {
+        "question": "Is the U7 Outdoor weatherproof?",
+        "answer": "Yes. The housing carries an IPX6 rating and is rated to operate between −30 and 60 °C (−22 and 140 °F) at 5 to 95% noncondensing humidity."
+      },
+      {
+        "question": "Which antennas come with the U7 Outdoor?",
+        "answer": "Inside the housing is a directional antenna with 12.5 dBi gain on 5 GHz. Two external omni antennas are also included, and they attach through the RP-SMA connectors."
+      },
+      {
+        "question": "How do I power the access point?",
+        "answer": "Power arrives over PoE+ on the 2.5 GbE RJ45 port. Maximum consumption is 19 W, and the 2.5G PoE+ Adapter (30W) covers switch ports without PoE+."
+      },
+      {
+        "question": "Does the U7 Outdoor use the 6 GHz band?",
+        "answer": "No. This is a dual-band WiFi 7 model with 2 × 2 radios on 5 GHz and 2.4 GHz, reaching 4.3 Gbps at 240 MHz on 5 GHz."
+      },
+      {
+        "question": "What size of pole does the mount fit?",
+        "answer": "Poles of 25–60 mm (1–2.36 in) in diameter are supported. Wall mounting hardware is also in the box."
+      },
+      {
+        "question": "Can it connect without a network cable?",
+        "answer": "Wireless meshing is supported, so the unit can use a WiFi link to another UniFi access point as its uplink. You still need a PoE+ source to run it."
+      },
+      {
+        "question": "Which UniFi Network version supports it?",
+        "answer": "UniFi Network 8.2.93 or later is required to adopt and manage the U7 Outdoor."
+      },
+      {
+        "question": "What support does GS IT offer after installation?",
+        "answer": "A GS IT maintenance agreement, which is optional, covers firmware updates, user questions, fault fixing and a 10-minute remote response to critical issues. GS IT also handles warranty claims with Ubiquiti while units remain in warranty."
+      }
+    ]
+  },
+  "related": {
+    "tag": "Related Products",
+    "heading": "Compare Outdoor WiFi 7 Models",
+    "highlightLast": 0,
+    "subhead": "These alternatives differ in stream count, ruggedness and mounting style.",
+    "items": [
+      {
+        "slug": "u7-pro-outdoor",
+        "title": "U7 Pro Outdoor",
+        "text": "6-stream WiFi 7, IP67",
+        "image": "/assets/images/ubiquiti/wifi/ubiquiti-u7-pro-outdoor.webp"
+      },
+      {
+        "slug": "u6-mesh",
+        "title": "U6 Mesh",
+        "text": "Slim WiFi 6 for indoor or outdoor use",
+        "image": "/assets/images/ubiquiti/wifi/ubiquiti-u6-mesh-access-point-front-view.webp"
+      },
+      {
+        "slug": "swiss-army-knife-ultra",
+        "title": "Swiss Army Knife Ultra",
+        "text": "Multi-mount WiFi 5 unit",
+        "image": "/assets/images/ubiquiti/wifi/ubiquiti-swiss-army-knife-ultra-access-point-front-view.webp"
+      },
+      {
+        "slug": "e7-campus",
+        "title": "E7 Campus",
+        "text": "WiFi 7, Indoor and outdoor",
+        "image": "/assets/images/ubiquiti/wifi/ubiquiti-e7-campus.webp"
+      }
+    ]
+  },
+  "enquiry": {
+    "heading": "Get a quote\n for the U7 Outdoor",
+    "highlightLast": 4
+  }
+}

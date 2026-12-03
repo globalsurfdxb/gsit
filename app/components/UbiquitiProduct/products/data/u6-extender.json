@@ -1,0 +1,654 @@
+{
+  "kind": "wifi",
+  "slug": "u6-extender",
+  "name": "Ubiquiti U6 Extender",
+  "short": "U6 Extender",
+  "model": "U6 Extender",
+  "seo": {
+    "title": "Ubiquiti U6 Extender, WiFi 6 Mesh Extender in Dubai | GS IT",
+    "description": "Needing no network cable, the U6 Extender adds WiFi 6 coverage to a UniFi network over a wireless uplink. Supplied and configured in Dubai by GS IT.",
+    "imageAlt": "Rounded white front of the Ubiquiti U6 Extender"
+  },
+  "hero": {
+    "tag": "WiFi 6 Coverage Extender",
+    "description": "Needing no network cable, the U6 Extender adds WiFi 6 coverage to a UniFi network over a wireless uplink.",
+    "gallery": [
+      {
+        "src": "/assets/images/ubiquiti/wifi/ubiquiti-u6-extender-rounded-white-front-of-the-ubiquiti-u6-extender.webp",
+        "alt": "Rounded white front of the Ubiquiti U6 Extender"
+      },
+      {
+        "src": "/assets/images/ubiquiti/wifi/ubiquiti-u6-extender-u6-extender-viewed-from-the-side-front-showing-the-blue-light-along-it.webp",
+        "alt": "U6 Extender viewed from the side-front, showing the blue light along its edge"
+      }
+    ],
+    "keys": [
+      {
+        "label": "WiFi standard",
+        "value": "WiFi 6"
+      },
+      {
+        "label": "Spatial streams",
+        "value": "6"
+      },
+      {
+        "label": "Coverage area",
+        "value": "115 m² (1,250 ft²)"
+      },
+      {
+        "label": "Max. client count",
+        "value": "250+"
+      },
+      {
+        "label": "Power method",
+        "value": "AC input"
+      },
+      {
+        "label": "Max. data rate",
+        "value": "4.8 Gbps (5 GHz)"
+      }
+    ],
+    "about": [
+      {
+        "label": "UniFi Controller Required",
+        "text": "It cannot run standalone and needs a UniFi Console or a self-hosted UniFi Network Server."
+      },
+      {
+        "label": "Bluetooth Management",
+        "text": "Management takes place over Bluetooth."
+      },
+      {
+        "label": "Light & Compact",
+        "text": "The unit weighs 340 g (12 oz)."
+      }
+    ]
+  },
+  "bands": {
+    "tag": "Radio Performance",
+    "heading": "Peak Speeds\n on Both Bands",
+    "highlightLast": 3,
+    "subhead": "Four streams on 5 GHz account for the higher published figure.",
+    "bands": [
+      {
+        "band": "5 GHz",
+        "rate": "4.8 Gbps",
+        "rateLabel": "Max. data rate at 160 MHz",
+        "use": "Connects most WiFi 5, WiFi 6 and WiFi 7 devices.",
+        "specs": [
+          {
+            "label": "Antenna gain",
+            "value": "6 dBi"
+          },
+          {
+            "label": "Max. TX power",
+            "value": "26 dBm"
+          },
+          {
+            "label": "Max. BSSIDs",
+            "value": "8"
+          }
+        ],
+        "mimo": "4 × 4 MU-MIMO",
+        "main": true
+      },
+      {
+        "band": "2.4 GHz",
+        "rate": "573.5 Mbps",
+        "rateLabel": "Max. data rate at 40 MHz",
+        "use": "Supports legacy WiFi 4 devices and simple gadgets limited to 2.4 GHz.",
+        "specs": [
+          {
+            "label": "Antenna gain",
+            "value": "5 dBi"
+          },
+          {
+            "label": "Max. TX power",
+            "value": "22 dBm"
+          },
+          {
+            "label": "Max. BSSIDs",
+            "value": "8"
+          }
+        ],
+        "mimo": "2 × 2 MU-MIMO"
+      }
+    ],
+    "note": "Each figure above is a published maximum for its band. Real-world throughput depends on client devices and the site."
+  },
+  "design": {
+    "tag": "Design & Connections",
+    "heading": "Cable-Free Uplink\n & Wall-Socket Power",
+    "highlightLast": 3,
+    "paragraphs": [
+      "Power comes from an AC supply of 100–240 V at 50/60 Hz."
+    ],
+    "media": [
+      {
+        "image": "/assets/images/ubiquiti/wifi/ubiquiti-u6-extender-the-u6-extender-installed-on-a-pale-wall.webp",
+        "alt": "The U6 Extender installed on a pale wall",
+        "width": 640,
+        "height": 666,
+        "leads": []
+      }
+    ],
+    "ports": [
+      {
+        "value": "AC input",
+        "label": "Universal 100–240 V AC, 0.3 A max., 50/60 Hz"
+      },
+      {
+        "value": "Wireless uplink",
+        "label": "WiFi link back to the UniFi network"
+      }
+    ],
+    "list": [
+      {
+        "text": "Maximum consumption is 11 W."
+      },
+      {
+        "text": "Polycarbonate is used for the enclosure."
+      },
+      {
+        "text": "Status shows on a white or blue LED."
+      },
+      {
+        "text": "Rated ambient temperature is −10 to 50 °C (14 to 122 °F)."
+      }
+    ]
+  },
+  "features": {
+    "tag": "Wireless Features",
+    "heading": "Mesh Uplink\n & Roaming Assistance",
+    "highlightLast": 3,
+    "subhead": "A wireless uplink connects the unit to the UniFi network.",
+    "items": [
+      {
+        "icon": "<circle cx=\"5\" cy=\"12\" r=\"2.5\"/><circle cx=\"19\" cy=\"6\" r=\"2.5\"/><circle cx=\"19\" cy=\"18\" r=\"2.5\"/><path d=\"m7.3 11 9.4-4M7.3 13l9.4 4\"/>",
+        "title": "Wireless Meshing",
+        "description": "UniFi Network supports meshing for this model."
+      },
+      {
+        "icon": "<path d=\"M4 17h11M4 17l3-3M4 17l3 3\"/><path d=\"M20 7H9M20 7l-3-3M20 7l-3 3\"/>",
+        "title": "802.11r Support",
+        "description": "Fast BSS transition shortens handovers between this unit and nearby access points."
+      },
+      {
+        "icon": "<path d=\"M3 6h18M3 12h12M3 18h6\"/><path d=\"m17 15 3 3-3 3\"/>",
+        "title": "Roaming Hints",
+        "description": "Clients get details of other access points through 802.11k and 802.11v."
+      },
+      {
+        "icon": "<path d=\"M3 18c3-8 6-8 9 0s6 8 9 0\" /><path d=\"M3 10c3-5 6-5 9 0s6 5 9 0\" opacity=\".55\"/>",
+        "title": "Band Steering",
+        "description": "Devices with 5 GHz support can be guided onto it."
+      },
+      {
+        "icon": "<path d=\"M3 20V10M8 20V4M13 20v-7M18 20V8\"/>",
+        "title": "Advanced Radio Management",
+        "description": "Radio channel and power settings can be tuned in UniFi Network."
+      },
+      {
+        "icon": "<path d=\"M2.5 9a14 14 0 0 1 19 0M5.5 12.5a9.5 9.5 0 0 1 13 0M8.6 16a5 5 0 0 1 6.8 0\"/><circle cx=\"12\" cy=\"19.2\" r=\"1.2\"/>",
+        "title": "BSSID Capacity",
+        "description": "Up to 8 BSSIDs run on each radio."
+      }
+    ]
+  },
+  "policies": {
+    "tag": "Guest Access & Policies",
+    "heading": "Hotspot Sign-In\n & User Policies",
+    "highlightLast": 3,
+    "subhead": "These options are configured per SSID in UniFi Network.",
+    "cards": [
+      {
+        "kicker": "Captive hotspot portal",
+        "title": "Ways to Let Visitors In",
+        "items": [
+          "Your branding can be added to the landing page.",
+          "Visitors may sign in using voucher codes or passwords.",
+          "Payment-based authentication is available for paid access.",
+          "A separate portal server can manage the login.",
+          "Guest network isolation is supported for visitor traffic."
+        ]
+      },
+      {
+        "kicker": "Network policies",
+        "title": "Controls on Each SSID",
+        "items": [
+          "Each user can be issued an individual key with PPSK.",
+          "RADIUS can supply VLAN assignments, and RadSec is supported.",
+          "Client device isolation stops devices on one network from seeing each other.",
+          "Throughput caps and time-based schedules can be set.",
+          "Passpoint (Hotspot 2.0) devices can connect automatically."
+        ]
+      }
+    ]
+  },
+  "specs": {
+    "tag": "Specifications",
+    "heading": "Ratings\n for the U6 Extender",
+    "highlightLast": 4,
+    "subhead": "Power, radio and environmental ratings for the extender appear below.",
+    "note": "Performance figures are the maximum published values for the U6 Extender.",
+    "datasheet": "/assets/datasheets/ubiquiti/wifi/Ubiquiti_U6_Extender_Data_Sheet.pdf",
+    "panes": [
+      {
+        "label": "Overview",
+        "columns": [
+          [
+            {
+              "title": "Overview",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Dimensions",
+                  "value": "169.7 × 112.2 × 77.6 mm (6.7 × 4.4 × 3.1 in)"
+                },
+                {
+                  "label": "WiFi Standard",
+                  "value": "WiFi 6"
+                },
+                {
+                  "label": "Spatial Streams",
+                  "value": "6"
+                },
+                {
+                  "label": "Coverage Area",
+                  "value": "115 m² (1,250 ft²)"
+                },
+                {
+                  "label": "Max. Client Count",
+                  "value": "250+"
+                },
+                {
+                  "label": "Mounting",
+                  "value": "Wall"
+                },
+                {
+                  "label": "Power Method",
+                  "value": "Universal AC input, 100–240 V AC, 0.3 A max., 50/60 Hz"
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "label": "Performance",
+        "columns": [
+          [
+            {
+              "title": "MIMO",
+              "open": true,
+              "rows": [
+                {
+                  "label": "5 GHz",
+                  "value": "4 × 4 (DL/UL MU-MIMO)"
+                },
+                {
+                  "label": "2.4 GHz",
+                  "value": "2 × 2 (DL/UL MU-MIMO)"
+                }
+              ]
+            },
+            {
+              "title": "Max. Data Rate",
+              "open": true,
+              "rows": [
+                {
+                  "label": "5 GHz",
+                  "value": "4.8 Gbps (BW160)"
+                },
+                {
+                  "label": "2.4 GHz",
+                  "value": "573.5 Mbps (BW40)"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "title": "Antenna Gain",
+              "open": true,
+              "rows": [
+                {
+                  "label": "5 GHz",
+                  "value": "6 dBi"
+                },
+                {
+                  "label": "2.4 GHz",
+                  "value": "5 dBi"
+                }
+              ]
+            },
+            {
+              "title": "Max. TX Power",
+              "open": true,
+              "rows": [
+                {
+                  "label": "5 GHz",
+                  "value": "26 dBm"
+                },
+                {
+                  "label": "2.4 GHz",
+                  "value": "22 dBm"
+                }
+              ]
+            },
+            {
+              "title": "Other",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Max. BSSIDs",
+                  "value": "8 per Radio"
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "label": "Supported Data Rates",
+        "columns": [
+          [
+            {
+              "title": "Supported Data Rates",
+              "open": true,
+              "rows": [
+                {
+                  "label": "802.11ax (WiFi 6)",
+                  "value": "7.3 Mbps to 4.8 Gbps (MCS0 - MCS11 NSS1/2/3/4, HE 20/40/80/160)"
+                },
+                {
+                  "label": "802.11ac (WiFi 5)",
+                  "value": "6.5 Mbps to 3.4 Gbps (MCS0 - MCS9 NSS1/2/3/4, VHT 20/40/80/160)"
+                },
+                {
+                  "label": "802.11n",
+                  "value": "6.5 Mbps to 600 Mbps (MCS0 - MCS31, HT 20/40)"
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "label": "Features",
+        "columns": [
+          [
+            {
+              "title": "Features",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Wireless Meshing",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Band Steering",
+                  "value": "Supported"
+                },
+                {
+                  "label": "802.11v BSS Transition Management",
+                  "value": "Supported"
+                },
+                {
+                  "label": "802.11r Fast Roaming",
+                  "value": "Supported"
+                },
+                {
+                  "label": "802.11k Radio Resource Management (RRM)",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Advanced Radio Management",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Passpoint (Hotspot 2.0)",
+                  "value": "Supported"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "title": "Captive Hotspot Portal",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Custom Branding Landing Page",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Voucher Authentication",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Payment-Based Authentication",
+                  "value": "Supported"
+                },
+                {
+                  "label": "External Portal Server Support",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Password Authentication",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Guest Network Isolation",
+                  "value": "Supported"
+                }
+              ]
+            },
+            {
+              "title": "Network Policies",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Private Pre-Shared Key (PPSK)",
+                  "value": "Supported"
+                },
+                {
+                  "label": "WiFi Speed Limiting",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Client Device Isolation",
+                  "value": "Supported"
+                },
+                {
+                  "label": "WiFi Schedules",
+                  "value": "Supported"
+                },
+                {
+                  "label": "RADIUS over TLS (RadSec)",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Dynamic RADIUS-assigned VLAN",
+                  "value": "Supported"
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "label": "Hardware",
+        "columns": [
+          [
+            {
+              "title": "Hardware",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Max. Power Consumption",
+                  "value": "11 W"
+                },
+                {
+                  "label": "Supported Voltage Range",
+                  "value": "100–240 V AC"
+                },
+                {
+                  "label": "Weight",
+                  "value": "340 g (12 oz)"
+                },
+                {
+                  "label": "Management",
+                  "value": "Bluetooth"
+                },
+                {
+                  "label": "Enclosure Material",
+                  "value": "Polycarbonate"
+                },
+                {
+                  "label": "LEDs",
+                  "value": "System: White/Blue"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "title": "Hardware (cont.)",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Channel Bandwidth",
+                  "value": "HT 20/40, VHT 20/40/80/160, HE 20/40/80/160 (MHz)"
+                },
+                {
+                  "label": "Operating Frequency",
+                  "value": "2400–2483.5 MHz; 5150–5850 MHz"
+                },
+                {
+                  "label": "Ambient Operating Temperature",
+                  "value": "−10 to 50 °C (14 to 122 °F)"
+                },
+                {
+                  "label": "Ambient Operating Humidity",
+                  "value": "5 to 95% noncondensing"
+                },
+                {
+                  "label": "Certifications",
+                  "value": "CE"
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "label": "Software",
+        "columns": [
+          [
+            {
+              "title": "Software",
+              "open": true,
+              "rows": [
+                {
+                  "label": "UniFi Network",
+                  "value": "Version 6.0.45 and later"
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  "accessories": {
+    "tag": "Optional Accessories",
+    "heading": "A Cover\n for a Different Finish",
+    "highlightLast": 4,
+    "subhead": "The U6 Extender stays in view on the wall, so a cover can change how it looks in the room.",
+    "items": [
+      {
+        "image": "/assets/images/ubiquiti/wifi/ubiquiti-u6-extender-u6-extender-cover-shown-in-black-dark-wood-and-concrete-effect-finishe.webp",
+        "alt": "U6 Extender Cover shown in black, dark wood and concrete-effect finishes",
+        "sku": "EXTD-cover",
+        "title": "U6 Extender Cover",
+        "text": "This cover fits the U6 Extender and BeaconHD and changes the finish of the visible housing. It suits rooms where a plain white unit would stand out against the decor.",
+        "enquire": true
+      }
+    ]
+  },
+  "faq": {
+    "tag": "FAQs",
+    "heading": "U6 Extender Common Questions",
+    "highlightLast": 2,
+    "items": [
+      {
+        "question": "Does the U6 Extender need a network cable?",
+        "answer": "Not for data. Its uplink to the UniFi network is wireless."
+      },
+      {
+        "question": "Can it be used without a UniFi Console?",
+        "answer": "It cannot run on its own. A UniFi Console or a self-hosted UniFi Network Server is required."
+      },
+      {
+        "question": "How is it powered?",
+        "answer": "Power comes from AC mains at 100–240 V and 50/60 Hz."
+      },
+      {
+        "question": "Which bands does it support?",
+        "answer": "Two radios cover 5 GHz and 2.4 GHz, with 4 × 4 and 2 × 2 MU-MIMO respectively."
+      },
+      {
+        "question": "How many devices can it serve?",
+        "answer": "One unit serves 250+ clients, and its published coverage reaches 115 m² (1,250 ft²)."
+      },
+      {
+        "question": "How is it managed?",
+        "answer": "Bluetooth is the management method."
+      },
+      {
+        "question": "Is a cover available?",
+        "answer": "Yes, the U6 Extender Cover is an optional accessory."
+      },
+      {
+        "question": "What ambient temperature can it handle?",
+        "answer": "Its ambient rating spans −10 to 50 °C (14 to 122 °F)."
+      }
+    ]
+  },
+  "related": {
+    "tag": "Related Products",
+    "heading": "Other Ways to Extend WiFi",
+    "highlightLast": 3,
+    "subhead": "These models offer wall, mesh and outdoor options.",
+    "items": [
+      {
+        "slug": "u7-pro-wall",
+        "title": "U7 Pro Wall",
+        "text": "Wall-mounted tri-band WiFi 7",
+        "image": "/assets/images/ubiquiti/wifi/ubiquiti-u7-pro-wall-access-point-front-view.webp"
+      },
+      {
+        "slug": "u6-mesh",
+        "title": "U6 Mesh",
+        "text": "WiFi 6, Outdoor",
+        "image": "/assets/images/ubiquiti/wifi/ubiquiti-u6-mesh.webp"
+      },
+      {
+        "slug": "ac-mesh",
+        "title": "AC Mesh",
+        "text": "Lightweight outdoor WiFi 5",
+        "image": "/assets/images/ubiquiti/wifi/ubiquiti-ac-mesh-access-point-front-view.webp"
+      },
+      {
+        "slug": "u6-in-wall",
+        "title": "U6 In-Wall",
+        "text": "WiFi 6, Wall",
+        "image": "/assets/images/ubiquiti/wifi/ubiquiti-u6-in-wall.webp"
+      }
+    ]
+  },
+  "enquiry": {
+    "heading": "Get a quote\n for the U6 Extender",
+    "highlightLast": 4
+  }
+}

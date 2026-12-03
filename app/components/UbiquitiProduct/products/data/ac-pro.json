@@ -1,0 +1,672 @@
+{
+  "kind": "wifi",
+  "slug": "ac-pro",
+  "name": "Ubiquiti AC Pro",
+  "short": "AC Pro",
+  "model": "AC Pro",
+  "seo": {
+    "title": "Ubiquiti AC Pro (UAP-AC-PRO) Access Point in Dubai | GS IT",
+    "description": "A PoE adapter is included in the box, letting the AC Pro run from a mains socket when the switch offers no PoE. Supplied and configured in Dubai by GS IT.",
+    "imageAlt": "Ubiquiti AC Pro disc from the front"
+  },
+  "hero": {
+    "tag": "Flagship WiFi 5 Access Point",
+    "description": "A PoE adapter is included in the box, letting the AC Pro run from a mains socket when the switch offers no PoE.",
+    "gallery": [
+      {
+        "src": "/assets/images/ubiquiti/wifi/ubiquiti-ac-pro-disc-from-the-front.webp",
+        "alt": "Ubiquiti AC Pro disc from the front"
+      },
+      {
+        "src": "/assets/images/ubiquiti/wifi/ubiquiti-ac-pro-rotated-to-show-its-curve.webp",
+        "alt": "Ubiquiti AC Pro rotated to show its curve"
+      },
+      {
+        "src": "/assets/images/ubiquiti/wifi/ubiquiti-ac-pro-edge-on.webp",
+        "alt": "Ubiquiti AC Pro edge-on"
+      },
+      {
+        "src": "/assets/images/ubiquiti/wifi/ubiquiti-ac-pro-rear-plate-of-the-ubiquiti-ac-pro.webp",
+        "alt": "Rear plate of the Ubiquiti AC Pro"
+      }
+    ],
+    "keys": [
+      {
+        "label": "WiFi standard",
+        "value": "WiFi 5"
+      },
+      {
+        "label": "Spatial streams",
+        "value": "6"
+      },
+      {
+        "label": "Coverage area",
+        "value": "140 m² (1,500 ft²)"
+      },
+      {
+        "label": "Max. client count",
+        "value": "250+"
+      },
+      {
+        "label": "Uplink",
+        "value": "GbE"
+      },
+      {
+        "label": "Power method",
+        "value": "PoE"
+      }
+    ],
+    "about": [
+      {
+        "label": "Matching 3 × 3 Radios",
+        "text": "The 5 GHz and 2.4 GHz radios each run three spatial streams."
+      },
+      {
+        "label": "Pro Mount Compatible",
+        "text": "Ceiling or wall installation is supported with the Pro Mount."
+      },
+      {
+        "label": "Wide Operating Range",
+        "text": "It works in ambient temperatures of −10 to 70 °C (14 to 158 °F)."
+      }
+    ]
+  },
+  "bands": {
+    "tag": "Radio Performance",
+    "heading": "WiFi 5 Peaks\n on Both Frequency Bands",
+    "highlightLast": 4,
+    "subhead": "The 5 GHz radio reaches 1.3 Gbps on an 80 MHz channel.",
+    "bands": [
+      {
+        "band": "5 GHz",
+        "rate": "1.3 Gbps",
+        "rateLabel": "Max. data rate at 80 MHz",
+        "use": "Connects most WiFi 5 and WiFi 6 phones, laptops and tablets.",
+        "specs": [
+          {
+            "label": "Antenna gain",
+            "value": "3 dBi"
+          },
+          {
+            "label": "Max. TX power",
+            "value": "22 dBm"
+          },
+          {
+            "label": "Max. BSSIDs",
+            "value": "8"
+          }
+        ],
+        "mimo": "3 × 3 DL MU-MIMO",
+        "main": true
+      },
+      {
+        "band": "2.4 GHz",
+        "rate": "450 Mbps",
+        "rateLabel": "Max. data rate at 40 MHz",
+        "use": "Supports legacy WiFi 4 devices and simple gadgets limited to 2.4 GHz.",
+        "specs": [
+          {
+            "label": "Antenna gain",
+            "value": "3 dBi"
+          },
+          {
+            "label": "Max. TX power",
+            "value": "22 dBm"
+          },
+          {
+            "label": "Max. BSSIDs",
+            "value": "8"
+          }
+        ],
+        "mimo": "3 × 3 DL MU-MIMO"
+      }
+    ],
+    "note": "Each figure above is a published maximum for its band. Real-world throughput depends on client devices and the site."
+  },
+  "design": {
+    "tag": "Design & Connections",
+    "heading": "Dual GbE Ports\n Beneath a WiFi 5 Housing",
+    "highlightLast": 5,
+    "background": "/assets/images/ubiquiti/wifi/ubiquiti-wifi-section-background.webp",
+    "paragraphs": [
+      "Both RJ45 ports on the underside run at GbE speed."
+    ],
+    "media": [
+      {
+        "image": "/assets/images/ubiquiti/wifi/ubiquiti-ac-pro-underside-of-the-ubiquiti-ac-pro-showing-two-gbe-rj45-ports.webp",
+        "alt": "Underside of the Ubiquiti AC Pro showing two GbE RJ45 ports",
+        "width": 1000,
+        "height": 629,
+        "leads": [
+          {
+            "text": "GbE RJ45 port",
+            "top": "61.1%",
+            "right": "68.9%"
+          },
+          {
+            "text": "GbE RJ45 port",
+            "top": "61.1%",
+            "left": "68.7%"
+          }
+        ]
+      }
+    ],
+    "ports": [
+      {
+        "value": "2 × GbE",
+        "label": "RJ45 ports on the underside"
+      },
+      {
+        "value": "PoE",
+        "label": "Power method for the unit"
+      }
+    ],
+    "list": [
+      {
+        "text": "Power consumption reaches 9 W at most, from 44–57 V DC."
+      },
+      {
+        "text": "Weight is 350 g (12.4 oz) alone and 450 g (15.9 oz) with the mount."
+      },
+      {
+        "text": "The enclosure is made of polycarbonate."
+      },
+      {
+        "text": "A status LED shows the system state."
+      },
+      {
+        "text": "Relative humidity of 5 to 95% noncondensing is tolerated."
+      }
+    ]
+  },
+  "features": {
+    "tag": "Wireless Features",
+    "heading": "Roaming & Band\n Control in UniFi Network",
+    "highlightLast": 4,
+    "subhead": "The AC Pro supports the same client guidance tools as newer UniFi access points.",
+    "items": [
+      {
+        "icon": "<path d=\"M4 17h11M4 17l3-3M4 17l3 3\"/><path d=\"M20 7H9M20 7l-3-3M20 7l-3 3\"/>",
+        "title": "Fast Roaming",
+        "description": "Phones and laptops that support 802.11r can move to the next access point with less delay."
+      },
+      {
+        "icon": "<circle cx=\"12\" cy=\"10\" r=\"3\"/><path d=\"M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z\"/>",
+        "title": "RRM Reports",
+        "description": "802.11k Radio Resource Management informs clients about nearby access points."
+      },
+      {
+        "icon": "<path d=\"M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0\"/><circle cx=\"16\" cy=\"6\" r=\"2\"/><circle cx=\"10\" cy=\"12\" r=\"2\"/><circle cx=\"18\" cy=\"18\" r=\"2\"/>",
+        "title": "BSS Transition",
+        "description": "802.11v lets the network nudge a client toward a stronger access point."
+      },
+      {
+        "icon": "<path d=\"M3 6h18M3 12h12M3 18h6\"/><path d=\"m17 15 3 3-3 3\"/>",
+        "title": "Band Steering",
+        "description": "Devices that support both bands can be directed between them."
+      },
+      {
+        "icon": "<path d=\"M3 20V10M8 20V4M13 20v-7M18 20V8\"/>",
+        "title": "Advanced Radio Management",
+        "description": "Radio behaviour can be handled by Advanced Radio Management."
+      },
+      {
+        "icon": "<circle cx=\"5\" cy=\"12\" r=\"2.5\"/><circle cx=\"19\" cy=\"6\" r=\"2.5\"/><circle cx=\"19\" cy=\"18\" r=\"2.5\"/><path d=\"m7.3 11 9.4-4M7.3 13l9.4 4\"/>",
+        "title": "Wireless Meshing",
+        "description": "Once powered, an AC Pro can uplink over a wireless mesh connection."
+      }
+    ]
+  },
+  "policies": {
+    "tag": "Guest Access & Policies",
+    "heading": "Hotspot Logins\n With Per-Network Limits",
+    "highlightLast": 3,
+    "subhead": "Different SSIDs on the AC Pro can follow different login and policy settings.",
+    "cards": [
+      {
+        "kicker": "Captive hotspot portal",
+        "title": "Guest Login Choices",
+        "items": [
+          "Branding on the login page can follow your style.",
+          "Visitors can be handed voucher codes.",
+          "Payment-based authentication allows charging for access.",
+          "Password authentication works for a shared login.",
+          "Third-party sign-in pages are supported through external portals."
+        ]
+      },
+      {
+        "kicker": "Network policies",
+        "title": "Policies per SSID",
+        "items": [
+          "Isolation keeps the guest network away from internal systems.",
+          "Individual keys per user are available through PPSK.",
+          "Client device isolation stops traffic between connected clients.",
+          "RadSec carries RADIUS over an encrypted TLS link.",
+          "RADIUS can assign VLANs per user automatically.",
+          "Each network can have its own bandwidth cap and time schedule.",
+          "Passpoint (Hotspot 2.0) supports automatic joining on enrolled devices."
+        ]
+      }
+    ]
+  },
+  "specs": {
+    "tag": "Specifications",
+    "heading": "AC Pro Figures\n for Planning & Installation",
+    "highlightLast": 4,
+    "subhead": "The data below helps with power budgets, cabling and mounting checks.",
+    "note": "Performance figures are the maximum published values for the AC Pro.",
+    "datasheet": "/assets/datasheets/ubiquiti/wifi/Ubiquiti_AC_Pro_Data_Sheet.pdf",
+    "panes": [
+      {
+        "label": "Overview",
+        "columns": [
+          [
+            {
+              "title": "Overview",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Dimensions",
+                  "value": "⌀196.7 × 35 mm (⌀7.7 × 1.4 in)"
+                },
+                {
+                  "label": "WiFi Standard",
+                  "value": "WiFi 5"
+                },
+                {
+                  "label": "Spatial Streams",
+                  "value": "6"
+                },
+                {
+                  "label": "Coverage Area",
+                  "value": "140 m² (1,500 ft²)"
+                },
+                {
+                  "label": "Max. Client Count",
+                  "value": "250+"
+                },
+                {
+                  "label": "Uplink",
+                  "value": "GbE"
+                },
+                {
+                  "label": "Mounting",
+                  "value": "Ceiling, Wall (Pro Mount supported)"
+                },
+                {
+                  "label": "Power Method",
+                  "value": "PoE"
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "label": "Performance",
+        "columns": [
+          [
+            {
+              "title": "MIMO",
+              "open": true,
+              "rows": [
+                {
+                  "label": "5 GHz",
+                  "value": "3 × 3 (DL MU-MIMO)"
+                },
+                {
+                  "label": "2.4 GHz",
+                  "value": "3 × 3 (DL MU-MIMO)"
+                }
+              ]
+            },
+            {
+              "title": "Max. Data Rate",
+              "open": true,
+              "rows": [
+                {
+                  "label": "5 GHz",
+                  "value": "1.3 Gbps (BW80)"
+                },
+                {
+                  "label": "2.4 GHz",
+                  "value": "450 Mbps (BW40)"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "title": "Antenna Gain",
+              "open": true,
+              "rows": [
+                {
+                  "label": "5 GHz",
+                  "value": "3 dBi"
+                },
+                {
+                  "label": "2.4 GHz",
+                  "value": "3 dBi"
+                }
+              ]
+            },
+            {
+              "title": "Max. TX Power",
+              "open": true,
+              "rows": [
+                {
+                  "label": "5 GHz",
+                  "value": "22 dBm"
+                },
+                {
+                  "label": "2.4 GHz",
+                  "value": "22 dBm"
+                }
+              ]
+            },
+            {
+              "title": "Other",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Max. BSSIDs",
+                  "value": "8 per Radio"
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "label": "Supported Data Rates",
+        "columns": [
+          [
+            {
+              "title": "Supported Data Rates",
+              "open": true,
+              "rows": [
+                {
+                  "label": "802.11ac (WiFi 5)",
+                  "value": "6.5 Mbps to 1.3 Gbps (MCS0 - MCS9 NSS1/2/3, VHT 20/40/80)"
+                },
+                {
+                  "label": "802.11n",
+                  "value": "6.5 Mbps to 450 Mbps (MCS0 - MCS23, HT 20/40)"
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "label": "Features",
+        "columns": [
+          [
+            {
+              "title": "Features",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Wireless Meshing",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Band Steering",
+                  "value": "Supported"
+                },
+                {
+                  "label": "802.11v BSS Transition Management",
+                  "value": "Supported"
+                },
+                {
+                  "label": "802.11r Fast Roaming",
+                  "value": "Supported"
+                },
+                {
+                  "label": "802.11k Radio Resource Management (RRM)",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Advanced Radio Management",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Passpoint (Hotspot 2.0)",
+                  "value": "Supported"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "title": "Captive Hotspot Portal",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Custom Branding Landing Page",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Voucher Authentication",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Payment-Based Authentication",
+                  "value": "Supported"
+                },
+                {
+                  "label": "External Portal Server Support",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Password Authentication",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Guest Network Isolation",
+                  "value": "Supported"
+                }
+              ]
+            },
+            {
+              "title": "Network Policies",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Private Pre-Shared Key (PPSK)",
+                  "value": "Supported"
+                },
+                {
+                  "label": "WiFi Speed Limiting",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Client Device Isolation",
+                  "value": "Supported"
+                },
+                {
+                  "label": "WiFi Schedules",
+                  "value": "Supported"
+                },
+                {
+                  "label": "RADIUS over TLS (RadSec)",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Dynamic RADIUS-assigned VLAN",
+                  "value": "Supported"
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "label": "Hardware",
+        "columns": [
+          [
+            {
+              "title": "Hardware",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Max. Power Consumption",
+                  "value": "9 W"
+                },
+                {
+                  "label": "Includes PoE Adapter",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Supported Voltage Range",
+                  "value": "44–57 V DC"
+                },
+                {
+                  "label": "Networking Interface",
+                  "value": "(2) GbE RJ45 ports"
+                },
+                {
+                  "label": "Weight",
+                  "value": "Device: 350 g (12.4 oz); With mount: 450 g (15.9 oz)"
+                },
+                {
+                  "label": "Management",
+                  "value": "Ethernet"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "title": "Hardware (cont.)",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Enclosure Material",
+                  "value": "Polycarbonate"
+                },
+                {
+                  "label": "LEDs",
+                  "value": "System: Status"
+                },
+                {
+                  "label": "Channel Bandwidth",
+                  "value": "HT 20/40, VHT 20/40/80 (MHz)"
+                },
+                {
+                  "label": "Ambient Operating Temperature",
+                  "value": "−10 to 70 °C (14 to 158 °F)"
+                },
+                {
+                  "label": "Ambient Operating Humidity",
+                  "value": "5 to 95% noncondensing"
+                },
+                {
+                  "label": "Certifications",
+                  "value": "CE"
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  "accessories": {
+    "tag": "Optional Accessories",
+    "heading": "Mounting Parts\n Suited to the AC Pro",
+    "highlightLast": 5,
+    "subhead": "An arm bracket or a replacement Pro Mount plate can adapt the AC Pro to different installation points.",
+    "items": [
+      {
+        "image": "/assets/images/ubiquiti/wifi/ubiquiti-ac-pro-ap-arm-mount-bracket-from-ubiquiti.webp",
+        "alt": "AP Arm Mount bracket from Ubiquiti",
+        "sku": "UACC-AP-AM",
+        "title": "AP Arm Mount",
+        "text": "Pick the arm where a flat ceiling or wall plate is not practical."
+      },
+      {
+        "image": "/assets/images/ubiquiti/wifi/ubiquiti-ac-pro-flagship-ap-replacement-mounting-system-from-ubiquiti.webp",
+        "alt": "Flagship AP Replacement Mounting System from Ubiquiti",
+        "sku": "U-PRO-MP",
+        "title": "Flagship AP Replacement Mounting System",
+        "text": "It supplies a Pro Mount plate for fixing the AC Pro to ceilings or walls."
+      }
+    ]
+  },
+  "faq": {
+    "tag": "FAQs",
+    "heading": "AC Pro Buyer Questions",
+    "highlightLast": 2,
+    "items": [
+      {
+        "question": "Is a PoE adapter included with the AC Pro?",
+        "answer": "Yes, a PoE adapter comes in the box."
+      },
+      {
+        "question": "How many network ports does it have?",
+        "answer": "It has two GbE RJ45 ports."
+      },
+      {
+        "question": "Is the AC Pro WiFi 6?",
+        "answer": "No. It uses WiFi 5 (802.11ac) on 5 GHz and 802.11n on 2.4 GHz."
+      },
+      {
+        "question": "How many clients does it support?",
+        "answer": "Up to 250+ clients are supported over a 140 m² (1,500 ft²) coverage area."
+      },
+      {
+        "question": "What ambient temperatures does it support?",
+        "answer": "Operation is supported across −10 to 70 °C (14 to 158 °F)."
+      },
+      {
+        "question": "Which mount does it work with?",
+        "answer": "Installation on ceilings or walls is supported with the Pro Mount."
+      },
+      {
+        "question": "Should I consider a WiFi 6 model instead?",
+        "answer": "The U6 Pro offers WiFi 6 with the same six spatial streams and 140 m² coverage, plus a 4.8 Gbps peak on 5 GHz."
+      },
+      {
+        "question": "Does GS IT handle licence and warranty renewals?",
+        "answer": "Tracking of warranty and licence dates is included in GS IT’s standard service, with reminders sent and renewals handled."
+      }
+    ]
+  },
+  "related": {
+    "tag": "Related Products",
+    "heading": "Newer Options to Compare",
+    "highlightLast": 2,
+    "subhead": "These WiFi 6 and WiFi 7 models build on what the AC Pro offers.",
+    "items": [
+      {
+        "slug": "u6-pro",
+        "title": "U6 Pro",
+        "text": "6-stream WiFi 6, Flagship",
+        "image": "/assets/images/ubiquiti/wifi/ubiquiti-ac-pro.webp"
+      },
+      {
+        "slug": "u6-plus",
+        "title": "U6+",
+        "text": "4-stream WiFi 6, Flagship",
+        "image": "/assets/images/ubiquiti/wifi/ubiquiti-ac-long-range-ubiquiti-u6-plus-thumb.webp"
+      },
+      {
+        "slug": "u7-pro",
+        "title": "U7 Pro",
+        "text": "6-stream WiFi 7, Flagship",
+        "image": "/assets/images/ubiquiti/wifi/ubiquiti-ac-pro.webp"
+      },
+      {
+        "slug": "u6-long-range",
+        "title": "U6 Long-Range",
+        "text": "8-stream WiFi 6, Flagship",
+        "image": "/assets/images/ubiquiti/wifi/ubiquiti-u6-long-range.webp"
+      }
+    ]
+  },
+  "enquiry": {
+    "heading": "Get a quote\n for the AC Pro",
+    "highlightLast": 4
+  }
+}

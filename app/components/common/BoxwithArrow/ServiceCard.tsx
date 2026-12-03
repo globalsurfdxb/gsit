@@ -16,6 +16,8 @@ interface ServiceCardProps {
   bg?: string;
   iconbg?: string;
   titleMargin?:number
+  // Icon beside the title and text instead of above them
+  iconLeft?: boolean;
 }
 
 export default function ServiceCard({
@@ -32,14 +34,15 @@ export default function ServiceCard({
   onLeave,
   bg,
   iconbg,
-  titleMargin=16
+  titleMargin=16,
+  iconLeft = false,
 }: ServiceCardProps) {
   return (
     <div
       className="flex flex-col gap-4 max-md:mt-4 transition-all duration-300 group"
     >
       <div
-        className={` ${redtheme ? "2xl:pb-10.5" : "px-0 pt-4 md:p-4 2xl:p-6"} ${bg ?? ""}  rounded-2xl  flex flex-col max-md:mt-2 first:mt-0 gap-2 lg:gap-4 transition-all  duration-300 group  `}
+        className={` ${redtheme ? "2xl:pb-10.5" : "px-0 pt-4 md:p-4 2xl:p-6"} ${bg ?? ""}  rounded-2xl  flex ${iconLeft ? "flex-row items-start" : "flex-col"} max-md:mt-2 first:mt-0 gap-2 lg:gap-4 transition-all  duration-300 group  `}
         onMouseEnter={onHover}
         onMouseLeave={onLeave}
         onTouchStart={onHover}
@@ -53,10 +56,12 @@ export default function ServiceCard({
               className={`${redtheme ? "text-colorred " : "text-primary"} w-[24px] h-[24px] 2xl:w-[32px] 2xl:h-[32px] `}
             />
           }
-          bgClass={`${redtheme ? "bg-transparent !w-auto !h-auto 2xl:!w-auto 2xl:!h-auto !justify-start" : (iconbg ?? "bg-[#EEF5FF]")}  rounded-[8px]`}
+          bgClass={`${redtheme ? "bg-transparent !w-auto !h-auto 2xl:!w-auto 2xl:!h-auto !justify-start" : (iconbg ?? "bg-[#EEF5FF]")}  rounded-[8px] ${iconLeft ? "shrink-0" : ""}`}
         />
+        {/* "contents" keeps the default stacked layout unchanged; iconLeft groups the text beside the icon */}
+        <div className={iconLeft ? "flex min-w-0 flex-col gap-2" : "contents"}>
         <h3
-          className={`${titleMargin === 0 ? "!mt-0" : "mt-4"}  ${redtheme ? "text-paragraph " : "text-primary lg:mt-4"}   text-24 font-[500] 3xl:!leading-[1.4589]  tracking-[-3%]`}
+          className={`${titleMargin === 0 || iconLeft ? "!mt-0" : "mt-4"}  ${redtheme ? "text-paragraph " : "text-primary lg:mt-4"}   text-24 font-[500] 3xl:!leading-[1.4589]  tracking-[-3%]`}
         >
           {title}
         </h3>
@@ -71,6 +76,7 @@ export default function ServiceCard({
             <p className="text-18 text-primary px-[10px]">{highlight}</p>
           </div>
         )}
+        </div>
       </div>
       {/* always rendered to prevent layout shift */}
       <div

@@ -1,0 +1,585 @@
+{
+  "kind": "switch",
+  "slug": "usw-24-poe",
+  "name": "Ubiquiti Standard 24 PoE",
+  "short": "Standard 24 PoE",
+  "model": "Standard 24 PoE",
+  "seo": {
+    "title": "Ubiquiti Standard 24 PoE (USW-24-PoE) in Dubai | GS IT",
+    "description": "This Gigabit rack switch for small networks has PoE+ on 16 of its 24 ports and two SFP uplinks. Supplied and configured in Dubai and across the UAE by GS IT.",
+    "imageAlt": "Standard 24 PoE, front: two rows of Gigabit jacks plus two SFP slots"
+  },
+  "hero": {
+    "tag": "Value Series",
+    "description": "This Gigabit rack switch for small networks has PoE+ on 16 of its 24 ports and two SFP uplinks.",
+    "gallery": [
+      {
+        "src": "/assets/images/ubiquiti/switches/ubiquiti-usw-24-poe-standard-24-poe-front-two-rows-of-gigabit-jacks-plus-two-sfp-slots.webp",
+        "alt": "Standard 24 PoE, front: two rows of Gigabit jacks plus two SFP slots"
+      },
+      {
+        "src": "/assets/images/ubiquiti/switches/ubiquiti-usw-24-poe-standard-24-poe-short-side.webp",
+        "alt": "Standard 24 PoE short side"
+      },
+      {
+        "src": "/assets/images/ubiquiti/switches/ubiquiti-usw-24-poe-standard-24-poe-rear-panel-and-ac-inlet.webp",
+        "alt": "Standard 24 PoE rear panel and AC inlet"
+      },
+      {
+        "src": "/assets/images/ubiquiti/switches/ubiquiti-usw-24-poe-standard-24-poe-angled-overview.webp",
+        "alt": "Standard 24 PoE angled overview"
+      }
+    ],
+    "keys": [
+      {
+        "label": "Form factor",
+        "value": "1U rack mount"
+      },
+      {
+        "label": "1 GbE RJ45 ports",
+        "value": "24"
+      },
+      {
+        "label": "PoE+ ports",
+        "value": "16"
+      },
+      {
+        "label": "1G SFP ports",
+        "value": "2"
+      },
+      {
+        "label": "Total PoE availability",
+        "value": "95 W"
+      },
+      {
+        "label": "Switching capacity",
+        "value": "52 Gbps"
+      }
+    ],
+    "about": [],
+    "sku": "USW-24-PoE",
+    "chips": [
+      "16 PoE+ Ports",
+      "Touchscreen & AR",
+      "1U Rack Mount"
+    ]
+  },
+  "panels": {
+    "tag": "Front & Rear Panels",
+    "heading": "Gigabit Copper\n & SFP Fibre Uplinks",
+    "highlightLast": 4,
+    "subhead": "Twenty-four RJ45 ports, two SFP slots and a touch display line the front.",
+    "image": {
+      "src": "/assets/images/ubiquiti/switches/ubiquiti-usw-24-poe-standard-24-poe-panel-callouts-covering-ports-display-and-power.webp",
+      "alt": "Standard 24 PoE panel callouts covering ports, display and power",
+      "width": 1400,
+      "height": 800
+    },
+    "cards": [
+      {
+        "icon": "<rect x=\"3\" y=\"7\" width=\"18\" height=\"10\" rx=\"1.5\"/><path d=\"M7 11h2M11 11h2M15 11h2M7 14h10\"/>",
+        "title": "24 × 1 GbE",
+        "text": "Sixteen of these Gigabit ports also deliver PoE+, with 32 W available on each."
+      },
+      {
+        "icon": "<circle cx=\"5\" cy=\"12\" r=\"2\"/><circle cx=\"19\" cy=\"6\" r=\"2\"/><circle cx=\"19\" cy=\"18\" r=\"2\"/><path d=\"M7 12h4l6-6M11 12l6 6\"/>",
+        "title": "2 × 1G SFP",
+        "text": "Both SFP slots carry 1G fibre uplinks."
+      },
+      {
+        "icon": "<rect x=\"6\" y=\"3\" width=\"12\" height=\"18\" rx=\"2.5\"/><path d=\"M10 17h4\"/>",
+        "title": "1.3\" Touchscreen",
+        "text": "A built-in 1.3-inch display works together with AR switch management."
+      },
+      {
+        "icon": "<path d=\"M9 3v5M15 3v5M7 8h10v3a5 5 0 0 1-10 0z\"/><path d=\"M12 16v5\"/>",
+        "title": "120 W Internal Supply",
+        "text": "The switch runs on universal 100–240 V AC power through an internal 120 W supply."
+      }
+    ]
+  },
+  "perf": {
+    "tag": "Performance & Scale",
+    "heading": "Throughput & MAC Table Size",
+    "highlightLast": 4,
+    "subhead": "Switching capacity is 52 Gbps, with a 0.5 MB packet buffer.",
+    "groups": [
+      {
+        "label": "Speed & Buffering",
+        "stats": [
+          {
+            "value": "52 Gbps",
+            "label": "Switching capacity"
+          },
+          {
+            "value": "26 Gbps",
+            "label": "Total non-blocking throughput"
+          },
+          {
+            "value": "39 Mpps",
+            "label": "Forwarding rate"
+          },
+          {
+            "value": "0.5 MB",
+            "label": "Packet buffer size"
+          }
+        ]
+      },
+      {
+        "label": "Network Scale",
+        "stats": [
+          {
+            "value": "1,000",
+            "label": "Supported VLANs"
+          },
+          {
+            "value": "8,000",
+            "label": "MAC address table size"
+          },
+          {
+            "value": "128",
+            "label": "IPv4 access lists"
+          },
+          {
+            "value": "128",
+            "label": "MAC access lists"
+          }
+        ]
+      }
+    ]
+  },
+  "features": {
+    "tag": "Network Features",
+    "heading": "Useful Tools\n Included With the Switch",
+    "highlightLast": 4,
+    "subhead": "UniFi Network gives this switch a complete set of access-layer tools.",
+    "items": [
+      {
+        "icon": "<path d=\"M7 18a4 4 0 0 1-.6-8A6 6 0 0 1 18 9a4.5 4.5 0 0 1 0 9z\"/>",
+        "title": "VLANs & Phones",
+        "description": "Voice VLAN and LLDP-MED support IP telephony. Ports can take a different VLAN through virtual network override."
+      },
+      {
+        "icon": "<rect x=\"5\" y=\"10\" width=\"14\" height=\"10\" rx=\"2\"/><path d=\"M8 10V7a4 4 0 0 1 8 0v3\"/>",
+        "title": "Port Security",
+        "description": "MAC-based port restriction and 802.1X keep unknown devices out. Device isolation separates sensitive equipment."
+      },
+      {
+        "icon": "<path d=\"M3 7h13M3 12h18M3 17h9\"/><path d=\"m14 4 3 3-3 3\"/>",
+        "title": "Multicast & Storms",
+        "description": "IGMP snooping sends multicast only to the ports that request it. Broadcast and multicast rate limits curb floods."
+      },
+      {
+        "icon": "<path d=\"M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6z\"/><path d=\"m9 12 2 2 4-4\"/>",
+        "title": "Loop Prevention",
+        "description": "STP/RSTP and loop protection stop loops caused by cabling mistakes. LACP supports aggregated links."
+      }
+    ]
+  },
+  "specs": {
+    "tag": "Specifications",
+    "heading": "USW-24-PoE at a Glance",
+    "highlightLast": 3,
+    "subhead": "The full Standard 24 PoE specifications are grouped by category below.",
+    "note": "Performance figures are the maximum published values for the Standard 24 PoE.",
+    "datasheet": "/assets/datasheets/ubiquiti/switches/Ubiquiti_Standard_24_PoE_Data_Sheet.pdf",
+    "panes": [
+      {
+        "label": "Overview",
+        "columns": [
+          [
+            {
+              "title": "Overview",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Dimensions",
+                  "value": "442 × 200 × 44 mm; (17.4 × 7.9 × 1.7 in)"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "title": "Port Layout",
+              "open": true,
+              "rows": [
+                {
+                  "label": "1 GbE RJ45",
+                  "value": "24 (16 PoE+); (1G/100M/10M)"
+                },
+                {
+                  "label": "1G SFP",
+                  "value": "2; (1G)"
+                },
+                {
+                  "label": "Max. PoE Output",
+                  "value": "Up to PoE+"
+                },
+                {
+                  "label": "Total PoE Availability",
+                  "value": "95 W"
+                },
+                {
+                  "label": "Form Factor",
+                  "value": "Rack mount (1U)"
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "label": "Performance",
+        "columns": [
+          [
+            {
+              "title": "Performance",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Switching Capacity",
+                  "value": "52 Gbps"
+                },
+                {
+                  "label": "Total Non-Blocking Throughput",
+                  "value": "26 Gbps"
+                },
+                {
+                  "label": "Forwarding Rate",
+                  "value": "39 Mpps"
+                },
+                {
+                  "label": "Supported VLANs",
+                  "value": "1,000"
+                },
+                {
+                  "label": "MAC Address Table Size",
+                  "value": "8,000"
+                },
+                {
+                  "label": "Packet Buffer Size",
+                  "value": "0.5 MB"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "title": "Access Lists",
+              "open": true,
+              "rows": [
+                {
+                  "label": "IPv4",
+                  "value": "128"
+                },
+                {
+                  "label": "MAC",
+                  "value": "128"
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "label": "Layer 2 Features",
+        "columns": [
+          [
+            {
+              "title": "Layer 2 Features",
+              "open": true,
+              "rows": [
+                {
+                  "label": "LACP Port Aggregation",
+                  "value": "Supported"
+                },
+                {
+                  "label": "STP & RSTP",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Advanced IGMP Configuration (Querier, Fast Leave, Router Port)",
+                  "value": "Supported"
+                },
+                {
+                  "label": "IGMP Snooping",
+                  "value": "Supported"
+                },
+                {
+                  "label": "802.1X Control",
+                  "value": "Supported"
+                },
+                {
+                  "label": "MAC-Based ACLs & Device Isolation",
+                  "value": "Supported"
+                },
+                {
+                  "label": "DHCP Snooping & Guarding",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Egress Rate Limit",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Flow Control",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Storm Control",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Multicast & Broadcast Rate Limiting",
+                  "value": "Supported"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "title": "Layer 2 Features (cont.)",
+              "open": true,
+              "rows": [
+                {
+                  "label": "MAC Address Blocking",
+                  "value": "Supported"
+                },
+                {
+                  "label": "IP-Based ACLs & Network Isolation",
+                  "value": "Supported"
+                },
+                {
+                  "label": "MAC-Based Port Restriction",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Port Isolation",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Port Mirroring",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Jumbo Frames",
+                  "value": "Supported"
+                },
+                {
+                  "label": "LLDP-MED",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Voice VLAN",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Loop Protection",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Virtual Network Override",
+                  "value": "Supported"
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "label": "Hardware",
+        "columns": [
+          [
+            {
+              "title": "PoE Ports",
+              "open": true,
+              "rows": [
+                {
+                  "label": "PoE+",
+                  "value": "16"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "title": "Max. PoE Wattage per Port by PSE",
+              "open": true,
+              "rows": [
+                {
+                  "label": "PoE",
+                  "value": "15.4 W"
+                },
+                {
+                  "label": "PoE+",
+                  "value": "32 W"
+                },
+                {
+                  "label": "Max. Power Consumption",
+                  "value": "25 W (Excluding PoE output); 120 W (Including PoE Output)"
+                },
+                {
+                  "label": "Power Method",
+                  "value": "Universal input, 100–240 V AC, 50/60 Hz"
+                },
+                {
+                  "label": "Power Input Method",
+                  "value": "AC input"
+                },
+                {
+                  "label": "Power Supply",
+                  "value": "AC/DC, internal, 120 W"
+                },
+                {
+                  "label": "Supported Voltage Range",
+                  "value": "100–240 V AC"
+                },
+                {
+                  "label": "Management",
+                  "value": "Ethernet; AR"
+                },
+                {
+                  "label": "Heat Dissipation",
+                  "value": "85.3 BTU/hr (Excluding PoE Output)"
+                },
+                {
+                  "label": "Weight",
+                  "value": "Without mounting brackets: 3 kg (6.6 lb); With mounting brackets: 3.1 kg (6.8 lb)"
+                },
+                {
+                  "label": "Enclosure Material",
+                  "value": "SGCC steel"
+                },
+                {
+                  "label": "Mount Material",
+                  "value": "SGCC steel"
+                },
+                {
+                  "label": "Supported Rack Depth",
+                  "value": "400–1200 mm; (15.7–47.2 in)"
+                },
+                {
+                  "label": "LCM Display",
+                  "value": "1.3\" touchscreen"
+                },
+                {
+                  "label": "ESD Protection",
+                  "value": "Air: ± 16 kV, contact: ± 12 kV"
+                },
+                {
+                  "label": "Ambient Operating Temperature",
+                  "value": "−5 to 40 °C (23 to 104 °F)"
+                },
+                {
+                  "label": "Ambient Operating Humidity",
+                  "value": "10 to 90% noncondensing"
+                },
+                {
+                  "label": "NDAA Compliant",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Certifications",
+                  "value": "CE, FCC, IC, Anatel: 00593–21–08356"
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "label": "Software",
+        "columns": [
+          [
+            {
+              "title": "Software",
+              "open": true,
+              "rows": [
+                {
+                  "label": "UniFi Network",
+                  "value": "Version 7.2.94 and later"
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  "faq": {
+    "tag": "FAQs",
+    "heading": "Common Questions on the Standard 24 PoE",
+    "highlightLast": 4,
+    "items": [
+      {
+        "question": "Which ports on the Standard 24 PoE support PoE?",
+        "answer": "Sixteen of the 24 Gigabit ports supply PoE+, and the remaining eight carry data only."
+      },
+      {
+        "question": "What PoE total does the switch offer?",
+        "answer": "A total of 95 W is available for PoE devices, from an internal 120 W supply."
+      },
+      {
+        "question": "How much can one port deliver?",
+        "answer": "Each PoE+ port can provide up to 32 W, which is enough for standard 15.4 W PoE devices too."
+      },
+      {
+        "question": "Which uplinks are included?",
+        "answer": "Uplinks run through two SFP ports at 1G, while switching capacity reaches 52 Gbps."
+      },
+      {
+        "question": "What size is the switch?",
+        "answer": "The switch measures 442 × 200 × 44 mm, fits in 1U and weighs 3 kg without brackets."
+      },
+      {
+        "question": "Is AR management supported?",
+        "answer": "Yes. AR switch management works with the built-in 1.3-inch touchscreen, and Ethernet management is supported as well."
+      },
+      {
+        "question": "How much electricity does it use?",
+        "answer": "It draws 25 W without PoE and up to 120 W with PoE output included."
+      },
+      {
+        "question": "What ongoing help can GS IT provide?",
+        "answer": "An optional AMC from GS IT covers firmware, user questions and fault resolution, and critical issues get a remote response within 10 minutes."
+      }
+    ]
+  },
+  "related": {
+    "tag": "Related Products",
+    "heading": "Other Gigabit PoE Switches",
+    "highlightLast": 2,
+    "subhead": "Here are larger, compact and Layer 3 alternatives with PoE.",
+    "items": [
+      {
+        "slug": "usw-48-poe",
+        "title": "Standard 48 PoE",
+        "text": "Value Series",
+        "image": "/assets/images/ubiquiti/switches/ubiquiti-standard-48-poe.webp"
+      },
+      {
+        "slug": "usw-pro-24-poe",
+        "title": "Pro 24 PoE",
+        "text": "Professional Series",
+        "image": "/assets/images/ubiquiti/switches/ubiquiti-pro-24-poe.webp"
+      },
+      {
+        "slug": "usw-lite-16-poe",
+        "title": "Lite 16 PoE",
+        "text": "Compact Series",
+        "image": "/assets/images/ubiquiti/switches/ubiquiti-lite-16-poe.webp"
+      },
+      {
+        "slug": "usw-pro-max-24-poe",
+        "title": "Pro Max 24 PoE",
+        "text": "Professional Series",
+        "image": "/assets/images/ubiquiti/switches/ubiquiti-pro-max-24-poe.webp"
+      }
+    ]
+  },
+  "enquiry": {
+    "heading": "Get a quote\n for the Standard 24 PoE",
+    "highlightLast": 5
+  }
+}

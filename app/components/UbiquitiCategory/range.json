@@ -1,0 +1,515 @@
+{
+  "hero": "/assets/images/ubiquiti/ubiquiti-wifi-hero.webp",
+  "families": [
+    {
+      "id": "enterprise",
+      "title": "Enterprise",
+      "text": "WiFi 7 models with 10 GbE uplinks for large buildings, campuses and venues.",
+      "cols": 3,
+      "products": [
+        {
+          "slug": "e7",
+          "name": "E7",
+          "type": "Tri-band WiFi 7 for ceilings or walls",
+          "text": "Ten spatial streams serve 1,000+ clients over a 185 m² area.",
+          "caps": [
+            "WiFi 7",
+            "10 GbE",
+            "PoE++"
+          ],
+          "standard": "wifi7",
+          "image": "/assets/images/ubiquiti/wifi/ubiquiti-e7-access-point-front-view.webp",
+          "alt": "Ubiquiti E7 access point, front view",
+          "model": "E7"
+        },
+        {
+          "slug": "e7-campus",
+          "name": "E7 Campus",
+          "type": "Directional outdoor WiFi 7",
+          "text": "Covers 465 m², and its included door kit raises sealing to IP67.",
+          "caps": [
+            "WiFi 7",
+            "10 GbE",
+            "IPX6"
+          ],
+          "standard": "wifi7",
+          "image": "/assets/images/ubiquiti/wifi/ubiquiti-e7-campus-access-point-front-view.webp",
+          "alt": "Ubiquiti E7 Campus access point, front view",
+          "model": "E7 Campus Outdoor"
+        },
+        {
+          "slug": "e7-audience",
+          "name": "E7 Audience",
+          "type": "High-density WiFi 7 panel",
+          "text": "Uses two 6 GHz radios and one 5 GHz radio to serve 1,500+ clients.",
+          "caps": [
+            "WiFi 7",
+            "12 streams",
+            "10 GbE"
+          ],
+          "standard": "wifi7",
+          "image": "/assets/images/ubiquiti/wifi/ubiquiti-e7-audience-access-point-front-view.webp",
+          "alt": "Ubiquiti E7 Audience access point, front view",
+          "model": "E7 Audience"
+        }
+      ]
+    },
+    {
+      "id": "flagship",
+      "title": "Flagship",
+      "text": "Disc-shaped models for ceilings and walls, spanning four WiFi generations.",
+      "cols": 4,
+      "products": [
+        {
+          "slug": "u7-pro-xgs",
+          "name": "U7 Pro XGS",
+          "type": "Ceiling WiFi 7 with spectral scanning",
+          "text": "Combines a spectral scanning radio with eight streams and a 10 GbE port.",
+          "caps": [
+            "WiFi 7",
+            "10 GbE",
+            "500+ clients"
+          ],
+          "standard": "wifi7",
+          "image": "/assets/images/ubiquiti/wifi/ubiquiti-u7-pro-xgs-access-point-front-view.webp",
+          "alt": "Ubiquiti U7 Pro XGS access point, front view",
+          "model": "U7 Pro XGS"
+        },
+        {
+          "slug": "u7-pro-xg",
+          "name": "U7 Pro XG",
+          "type": "Ceiling WiFi 7 with a 10 GbE uplink",
+          "text": "Six streams and a 10 GbE port handle 300+ clients across 140 m².",
+          "caps": [
+            "WiFi 7",
+            "10 GbE",
+            "PoE+"
+          ],
+          "standard": "wifi7",
+          "image": "/assets/images/ubiquiti/wifi/ubiquiti-u7-pro-xg-access-point-front-view.webp",
+          "alt": "Ubiquiti U7 Pro XG access point, front view",
+          "model": "U7 Pro XG"
+        },
+        {
+          "slug": "u7-pro-max",
+          "name": "U7 Pro Max",
+          "type": "Ceiling WiFi 7 with eight streams",
+          "text": "Eight streams on a 2.5 GbE uplink support 500+ clients over 160 m².",
+          "caps": [
+            "WiFi 7",
+            "2.5 GbE",
+            "500+ clients"
+          ],
+          "standard": "wifi7",
+          "image": "/assets/images/ubiquiti/wifi/ubiquiti-u7-pro-max-access-point-front-view.webp",
+          "alt": "Ubiquiti U7 Pro Max access point, front view",
+          "model": "U7 Pro Max"
+        },
+        {
+          "slug": "u7-pro",
+          "name": "U7 Pro",
+          "type": "Tri-band ceiling WiFi 7",
+          "text": "Tri-band coverage reaches 140 m² for 300+ clients on PoE+ power.",
+          "caps": [
+            "WiFi 7",
+            "6 GHz",
+            "2.5 GbE"
+          ],
+          "standard": "wifi7",
+          "image": "/assets/images/ubiquiti/wifi/ubiquiti-u7-pro-max-access-point-front-view.webp",
+          "alt": "Ubiquiti U7 Pro access point, front view",
+          "model": "U7 Pro"
+        },
+        {
+          "slug": "u7-long-range",
+          "name": "U7 Long-Range",
+          "type": "Dual-band WiFi 7 for wider areas",
+          "text": "Its five streams cover 160 m² on the 5 GHz and 2.4 GHz bands.",
+          "caps": [
+            "WiFi 7",
+            "2.5 GbE",
+            "PoE"
+          ],
+          "standard": "wifi7",
+          "image": "/assets/images/ubiquiti/wifi/ubiquiti-u7-long-range-access-point-front-view.webp",
+          "alt": "Ubiquiti U7 Long-Range access point, front view",
+          "model": "U7 Long-Range"
+        },
+        {
+          "slug": "u7-lite",
+          "name": "U7 Lite",
+          "type": "Compact dual-band WiFi 7",
+          "text": "Brings WiFi 7 to smaller rooms, covering 115 m² for 200+ clients.",
+          "caps": [
+            "WiFi 7",
+            "4 streams",
+            "2.5 GbE"
+          ],
+          "standard": "wifi7",
+          "image": "/assets/images/ubiquiti/wifi/ubiquiti-u7-lite-access-point-front-view.webp",
+          "alt": "Ubiquiti U7 Lite access point, front view",
+          "model": "U7 Lite"
+        },
+        {
+          "slug": "u6-enterprise",
+          "name": "U6 Enterprise",
+          "type": "Ceiling WiFi 6E with ten streams",
+          "text": "Handles 600+ clients on 6 GHz, 5 GHz and 2.4 GHz through a 2.5 GbE uplink.",
+          "caps": [
+            "WiFi 6E",
+            "2.5 GbE",
+            "PoE+"
+          ],
+          "standard": "wifi6e",
+          "image": "/assets/images/ubiquiti/wifi/ubiquiti-u6-enterprise-access-point-front-view.webp",
+          "alt": "Ubiquiti U6 Enterprise access point, front view",
+          "model": "U6 Enterprise"
+        },
+        {
+          "slug": "u6-pro",
+          "name": "U6 Pro",
+          "type": "Ceiling WiFi 6 with six streams",
+          "text": "Offers 250+ client capacity over 140 m² on standard PoE.",
+          "caps": [
+            "WiFi 6",
+            "GbE",
+            "PoE"
+          ],
+          "standard": "wifi6",
+          "image": "/assets/images/ubiquiti/wifi/ubiquiti-u7-pro-max-access-point-front-view.webp",
+          "alt": "Ubiquiti U6 Pro access point, front view",
+          "model": "U6 Pro"
+        },
+        {
+          "slug": "u6-long-range",
+          "name": "U6 Long-Range",
+          "type": "WiFi 6 with extended reach",
+          "text": "Pairs eight streams with an IP54 enclosure for 185 m² of coverage.",
+          "caps": [
+            "WiFi 6",
+            "IP54",
+            "PoE+"
+          ],
+          "standard": "wifi6",
+          "image": "/assets/images/ubiquiti/wifi/ubiquiti-u6-long-range-access-point-front-view.webp",
+          "alt": "Ubiquiti U6 Long-Range access point, front view",
+          "model": "U6 Long-Range"
+        },
+        {
+          "slug": "u6-plus",
+          "name": "U6+",
+          "type": "Compact ceiling WiFi 6",
+          "text": "Supports 300+ clients from a slim 160 mm disc on standard PoE.",
+          "caps": [
+            "WiFi 6",
+            "4 streams",
+            "GbE"
+          ],
+          "standard": "wifi6",
+          "image": "/assets/images/ubiquiti/wifi/ubiquiti-u6-plus-access-point-front-view.webp",
+          "alt": "Ubiquiti U6+ access point, front view",
+          "model": "U6+"
+        },
+        {
+          "slug": "ac-pro",
+          "name": "AC Pro",
+          "type": "Ceiling WiFi 5 with six streams",
+          "text": "Serves 250+ WiFi 5 clients across 140 m² through a GbE uplink.",
+          "caps": [
+            "WiFi 5",
+            "GbE",
+            "PoE"
+          ],
+          "standard": "wifi5",
+          "image": "/assets/images/ubiquiti/wifi/ubiquiti-u7-pro-max-access-point-front-view.webp",
+          "alt": "Ubiquiti AC Pro access point, front view",
+          "model": "AC Pro"
+        },
+        {
+          "slug": "ac-long-range",
+          "name": "AC Long-Range",
+          "type": "WiFi 5 with a PoE adapter included",
+          "text": "Comes with a PoE adapter and covers 185 m² for 250+ clients.",
+          "caps": [
+            "WiFi 5",
+            "5 streams",
+            "GbE"
+          ],
+          "standard": "wifi5",
+          "image": "/assets/images/ubiquiti/wifi/ubiquiti-u6-long-range-access-point-front-view.webp",
+          "alt": "Ubiquiti AC Long-Range access point, front view",
+          "model": "AC Long-Range"
+        }
+      ]
+    },
+    {
+      "id": "wall",
+      "title": "Wall",
+      "text": "Compact units for wall boxes and power sockets, several with extra Ethernet ports for in-room devices.",
+      "cols": 4,
+      "products": [
+        {
+          "slug": "u7-pro-wall",
+          "name": "U7 Pro Wall",
+          "type": "Wall-mounted tri-band WiFi 7",
+          "text": "Mounts flat on a wall and covers 140 m² for 300+ clients.",
+          "caps": [
+            "WiFi 7",
+            "2.5 GbE",
+            "PoE+"
+          ],
+          "standard": "wifi7",
+          "image": "/assets/images/ubiquiti/wifi/ubiquiti-u7-pro-wall-access-point-front-view.webp",
+          "alt": "Ubiquiti U7 Pro Wall access point, front view",
+          "model": "U7 Pro Wall"
+        },
+        {
+          "slug": "u7-in-wall",
+          "name": "U7 In-Wall",
+          "type": "In-wall WiFi 7 with extra ports",
+          "text": "Two extra 2.5 GbE ports wire in-room devices, with PoE output on PoE+.",
+          "caps": [
+            "WiFi 7",
+            "3 × 2.5 GbE",
+            "PoE"
+          ],
+          "standard": "wifi7",
+          "image": "/assets/images/ubiquiti/wifi/ubiquiti-u7-in-wall-access-point-front-view.webp",
+          "alt": "Ubiquiti U7 In-Wall access point, front view",
+          "model": "U7 In-Wall"
+        },
+        {
+          "slug": "u6-in-wall",
+          "name": "U6 In-Wall",
+          "type": "In-wall WiFi 6 with four outputs",
+          "text": "Gives rooms WiFi 6 plus four GbE outputs, with PoE output on PoE+.",
+          "caps": [
+            "WiFi 6",
+            "GbE",
+            "250+ clients"
+          ],
+          "standard": "wifi6",
+          "image": "/assets/images/ubiquiti/wifi/ubiquiti-u6-in-wall-access-point-front-view.webp",
+          "alt": "Ubiquiti U6 In-Wall access point, front view",
+          "model": "U6 In-Wall"
+        },
+        {
+          "slug": "u6-extender",
+          "name": "U6 Extender",
+          "type": "Plug-in WiFi 6 extender",
+          "text": "Extends a UniFi network wirelessly from a wall power socket.",
+          "caps": [
+            "WiFi 6",
+            "6 streams",
+            "Mesh"
+          ],
+          "standard": "wifi6",
+          "image": "/assets/images/ubiquiti/wifi/ubiquiti-u6-extender-access-point-front-view.webp",
+          "alt": "Ubiquiti U6 Extender access point, front view",
+          "model": "U6 Extender"
+        },
+        {
+          "slug": "in-wall-hd",
+          "name": "In-Wall HD",
+          "type": "In-wall WiFi 5 with extra ports",
+          "text": "Adds four extra GbE ports, with PoE passthrough when powered by PoE+.",
+          "caps": [
+            "WiFi 5",
+            "6 streams",
+            "GbE"
+          ],
+          "standard": "wifi5",
+          "image": "/assets/images/ubiquiti/wifi/ubiquiti-in-wall-hd-access-point-front-view.webp",
+          "alt": "Ubiquiti In-Wall HD access point, front view",
+          "model": "In-Wall HD"
+        }
+      ]
+    },
+    {
+      "id": "outdoor",
+      "title": "Outdoor",
+      "text": "Weatherproof and multi-mount models for courtyards, car parks, yards and other open areas.",
+      "cols": 3,
+      "products": [
+        {
+          "slug": "u7-pro-outdoor",
+          "name": "U7 Pro Outdoor",
+          "type": "Outdoor tri-band WiFi 7",
+          "text": "Reaches IP67 with a cable-gland door kit and covers 465 m² outdoors.",
+          "caps": [
+            "WiFi 7",
+            "6 GHz",
+            "IPX6"
+          ],
+          "standard": "wifi7",
+          "image": "/assets/images/ubiquiti/wifi/ubiquiti-u7-pro-outdoor-access-point-front-view.webp",
+          "alt": "Ubiquiti U7 Pro Outdoor access point, front view",
+          "model": "U7 Pro Outdoor"
+        },
+        {
+          "slug": "u7-outdoor",
+          "name": "U7 Outdoor",
+          "type": "Outdoor dual-band WiFi 7",
+          "text": "Delivers WiFi 7 on 5 GHz and 2.4 GHz across 465 m² of open space.",
+          "caps": [
+            "WiFi 7",
+            "2.5 GbE",
+            "IPX6"
+          ],
+          "standard": "wifi7",
+          "image": "/assets/images/ubiquiti/wifi/ubiquiti-u7-outdoor-access-point-front-view.webp",
+          "alt": "Ubiquiti U7 Outdoor access point, front view",
+          "model": "U7 Outdoor"
+        },
+        {
+          "slug": "u6-mesh",
+          "name": "U6 Mesh",
+          "type": "Slim WiFi 6 for indoor or outdoor use",
+          "text": "Fits on tables, walls or poles and carries an IPX5 rating.",
+          "caps": [
+            "WiFi 6",
+            "IPX5",
+            "GbE"
+          ],
+          "standard": "wifi6",
+          "image": "/assets/images/ubiquiti/wifi/ubiquiti-u6-mesh-access-point-front-view.webp",
+          "alt": "Ubiquiti U6 Mesh access point, front view",
+          "model": "U6 Mesh"
+        },
+        {
+          "slug": "ac-mesh-pro",
+          "name": "AC Mesh Pro",
+          "type": "Outdoor WiFi 5 with six streams",
+          "text": "Runs 3 × 3 radios on both bands to cover 185 m² outdoors.",
+          "caps": [
+            "WiFi 5",
+            "IPX4",
+            "2 × GbE"
+          ],
+          "standard": "wifi5",
+          "image": "/assets/images/ubiquiti/wifi/ubiquiti-ac-mesh-pro-access-point-front-view.webp",
+          "alt": "Ubiquiti AC Mesh Pro access point, front view",
+          "model": "AC Mesh Pro"
+        },
+        {
+          "slug": "ac-mesh",
+          "name": "AC Mesh",
+          "type": "Lightweight outdoor WiFi 5",
+          "text": "Weighs 152 g and installs on walls or poles with the included mounts.",
+          "caps": [
+            "WiFi 5",
+            "IPX4",
+            "PoE"
+          ],
+          "standard": "wifi5",
+          "image": "/assets/images/ubiquiti/wifi/ubiquiti-ac-mesh-access-point-front-view.webp",
+          "alt": "Ubiquiti AC Mesh access point, front view",
+          "model": "AC Mesh"
+        },
+        {
+          "slug": "swiss-army-knife-ultra",
+          "name": "Swiss Army Knife Ultra",
+          "type": "Multi-mount WiFi 5 unit",
+          "text": "Ceiling, wall and pole mounting are supported, with IPX6 weatherproofing.",
+          "caps": [
+            "WiFi 5",
+            "IPX6",
+            "GbE"
+          ],
+          "standard": "wifi5",
+          "image": "/assets/images/ubiquiti/wifi/ubiquiti-swiss-army-knife-ultra-access-point-front-view.webp",
+          "alt": "Ubiquiti Swiss Army Knife Ultra access point, front view",
+          "model": "Swiss Army Knife Ultra"
+        }
+      ]
+    },
+    {
+      "id": "mega",
+      "title": "Mega Capacity",
+      "text": "A high-density panel for venues with very large client counts.",
+      "cols": 4,
+      "products": [
+        {
+          "slug": "wifi-basestation-xg",
+          "name": "WiFi BaseStation XG",
+          "type": "High-density WiFi 5 panel",
+          "text": "Three 5 GHz radios with 12 streams support 1,500+ clients in an IP67 housing.",
+          "caps": [
+            "WiFi 5",
+            "10 GbE",
+            "IP67"
+          ],
+          "standard": "wifi5",
+          "image": "/assets/images/ubiquiti/wifi/ubiquiti-wifi-basestation-xg-access-point-front-view.webp",
+          "alt": "Ubiquiti WiFi BaseStation XG access point, front view",
+          "model": "WiFi BaseStation XG"
+        }
+      ]
+    },
+    {
+      "id": "bridging",
+      "title": "Bridging",
+      "text": "Point-to-point 60 GHz links that join separate buildings up to 500 m apart.",
+      "cols": 4,
+      "products": [
+        {
+          "slug": "ubb",
+          "name": "UBB",
+          "type": "Building-to-Building Bridge",
+          "text": "Connects two sites up to 500 m apart at 1.7 Gbps, with 5 GHz as backup.",
+          "caps": [
+            "60 GHz",
+            "GbE",
+            "IPX6"
+          ],
+          "standard": "bridge",
+          "image": "/assets/images/ubiquiti/wifi/ubiquiti-ubb-bridge-radio-front-view.webp",
+          "alt": "Ubiquiti UBB bridge radio, front view",
+          "model": "UBB"
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is GS IT an Authorized Ubiquiti Partner?",
+      "answer": "Yes. GS IT is an Authorized Ubiquiti Partner in Dubai. We supply UniFi access points once you approve a written proposal, then install and configure them for organisations across the UAE. Warranty claims are taken up with Ubiquiti while units remain under manufacturer warranty."
+    },
+    {
+      "question": "Which Ubiquiti access points support WiFi 7?",
+      "answer": "The E7, E7 Campus, E7 Audience and all U7 models on this page support WiFi 7. Tri-band models such as the U7 Pro, U7 Pro Max and E7 also use 6 GHz. The U7 Long-Range, U7 Lite and U7 Outdoor run on the 5 GHz and 2.4 GHz bands."
+    },
+    {
+      "question": "Which models suit outdoor areas?",
+      "answer": "Outdoor models include the U7 Pro Outdoor, U7 Outdoor, AC Mesh Pro, AC Mesh and Swiss Army Knife Ultra, with ratings between IPX4 and IPX6 depending on the model. The U7 Pro Outdoor reaches IP67 with a cable-gland door kit. The U6 Mesh can be used indoors or outdoors with its mounts."
+    },
+    {
+      "question": "Can an access point add wired ports in a room?",
+      "answer": "On in-wall models, it can. The U7 In-Wall has two extra 2.5 GbE ports, and the U6 In-Wall has four GbE outputs. The In-Wall HD adds four GbE ports. PoE output depends on the model and on the power supplied to the unit."
+    },
+    {
+      "question": "How can two buildings be linked without cabling?",
+      "answer": "A Building-to-Building Bridge (UBB) links two sites up to 500 m apart over 60 GHz at a published 1.7 Gbps, with a 5 GHz radio as backup. It connects to your network through a GbE port and carries an IPX6 rating."
+    },
+    {
+      "question": "How are UniFi access points managed?",
+      "answer": "UniFi access points are adopted and configured in the UniFi Network application, which runs on a UniFi console such as a Cloud Gateway or CloudKey. Each model needs a minimum UniFi Network version, so our engineers confirm that your console is compatible before installation."
+    },
+    {
+      "question": "How are the access points powered?",
+      "answer": "Most models take power over Ethernet from a PoE switch, and the PoE class needed depends on the model. Some, including the AC Long-Range, U6 Mesh and AC Mesh, come with a PoE adapter. The U6 Extender plugs straight into a wall power socket."
+    },
+    {
+      "question": "Can access points connect wirelessly where cabling is difficult?",
+      "answer": "Supported models offer wireless meshing, so a powered unit can link back to another access point over WiFi. The U6 Extender supports meshing and draws power from a wall socket. Our engineers check signal paths during the survey before recommending a mesh layout."
+    },
+    {
+      "question": "What is the difference between WiFi 7 and WiFi 6E models?",
+      "answer": "Both use the 6 GHz band on tri-band models, but WiFi 7 supports wider channels. On 6 GHz, the U7 Pro publishes 5.8 Gbps on a 320 MHz channel, while the U6 Enterprise publishes 4.8 Gbps on a 160 MHz channel. Client devices also need matching support to reach these rates."
+    },
+    {
+      "question": "Which models suit large halls and event venues?",
+      "answer": "For large, crowded spaces, the E7 Audience and WiFi BaseStation XG each support 1,500+ clients across a published 465 m² coverage area. The E7 Audience uses WiFi 7, and the BaseStation XG uses WiFi 5 with an IP67 enclosure. We size the number of units after a site survey."
+    }
+  ]
+}

@@ -1,0 +1,578 @@
+{
+  "kind": "switch",
+  "slug": "usw-aggregation",
+  "name": "Ubiquiti Aggregation",
+  "short": "Aggregation",
+  "model": "Aggregation",
+  "seo": {
+    "title": "Ubiquiti Aggregation (USW-Aggregation) in Dubai | GS IT",
+    "description": "The Aggregation joins up to eight 10G fibre links in a shallow 1U switch. Supplied and configured in Dubai and across the UAE by GS IT.",
+    "imageAlt": "Aggregation switch front with eight SFP+ ports and a small display"
+  },
+  "hero": {
+    "tag": "Value Series",
+    "description": "The Aggregation joins up to eight 10G fibre links in a shallow 1U switch.",
+    "gallery": [
+      {
+        "src": "/assets/images/ubiquiti/switches/ubiquiti-usw-aggregation-aggregation-switch-front-with-eight-sfp-plus-ports-and-a-small-display.webp",
+        "alt": "Aggregation switch front with eight SFP+ ports and a small display"
+      },
+      {
+        "src": "/assets/images/ubiquiti/switches/ubiquiti-usw-aggregation-aggregation-in-a-narrow-side-profile.webp",
+        "alt": "Aggregation in a narrow side profile"
+      },
+      {
+        "src": "/assets/images/ubiquiti/switches/ubiquiti-usw-aggregation-aggregation-rear-ac-inlet.webp",
+        "alt": "Aggregation rear AC inlet"
+      },
+      {
+        "src": "/assets/images/ubiquiti/switches/ubiquiti-usw-aggregation-aggregation-photographed-from-a-high-angle.webp",
+        "alt": "Aggregation photographed from a high angle"
+      }
+    ],
+    "keys": [
+      {
+        "label": "Form factor",
+        "value": "1U rack mount"
+      },
+      {
+        "label": "10G SFP+ ports",
+        "value": "8"
+      },
+      {
+        "label": "Switching capacity",
+        "value": "160 Gbps"
+      },
+      {
+        "label": "Forwarding rate",
+        "value": "119 Mpps"
+      },
+      {
+        "label": "Max. power consumption",
+        "value": "36 W"
+      },
+      {
+        "label": "Weight",
+        "value": "2.6 kg"
+      }
+    ],
+    "about": [],
+    "sku": "USW-Aggregation",
+    "chips": [
+      "10G SFP+ Ports",
+      "Touchscreen & AR",
+      "Shallow 1U Chassis"
+    ]
+  },
+  "panels": {
+    "tag": "Front & Rear Panels",
+    "heading": "10G SFP+ Fibre\n Ports in a Shallow Chassis",
+    "highlightLast": 5,
+    "subhead": "Eight SFP+ ports and a touch display occupy the front of this 120 mm-deep unit.",
+    "image": {
+      "src": "/assets/images/ubiquiti/switches/ubiquiti-usw-aggregation-labelled-aggregation-panels-with-the-sfp-plus-ports-display-and-ac-inl.webp",
+      "alt": "Labelled Aggregation panels with the SFP+ ports, display and AC inlet",
+      "width": 1400,
+      "height": 800
+    },
+    "cards": [
+      {
+        "icon": "<circle cx=\"5\" cy=\"12\" r=\"2\"/><circle cx=\"19\" cy=\"6\" r=\"2\"/><circle cx=\"19\" cy=\"18\" r=\"2\"/><path d=\"M7 12h4l6-6M11 12l6 6\"/>",
+        "title": "8 × 10G SFP+",
+        "text": "Each port takes an SFP+ module at 10G or 1G speed for links to access switches."
+      },
+      {
+        "icon": "<rect x=\"6\" y=\"3\" width=\"12\" height=\"18\" rx=\"2.5\"/><path d=\"M10 17h4\"/>",
+        "title": "1.3\" Touchscreen",
+        "text": "Device status is available on the screen, with AR management as an option."
+      },
+      {
+        "icon": "<path d=\"M9 3v5M15 3v5M7 8h10v3a5 5 0 0 1-10 0z\"/><path d=\"M12 16v5\"/>",
+        "title": "Internal 36 W Supply",
+        "text": "A universal 100–240 V AC input powers the unit through an internal 36 W supply."
+      }
+    ]
+  },
+  "perf": {
+    "tag": "Performance & Scale",
+    "heading": "Line-Rate Speeds\n & Address Table Capacity",
+    "highlightLast": 4,
+    "subhead": "Its 160 Gbps of switching capacity covers all eight 10G ports. Forwarding reaches 119 Mpps.",
+    "groups": [
+      {
+        "label": "Speed & Buffering",
+        "stats": [
+          {
+            "value": "160 Gbps",
+            "label": "Switching capacity"
+          },
+          {
+            "value": "80 Gbps",
+            "label": "Total non-blocking throughput"
+          },
+          {
+            "value": "119 Mpps",
+            "label": "Forwarding rate"
+          },
+          {
+            "value": "1.5 MB",
+            "label": "Packet buffer size"
+          }
+        ]
+      },
+      {
+        "label": "Network Scale",
+        "stats": [
+          {
+            "value": "1,000",
+            "label": "Supported VLANs"
+          },
+          {
+            "value": "16,000",
+            "label": "MAC address table size"
+          },
+          {
+            "value": "128",
+            "label": "IPv4 access lists"
+          },
+          {
+            "value": "128",
+            "label": "MAC access lists"
+          }
+        ]
+      }
+    ]
+  },
+  "features": {
+    "tag": "Network Features",
+    "heading": "Layer 2 Controls\n for Fibre Aggregation",
+    "highlightLast": 3,
+    "subhead": "The Aggregation focuses on link, security and multicast features, managed through UniFi Network.",
+    "items": [
+      {
+        "icon": "<path d=\"m12 3 9 5-9 5-9-5z\"/><path d=\"m3 13 9 5 9-5\"/>",
+        "title": "Link Aggregation",
+        "description": "LACP joins several SFP+ links into one trunk. STP/RSTP and loop protection guard redundant paths."
+      },
+      {
+        "icon": "<rect x=\"5\" y=\"10\" width=\"14\" height=\"10\" rx=\"2\"/><path d=\"M8 10V7a4 4 0 0 1 8 0v3\"/>",
+        "title": "Access Security",
+        "description": "Device admission relies on MAC-based ACLs and 802.1X control. Rogue DHCP servers are blocked by snooping and guarding."
+      },
+      {
+        "icon": "<path d=\"M3 7h13M3 12h18M3 17h9\"/><path d=\"m14 4 3 3-3 3\"/>",
+        "title": "Multicast Handling",
+        "description": "Multicast groups are managed through snooping and the advanced IGMP settings. Storm control limits broadcast surges."
+      },
+      {
+        "icon": "<path d=\"M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6S2 12 2 12z\"/><circle cx=\"12\" cy=\"12\" r=\"2.5\"/>",
+        "title": "Diagnostics",
+        "description": "Port mirroring forwards copies of traffic for analysis. Jumbo frames are supported for larger payloads."
+      }
+    ]
+  },
+  "specs": {
+    "tag": "Specifications",
+    "heading": "USW-Aggregation at a Glance",
+    "highlightLast": 3,
+    "subhead": "Ports, performance, Layer 2 features and power data for the Aggregation are covered here.",
+    "note": "Performance figures are the maximum published values for the Aggregation.",
+    "datasheet": "/assets/datasheets/ubiquiti/switches/Ubiquiti_Aggregation_Data_Sheet.pdf",
+    "panes": [
+      {
+        "label": "Overview",
+        "columns": [
+          [
+            {
+              "title": "Overview",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Dimensions",
+                  "value": "442 × 120 × 43.7 mm; (17.4 × 4.7 × 1.7 in)"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "title": "Port Layout",
+              "open": true,
+              "rows": [
+                {
+                  "label": "10G SFP+",
+                  "value": "8; (10G/1G)"
+                },
+                {
+                  "label": "Form Factor",
+                  "value": "Rack mount (1U)"
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "label": "Performance",
+        "columns": [
+          [
+            {
+              "title": "Performance",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Switching Capacity",
+                  "value": "160 Gbps"
+                },
+                {
+                  "label": "Total Non-Blocking Throughput",
+                  "value": "80 Gbps"
+                },
+                {
+                  "label": "Forwarding Rate",
+                  "value": "119 Mpps"
+                },
+                {
+                  "label": "Supported VLANs",
+                  "value": "1,000"
+                },
+                {
+                  "label": "MAC Address Table Size",
+                  "value": "16,000"
+                },
+                {
+                  "label": "Packet Buffer Size",
+                  "value": "1.5 MB"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "title": "Access Lists",
+              "open": true,
+              "rows": [
+                {
+                  "label": "IPv4",
+                  "value": "128"
+                },
+                {
+                  "label": "MAC",
+                  "value": "128"
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "label": "Layer 2 Features",
+        "columns": [
+          [
+            {
+              "title": "Layer 2 Features",
+              "open": true,
+              "rows": [
+                {
+                  "label": "LACP Port Aggregation",
+                  "value": "Supported"
+                },
+                {
+                  "label": "STP & RSTP",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Advanced IGMP Configuration (Querier, Fast Leave, Router Port)",
+                  "value": "Supported"
+                },
+                {
+                  "label": "IGMP Snooping",
+                  "value": "Supported"
+                },
+                {
+                  "label": "802.1X Control",
+                  "value": "Supported"
+                },
+                {
+                  "label": "MAC-Based ACLs & Device Isolation",
+                  "value": "Supported"
+                },
+                {
+                  "label": "DHCP Snooping & Guarding",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Egress Rate Limit",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Flow Control",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Storm Control",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Multicast & Broadcast Rate Limiting",
+                  "value": "Supported"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "title": "Layer 2 Features (cont.)",
+              "open": true,
+              "rows": [
+                {
+                  "label": "MAC Address Blocking",
+                  "value": "Supported"
+                },
+                {
+                  "label": "IP-Based ACLs & Network Isolation",
+                  "value": "Supported"
+                },
+                {
+                  "label": "MAC-Based Port Restriction",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Port Isolation",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Port Mirroring",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Jumbo Frames",
+                  "value": "Supported"
+                },
+                {
+                  "label": "LLDP-MED",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Voice VLAN",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Loop Protection",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Virtual Network Override",
+                  "value": "Supported"
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "label": "Hardware",
+        "columns": [
+          [
+            {
+              "title": "Hardware",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Max. Power Consumption",
+                  "value": "36 W (Including SFP modules)"
+                },
+                {
+                  "label": "Power Method",
+                  "value": "Universal input, 100–240 V AC, 50/60 Hz"
+                },
+                {
+                  "label": "Power Input Method",
+                  "value": "AC input"
+                },
+                {
+                  "label": "Power Supply",
+                  "value": "AC/DC, internal, 36 W"
+                },
+                {
+                  "label": "Supported Voltage Range",
+                  "value": "100–240 V AC"
+                },
+                {
+                  "label": "Management",
+                  "value": "Ethernet; AR"
+                },
+                {
+                  "label": "Heat Dissipation",
+                  "value": "102 BTU/hr"
+                },
+                {
+                  "label": "Weight",
+                  "value": "Without mounting brackets: 2.6 kg (5.8 lb); With mounting brackets: 2.7 kg (6 lb)"
+                },
+                {
+                  "label": "Enclosure Material",
+                  "value": "SGCC steel"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "title": "Hardware (cont.)",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Mount Material",
+                  "value": "SGCC steel"
+                },
+                {
+                  "label": "Supported Rack Depth",
+                  "value": "400–1200 mm; (15.7–47.2 in)"
+                },
+                {
+                  "label": "LCM Display",
+                  "value": "1.3\" touchscreen"
+                },
+                {
+                  "label": "ESD Protection",
+                  "value": "Air: ± 16 kV, contact: ± 12 kV"
+                },
+                {
+                  "label": "Ambient Operating Temperature",
+                  "value": "−5 to 40 °C (23 to 104 °F)"
+                },
+                {
+                  "label": "Ambient Operating Humidity",
+                  "value": "10 to 90% noncondensing"
+                },
+                {
+                  "label": "NDAA Compliant",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Certifications",
+                  "value": "CE, FCC, IC, Anatel: 04456–21–08356"
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "label": "Software",
+        "columns": [
+          [
+            {
+              "title": "Software",
+              "open": true,
+              "rows": [
+                {
+                  "label": "UniFi Network",
+                  "value": "Version 5.14.12 and later"
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  "accessories": {
+    "tag": "Optional Accessories",
+    "heading": "CWDM Mux Demux\n for Shared Fibre Runs",
+    "highlightLast": 4,
+    "subhead": "These units add wavelength channels so existing fibre can carry more links.",
+    "items": [
+      {
+        "image": "/assets/images/ubiquiti/switches/ubiquiti-usw-aggregation-cwdm-mux-demux-4-in-a-rack-mount-enclosure.webp",
+        "alt": "CWDM Mux Demux 4 in a rack-mount enclosure",
+        "title": "CWDM Mux Demux 4",
+        "text": "Four channels at 1270 to 1330 nm share a single COM fibre through this unit.",
+        "enquire": true
+      },
+      {
+        "image": "/assets/images/ubiquiti/switches/ubiquiti-usw-aggregation-cwdm-mux-demux-8-rack-mount-unit.webp",
+        "alt": "CWDM Mux Demux 8 rack-mount unit",
+        "title": "CWDM Mux Demux 8",
+        "text": "This unit carries eight channels and adds an EXP port for expansion.",
+        "enquire": true
+      }
+    ]
+  },
+  "faq": {
+    "tag": "FAQs",
+    "heading": "Common Questions on the Aggregation",
+    "highlightLast": 2,
+    "items": [
+      {
+        "question": "What is the Aggregation used for?",
+        "answer": "It brings several 10G fibre uplinks from access switches together at one point. CWDM accessories can add capacity to existing fibre."
+      },
+      {
+        "question": "How many SFP+ ports are there?",
+        "answer": "Eight SFP+ ports are fitted, each running at 10G or 1G, for 80 Gbps of total non-blocking throughput."
+      },
+      {
+        "question": "Which management options are available?",
+        "answer": "You can manage it over Ethernet or through AR, using the 1.3-inch touchscreen built into the front panel."
+      },
+      {
+        "question": "How much switching capacity does it have?",
+        "answer": "Switching capacity is 160 Gbps, and the forwarding rate is 119 Mpps."
+      },
+      {
+        "question": "How deep is the chassis?",
+        "answer": "At only 120 mm deep, the 442 × 120 × 43.7 mm chassis works in racks between 400 and 1200 mm deep."
+      },
+      {
+        "question": "What does it consume?",
+        "answer": "Including SFP modules, it draws up to 36 W, which gives a heat output of 102 BTU/hr."
+      },
+      {
+        "question": "Can multicast be managed?",
+        "answer": "Yes. IGMP snooping is available with querier, fast-leave and router-port settings, and storm control limits broadcast surges."
+      },
+      {
+        "question": "Will GS IT handle replacements under warranty?",
+        "answer": "During the warranty term, we handle the claim and replacement process with Ubiquiti and send you reminders for licence and warranty dates."
+      }
+    ]
+  },
+  "related": {
+    "tag": "Related Products",
+    "heading": "Aggregation Upgrades & Access Pairings",
+    "highlightLast": 3,
+    "subhead": "Pair it with Value Series access switches, or compare the larger aggregation models.",
+    "items": [
+      {
+        "slug": "usw-pro-aggregation",
+        "title": "Hi-Capacity Aggregation",
+        "text": "Professional Series",
+        "image": "/assets/images/ubiquiti/switches/ubiquiti-hi-capacity-aggregation.webp"
+      },
+      {
+        "slug": "usw-pro-xg-aggregation",
+        "title": "Pro XG Aggregation",
+        "text": "Professional Series",
+        "image": "/assets/images/ubiquiti/switches/ubiquiti-pro-xg-aggregation.webp"
+      },
+      {
+        "slug": "usw-48-poe",
+        "title": "Standard 48 PoE",
+        "text": "Value Series",
+        "image": "/assets/images/ubiquiti/switches/ubiquiti-standard-48-poe.webp"
+      },
+      {
+        "slug": "usw-24-poe",
+        "title": "Standard 24 PoE",
+        "text": "Value Series",
+        "image": "/assets/images/ubiquiti/switches/ubiquiti-standard-24-poe.webp"
+      }
+    ]
+  },
+  "enquiry": {
+    "heading": "Get a quote\n for the Aggregation",
+    "highlightLast": 3
+  }
+}

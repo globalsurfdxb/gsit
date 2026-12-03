@@ -8,22 +8,31 @@ import CustomButton from "@/app/components/common/CustomButton";
 import styles from "@/app/components/common/AvSections/RunOfShow.module.css";
 
 // Each page picks which of these spec rows it shows (via data.specs); tiers fill in the matching keys
-type SpecKey = "snd" | "disp" | "mic" | "cam" | "ctl";
+type SpecKey = "snd" | "disp" | "mic" | "cam" | "ctl" | "int";
+
+type Rule = { title: string; subtitle?: string; text: string };
 
 export interface SizingGuideData {
   tag: string;
   heading: string;
   highlightLast: number;
   subhead: string;
+  tabsLabel?: string;
   specs: { key: SpecKey; icon: string; title: string }[];
   fitLabel: string;
   tiers: ({
     label: string;
+    // Second line under the label (e.g. "5 zones"); tabs with one drop the people icon
+    sub?: string;
     image: string;
     alt: string;
     fit: string;
-    rules: { title: string; subtitle?: string; text: string }[];
+    // Per-tier rules; falls back to the shared data.rules when absent
+    rules?: Rule[];
   } & Partial<Record<SpecKey, string>>)[];
+  rules?: Rule[];
+  // Optional row of "Title · text" columns between the panel and the rules
+  industries?: { title: string; text: string }[];
   cta: { title: string; description: string; button: string; href: string };
 }
 
@@ -31,12 +40,21 @@ interface Props {
   data: SizingGuideData;
   variant: "default" | "defaultBorder" | "subtitle" | "subtitleBorder";
   subtitleClass?: string;
+  ruleTitleClass?: string;
+  ruleTextClass?: string;
 }
 
-export default function SizingGuide({ data, variant, subtitleClass }: Props) {
+export default function SizingGuide({
+  data,
+  variant,
+  subtitleClass,
+  ruleTitleClass = "text-[#2b2b2b]",
+  ruleTextClass = "text-paragraphlte",
+}: Props) {
   const [active, setActive] = useState(0);
   const tier = data.tiers[active]!;
   const count = data.tiers.length;
+  const rules = tier.rules ?? data.rules ?? [];
 
   const onKey = (e: KeyboardEvent<HTMLButtonElement>, i: number) => {
     if (e.key !== "ArrowRight" && e.key !== "ArrowLeft") return;
@@ -52,7 +70,7 @@ export default function SizingGuide({ data, variant, subtitleClass }: Props) {
         <SectionHeader data={data} variant={variant} subtitleClass={subtitleClass} />
 
         {/* Seat-count tabs */}
-        <div role="tablist" aria-label="Boardroom size" className="mt-52 grid grid-cols-2 border-b border-[#d3d3d3] lg:grid-cols-4">
+        <div role="tablist" aria-label={data.tabsLabel ?? "Boardroom size"} className="mt-52 grid grid-cols-2 border-b border-[#d3d3d3] lg:grid-cols-4">
           {data.tiers.map((t, i) => {
             const selected = i === active;
             return (
@@ -73,7 +91,17 @@ export default function SizingGuide({ data, variant, subtitleClass }: Props) {
                 }`}
               >
                 <Image src="/assets/images/icons/userroundgroup.svg" width={25} height={25} alt="" className="shrink-0" />
-                {t.label}
+                {t.sub ? (
+                  <span className="flex flex-col gap-1">
+                    <span>{t.label}</span>
+                    <span>{t.sub}</span>
+                  </span>
+                ) : (
+                  <>
+                    <Image src="/assets/images/icons/userroundgroup.svg" width={25} height={25} alt="" className="shrink-0" />
+                    {t.label}
+                  </>
+                )}
               </button>
             );
           })}
@@ -117,16 +145,35 @@ export default function SizingGuide({ data, variant, subtitleClass }: Props) {
           </div>
         </div>
 
-        {/* Design rules for this size */}
-        <div key={`rules-${active}`} aria-live="polite" className={`mt-8 grid gap-6 md:grid-cols-3 lg:gap-4 ${styles.anim}`}>
-          {tier.rules.map((r) => (
-            <div key={r.title} className="border-t border-[#D3D3D3] px-0 pt-5 lg:px-4">
-              <h3 className="text-18 font-medium text-[#2b2b2b]">{r.title}</h3>
-              {r.subtitle && <p className="mt-2 text-18 text-primary">{r.subtitle}</p>}
-              <p className={`${r.subtitle ? "mt-3" : "mt-2"} text-18 text-paragraphlte`}>{r.text}</p>
-            </div>
-          ))}
-        </div>
+        {/* Who this section serves */}
+        {data.industries && (
+          <ul className="mt-8 grid grid-cols-2 gap-y-6 md:grid-cols-3 lg:mt-12 lg:grid-cols-6">
+            {data.industries.map((it) => (
+              <li key={it.title} className="border-l border-[#D3D3D3] px-4 text-18 lg:pb-4 lg:first:border-l-0">
+                <span className="text-primary">{it.title} ·</span>
+                <br />
+                <span className="text-paragraph">{it.text}</span>
+              </li>
+            ))}
+          </ul>
+        )}
+
+        {/* Design rules: per tier when given, otherwise shared across tabs */}
+        {rules.length > 0 && (
+          <div
+            key={tier.rules ? `rules-${active}` : "rules"}
+            aria-live={tier.rules ? "polite" : undefined}
+            className={`${data.industries ? "mt-8 lg:mt-12" : "mt-8"} grid gap-6 md:grid-cols-3 lg:gap-4 ${tier.rules ? styles.anim : ""}`}
+          >
+            {rules.map((r) => (
+              <div key={r.title} className="border-t border-[#D3D3D3] px-0 pt-5 lg:px-4">
+                <h3 className={`text-18 font-medium ${ruleTitleClass}`}>{r.title}</h3>
+                {r.subtitle && <p className="mt-2 text-18 text-primary">{r.subtitle}</p>}
+                <p className={`${r.subtitle ? "mt-3" : "mt-2"} text-18 ${ruleTextClass}`}>{r.text}</p>
+              </div>
+            ))}
+          </div>
+        )}
 
         {/* Inline CTA */}
         <div className="mt-52 flex flex-col items-start justify-between gap-6 rounded-2xl bg-[#F5F8FC] p-6 lg:flex-row lg:items-center lg:px-6 lg:py-8">
