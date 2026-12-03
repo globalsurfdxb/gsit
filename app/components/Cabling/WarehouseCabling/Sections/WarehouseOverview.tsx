@@ -1,0 +1,51 @@
+import Image from "next/image";
+import SectionHeader from "@/app/components/common/Heading/SectionHeader";
+import SectionTag from "@/app/components/common/Heading/SectionTag";
+
+type OverviewData = typeof import("../data").warehouseCablingData.overview;
+
+export function WarehouseOverview({ data }: { data: OverviewData }) {
+  const leftItems = data.services.filter((_, index) => index % 2 === 0);
+  const rightItems = data.services.filter((_, index) => index % 2 === 1);
+
+  return (
+    <section id="what-we-provide" className="rounded-2xl bg-white py-82">
+      <div className="container">
+        <SectionHeader data={data.header} variant="defaultBorder" subtitleClass="max-w-[489px]" />
+        <div className="mt-[52px] grid items-stretch gap-6 lg:grid-cols-3">
+          <div className="grid gap-6 lg:col-start-1 lg:row-start-1">
+            {leftItems.map((item) => (
+              <article key={item.title} className="flex min-h-[188px] flex-col justify-center rounded-2xl bg-[linear-gradient(237deg,#f6f6f6_0%,#fff_100%)] p-6">
+                <h3 className="text-[24px] font-medium leading-[1.5] tracking-[-0.03em] text-primary">{item.title}</h3>
+                <p className="mt-4 text-[18px] leading-[26px] text-[#A9A9A9]">{item.description}</p>
+              </article>
+            ))}
+          </div>
+          <div className="relative min-h-[320px] overflow-hidden rounded-[32px] sm:min-h-[420px] lg:col-start-2 lg:row-start-1 lg:min-h-0">
+            <Image src={data.image} alt={data.imageAlt} fill sizes="(min-width: 1024px) 30vw, 100vw" className="object-cover" />
+          </div>
+          <div className="grid gap-6 lg:col-start-3 lg:row-start-1">
+            {rightItems.map((item) => (
+              <article key={item.title} className="flex min-h-[188px] flex-col justify-center rounded-2xl bg-[linear-gradient(237deg,#f6f6f6_0%,#fff_100%)] p-6">
+                <h3 className="text-[24px] font-medium leading-[1.5] tracking-[-0.03em] text-primary">{item.title}</h3>
+                <p className="mt-4 text-[18px] leading-[26px] text-[#A9A9A9]">{item.description}</p>
+              </article>
+            ))}
+          </div>
+        </div>
+
+        <div className="mt-[52px]">
+          <SectionTag text={data.outcomesLabel} />
+        </div>
+        <div className="mt-6 grid gap-6 border-t border-[#D3D3D3] pt-6 md:grid-cols-3 md:gap-[42px]">
+          {data.outcomes.map((outcome) => (
+            <article key={outcome.title}>
+              <h3 className="text-[24px] font-medium leading-[1.5] tracking-[-0.03em] text-paragraph">{outcome.title}</h3>
+              <p className="mt-4 text-[18px] leading-[26px] text-paragraph">{outcome.description}</p>
+            </article>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}

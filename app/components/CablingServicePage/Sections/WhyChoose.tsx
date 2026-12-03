@@ -47,6 +47,11 @@ function TestimonialArrows({
 
 export default function WhyChoose({ data }: { data: WhyChooseSectionData }) {
   const { reasons, testimonials } = data;
+  const metrics = data.metrics ?? [
+    { value: "4.8/5", label: "Google rating" },
+    { value: "98%", label: "Client Retention" },
+    { value: "15-minute", label: "critical response under AMC" },
+  ];
   const swiperRef = useRef<SwiperType | null>(null);
   const [activeSnap, setActiveSnap] = useState(0);
   const [snapCount, setSnapCount] = useState(0);
@@ -104,18 +109,16 @@ export default function WhyChoose({ data }: { data: WhyChooseSectionData }) {
           <div className="flex items-center gap-4">
             <FcGoogle aria-hidden="true" size={58} />
             <div className="text-paragraph">
-              <p className="text-18-medium leading-[32px]">4.8/5</p>
-              <p className="text-[18px] leading-[26px]">Google rating</p>
+              <p className="text-18-medium leading-[32px]">{metrics[0]?.value}</p>
+              <p className="text-[18px] leading-[26px]">{metrics[0]?.label}</p>
             </div>
           </div>
-          <div className="text-paragraph">
-            <p className="text-18-medium leading-[32px]">98%</p>
-            <p className="text-[18px] leading-[26px]">Client Retention</p>
-          </div>
-          <div className="text-paragraph">
-            <p className="text-18-medium leading-[32px]">15-minute</p>
-            <p className="text-[18px] leading-[26px]">critical response under AMC</p>
-          </div>
+          {metrics.slice(1).map((metric) => (
+            <div key={metric.label} className="text-paragraph">
+              <p className="text-18-medium leading-[32px]">{metric.value}</p>
+              <p className="text-[18px] leading-[26px]">{metric.label}</p>
+            </div>
+          ))}
         </div>
 
         <div>

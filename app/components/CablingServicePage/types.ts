@@ -75,6 +75,7 @@ export interface WhyChooseSectionData {
   header: SectionHeaderData;
   reasons: WhyReason[];
   testimonials: TestimonialItem[];
+  metrics?: { value: string; label: string }[];
 }
 
 export interface RelatedServicesSectionData {
@@ -104,4 +105,7 @@ export interface ContactSectionData {
   uploadLabel: string;
   submitText: string;
   submitHref: string;
+  formFields?: { label: string; type: "text" | "tel" | "email" }[];
+  uploadButtonText?: string;
+  emptyFileText?: string;
 }

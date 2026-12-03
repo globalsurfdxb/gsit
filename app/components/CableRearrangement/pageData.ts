@@ -105,7 +105,7 @@ export const cableRearrangementPageData: CablingServicePageConfig = {
     {
       type: "contact",
       data: {
-        image: "/assets/images/cable-rearrangement/banner-desk.jpg",
+        image: "/assets/images/cable-rearrangement/rearrange-cable-footer.jpg",
         imageAlt: "Network cabling inside a server room",
         ...contactData,
         phone: "+971 4 578 6518",

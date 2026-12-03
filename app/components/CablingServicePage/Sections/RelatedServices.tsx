@@ -15,50 +15,39 @@ function ServiceCard({
   category,
   title,
   description,
-  active,
 }: {
   category: string;
   title: string;
   description: string;
-  active: boolean;
 }) {
   return (
     <Link
       href="/structured-cabling"
-      className={`flex min-h-[269px] w-full min-w-0 flex-col justify-between rounded-2xl border p-6 transition-[background-color,border-color,box-shadow] duration-300 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary ${
-        active
-          ? "border-[#114A9F] bg-[linear-gradient(145deg,#1A2E6E_0%,#1A3FA0_100%)] text-white shadow-[0_6px_16px_rgba(0,0,0,0.12)]"
-          : "border-[#D3D3D3] bg-white shadow-[0_3px_10px_rgba(0,0,0,0.07)] hover:shadow-[0_6px_16px_rgba(0,0,0,0.11)]"
-      }`}
+      className="group flex min-h-[269px] w-full min-w-0 flex-col justify-between rounded-2xl border border-[#D3D3D3] bg-white p-6 text-primary shadow-[0_3px_10px_rgba(0,0,0,0.07)] transition-[background-color,border-color,box-shadow] duration-300 hover:border-[#114A9F] hover:bg-[linear-gradient(145deg,#1A2E6E_0%,#1A3FA0_100%)] hover:text-white hover:shadow-[0_6px_16px_rgba(0,0,0,0.12)] active:border-[#114A9F] active:bg-[linear-gradient(145deg,#1A2E6E_0%,#1A3FA0_100%)] active:text-white active:shadow-[0_6px_16px_rgba(0,0,0,0.12)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary"
     >
       <span
         aria-hidden="true"
-        className={`grid size-[58px] shrink-0 self-end place-items-center rounded-lg ${
-          active ? "bg-white text-primary" : "bg-primary text-white"
-        }`}
+        className="grid size-[58px] shrink-0 self-end place-items-center rounded-lg bg-primary text-white transition-colors duration-300 group-hover:bg-white group-hover:text-primary group-active:bg-white group-active:text-primary"
       >
-        <ArrowUpRight className="size-8" strokeWidth={1} />
+        <ArrowUpRight
+          className="size-8 transition-transform duration-300 ease-out group-hover:translate-x-1 group-hover:-translate-y-1 group-active:translate-x-1 group-active:-translate-y-1 motion-reduce:transition-none"
+          strokeWidth={1}
+        />
       </span>
 
       <div className="mt-8 flex flex-col">
         <p
-          className={`m-0 text-[18px] font-medium leading-8 tracking-[-0.03em] ${
-            active ? "text-white" : "text-primary"
-          }`}
+          className="m-0 text-[18px] font-medium leading-8 tracking-[-0.03em] text-primary transition-colors duration-300 group-hover:text-white group-active:text-white"
         >
           {category}
         </p>
         <h3
-          className={`m-0 text-[24px] font-medium leading-9 tracking-[-0.03em] ${
-            active ? "text-white" : "text-primary"
-          }`}
+          className="m-0 text-[24px] font-medium leading-9 tracking-[-0.03em] text-primary transition-colors duration-300 group-hover:text-white group-active:text-white"
         >
           {title}
         </h3>
         <p
-          className={`mt-4 mb-0 text-[18px] leading-[26px] ${
-            active ? "text-[#8CA1C0]" : "text-[#A9A9A9]"
-          }`}
+          className="mt-4 mb-0 text-[18px] leading-[26px] text-[#A9A9A9] transition-colors duration-300 group-hover:text-[#8CA1C0] group-active:text-[#8CA1C0]"
         >
           {description}
         </p>
@@ -123,13 +112,12 @@ export default function RelatedServices({ data }: { data: RelatedServicesSection
             onSlideChange={(swiper) => setActiveIndex(swiper.realIndex)}
             className="!overflow-visible"
           >
-            {data.services.map(([category, title, description], index) => (
+            {data.services.map(([category, title, description]) => (
               <SwiperSlide key={title} className="!flex !h-auto">
                 <ServiceCard
                   category={category}
                   title={title}
                   description={description}
-                  active={activeIndex === index}
                 />
               </SwiperSlide>
             ))}
@@ -151,14 +139,13 @@ export default function RelatedServices({ data }: { data: RelatedServicesSection
           </div>
         </div>
 
-        <div className="mt-[52px] hidden grid-cols-4 gap-[30px] 2xl:grid">
-          {data.services.map(([category, title, description], index) => (
+        <div className="mt-52 hidden grid-cols-4 gap-[30px] 2xl:grid">
+          {data.services.map(([category, title, description]) => (
             <ServiceCard
               key={title}
               category={category}
               title={title}
               description={description}
-              active={index === 0}
             />
           ))}
         </div>

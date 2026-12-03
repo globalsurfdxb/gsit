@@ -19,7 +19,7 @@ export default function ContactSection({ data }: { data: ContactSectionData }) {
           sizes="100vw"
           className="object-cover object-right"
         />
-        <div className="absolute inset-0 bg-gradient-to-b from-transparent via-white/10 to-white" />
+        <div className="max-md: block absolute inset-0 bg-gradient-to-b from-transparent via-white/10 to-white" />
       </div>
 
       <div className="absolute inset-0 hidden lg:block">
@@ -67,12 +67,12 @@ export default function ContactSection({ data }: { data: ContactSectionData }) {
           <p className="mt-1 text-[18px] leading-[1.45] text-paragraph">{data.formSubtitle}</p>
           <form className="mt-6">
             <div className="grid grid-cols-1 gap-x-4 gap-y-4 sm:grid-cols-2">
-              {([
-                ["Name*", "text"],
-                ["Company*", "text"],
-                ["Phone*", "tel"],
-                ["Email*", "email"],
-              ] as const).map(([label, type]) => (
+              {(data.formFields ?? [
+                { label: "Name*", type: "text" },
+                { label: "Company*", type: "text" },
+                { label: "Phone*", type: "tel" },
+                { label: "Email*", type: "email" },
+              ]).map(({ label, type }) => (
                 <label key={label} className="block text-[16px] leading-6 text-paragraph">
                   {label}
                   <input
@@ -94,9 +94,9 @@ export default function ContactSection({ data }: { data: ContactSectionData }) {
             <label className="mt-4 block text-[16px] leading-6 text-paragraph">
               {data.uploadLabel}
               <span className="mt-2 flex h-12 items-center justify-between rounded-xl border border-[#D3D3D3] bg-[#F8F9FB] px-3 text-[16px] text-paragraph">
-                <span>No file chosen</span>
+                <span>{data.emptyFileText ?? "No file chosen"}</span>
                 <span className="relative inline-flex h-10 items-center gap-2 overflow-hidden rounded-lg border border-primary px-4 text-primary">
-                  <Upload size={18} strokeWidth={1.5} />Upload file
+                  <Upload size={18} strokeWidth={1.5} />{data.uploadButtonText ?? "Upload file"}
                   <input
                     type="file"
                     className="absolute inset-0 cursor-pointer opacity-0"
