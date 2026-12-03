@@ -1,0 +1,390 @@
+{
+  "bannerData": {
+    "tag": "Call Center Solutions · Dubai, UAE",
+    "heading": "Advanced Call Center Solutions \n Built for Dubai's Fast Paced Businesses",
+    "highlightLast": 6,
+    "description": "Connect customers with the right support, simplify call management, and give your teams the tools to deliver better service.",
+    "backgroundImage": "/assets/images/call-center-solutions/banner.jpeg",
+    "mobbanner": "/assets/images/call-center-solutions/mob-banner.jpeg",
+    "buttons": [
+      {
+        "text": "Explore the solutions",
+        "icon": "ArrowRight",
+        "bgButton": "bg-primary",
+        "dark": true,
+        "href": "#features"
+      },
+      {
+        "text": "Talk to an expert",
+        "icon": "ArrowRight",
+        "hoverScroll": true,
+        "bgButton": "bg-white",
+        "dark": false,
+        "href": "#contact"
+      }
+    ],
+    "points": [
+      {
+        "value": "{years}+ Years",
+        "desc": "UAE Industry Experience"
+      },
+      {
+        "value": "Intelligent Routing",
+        "desc": "Smarter Call Distribution"
+      },
+      {
+        "value": "Agent Intelligence",
+        "desc": "Real Time Support & Insights"
+      },
+      {
+        "value": "Omnichannel",
+        "desc": "Unified Customer Communications"
+      }
+    ]
+  },
+  "capabilitiesData": {
+    "tag": "Core Capabilities",
+    "heading": "Every Channel, \n One Intelligent Platform",
+    "highlightLast": 3,
+    "subhead": "Explore the advanced features driving contact center performance this year, built to reduce handle time, prevent fraud, and keep agents supported as automation takes on more of the workload.",
+    "image": "/assets/images/call-center-solutions/core-capabilities.jpeg",
+    "imageAlt": "Smiling call center agent wearing a headset at her desk",
+    "leftItems": [
+      {
+        "title": "Speech-to-\nSpeech AI Agents",
+        "description": "Natural, low-latency voice conversations that go beyond scripted IVR trees for common requests."
+      },
+      {
+        "title": "Unified\nCustomer Context",
+        "description": "Full history follows the customer across every channel switch, with no repeated questions."
+      },
+      {
+        "title": "Fraud &\nIdentity Verification",
+        "description": "Voice biometrics and anomaly detection to catch fraudulent callers before they reach an agent."
+      }
+    ],
+    "rightItems": [
+      {
+        "title": "Live\nAgent Copilot",
+        "description": "On-screen transcription, sentiment flags, and suggested responses that appear as the conversation happens."
+      },
+      {
+        "title": "Predictive\nWorkforce Forecasting",
+        "description": "AI-driven demand forecasting that matches staffing schedules to real call patterns by hour and channel."
+      },
+      {
+        "title": "AI\nQuality Scoring",
+        "description": "Automated QA scoring across every interaction, replacing manual call sampling."
+      }
+    ]
+  },
+  "featuresData": {
+    "tag": "Features",
+    "heading": "The Features \n That Make the Difference",
+    "highlightLast": 4,
+    "subhead": "Explore the advanced features driving contact center performance this year, built to reduce handle time, prevent fraud, and keep agents supported as automation takes on more of the workload.",
+    "servicesData": [
+      {
+        "icon": "AudioLines",
+        "title": "Speech-to-Speech AI Agents",
+        "description": "Natural, low-latency voice conversations that go beyond scripted IVR trees for common requests.",
+        "featured": false,
+        "href": ""
+      },
+      {
+        "icon": "Headset",
+        "title": "Live Agent Copilot",
+        "description": "On-screen transcription, sentiment flags, and suggested responses that appear as the conversation happens.",
+        "featured": false,
+        "href": ""
+      },
+      {
+        "icon": "UserRound",
+        "title": "Unified Customer Context",
+        "description": "Full history follows the customer across every channel switch, with no repeated questions.",
+        "featured": false,
+        "href": ""
+      },
+      {
+        "icon": "ChartLine",
+        "title": "Predictive Workforce Forecasting",
+        "description": "AI-driven demand forecasting that matches staffing schedules to real call patterns by hour and channel.",
+        "featured": false,
+        "href": ""
+      },
+      {
+        "icon": "Fingerprint",
+        "title": "Fraud & Identity Verification",
+        "description": "Voice biometrics and anomaly detection to catch fraudulent callers before they reach an agent.",
+        "featured": false,
+        "href": ""
+      },
+      {
+        "icon": "BadgeCheck",
+        "title": "AI Quality Scoring",
+        "description": "Automated QA scoring across every interaction, replacing manual call sampling.",
+        "featured": false,
+        "href": ""
+      }
+    ]
+  },
+  "processData": {
+    "tag": "How We Deliver It",
+    "heading": "From Discovery to Go Live",
+    "highlightLast": 2,
+    "subhead": "We size the platform to your call volume and channels, connect it to the systems you already run, and stay on as your operation scales.",
+    "data": [
+      {
+        "number": "01",
+        "title": "Consult",
+        "description": "Review call volumes, channels, existing PBX or CCaaS setup, and the CRM or helpdesk system it needs to feed."
+      },
+      {
+        "number": "02",
+        "title": "Design",
+        "description": "Map IVR flows, routing logic, AI agent scope, and the channel mix each site or campaign requires."
+      },
+      {
+        "number": "03",
+        "title": "Deploy",
+        "description": "Configure the cloud or hybrid platform, connect SIP trunks and channels, and integrate with CRM, ERP and helpdesk tools."
+      },
+      {
+        "number": "04",
+        "title": "Test",
+        "description": "Run a live pilot across real call volume to confirm routing accuracy, AI agent performance, and reporting before go-live."
+      },
+      {
+        "number": "05",
+        "title": "Support",
+        "description": "Ongoing tuning, firmware and software updates, and a technical team on call as agents and channels grow."
+      }
+    ]
+  },
+  "benefitsData": {
+    "tag": "Benefits",
+    "heading": "What Changes \n Once AI Joins the Floor",
+    "highlightLast": 5,
+    "subhead": "The right platform keeps service fast and consistent, cutting cost while giving supervisors clearer visibility and agents stronger support.",
+    "servicesData": [
+      {
+        "icon": "Clock",
+        "title": "Lower Handle Time",
+        "description": "AI assist and automated lookups cut the time agents spend searching for information mid-call.",
+        "featured": false,
+        "href": ""
+      },
+      {
+        "icon": "Bot",
+        "title": "Higher First-Contact Resolution",
+        "description": "Intent-based routing gets callers to the right agent or AI agent the first time, reducing transfers.",
+        "featured": false,
+        "href": ""
+      },
+      {
+        "icon": "BookCheck",
+        "title": "One View, Every Channel",
+        "description": "Consistent routing, SLAs, and reporting whether the conversation starts on voice, chat, or WhatsApp.",
+        "featured": false,
+        "href": ""
+      },
+      {
+        "icon": "HandCoins",
+        "title": "Cost Flexibility",
+        "description": "Cloud, on-premises, or hybrid deployment based on your budget, IT setup, and compliance needs.",
+        "featured": false,
+        "href": ""
+      },
+      {
+        "icon": "ShieldCheck",
+        "title": "Stronger Fraud Protection",
+        "description": "Voice biometrics and anomaly detection reduce account takeover and social engineering risk.",
+        "featured": false,
+        "href": ""
+      },
+      {
+        "icon": "Scaling",
+        "title": "Scalable Investment",
+        "description": "Add agents, channels, or AI capacity as your organization grows without replacing the platform.",
+        "featured": false,
+        "href": ""
+      }
+    ]
+  },
+  "useCasesData": {
+    "tag": "Use Cases",
+    "heading": "Solutions \n Tuned to Your Industry",
+    "highlightLast": 4,
+    "subhead": "The same platform, tuned differently, covers operations from a single support desk to a nationwide, multi-brand contact center.",
+    "data": [
+      {
+        "icon": "Banknote",
+        "title": "Banks & Financial Services",
+        "description": "Voice biometrics and full audit trails support secure, regulated customer verification.",
+        "href": ""
+      },
+      {
+        "icon": "Landmark",
+        "title": "Government Services",
+        "description": "Multilingual AI agents and IVR handle high call volumes for public service lines around the clock.",
+        "href": ""
+      },
+      {
+        "icon": "ShoppingCart",
+        "title": "Retail & E-Commerce",
+        "description": "Omnichannel support across WhatsApp, chat, and voice manages order status, returns, and campaigns.",
+        "href": ""
+      },
+      {
+        "icon": "Hospital",
+        "title": "Healthcare & Clinics",
+        "description": "Appointment booking and reminders through AI voice agents reduce no-shows and front-desk load.",
+        "href": ""
+      },
+      {
+        "icon": "House",
+        "title": "Real Estate",
+        "description": "Intelligent routing connects leads to the right agent by property, language, and location.",
+        "href": ""
+      },
+      {
+        "icon": "HeartHandshake",
+        "title": "Hospitality & Travel",
+        "description": "24/7 multilingual booking and support across voice and digital channels for global guests.",
+        "href": ""
+      },
+      {
+        "icon": "RadioTower",
+        "title": "Telecom & Utilities",
+        "description": "High-volume billing and support queries deflected through AI self-service, with smooth handoff to agents.",
+        "href": ""
+      }
+    ],
+    "industryCTA": {
+      "title": "Your Environment",
+      "description": "Find the right call center approach for your workflows and customer needs.",
+      "href": "#contact"
+    }
+  },
+  "whyData": {
+    "tag": "Why GS IT",
+    "heading": "Built Around Your Operation, \n Not a Generic Platform",
+    "highlightLast": 4,
+    "subhead": "With {years}+ years of UAE experience, GS IT delivers contact center technology that fits your call volume, channels, and compliance needs, and supports it for the long run.",
+    "points": [
+      {
+        "title": "Multi-Channel Communication",
+        "description": "Voice, chat, WhatsApp, email, and social channels work together in one place for easier customer communication and support."
+      },
+      {
+        "title": "Flexible Deployment Options",
+        "description": "Choose cloud, on-premises, or hybrid deployment based on your existing infrastructure, business needs, and preferred way of working."
+      },
+      {
+        "title": "UAE-Focused Support",
+        "description": "Get solutions suited to UAE businesses, with support for local connectivity, communication needs, and applicable business requirements."
+      },
+      {
+        "title": "Clear Pricing",
+        "description": "Understand your costs from the beginning with straightforward pricing that helps you plan your contact center investment."
+      },
+      {
+        "title": "Business System Integration",
+        "description": "Connect your call center with CRM, ERP, and helpdesk systems to give teams easier access to customer information."
+      },
+      {
+        "title": "Ongoing Technical Support",
+        "description": "Get continued assistance with system setup, configuration, updates, troubleshooting, and everyday technical needs as your business grows."
+      }
+    ]
+  },
+  "reviewsHeader": {
+    "tag": "Client Reviews",
+    "heading": "Trusted by \n 1,500+ Dubai Businesses",
+    "highlightLast": 3
+  },
+  "ctaData": {
+    "backgroundImage": "/assets/images/call-center-solutions/ctabanner.jpeg",
+    "mobbanner": "/assets/images/call-center-solutions/mob-cta-banner.jpeg",
+    "tag": "",
+    "heading": "Make Every Conversation Count. \n Get Started Today.",
+    "highlightLast": 6,
+    "description": "Partner with GS IT for a call center platform built around your channels, agents, budget, and timeline.",
+    "cta": "Get consultation",
+    "ctaHref": "mailto:hello@gs-it.ae"
+  },
+  "faqHeaderData": {
+    "tag": "FAQs",
+    "heading": "Frequently Asked Questions",
+    "highlightLast": 3,
+    "faqData": [
+      {
+        "question": "What are call center solutions?",
+        "answer": "Call center solutions are technologies that help businesses manage inbound and outbound customer calls. They can include features such as IVR, call routing, call recording, reporting, and agent management."
+      },
+      {
+        "question": "How can call center solutions improve customer service?",
+        "answer": "Call center solutions help organize customer calls, reduce unnecessary transfers, connect callers with the appropriate agents, and give businesses better visibility into customer interactions."
+      },
+      {
+        "question": "What is an IVR system in a call center?",
+        "answer": "An Interactive Voice Response (IVR) system allows callers to interact with an automated menu using their keypad or voice. It can provide information or direct callers to the appropriate department or agent."
+      },
+      {
+        "question": "How does call routing work?",
+        "answer": "Call routing directs incoming calls to an appropriate agent, team, or queue based on configured rules such as agent availability, skills, departments, or customer requirements."
+      },
+      {
+        "question": "Can call center solutions automate customer interactions?",
+        "answer": "Yes. Depending on the solution, automation can handle tasks such as answering common questions, collecting basic information, providing updates, and directing customers to the right service or agent."
+      },
+      {
+        "question": "Can call center solutions support remote agents?",
+        "answer": "Many cloud-based call center solutions allow agents to handle customer interactions remotely using supported devices and applications. This depends on the platform, configuration, and business requirements."
+      },
+      {
+        "question": "Can call center solutions integrate with CRM systems?",
+        "answer": "Yes. Many call center platforms support integration with CRM and other business applications. This can help agents access relevant customer information while handling calls."
+      },
+      {
+        "question": "Can businesses monitor and record customer calls?",
+        "answer": "Many call center solutions provide call recording and monitoring features. These can help businesses review interactions, support quality management, and maintain records where appropriate."
+      },
+      {
+        "question": "What analytics are available in call center solutions?",
+        "answer": "Depending on the platform, businesses can access information such as call volumes, wait times, agent activity, call duration, and other performance metrics to understand contact center operations."
+      },
+      {
+        "question": "Are call center solutions suitable for businesses of all sizes?",
+        "answer": "Yes. Call center solutions can be configured for different business sizes and requirements. The appropriate solution depends on factors such as call volume, number of agents, required features, communication channels, and integration needs."
+      }
+    ]
+  },
+  "partnersHeader": {
+    "tag": "Our Partners",
+    "heading": "Brands We Integrate",
+    "highlightLast": 1
+  },
+  "partnersLogos": [
+    {
+      "src": "/assets/images/ip-phone/partner1.svg",
+      "alt": "Yeastar"
+    },
+    {
+      "src": "/assets/images/ip-phone/partner2.svg",
+      "alt": "Avaya"
+    },
+    {
+      "src": "/assets/images/ip-phone/partner3.svg",
+      "alt": "Yealink"
+    },
+    {
+      "src": "/assets/images/ip-phone/partner4.svg",
+      "alt": "3CX"
+    },
+    {
+      "src": "/assets/images/ip-phone/partner5.svg",
+      "alt": "Cisco"
+    }
+  ]
+}

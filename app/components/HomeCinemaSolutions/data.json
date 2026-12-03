@@ -1,0 +1,280 @@
+{
+  "bannerData": {
+    "tag": "Home Cinemas AV · Dubai",
+    "heading": "Engaging Home Cinemas \n Powered by Expert AV Design",
+    "highlightLast": 5,
+    "description": "Custom AV design, Dolby Atmos audio and 4K/8K visuals installed and calibrated by GS IT's in-house engineers, backed by {years}+ years of experience.",
+    "backgroundImage": "/assets/images/home-cinema-solutions/banner.jpeg",
+    "mobbanner": "/assets/images/home-cinema-solutions/mob-banner1.jpeg", 
+    "buttons": [
+      {
+        "text": "Explore the solutions",
+        "icon": "ArrowRight",
+        "bgButton": "bg-primary",
+        "dark": true,
+        "href": "#solutions"
+      },
+      {
+        "text": "Talk to an expert",
+        "icon": "ArrowRight",
+        "hoverScroll": true,
+        "bgButton": "bg-white",
+        "dark": false,
+        "href": "#contact"
+      }
+    ],
+    "bullets": [
+      "4K/8K Display Integration",
+      "Dolby Atmos Audio",
+      "Smart Automation & Control",
+      "Acoustic Treatment"
+    ]
+  },
+  "solutionsData": {
+    "tag": "What We Install",
+    "heading": "Complete \n Home Cinema Solutions",
+    "highlightLast": 3,
+    "subhead": "Create the right visual experience with displays, projectors, and screens chosen to suit your room, viewing distance, lighting, and preferences.",
+    "image": "/assets/images/home-cinema-solutions/what-we-install.jpeg",
+    "imageAlt": "Dedicated home cinema room with a projection screen, leather recliner seating and ambient lighting",
+    "items": [
+      {
+        "icon": "Projector",
+        "title": "Visual & Projection Systems",
+        "description": "Choose the right displays, projectors, and screens to create sharp visuals that suit your room and viewing preferences."
+      },
+      {
+        "icon": "AudioLines",
+        "title": "Cinema Audio Systems",
+        "description": "Bring movies to life with carefully selected speakers, subwoofers, and audio solutions that deliver rich and balanced sound."
+      },
+      {
+        "icon": "SlidersVertical",
+        "title": "AV Processing & Amplification",
+        "description": "Manage and enhance your cinema audio with reliable processors, receivers, and amplifiers built for consistent performance."
+      },
+      {
+        "icon": "MonitorPlay",
+        "title": "Media & Streaming Systems",
+        "description": "Enjoy convenient access to movies, shows, music, and other content through integrated media and streaming solutions."
+      },
+      {
+        "icon": "Cable",
+        "title": "AV Control & Integration",
+        "description": "Connect your cinema components through integrated AV controls for simple operation and a more convenient entertainment experience."
+      },
+      {
+        "icon": "Server",
+        "title": "AV Infrastructure & Installation",
+        "description": "Keep your AV system organized with professional cabling, equipment racks, connections, and installation designed for reliable performance."
+      }
+    ]
+  },
+  "featuresData": {
+    "tag": "Features",
+    "heading": "Features \n That Elevate Your Cinema",
+    "highlightLast": 4,
+    "subhead": "Discover thoughtful features designed to deliver immersive sound, stunning visuals, easy control, and a more engaging home cinema experience.",
+    "servicesData": [
+      {
+        "icon": "Tv",
+        "title": "4K & 8K Visuals",
+        "description": "Enjoy sharper images, richer detail, and greater clarity with 4K and 8K displays or projectors designed to make every scene more captivating.",
+        "featured": false,
+        "href": ""
+      },
+      {
+        "icon": "Speaker",
+        "title": "Object-Based Surround Sound",
+        "description": "Dolby Atmos and DTS:X make sound more lifelike by placing audio around and above you, creating a truly immersive cinema experience.",
+        "featured": false,
+        "href": ""
+      },
+      {
+        "icon": "Scan",
+        "title": "Automated Lens Memory & Screen Masking",
+        "description": "Enjoy the right screen format every time. The projector and screen automatically adjust to match different content without needing to make manual changes.",
+        "featured": false,
+        "href": ""
+      },
+      {
+        "icon": "AudioWaveform",
+        "title": "Active Acoustic Room Correction",
+        "description": "Get clearer, more balanced sound with smart calibration that adjusts the audio to suit your room and helps reduce echoes and reflections.",
+        "featured": false,
+        "href": ""
+      },
+      {
+        "icon": "LayoutDashboard",
+        "title": "Multi-Zone AV Distribution",
+        "description": "Enjoy different entertainment in different rooms using one central AV system. GS IT makes it easy to share audio and video across multiple spaces.",
+        "featured": false,
+        "href": ""
+      },
+      {
+        "icon": "Sun",
+        "title": "Scene-Based Automation",
+        "description": "Set the perfect movie atmosphere with one command. Lights dim, blinds close, the screen lowers, and your entertainment system switches on automatically.",
+        "featured": false,
+        "href": ""
+      }
+    ]
+  },
+  "benefitsData": {
+    "tag": "Benefits",
+    "heading": "Benefits \n Beyond the Big Screen",
+    "highlightLast": 4,
+    "subhead": "Enjoy better sound, clearer visuals, effortless control, and greater comfort with a professionally designed and installed home cinema.",
+    "image": "/assets/images/home-cinema-solutions/benefits.jpeg",
+    "imageAlt": "Home cinema with tiered recliner seating facing a large projection screen",
+    "leftItems": [
+      {
+        "title": "Immersive\nCinematic Experience",
+        "description": "Carefully calibrated screens and audio deliver a consistently enjoyable experience throughout the room."
+      },
+      {
+        "title": "Built for\nFuture Upgrades",
+        "description": "A well-planned setup makes it easier to adopt newer formats and equipment later."
+      },
+      {
+        "title": "Fewer\nUnexpected Interruptions",
+        "description": "Smart monitoring helps identify potential issues early, keeping your entertainment sessions running smoothly."
+      }
+    ],
+    "rightItems": [
+      {
+        "title": "Effortless\nEntertainment Switching",
+        "description": "Move between movies, music, and gaming without constantly adjusting different system settings."
+      },
+      {
+        "title": "Entertainment\nAcross Every Room",
+        "description": "Enjoy different content in multiple rooms without interrupting anyone else's experience."
+      },
+      {
+        "title": "Premium\nHome Appeal",
+        "description": "A professionally designed cinema can become an attractive feature that enhances your home's overall appeal."
+      }
+    ]
+  },
+  "whyData": {
+    "tag": "Why Choose GS IT",
+    "heading": "Expertise \n Behind Your Cinema Experience",
+    "highlightLast": 4,
+    "subhead": "Create a home cinema with GS IT backed by {years}+ years of experience in AV design, premium equipment and professional installation.",
+    "points": [
+      {
+        "title": "Expert AV Design",
+        "description": "GS IT combines AV expertise with thoughtful room planning to create home cinemas designed around your space, viewing habits, and entertainment needs."
+      },
+      {
+        "title": "End-to-End Installation",
+        "description": "From initial consultation and system design to installation and calibration, GS IT manages the complete home cinema setup under one roof."
+      },
+      {
+        "title": "Immersive Audio Engineering",
+        "description": "We carefully plan speaker placement, audio distribution, and acoustic treatment to deliver balanced, detailed sound that makes every scene feel more engaging."
+      },
+      {
+        "title": "Precision AV Calibration",
+        "description": "Our specialists fine tune your audio and visual systems to achieve clear sound, accurate picture quality, and consistent performance."
+      },
+      {
+        "title": "Premium AV Solutions",
+        "description": "We select reliable displays, projectors, speakers, amplifiers, and control systems from trusted brands to build a home cinema focused on performance and lasting value."
+      },
+      {
+        "title": "Dedicated Technical Support",
+        "description": "Our specialists remain available beyond installation to help with system optimization, troubleshooting, upgrades, and ongoing support as your entertainment needs evolve."
+      }
+    ]
+  },
+  "reviewsHeader": {
+    "tag": "Client Reviews",
+    "heading": "Trusted by \n 1,500+ Dubai Businesses",
+    "highlightLast": 3
+  },
+  "partnersHeader": {
+    "tag": "Our Partners",
+    "heading": "Brands We Integrate",
+    "highlightLast": 1
+  },
+  "partnersLogos": [
+    {
+      "src": "/assets/images/video-conf/tech-partner/jbl.svg",
+      "alt": "JBL"
+    },
+    {
+      "src": "/assets/images/video-conf/tech-partner/bose.svg",
+      "alt": "Bose"
+    },
+    {
+      "src": "/assets/images/video-conf/tech-partner/yamaha.svg",
+      "alt": "Yamaha"
+    },
+    {
+      "src": "/assets/images/video-conf/tech-partner/samsung.svg",
+      "alt": "Samsung"
+    },
+    {
+      "src": "/assets/images/video-conf/tech-partner/lg.svg",
+      "alt": "LG"
+    }
+  ],
+  "ctaData": {
+    "backgroundImage": "/assets/images/home-cinema-solutions/cta-banner.jpeg",
+    "mobbanner": "/assets/images/home-cinema-solutions/mob-cta.jpeg",
+    "tag": "",
+    "heading": "Transform Spaces \n into Dream Home Cinemas",
+    "highlightLast": 6,
+    "description": "Talk to our experts about your ideal home cinema setup.",
+    "cta": "Book a consultation",
+    "ctaHref": "mailto:hello@gs-it.ae"
+  },
+  "faqHeaderData": {
+    "tag": "FAQs",
+    "heading": "Frequently Asked Questions",
+    "highlightLast": 3,
+    "faqData": [
+      {
+        "question": "What is a home cinema solution?",
+        "answer": "A home cinema combines high-quality displays, immersive audio, AV equipment, smart controls, and acoustic treatment. GS IT designs complete home cinema solutions for an engaging entertainment experience at home."
+      },
+      {
+        "question": "What equipment is needed for a home cinema?",
+        "answer": "A home cinema typically requires a TV or projector, screen, speakers, subwoofer, AV receiver, amplifier, and media player. GS IT selects and integrates components based on your space."
+      },
+      {
+        "question": "Can GS IT install a home cinema in an existing room?",
+        "answer": "Yes, GS IT can transform existing living spaces or dedicated rooms into home cinemas. Our team plans the equipment, layout, acoustics, and controls around your available space and requirements."
+      },
+      {
+        "question": "Should I choose a projector or a large-screen TV?",
+        "answer": "Projectors can create expansive cinematic visuals, while large-screen TVs offer excellent brightness and convenience. GS IT recommends the right display based on room dimensions, lighting, viewing distance, and preferences."
+      },
+      {
+        "question": "What is Dolby Atmos in a home cinema?",
+        "answer": "Dolby Atmos creates three-dimensional sound by positioning audio around and above viewers. GS IT integrates compatible speakers, soundbars, and AV receivers to create a more immersive home cinema experience."
+      },
+      {
+        "question": "Can a home cinema be connected to a smart home system?",
+        "answer": "Yes, GS IT can integrate your home cinema with smart lighting, temperature controls, and other devices. A single interface, mobile application, or voice assistant can simplify everyday system management."
+      },
+      {
+        "question": "How can I improve the acoustics of my home cinema?",
+        "answer": "GS IT uses acoustic panels and soundproofing solutions to reduce echoes and external noise. Our specialists assess the room and recommend treatments that improve clarity, balance, and overall sound quality."
+      },
+      {
+        "question": "Can I stream movies and other content through my home cinema?",
+        "answer": "Yes, GS IT can integrate streaming devices and media players into your home cinema. You can access supported streaming services, personal media collections, and other entertainment through a centralized setup."
+      },
+      {
+        "question": "Do I need a dedicated room for a home cinema?",
+        "answer": "No, a dedicated room is not essential. GS IT can design home cinema systems for living rooms and other existing spaces while considering room layout, acoustics, lighting, and equipment placement."
+      },
+      {
+        "question": "How much does a home cinema installation cost in Dubai?",
+        "answer": "Home cinema costs vary according to equipment, room size, display, audio setup, automation, and installation requirements. GS IT provides customized solutions based on your entertainment needs and budget."
+      }
+    ]
+  }
+}

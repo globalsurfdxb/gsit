@@ -1,0 +1,456 @@
+{
+  "kind": "switch",
+  "slug": "usw-flex-mini",
+  "name": "Ubiquiti Flex Mini",
+  "short": "Flex Mini",
+  "model": "Flex Mini",
+  "seo": {
+    "title": "Ubiquiti Flex Mini (USW-Flex-Mini) Switch in Dubai | GS IT",
+    "description": "The Flex Mini is a palm-sized five-port Gigabit switch that runs on USB-C or PoE. Supplied and configured in Dubai and across the UAE by GS IT.",
+    "imageAlt": "Flex Mini front with five RJ45 ports"
+  },
+  "hero": {
+    "tag": "Compact Series",
+    "description": "The Flex Mini is a palm-sized five-port Gigabit switch that runs on USB-C or PoE.",
+    "gallery": [
+      {
+        "src": "/assets/images/ubiquiti/switches/ubiquiti-usw-flex-mini-flex-mini-front-with-five-rj45-ports.webp",
+        "alt": "Flex Mini front with five RJ45 ports"
+      },
+      {
+        "src": "/assets/images/ubiquiti/switches/ubiquiti-usw-flex-mini-flex-mini-narrow-side.webp",
+        "alt": "Flex Mini narrow side"
+      },
+      {
+        "src": "/assets/images/ubiquiti/switches/ubiquiti-usw-flex-mini-flex-mini-rear-with-usb-c-port.webp",
+        "alt": "Flex Mini rear with USB-C port"
+      },
+      {
+        "src": "/assets/images/ubiquiti/switches/ubiquiti-usw-flex-mini-flex-mini-at-a-slight-angle.webp",
+        "alt": "Flex Mini at a slight angle"
+      }
+    ],
+    "keys": [
+      {
+        "label": "Form factor",
+        "value": "Compact desktop"
+      },
+      {
+        "label": "1 GbE RJ45 ports",
+        "value": "5"
+      },
+      {
+        "label": "Power input",
+        "value": "USB-C or PoE"
+      },
+      {
+        "label": "Max. power consumption",
+        "value": "2.5 W"
+      },
+      {
+        "label": "Switching capacity",
+        "value": "10 Gbps"
+      },
+      {
+        "label": "Weight",
+        "value": "150 g"
+      }
+    ],
+    "about": [],
+    "sku": "USW-Flex-Mini",
+    "chips": [
+      "USB-C or PoE Power",
+      "Compact Desktop"
+    ]
+  },
+  "panels": {
+    "tag": "Front & Rear Panels",
+    "heading": "Gigabit Ports\n & USB-C Power Input",
+    "highlightLast": 4,
+    "subhead": "Five RJ45 ports line the front, and USB-C power is at the back.",
+    "image": {
+      "src": "/assets/images/ubiquiti/switches/ubiquiti-usw-flex-mini-flex-mini-callout-image-of-its-ports-led-and-usb-c-socket.webp",
+      "alt": "Flex Mini callout image of its ports, LED and USB-C socket",
+      "width": 1400,
+      "height": 892
+    },
+    "cards": [
+      {
+        "icon": "<rect x=\"3\" y=\"7\" width=\"18\" height=\"10\" rx=\"1.5\"/><path d=\"M7 11h2M11 11h2M15 11h2M7 14h10\"/>",
+        "title": "5 × 1 GbE",
+        "text": "Supported speeds are 1G, 100M and 10M on each of the five ports."
+      },
+      {
+        "icon": "<path d=\"M13 3 5 13h6l-1 8 8-10h-6z\"/>",
+        "title": "PoE Input",
+        "text": "The switch can draw its power over PoE, within a 44–57 V input range."
+      },
+      {
+        "icon": "<rect x=\"7\" y=\"9\" width=\"10\" height=\"6\" rx=\"3\"/><path d=\"M12 3v6M12 15v6\"/>",
+        "title": "USB-C Input",
+        "text": "A 5 V, 1 A USB-C supply is the alternative power source."
+      }
+    ]
+  },
+  "perf": {
+    "tag": "Performance & Scale",
+    "heading": "Small-Switch Speed\n & MAC Table Capacity",
+    "highlightLast": 4,
+    "subhead": "These figures cover the five Gigabit ports working together. The VLAN limit is 1,000.",
+    "groups": [
+      {
+        "label": "Speed",
+        "stats": [
+          {
+            "value": "10 Gbps",
+            "label": "Switching capacity"
+          },
+          {
+            "value": "5 Gbps",
+            "label": "Total non-blocking throughput"
+          },
+          {
+            "value": "7 Mpps",
+            "label": "Forwarding rate"
+          }
+        ]
+      },
+      {
+        "label": "Network Scale",
+        "stats": [
+          {
+            "value": "1,000",
+            "label": "Supported VLANs"
+          },
+          {
+            "value": "2,000",
+            "label": "MAC address table size"
+          }
+        ]
+      }
+    ]
+  },
+  "features": {
+    "tag": "Network Features",
+    "heading": "Basic Controls\n for a Tiny Switch",
+    "highlightLast": 4,
+    "subhead": "UniFi Network gives this compact switch the essential controls needed to keep a small group of devices organised and running reliably.",
+    "items": [
+      {
+        "icon": "<path d=\"M3 7h13M3 12h18M3 17h9\"/><path d=\"m14 4 3 3-3 3\"/>",
+        "title": "Rate & Storm Limits",
+        "description": "Storm control and egress limits manage traffic peaks. Flow control and broadcast limits are also available."
+      },
+      {
+        "icon": "<path d=\"M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6S2 12 2 12z\"/><circle cx=\"12\" cy=\"12\" r=\"2.5\"/>",
+        "title": "Isolation & Mirroring",
+        "description": "Isolated ports keep devices from seeing each other. Port mirroring helps with diagnostics."
+      }
+    ]
+  },
+  "specs": {
+    "tag": "Specifications",
+    "heading": "USW-Flex-Mini at a Glance",
+    "highlightLast": 3,
+    "subhead": "Flex Mini specifications cover ports, speed, Layer 2 features, power and software.",
+    "note": "Performance figures are the maximum published values for the Flex Mini.",
+    "datasheet": "/assets/datasheets/ubiquiti/switches/Ubiquiti_Flex_Mini_Data_Sheet.pdf",
+    "panes": [
+      {
+        "label": "Overview",
+        "columns": [
+          [
+            {
+              "title": "Overview",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Dimensions",
+                  "value": "107 × 70 × 21 mm; (4.2 × 2.8 × 0.8 in)"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "title": "Port Layout",
+              "open": true,
+              "rows": [
+                {
+                  "label": "1 GbE RJ45",
+                  "value": "5; (1G/100M/10M)"
+                },
+                {
+                  "label": "Form Factor",
+                  "value": "Compact desktop"
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "label": "Performance",
+        "columns": [
+          [
+            {
+              "title": "Performance",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Switching Capacity",
+                  "value": "10 Gbps"
+                },
+                {
+                  "label": "Total Non-Blocking Throughput",
+                  "value": "5 Gbps"
+                },
+                {
+                  "label": "Forwarding Rate",
+                  "value": "7 Mpps"
+                },
+                {
+                  "label": "Supported VLANs",
+                  "value": "1,000"
+                },
+                {
+                  "label": "MAC Address Table Size",
+                  "value": "2,000"
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "label": "Layer 2 Features",
+        "columns": [
+          [
+            {
+              "title": "Layer 2 Features",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Egress Rate Limit",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Flow Control",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Storm Control",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Multicast & Broadcast Rate Limiting",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Port Isolation",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Port Mirroring",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Jumbo Frames",
+                  "value": "Supported"
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "label": "Hardware",
+        "columns": [
+          [
+            {
+              "title": "Hardware",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Max. Power Consumption",
+                  "value": "2.5 W"
+                },
+                {
+                  "label": "Power Method",
+                  "value": "(1) USB Type-C, 5 V DC, 1 A; (1) PoE"
+                },
+                {
+                  "label": "Power Input Method",
+                  "value": "USB Input; PoE"
+                },
+                {
+                  "label": "Power Supply",
+                  "value": "AC/DC, external, 5 W"
+                },
+                {
+                  "label": "Supported Voltage Range",
+                  "value": "4.8–5.2 V DC/USB; 44–57 V PoE"
+                },
+                {
+                  "label": "Management",
+                  "value": "Ethernet"
+                },
+                {
+                  "label": "Heat Dissipation",
+                  "value": "8.5 BTU/hr"
+                },
+                {
+                  "label": "Weight",
+                  "value": "150 g (5.3 oz)"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "title": "Hardware (cont.)",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Enclosure Material",
+                  "value": "Polycarbonate"
+                },
+                {
+                  "label": "Mount Material",
+                  "value": "Polycarbonate"
+                },
+                {
+                  "label": "ESD Protection",
+                  "value": "Air: ± 16 kV, contact: ± 12 kV"
+                },
+                {
+                  "label": "Ambient Operating Temperature",
+                  "value": "−5 to 45 °C (23 to 113 °F)"
+                },
+                {
+                  "label": "Ambient Operating Humidity",
+                  "value": "10 to 90% noncondensing"
+                },
+                {
+                  "label": "NDAA Compliant",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Certifications",
+                  "value": "CE, FCC, IC, Anatel: 14501–20–08356"
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "label": "Software",
+        "columns": [
+          [
+            {
+              "title": "Software",
+              "open": true,
+              "rows": [
+                {
+                  "label": "UniFi Network",
+                  "value": "Version 5.12.5 and later"
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  "accessories": {
+    "tag": "Optional Accessories",
+    "heading": "Stand for Desk Placement",
+    "highlightLast": 3,
+    "subhead": "A single stand accessory is offered for the Flex Mini, for upright desk placement.",
+    "items": [
+      {
+        "image": "/assets/images/ubiquiti/switches/ubiquiti-usw-flex-xg-unifi-universal-table-stand-with-clamp.webp",
+        "alt": "UniFi Universal Table Stand holding a compact device",
+        "title": "Universal Table Stand",
+        "text": "Weighted and clamp-based, it keeps the Flex Mini standing on a flat surface.",
+        "enquire": true
+      }
+    ]
+  },
+  "faq": {
+    "tag": "FAQs",
+    "heading": "Common Questions on the Flex Mini",
+    "highlightLast": 3,
+    "items": [
+      {
+        "question": "How is the Flex Mini powered?",
+        "answer": "Power comes either through USB-C at 5 V, 1 A, using an external 5 W adapter, or through a PoE connection."
+      },
+      {
+        "question": "How many ports does it have?",
+        "answer": "It has five Gigabit RJ45 ports, each running at 1G, 100M or 10M."
+      },
+      {
+        "question": "How much power does the Flex Mini use?",
+        "answer": "Maximum consumption is just 2.5 W, which works out to 8.5 BTU/hr of heat."
+      },
+      {
+        "question": "Can it be powered over Ethernet?",
+        "answer": "Yes. PoE is one of its two power inputs, with USB-C as the other."
+      },
+      {
+        "question": "What does it weigh?",
+        "answer": "The Flex Mini weighs 150 g and measures 107 × 70 × 21 mm."
+      },
+      {
+        "question": "How much switching capacity is there?",
+        "answer": "Switching capacity comes to 10 Gbps, with a forwarding rate of 7 Mpps."
+      },
+      {
+        "question": "Which release of UniFi Network does it need?",
+        "answer": "You need UniFi Network 5.12.5 or later, and management runs over Ethernet."
+      },
+      {
+        "question": "Can GS IT include it in a larger project?",
+        "answer": "GS IT works across IT, AV, ELV, cyber security and physical security, so the Flex Mini can be supplied as part of a wider proposal."
+      }
+    ]
+  },
+  "related": {
+    "tag": "Related Products",
+    "heading": "Other Compact Series Models",
+    "highlightLast": 2,
+    "subhead": "These switches add PoE output, more ports or faster speeds than the Flex Mini.",
+    "items": [
+      {
+        "slug": "usw-flex",
+        "title": "Flex",
+        "text": "Compact Series",
+        "image": "/assets/images/ubiquiti/switches/ubiquiti-usw-flex-mini-ubiquiti-flex-thumb.webp"
+      },
+      {
+        "slug": "usw-lite-8-poe",
+        "title": "Lite 8 PoE",
+        "text": "Compact Series",
+        "image": "/assets/images/ubiquiti/switches/ubiquiti-lite-8-poe.webp"
+      },
+      {
+        "slug": "usw-flex-2-5g-8",
+        "title": "Flex 2.5G",
+        "text": "Compact Series",
+        "image": "/assets/images/ubiquiti/switches/ubiquiti-flex-2-5g.webp"
+      },
+      {
+        "slug": "usw-lite-16-poe",
+        "title": "Lite 16 PoE",
+        "text": "Compact Series",
+        "image": "/assets/images/ubiquiti/switches/ubiquiti-lite-16-poe.webp"
+      }
+    ]
+  },
+  "enquiry": {
+    "heading": "Get a quote\n for the Flex Mini",
+    "highlightLast": 4
+  }
+}

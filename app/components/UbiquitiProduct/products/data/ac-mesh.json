@@ -1,0 +1,679 @@
+{
+  "kind": "wifi",
+  "slug": "ac-mesh",
+  "name": "Ubiquiti AC Mesh",
+  "short": "AC Mesh",
+  "model": "AC Mesh",
+  "seo": {
+    "title": "Ubiquiti AC Mesh (UAP-AC-M) Access Point in Dubai | GS IT",
+    "description": "Walkways, gardens and building edges are typical spots for the AC Mesh, where its slim body fits neatly on a wall or pole. Available in Dubai from GS IT.",
+    "imageAlt": "Ubiquiti AC Mesh facing forward with both antennas raised"
+  },
+  "hero": {
+    "tag": "Indoor/Outdoor WiFi 5 Access Point",
+    "description": "Walkways, gardens and building edges are typical spots for the AC Mesh, where its slim body fits neatly on a wall or pole.",
+    "gallery": [
+      {
+        "src": "/assets/images/ubiquiti/wifi/ubiquiti-ac-mesh-facing-forward-with-both-antennas-raised.webp",
+        "alt": "Ubiquiti AC Mesh facing forward with both antennas raised"
+      },
+      {
+        "src": "/assets/images/ubiquiti/wifi/ubiquiti-ac-mesh-ac-mesh-turned-slightly-to-show-its-narrow-body.webp",
+        "alt": "AC Mesh turned slightly to show its narrow body"
+      },
+      {
+        "src": "/assets/images/ubiquiti/wifi/ubiquiti-ac-mesh-ac-mesh-seen-in-profile.webp",
+        "alt": "AC Mesh seen in profile"
+      }
+    ],
+    "keys": [
+      {
+        "label": "WiFi standard",
+        "value": "WiFi 5"
+      },
+      {
+        "label": "Spatial streams",
+        "value": "4"
+      },
+      {
+        "label": "Coverage area",
+        "value": "140 m² (1,500 ft²)"
+      },
+      {
+        "label": "Max. client count",
+        "value": "200+"
+      },
+      {
+        "label": "Uplink",
+        "value": "GbE"
+      },
+      {
+        "label": "Weatherproofing",
+        "value": "IPX4"
+      }
+    ],
+    "about": [
+      {
+        "label": "Mesh Link Option",
+        "text": "Where cabling is difficult, the AC Mesh can rely on a wireless mesh uplink."
+      },
+      {
+        "label": "Bluetooth & Ethernet Management",
+        "text": "Besides Ethernet, the access point offers Bluetooth as a management interface."
+      },
+      {
+        "label": "Guest Portal Support",
+        "text": "Vouchers, passwords and a branded landing page are available for visitor access."
+      }
+    ]
+  },
+  "bands": {
+    "tag": "Radio Performance",
+    "heading": "Balanced Streams\n on 5 GHz & 2.4 GHz",
+    "highlightLast": 6,
+    "subhead": "Both bands use 2 × 2 MIMO with downlink MU-MIMO.",
+    "bands": [
+      {
+        "band": "5 GHz",
+        "rate": "867 Mbps",
+        "rateLabel": "Max. data rate at 80 MHz",
+        "use": "Connects most WiFi 5 and WiFi 6 devices.",
+        "specs": [
+          {
+            "label": "Antenna gain",
+            "value": "4 dBi"
+          },
+          {
+            "label": "Max. TX power",
+            "value": "20 dBm"
+          },
+          {
+            "label": "Max. BSSIDs",
+            "value": "8"
+          }
+        ],
+        "mimo": "2 × 2 DL MU-MIMO",
+        "main": true
+      },
+      {
+        "band": "2.4 GHz",
+        "rate": "300 Mbps",
+        "rateLabel": "Max. data rate at 40 MHz",
+        "use": "Supports legacy WiFi 4 devices and simple gadgets limited to 2.4 GHz.",
+        "specs": [
+          {
+            "label": "Antenna gain",
+            "value": "3 dBi"
+          },
+          {
+            "label": "Max. TX power",
+            "value": "20 dBm"
+          },
+          {
+            "label": "Max. BSSIDs",
+            "value": "8"
+          }
+        ],
+        "mimo": "2 × 2 DL MU-MIMO"
+      }
+    ],
+    "note": "Each figure above is a published maximum for its band. Real-world throughput depends on client devices and the site."
+  },
+  "design": {
+    "tag": "Design & Connections",
+    "heading": "Compact Body,\n Detachable Antennas",
+    "highlightLast": 2,
+    "background": "/assets/images/ubiquiti/wifi/ubiquiti-wifi-section-background.webp",
+    "paragraphs": [
+      "Its two dual-band omnidirectional antennas can be taken off when optional external antennas are fitted."
+    ],
+    "media": [
+      {
+        "image": "/assets/images/ubiquiti/wifi/ubiquiti-ac-mesh-lower-end-of-the-ubiquiti-ac-mesh-with-its-rj45-port-and-reset-button.webp",
+        "alt": "Lower end of the Ubiquiti AC Mesh with its RJ45 port and reset button exposed",
+        "width": 360,
+        "height": 636,
+        "leads": [
+          {
+            "text": "GbE PoE in RJ45 port",
+            "top": "54%",
+            "right": "56%"
+          },
+          {
+            "text": "Reset button",
+            "top": "52%",
+            "left": "59.6%"
+          }
+        ]
+      }
+    ],
+    "ports": [
+      {
+        "value": "GbE",
+        "label": "RJ45 port that accepts PoE power and handles data"
+      },
+      {
+        "value": "2 × RP-SMA",
+        "label": "Connectors for optional external antennas"
+      }
+    ],
+    "list": [
+      {
+        "text": "Power arrives over PoE in the 22–26 V DC range."
+      },
+      {
+        "text": "Single-unit packs include a 24V DC, 0.5A PoE adapter."
+      },
+      {
+        "text": "Maximum power consumption is 8.5 W."
+      },
+      {
+        "text": "Wall and pole mounts are part of the package."
+      },
+      {
+        "text": "The polycarbonate housing carries an IPX4 rating."
+      },
+      {
+        "text": "It is rated for ambient temperatures between −30 and 70 °C (−22 and 158 °F)."
+      }
+    ]
+  },
+  "features": {
+    "tag": "Wireless Features",
+    "heading": "Roaming, Steering\n & Mesh Uplink Options",
+    "highlightLast": 4,
+    "subhead": "Client handover and mesh links for the AC Mesh are managed centrally in UniFi Network.",
+    "items": [
+      {
+        "icon": "<circle cx=\"5\" cy=\"12\" r=\"2.5\"/><circle cx=\"19\" cy=\"6\" r=\"2.5\"/><circle cx=\"19\" cy=\"18\" r=\"2.5\"/><path d=\"m7.3 11 9.4-4M7.3 13l9.4 4\"/>",
+        "title": "Wireless Meshing",
+        "description": "The AC Mesh can use a wireless hop to a wired UniFi unit as its uplink."
+      },
+      {
+        "icon": "<path d=\"M4 17h11M4 17l3-3M4 17l3 3\"/><path d=\"M20 7H9M20 7l-3-3M20 7l-3 3\"/>",
+        "title": "802.11r & 802.11k",
+        "description": "Fast roaming and radio resource management both help clients move between units."
+      },
+      {
+        "icon": "<circle cx=\"12\" cy=\"12\" r=\"8.5\"/><circle cx=\"12\" cy=\"12\" r=\"4\"/><path d=\"M12 3.5V2M12 22v-1.5M3.5 12H2M22 12h-1.5\"/>",
+        "title": "802.11v Support",
+        "description": "BSS Transition Management lets the network suggest a stronger access point to a client."
+      },
+      {
+        "icon": "<path d=\"M3 6h18M3 12h12M3 18h6\"/><path d=\"m17 15 3 3-3 3\"/>",
+        "title": "Band Steering",
+        "description": "Clients that work on both bands can be guided toward the more suitable one."
+      },
+      {
+        "icon": "<path d=\"M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0\"/><circle cx=\"16\" cy=\"6\" r=\"2\"/><circle cx=\"10\" cy=\"12\" r=\"2\"/><circle cx=\"18\" cy=\"18\" r=\"2\"/>",
+        "title": "Advanced Radio Management",
+        "description": "UniFi Network’s Advanced Radio Management is available on the AC Mesh."
+      },
+      {
+        "icon": "<path d=\"M2 9a15 15 0 0 1 20 0M5.5 12.5a10 10 0 0 1 13 0M9 16a5 5 0 0 1 6 0\"/><circle cx=\"12\" cy=\"19\" r=\"1\"/>",
+        "title": "Multiple SSIDs",
+        "description": "Each radio broadcasts as many as 8 BSSIDs, so guest and internal networks stay apart."
+      }
+    ]
+  },
+  "policies": {
+    "tag": "Guest Access & Policies",
+    "heading": "Visitor Portals\n & Per-Network Rules",
+    "highlightLast": 3,
+    "subhead": "Sign-in for visitors runs through a captive portal, while internal networks keep separate controls.",
+    "cards": [
+      {
+        "kicker": "Captive hotspot portal",
+        "title": "Options for Visitor Access",
+        "items": [
+          "A landing page can show your company branding.",
+          "Access can be granted by voucher or password.",
+          "Paid sign-in works through payment-based authentication.",
+          "An external portal server is also supported.",
+          "Visitors stay isolated from internal devices."
+        ]
+      },
+      {
+        "kicker": "Network policies",
+        "title": "Settings for Internal Networks",
+        "items": [
+          "With PPSK, one SSID can carry a separate password for each user.",
+          "VLANs can be assigned dynamically by RADIUS, including over RadSec.",
+          "Devices on the same network can be kept from reaching each other.",
+          "WiFi speed limits and time schedules are configurable.",
+          "Passpoint (Hotspot 2.0) is supported for automatic sign-in."
+        ]
+      }
+    ]
+  },
+  "specs": {
+    "tag": "Specifications",
+    "heading": "Mounting, Power\n & Radio Ratings in Full",
+    "highlightLast": 5,
+    "subhead": "Use these figures when planning pole sizes, PoE power and channel widths.",
+    "note": "Performance figures are the maximum published values for the AC Mesh.",
+    "datasheet": "/assets/datasheets/ubiquiti/wifi/Ubiquiti_AC_Mesh_Data_Sheet.pdf",
+    "panes": [
+      {
+        "label": "Overview",
+        "columns": [
+          [
+            {
+              "title": "Overview",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Dimensions",
+                  "value": "353 × 46 × 34.4 mm (13.9 × 1.8 × 1.4 in)"
+                },
+                {
+                  "label": "WiFi Standard",
+                  "value": "WiFi 5"
+                },
+                {
+                  "label": "Spatial Streams",
+                  "value": "4"
+                },
+                {
+                  "label": "Coverage Area",
+                  "value": "140 m² (1,500 ft²)"
+                },
+                {
+                  "label": "Max. Client Count",
+                  "value": "200+"
+                },
+                {
+                  "label": "Uplink",
+                  "value": "GbE"
+                },
+                {
+                  "label": "Mounting",
+                  "value": "Wall, Pole (Mounts included)"
+                },
+                {
+                  "label": "Weatherproofing",
+                  "value": "IPX4"
+                },
+                {
+                  "label": "Power Method",
+                  "value": "PoE"
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "label": "Performance",
+        "columns": [
+          [
+            {
+              "title": "MIMO",
+              "open": true,
+              "rows": [
+                {
+                  "label": "5 GHz",
+                  "value": "2 × 2 (DL MU-MIMO)"
+                },
+                {
+                  "label": "2.4 GHz",
+                  "value": "2 × 2 (DL MU-MIMO)"
+                }
+              ]
+            },
+            {
+              "title": "Max. Data Rate",
+              "open": true,
+              "rows": [
+                {
+                  "label": "5 GHz",
+                  "value": "867 Mbps (BW80)"
+                },
+                {
+                  "label": "2.4 GHz",
+                  "value": "300 Mbps (BW40)"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "title": "Antenna Gain",
+              "open": true,
+              "rows": [
+                {
+                  "label": "5 GHz",
+                  "value": "4 dBi"
+                },
+                {
+                  "label": "2.4 GHz",
+                  "value": "3 dBi"
+                }
+              ]
+            },
+            {
+              "title": "Max. TX Power",
+              "open": true,
+              "rows": [
+                {
+                  "label": "5 GHz",
+                  "value": "20 dBm"
+                },
+                {
+                  "label": "2.4 GHz",
+                  "value": "20 dBm"
+                }
+              ]
+            },
+            {
+              "title": "Other",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Max. BSSIDs",
+                  "value": "8 per Radio"
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "label": "Supported Data Rates",
+        "columns": [
+          [
+            {
+              "title": "Supported Data Rates",
+              "open": true,
+              "rows": [
+                {
+                  "label": "802.11ac (WiFi 5)",
+                  "value": "6.5 Mbps to 867 Mbps (MCS0 - MCS9 NSS1/2, VHT 20/40/80)"
+                },
+                {
+                  "label": "802.11n",
+                  "value": "6.5 Mbps to 300 Mbps (MCS0 - MCS15, HT 20/40)"
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "label": "Features",
+        "columns": [
+          [
+            {
+              "title": "Features",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Wireless Meshing",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Band Steering",
+                  "value": "Supported"
+                },
+                {
+                  "label": "802.11v BSS Transition Management",
+                  "value": "Supported"
+                },
+                {
+                  "label": "802.11r Fast Roaming",
+                  "value": "Supported"
+                },
+                {
+                  "label": "802.11k Radio Resource Management (RRM)",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Advanced Radio Management",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Passpoint (Hotspot 2.0)",
+                  "value": "Supported"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "title": "Captive Hotspot Portal",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Custom Branding Landing Page",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Voucher Authentication",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Payment-Based Authentication",
+                  "value": "Supported"
+                },
+                {
+                  "label": "External Portal Server Support",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Password Authentication",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Guest Network Isolation",
+                  "value": "Supported"
+                }
+              ]
+            },
+            {
+              "title": "Network Policies",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Private Pre-Shared Key (PPSK)",
+                  "value": "Supported"
+                },
+                {
+                  "label": "WiFi Speed Limiting",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Client Device Isolation",
+                  "value": "Supported"
+                },
+                {
+                  "label": "WiFi Schedules",
+                  "value": "Supported"
+                },
+                {
+                  "label": "RADIUS over TLS (RadSec)",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Dynamic RADIUS-assigned VLAN",
+                  "value": "Supported"
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "label": "Hardware",
+        "columns": [
+          [
+            {
+              "title": "Hardware",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Max. Power Consumption",
+                  "value": "8.5 W"
+                },
+                {
+                  "label": "PoE Adapter",
+                  "value": "Included"
+                },
+                {
+                  "label": "Supported Voltage Range",
+                  "value": "22–26 V DC"
+                },
+                {
+                  "label": "Networking Interface",
+                  "value": "(1) GbE RJ45 port"
+                },
+                {
+                  "label": "Weight",
+                  "value": "152 g (5.4 oz)"
+                },
+                {
+                  "label": "Pole Mount Diameter",
+                  "value": "25–76 mm (1–3 in)"
+                },
+                {
+                  "label": "Management",
+                  "value": "Ethernet, Bluetooth"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "title": "Hardware (cont.)",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Enclosure Material",
+                  "value": "Polycarbonate"
+                },
+                {
+                  "label": "Channel Bandwidth",
+                  "value": "HT 20/40, VHT 20/40/80 (MHz)"
+                },
+                {
+                  "label": "Operating Frequency",
+                  "value": "2400–2483.5 MHz; 5150–5850 MHz"
+                },
+                {
+                  "label": "Ambient Operating Temperature",
+                  "value": "−30 to 70 °C (−22 to 158 °F)"
+                },
+                {
+                  "label": "Ambient Operating Humidity",
+                  "value": "5 to 95% noncondensing"
+                },
+                {
+                  "label": "Certifications",
+                  "value": "CE"
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "label": "Software",
+        "columns": [
+          [
+            {
+              "title": "Software",
+              "open": true,
+              "rows": [
+                {
+                  "label": "UniFi Network",
+                  "value": "Version 6.0.45 and later"
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  "accessories": {
+    "tag": "Optional Accessories",
+    "heading": "Surge Protection\n for the Ethernet Cable",
+    "highlightLast": 4,
+    "subhead": "For outdoor AC Mesh installs, a surge protector can be added to the Ethernet run.",
+    "items": []
+  },
+  "faq": {
+    "tag": "FAQs",
+    "heading": "Questions About the AC Mesh",
+    "highlightLast": 3,
+    "items": [
+      {
+        "question": "Can I use external antennas with the AC Mesh?",
+        "answer": "Yes. Two RP-SMA connectors accept optional external antennas, and the two supplied antennas are detachable."
+      },
+      {
+        "question": "Is the AC Mesh suitable for outdoor use?",
+        "answer": "It is an indoor/outdoor model with an IPX4 rating and an operating range of −30 to 70 °C (−22 to 158 °F)."
+      },
+      {
+        "question": "What powers the access point?",
+        "answer": "PoE supplies 22–26 V DC to the unit. A 24V DC, 0.5A PoE adapter is part of the single-unit pack."
+      },
+      {
+        "question": "Can it be managed over Bluetooth?",
+        "answer": "Bluetooth and Ethernet are both supported for management."
+      },
+      {
+        "question": "How much area does one unit cover?",
+        "answer": "One AC Mesh covers 140 m² (1,500 ft²) and supports a maximum of 200+ clients."
+      },
+      {
+        "question": "Which pole sizes fit the mount?",
+        "answer": "Poles with a diameter of 25–76 mm (1–3 in) suit the included pole mount."
+      },
+      {
+        "question": "Do I need a specific UniFi Network version?",
+        "answer": "UniFi Network 6.0.45 or newer is required."
+      },
+      {
+        "question": "Does GS IT help with warranty claims?",
+        "answer": "For units still within manufacturer warranty, GS IT raises claims and arranges replacements with Ubiquiti."
+      }
+    ]
+  },
+  "related": {
+    "tag": "Related Products",
+    "heading": "Compare Outdoor Alternatives",
+    "highlightLast": 1,
+    "subhead": "Most of these models move up to WiFi 6 or WiFi 7.",
+    "items": [
+      {
+        "slug": "u7-pro-outdoor",
+        "title": "U7 Pro Outdoor",
+        "text": "6-stream WiFi 7, Outdoor",
+        "image": "/assets/images/ubiquiti/wifi/ubiquiti-u7-pro-outdoor.webp"
+      },
+      {
+        "slug": "u7-outdoor",
+        "title": "U7 Outdoor",
+        "text": "4-stream WiFi 7, Outdoor",
+        "image": "/assets/images/ubiquiti/wifi/ubiquiti-u7-outdoor.webp"
+      },
+      {
+        "slug": "u6-mesh",
+        "title": "U6 Mesh",
+        "text": "6-stream WiFi 6, Outdoor",
+        "image": "/assets/images/ubiquiti/wifi/ubiquiti-u6-mesh.webp"
+      },
+      {
+        "slug": "swiss-army-knife-ultra",
+        "title": "Swiss Army Knife Ultra",
+        "text": "4-stream WiFi 5, Outdoor",
+        "image": "/assets/images/ubiquiti/wifi/ubiquiti-swiss-army-knife-ultra.webp"
+      }
+    ]
+  },
+  "enquiry": {
+    "heading": "Get a quote\n for the AC Mesh",
+    "highlightLast": 4
+  }
+}

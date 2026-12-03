@@ -1,0 +1,721 @@
+{
+  "kind": "wifi",
+  "slug": "u7-pro-xg",
+  "name": "Ubiquiti U7 Pro XG",
+  "short": "U7 Pro XG",
+  "model": "U7 Pro XG",
+  "seo": {
+    "title": "Ubiquiti U7 Pro XG WiFi 7 Access Point in Dubai | GS IT",
+    "description": "Its RJ45 port links at 10, 5, 2.5 or 1 GbE, so it can join a switch running at any of those speeds. Supplied and configured in Dubai by GS IT.",
+    "imageAlt": "Front face of the white Ubiquiti U7 Pro XG"
+  },
+  "hero": {
+    "tag": "Flagship WiFi 7 Access Point",
+    "description": "Its RJ45 port links at 10, 5, 2.5 or 1 GbE, so it can join a switch running at any of those speeds.",
+    "gallery": [
+      {
+        "src": "/assets/images/ubiquiti/wifi/ubiquiti-u7-pro-xg-front-face-of-the-white-ubiquiti-u7-pro-xg.webp",
+        "alt": "Front face of the white Ubiquiti U7 Pro XG"
+      },
+      {
+        "src": "/assets/images/ubiquiti/wifi/ubiquiti-u7-pro-xg-at-a-three-quarter-angle.webp",
+        "alt": "Ubiquiti U7 Pro XG at a three-quarter angle"
+      },
+      {
+        "src": "/assets/images/ubiquiti/wifi/ubiquiti-u7-pro-xg-viewed-from-the-side.webp",
+        "alt": "Ubiquiti U7 Pro XG viewed from the side"
+      },
+      {
+        "src": "/assets/images/ubiquiti/wifi/ubiquiti-u7-pro-xg-seen-from-below-at-eye-level.webp",
+        "alt": "Ubiquiti U7 Pro XG seen from below at eye level"
+      }
+    ],
+    "keys": [
+      {
+        "label": "WiFi standard",
+        "value": "WiFi 7"
+      },
+      {
+        "label": "Spatial streams",
+        "value": "6"
+      },
+      {
+        "label": "Coverage area",
+        "value": "140 m² (1,500 ft²)"
+      },
+      {
+        "label": "Max. client count",
+        "value": "300+"
+      },
+      {
+        "label": "Uplink",
+        "value": "10 GbE"
+      },
+      {
+        "label": "Power method",
+        "value": "PoE+"
+      }
+    ],
+    "about": [
+      {
+        "label": "Low-Profile Disc",
+        "text": "The body measures 206 mm across and 32.5 mm deep."
+      },
+      {
+        "label": "Lite Mount in the Box",
+        "text": "Ceiling and wall installation is covered by the mount that ships with it."
+      },
+      {
+        "label": "UniFi Network Control",
+        "text": "Adoption and configuration run through the UniFi Network application."
+      }
+    ]
+  },
+  "bands": {
+    "tag": "Radio Performance",
+    "heading": "What Each Band\n Can Reach at Its Peak",
+    "highlightLast": 5,
+    "subhead": "Each radio is 2 × 2 MU-MIMO. The 6 GHz band reaches the highest peak, using a 320 MHz channel.",
+    "bands": [
+      {
+        "band": "6 GHz",
+        "rate": "5.8 Gbps",
+        "rateLabel": "Max. data rate at 320 MHz",
+        "use": "Suits recent phones, laptops and tablets made for WiFi 6E or WiFi 7.",
+        "specs": [
+          {
+            "label": "Antenna gain",
+            "value": "6 dBi"
+          },
+          {
+            "label": "Max. TX power",
+            "value": "24 dBm"
+          },
+          {
+            "label": "Max. BSSIDs",
+            "value": "8"
+          }
+        ],
+        "mimo": "2 × 2 MU-MIMO",
+        "main": true
+      },
+      {
+        "band": "5 GHz",
+        "rate": "4.3 Gbps",
+        "rateLabel": "Max. data rate at 240 MHz",
+        "use": "Connects most WiFi 5 and WiFi 6 devices that cannot use 6 GHz.",
+        "specs": [
+          {
+            "label": "Antenna gain",
+            "value": "5 dBi"
+          },
+          {
+            "label": "Max. TX power",
+            "value": "26 dBm"
+          },
+          {
+            "label": "Max. BSSIDs",
+            "value": "8"
+          }
+        ],
+        "mimo": "2 × 2 MU-MIMO"
+      },
+      {
+        "band": "2.4 GHz",
+        "rate": "688 Mbps",
+        "rateLabel": "Max. data rate at 40 MHz",
+        "use": "Supports legacy WiFi 4 devices and simple gadgets limited to 2.4 GHz.",
+        "specs": [
+          {
+            "label": "Antenna gain",
+            "value": "4 dBi"
+          },
+          {
+            "label": "Max. TX power",
+            "value": "23 dBm"
+          },
+          {
+            "label": "Max. BSSIDs",
+            "value": "8"
+          }
+        ],
+        "mimo": "2 × 2 MU-MIMO"
+      }
+    ],
+    "note": "Each figure above is a published maximum for its band. Real-world throughput depends on client devices and the site."
+  },
+  "design": {
+    "tag": "Design & Connections",
+    "heading": "A PoE+ Disc\n With a 10 GbE Port",
+    "highlightLast": 5,
+    "background": "/assets/images/ubiquiti/wifi/ubiquiti-wifi-section-background.webp",
+    "paragraphs": [
+      "Power and data share the single RJ45 connection."
+    ],
+    "media": [
+      {
+        "image": "/assets/images/ubiquiti/wifi/ubiquiti-u7-pro-xg-rear-of-the-ubiquiti-u7-pro-xg-showing-the-10-gbe-rj45-port.webp",
+        "alt": "Rear of the Ubiquiti U7 Pro XG showing the 10 GbE RJ45 port",
+        "width": 1000,
+        "height": 798,
+        "leads": [
+          {
+            "text": "10 GbE RJ45 port",
+            "top": "51%",
+            "left": "50%"
+          }
+        ]
+      }
+    ],
+    "ports": [
+      {
+        "value": "10 GbE",
+        "label": "RJ45 port with PoE+ input"
+      },
+      {
+        "value": "5/2.5/1 GbE",
+        "label": "Further link speeds for slower switch ports"
+      }
+    ],
+    "list": [
+      {
+        "text": "Power consumption peaks at 22 W, with 42.5–57 V DC accepted."
+      },
+      {
+        "text": "Ceiling or wall fixing uses the included Lite Mount."
+      },
+      {
+        "text": "Enclosure materials are UV-stabilized polycarbonate and aluminum alloy."
+      },
+      {
+        "text": "White and blue are the two system LED colours."
+      },
+      {
+        "text": "It operates in ambient temperatures of −30 to 40 °C (−22 to 104 °F)."
+      }
+    ]
+  },
+  "features": {
+    "tag": "Wireless Features",
+    "heading": "Client Movement\n Between Bands & APs",
+    "highlightLast": 4,
+    "subhead": "These controls shape how devices connect and move around the site.",
+    "items": [
+      {
+        "icon": "<path d=\"M4 17h11M4 17l3-3M4 17l3 3\"/><path d=\"M20 7H9M20 7l-3-3M20 7l-3 3\"/>",
+        "title": "802.11r Fast Roaming",
+        "description": "With 802.11r, compatible clients can use fast roaming between access points."
+      },
+      {
+        "icon": "<circle cx=\"12\" cy=\"10\" r=\"3\"/><path d=\"M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z\"/>",
+        "title": "Neighbour Information",
+        "description": "802.11k Radio Resource Management gives clients details of nearby access points."
+      },
+      {
+        "icon": "<path d=\"M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0\"/><circle cx=\"16\" cy=\"6\" r=\"2\"/><circle cx=\"10\" cy=\"12\" r=\"2\"/><circle cx=\"18\" cy=\"18\" r=\"2\"/>",
+        "title": "BSS Transition",
+        "description": "BSS Transition Management can suggest a better access point to a client."
+      },
+      {
+        "icon": "<path d=\"M3 6h18M3 12h12M3 18h6\"/><path d=\"m17 15 3 3-3 3\"/>",
+        "title": "Band Steering",
+        "description": "Capable devices may be moved to a different band by UniFi Network."
+      },
+      {
+        "icon": "<path d=\"M3 20V10M8 20V4M13 20v-7M18 20V8\"/>",
+        "title": "Advanced Radio Management",
+        "description": "Advanced Radio Management is part of the radio toolset."
+      },
+      {
+        "icon": "<circle cx=\"5\" cy=\"12\" r=\"2.5\"/><circle cx=\"19\" cy=\"6\" r=\"2.5\"/><circle cx=\"19\" cy=\"18\" r=\"2.5\"/><path d=\"m7.3 11 9.4-4M7.3 13l9.4 4\"/>",
+        "title": "Wireless Meshing",
+        "description": "A wireless link to another UniFi access point can serve as the uplink."
+      }
+    ]
+  },
+  "policies": {
+    "tag": "Guest Access & Policies",
+    "heading": "Sign-In Pages\n Plus Per-User Controls",
+    "highlightLast": 3,
+    "subhead": "Different groups can join the XG under different sign-in methods and limits.",
+    "cards": [
+      {
+        "kicker": "Captive hotspot portal",
+        "title": "Hotspot Sign-In Methods",
+        "items": [
+          "Landing pages can show custom branding.",
+          "Voucher codes give visitors a way in.",
+          "Paid access works through payment-based authentication.",
+          "Password sign-in is available too.",
+          "Third-party sign-in is possible through an external portal server."
+        ]
+      },
+      {
+        "kicker": "Network policies",
+        "title": "Controls on Each SSID",
+        "items": [
+          "Guest networks can be isolated from the rest of the LAN.",
+          "Each user can have a personal key through PPSK.",
+          "Client device isolation keeps devices on one SSID from contacting each other.",
+          "Authentication can run over RadSec, with VLANs assigned dynamically by RADIUS.",
+          "Bandwidth limits and on/off times can be set for every WiFi network.",
+          "Phones with Passpoint (Hotspot 2.0) support can connect without a manual login."
+        ]
+      }
+    ]
+  },
+  "specs": {
+    "tag": "Specifications",
+    "heading": "The XG in Numbers:\n Size, Power & Radios",
+    "highlightLast": 4,
+    "subhead": "Cabling, PoE budgets and ceiling clearance all draw on the data in this section.",
+    "note": "Performance figures are the maximum published values for the U7 Pro XG.",
+    "datasheet": "/assets/datasheets/ubiquiti/wifi/Ubiquiti_U7_Pro_XG_Data_Sheet.pdf",
+    "panes": [
+      {
+        "label": "Overview",
+        "columns": [
+          [
+            {
+              "title": "Overview",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Dimensions",
+                  "value": "⌀206 × 32.5 mm (⌀8.1 × 1.3 in)"
+                },
+                {
+                  "label": "WiFi Standard",
+                  "value": "WiFi 7"
+                },
+                {
+                  "label": "Spatial Streams",
+                  "value": "6"
+                },
+                {
+                  "label": "Coverage Area",
+                  "value": "140 m² (1,500 ft²)"
+                },
+                {
+                  "label": "Max. Client Count",
+                  "value": "300+"
+                },
+                {
+                  "label": "Uplink",
+                  "value": "10 GbE"
+                },
+                {
+                  "label": "Mounting",
+                  "value": "Ceiling, Wall (Lite Mount included)"
+                },
+                {
+                  "label": "Power Method",
+                  "value": "PoE+"
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "label": "Performance",
+        "columns": [
+          [
+            {
+              "title": "MIMO",
+              "open": true,
+              "rows": [
+                {
+                  "label": "6 GHz",
+                  "value": "2 × 2 (DL/UL MU-MIMO)"
+                },
+                {
+                  "label": "5 GHz",
+                  "value": "2 × 2 (DL/UL MU-MIMO)"
+                },
+                {
+                  "label": "2.4 GHz",
+                  "value": "2 × 2 (DL/UL MU-MIMO)"
+                }
+              ]
+            },
+            {
+              "title": "Max. Data Rate",
+              "open": true,
+              "rows": [
+                {
+                  "label": "6 GHz",
+                  "value": "5.8 Gbps (BW320)"
+                },
+                {
+                  "label": "5 GHz",
+                  "value": "4.3 Gbps (BW240)"
+                },
+                {
+                  "label": "2.4 GHz",
+                  "value": "688 Mbps (BW40)"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "title": "Antenna Gain",
+              "open": true,
+              "rows": [
+                {
+                  "label": "6 GHz",
+                  "value": "6 dBi"
+                },
+                {
+                  "label": "5 GHz",
+                  "value": "5 dBi"
+                },
+                {
+                  "label": "2.4 GHz",
+                  "value": "4 dBi"
+                }
+              ]
+            },
+            {
+              "title": "Max. TX Power",
+              "open": true,
+              "rows": [
+                {
+                  "label": "6 GHz",
+                  "value": "24 dBm"
+                },
+                {
+                  "label": "5 GHz",
+                  "value": "26 dBm"
+                },
+                {
+                  "label": "2.4 GHz",
+                  "value": "23 dBm"
+                }
+              ]
+            },
+            {
+              "title": "Other",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Max. BSSIDs",
+                  "value": "8 per Radio"
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "label": "Supported Data Rates",
+        "columns": [
+          [
+            {
+              "title": "Supported Data Rates",
+              "open": true,
+              "rows": [
+                {
+                  "label": "802.11be (WiFi 7)",
+                  "value": "6 GHz: 7.3 Mbps to 5.8 Gbps; 5 GHz: 7.3 Mbps to 4.3 Gbps (6 GHz: MCS0 - MCS13 NSS1/2, EHT 20/40/80/160/320. 5 GHz: MCS0 - MCS13, EHT 20/40/80/160/240)"
+                },
+                {
+                  "label": "802.11ax (WiFi 6)",
+                  "value": "7.3 Mbps to 2.4 Gbps (MCS0 - MCS11 NSS1/2, HE 20/40/80/160)"
+                },
+                {
+                  "label": "802.11ac (WiFi 5)",
+                  "value": "6.5 Mbps to 1.7 Gbps (MCS0 - MCS9 NSS1/2, VHT 20/40/80/160)"
+                },
+                {
+                  "label": "802.11n",
+                  "value": "6.5 Mbps to 300 Mbps (MCS0 - MCS15, HT 20/40)"
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "label": "Features",
+        "columns": [
+          [
+            {
+              "title": "Features",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Wireless Meshing",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Band Steering",
+                  "value": "Supported"
+                },
+                {
+                  "label": "802.11v BSS Transition Management",
+                  "value": "Supported"
+                },
+                {
+                  "label": "802.11r Fast Roaming",
+                  "value": "Supported"
+                },
+                {
+                  "label": "802.11k Radio Resource Management (RRM)",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Advanced Radio Management",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Passpoint (Hotspot 2.0)",
+                  "value": "Supported"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "title": "Captive Hotspot Portal",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Custom Branding Landing Page",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Voucher Authentication",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Payment-Based Authentication",
+                  "value": "Supported"
+                },
+                {
+                  "label": "External Portal Server Support",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Password Authentication",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Guest Network Isolation",
+                  "value": "Supported"
+                }
+              ]
+            },
+            {
+              "title": "Network Policies",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Private Pre-Shared Key (PPSK)",
+                  "value": "Supported"
+                },
+                {
+                  "label": "WiFi Speed Limiting",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Client Device Isolation",
+                  "value": "Supported"
+                },
+                {
+                  "label": "WiFi Schedules",
+                  "value": "Supported"
+                },
+                {
+                  "label": "RADIUS over TLS (RadSec)",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Dynamic RADIUS-assigned VLAN",
+                  "value": "Supported"
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "label": "Hardware",
+        "columns": [
+          [
+            {
+              "title": "Hardware",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Max. Power Consumption",
+                  "value": "22 W"
+                },
+                {
+                  "label": "Supported Voltage Range",
+                  "value": "42.5–57 V DC"
+                },
+                {
+                  "label": "Networking Interface",
+                  "value": "(1) 10 GbE RJ45 port"
+                },
+                {
+                  "label": "Weight",
+                  "value": "750 g (1.7 lb)"
+                },
+                {
+                  "label": "Management",
+                  "value": "Ethernet"
+                },
+                {
+                  "label": "Enclosure Material",
+                  "value": "UV-stabilized polycarbonate, aluminum alloy"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "title": "Hardware (cont.)",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Mount Material",
+                  "value": "Stainless steel (SUS304), galvanized steel (SGCC)"
+                },
+                {
+                  "label": "LEDs",
+                  "value": "System: White/Blue"
+                },
+                {
+                  "label": "Channel Bandwidth",
+                  "value": "HT 20/40, VHT 20/40/80/160, HE 20/40/80/160, EHT 20/40/80/160/240/320 (MHz)"
+                },
+                {
+                  "label": "Ambient Operating Temperature",
+                  "value": "−30 to 40 °C (−22 to 104 °F)"
+                },
+                {
+                  "label": "Ambient Operating Humidity",
+                  "value": "5 to 95% noncondensing"
+                },
+                {
+                  "label": "Certifications",
+                  "value": "CE"
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "label": "Software",
+        "columns": [
+          [
+            {
+              "title": "Software",
+              "open": true,
+              "rows": [
+                {
+                  "label": "UniFi Network",
+                  "value": "Version 9.0.114 and later (U7 Pro XG - White); Version 9.1.120 and later (U7 Pro XG - Black)"
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  "accessories": {
+    "tag": "Optional Accessories",
+    "heading": "Power for the XG\n Without a PoE Switch",
+    "highlightLast": 4,
+    "subhead": "Where the cable to the XG starts at a switch with no PoE, this adapter can feed power into the run.",
+    "items": [
+      {
+        "image": "/assets/images/ubiquiti/wifi/ubiquiti-10g-poe-plus-plus-adapter-60w-power-unit.webp",
+        "alt": "Ubiquiti 10G PoE++ Adapter (60W) power unit",
+        "sku": "UACC-PoE++-10G",
+        "title": "10G PoE++ Adapter (60W)",
+        "text": "Connect it inline to power the U7 Pro XG from a mains socket."
+      }
+    ]
+  },
+  "faq": {
+    "tag": "FAQs",
+    "heading": "Before You Choose the U7 Pro XG",
+    "highlightLast": 4,
+    "items": [
+      {
+        "question": "Can a PoE+ switch power the U7 Pro XG?",
+        "answer": "Yes. PoE+ is its power method, and peak consumption is 22 W."
+      },
+      {
+        "question": "Does the XG need a 10 GbE switch?",
+        "answer": "No. The port also links at 5, 2.5 and 1 GbE."
+      },
+      {
+        "question": "How is the XG different from the U7 Pro?",
+        "answer": "Both offer 6 spatial streams and 140 m² of coverage. The XG adds a 10 GbE uplink, and its body is 32.5 mm deep against 46 mm for the U7 Pro."
+      },
+      {
+        "question": "Which colours are available?",
+        "answer": "Two finishes are offered: white and black. Black units need UniFi Network 9.1.120 or later, while white units need 9.0.114 or later."
+      },
+      {
+        "question": "What is the maximum data rate on 6 GHz?",
+        "answer": "On 6 GHz, the published maximum is 5.8 Gbps with a 320 MHz channel."
+      },
+      {
+        "question": "How much area does one XG cover?",
+        "answer": "Each unit covers 140 m² (1,500 ft²) and supports a client count of 300+."
+      },
+      {
+        "question": "Can it be wall-mounted?",
+        "answer": "Wall mounting is supported, using the same included Lite Mount as for ceilings."
+      },
+      {
+        "question": "Who handles warranty claims for the XG?",
+        "answer": "During the manufacturer warranty period, GS IT takes care of claims and replacement units with Ubiquiti."
+      }
+    ]
+  },
+  "related": {
+    "tag": "Related Products",
+    "heading": "Alternatives in the U7 Lineup",
+    "highlightLast": 3,
+    "subhead": "Stream count, uplink speed and coverage separate these models from the XG.",
+    "items": [
+      {
+        "slug": "u7-pro-xgs",
+        "title": "U7 Pro XGS",
+        "text": "8-stream WiFi 7, Flagship",
+        "image": "/assets/images/ubiquiti/wifi/ubiquiti-u7-pro-xgs-2.webp"
+      },
+      {
+        "slug": "u7-pro",
+        "title": "U7 Pro",
+        "text": "6-stream WiFi 7, Flagship",
+        "image": "/assets/images/ubiquiti/wifi/ubiquiti-u7-pro-max.webp"
+      },
+      {
+        "slug": "u7-pro-max",
+        "title": "U7 Pro Max",
+        "text": "8-stream WiFi 7, Flagship",
+        "image": "/assets/images/ubiquiti/wifi/ubiquiti-u7-pro-max.webp"
+      },
+      {
+        "slug": "u7-long-range",
+        "title": "U7 Long-Range",
+        "text": "5-stream WiFi 7, Flagship",
+        "image": "/assets/images/ubiquiti/wifi/ubiquiti-u7-long-range-2.webp"
+      }
+    ]
+  },
+  "enquiry": {
+    "heading": "Get a quote\n for the U7 Pro XG",
+    "highlightLast": 5
+  }
+}

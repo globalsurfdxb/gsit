@@ -1,0 +1,684 @@
+{
+  "kind": "wifi",
+  "slug": "in-wall-hd",
+  "name": "Ubiquiti In-Wall HD",
+  "short": "In-Wall HD",
+  "model": "In-Wall HD",
+  "seo": {
+    "title": "Ubiquiti In-Wall HD (UAP-IW-HD) in Dubai | GS IT",
+    "description": "Intended for single-room coverage in hospitality settings, the In-Wall HD combines WiFi 5 with a 4-port switch. Supplied and configured in Dubai by GS IT.",
+    "imageAlt": "Ubiquiti In-Wall HD front with a short blue light near the top"
+  },
+  "hero": {
+    "tag": "WiFi 5 Wall Access Point",
+    "description": "Intended for single-room coverage in hospitality settings, the In-Wall HD combines WiFi 5 with a 4-port switch.",
+    "gallery": [
+      {
+        "src": "/assets/images/ubiquiti/wifi/ubiquiti-in-wall-hd-front-with-a-short-blue-light-near-the-top.webp",
+        "alt": "Ubiquiti In-Wall HD front with a short blue light near the top"
+      },
+      {
+        "src": "/assets/images/ubiquiti/wifi/ubiquiti-in-wall-hd-in-wall-hd-seen-from-the-left-at-an-angle.webp",
+        "alt": "In-Wall HD seen from the left at an angle"
+      },
+      {
+        "src": "/assets/images/ubiquiti/wifi/ubiquiti-in-wall-hd-narrow-side-of-the-in-wall-hd-with-its-mounting-block.webp",
+        "alt": "Narrow side of the In-Wall HD with its mounting block"
+      },
+      {
+        "src": "/assets/images/ubiquiti/wifi/ubiquiti-in-wall-hd-rear-cover-of-the-in-wall-hd-with-its-product-label.webp",
+        "alt": "Rear cover of the In-Wall HD with its product label"
+      }
+    ],
+    "keys": [
+      {
+        "label": "WiFi standard",
+        "value": "WiFi 5"
+      },
+      {
+        "label": "Spatial streams",
+        "value": "6"
+      },
+      {
+        "label": "Coverage area",
+        "value": "90 m² (1,000 ft²)"
+      },
+      {
+        "label": "Max. client count",
+        "value": "200+"
+      },
+      {
+        "label": "Uplink",
+        "value": "GbE"
+      },
+      {
+        "label": "Max. data rate",
+        "value": "1.7 Gbps (5 GHz)"
+      }
+    ],
+    "about": [
+      {
+        "label": "Mount Included",
+        "text": "A wall mount is packed with the access point."
+      },
+      {
+        "label": "Slim 25.8 mm Depth",
+        "text": "Its body measures 139.7 × 86.7 × 25.8 mm (5.5 × 3.4 × 1 in)."
+      },
+      {
+        "label": "Ethernet Management",
+        "text": "Configuration and monitoring are handled over Ethernet."
+      }
+    ]
+  },
+  "bands": {
+    "tag": "Radio Performance",
+    "heading": "Radio Figures\n for Both Bands",
+    "highlightLast": 3,
+    "subhead": "Four spatial streams serve the 5 GHz band.",
+    "bands": [
+      {
+        "band": "5 GHz",
+        "rate": "1.7 Gbps",
+        "rateLabel": "Max. data rate at 80 MHz",
+        "use": "Connects most WiFi 5, WiFi 6 and WiFi 7 devices.",
+        "specs": [
+          {
+            "label": "Antenna gain",
+            "value": "4 dBi"
+          },
+          {
+            "label": "Max. TX power",
+            "value": "26 dBm"
+          },
+          {
+            "label": "Max. BSSIDs",
+            "value": "8"
+          }
+        ],
+        "mimo": "4 × 4 DL MU-MIMO",
+        "main": true
+      },
+      {
+        "band": "2.4 GHz",
+        "rate": "300 Mbps",
+        "rateLabel": "Max. data rate at 40 MHz",
+        "use": "Supports legacy WiFi 4 devices and simple gadgets limited to 2.4 GHz.",
+        "specs": [
+          {
+            "label": "Antenna gain",
+            "value": "1.8 dBi"
+          },
+          {
+            "label": "Max. TX power",
+            "value": "23 dBm"
+          },
+          {
+            "label": "Max. BSSIDs",
+            "value": "8"
+          }
+        ],
+        "mimo": "2 × 2 DL MU-MIMO"
+      }
+    ],
+    "note": "Each figure above is a published maximum for its band. Real-world throughput depends on client devices and the site."
+  },
+  "design": {
+    "tag": "Design & Connections",
+    "heading": "In-Room Wiring\n & PoE Pass-Through",
+    "highlightLast": 3,
+    "paragraphs": [
+      "With PoE+ at the uplink, port 1 can pass power on to one device."
+    ],
+    "media": [
+      {
+        "image": "/assets/images/ubiquiti/wifi/ubiquiti-in-wall-hd-base-of-the-in-wall-hd-showing-its-switch-ports-and-reset-button.webp",
+        "alt": "Base of the In-Wall HD showing its switch ports and reset button",
+        "width": 892,
+        "height": 343,
+        "leads": [
+          {
+            "text": "Port 1 (PoE out)",
+            "top": "29.3%",
+            "right": "73.4%"
+          },
+          {
+            "text": "Ports 2–4",
+            "top": "29.3%",
+            "left": "73.4%"
+          }
+        ]
+      }
+    ],
+    "ports": [
+      {
+        "value": "Uplink",
+        "label": "Rear GbE input for PoE or PoE+"
+      },
+      {
+        "value": "Port 1",
+        "label": "Passes PoE through on a GbE link"
+      },
+      {
+        "value": "Ports 2–4",
+        "label": "Standard GbE ports for wired equipment"
+      }
+    ],
+    "list": [
+      {
+        "text": "Up to 11 W is drawn, excluding PoE output."
+      },
+      {
+        "text": "Input voltage runs 44–57 V DC."
+      },
+      {
+        "text": "The enclosure is polycarbonate."
+      },
+      {
+        "text": "It weighs 210 g (7.4 oz)."
+      },
+      {
+        "text": "Ambient operation is rated between −10 and 60 °C (14 and 140 °F)."
+      }
+    ]
+  },
+  "features": {
+    "tag": "Wireless Features",
+    "heading": "Room-to-Room\n Roaming & Steering",
+    "highlightLast": 3,
+    "subhead": "Support starts with UniFi Network version 6.0.45.",
+    "items": [
+      {
+        "icon": "<path d=\"M4 17h11M4 17l3-3M4 17l3 3\"/><path d=\"M20 7H9M20 7l-3-3M20 7l-3 3\"/>",
+        "title": "Fast Transition",
+        "description": "With 802.11r, devices spend less time reconnecting as guests change rooms."
+      },
+      {
+        "icon": "<path d=\"M3 6h18M3 12h12M3 18h6\"/><path d=\"m17 15 3 3-3 3\"/>",
+        "title": "Neighbour Awareness",
+        "description": "Neighbour reports (802.11k) and transition requests (802.11v) inform roaming choices."
+      },
+      {
+        "icon": "<path d=\"M3 18c3-8 6-8 9 0s6 8 9 0\" /><path d=\"M3 10c3-5 6-5 9 0s6 5 9 0\" opacity=\".55\"/>",
+        "title": "Band Steering",
+        "description": "Devices that handle both bands can be shifted toward 5 GHz."
+      },
+      {
+        "icon": "<path d=\"M3 20V10M8 20V4M13 20v-7M18 20V8\"/>",
+        "title": "Advanced Radio Management",
+        "description": "Channel and transmit power tuning runs through Advanced Radio Management."
+      },
+      {
+        "icon": "<circle cx=\"5\" cy=\"12\" r=\"2.5\"/><circle cx=\"19\" cy=\"6\" r=\"2.5\"/><circle cx=\"19\" cy=\"18\" r=\"2.5\"/><path d=\"m7.3 11 9.4-4M7.3 13l9.4 4\"/>",
+        "title": "Wireless Meshing",
+        "description": "A mesh link to the network can be configured for the unit."
+      },
+      {
+        "icon": "<path d=\"M2.5 9a14 14 0 0 1 19 0M5.5 12.5a9.5 9.5 0 0 1 13 0M8.6 16a5 5 0 0 1 6.8 0\"/><circle cx=\"12\" cy=\"19.2\" r=\"1.2\"/>",
+        "title": "Up to 8 BSSIDs",
+        "description": "Guest, staff and device networks can be broadcast from each radio."
+      }
+    ]
+  },
+  "policies": {
+    "tag": "Guest Access & Policies",
+    "heading": "Sign-In Pages\n & Traffic Limits",
+    "highlightLast": 3,
+    "subhead": "Each SSID can hold its own guest and security rules.",
+    "cards": [
+      {
+        "kicker": "Captive hotspot portal",
+        "title": "Room Sign-In Methods",
+        "items": [
+          "The login screen can carry the hotel’s logo.",
+          "Room vouchers or a shared password unlock access.",
+          "Payment-based authentication covers paid connections.",
+          "A third-party portal server may run the login.",
+          "Guest network isolation separates visitors from back-office systems."
+        ]
+      },
+      {
+        "kicker": "Network policies",
+        "title": "Security per SSID",
+        "items": [
+          "PPSK can give every room its own WiFi key.",
+          "RADIUS-assigned VLANs are supported, as is RadSec.",
+          "Client device isolation walls off each guest’s devices.",
+          "Per-SSID speed caps and time schedules are available.",
+          "Passpoint (Hotspot 2.0) is available for supported clients."
+        ]
+      }
+    ]
+  },
+  "specs": {
+    "tag": "Specifications",
+    "heading": "Detailed Specs\n for the In-Wall HD",
+    "highlightLast": 4,
+    "subhead": "MU-MIMO on this model applies to downlink traffic only.",
+    "note": "Performance figures are the maximum published values for the In-Wall HD.",
+    "datasheet": "/assets/datasheets/ubiquiti/wifi/Ubiquiti_In_Wall_HD_Data_Sheet.pdf",
+    "panes": [
+      {
+        "label": "Overview",
+        "columns": [
+          [
+            {
+              "title": "Overview",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Dimensions",
+                  "value": "139.7 × 86.7 × 25.8 mm (5.5 × 3.4 × 1 in)"
+                },
+                {
+                  "label": "WiFi Standard",
+                  "value": "WiFi 5"
+                },
+                {
+                  "label": "Spatial Streams",
+                  "value": "6"
+                },
+                {
+                  "label": "Coverage Area",
+                  "value": "90 m² (1,000 ft²)"
+                },
+                {
+                  "label": "Max. Client Count",
+                  "value": "200+"
+                },
+                {
+                  "label": "Uplink",
+                  "value": "GbE"
+                },
+                {
+                  "label": "Mounting",
+                  "value": "Wall (Mount included)"
+                },
+                {
+                  "label": "Power Method",
+                  "value": "PoE (PoE+ required for PoE passthrough)"
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "label": "Performance",
+        "columns": [
+          [
+            {
+              "title": "MIMO",
+              "open": true,
+              "rows": [
+                {
+                  "label": "5 GHz",
+                  "value": "4 × 4 (DL MU-MIMO)"
+                },
+                {
+                  "label": "2.4 GHz",
+                  "value": "2 × 2 (DL MU-MIMO)"
+                }
+              ]
+            },
+            {
+              "title": "Max. Data Rate",
+              "open": true,
+              "rows": [
+                {
+                  "label": "5 GHz",
+                  "value": "1.7 Gbps (BW80)"
+                },
+                {
+                  "label": "2.4 GHz",
+                  "value": "300 Mbps (BW40)"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "title": "Antenna Gain",
+              "open": true,
+              "rows": [
+                {
+                  "label": "5 GHz",
+                  "value": "4 dBi"
+                },
+                {
+                  "label": "2.4 GHz",
+                  "value": "1.8 dBi"
+                }
+              ]
+            },
+            {
+              "title": "Max. TX Power",
+              "open": true,
+              "rows": [
+                {
+                  "label": "5 GHz",
+                  "value": "26 dBm"
+                },
+                {
+                  "label": "2.4 GHz",
+                  "value": "23 dBm"
+                }
+              ]
+            },
+            {
+              "title": "Other",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Max. BSSIDs",
+                  "value": "8 per Radio"
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "label": "Supported Data Rates",
+        "columns": [
+          [
+            {
+              "title": "Supported Data Rates",
+              "open": true,
+              "rows": [
+                {
+                  "label": "802.11ac (WiFi 5)",
+                  "value": "6.5 Mbps to 1.7 Gbps58 Mbps to 1.7 Gbps (MCS0 - MCS9 NSS1/2/3/4, VHT 20/40/80) (MCS0 - MCS9 NSS1/2, VHT 160)"
+                },
+                {
+                  "label": "802.11n",
+                  "value": "6.5 Mbps to 300 Mbps (MCS0 - MCS15, HT 20/40)"
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "label": "Features",
+        "columns": [
+          [
+            {
+              "title": "Features",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Wireless Meshing",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Band Steering",
+                  "value": "Supported"
+                },
+                {
+                  "label": "802.11v BSS Transition Management",
+                  "value": "Supported"
+                },
+                {
+                  "label": "802.11r Fast Roaming",
+                  "value": "Supported"
+                },
+                {
+                  "label": "802.11k Radio Resource Management (RRM)",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Advanced Radio Management",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Passpoint (Hotspot 2.0)",
+                  "value": "Supported"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "title": "Captive Hotspot Portal",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Custom Branding Landing Page",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Voucher Authentication",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Payment-Based Authentication",
+                  "value": "Supported"
+                },
+                {
+                  "label": "External Portal Server Support",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Password Authentication",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Guest Network Isolation",
+                  "value": "Supported"
+                }
+              ]
+            },
+            {
+              "title": "Network Policies",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Private Pre-Shared Key (PPSK)",
+                  "value": "Supported"
+                },
+                {
+                  "label": "WiFi Speed Limiting",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Client Device Isolation",
+                  "value": "Supported"
+                },
+                {
+                  "label": "WiFi Schedules",
+                  "value": "Supported"
+                },
+                {
+                  "label": "RADIUS over TLS (RadSec)",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Dynamic RADIUS-assigned VLAN",
+                  "value": "Supported"
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "label": "Hardware",
+        "columns": [
+          [
+            {
+              "title": "Hardware",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Max. Power Consumption",
+                  "value": "11 W (Excluding PoE output)"
+                },
+                {
+                  "label": "Supported Voltage Range",
+                  "value": "44–57 V DC"
+                },
+                {
+                  "label": "Networking Interface",
+                  "value": "(5) GbE RJ45 ports"
+                },
+                {
+                  "label": "Weight",
+                  "value": "210 g (7.4 oz)"
+                },
+                {
+                  "label": "Management",
+                  "value": "Ethernet"
+                },
+                {
+                  "label": "Built-In Switch",
+                  "value": "(4) GbE ports with (1) PoE output"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "title": "Hardware (cont.)",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Enclosure Material",
+                  "value": "Polycarbonate"
+                },
+                {
+                  "label": "Channel Bandwidth",
+                  "value": "HT 20/40, VHT 20/40/80/160 (MHz)"
+                },
+                {
+                  "label": "Operating Frequency",
+                  "value": "2400–2483.5 MHz; 5150–5850 MHz"
+                },
+                {
+                  "label": "Ambient Operating Temperature",
+                  "value": "−10 to 60 °C (14 to 140 °F)"
+                },
+                {
+                  "label": "Ambient Operating Humidity",
+                  "value": "5 to 95% noncondensing"
+                },
+                {
+                  "label": "Certifications",
+                  "value": "CE"
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "label": "Software",
+        "columns": [
+          [
+            {
+              "title": "Software",
+              "open": true,
+              "rows": [
+                {
+                  "label": "UniFi Network",
+                  "value": "Version 6.0.45 and later"
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  "accessories": {
+    "tag": "Optional Accessories",
+    "heading": "Cover Option\n to Suit the Room",
+    "highlightLast": 4,
+    "subhead": "A cover lets the In-Wall HD match a room once it is installed.",
+    "items": [
+      {
+        "image": "/assets/images/ubiquiti/wifi/ubiquiti-in-wall-hd-black-in-wall-hd-cover-with-a-cut-out-for-the-status-light.webp",
+        "alt": "Black In-Wall HD Cover with a cut-out for the status light",
+        "sku": "IW-HD-Cover",
+        "title": "In-Wall HD Cover",
+        "text": "The In-Wall HD Cover fits over the access point to give it a different finish. It helps the unit blend into rooms where white equipment would draw attention.",
+        "enquire": true
+      }
+    ]
+  },
+  "faq": {
+    "tag": "FAQs",
+    "heading": "In-Wall HD Questions & Answers",
+    "highlightLast": 3,
+    "items": [
+      {
+        "question": "Is the In-Wall HD a WiFi 6 model?",
+        "answer": "No, it uses WiFi 5 (802.11ac) on 5 GHz and 802.11n on 2.4 GHz."
+      },
+      {
+        "question": "How many wired devices does the switch take?",
+        "answer": "Four GbE switch ports are available, and port 1 can also pass PoE through."
+      },
+      {
+        "question": "What PoE does it need?",
+        "answer": "PoE powers the access point, while PoE pass-through on port 1 requires PoE+."
+      },
+      {
+        "question": "What coverage does it offer?",
+        "answer": "One unit covers a published 90 m² (1,000 ft²) and supports 200+ clients."
+      },
+      {
+        "question": "What is the maximum data rate?",
+        "answer": "Published peaks are 1.7 Gbps on 5 GHz and 300 Mbps on 2.4 GHz."
+      },
+      {
+        "question": "Which UniFi Network version works with it?",
+        "answer": "Any version from 6.0.45 onward supports it."
+      },
+      {
+        "question": "Does it support 160 MHz channels?",
+        "answer": "Its channel bandwidth options include VHT 160 MHz as well as 20, 40 and 80 MHz."
+      },
+      {
+        "question": "What operating temperature does it support?",
+        "answer": "Rated ambient temperature spans −10 to 60 °C (14 to 140 °F)."
+      }
+    ]
+  },
+  "related": {
+    "tag": "Related Products",
+    "heading": "Newer Wall Models to Consider",
+    "highlightLast": 3,
+    "subhead": "These wall-mounted models step up to WiFi 6, WiFi 6E or WiFi 7.",
+    "items": [
+      {
+        "slug": "u6-in-wall",
+        "title": "U6 In-Wall",
+        "text": "WiFi 6, Wall",
+        "image": "/assets/images/ubiquiti/wifi/ubiquiti-u6-in-wall.webp"
+      },
+      {
+        "slug": "u7-in-wall",
+        "title": "U7 In-Wall",
+        "text": "WiFi 7, Wall",
+        "image": "/assets/images/ubiquiti/wifi/ubiquiti-u7-in-wall.webp"
+      },
+      {
+        "slug": "u6-extender",
+        "title": "U6 Extender",
+        "text": "Plug-in WiFi 6 extender",
+        "image": "/assets/images/ubiquiti/wifi/ubiquiti-u6-extender-access-point-front-view.webp"
+      },
+      {
+        "slug": "u7-pro-wall",
+        "title": "U7 Pro Wall",
+        "text": "WiFi 7, Wall",
+        "image": "/assets/images/ubiquiti/wifi/ubiquiti-u7-pro-wall.webp"
+      }
+    ]
+  },
+  "enquiry": {
+    "heading": "Get a quote\n for the In-Wall HD",
+    "highlightLast": 4
+  }
+}

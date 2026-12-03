@@ -1,0 +1,454 @@
+{
+  "hero": "/assets/images/ubiquiti/ubiquiti-switches-hero.webp",
+  "families": [
+    {
+      "id": "enterprise",
+      "title": "Enterprise Series",
+      "text": "Earlier Layer 3 switches with 2.5 GbE PoE+ on their copper ports, now offered as Vintage models.",
+      "cols": 3,
+      "products": [
+        {
+          "slug": "usw-enterprise-8-poe",
+          "name": "Enterprise 8 PoE",
+          "type": "Compact Layer 3 PoE+ switch",
+          "text": "Eight 2.5 GbE PoE+ ports share a 120 W budget, with two 10G SFP+ uplinks.",
+          "caps": [
+            "Layer 3",
+            "120 W PoE",
+            "Vintage"
+          ],
+          "standard": "",
+          "image": "/assets/images/ubiquiti/switches/ubiquiti-enterprise-8-poe-switch-front-panel.webp",
+          "alt": "Ubiquiti Enterprise 8 PoE switch, front panel",
+          "model": "Enterprise 8 PoE"
+        },
+        {
+          "slug": "usw-enterprise-24-poe",
+          "name": "Enterprise 24 PoE",
+          "type": "24-port Layer 3 PoE+ switch",
+          "text": "Mixes twelve GbE and twelve 2.5 GbE PoE+ ports on a 400 W budget.",
+          "caps": [
+            "Layer 3",
+            "2 × 10G SFP+",
+            "Vintage"
+          ],
+          "standard": "",
+          "image": "/assets/images/ubiquiti/switches/ubiquiti-enterprise-24-poe-switch-front-panel.webp",
+          "alt": "Ubiquiti Enterprise 24 PoE switch, front panel",
+          "model": "Enterprise 24 PoE"
+        },
+        {
+          "slug": "usw-enterprise-48-poe",
+          "name": "Enterprise 48 PoE",
+          "type": "48-port 2.5 GbE PoE+ switch",
+          "text": "All 48 copper ports run at 2.5 GbE with PoE+, backed by 720 W of PoE.",
+          "caps": [
+            "Layer 3",
+            "4 × 10G SFP+",
+            "Vintage"
+          ],
+          "standard": "",
+          "image": "/assets/images/ubiquiti/switches/ubiquiti-enterprise-48-poe-switch-front-panel.webp",
+          "alt": "Ubiquiti Enterprise 48 PoE switch, front panel",
+          "model": "Enterprise 48 PoE"
+        }
+      ]
+    },
+    {
+      "id": "professional",
+      "title": "Professional Series",
+      "text": "Layer 3 rack switches with touchscreens, 10G or 25G uplinks and high-power PoE on PoE models.",
+      "cols": 4,
+      "products": [
+        {
+          "slug": "usw-pro-xg-aggregation",
+          "name": "Pro XG Aggregation",
+          "type": "32-port 25G SFP28 aggregation",
+          "text": "Handles 1.6 Tbps of switching capacity across 32 × 25G SFP28 ports.",
+          "caps": [
+            "25G SFP28",
+            "Etherlighting"
+          ],
+          "standard": "",
+          "image": "/assets/images/ubiquiti/switches/ubiquiti-pro-xg-aggregation-switch-front-panel.webp",
+          "alt": "Ubiquiti Pro XG Aggregation switch, front panel",
+          "model": "Pro XG Aggregation"
+        },
+        {
+          "slug": "usw-pro-xg-48-poe",
+          "name": "Pro XG 48 PoE",
+          "type": "48-port 10 GbE PoE+++ switch",
+          "text": "Pairs 32 × 10 GbE and 16 × 2.5 GbE PoE+++ ports with 4 × 25G SFP28.",
+          "caps": [
+            "1,080 W PoE",
+            "Etherlighting"
+          ],
+          "standard": "",
+          "image": "/assets/images/ubiquiti/switches/ubiquiti-pro-xg-48-poe-switch-front-panel.webp",
+          "alt": "Ubiquiti Pro XG 48 PoE switch, front panel",
+          "model": "Pro XG 48 PoE"
+        },
+        {
+          "slug": "usw-pro-xg-24-poe",
+          "name": "Pro XG 24 PoE",
+          "type": "24-port 10 GbE PoE+++ switch",
+          "text": "Delivers PoE+++ to 16 × 10 GbE and 8 × 2.5 GbE ports from 720 W.",
+          "caps": [
+            "2 × 25G SFP28",
+            "Etherlighting"
+          ],
+          "standard": "",
+          "image": "/assets/images/ubiquiti/switches/ubiquiti-pro-xg-24-poe-switch-front-panel.webp",
+          "alt": "Ubiquiti Pro XG 24 PoE switch, front panel",
+          "model": "Pro XG 24 PoE"
+        },
+        {
+          "slug": "usw-pro-xg-24",
+          "name": "Pro XG 24",
+          "type": "24-port 10 GbE switch",
+          "text": "Carries the Pro XG 24 PoE port layout for networks that need no PoE.",
+          "caps": [
+            "2 × 25G SFP28",
+            "Etherlighting"
+          ],
+          "standard": "",
+          "image": "/assets/images/ubiquiti/switches/ubiquiti-pro-xg-24-switch-front-panel.webp",
+          "alt": "Ubiquiti Pro XG 24 switch, front panel",
+          "model": "Pro XG 24"
+        },
+        {
+          "slug": "usw-pro-xg-10-poe",
+          "name": "Pro XG 10 PoE",
+          "type": "10-port 10 GbE PoE+++ switch",
+          "text": "Puts ten 10 GbE PoE+++ ports and two 10G SFP+ uplinks in one 1U unit.",
+          "caps": [
+            "400 W PoE",
+            "Etherlighting"
+          ],
+          "standard": "",
+          "image": "/assets/images/ubiquiti/switches/ubiquiti-pro-xg-10-poe-switch-front-panel.webp",
+          "alt": "Ubiquiti Pro XG 10 PoE switch, front panel",
+          "model": "Pro XG 10 PoE"
+        },
+        {
+          "slug": "usw-pro-hd-24-poe",
+          "name": "Pro HD 24 PoE",
+          "type": "24-port 2.5 GbE PoE++ switch",
+          "text": "Gives 22 × 2.5 GbE and 2 × 10 GbE ports PoE++ from a 600 W budget.",
+          "caps": [
+            "4 × 10G SFP+",
+            "Etherlighting"
+          ],
+          "standard": "",
+          "image": "/assets/images/ubiquiti/switches/ubiquiti-pro-hd-24-poe-switch-front-panel.webp",
+          "alt": "Ubiquiti Pro HD 24 PoE switch, front panel",
+          "model": "Pro HD 24 PoE"
+        },
+        {
+          "slug": "usw-pro-max-48-poe",
+          "name": "Pro Max 48 PoE",
+          "type": "48-port 2.5 GbE PoE++ switch",
+          "text": "Combines 32 GbE and 16 × 2.5 GbE ports with 720 W of PoE and four SFP+ uplinks.",
+          "caps": [
+            "720 W PoE",
+            "Etherlighting"
+          ],
+          "standard": "",
+          "image": "/assets/images/ubiquiti/switches/ubiquiti-pro-max-48-poe-switch-front-panel.webp",
+          "alt": "Ubiquiti Pro Max 48 PoE switch, front panel",
+          "model": "Pro Max 48 PoE"
+        },
+        {
+          "slug": "usw-pro-max-24-poe",
+          "name": "Pro Max 24 PoE",
+          "type": "24-port 2.5 GbE PoE++ switch",
+          "text": "Supplies 400 W of PoE across 16 GbE and 8 × 2.5 GbE ports.",
+          "caps": [
+            "2 × 10G SFP+",
+            "Etherlighting"
+          ],
+          "standard": "",
+          "image": "/assets/images/ubiquiti/switches/ubiquiti-pro-max-24-poe-switch-front-panel.webp",
+          "alt": "Ubiquiti Pro Max 24 PoE switch, front panel",
+          "model": "Pro Max 24 PoE"
+        },
+        {
+          "slug": "usw-pro-max-48",
+          "name": "Pro Max 48",
+          "type": "48-port 2.5 GbE switch",
+          "text": "Matches the Pro Max 48 PoE port mix for sites where PoE is not needed.",
+          "caps": [
+            "4 × 10G SFP+",
+            "Etherlighting"
+          ],
+          "standard": "",
+          "image": "/assets/images/ubiquiti/switches/ubiquiti-pro-max-48-switch-front-panel.webp",
+          "alt": "Ubiquiti Pro Max 48 switch, front panel",
+          "model": "Pro Max 48"
+        },
+        {
+          "slug": "usw-pro-max-24",
+          "name": "Pro Max 24",
+          "type": "24-port 2.5 GbE switch",
+          "text": "Runs 16 GbE and 8 × 2.5 GbE ports with 56 Gbps of non-blocking throughput.",
+          "caps": [
+            "2 × 10G SFP+",
+            "Etherlighting"
+          ],
+          "standard": "",
+          "image": "/assets/images/ubiquiti/switches/ubiquiti-pro-max-24-switch-front-panel.webp",
+          "alt": "Ubiquiti Pro Max 24 switch, front panel",
+          "model": "Pro Max 24"
+        },
+        {
+          "slug": "usw-pro-48-poe",
+          "name": "Pro 48 PoE",
+          "type": "48-port GbE PoE+ switch",
+          "text": "Feeds 40 PoE+ and 8 PoE++ ports from a 600 W budget.",
+          "caps": [
+            "4 × 10G SFP+",
+            "600 W PoE"
+          ],
+          "standard": "",
+          "image": "/assets/images/ubiquiti/switches/ubiquiti-pro-48-poe-switch-front-panel.webp",
+          "alt": "Ubiquiti Pro 48 PoE switch, front panel",
+          "model": "Pro 48 PoE"
+        },
+        {
+          "slug": "usw-pro-24-poe",
+          "name": "Pro 24 PoE",
+          "type": "24-port GbE PoE+ switch",
+          "text": "Sixteen PoE+ and eight PoE++ ports draw on 400 W of available PoE.",
+          "caps": [
+            "2 × 10G SFP+",
+            "400 W PoE"
+          ],
+          "standard": "",
+          "image": "/assets/images/ubiquiti/switches/ubiquiti-pro-24-poe-switch-front-panel.webp",
+          "alt": "Ubiquiti Pro 24 PoE switch, front panel",
+          "model": "Pro 24 PoE"
+        },
+        {
+          "slug": "usw-pro-aggregation",
+          "name": "Hi-Capacity Aggregation",
+          "type": "28-port 10G SFP+ aggregation",
+          "text": "Joins 28 × 10G SFP+ and 4 × 25G SFP28 ports in one 1U unit.",
+          "caps": [
+            "760 Gbps",
+            "25G SFP28"
+          ],
+          "standard": "",
+          "image": "/assets/images/ubiquiti/switches/ubiquiti-hi-capacity-aggregation-switch-front-panel.webp",
+          "alt": "Ubiquiti Hi-Capacity Aggregation switch, front panel",
+          "model": "Hi-Capacity Aggregation"
+        }
+      ]
+    },
+    {
+      "id": "value",
+      "title": "Value Series",
+      "text": "Simpler Layer 2 rack switches, including fanless PoE models and a 10G SFP+ aggregator.",
+      "cols": 3,
+      "products": [
+        {
+          "slug": "usw-aggregation",
+          "name": "Aggregation",
+          "type": "8-port 10G SFP+ switch",
+          "text": "Brings eight 10G SFP+ ports together in a Layer 2 rack unit.",
+          "caps": [
+            "Layer 2",
+            "8 × 10G SFP+",
+            "1U rack"
+          ],
+          "standard": "",
+          "image": "/assets/images/ubiquiti/switches/ubiquiti-aggregation-switch-front-panel.webp",
+          "alt": "Ubiquiti Aggregation switch, front panel",
+          "model": "Aggregation"
+        },
+        {
+          "slug": "usw-48-poe",
+          "name": "Standard 48 PoE",
+          "type": "Fanless 48-port GbE PoE+ switch",
+          "text": "Thirty-two PoE+ ports share 195 W, with silent fanless cooling.",
+          "caps": [
+            "Layer 2",
+            "4 × 1G SFP",
+            "195 W PoE"
+          ],
+          "standard": "",
+          "image": "/assets/images/ubiquiti/switches/ubiquiti-standard-48-poe-switch-front-panel.webp",
+          "alt": "Ubiquiti Standard 48 PoE switch, front panel",
+          "model": "Standard 48 PoE"
+        },
+        {
+          "slug": "usw-24-poe",
+          "name": "Standard 24 PoE",
+          "type": "Fanless 24-port GbE PoE+ switch",
+          "text": "Provides 16 PoE+ ports on a 95 W budget with no cooling fans.",
+          "caps": [
+            "Layer 2",
+            "2 × 1G SFP",
+            "95 W PoE"
+          ],
+          "standard": "",
+          "image": "/assets/images/ubiquiti/switches/ubiquiti-standard-24-poe-switch-front-panel.webp",
+          "alt": "Ubiquiti Standard 24 PoE switch, front panel",
+          "model": "Standard 24 PoE"
+        }
+      ]
+    },
+    {
+      "id": "compact",
+      "title": "Compact Series",
+      "text": "Small switches for desks, walls and remote points, several powered over PoE or USB-C.",
+      "cols": 4,
+      "products": [
+        {
+          "slug": "usw-lite-16-poe",
+          "name": "Lite 16 PoE",
+          "type": "16-port GbE PoE+ switch",
+          "text": "Half of its 16 GbE ports offer PoE+, sharing 45 W on a desk or wall.",
+          "caps": [
+            "Layer 2",
+            "45 W PoE",
+            "Fanless"
+          ],
+          "standard": "",
+          "image": "/assets/images/ubiquiti/switches/ubiquiti-lite-16-poe-switch-front-panel.webp",
+          "alt": "Ubiquiti Lite 16 PoE switch, front panel",
+          "model": "Lite 16 PoE"
+        },
+        {
+          "slug": "usw-lite-8-poe",
+          "name": "Lite 8 PoE",
+          "type": "8-port GbE PoE+ switch",
+          "text": "Four PoE+ ports share 52 W, and the AC adapter is included.",
+          "caps": [
+            "Layer 2",
+            "52 W PoE",
+            "Fanless"
+          ],
+          "standard": "",
+          "image": "/assets/images/ubiquiti/switches/ubiquiti-lite-8-poe-switch-front-panel.webp",
+          "alt": "Ubiquiti Lite 8 PoE switch, front panel",
+          "model": "Lite 8 PoE"
+        },
+        {
+          "slug": "usw-flex-2-5g-8-poe",
+          "name": "Flex 2.5G PoE",
+          "type": "8-port 2.5 GbE PoE++ switch",
+          "text": "Mounts on a desk, wall, DIN rail or magnet and powers eight PoE++ devices.",
+          "caps": [
+            "2.5 GbE",
+            "10G uplink",
+            "PoE++"
+          ],
+          "standard": "",
+          "image": "/assets/images/ubiquiti/switches/ubiquiti-flex-2-5g-poe-switch-front-panel.webp",
+          "alt": "Ubiquiti Flex 2.5G PoE switch, front panel",
+          "model": "Flex 2.5G PoE"
+        },
+        {
+          "slug": "usw-flex-2-5g-8",
+          "name": "Flex 2.5G",
+          "type": "8-port 2.5 GbE switch",
+          "text": "Takes USB-C or PoE+ power and has a 10 GbE RJ45 or SFP+ combo uplink.",
+          "caps": [
+            "2.5 GbE",
+            "USB-C or PoE+"
+          ],
+          "standard": "",
+          "image": "/assets/images/ubiquiti/switches/ubiquiti-flex-2-5g-switch-front-panel.webp",
+          "alt": "Ubiquiti Flex 2.5G switch, front panel",
+          "model": "Flex 2.5G"
+        },
+        {
+          "slug": "usw-flex-xg",
+          "name": "Flex 10 GbE",
+          "type": "5-port 10 GbE desktop switch",
+          "text": "Adds four 10 GbE ports and a GbE port, powered by PoE+ or USB-C.",
+          "caps": [
+            "10 GbE",
+            "5 ports",
+            "USB-C or PoE+"
+          ],
+          "standard": "",
+          "image": "/assets/images/ubiquiti/switches/ubiquiti-flex-10-gbe-switch-front-panel.webp",
+          "alt": "Ubiquiti Flex 10 GbE switch, front panel",
+          "model": "Flex 10 GbE"
+        },
+        {
+          "slug": "usw-flex",
+          "name": "Flex",
+          "type": "Outdoor-ready 5-port PoE switch",
+          "text": "Works indoors or outdoors on a desk, wall or pole, powered by PoE++ input.",
+          "caps": [
+            "Up to 46 W PoE",
+            "Outdoor ready"
+          ],
+          "standard": "",
+          "image": "/assets/images/ubiquiti/switches/ubiquiti-flex-switch-front-panel.webp",
+          "alt": "Ubiquiti Flex switch, front panel",
+          "model": "Flex"
+        },
+        {
+          "slug": "usw-flex-mini",
+          "name": "Flex Mini",
+          "type": "5-port GbE desktop switch",
+          "text": "Fits on a desk and draws power from USB-C or PoE.",
+          "caps": [
+            "GbE",
+            "5 ports",
+            "USB-C or PoE"
+          ],
+          "standard": "",
+          "image": "/assets/images/ubiquiti/switches/ubiquiti-flex-mini-switch-front-panel.webp",
+          "alt": "Ubiquiti Flex Mini switch, front panel",
+          "model": "Flex Mini"
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Can GS IT supply Ubiquiti switches as an Authorized Ubiquiti Partner?",
+      "answer": "Yes, GS IT holds Authorized Ubiquiti Partner status and serves organisations in Dubai and across the UAE. Switches are supplied once you approve our proposal, and our engineers handle the rack work and setup. Warranty claims are raised with Ubiquiti while units are within manufacturer warranty."
+    },
+    {
+      "question": "Which UniFi switches support Layer 3 routing?",
+      "answer": "All Professional Series and Enterprise Series models on this page offer Layer 3 features, including inter-VLAN routing, static routes, a DHCP server and DHCP relay. The Value Series switches, along with the Lite, Flex, Flex 10 GbE and Flex Mini, are Layer 2 models."
+    },
+    {
+      "question": "How much PoE power do these switches provide?",
+      "answer": "It depends on the model. The Pro XG 48 PoE offers up to 1,080 W on a 200–240 V AC supply, the Pro Max 48 PoE and Enterprise 48 PoE each offer 720 W, and the Lite 8 PoE provides 52 W. We total the draw of your devices before recommending a switch."
+    },
+    {
+      "question": "Which models support PoE+++?",
+      "answer": "PoE+++ is available on the Pro XG 48 PoE, Pro XG 24 PoE and Pro XG 10 PoE, where all of the 10 GbE and 2.5 GbE ports support it. Their PoE budgets are up to 1,080 W, 720 W and 400 W respectively, so higher-power devices can share one switch."
+    },
+    {
+      "question": "What does an aggregation switch do?",
+      "answer": "Aggregation switches link access switches, servers and storage through SFP ports. The Aggregation has eight 10G SFP+ ports, and the Hi-Capacity Aggregation pairs 28 SFP+ ports with four 25G SFP28 ports. The Pro XG Aggregation offers 32 SFP28 ports and 1.6 Tbps of switching capacity."
+    },
+    {
+      "question": "Can a switch keep running if its main power fails?",
+      "answer": "Professional Series models and the Enterprise 24 PoE and 48 PoE include a DC input for a USP RPS backup supply alongside their AC input. Value Series switches use a single AC input, so a UPS is the usual way to protect them."
+    },
+    {
+      "question": "Which switches are fanless?",
+      "answer": "The Standard 48 PoE, Standard 24 PoE, Lite 16 PoE and Lite 8 PoE use fanless cooling. These models suit offices and small rooms where noise matters, and the Lite models can also be wall-mounted or placed on a desk."
+    },
+    {
+      "question": "Can a switch be installed outdoors?",
+      "answer": "Only the Flex in this range is outdoor ready. It mounts on a desk, wall or pole, runs on PoE++ input and can supply up to 46 W of PoE when fed by a 60 W PoE++ adapter. Operating range reaches −40 °C at the low end."
+    },
+    {
+      "question": "How are UniFi switches managed?",
+      "answer": "Each switch is managed from the UniFi Network application, which runs on a UniFi console. Most rack-mount models in this range also have a 1.3 inch touchscreen for checking status at the rack, and Etherlighting is available on many Professional Series models."
+    },
+    {
+      "question": "Do you handle rack installation and configuration?",
+      "answer": "Our team mounts switches, patches them into your racks and sets up VLANs and port profiles in UniFi Network. Structured cabling is also available as a separate GS IT service if new cable runs are needed for the project."
+    }
+  ]
+}

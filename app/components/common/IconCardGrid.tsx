@@ -51,6 +51,7 @@ interface WhatWeOfferProps {
   footertext?: boolean;
   titleColor?: string;
   titleMargin?: number;
+  iconLeft?: boolean; // icon beside the title instead of above it
 }
 
 export default function IconCardGrid({
@@ -65,6 +66,7 @@ export default function IconCardGrid({
   footertext = false,
   titleColor,
   titleMargin,
+  iconLeft,
 }: WhatWeOfferProps) {
   return (
     <section className="bg-white rounded-2xl py-82">
@@ -85,6 +87,7 @@ export default function IconCardGrid({
           bg={bg}
           iconbg={iconbg}
           titleMargin={titleMargin}
+          iconLeft={iconLeft}
         />
 
         {/* Optional: "Works with" logo band */}

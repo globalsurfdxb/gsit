@@ -1,0 +1,658 @@
+{
+  "kind": "wifi",
+  "slug": "ac-long-range",
+  "name": "Ubiquiti AC Long-Range",
+  "short": "AC Long-Range",
+  "model": "AC Long-Range",
+  "seo": {
+    "title": "Ubiquiti AC Long-Range (UAP-AC-LR) in Dubai | GS IT",
+    "description": "Because a PoE adapter ships in the box, the AC Long-Range can go into buildings with switches that lack PoE. Supplied and configured in Dubai by GS IT.",
+    "imageAlt": "Ubiquiti AC Long-Range shown face-on"
+  },
+  "hero": {
+    "tag": "Flagship WiFi 5 Access Point",
+    "description": "Because a PoE adapter ships in the box, the AC Long-Range can go into buildings with switches that lack PoE.",
+    "gallery": [
+      {
+        "src": "/assets/images/ubiquiti/wifi/ubiquiti-ac-long-range-shown-face-on.webp",
+        "alt": "Ubiquiti AC Long-Range shown face-on"
+      },
+      {
+        "src": "/assets/images/ubiquiti/wifi/ubiquiti-ac-long-range-from-a-slanted-viewpoint.webp",
+        "alt": "Ubiquiti AC Long-Range from a slanted viewpoint"
+      },
+      {
+        "src": "/assets/images/ubiquiti/wifi/ubiquiti-ac-long-range-seen-side-on.webp",
+        "alt": "Ubiquiti AC Long-Range seen side-on"
+      },
+      {
+        "src": "/assets/images/ubiquiti/wifi/ubiquiti-ac-long-range-turned-over-to-show-its-back.webp",
+        "alt": "Ubiquiti AC Long-Range turned over to show its back"
+      }
+    ],
+    "keys": [
+      {
+        "label": "WiFi standard",
+        "value": "WiFi 5"
+      },
+      {
+        "label": "Spatial streams",
+        "value": "5"
+      },
+      {
+        "label": "Coverage area",
+        "value": "185 m² (2,000 ft²)"
+      },
+      {
+        "label": "Max. client count",
+        "value": "250+"
+      },
+      {
+        "label": "Uplink",
+        "value": "GbE"
+      },
+      {
+        "label": "Power method",
+        "value": "PoE"
+      }
+    ],
+    "about": [
+      {
+        "label": "Lightweight 240 g Body",
+        "text": "The unit weighs 240 g (8.5 oz) on its own and 315 g (11.1 oz) mounted."
+      },
+      {
+        "label": "Operates −10 to 70 °C",
+        "text": "Ambient temperatures of −10 to 70 °C (14 to 158 °F) are within its working range."
+      },
+      {
+        "label": "UniFi Network 6.0.45+",
+        "text": "Release 6.0.45 or newer is needed for adoption."
+      }
+    ]
+  },
+  "bands": {
+    "tag": "Radio Performance",
+    "heading": "Peak Speeds\n Across the WiFi 5 Bands",
+    "highlightLast": 5,
+    "subhead": "The 2.4 GHz radio has three streams, one more than the 5 GHz radio.",
+    "bands": [
+      {
+        "band": "5 GHz",
+        "rate": "867 Mbps",
+        "rateLabel": "Max. data rate at 80 MHz",
+        "use": "Connects most WiFi 5 and WiFi 6 phones, laptops and tablets.",
+        "specs": [
+          {
+            "label": "Antenna gain",
+            "value": "3 dBi"
+          },
+          {
+            "label": "Max. TX power",
+            "value": "22 dBm"
+          },
+          {
+            "label": "Max. BSSIDs",
+            "value": "8"
+          }
+        ],
+        "mimo": "2 × 2 DL MU-MIMO",
+        "main": true
+      },
+      {
+        "band": "2.4 GHz",
+        "rate": "450 Mbps",
+        "rateLabel": "Max. data rate at 40 MHz",
+        "use": "Supports legacy WiFi 4 devices and simple gadgets limited to 2.4 GHz.",
+        "specs": [
+          {
+            "label": "Antenna gain",
+            "value": "3 dBi"
+          },
+          {
+            "label": "Max. TX power",
+            "value": "24 dBm"
+          },
+          {
+            "label": "Max. BSSIDs",
+            "value": "8"
+          }
+        ],
+        "mimo": "3 × 3 DL MU-MIMO"
+      }
+    ],
+    "note": "Each figure above is a published maximum for its band. Real-world throughput depends on client devices and the site."
+  },
+  "design": {
+    "tag": "Design & Connections",
+    "heading": "A Low-Power Disc\n With a Single GbE Uplink",
+    "highlightLast": 5,
+    "background": "/assets/images/ubiquiti/wifi/ubiquiti-wifi-section-background.webp",
+    "paragraphs": [
+      "Data and PoE power reach the unit through its one RJ45 port."
+    ],
+    "media": [
+      {
+        "image": "/assets/images/ubiquiti/wifi/ubiquiti-ac-long-range-from-below-with-its-gbe-rj45-port.webp",
+        "alt": "Ubiquiti AC Long-Range from below with its GbE RJ45 port",
+        "width": 1000,
+        "height": 656,
+        "leads": [
+          {
+            "text": "GbE RJ45 port",
+            "top": "59.3%",
+            "right": "66.7%"
+          }
+        ]
+      }
+    ],
+    "ports": [
+      {
+        "value": "GbE",
+        "label": "RJ45 uplink port"
+      },
+      {
+        "value": "PoE adapter",
+        "label": "Included with the unit"
+      }
+    ],
+    "list": [
+      {
+        "text": "Its maximum consumption is 6.5 W."
+      },
+      {
+        "text": "The housing is polycarbonate."
+      },
+      {
+        "text": "System status appears on a single LED."
+      },
+      {
+        "text": "Humidity tolerance spans 5 to 95% noncondensing."
+      },
+      {
+        "text": "Ethernet serves as the management interface."
+      }
+    ]
+  },
+  "features": {
+    "tag": "Wireless Features",
+    "heading": "Moving Between\n Access Points & Bands",
+    "highlightLast": 4,
+    "subhead": "These options shape which access point and band each client ends up using.",
+    "items": [
+      {
+        "icon": "<path d=\"M4 17h11M4 17l3-3M4 17l3 3\"/><path d=\"M20 7H9M20 7l-3-3M20 7l-3 3\"/>",
+        "title": "802.11r Hand-Off",
+        "description": "A supported phone or laptop reconnects faster when it moves to a new access point."
+      },
+      {
+        "icon": "<circle cx=\"12\" cy=\"10\" r=\"3\"/><path d=\"M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z\"/>",
+        "title": "802.11k Neighbours",
+        "description": "Clients can ask which access points are close by."
+      },
+      {
+        "icon": "<path d=\"M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0\"/><circle cx=\"16\" cy=\"6\" r=\"2\"/><circle cx=\"10\" cy=\"12\" r=\"2\"/><circle cx=\"18\" cy=\"18\" r=\"2\"/>",
+        "title": "802.11v Guidance",
+        "description": "BSS Transition Management can point a device at a stronger signal."
+      },
+      {
+        "icon": "<path d=\"M3 6h18M3 12h12M3 18h6\"/><path d=\"m17 15 3 3-3 3\"/>",
+        "title": "Band Steering",
+        "description": "UniFi Network can move dual-band clients between 2.4 GHz and 5 GHz."
+      },
+      {
+        "icon": "<path d=\"M3 20V10M8 20V4M13 20v-7M18 20V8\"/>",
+        "title": "Advanced Radio Management",
+        "description": "Radio settings on this unit support Advanced Radio Management."
+      },
+      {
+        "icon": "<circle cx=\"5\" cy=\"12\" r=\"2.5\"/><circle cx=\"19\" cy=\"6\" r=\"2.5\"/><circle cx=\"19\" cy=\"18\" r=\"2.5\"/><path d=\"m7.3 11 9.4-4M7.3 13l9.4 4\"/>",
+        "title": "Wireless Meshing",
+        "description": "With power connected, the unit can join a wireless mesh for its uplink."
+      }
+    ]
+  },
+  "policies": {
+    "tag": "Guest Access & Policies",
+    "heading": "Visitor Logins\n & Controls per SSID",
+    "highlightLast": 4,
+    "subhead": "The AC Long-Range can carry a branded visitor hotspot and staff SSIDs with their own limits.",
+    "cards": [
+      {
+        "kicker": "Captive hotspot portal",
+        "title": "Sign-In Methods",
+        "items": [
+          "A landing page in your branding greets visitors.",
+          "Visitors can redeem voucher codes for access.",
+          "Paid hotspot access uses payment-based authentication.",
+          "One shared password is another sign-in choice.",
+          "Sign-in pages from third parties work through external portal support."
+        ]
+      },
+      {
+        "kicker": "Network policies",
+        "title": "Safeguards on Each Network",
+        "items": [
+          "Guest network isolation walls visitors off from business systems.",
+          "PPSK issues users their own keys on a shared SSID.",
+          "Client device isolation can block clients from reaching each other.",
+          "RadSec adds TLS encryption to RADIUS authentication.",
+          "RADIUS can also hand out VLANs to users as they connect.",
+          "Speed limits and active hours can be set network by network.",
+          "Passpoint (Hotspot 2.0) lets supported devices sign in automatically."
+        ]
+      }
+    ]
+  },
+  "specs": {
+    "tag": "Specifications",
+    "heading": "All the Data\n for the AC Long-Range",
+    "highlightLast": 4,
+    "subhead": "These figures help with power, cabling and placement checks.",
+    "note": "Performance figures are the maximum published values for the AC Long-Range.",
+    "datasheet": "/assets/datasheets/ubiquiti/wifi/Ubiquiti_AC_Long_Range_Data_Sheet.pdf",
+    "panes": [
+      {
+        "label": "Overview",
+        "columns": [
+          [
+            {
+              "title": "Overview",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Dimensions",
+                  "value": "⌀175.7 × 43.2 mm (⌀6.9 × 1.7 in)"
+                },
+                {
+                  "label": "WiFi Standard",
+                  "value": "WiFi 5"
+                },
+                {
+                  "label": "Spatial Streams",
+                  "value": "5"
+                },
+                {
+                  "label": "Coverage Area",
+                  "value": "185 m² (2,000 ft²)"
+                },
+                {
+                  "label": "Max. Client Count",
+                  "value": "250+"
+                },
+                {
+                  "label": "Uplink",
+                  "value": "GbE"
+                },
+                {
+                  "label": "Mounting",
+                  "value": "Ceiling, Wall"
+                },
+                {
+                  "label": "Power Method",
+                  "value": "PoE"
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "label": "Performance",
+        "columns": [
+          [
+            {
+              "title": "MIMO",
+              "open": true,
+              "rows": [
+                {
+                  "label": "5 GHz",
+                  "value": "2 × 2 (DL MU-MIMO)"
+                },
+                {
+                  "label": "2.4 GHz",
+                  "value": "3 × 3 (DL MU-MIMO)"
+                }
+              ]
+            },
+            {
+              "title": "Max. Data Rate",
+              "open": true,
+              "rows": [
+                {
+                  "label": "5 GHz",
+                  "value": "867 Mbps (BW80)"
+                },
+                {
+                  "label": "2.4 GHz",
+                  "value": "450 Mbps (BW40)"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "title": "Antenna Gain",
+              "open": true,
+              "rows": [
+                {
+                  "label": "5 GHz",
+                  "value": "3 dBi"
+                },
+                {
+                  "label": "2.4 GHz",
+                  "value": "3 dBi"
+                }
+              ]
+            },
+            {
+              "title": "Max. TX Power",
+              "open": true,
+              "rows": [
+                {
+                  "label": "5 GHz",
+                  "value": "22 dBm"
+                },
+                {
+                  "label": "2.4 GHz",
+                  "value": "24 dBm"
+                }
+              ]
+            },
+            {
+              "title": "Other",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Max. BSSIDs",
+                  "value": "8 per Radio"
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "label": "Supported Data Rates",
+        "columns": [
+          [
+            {
+              "title": "Supported Data Rates",
+              "open": true,
+              "rows": [
+                {
+                  "label": "802.11ac (WiFi 5)",
+                  "value": "6.5 Mbps to 867 Mbps (MCS0 - MCS9 NSS1/2, VHT 20/40/80)"
+                },
+                {
+                  "label": "802.11n",
+                  "value": "6.5 Mbps to 450 Mbps (MCS0 - MCS23, HT 20/40)"
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "label": "Features",
+        "columns": [
+          [
+            {
+              "title": "Features",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Wireless Meshing",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Band Steering",
+                  "value": "Supported"
+                },
+                {
+                  "label": "802.11v BSS Transition Management",
+                  "value": "Supported"
+                },
+                {
+                  "label": "802.11r Fast Roaming",
+                  "value": "Supported"
+                },
+                {
+                  "label": "802.11k Radio Resource Management (RRM)",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Advanced Radio Management",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Passpoint (Hotspot 2.0)",
+                  "value": "Supported"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "title": "Captive Hotspot Portal",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Custom Branding Landing Page",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Voucher Authentication",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Payment-Based Authentication",
+                  "value": "Supported"
+                },
+                {
+                  "label": "External Portal Server Support",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Password Authentication",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Guest Network Isolation",
+                  "value": "Supported"
+                }
+              ]
+            },
+            {
+              "title": "Network Policies",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Private Pre-Shared Key (PPSK)",
+                  "value": "Supported"
+                },
+                {
+                  "label": "WiFi Speed Limiting",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Client Device Isolation",
+                  "value": "Supported"
+                },
+                {
+                  "label": "WiFi Schedules",
+                  "value": "Supported"
+                },
+                {
+                  "label": "RADIUS over TLS (RadSec)",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Dynamic RADIUS-assigned VLAN",
+                  "value": "Supported"
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "label": "Hardware",
+        "columns": [
+          [
+            {
+              "title": "Hardware",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Max. Power Consumption",
+                  "value": "6.5 W"
+                },
+                {
+                  "label": "Includes PoE Adapter",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Networking Interface",
+                  "value": "(1) GbE RJ45 port"
+                },
+                {
+                  "label": "Weight",
+                  "value": "Device: 240 g (8.5 oz); With mount: 315 g (11.1 oz)"
+                },
+                {
+                  "label": "Management",
+                  "value": "Ethernet"
+                },
+                {
+                  "label": "Enclosure Material",
+                  "value": "Polycarbonate"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "title": "Hardware (cont.)",
+              "open": true,
+              "rows": [
+                {
+                  "label": "LEDs",
+                  "value": "System: Status"
+                },
+                {
+                  "label": "Channel Bandwidth",
+                  "value": "HT 20/40, VHT 20/40/80 (MHz)"
+                },
+                {
+                  "label": "Ambient Operating Temperature",
+                  "value": "−10 to 70 °C (14 to 158 °F)"
+                },
+                {
+                  "label": "Ambient Operating Humidity",
+                  "value": "5 to 95% noncondensing"
+                },
+                {
+                  "label": "Certifications",
+                  "value": "CE"
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "label": "Software",
+        "columns": [
+          [
+            {
+              "title": "Software",
+              "open": true,
+              "rows": [
+                {
+                  "label": "UniFi Network",
+                  "value": "Version 6.0.45 and later"
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  "faq": {
+    "tag": "FAQs",
+    "heading": "Questions on the AC Long-Range",
+    "highlightLast": 3,
+    "items": [
+      {
+        "question": "Does the AC Long-Range come with a PoE adapter?",
+        "answer": "Yes. One is included with the access point."
+      },
+      {
+        "question": "How much area does it cover?",
+        "answer": "Published coverage is 185 m² (2,000 ft²), with 250+ clients supported."
+      },
+      {
+        "question": "How are the streams split between the bands?",
+        "answer": "Three run on the 2.4 GHz radio and two on the 5 GHz radio."
+      },
+      {
+        "question": "What is the top data rate?",
+        "answer": "On 5 GHz the published maximum is 867 Mbps, using an 80 MHz channel."
+      },
+      {
+        "question": "Is it a WiFi 6 access point?",
+        "answer": "No, it uses WiFi 5 (802.11ac) along with 802.11n on 2.4 GHz."
+      },
+      {
+        "question": "Which UniFi Network version is needed?",
+        "answer": "Adoption works with 6.0.45 or any later release."
+      },
+      {
+        "question": "Is the U6 Long-Range a better fit?",
+        "answer": "That depends on your clients. The U6 Long-Range adds WiFi 6, eight streams, 350+ clients and an IP54 rating at the same 185 m² coverage."
+      },
+      {
+        "question": "Can GS IT help after the installation?",
+        "answer": "An optional AMC from GS IT covers firmware, user questions and fault fixes, and urgent faults receive a remote response within 10 minutes."
+      }
+    ]
+  },
+  "related": {
+    "tag": "Related Products",
+    "heading": "Similar Ceiling Access Points",
+    "highlightLast": 2,
+    "subhead": "These models cover a similar area or step up to a newer WiFi standard.",
+    "items": [
+      {
+        "slug": "u6-long-range",
+        "title": "U6 Long-Range",
+        "text": "8-stream WiFi 6, Flagship",
+        "image": "/assets/images/ubiquiti/wifi/ubiquiti-u6-long-range.webp"
+      },
+      {
+        "slug": "u7-long-range",
+        "title": "U7 Long-Range",
+        "text": "5-stream WiFi 7, Flagship",
+        "image": "/assets/images/ubiquiti/wifi/ubiquiti-u7-long-range.webp"
+      },
+      {
+        "slug": "ac-pro",
+        "title": "AC Pro",
+        "text": "6-stream WiFi 5, Flagship",
+        "image": "/assets/images/ubiquiti/wifi/ubiquiti-ac-pro.webp"
+      },
+      {
+        "slug": "u6-plus",
+        "title": "U6+",
+        "text": "4-stream WiFi 6, Flagship",
+        "image": "/assets/images/ubiquiti/wifi/ubiquiti-ac-long-range-ubiquiti-u6-plus-thumb.webp"
+      }
+    ]
+  },
+  "enquiry": {
+    "heading": "Get a quote\n for the AC Long-Range",
+    "highlightLast": 4
+  }
+}

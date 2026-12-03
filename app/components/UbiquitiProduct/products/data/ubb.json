@@ -1,0 +1,522 @@
+{
+  "kind": "wifi",
+  "slug": "ubb",
+  "name": "Ubiquiti UBB",
+  "short": "UBB",
+  "model": "UBB",
+  "seo": {
+    "title": "Ubiquiti UBB Bridge in Dubai | GS IT",
+    "description": "Sold as a paired 2-pack or as a single spare, the UBB links two buildings over a 60 GHz bridge. Supplied and configured in Dubai and across the UAE by GS IT.",
+    "imageAlt": "Ubiquiti UBB bridge seen from the front"
+  },
+  "hero": {
+    "tag": "60 GHz Building-to-Building Bridge",
+    "description": "Sold as a paired 2-pack or as a single spare, the UBB links two buildings over a 60 GHz bridge.",
+    "gallery": [
+      {
+        "src": "/assets/images/ubiquiti/wifi/ubiquiti-ubb-bridge-seen-from-the-front.webp",
+        "alt": "Ubiquiti UBB bridge seen from the front"
+      },
+      {
+        "src": "/assets/images/ubiquiti/wifi/ubiquiti-ubb-turned-to-one-side.webp",
+        "alt": "Ubiquiti UBB turned to one side"
+      },
+      {
+        "src": "/assets/images/ubiquiti/wifi/ubiquiti-ubb-side-profile.webp",
+        "alt": "Ubiquiti UBB side profile"
+      },
+      {
+        "src": "/assets/images/ubiquiti/wifi/ubiquiti-ubb-back-with-its-ball-mount.webp",
+        "alt": "Ubiquiti UBB back with its ball mount"
+      }
+    ],
+    "keys": [
+      {
+        "label": "Max. data rate",
+        "value": "1.7 Gbps (60 GHz)"
+      },
+      {
+        "label": "Coverage area",
+        "value": "500 m (1,640 ft)"
+      },
+      {
+        "label": "Operating modes",
+        "value": "PtP"
+      },
+      {
+        "label": "Uplink",
+        "value": "GbE"
+      },
+      {
+        "label": "Weatherproofing",
+        "value": "IPX6"
+      },
+      {
+        "label": "Power method",
+        "value": "PoE"
+      }
+    ],
+    "about": [
+      {
+        "label": "Compact 376 g Body",
+        "text": "Each unit weighs 376 g (13.3 oz) and measures ⌀140 × 90 mm."
+      },
+      {
+        "label": "PoE Adapters in the Box",
+        "text": "A single unit ships with one PoE adapter, and the 2-pack includes two."
+      },
+      {
+        "label": "Managed in UniFi",
+        "text": "The bridge is managed through a UniFi Console, Official UniFi Hosting or a self-hosted UniFi Network Server."
+      }
+    ]
+  },
+  "bands": {
+    "tag": "Radio Performance",
+    "heading": "60 GHz Speed,\n With a 5 GHz Fallback",
+    "highlightLast": 5,
+    "subhead": "The 60 GHz main radio works with 1,080 or 2,160 MHz channels.",
+    "bands": [
+      {
+        "band": "60 GHz",
+        "rate": "1.7 Gbps",
+        "rateLabel": "Max. data rate",
+        "use": "Handles everyday traffic across the bridge between buildings.",
+        "specs": [
+          {
+            "label": "Antenna gain",
+            "value": "17.2 dBi"
+          },
+          {
+            "label": "Max. TX power",
+            "value": "19 dBm"
+          },
+          {
+            "label": "Channel bandwidth",
+            "value": "1,080/2,160 MHz"
+          }
+        ],
+        "role": "Main radio",
+        "main": true
+      },
+      {
+        "band": "5 GHz",
+        "rate": "866.6 Mbps",
+        "rateLabel": "Max. data rate at 80 MHz",
+        "use": "Keeps the two buildings connected if the main link is interrupted.",
+        "specs": [
+          {
+            "label": "Antenna gain",
+            "value": "10 dBi"
+          },
+          {
+            "label": "Max. TX power",
+            "value": "25 dBm"
+          },
+          {
+            "label": "Channel bandwidth",
+            "value": "VHT 20/40/80 MHz"
+          }
+        ],
+        "role": "Backup radio",
+        "mimo": "2 × 2 DL MU-MIMO"
+      }
+    ],
+    "note": "Each figure above is a published maximum for its radio. Real-world throughput depends on link distance and site conditions."
+  },
+  "design": {
+    "tag": "Design & Connections",
+    "heading": "Single Cable\n Carrying Data & PoE",
+    "highlightLast": 4,
+    "background": "/assets/images/ubiquiti/wifi/ubiquiti-wifi-section-background.webp",
+    "paragraphs": [
+      "The GbE port takes both network data and PoE power."
+    ],
+    "media": [
+      {
+        "image": "/assets/images/ubiquiti/wifi/ubiquiti-ubb-underside-of-the-ubiquiti-ubb-showing-its-gbe-rj45-port.webp",
+        "alt": "Underside of the Ubiquiti UBB showing its GbE RJ45 port",
+        "width": 1000,
+        "height": 590,
+        "leads": [
+          {
+            "text": "GbE RJ45 port",
+            "top": "41.6%",
+            "left": "50%"
+          }
+        ]
+      }
+    ],
+    "ports": [
+      {
+        "value": "GbE",
+        "label": "RJ45 port"
+      },
+      {
+        "value": "PoE",
+        "label": "Power over the same cable"
+      }
+    ],
+    "list": [
+      {
+        "text": "Maximum consumption is 11 W from a 44–57 V DC supply."
+      },
+      {
+        "text": "The enclosure is UV-resistant polycarbonate."
+      },
+      {
+        "text": "Wind loading reaches 56 N at 200 km/h (12.6 lbf at 125 mph)."
+      },
+      {
+        "text": "It runs in ambient conditions of −40 to 70 °C (−40 to 158 °F)."
+      },
+      {
+        "text": "A button allows a factory reset."
+      }
+    ]
+  },
+  "features": {
+    "tag": "Link Features",
+    "heading": "Setup, Security\n & Day-to-Day Management",
+    "highlightLast": 3,
+    "subhead": "Security and management options apply to both ends of the link.",
+    "items": [
+      {
+        "icon": "<path d=\"M4 17h11M4 17l3-3M4 17l3 3\"/><path d=\"M20 7H9M20 7l-3-3M20 7l-3 3\"/>",
+        "title": "Paired Out of the Box",
+        "description": "Units bought as a 2-pack arrive already paired to each other."
+      },
+      {
+        "icon": "<path d=\"M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0\"/><circle cx=\"16\" cy=\"6\" r=\"2\"/><circle cx=\"10\" cy=\"12\" r=\"2\"/><circle cx=\"18\" cy=\"18\" r=\"2\"/>",
+        "title": "WPA2 AES Encryption",
+        "description": "WPA2 AES secures the traffic crossing the bridge."
+      },
+      {
+        "icon": "<path d=\"M2 9a15 15 0 0 1 20 0M5.5 12.5a10 10 0 0 1 13 0M9 16a5 5 0 0 1 6 0\"/><circle cx=\"12\" cy=\"19\" r=\"1\"/>",
+        "title": "Bluetooth & Ethernet",
+        "description": "Management is possible over Bluetooth or the wired connection."
+      }
+    ]
+  },
+  "specs": {
+    "tag": "Specifications",
+    "heading": "UBB Details\n for Planning the Link",
+    "highlightLast": 4,
+    "subhead": "Check power, mounting and placement plans against the data below.",
+    "note": "Performance figures are the maximum published values for the UBB.",
+    "datasheet": "/assets/datasheets/ubiquiti/wifi/Ubiquiti_UBB_Data_Sheet.pdf",
+    "panes": [
+      {
+        "label": "Overview",
+        "columns": [
+          [
+            {
+              "title": "Overview",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Dimensions",
+                  "value": "⌀140 × 90 mm (⌀5.5 × 3.5 in)"
+                },
+                {
+                  "label": "WiFi Standard",
+                  "value": "WiFi 5"
+                },
+                {
+                  "label": "Spatial Streams",
+                  "value": "2"
+                },
+                {
+                  "label": "Coverage Area",
+                  "value": "500 m (1,640 ft)"
+                },
+                {
+                  "label": "Uplink",
+                  "value": "GbE"
+                },
+                {
+                  "label": "Mounting Locations",
+                  "value": "Wall, pole"
+                },
+                {
+                  "label": "Weatherproofing",
+                  "value": "IPX6"
+                },
+                {
+                  "label": "Power Method",
+                  "value": "PoE"
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "label": "Performance",
+        "columns": [
+          [
+            {
+              "title": "MIMO",
+              "open": true,
+              "rows": [
+                {
+                  "label": "5 GHz",
+                  "value": "2 × 2 (DL MU-MIMO)"
+                }
+              ]
+            },
+            {
+              "title": "Max. Data Rate",
+              "open": true,
+              "rows": [
+                {
+                  "label": "60 GHz",
+                  "value": "1.7 Gbps"
+                },
+                {
+                  "label": "5 GHz",
+                  "value": "866.6 Mbps (BW80)"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "title": "Antenna Gain",
+              "open": true,
+              "rows": [
+                {
+                  "label": "60 GHz",
+                  "value": "17.2 dBi"
+                },
+                {
+                  "label": "5 GHz",
+                  "value": "10 dBi"
+                },
+                {
+                  "label": "2.4 GHz",
+                  "value": "2 dBi (BLE)"
+                }
+              ]
+            },
+            {
+              "title": "Max. TX Power",
+              "open": true,
+              "rows": [
+                {
+                  "label": "60 GHz",
+                  "value": "19 dBm"
+                },
+                {
+                  "label": "5 GHz",
+                  "value": "25 dBm"
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "label": "Supported Data Rates",
+        "columns": [
+          [
+            {
+              "title": "Supported Data Rates",
+              "open": true,
+              "rows": [
+                {
+                  "label": "802.11ac (WiFi 5)",
+                  "value": "6.5 Mbps to 867 Mbps (MCS0 - MCS9 NSS1/2, VHT 20/40/80)"
+                },
+                {
+                  "label": "802.11n",
+                  "value": "6.5 Mbps to 300 Mbps (MCS0 - MCS15, HT 20/40)"
+                },
+                {
+                  "label": "802.11a",
+                  "value": "6, 9, 12, 18, 24, 36, 48, 54 Mbps"
+                },
+                {
+                  "label": "Wireless Security",
+                  "value": "WPA2 AES"
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "label": "Hardware",
+        "columns": [
+          [
+            {
+              "title": "Hardware",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Max. Power Consumption",
+                  "value": "11 W"
+                },
+                {
+                  "label": "Includes PoE Adapter",
+                  "value": "Supported"
+                },
+                {
+                  "label": "Supported Voltage Range",
+                  "value": "44–57 V DC"
+                },
+                {
+                  "label": "Networking Interface",
+                  "value": "(1) GbE RJ45 port"
+                },
+                {
+                  "label": "Weight",
+                  "value": "376 g (13.3 oz)"
+                },
+                {
+                  "label": "Operating Modes",
+                  "value": "PtP"
+                },
+                {
+                  "label": "Wind Loading",
+                  "value": "56 N at 200 km/h (12.6 lbf at 125 mph)"
+                },
+                {
+                  "label": "Management",
+                  "value": "Ethernet; Bluetooth"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "title": "Hardware (cont.)",
+              "open": true,
+              "rows": [
+                {
+                  "label": "Channel Bandwidth",
+                  "value": "Main radio (60 GHz): 1,080/2,160 MHz; Backup radio (5 GHz): HT 20/40 MHz, VHT 20/40/80 MHz"
+                },
+                {
+                  "label": "Enclosure Material",
+                  "value": "UV-resistant polycarbonate"
+                },
+                {
+                  "label": "Button",
+                  "value": "(1) Factory reset"
+                },
+                {
+                  "label": "LEDs",
+                  "value": "System: R/G/B"
+                },
+                {
+                  "label": "Ambient Operating Temperature",
+                  "value": "−40 to 70 °C (−40 to 158 °F)"
+                },
+                {
+                  "label": "Ambient Operating Humidity",
+                  "value": "5 to 95% noncondensing"
+                },
+                {
+                  "label": "Certifications",
+                  "value": "CE"
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  "accessories": {
+    "tag": "Optional Accessories",
+    "heading": "Another Mounting\n Choice for the UBB",
+    "highlightLast": 4,
+    "subhead": "The Quick-Mount gives UBB installations another way to fix the unit in position.",
+    "items": [
+      {
+        "image": "/assets/images/ubiquiti/wifi/ubiquiti-quick-mount-bracket.webp",
+        "alt": "Ubiquiti Quick-Mount bracket",
+        "sku": "Quick-Mount",
+        "title": "Quick-Mount",
+        "text": "Made of polycarbonate and metal, the Quick-Mount weighs 50.1 g (1.8 oz). It attaches to the UBB through the bridge’s universal ball mount.",
+        "enquire": true
+      }
+    ]
+  },
+  "faq": {
+    "tag": "FAQs",
+    "heading": "Questions About the UBB",
+    "highlightLast": 2,
+    "items": [
+      {
+        "question": "Is the UBB sold as a pair?",
+        "answer": "Both options exist: a 2-pack that comes paired, and a single unit for replacements or spares."
+      },
+      {
+        "question": "What is the link range?",
+        "answer": "The link covers up to 500 m (1,640 ft)."
+      },
+      {
+        "question": "How fast is the 60 GHz link?",
+        "answer": "Its published maximum is 1.7 Gbps."
+      },
+      {
+        "question": "What if the main link is interrupted?",
+        "answer": "Traffic can fall back to the built-in 5 GHz radio."
+      },
+      {
+        "question": "Can it be mounted on a wall or pole?",
+        "answer": "Wall and pole are its supported mounting locations."
+      },
+      {
+        "question": "How is the UBB powered?",
+        "answer": "Through PoE, with an 11 W maximum draw."
+      },
+      {
+        "question": "Should I choose the UBB-XG instead?",
+        "answer": "Consider it if you need more speed: the UBB-XG offers 6 Gbps on 60 GHz and a 1/10G SFP+ port. The UBB stays with GbE and 1.7 Gbps in a lighter 376 g body."
+      },
+      {
+        "question": "Who manages warranty claims for the UBB?",
+        "answer": "GS IT works with Ubiquiti on claims and replacements while the manufacturer warranty is valid."
+      }
+    ]
+  },
+  "related": {
+    "tag": "Related Products",
+    "heading": "Bridges & Outdoor APs",
+    "highlightLast": 2,
+    "subhead": "These options add faster bridging or outdoor WiFi coverage.",
+    "items": [
+      {
+        "slug": "ac-mesh-pro",
+        "title": "AC Mesh Pro",
+        "text": "Outdoor WiFi 5 with six streams",
+        "image": "/assets/images/ubiquiti/wifi/ubiquiti-ac-mesh-pro-access-point-front-view.webp"
+      },
+      {
+        "slug": "wifi-basestation-xg",
+        "title": "WiFi BaseStation XG",
+        "text": "Mega Capacity",
+        "image": "/assets/images/ubiquiti/wifi/ubiquiti-wifi-basestation-xg.webp"
+      },
+      {
+        "slug": "u7-outdoor",
+        "title": "U7 Outdoor",
+        "text": "Outdoor",
+        "image": "/assets/images/ubiquiti/wifi/ubiquiti-u7-outdoor.webp"
+      },
+      {
+        "slug": "u6-mesh",
+        "title": "U6 Mesh",
+        "text": "Outdoor",
+        "image": "/assets/images/ubiquiti/wifi/ubiquiti-u6-mesh.webp"
+      }
+    ]
+  },
+  "enquiry": {
+    "heading": "Get a quote\n for the UBB",
+    "highlightLast": 3
+  }
+}
