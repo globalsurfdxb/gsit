@@ -20,6 +20,7 @@ export interface FeatureItem {
     ctaHref?: string;
     secondaryCta?: string;
     secondaryCtaHref?: string;
+    secondaryIcon?: string; // lucide icon shown before the second button's text (e.g. "Phone"); the button then has no arrow
     points?: string[];
 }
 
@@ -101,7 +102,8 @@ export default function FooterCta({ data,descclass ,sectionspace="" }: ctaProps)
               icon="/assets/images/icons/fullarrow.svg"/>
               {data.secondaryCta && (
                 <CustomButton text={data.secondaryCta} dark={false} bgButton="bg-white" href={data.secondaryCtaHref}
-                icon="/assets/images/icons/fullarrow.svg"/>
+                leadingIcon={data.secondaryIcon}
+                icon={data.secondaryIcon ? "" : "/assets/images/icons/fullarrow.svg"}/>
               )}
             </div>
           </div>

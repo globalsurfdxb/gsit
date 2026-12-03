@@ -39,6 +39,8 @@ export interface FeatureItem {
   highlightLast: number;
   description: string;
   bannercta?: string;
+  subheading?: string; // blue line directly under the heading, e.g. "Tested link by link. Documented port by port."
+  bullets?: string[]; // short dot-bullet points in a row under the buttons (in place of the stats)
   backgroundImage: string;
   backgroundImageAlt?: string;
   mobbanner: string;
@@ -189,7 +191,11 @@ export default function BannerMain({
       {/* Phones: image on top, fading into the content below. Tablet and up use the background image. */}
       {!productShot && bannerData.mobbanner && (
         <div className="relative md:hidden ">
+<<<<<<< HEAD
           <Image src={bannerData.mobbanner} width={300} height={400} alt={bannerData.mobbannerAlt ?? ""} className="w-full rounded-t-2xl " />
+=======
+          <Image src={bannerData.mobbanner} width={300} height={400} alt="" className="w-full rounded-t-2xl min-h-[340px]" />
+>>>>>>> a87a470aa094ce8b7cc9c6a7981243a4307da09b
           <div
             aria-hidden="true"
             className="pointer-events-none absolute inset-0 bottom-[-1px]"
@@ -313,6 +319,11 @@ export default function BannerMain({
                   text={bannerData.heading}
                   titlebrake="hidden "
                 />
+                {bannerData.subheading && (
+                  <p className={`${darkMode ? "!text-white" : "text-primary"} mt-2 text-[20px] leading-[1.4] tracking-[-0.02em] lg:text-24`}>
+                    {bannerData.subheading}
+                  </p>
+                )}
               </div>
               {bannerCtaBeforeDescription && bannerData.bannercta && (
                 <div>
@@ -349,7 +360,17 @@ export default function BannerMain({
                     />
                   ))}
                 </div>
-                {keypointsAfterButtons && keypointList}
+                {bannerData.bullets && bannerData.bullets.length > 0 && (
+                  <ul className="mt-52 flex flex-wrap gap-x-10 gap-y-3 xl:gap-x-[88px]">
+                    {bannerData.bullets.map((b, i) => (
+                      <li key={i} className={`flex items-center gap-3 text-18 ${darkMode ? "!text-white" : "text-primary"}`}>
+                        <span aria-hidden="true" className="size-[5px] rounded-full bg-current" />
+                        {b}
+                      </li>
+                    ))}
+                  </ul>
+                )}
+
                 {bannerData.points && bannerData.points.length > 1 && (
                   <div className="mt-52"> 
                     <div className={` ${

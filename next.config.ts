@@ -6,9 +6,11 @@ const nextConfig: NextConfig = {
   experimental: {
     globalNotFound: true,
   },
-    images: {
+  images: {
     dangerouslyAllowSVG: true,
-    domains: ["dl.dropboxusercontent.com"],
+    // CMS uploads are Dropbox shared links rewritten to dl.dropboxusercontent.com (lib/utils/connectDropbox.ts).
+    // Any path and query string (?rlkey=...) on that host, same as the deprecated `domains` setting allowed.
+    remotePatterns: [{ protocol: "https", hostname: "dl.dropboxusercontent.com", pathname: "/**" }],
   },
   async redirects() {
     return [
