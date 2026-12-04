@@ -1,9 +1,19 @@
 import { Check } from "lucide-react";
-import SectionHeader from "@/app/components/common/Heading/SectionHeader";
+import SectionHeader, { type SectionHeaderData } from "@/app/components/common/Heading/SectionHeader";
 
-type HandoverData = typeof import("../data").warehouseCablingData.handover;
+interface CablingHandoverData {
+  header: SectionHeaderData;
+  checklist: string[];
+  schedule: {
+    title: string;
+    label: string;
+    columns: string[];
+    rows: string[][];
+    disclaimer: string;
+  };
+}
 
-export function WarehouseHandover({ data }: { data: HandoverData }) {
+export default function CablingHandover({ data }: { data: CablingHandoverData }) {
   return (
     <section className="rounded-2xl bg-white py-82">
       <div className="container grid items-center gap-8 xl:grid-cols-2 xl:gap-[70px]">
@@ -45,9 +55,7 @@ export function WarehouseHandover({ data }: { data: HandoverData }) {
                 <thead>
                   <tr>
                     {data.schedule.columns.map((column) => (
-                      <th key={column} className="whitespace-nowrap border-b border-[#E5E7EB] px-1.5 py-2 font-medium text-primary sm:px-2 md:px-3 md:py-3 3xl:px-4">
-                        {column}
-                      </th>
+                      <th key={column} className="whitespace-nowrap border-b border-[#E5E7EB] px-1.5 py-2 font-medium text-primary sm:px-2 md:px-3 md:py-3 3xl:px-4">{column}</th>
                     ))}
                   </tr>
                 </thead>
@@ -56,11 +64,7 @@ export function WarehouseHandover({ data }: { data: HandoverData }) {
                     <tr key={row[0]}>
                       {row.map((cell, index) => (
                         <td key={`${row[0]}-${index}`} className="h-[56px] border-b border-[#E5E7EB] px-1.5 sm:px-2 md:h-[64px] md:px-3 3xl:h-[72px] 3xl:px-4">
-                          {index === 4 ? (
-                            <span className="whitespace-nowrap rounded-full bg-[#E8F9EF] px-1.5 py-0.5 text-[#198754] sm:px-2 md:py-1">{cell}</span>
-                          ) : (
-                            cell
-                          )}
+                          {index === 4 ? <span className="whitespace-nowrap rounded-full bg-[#E8F9EF] px-1.5 py-0.5 text-[#198754] sm:px-2 md:py-1">{cell}</span> : cell}
                         </td>
                       ))}
                     </tr>

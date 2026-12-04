@@ -1,15 +1,22 @@
-import SectionHeader from "@/app/components/common/Heading/SectionHeader";
-import LucideIcon from "@/app/components/common/LucideIcon";
 import Image from "next/image";
+import SectionHeader, { type SectionHeaderData } from "@/app/components/common/Heading/SectionHeader";
+import LucideIcon from "@/app/components/common/LucideIcon";
 
-type ProtectionData = typeof import("../data").warehouseCablingData.protection;
+interface CablingStandardsData {
+  header: SectionHeaderData;
+  description?: string;
+  image: string;
+  imageAlt: string;
+  caption?: string;
+  items: { icon: string; title: string; description: string }[];
+}
 
-export function WarehouseProtection({ data }: { data: ProtectionData }) {
-  const header = { ...data.header, subhead: data.description };
+export default function CablingStandards({ data }: { data: CablingStandardsData }) {
+  const header = data.description ? { ...data.header, subhead: data.description } : data.header;
 
   return (
     <section className="rounded-2xl bg-white py-82">
-      <div className="container grid items-center gap-10 2xl:grid-cols-[1.22fr_1fr] 2xl:gap-[82px]">
+      <div className="container grid items-stretch gap-10 2xl:grid-cols-[1.22fr_1fr] 2xl:gap-[82px]">
         <div className="flex flex-col gap-[42px]">
           <SectionHeader data={header} variant="subtitle" subtitleClass="max-w-[846px]" />
           <div className="grid gap-x-6 gap-y-6 sm:grid-cols-2">
@@ -26,11 +33,11 @@ export function WarehouseProtection({ data }: { data: ProtectionData }) {
             ))}
           </div>
         </div>
-        <figure>
-          <div className="relative w-full aspect-[16/9] max-h-[280px] overflow-hidden rounded-2xl sm:max-h-[320px] md:max-h-[360px] 2xl:aspect-[692/567] 2xl:max-h-none">
+        <figure className="flex h-full min-h-0 flex-col">
+          <div className="relative aspect-[16/9] max-h-[280px] w-full overflow-hidden rounded-2xl sm:max-h-[320px] md:max-h-[360px] 2xl:aspect-auto 2xl:min-h-0 2xl:max-h-none 2xl:flex-1">
             <Image src={data.image} alt={data.imageAlt} fill sizes="(min-width: 1715px) 37.3vw, 100vw" className="object-cover" />
           </div>
-          <figcaption className="mt-4 text-[18px] leading-[26px] text-[#A9A9A9]">{data.caption}</figcaption>
+          {data.caption && <figcaption className="mt-4 shrink-0 text-[18px] leading-[26px] text-[#A9A9A9]">{data.caption}</figcaption>}
         </figure>
       </div>
     </section>

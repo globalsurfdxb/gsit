@@ -1,8 +1,13 @@
-import SectionHeader from "@/app/components/common/Heading/SectionHeader";
+import SectionHeader, { type SectionHeaderData } from "@/app/components/common/Heading/SectionHeader";
 
-type DeliveryData = typeof import("../data").warehouseCablingData.delivery;
+interface CablingDeliveryData {
+  header: SectionHeaderData;
+  steps: { title: string; description: string }[];
+  workLabel: string;
+  liveRules: string[];
+}
 
-export function WarehouseDelivery({ data }: { data: DeliveryData }) {
+export default function CablingDelivery({ data }: { data: CablingDeliveryData }) {
   return (
     <section className="rounded-2xl bg-white py-82">
       <div className="container">
@@ -19,9 +24,9 @@ export function WarehouseDelivery({ data }: { data: DeliveryData }) {
           ))}
         </div>
         <div className="mt-6 rounded-2xl bg-[#F5F9FC] p-4">
-          <p className="text-[18px] !uppercase pb-4 leading-[26px] text-paragraph">{data.workLabel}</p>
+          <p className="pb-4 text-[18px] uppercase leading-[26px] text-paragraph">{data.workLabel}</p>
           <ul className="grid gap-3 border-t border-[#D3D3D3] pt-4 text-[18px] leading-[26px] text-primary sm:grid-cols-2 xl:grid-cols-4 xl:gap-[42px]">
-            {data.liveWarehouseRules.map((rule) => <li key={rule} className="ml-[27px] list-disc marker:text-primary">{rule}</li>)}
+            {data.liveRules.map((rule) => <li key={rule} className="ml-[27px] list-disc marker:text-primary">{rule}</li>)}
           </ul>
         </div>
       </div>

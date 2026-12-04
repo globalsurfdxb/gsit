@@ -248,7 +248,7 @@ export const warehouseCablingData = {
     header: deliveryHeader,
     steps: deliverySteps,
     workLabel: "In a working warehouse",
-    liveWarehouseRules: [
+    liveRules: [
       "Only the aisle being worked on is closed",
       "Night and weekend shifts when needed",
       "Coordinated with your racking, MEP and fire contractors",
