@@ -22,6 +22,7 @@ export const FORM_KEY_CATEGORIES = {
   it_amc_switching_callback: "callback_request",
   yealink_quote_request: "product_enquiry",
   yealink_demo_request: "demo_request",
+  cctv_quote_request: "consultation_request",
 } as const satisfies Record<string, FormCategory>;
 
 export type FormKey = keyof typeof FORM_KEY_CATEGORIES;

@@ -1,3 +1,5 @@
+import { Fragment, type ReactNode } from "react";
+import Link from "next/link";
 import SectionHeader from "@/app/components/common/Heading/SectionHeader";
 import LucideIcon from "@/app/components/common/LucideIcon";
 import CustomButton from "@/app/components/common/CustomButton";
@@ -7,6 +9,12 @@ export interface ServiceItem {
   title: string;
   description: string;
   highlight?: boolean; // tinted card, e.g. the lead trait
+  links?: TextLink[]; // phrases in the description that link to another page (first match of each)
+}
+
+export interface TextLink {
+  text: string;
+  href: string;
 }
 
 export interface ServicesDataType {
@@ -17,6 +25,29 @@ export interface ServicesDataType {
   data: ServiceItem[];
   buttons?: { text: string; href: string; dark?: boolean }[]; // optional actions under the grid
   note?: { label: string; text: string }; // optional info box under the grid, e.g. "Please note: ..."
+  related?: { text: string; links: TextLink[] }; // optional line of links under the grid, e.g. related partner pages
+}
+
+const linkClass = "text-primary underline underline-offset-[3px] hover:no-underline";
+
+// Text with some phrases linked, each at its first match, in order
+function linkify(text: string, links?: TextLink[]): ReactNode {
+  if (!links?.length) return text;
+  const out: ReactNode[] = [];
+  let rest = text;
+  links.forEach((l, i) => {
+    const at = rest.indexOf(l.text);
+    if (at < 0) return;
+    out.push(<Fragment key={`t${i}`}>{rest.slice(0, at)}</Fragment>);
+    out.push(
+      <Link key={`l${i}`} href={l.href} className={linkClass}>
+        {l.text}
+      </Link>,
+    );
+    rest = rest.slice(at + l.text.length);
+  });
+  out.push(<Fragment key="end">{rest}</Fragment>);
+  return out;
 }
 
 interface Props {
@@ -42,10 +73,14 @@ export default function ServicesGrid({ data, variant, subtitleClass, columns = 4
                 <LucideIcon name={item.icon} className="size-5.5 text-primary" strokeWidth={1} />
               </span>
               <h3 className="text-[20px] font-medium leading-[1.35] tracking-[-0.03em] text-[#111]">{item.title}</h3>
-              <p className="text-16 text-paragraph">{item.description}</p>
+              <p className="text-16 text-paragraph">{linkify(item.description, item.links)}</p>
             </article>
           ))}
         </div>
+
+        {data.related && (
+          <p className="mt-5 text-[15px] text-paragraph">{linkify(data.related.text, data.related.links)}</p>
+        )}
 
         {data.note && (
           <div className="mt-3 flex items-start gap-3 rounded-2xl border border-[#e3e8f0] bg-[#f3f6ff] px-5 py-4">

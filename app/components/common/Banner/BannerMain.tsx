@@ -237,7 +237,7 @@ export default function BannerMain({
               {bannerData.crumbs && (
                 <nav
                   aria-label="Breadcrumb"
-                  className={`mb-[18px] flex flex-wrap gap-1.5 text-[13px] ${darkMode ? "text-white" : "text-paragraph"}`}
+                  className={`mb-52 flex flex-wrap gap-1.5 text-[13px] ${darkMode ? "text-white" : "text-paragraph"}`}
                 >
                   {bannerData.crumbs.map((c, i) => (
                     <Fragment key={i}>

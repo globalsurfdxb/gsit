@@ -1,5 +1,5 @@
 /* eslint-disable @next/next/no-img-element */
-import type { ReactNode } from "react";
+import { Fragment, type ReactNode } from "react";
 import SectionHeader from "@/app/components/common/Heading/SectionHeader";
 import CustomButton from "@/app/components/common/CustomButton";
 
@@ -20,6 +20,7 @@ export interface CategoryGroup {
   bestFor?: string[]; // "Best for:" chips under the categories
   buttons?: CategoryGroupButton[];
   featured?: boolean; // tinted card, e.g. an upgrades / replacement card
+  split?: { title: string; text: string }; // sub-heading shown before this group, e.g. a brand line ("Q-SYS platform")
 }
 
 export interface CategoryGroupsData {
@@ -72,8 +73,14 @@ export default function CategoryGroups({ data, variant, subtitleClass, children 
 
         <div className={`mt-52 grid gap-3 ${cards ? "lg:grid-cols-2 lg:gap-4" : ""}`}>
           {data.data.map((group, i) => (
+            <Fragment key={i}>
+            {group.split && (
+              <div className={`flex flex-col gap-1 border-b border-[#efefef] pb-3 md:flex-row md:items-baseline md:gap-4 ${i > 0 ? "mt-6 lg:mt-8" : ""} ${cards ? "lg:col-span-2" : ""}`}>
+                <h3 className="text-24 font-medium tracking-[-3%] text-primary">{group.split.title}</h3>
+                <p className="text-16 text-paragraph">{group.split.text}</p>
+              </div>
+            )}
             <article
-              key={i}
               id={group.id}
               className={`group/card scroll-mt-4 overflow-hidden rounded-2xl border ${
                 group.featured ? "border-[#c7d9fb] bg-linear-to-b from-[#f2f2f9] to-[#f3f6ff]" : "border-[#efefef] bg-white"
@@ -152,6 +159,7 @@ export default function CategoryGroups({ data, variant, subtitleClass, children 
                 )}
               </div>
             </article>
+            </Fragment>
           ))}
         </div>
 

@@ -12,6 +12,7 @@ import FeatureGrid, { type FeatureGridData } from "./Sections/FeatureGrid";
 import OverviewBlock, { type OverviewData } from "./Sections/OverviewBlock";
 import ModelsTabs, {type ModelsData} from "./Sections/ModelsTabs";
 import EnquiryTabs from "@/app/components/common/Sections/EnquiryTabs";
+import PackageList, { type PackageListData } from "@/app/components/LogitechProduct/Sections/PackageList";
 import type { EnquiryTabsData } from "@/app/components/common/Sections/enquiry";
 import { footNote } from "./shared";
 
@@ -27,6 +28,7 @@ export interface LogitechProductData {
   overviewData: OverviewData; 
   focusData?: FeatureGridData; // optional second card grid after the overview (e.g. MAXHUB "Connection options")
   compareData?: CompareModelsData; // optional model comparison table before the specs
+  packageData?: PackageListData; // optional "in the box" icon list before the specs (Clevertouch pages)
   specsData: SpecGroupsDataType;
   modelsData?: ModelsData; // optional: pages without a models section skip it
   faqHeaderData: {
@@ -53,6 +55,7 @@ const Index = ({ data }: { data: LogitechProductData }) => {
     <OverviewBlock data={data.overviewData} /> 
     {data.focusData && <FeatureGrid data={data.focusData} variant={"defaultBorder"} subtitleClass="max-w-[52ch]" />}
     {data.compareData && <CompareModels data={data.compareData} variant={"defaultBorder"} subtitleClass="max-w-[52ch]" />}
+    {data.packageData && <PackageList data={data.packageData} />}
     <SpecGroups data={data.specsData} variant={"defaultBorder"} subtitleClass="max-w-[52ch]" />
     <FaqSection faqHeaderData={data.faqHeaderData} faqData={data.faqHeaderData.faqData} variant={"default"} />
     <RelatedProducts data={data.relatedData} variant={"defaultBorder"} subtitleClass="max-w-[52ch]" />
