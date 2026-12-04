@@ -1,0 +1,483 @@
+import type { LogitechProductData } from "@/app/components/CiscoProduct/Index";
+import { CT_IMG as IMG, CT_DATASHEETS as DS, ctCrumbs, ctSizes, ctHeroButtons, ctEnquiry } from "./shared";
+
+// Generated from the Clevertouch handoff: pages/store/interactive-displays/clevertouch/lux-for-enterprise-2/index.html
+export const luxForEnterprise2: LogitechProductData = {
+  slug: "lux-for-enterprise-2",
+  seo: {
+    title: "Clevertouch LUX for Enterprise 2 in Dubai | GS IT",
+    description: "Clevertouch LUX for Enterprise 2 from GS IT in Dubai. Google EDLA certified, Android 15, an 8-microphone array and 50 touch points in 65, 75 and 86 inch 4K.",
+  },
+  name: "Clevertouch LUX for Enterprise 2",
+  image: `${IMG}/front-view-of-the-clevertouch-lux-for-enterprise-2-showing.webp`,
+  heroData: {
+    crumbs: ctCrumbs("LUX for Enterprise 2"),
+    gallery: [
+      {
+        src: `${IMG}/front-view-of-the-clevertouch-lux-for-enterprise-2-showing.webp`,
+        alt: "Front view of the Clevertouch LUX for Enterprise 2 showing its home screen",
+      },
+      {
+        src: `${IMG}/angled-view-of-a-clevertouch-display-with-a-2024-inavation.webp`,
+        alt: "Angled view of a Clevertouch display with a 2024 InAVation Awards badge",
+      },
+      {
+        src: `${IMG}/lux-for-enterprise-2-in-65-75-and-86-inch-sizes.webp`,
+        alt: "LUX for Enterprise 2 in 65, 75 and 86 inch sizes",
+      },
+    ],
+    tag: "Interactive Display for Meeting & Collaboration Spaces",
+    heading: "Clevertouch\n LUX for Enterprise 2",
+    highlightLast: 4,
+    description: "Android 15 runs the display out of the box, and an optional Windows 11 PC module adds a second platform when a room needs one.",
+    keys: [
+      { label: "Platform", value: "Android 15, Google EDLA" },
+      { label: "Memory", value: "8GB RAM, 128GB storage" },
+      { label: "Touch", value: "50 points, 400Hz scan rate" },
+      { label: "Wireless", value: "WiFi 6E, Bluetooth 5.2" },
+    ],
+    models: ctSizes(["65″", "75″", "86″"]),
+    buttons: ctHeroButtons,
+  },
+  featuresData: {
+    tag: "Features",
+    heading: "Ready for Hybrid Calls\n & Hands-On Collaboration",
+    highlightLast: 3,
+    subhead: "LUX for Enterprise equips business spaces to handle everyday meetings and in-room teamwork with minimal friction.",
+    data: [
+      {
+        icon: "<path d=\"M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z\"/><path d=\"M8.5 12l2.5 2.5 4.5-5\"/>",
+        title: "Google EDLA Certified",
+        description: "Google Play, Google Workspace and Microsoft 365 apps open directly on the screen.",
+        highlight: true,
+      },
+      {
+        icon: "<rect x=\"9\" y=\"3\" width=\"6\" height=\"11\" rx=\"3\"/><path d=\"M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21M8.5 21h7\"/>",
+        title: "8-Microphone Array",
+        description: "Noise-cancelling microphones pick up voices across a 180° angle from as far as 8 metres away.",
+      },
+      {
+        icon: "<path d=\"M4 9h4l5-4v14l-5-4H4z\"/><path d=\"M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12\"/>",
+        title: "2.2-Channel Sound",
+        description: "Two 20W front-facing speakers and two 10W subwoofers are driven by a 95W amplifier.",
+      },
+      {
+        icon: "<rect x=\"5\" y=\"3\" width=\"14\" height=\"18\" rx=\"2\"/><path d=\"M9.5 9.5a3.5 3.5 0 0 1 0 5M12 8a6 6 0 0 1 0 8M14.5 6.5a8 8 0 0 1 0 11\"/>",
+        title: "NFC Profile Sign-In",
+        description: "Users tap a fob, card or device on the built-in reader to load their personal profile.",
+      },
+      {
+        icon: "<rect x=\"3\" y=\"9\" width=\"12\" height=\"6\" rx=\"3\"/><path d=\"M15 12h3M18 9v6M21 10.5v3\"/><path d=\"M6.5 12h5\"/>",
+        title: "Single-Cable USB-C",
+        description: "One front USB-C cable carries video, audio, touch and network with up to 100W charging.",
+      },
+      {
+        icon: "<rect x=\"3\" y=\"4\" width=\"18\" height=\"14\" rx=\"1.5\"/><path d=\"M7 8l3-1M7 11l6-2.5M8 21h8\"/><circle cx=\"16.5\" cy=\"13\" r=\"1.2\"/><circle cx=\"13\" cy=\"14.5\" r=\".8\"/>",
+        title: "Antibacterial Glass",
+        description: "Heat-tempered glass with a 0mm air gap is antibacterial and resists both glare and smudges.",
+      },
+    ],
+  },
+  overviewData: {
+    tag: "Overview",
+    heading: "Daily Sessions Made\n Simple on a Single Screen",
+    highlightLast: 5,
+    paragraphs: [
+      "On a typical day, the display moves between in-room workshops, hybrid calls and short team updates. Presenters write over any source and then send their notes by email or a QR code before the next group arrives.",
+    ],
+    checks: [
+      "An RK3588 processor with four A76 and four A55 cores runs Android apps at 4K resolution.",
+      "The home screen can show company branding, logos and news.",
+      "Settings and functionality can be locked down to keep the display configured as intended.",
+      "Two pen identities, palm rejection and pen-and-touch differentiation help keep writing accurate in group work.",
+    ],
+    image: `${IMG}/four-colleagues-in-a-meeting-room-looking-at-a-wall-mounted.webp`,
+    alt: "Four colleagues in a meeting room looking at a wall-mounted LUX for Enterprise 2 display",
+  },
+  focusData: {
+    tag: "Software",
+    heading: "Apps for Sharing,\n Signage & Fleet Control",
+    highlightLast: 4,
+    subhead: "Four Clevertouch apps and Google Play come ready on the display.",
+    imageFit: "cover",
+    columns: 4,
+    data: [
+      {
+        image: `${IMG}/lynx-whiteboard-activity-on-a-clevertouch-display-2.webp`,
+        alt: "LYNX Whiteboard activity on a Clevertouch display",
+        label: "Write",
+        title: "LYNX Whiteboard",
+        description: "Files open on any Clevertouch after signing in.",
+      },
+      {
+        image: `${IMG}/clevershare-app-on-a-laptop-and-a-phone-2.webp`,
+        alt: "CleverShare app on a laptop and a phone",
+        label: "Collaborate",
+        title: "CleverShare",
+        description: "Laptops, phones and tablets join with a code.",
+      },
+      {
+        image: `${IMG}/cleverlive-content-editor-on-a-laptop-2.webp`,
+        alt: "CleverLive content editor on a laptop",
+        label: "Signage",
+        title: "CleverLive",
+        description: "Cloud content is deployed to one or many screens.",
+      },
+      {
+        image: `${IMG}/clevermdm-dashboard-on-a-laptop-3.webp`,
+        alt: "CleverMDM dashboard on a laptop",
+        label: "Control",
+        title: "CleverMDM",
+        description: "Fleet updates and fixes are handled remotely by IT staff.",
+      },
+    ],
+    note: {
+      title: "Native Sharing Without an App",
+      text: "Phones, laptops and tablets can also share content to the screen through their own built-in sharing, so nothing needs to be downloaded first.",
+    },
+  },
+  packageData: {
+    tag: "Package Content",
+    heading: "Packed & Ready to Install",
+    highlightLast: 4,
+    layout: "two",
+    items: [
+      {
+        icon: "<rect x=\"3\" y=\"4\" width=\"18\" height=\"13\" rx=\"1.5\"/><path d=\"M8 21h8M12 17v4\"/>",
+        text: "LUX for Enterprise 2 display",
+      },
+      {
+        icon: "<path d=\"M4 20c0-6 4-6 8-8s8-2 8-8\"/><rect x=\"2\" y=\"18\" width=\"4\" height=\"4\" rx=\"1\"/><rect x=\"18\" y=\"2\" width=\"4\" height=\"4\" rx=\"1\"/>",
+        text: "3m HDMI cable",
+      },
+      {
+        icon: "<path d=\"M4 20c0-6 4-6 8-8s8-2 8-8\"/><rect x=\"2\" y=\"18\" width=\"4\" height=\"4\" rx=\"1\"/><rect x=\"18\" y=\"2\" width=\"4\" height=\"4\" rx=\"1\"/>",
+        text: "3m USB cable (A-B)",
+      },
+      {
+        icon: "<path d=\"M4 20c0-6 4-6 8-8s8-2 8-8\"/><rect x=\"2\" y=\"18\" width=\"4\" height=\"4\" rx=\"2\"/><rect x=\"18\" y=\"2\" width=\"4\" height=\"4\" rx=\"2\"/>",
+        text: "1.5m USB-C cable",
+      },
+      {
+        icon: "<path d=\"M9 3v5M15 3v5M7 8h10v4a5 5 0 0 1-10 0z\"/><path d=\"M12 17v4\"/>",
+        text: "3m regional power cable",
+      },
+      {
+        icon: "<rect x=\"8\" y=\"2\" width=\"8\" height=\"20\" rx=\"3\"/><circle cx=\"12\" cy=\"7\" r=\"1.5\"/><path d=\"M10.5 12h3M10.5 15h3\"/>",
+        text: "Remote control",
+      },
+      {
+        icon: "<rect x=\"3\" y=\"8\" width=\"16\" height=\"8\" rx=\"1.5\"/><path d=\"M19 10.5h2v3h-2M6.5 12h3M8 10.5v3\"/>",
+        text: "2 batteries for the remote",
+      },
+      {
+        icon: "<path d=\"M4 20l4-1 11-11-3-3L5 16z\"/><path d=\"M14 6l3 3\"/>",
+        text: "2 Super Cool Stylus 2.0 pens",
+      },
+      { icon: "<path d=\"M7 3h7l4 4v14H7z\"/><path d=\"M14 3v4h4M9.5 12h6M9.5 16h6\"/>", text: "User guide" },
+      {
+        icon: "<path d=\"M7 3h7l4 4v14H7z\"/><path d=\"M14 3v4h4M10 13l1.5 1.5L15 11\"/>",
+        text: "Quick install guide",
+      },
+      {
+        icon: "<path d=\"M5 10a10 10 0 0 1 14 0M7.8 13a6 6 0 0 1 8.4 0\"/><rect x=\"9\" y=\"16\" width=\"6\" height=\"5\" rx=\"1\"/>",
+        text: "WiFi Module 2.0 + WAP",
+      },
+      {
+        icon: "<rect x=\"3\" y=\"6\" width=\"18\" height=\"12\" rx=\"2\"/><path d=\"M14 10a3 3 0 0 1 0 4M16.5 8.5a5.5 5.5 0 0 1 0 7\"/>",
+        text: "NFC card",
+      },
+    ],
+  },
+  specsData: {
+    tag: "Specifications",
+    heading: "Detailed Figures\n for Planning & Installation",
+    highlightLast: 4,
+    subhead: "Panel sizes, port counts and power ratings help you match the display to each room and its existing equipment. Weights and VESA patterns are listed for each size.",
+    datasheet: { text: "Download datasheet (PDF)", href: `${DS}/clevertouch-lux-for-enterprise-2-datasheet.pdf` },
+    columns: [
+      [
+        {
+          title: "Display",
+          open: true,
+          rows: [
+            { label: "Diagonal sizes", value: "65″ 4K, 75″ 4K, 86″ 4K" },
+            { label: "Screen type", value: "LCD" },
+            { label: "Resolution", value: "4K UHD (3840 × 2160) at 60Hz" },
+            { label: "Refresh rate", value: "60Hz" },
+            { label: "Aspect ratio", value: "16:9" },
+            { label: "Display colours", value: "1.07 billion (10-bit)" },
+            { label: "Response time", value: "5ms" },
+            { label: "Viewing angle", value: "178°" },
+            { label: "Brightness", value: "500 cd/m²" },
+            { label: "Contrast ratio", value: "5500:1" },
+            { label: "Dynamic contrast ratio", value: "6000:1" },
+            { label: "DC dimming (flicker-free)", value: "Yes" },
+            { label: "NTSC", value: "72%" },
+            { label: "Life of screen", value: "50,000 hours" },
+          ],
+        },
+        {
+          title: "Glass & Surface",
+          rows: [
+            { label: "Glass hardness", value: "AG tempered glass, Mohs level 7" },
+            { label: "Glass thickness", value: "3mm" },
+            {
+              label: "Glass type",
+              value: "Low parallax 0mm air gap, heat-tempered, anti-glare and anti-smudge Super Glide Surface",
+            },
+            { label: "Antibacterial glass", value: "Yes" },
+            { label: "Antibacterial power button", value: "Yes" },
+          ],
+        },
+        {
+          title: "Touch & Writing",
+          rows: [
+            { label: "Writing technology", value: "High precision IR with material classification sensor" },
+            { label: "Continuous touch points", value: "50" },
+            { label: "Touch resolution", value: "32768 × 32768" },
+            { label: "Response time", value: "≤2.5ms" },
+            { label: "Touch accuracy", value: "±1mm" },
+            { label: "Minimum object size", value: "2mm" },
+            { label: "Scan rate", value: "≥400Hz" },
+            { label: "Tracking rate", value: "≥1m/s" },
+            { label: "Touch tools", value: "Finger, passive pen, opaque objects" },
+            { label: "Simultaneous writing", value: "Yes" },
+            { label: "Pens included", value: "2 (dual recognition Super Cool Stylus 2.0)" },
+            { label: "Pen tip diameter", value: "3mm / 7mm" },
+            { label: "Pen identities", value: "2" },
+            { label: "Pen & touch differentiation", value: "Yes" },
+            { label: "Palm rejection", value: "Yes" },
+            { label: "Pen holder", value: "Integrated magnetic pen holders" },
+            { label: "Annotation over any source", value: "Yes" },
+            { label: "Ink in tools", value: "Yes, LYNX" },
+            { label: "Touch compatibility", value: "Windows 11, Linux, Mac, Android, Chrome" },
+            { label: "Gestures & edge swipes", value: "Windows supported; macOS with an additional driver" },
+          ],
+        },
+        {
+          title: "Computing",
+          rows: [
+            { label: "Operating system", value: "Android 15" },
+            { label: "System version", value: "Lux 13" },
+            { label: "Interface", value: "Integrated Lux 2 UI" },
+            { label: "Main board", value: "RK3588" },
+            { label: "CPU", value: "Quad-core A76 + quad-core A55" },
+            { label: "GPU", value: "Mali G610 MC4" },
+            { label: "RAM", value: "8GB" },
+            { label: "Internal storage", value: "128GB" },
+            { label: "System architecture", value: "64-bit" },
+            { label: "Android resolution", value: "4K" },
+            { label: "Google certification", value: "EDLA (Enterprise Device Licence Agreement)" },
+            { label: "Google Play Store apps", value: "Yes (certified)" },
+            { label: "Microsoft apps", value: "Yes (certified)" },
+            { label: "Google cloud services", value: "Yes (certified)" },
+            { label: "OPS PC", value: "Optional Intel Windows 11 Pro i5 or i7 module" },
+          ],
+        },
+        {
+          title: "Audio",
+          rows: [
+            { label: "Speakers", value: "2 × 20W front-facing + 2 × 10W subwoofer, bass-enhanced" },
+            { label: "Sound channels", value: "2.2" },
+            { label: "Amplifier power", value: "95W" },
+            { label: "Super wide sound", value: "Yes" },
+            { label: "Microphone", value: "8-element line array, noise-cancelling" },
+            { label: "Sound pickup angle", value: "180°" },
+            { label: "Sound pickup distance", value: "8m" },
+            { label: "Frequency domain", value: "32kHz" },
+            { label: "Audio out", value: "Yes" },
+            { label: "S/PDIF / fibre", value: "Yes" },
+          ],
+        },
+        {
+          title: "Power & Environment",
+          rows: [
+            { label: "Power requirements", value: "100–240V ~ 50/60Hz, 3.5A" },
+            { label: "Power consumption (normal)", value: "89.08W (65″), 103.34W (75″), 116.75W (86″)" },
+            { label: "Power consumption (standby)", value: "≤0.3W" },
+            { label: "Fanless design", value: "Yes, ultra quiet" },
+            { label: "Operating temperature", value: "0 to 40 °C" },
+            { label: "Storage temperature", value: "−20 to 60 °C" },
+            { label: "Humidity", value: "10% to 90% RH (operating and storage)" },
+            { label: "Altitude", value: "Below 5000 metres" },
+          ],
+        },
+      ],
+      [
+        {
+          title: "Connectivity",
+          open: true,
+          rows: [
+            { label: "HDMI in", value: "3" },
+            { label: "HDMI out", value: "1" },
+            { label: "DisplayPort in", value: "1" },
+            { label: "USB-C (video, audio, touch & network)", value: "1 front with 100W charging; 1 side" },
+            { label: "USB-C (data)", value: "1 top, for a top-mounted camera" },
+            { label: "USB-C out", value: "1 (video, audio, touch and network)" },
+            { label: "USB-A 3.0", value: "4 (2 front, 2 side)" },
+            { label: "USB-A 2.0", value: "3" },
+            { label: "USB touch (type B)", value: "3" },
+            { label: "Total touch out ports", value: "3" },
+            { label: "LAN in / out (RJ45)", value: "1 / 1" },
+            { label: "RS-232", value: "1" },
+            { label: "Audio in", value: "1" },
+            { label: "Optical out", value: "1" },
+            { label: "Headphone", value: "1 (3.5mm)" },
+            { label: "OPS slot", value: "1 (Intel spec, 80-pin)" },
+            { label: "Wake-on-LAN", value: "Yes" },
+            { label: "NFC reader / writer", value: "Integrated" },
+            { label: "Proximity sensor", value: "Yes" },
+            { label: "Camera", value: "Optional extra" },
+          ],
+        },
+        {
+          title: "Wireless",
+          rows: [
+            { label: "WiFi generation", value: "WiFi 6E" },
+            { label: "WiFi standard", value: "IEEE 802.11a/b/g/n/ac/ax, 2 × 2 MIMO, 2.4 and 5GHz (hotspot only)" },
+            { label: "Wireless adapter", value: "WiFi Module 2.0 + WAP (included)" },
+            { label: "Bluetooth", value: "5.2" },
+          ],
+        },
+        {
+          title: "Built-In Apps & Features",
+          rows: [
+            {
+              label: "Clevertouch apps",
+              value: "LYNX Whiteboard, CleverShare, CleverLive, CleverMDM, CleverLauncher, LynxShare, LynxCloud",
+            },
+            { label: "CleverShare", value: "Free for the life of the screen, with touch back" },
+            { label: "Remote management (CleverMDM)", value: "Yes, one-year licence included at no extra cost" },
+            { label: "Embedded digital signage", value: "Yes" },
+            { label: "Embedded room booking", value: "Yes" },
+            { label: "Alerts & announcements", value: "Yes" },
+            { label: "Personalised account profiles", value: "Yes" },
+            { label: "Cloud account access", value: "OneDrive, Google Drive, LYNX Cloud" },
+            { label: "Whiteboard annotation", value: "Yes" },
+            { label: "Email out from the touchscreen", value: "Yes" },
+            { label: "QR code for saving work", value: "Yes" },
+            { label: "Over-the-air updates", value: "Yes" },
+            {
+              label: "Built-in tools",
+              value: "Whiteboard, Annotate, Timer, Media Players, Browser, PDF Reader, Screen Record, Spinner, Voting, Maths Tools",
+            },
+            { label: "App store", value: "Google Play" },
+          ],
+        },
+        {
+          title: "Physical",
+          rows: [
+            {
+              label: "Panel dimensions",
+              value: "1488 × 916 × 86mm (65″), 1709 × 1039 × 86mm (75″), 1957 × 1178 × 99mm (86″)",
+            },
+            {
+              label: "Packed dimensions",
+              value: "1628 × 185 × 1020mm (65″), 1863 × 225 × 1155mm (75″), 2110 × 225 × 1304mm (86″)",
+            },
+            { label: "Net weight", value: "37.90kg (65″), 49.95kg (75″), 61.25kg (86″)" },
+            { label: "Packed weight", value: "44.5kg (65″), 59.9kg (75″), 72.8kg (86″)" },
+            { label: "VESA mount", value: "600 × 400mm (65″), 800 × 400mm (75″), 800 × 600mm (86″)" },
+          ],
+        },
+        {
+          title: "Compliance & Warranty",
+          rows: [
+            { label: "Regulatory certifications", value: "CE, FCC, UL, Energy Star, EEC" },
+            { label: "Clevertouch certifications", value: "Cyber Essentials; BSI ISO 9001, ISO 14001 and ISO 27001" },
+            { label: "Warranty", value: "5 years as standard, with an optional 7-year warranty" },
+          ],
+        },
+      ],
+    ],
+  },
+  faqHeaderData: {
+    tag: "FAQs",
+    heading: "LUX for Enterprise 2: Common Questions",
+    highlightLast: 2,
+    faqData: [
+      {
+        question: "Is LUX for Enterprise 2 Google certified?",
+        answer: "Yes, it is Google EDLA certified. Beyond certified app access, Clevertouch notes that EDLA brings password protection, two-step authentication, data encryption and the option to wipe or lock the display remotely if it is lost or stolen.",
+      },
+      {
+        question: "Does the display have a built-in camera?",
+        answer: "No, a camera is sold as an optional extra. A USB-C port on the top edge supports data transfer for a top-mounted camera, and GS IT can advise on a compatible model.",
+      },
+      {
+        question: "Can Windows run on the display?",
+        answer: "Yes, once an Intel Windows 11 Pro OPS module with an i5 or i7 processor is fitted in the 80-pin slot. Users can then switch between Android and PC mode, or turn Android off and work on the PC alone. The module is purchased separately.",
+      },
+      {
+        question: "Which meeting platforms can be used with it?",
+        answer: "Clevertouch lists support for platform-based solutions from Microsoft, Zoom, Google and others. The display also works for Bring Your Own Meeting and Bring Your Own Device setups, with wireless control of the connected laptop from the screen.",
+      },
+      {
+        question: "What wired connections are available?",
+        answer: "There are three HDMI inputs, one HDMI output, a DisplayPort input and four USB-C ports, one of them a USB-C output. It also has four USB-A 3.0, three USB-A 2.0 and three USB touch ports, plus LAN in and out, RS-232, audio in, optical out and a headphone jack.",
+      },
+      {
+        question: "Is CleverMDM licensed with the display?",
+        answer: "Yes. A one-year CleverMDM licence is included at no extra cost, so remote management can start as soon as the display is installed. Over-the-air updates are supported too, and GS IT can explain renewal options for later years.",
+      },
+      {
+        question: "Can the screen display signage or alerts between sessions?",
+        answer: "Yes. Embedded digital signage through CleverLive can show organisation-wide content and custom screensavers, and one-touch alerts broadcast urgent messages from a computer, tablet or phone. Room booking is built in too.",
+      },
+      {
+        question: "What should installers know about mounting?",
+        answer: "The 65″ model takes a 600 × 400mm VESA mount, the 75″ an 800 × 400mm mount and the 86″ an 800 × 600mm mount. Without packaging, they weigh 37.90kg, 49.95kg and 61.25kg. Mounting hardware is not listed in the box.",
+      },
+      {
+        question: "How much power does the display draw?",
+        answer: "Normal consumption is 89.08W for the 65″, 103.34W for the 75″ and 116.75W for the 86″. In standby, each size uses 0.3W or less, and the fanless design keeps the display quiet while it runs.",
+      },
+      {
+        question: "What warranty does Clevertouch provide?",
+        answer: "Clevertouch lists a five-year warranty as standard, with an optional seven-year warranty. Contact GS IT to confirm the cover and extension terms that apply to orders in the UAE.",
+      },
+    ],
+  },
+  relatedData: {
+    tag: "Related Products",
+    heading: "Other Models Worth\n Comparing Before You Buy",
+    highlightLast: 4,
+    subhead: "These Clevertouch displays differ in platform, interface and feature set, which can help you build a shortlist.",
+    linkLabel: "View product",
+    columns: 5,
+    items: [
+      {
+        title: "Pro Series 3",
+        image: `${IMG}/clevertouch-pro-series-3-interactive-display-3.webp`,
+        href: "/store/interactive-displays/clevertouch/pro-series-3",
+      },
+      {
+        title: "IMPACT Lux 2",
+        image: `${IMG}/clevertouch-impact-lux-2-interactive-display-3.webp`,
+        href: "/store/interactive-displays/clevertouch/impact-lux-2",
+      },
+      {
+        title: "CORE by Clevertouch",
+        image: `${IMG}/core-by-clevertouch-interactive-display-3.webp`,
+        href: "/store/interactive-displays/clevertouch/core",
+      },
+      {
+        title: "Clevertouch Edge",
+        image: `${IMG}/clevertouch-edge-interactive-display-4.webp`,
+        href: "/store/interactive-displays/clevertouch/edge",
+      },
+      {
+        title: "Clevertouch SECURE",
+        image: `${IMG}/clevertouch-secure-interactive-display-3.webp`,
+        href: "/store/interactive-displays/clevertouch/secure",
+      },
+    ],
+  },
+  enquiry: ctEnquiry({
+    tag: "Enquiry",
+    heading: "Talk to GS IT About\n LUX for Enterprise 2",
+    highlightLast: 4,
+    text: "Share a few details, and a GS IT specialist will get in touch to discuss sizes, availability and the setup you have in mind.",
+  }, ["65″", "75″", "86″"]),
+};

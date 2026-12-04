@@ -5,8 +5,8 @@ import ContactForm from "./ContactForm";
 import { intro, office, socials } from "./data";
 
 // Blue heading gradient used on this page ("Contact Us", "Social")
-const gradient = "bg-linear-to-r from-[#114a9f] to-[#6d9be3] bg-clip-text text-transparent";
-const heading = "text-[34px] font-normal leading-[1.15] tracking-[-0.03em] lg:text-[46px] 3xl:text-[56px]";
+const gradient = "bg-linear-to-r from-[#114a9f] to-[#6d9be3] bg-clip-text pe-[1px] text-transparent";
+const heading = "text-[34px] font-normal leading-[1.15] tracking-[-0.03em] lg:text-[46px] 3xl:text-[56px] ";
 const iconBox = "grid size-8 shrink-0 place-items-center rounded-md bg-[#eef5ff] text-primary";
 const textLink = "text-primary underline underline-offset-4 hover:no-underline";
 

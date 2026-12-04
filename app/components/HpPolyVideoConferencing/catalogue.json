@@ -1,0 +1,634 @@
+{
+  "products": [
+    {
+      "id": "studio-x32",
+      "type": [
+        "aio"
+      ],
+      "platform": [
+        "teams",
+        "zoom",
+        "meet"
+      ],
+      "room": [
+        "huddle",
+        "small"
+      ],
+      "tag": "All-in-one video bar",
+      "title": "HP Poly Studio X32",
+      "text": "All-in-one video bar for small rooms, with meeting apps built in.",
+      "pills": [
+        "Teams",
+        "Zoom",
+        "Google Meet"
+      ],
+      "roomsLabel": "Rooms",
+      "rooms": "Huddle, Small",
+      "specs": [
+        {
+          "label": "Camera",
+          "value": "20 MP 4K, 120° field of view"
+        },
+        {
+          "label": "Runs",
+          "value": "Teams Rooms, Zoom Rooms, Google Meet"
+        }
+      ],
+      "image": "/assets/images/hp-poly/hp-poly-studio-x32.webp",
+      "alt": "HP Poly Studio X32 all-in-one video bar"
+    },
+    {
+      "id": "studio-x52",
+      "type": [
+        "aio"
+      ],
+      "platform": [
+        "teams",
+        "zoom",
+        "meet"
+      ],
+      "room": [
+        "small",
+        "medium"
+      ],
+      "tag": "All-in-one video bar",
+      "title": "HP Poly Studio X52",
+      "text": "All-in-one video bar for medium rooms, no PC needed.",
+      "pills": [
+        "Teams",
+        "Zoom",
+        "Google Meet"
+      ],
+      "roomsLabel": "Rooms",
+      "rooms": "Small, Medium",
+      "specs": [
+        {
+          "label": "Camera",
+          "value": "20 MP 4K, 95° field of view"
+        },
+        {
+          "label": "Runs",
+          "value": "Teams Rooms, Zoom Rooms, Google Meet"
+        }
+      ],
+      "image": "/assets/images/hp-poly/hp-poly-studio-x52.webp",
+      "alt": "HP Poly Studio X52 all-in-one video bar"
+    },
+    {
+      "id": "studio-x72",
+      "type": [
+        "aio"
+      ],
+      "platform": [
+        "teams",
+        "zoom",
+        "meet"
+      ],
+      "room": [
+        "medium",
+        "large"
+      ],
+      "tag": "All-in-one video bar",
+      "title": "HP Poly Studio X72",
+      "text": "Dual-camera all-in-one video bar for large rooms.",
+      "pills": [
+        "Teams",
+        "Zoom",
+        "Google Meet"
+      ],
+      "roomsLabel": "Rooms",
+      "rooms": "Medium, Large",
+      "specs": [
+        {
+          "label": "Camera",
+          "value": "Dual 4K, 120° and 70° fields of view"
+        },
+        {
+          "label": "Runs",
+          "value": "Teams Rooms, Zoom Rooms, Google Meet"
+        }
+      ],
+      "image": "/assets/images/hp-poly/hp-poly-studio-x72.webp",
+      "alt": "HP Poly Studio X72 dual-camera video bar"
+    },
+    {
+      "id": "studio-v12",
+      "type": [
+        "usb"
+      ],
+      "platform": [
+        "byod"
+      ],
+      "room": [
+        "huddle",
+        "small"
+      ],
+      "tag": "USB video bar",
+      "title": "HP Poly Studio V12",
+      "text": "Compact USB video bar for small rooms and laptop-led meetings.",
+      "pills": [
+        "BYOD / USB"
+      ],
+      "roomsLabel": "Rooms",
+      "rooms": "Huddle, Small",
+      "specs": [
+        {
+          "label": "Camera",
+          "value": "20 MP 4K, 120° field of view"
+        },
+        {
+          "label": "Connects",
+          "value": "USB to a laptop or room PC"
+        }
+      ],
+      "image": "/assets/images/hp-poly/hp-poly-studio-v12.webp",
+      "alt": "HP Poly Studio V12 USB video bar"
+    },
+    {
+      "id": "studio-v52",
+      "type": [
+        "usb"
+      ],
+      "platform": [
+        "byod"
+      ],
+      "room": [
+        "small",
+        "medium"
+      ],
+      "tag": "USB video bar",
+      "title": "HP Poly Studio V52",
+      "text": "USB video bar for medium rooms, or paired with Studio Room Compute.",
+      "pills": [
+        "BYOD / USB"
+      ],
+      "roomsLabel": "Rooms",
+      "rooms": "Small, Medium",
+      "specs": [
+        {
+          "label": "Camera",
+          "value": "20 MP 4K, 95° field of view"
+        },
+        {
+          "label": "Connects",
+          "value": "USB to a laptop or room PC"
+        }
+      ],
+      "image": "/assets/images/hp-poly/hp-poly-studio-v52.webp",
+      "alt": "HP Poly Studio V52 USB video bar"
+    },
+    {
+      "id": "studio-v72",
+      "type": [
+        "usb"
+      ],
+      "platform": [
+        "byod"
+      ],
+      "room": [
+        "medium",
+        "large"
+      ],
+      "tag": "USB video bar",
+      "title": "HP Poly Studio V72",
+      "text": "Dual-camera USB video bar for large rooms.",
+      "pills": [
+        "BYOD / USB"
+      ],
+      "roomsLabel": "Rooms",
+      "rooms": "Medium, Large",
+      "specs": [
+        {
+          "label": "Camera",
+          "value": "Dual 4K, 120° and 70° fields of view"
+        },
+        {
+          "label": "Connects",
+          "value": "USB to a laptop or room PC"
+        }
+      ],
+      "image": "/assets/images/hp-poly/hp-poly-studio-v72.webp",
+      "alt": "HP Poly Studio V72 dual-camera USB video bar"
+    },
+    {
+      "id": "studio-usb",
+      "type": [
+        "usb"
+      ],
+      "platform": [
+        "byod"
+      ],
+      "room": [
+        "huddle",
+        "small"
+      ],
+      "tag": "USB video bar",
+      "title": "HP Poly Studio",
+      "text": "USB video bar with stereo speakers and an optional table microphone.",
+      "pills": [
+        "BYOD / USB"
+      ],
+      "roomsLabel": "Rooms",
+      "rooms": "Huddle, Small",
+      "specs": [
+        {
+          "label": "Audio",
+          "value": "Stereo speakers, optional table mic"
+        },
+        {
+          "label": "Connects",
+          "value": "USB to a laptop or room PC"
+        }
+      ],
+      "image": "/assets/images/hp-poly/hp-poly-studio-usb.webp",
+      "alt": "HP Poly Studio USB video bar"
+    },
+    {
+      "id": "studio-r30",
+      "type": [
+        "usb"
+      ],
+      "platform": [
+        "byod"
+      ],
+      "room": [
+        "huddle",
+        "small"
+      ],
+      "tag": "USB video bar",
+      "title": "HP Poly Studio R30",
+      "text": "Entry USB video bar for small conference spaces.",
+      "pills": [
+        "BYOD / USB"
+      ],
+      "roomsLabel": "Rooms",
+      "rooms": "Huddle, Small",
+      "specs": [
+        {
+          "label": "Mounting",
+          "value": "Monitor clamp included"
+        },
+        {
+          "label": "R30+ adds",
+          "value": "Bluetooth remote and USB hub"
+        }
+      ],
+      "image": "/assets/images/hp-poly/hp-poly-studio-r30.webp",
+      "alt": "HP Poly Studio R30 USB video bar"
+    },
+    {
+      "id": "studio-5-room-compute-teams",
+      "type": [
+        "modular"
+      ],
+      "platform": [
+        "teams"
+      ],
+      "room": [
+        "small",
+        "medium",
+        "large"
+      ],
+      "tag": "Modular room system",
+      "title": "HP Poly Studio 5 Room Compute",
+      "text": "Windows room PC for Microsoft Teams Rooms, paired with a Studio V bar or camera.",
+      "pills": [
+        "Teams"
+      ],
+      "roomsLabel": "Rooms",
+      "rooms": "Small, Medium, Large",
+      "specs": [
+        {
+          "label": "Processor",
+          "value": "Intel Core Ultra 5"
+        },
+        {
+          "label": "Runs",
+          "value": "Microsoft Teams Rooms on Windows"
+        }
+      ],
+      "image": "/assets/images/hp-poly/hp-poly-studio-5-room-compute.webp",
+      "alt": "HP Poly Studio 5 Room Compute for Microsoft Teams Rooms"
+    },
+    {
+      "id": "studio-7-room-compute",
+      "type": [
+        "modular"
+      ],
+      "platform": [
+        "teams",
+        "zoom"
+      ],
+      "room": [
+        "small",
+        "medium",
+        "large"
+      ],
+      "tag": "Modular room system",
+      "title": "HP Poly Studio 7 Room Compute",
+      "text": "Higher-performance Windows room PC, in Teams Rooms and Zoom Rooms editions.",
+      "pills": [
+        "Teams",
+        "Zoom"
+      ],
+      "roomsLabel": "Rooms",
+      "rooms": "Small, Medium, Large",
+      "specs": [
+        {
+          "label": "Processor",
+          "value": "Intel Core Ultra 7"
+        },
+        {
+          "label": "Editions",
+          "value": "Microsoft Teams Rooms or Zoom Rooms"
+        }
+      ],
+      "image": "/assets/images/hp-poly/hp-poly-studio-7-room-compute.webp",
+      "alt": "HP Poly Studio 7 Room Compute"
+    },
+    {
+      "id": "studio-g62",
+      "type": [
+        "modular"
+      ],
+      "platform": [
+        "teams",
+        "zoom",
+        "meet"
+      ],
+      "room": [
+        "medium",
+        "large"
+      ],
+      "tag": "Modular room system",
+      "title": "HP Poly Studio G62",
+      "text": "Android modular system that connects cameras, microphones and third-party AV.",
+      "pills": [
+        "Teams",
+        "Zoom",
+        "Google Meet"
+      ],
+      "roomsLabel": "Rooms",
+      "rooms": "Medium, Large",
+      "specs": [
+        {
+          "label": "Power",
+          "value": "PoE+"
+        },
+        {
+          "label": "Microphones",
+          "value": "Up to 8 Studio A2 table mics"
+        }
+      ],
+      "image": "/assets/images/hp-poly/hp-poly-studio-g62.webp",
+      "alt": "HP Poly Studio G62 modular video conferencing system"
+    },
+    {
+      "id": "g7500",
+      "type": [
+        "modular"
+      ],
+      "platform": [
+        "teams",
+        "zoom",
+        "meet"
+      ],
+      "room": [
+        "large"
+      ],
+      "tag": "Modular room system",
+      "title": "HP Poly G7500",
+      "text": "Modular system for large conference rooms and boardrooms.",
+      "pills": [
+        "Teams",
+        "Zoom",
+        "Google Meet"
+      ],
+      "roomsLabel": "Rooms",
+      "rooms": "Large",
+      "specs": [
+        {
+          "label": "Pairs with",
+          "value": "Studio E70 or E60 camera, TC10 or TC8"
+        },
+        {
+          "label": "Platforms",
+          "value": "Teams and Zoom certified, Google Meet compatible"
+        }
+      ],
+      "image": "/assets/images/hp-poly/hp-poly-g7500.webp",
+      "alt": "HP Poly G7500 modular video conferencing system"
+    },
+    {
+      "id": "studio-e70",
+      "type": [
+        "camera"
+      ],
+      "platform": [],
+      "room": [
+        "large"
+      ],
+      "tag": "Camera",
+      "title": "HP Poly Studio E70",
+      "text": "Dual-lens smart camera for large meeting rooms.",
+      "pills": [],
+      "roomsLabel": "Rooms",
+      "rooms": "Large",
+      "specs": [
+        {
+          "label": "Sensors",
+          "value": "Dual 20 MP 4K"
+        },
+        {
+          "label": "Privacy",
+          "value": "Electronic privacy shutter"
+        }
+      ],
+      "image": "/assets/images/hp-poly/hp-poly-studio-e70.webp",
+      "alt": "HP Poly Studio E70 dual-lens smart camera"
+    },
+    {
+      "id": "studio-e60",
+      "type": [
+        "camera"
+      ],
+      "platform": [],
+      "room": [
+        "large"
+      ],
+      "tag": "Camera",
+      "title": "HP Poly Studio E60",
+      "text": "Smart PTZ camera for long tables, training rooms and boardrooms.",
+      "pills": [],
+      "roomsLabel": "Rooms",
+      "rooms": "Large",
+      "specs": [
+        {
+          "label": "Zoom",
+          "value": "12x optical"
+        },
+        {
+          "label": "Sensors",
+          "value": "4K"
+        }
+      ],
+      "image": "/assets/images/hp-poly/hp-poly-studio-e60.webp",
+      "alt": "HP Poly Studio E60 PTZ camera"
+    },
+    {
+      "id": "studio-a2-table-microphone",
+      "type": [
+        "audio"
+      ],
+      "platform": [],
+      "room": [
+        "medium",
+        "large"
+      ],
+      "tag": "Microphone",
+      "title": "HP Poly Studio A2 Table Microphone",
+      "text": "Daisy-chained table microphone that extends pickup on longer tables.",
+      "pills": [],
+      "roomsLabel": "Rooms",
+      "rooms": "Medium, Large",
+      "specs": [
+        {
+          "label": "Elements",
+          "value": "Four-element, multi-directional"
+        },
+        {
+          "label": "Chaining",
+          "value": "Up to 8 with the Studio G62"
+        }
+      ],
+      "image": "/assets/images/hp-poly/hp-poly-studio-a2-table-microphone.webp",
+      "alt": "HP Poly Studio A2 table microphone"
+    },
+    {
+      "id": "studio-a2-audio-bridge",
+      "type": [
+        "audio"
+      ],
+      "platform": [],
+      "room": [
+        "large"
+      ],
+      "tag": "Audio",
+      "title": "HP Poly Studio A2 Audio Bridge",
+      "text": "Plug-and-play audio hub for rooms with many microphones.",
+      "pills": [],
+      "roomsLabel": "Rooms",
+      "rooms": "Large",
+      "specs": [
+        {
+          "label": "Inputs",
+          "value": "Up to 32 audio channels"
+        }
+      ],
+      "image": "/assets/images/hp-poly/hp-poly-studio-a2-audio-bridge.webp",
+      "alt": "HP Poly Studio A2 Audio Bridge"
+    },
+    {
+      "id": "ceiling-microphone-array",
+      "type": [
+        "audio"
+      ],
+      "platform": [],
+      "room": [
+        "large"
+      ],
+      "tag": "Microphone",
+      "title": "HP Poly Ceiling Microphone Array",
+      "text": "Ceiling microphone that keeps the table clear in large rooms.",
+      "pills": [],
+      "roomsLabel": "Rooms",
+      "rooms": "Large",
+      "specs": [
+        {
+          "label": "Mounting",
+          "value": "Ceiling"
+        }
+      ],
+      "image": "/assets/images/hp-poly/hp-poly-ceiling-microphone-array.webp",
+      "alt": "HP Poly ceiling microphone array"
+    },
+    {
+      "id": "tc10",
+      "type": [
+        "control"
+      ],
+      "platform": [],
+      "room": [
+        "small",
+        "medium",
+        "large"
+      ],
+      "tag": "Touch controller",
+      "title": "HP Poly TC10",
+      "text": "10-inch panel that works as a meeting controller or a room scheduler.",
+      "pills": [],
+      "roomsLabel": "Rooms",
+      "rooms": "Small, Medium, Large",
+      "specs": [
+        {
+          "label": "Screen",
+          "value": "10-inch touch"
+        },
+        {
+          "label": "Modes",
+          "value": "Meeting control or room scheduling"
+        }
+      ],
+      "image": "/assets/images/hp-poly/hp-poly-tc10.webp",
+      "alt": "HP Poly TC10 touch controller"
+    },
+    {
+      "id": "tc8",
+      "type": [
+        "control"
+      ],
+      "platform": [],
+      "room": [
+        "small",
+        "medium",
+        "large"
+      ],
+      "tag": "Touch controller",
+      "title": "HP Poly TC8",
+      "text": "Table touch controller for the Studio X family and G7500.",
+      "pills": [],
+      "roomsLabel": "Rooms",
+      "rooms": "Small, Medium, Large",
+      "specs": [
+        {
+          "label": "Works with",
+          "value": "Studio X family, G7500"
+        }
+      ],
+      "image": "/assets/images/hp-poly/hp-poly-tc8.webp",
+      "alt": "HP Poly TC8 touch controller"
+    }
+  ],
+  "faq": [
+    {
+      "question": "What is the difference between HP Poly Studio X and Studio V?",
+      "answer": "Studio X video bars run Microsoft Teams Rooms, Zoom Rooms or Google Meet on the bar itself, so the room needs no PC. Studio V bars connect over USB to a laptop or a room PC, which runs the meeting. Studio V suits BYOD rooms and Windows Teams Rooms built on Studio Room Compute."
+    },
+    {
+      "question": "Which HP Poly video bar fits my room size?",
+      "answer": "As a starting point, the X32 or V12 suits huddle and small rooms, the X52 or V52 suits medium rooms, and the X72 or V72 suits large rooms. Long boardroom tables usually need a G7500 or Studio G62 with extra microphones and a PTZ camera. We confirm the fit during the room survey."
+    },
+    {
+      "question": "Do HP Poly video bars work with Google Meet?",
+      "answer": "Yes. HP Poly Studio X video bars support Google Meet as a built-in meeting app alongside Microsoft Teams Rooms and Zoom Rooms, and Studio V bars work with Google Meet over USB."
+    },
+    {
+      "question": "Are the older Studio X30, X50 and X70 still available?",
+      "answer": "HP Poly now offers the Studio X32, X52 and X72 for the same room sizes. We recommend the current models for new rooms and can keep your existing X30, X50 and X70 bars running under support until they are due for replacement."
+    },
+    {
+      "question": "Can we manage all our HP Poly rooms centrally?",
+      "answer": "Yes. HP Poly Lens is a cloud console that shows every HP Poly video bar, controller and phone in one place. Your IT team can push firmware, change settings and see which rooms are online and how often they are used, without visiting each room."
+    }
+  ]
+}
