@@ -24,12 +24,12 @@ export default function Handover({ data }: { data: HandoverData }) {
         <div className="mt-8 grid grid-cols-1 items-start gap-8 lg:mt-12 lg:grid-cols-[1.25fr_1fr] lg:gap-12 2xl:mt-14 2xl:gap-16">
           <div>
             {/* Tested with you */}
-            <div className="rounded-2xl bg-[linear-gradient(256.69deg,#F6F6F6_-142.56%,#FFFFFF_108.03%)] p-4 shadow-[0_0_12px_0_#0000000a] lg:p-5">
+            <div className="rounded-2xl bg-[linear-gradient(256.69deg,#F6F6F6_-142.56%,#FFFFFF_108.03%)] p-4 border-1 border-[#F5F5F5] lg:p-5">
               <h3 className="text-24 font-medium tracking-[-3%] text-primary">{tested.title}</h3>
               <ol className="mt-4 grid grid-cols-1 gap-x-8 gap-y-4 sm:grid-cols-2 lg:mt-5">
                 {tested.items.map((t, i) => (
                   <li key={t} className="flex gap-2 text-18 text-paragraph">
-                    <span className="shrink-0 text-16 leading-[inherit] text-primary">{String(i + 1).padStart(2, "0")}</span>
+                    <span className="shrink-0 text-18-medium leading-[inherit] text-primary">{String(i + 1).padStart(2, "0")}</span>
                     {t}
                   </li>
                 ))}
@@ -37,7 +37,7 @@ export default function Handover({ data }: { data: HandoverData }) {
             </div>
 
             {/* Deliverables */}
-            <ul className="mt-6 grid grid-cols-1 gap-x-8 gap-y-4 sm:grid-cols-2 lg:mt-8 lg:gap-y-5">
+            <ul className="mt-6 grid grid-cols-1 gap-x-8 gap-y-4 sm:grid-cols-2 lg:mt-10.5 lg:gap-y-5">
               {data.deliverables.map((d) => (
                 <li key={d.title} className="flex items-start gap-3 text-18 text-paragraph">
                   <span className="mt-[3px] flex size-5 shrink-0 items-center justify-center rounded-full bg-primary 3xl:mt-1">

@@ -14,13 +14,13 @@ export default function SecurityPrivacy({ data }: { data: SecurityPrivacyData })
   return (
     <section className="bg-white py-82 rounded-2xl">
       <div className="container">
-        <SectionHeader data={data} variant="subtitle" subtitleClass="max-w-[110ch]" />
+        <SectionHeader data={data} variant="subtitle" subtitleClass="" />
 
-        <div className="mt-8 grid grid-cols-1 gap-5 lg:mt-12 lg:grid-cols-2 2xl:mt-14 2xl:gap-8">
+        <div className="  grid grid-cols-1 gap-5   mt-52 lg:grid-cols-2 2xl:mt-14 2xl:gap-8">
           {data.columns.map((col) => (
             <div
               key={col.title}
-              className="rounded-2xl bg-[linear-gradient(256.69deg,#F6F6F6_-142.56%,#FFFFFF_108.03%)] p-4 shadow-[0_0_12px_0_#0000000a] lg:p-5"
+              className="rounded-2xl bg-[linear-gradient(256.69deg,#F6F6F6_-142.56%,#FFFFFF_108.03%)] p-4  lg:p-5"
             >
               <h3 className="border-b border-[#D3D3D3] pb-4 text-24 font-medium tracking-[-3%] text-primary">
                 {col.title}

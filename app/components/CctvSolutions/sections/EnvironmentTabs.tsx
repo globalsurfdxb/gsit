@@ -4,7 +4,7 @@ import { useRef, useState, type KeyboardEvent } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { motion } from "framer-motion";
-import { ArrowLeft, ArrowRight, Check } from "lucide-react";
+import { ArrowLeft, ArrowRight, Check, ChevronDown } from "lucide-react";
 import SectionHeader from "@/app/components/common/Heading/SectionHeader";
 import CustomButton from "@/app/components/common/CustomButton";
 
@@ -38,8 +38,10 @@ const arrowClass =
 // "Solutions by environment": one tab per site type, each showing what we cover,
 // the cameras we typically use and a link to the full solution.
 // The tab strip shows five tabs on large screens; the arrows select the next or previous tab and slide the strip with it.
+// On phones the section is an accordion instead.
 export default function EnvironmentTabs({ data }: { data: EnvironmentData }) {
   const [active, setActive] = useState(0);
+  const [openMobile, setOpenMobile] = useState<number | null>(0); // open accordion item on phones
   const stripRef = useRef<HTMLDivElement>(null);
   const tabRefs = useRef<(HTMLButtonElement | null)[]>([]);
   const item = data.items[active];
@@ -85,118 +87,126 @@ export default function EnvironmentTabs({ data }: { data: EnvironmentData }) {
       <div className="container">
         <SectionHeader data={data} subtitleClass="max-w-[64ch]" />
 
-        {/* Tabs: 2 visible on phones, 3 on tablets, 5 on large screens */}
-        <div className="relative mt-8 border-b border-[#E5E5E5] lg:mt-12 2xl:mt-[60px]">
-          <div
-            ref={stripRef}
-            role="tablist"
-            aria-label={data.tag}
-            className="flex snap-x snap-mandatory overflow-x-auto scroll-smooth scrollbar-hide"
-          >
-            {data.items.map((t, i) => {
-              const isActive = i === active;
-              return (
-                <button
-                  key={t.id}
-                  ref={(el) => {
-                    tabRefs.current[i] = el;
-                  }}
-                  id={`env-tab-${t.id}`}
-                  role="tab"
-                  type="button"
-                  aria-selected={isActive}
-                  aria-controls={`env-panel-${t.id}`}
-                  tabIndex={isActive ? 0 : -1}
-                  onClick={() => select(i)}
-                  onKeyDown={(e) => onKeyDown(e, i)}
-                  className={`relative shrink-0 basis-1/2 cursor-pointer snap-start px-4 py-3 text-left text-18 transition-colors md:basis-1/3 lg:basis-1/5 lg:py-4 ${
-                    isActive ? "bg-[linear-gradient(180deg,#FFFFFF_0%,#E3ECFB_100%)]" : "hover:bg-[#fafafa]"
-                  }`}
-                >
-                  <span className={`block ${isActive ? "text-primary" : "text-[#333]"}`}>{t.tab}</span>
-                  <span className={`block ${isActive ? "text-primary" : "text-paragraphlte"}`}>{t.tabSub}</span>
-                  <span
-                    className={`absolute inset-x-0 -bottom-px h-px bg-primary transition-opacity ${
-                      isActive ? "opacity-100" : "opacity-0"
+        {/* Tablets and up: tab strip with the selected environment below */}
+        <div className="hidden md:block">
+          {/* Tabs: 3 visible on tablets, 5 on large screens */}
+          <div className="relative mt-8 border-b border-[#E5E5E5] lg:mt-12 2xl:mt-[60px]">
+            <div
+              ref={stripRef}
+              role="tablist"
+              aria-label={data.tag}
+              className="flex snap-x snap-mandatory overflow-x-auto scroll-smooth scrollbar-hide"
+            >
+              {data.items.map((t, i) => {
+                const isActive = i === active;
+                return (
+                  <button
+                    key={t.id}
+                    ref={(el) => {
+                      tabRefs.current[i] = el;
+                    }}
+                    id={`env-tab-${t.id}`}
+                    role="tab"
+                    type="button"
+                    aria-selected={isActive}
+                    aria-controls={`env-panel-${t.id}`}
+                    tabIndex={isActive ? 0 : -1}
+                    onClick={() => select(i)}
+                    onKeyDown={(e) => onKeyDown(e, i)}
+                    className={`relative shrink-0 basis-1/2 cursor-pointer snap-start px-4 py-3 text-left text-18 transition-colors md:basis-1/3 lg:basis-1/5 lg:py-4 ${
+                      isActive ? "bg-[linear-gradient(180deg,#FFFFFF_0%,#E3ECFB_100%)]" : "hover:bg-[#fafafa]"
                     }`}
-                  />
+                  >
+                    <span className={`block ${isActive ? "text-primary" : "text-[#333]"}`}>{t.tab}</span>
+                    <span className={`block ${isActive ? "text-primary" : "text-paragraphlte"}`}>{t.tabSub}</span>
+                    <span
+                      className={`absolute inset-x-0 -bottom-px h-px bg-primary transition-opacity ${
+                        isActive ? "opacity-100" : "opacity-0"
+                      }`}
+                    />
+                  </button>
+                );
+              })}
+            </div>
+
+            {/* White fade behind each arrow, so it doesn't sit on top of tab text */}
+            {active > 0 && (
+              <>
+                <span aria-hidden="true" className="pointer-events-none absolute inset-y-0 left-0 hidden w-24 bg-linear-to-r from-white via-white/90 to-transparent md:block" />
+                <button type="button" onClick={() => step(-1)} aria-label={`Previous: ${data.items[Math.max(active - 1, 0)].tab}`} className={`${arrowClass} left-2`}>
+                  <ArrowLeft className="size-6" strokeWidth={1} />
                 </button>
-              );
-            })}
+              </>
+            )}
+            {active < last && (
+              <>
+                <span aria-hidden="true" className="pointer-events-none absolute inset-y-0 right-0 hidden w-24 bg-linear-to-l from-white via-white/90 to-transparent md:block" />
+                <button type="button" onClick={() => step(1)} aria-label={`Next: ${data.items[Math.min(active + 1, last)].tab}`} className={`${arrowClass} right-2`}>
+                  <ArrowRight className="size-6" strokeWidth={1} />
+                </button>
+              </>
+            )}
           </div>
 
-          {/* White fade behind each arrow, so it doesn't sit on top of tab text */}
-          {active > 0 && (
-            <>
-              <span aria-hidden="true" className="pointer-events-none absolute inset-y-0 left-0 hidden w-24 bg-linear-to-r from-white via-white/90 to-transparent md:block" />
-              <button type="button" onClick={() => step(-1)} aria-label={`Previous: ${data.items[Math.max(active - 1, 0)].tab}`} className={`${arrowClass} left-2`}>
-                <ArrowLeft className="size-6" strokeWidth={1} />
-              </button>
-            </>
-          )}
-          {active < last && (
-            <>
-              <span aria-hidden="true" className="pointer-events-none absolute inset-y-0 right-0 hidden w-24 bg-linear-to-l from-white via-white/90 to-transparent md:block" />
-              <button type="button" onClick={() => step(1)} aria-label={`Next: ${data.items[Math.min(active + 1, last)].tab}`} className={`${arrowClass} right-2`}>
-                <ArrowRight className="size-6" strokeWidth={1} />
-              </button>
-            </>
-          )}
+          <motion.div
+            key={item.id}
+            id={`env-panel-${item.id}`}
+            role="tabpanel"
+            aria-labelledby={`env-tab-${item.id}`}
+            initial={{ opacity: 0, y: 8 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.35, ease: "easeOut" }}
+            className="mt-8 lg:mt-10"
+          >
+            <EnvironmentPanel item={item} />
+          </motion.div>
         </div>
 
-        {/* Active panel */}
-        <motion.div
-          key={item.id}
-          id={`env-panel-${item.id}`}
-          role="tabpanel"
-          aria-labelledby={`env-tab-${item.id}`}
-          initial={{ opacity: 0, y: 8 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.35, ease: "easeOut" }}
-          className="mt-8 grid grid-cols-1 gap-8 lg:mt-10 lg:grid-cols-[1.19fr_1fr] lg:gap-12 2xl:gap-[100px]"
-        >
-          <div className="order-2 lg:order-1">
-            <p className="text-18 text-paragraph">{item.label}</p>
-            <h3 className="mt-4 text-24 tracking-[-3%] text-primary lg:mt-6">{item.title}</h3>
-            <p className="mt-4 text-18 text-paragraph lg:mt-6">{item.description}</p>
-
-            <ul className="mt-6 grid grid-cols-1 gap-x-8 gap-y-4 sm:grid-cols-2 lg:mt-10 lg:gap-y-6">
-              {item.points.map((p) => (
-                <li key={p} className="flex items-start gap-3 text-18 text-paragraph">
-                  <span className="mt-[3px] flex size-5 shrink-0 items-center justify-center rounded-full bg-primary 3xl:mt-1">
-                    <Check className="size-3 text-white" strokeWidth={3} />
-                  </span>
-                  {p}
-                </li>
-              ))}
-            </ul>
-
-            <div className="mt-8 flex flex-wrap items-center gap-2.5 lg:mt-12 2xl:gap-x-4">
-              <span className="text-18 text-primary">Typical cameras:</span>
-              {item.cameras.map((c) => (
-                <span key={c} className="rounded-full border border-[#D3D3D3] px-4 py-2 text-16 !leading-[1.2] text-primary">
-                  {c}
-                </span>
-              ))}
-            </div>
-
-            <p className="mt-6 border-l-2 border-primary py-2 pl-4 text-18 text-primary lg:mt-6">{item.note}</p>
-
-            <div className="mt-4">
-              <CustomButton text={item.button.text} href={item.button.href} bgButton="bg-primary" dark className="!py-3" />
-            </div>
-          </div>
-
-          <div className="relative order-1 aspect-[1.3] w-full overflow-hidden rounded-2xl lg:order-2">
-            <Image
-              src={item.image}
-              alt={item.imageAlt}
-              fill
-              sizes="(min-width: 1024px) 45vw, 100vw"
-              className="object-cover"
-            />
-          </div>
-        </motion.div>
+        {/* Phones: accordion, one environment open at a time (the first starts open) */}
+        <div className="mt-8 border-t border-[#E5E5E5] md:hidden">
+          {data.items.map((t, i) => {
+            const isOpen = i === openMobile;
+            return (
+              <div key={t.id} className="border-b border-[#E5E5E5]">
+                <h3>
+                  <button
+                    type="button"
+                    id={`env-acc-btn-${t.id}`}
+                    aria-expanded={isOpen}
+                    aria-controls={`env-acc-${t.id}`}
+                    onClick={() => setOpenMobile(isOpen ? null : i)}
+                    className={`flex w-full cursor-pointer items-center justify-between gap-4 px-3 py-4 text-left ${
+                      isOpen ? "bg-[linear-gradient(180deg,#FFFFFF_0%,#EEF5FF_100%)]" : ""
+                    }`}
+                  >
+                    <span>
+                      <span className={`block text-18 ${isOpen ? "text-primary" : "text-[#333]"}`}>{t.tab}</span>
+                      <span className={`block text-16 ${isOpen ? "text-primary" : "text-paragraphlte"}`}>{t.tabSub}</span>
+                    </span>
+                    <ChevronDown
+                      aria-hidden="true"
+                      strokeWidth={1.2}
+                      className={`size-6 shrink-0 text-primary transition-transform duration-300 ${isOpen ? "rotate-180" : ""}`}
+                    />
+                  </button>
+                </h3>
+                {isOpen && (
+                  <motion.div
+                    id={`env-acc-${t.id}`}
+                    role="region"
+                    aria-labelledby={`env-acc-btn-${t.id}`}
+                    initial={{ opacity: 0, y: -6 }}
+                    animate={{ opacity: 1, y: 0 }}
+                    transition={{ duration: 0.3, ease: "easeOut" }}
+                    className="pt-2 pb-8"
+                  >
+                    <EnvironmentPanel item={t} />
+                  </motion.div>
+                )}
+              </div>
+            );
+          })}
+        </div>
 
         {/* Site not listed */}
         <p className="mt-8 rounded-2xl bg-[#f5f8fc] px-5 py-5 text-18 text-paragraph lg:mt-10 lg:px-6 2xl:py-6">
@@ -211,5 +221,49 @@ export default function EnvironmentTabs({ data }: { data: EnvironmentData }) {
         </p>
       </div>
     </section>
+  );
+}
+
+// One environment's details: copy, checklist, cameras, note and button, with its photo
+// (photo on top on small screens, on the right on large screens)
+function EnvironmentPanel({ item }: { item: EnvironmentItem }) {
+  return (
+    <div className="grid grid-cols-1 gap-8 lg:grid-cols-[1.19fr_1fr] lg:gap-12 2xl:gap-[100px]">
+      <div className="order-2 lg:order-1">
+        <p className="text-18 text-paragraph">{item.label}</p>
+        <h3 className="mt-4 text-24 tracking-[-3%] text-primary lg:mt-6">{item.title}</h3>
+        <p className="mt-4 text-18 text-paragraph lg:mt-6">{item.description}</p>
+
+        <ul className="mt-6 grid grid-cols-1 gap-x-8 gap-y-4 sm:grid-cols-2 lg:mt-10 lg:gap-y-6">
+          {item.points.map((p) => (
+            <li key={p} className="flex items-start gap-3 text-18 text-paragraph">
+              <span className="mt-[3px] flex size-5 shrink-0 items-center justify-center rounded-full bg-primary 3xl:mt-1">
+                <Check className="size-3 text-white" strokeWidth={3} />
+              </span>
+              {p}
+            </li>
+          ))}
+        </ul>
+
+        <div className="mt-8 flex flex-wrap items-center gap-2.5 lg:mt-12 2xl:gap-x-4">
+          <span className="text-18 text-primary">Typical cameras:</span>
+          {item.cameras.map((c) => (
+            <span key={c} className="rounded-full border border-[#D3D3D3] px-4 py-2 text-16 !leading-[1.2] text-primary">
+              {c}
+            </span>
+          ))}
+        </div>
+
+        <p className="mt-6 border-l-2 border-primary py-2 pl-4 text-18 text-primary lg:mt-6">{item.note}</p>
+
+        <div className="mt-4">
+          <CustomButton text={item.button.text} href={item.button.href} bgButton="bg-primary" dark className="!py-3" />
+        </div>
+      </div>
+
+      <div className="relative order-1 aspect-[1.3] w-full overflow-hidden rounded-2xl lg:order-2">
+        <Image src={item.image} alt={item.imageAlt} fill sizes="(min-width: 1024px) 45vw, 100vw" className="object-cover" />
+      </div>
+    </div>
   );
 }

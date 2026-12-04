@@ -25,9 +25,9 @@ export const footerData = {
     {
       title: "Our Service",
       links: [
-        { label: "Structured Cabling", href: "/" },
-        { label: "Switching Routing", href: "/" },
-        { label: "Managed WiFI", href: "/" },
+        { label: "Structured Cabling", href: "/structured-cabling" },
+        { label: "Switching Routing", href: "/switching-routing" },
+        { label: "Managed WiFI", href: "/managed-wi-fi-solutions" },
         { label: "VPN Solutions", href: "/" },
         { label: "Proxy Services", href: "/" },
         { label: "Work From Home", href: "/" },
@@ -36,9 +36,9 @@ export const footerData = {
     {
       title: "Solutions By Area ",
       links: [
-        { label: "AV Solutions", href: "/" },
+        { label: "AV Solutions", href: "/av-solutions" },
         { label: "ICT Solutions", href: "/" },
-        { label: "Cloud Solutions", href: "/" },
+        { label: "Cloud Solutions", href: "/cloud-solutions" },
       ],
     },
   ],

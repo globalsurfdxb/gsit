@@ -58,7 +58,7 @@ export default function BeyondCamera({ data }: { data: BeyondCameraData }) {
             {partners.items.map((p) => (
               <li key={p.name} className="flex h-10 items-center justify-center">
                 {p.logo ? (
-                  <Image src={p.logo} alt={p.name} width={140} height={40} className="h-8 w-auto object-contain lg:h-10" />
+                  <Image src={p.logo} alt={p.name} width={140} height={40} className="h-10 w-auto object-contain lg:h-14" />
                 ) : (
                   <span className="text-24 font-semibold tracking-[-3%] text-[#333]">{p.name}</span>
                 )}

@@ -68,11 +68,11 @@ const Index = () => (
           {data.delivery.timeline.items.map((t) => (
             <li key={t.title}>
               <h4 className="text-24 font-medium tracking-[-3%] text-primary">{t.title}</h4>
-              <p className="mt-2 max-w-[40ch] text-16 text-paragraph lg:mt-4">{t.description}</p>
+              <p className="mt-2 max-w-[40ch] text-18 text-paragraph lg:mt-4">{t.description}</p>
             </li>
           ))}
         </ul>
-        <p className="mt-8 text-16 text-primary lg:mt-10">{data.delivery.timeline.note}</p>
+        <p className="mt-8 text-18 text-primary lg:mt-10">{data.delivery.timeline.note}</p>
       </div>
     </NumberedGrid>
     <Handover data={data.handover as HandoverData} />
