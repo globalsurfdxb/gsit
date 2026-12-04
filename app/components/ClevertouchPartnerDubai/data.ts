@@ -89,7 +89,7 @@ export const rangeData: CategoryCardsData = {
       href: CT_CATEGORY,
     },
     {
-      image: `${IMG}/clevertouch-cl-touch-totem-freestanding-kiosks.webp`,
+      image: `${IMG}/clevertouch-cl-touch-totem-freestanding-kiosks.jpg`,
       alt: "Clevertouch CL Touch Totem freestanding kiosks",
       kicker: "Public Spaces · 55 & 65 in",
       title: "Digital Signage & Kiosks",
