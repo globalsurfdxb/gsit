@@ -17,6 +17,8 @@ export interface GetStartedData {
   backgroundImage: string;
   steps: { title: string; description: string }[];
   buttons: { text: string; href: string; dark: boolean }[];
+  email?: { text: string; address: string }; // "Or email hello@gs-it.ae" line under the buttons
+  shortcuts?: { title: string; text: string; strong?: string }[]; // other ways to start; `strong` is bolded inside the text
   form: {
     title: string;
     subtitle: string;
@@ -115,6 +117,14 @@ export default function GetStarted({ data, id }: { data: GetStartedData; id?: st
               />
             ))}
           </div>
+          {data.email && (
+            <p className="mt-4 text-16 text-paragraph">
+              {data.email.text}{" "}
+              <a href={`mailto:${data.email.address}`} className="text-primary underline underline-offset-4 hover:no-underline">
+                {data.email.address}
+              </a>
+            </p>
+          )}
         </div>
 
         <form
@@ -131,14 +141,14 @@ export default function GetStarted({ data, id }: { data: GetStartedData; id?: st
               <FieldError id="cq-name-error" message={fieldErrors.name} />
             </Field>
 
-            <Field label={labels.phone} htmlFor="cq-phone">
-              <input id="cq-phone" name="Phone" type="tel" required autoComplete="tel" aria-invalid={Boolean(fieldErrors.phone)} aria-describedby="cq-phone-error" onChange={clearError("phone")} className={inputClass} />
-              <FieldError id="cq-phone-error" message={fieldErrors.phone} />
+            <Field label={labels.email} htmlFor="cq-email">
+              <input id="cq-email" name="EmailId" type="email" required autoComplete="email" placeholder="you@company.com" aria-invalid={Boolean(fieldErrors.email)} aria-describedby="cq-email-error" onChange={clearError("email")} className={inputClass} />
+              <FieldError id="cq-email-error" message={fieldErrors.email} />
             </Field>
 
-            <Field label={labels.email} htmlFor="cq-email">
-              <input id="cq-email" name="EmailId" type="email" required autoComplete="email" aria-invalid={Boolean(fieldErrors.email)} aria-describedby="cq-email-error" onChange={clearError("email")} className={inputClass} />
-              <FieldError id="cq-email-error" message={fieldErrors.email} />
+            <Field label={labels.phone} htmlFor="cq-phone">
+              <input id="cq-phone" name="Phone" type="tel" required autoComplete="tel" placeholder="+971" aria-invalid={Boolean(fieldErrors.phone)} aria-describedby="cq-phone-error" onChange={clearError("phone")} className={inputClass} />
+              <FieldError id="cq-phone-error" message={fieldErrors.phone} />
             </Field>
 
             <Field label={labels.need} htmlFor="cq-need" className="sm:col-span-2">
@@ -182,6 +192,28 @@ export default function GetStarted({ data, id }: { data: GetStartedData; id?: st
             )}
           </p>
         </form>
+
+        {data.shortcuts && (
+          <ul className="grid gap-3 md:grid-cols-3 lg:col-span-2">
+            {data.shortcuts.map((s) => {
+              const [before, after] = s.strong ? s.text.split(s.strong) : [s.text, undefined];
+              return (
+                <li key={s.title} className="rounded-2xl border border-white/70 bg-white/75 p-4 backdrop-blur-md lg:p-5">
+                  <h3 className="text-18 font-medium text-primary">{s.title}</h3>
+                  <p className="mt-1 text-16 text-paragraph">
+                    {before}
+                    {s.strong && after !== undefined && (
+                      <>
+                        <b className="font-medium text-[#333]">{s.strong}</b>
+                        {after}
+                      </>
+                    )}
+                  </p>
+                </li>
+              );
+            })}
+          </ul>
+        )}
       </div>
     </section>
   );

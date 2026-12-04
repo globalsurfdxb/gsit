@@ -52,7 +52,7 @@ const Index = () => (
             <a href={intro.phone.href} className={`mt-4 inline-block text-18-medium ${textLink}`}>
               {intro.phone.number}
             </a>
-            <p className="mt-1 text-16 text-paragraph">{intro.phone.hours}</p>
+            <p className="mt-1 2xl:mt-0 text-16 text-paragraph 2xl:!leading-[1.625]">{intro.phone.hours}</p>
           </div>
 
           <div className="mt-4 lg:mt-10">
@@ -62,10 +62,10 @@ const Index = () => (
               </span>
               Email
             </h2>
-            <dl className="mt-4 items-center grid grid-cols-[minmax(0,140px)_minmax(0,1fr)] gap-x-6 gap-y-6 2xl:gap-y-8 sm:grid-cols-[230px_minmax(0,1fr)]">
+            <dl className="mt-4 items-center grid grid-cols-[minmax(0,140px)_minmax(0,1fr)] gap-x-6 gap-y-6 2xl:gap-y-[29px] sm:grid-cols-[230px_minmax(0,1fr)]">
               {intro.emails.map((e) => (
                 <div key={e.label} className="contents">
-                  <dt className="text-16 text-paragraph">{e.label}</dt>
+                  <dt className="text-18 text-paragraph">{e.label}</dt>
                   <dd className="m-0 min-w-0 break-words">
                     <a href={`mailto:${e.email}`} className={`text-18-medium ${textLink}`}>
                       {e.email}
@@ -83,7 +83,7 @@ const Index = () => (
       </div>
 
       {/* Office and map */}
-      <div className="mt-16 grid gap-10 border-t border-[#d3d3d3] pt-10 lg:mt-20 lg:grid-cols-2 lg:gap-12">
+      <div className="mt-6 grid gap-10 border-t border-[#d3d3d3] pt-6 lg:pt-10.5 lg:mt-20 lg:grid-cols-2 lg:gap-12">
         <div className="min-w-0">
           <h2 className={heading}>
             <span className="bg-linear-to-r from-[#114a9f] to-[#6d9be3] bg-clip-text text-transparent">{office.heading} </span><br></br>
@@ -91,14 +91,14 @@ const Index = () => (
           </h2> 
           
 
-          <div className="mt-10 flex gap-4">
+          <div className="mt-52 flex gap-4">
             <span className={iconBox}>
               <MapPin strokeWidth={1.25} className="size-4" aria-hidden />
             </span>
             <address className="not-italic">
               <span className="block text-16 text-paragraph">Office</span>
               {office.address.map((line) => (
-                <span key={line} className="mt-1.5 block max-w-[52ch] text-18-medium leading-[1.7] text-primary lg:text-18">
+                <span key={line} className="  block max-w-[52ch] text-18-medium leading-[1.7] text-primary lg:text-18">
                   {line}
                 </span>
               ))}
@@ -109,9 +109,9 @@ const Index = () => (
             {office.stats.map((s) => (
               <div key={s.label} className="flex items-center gap-4">
                 {s.google && <GoogleMark />}
-                <p className="text-16 text-paragraph lg:text-18">
-                  <span className="block">{s.value}</span>
-                  <span className="block">{s.label}</span>
+                <p className="  text-paragraph  ">
+                  <span className="block text-18-medium">{s.value}</span>
+                  <span className="block text-18">{s.label}</span>
                 </p>
               </div>
             ))}
@@ -130,7 +130,7 @@ const Index = () => (
       </div>
 
       {/* Social */}
-      <div className="mt-16 grid gap-8 border-t border-[#d3d3d3] pt-10 lg:mt-20 lg:grid-cols-2 lg:gap-12">
+      <div className="mt-6 grid gap-1 border-t border-[#d3d3d3] pt-4 lg:pt-10 lg:mt-20 lg:grid-cols-2 lg:gap-12">
         <h2 className={`${heading} w-fit self-start ${gradient}`}>Social</h2>
         <ul className="grid">
           {socials.map((s) => (

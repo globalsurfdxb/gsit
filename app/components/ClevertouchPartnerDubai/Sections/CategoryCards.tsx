@@ -25,12 +25,13 @@ export default function CategoryCards({ data }: { data: CategoryCardsData }) {
               href={c.href}
               className="group flex min-w-0 flex-col overflow-hidden rounded-2xl border border-[#efefef] bg-white transition-colors duration-300 hover:border-[#c7d9fb]"
             >
-              <div className="aspect-[16/9] border-b border-[#efefef] bg-gradient-to-b from-[#f2f2f9] to-[#f3f6ff] p-6 lg:p-8">
+              {/* Images are sized by height, so every card's picture is the same height */}
+              <div className="flex aspect-[16/9] justify-center border-b border-[#efefef] bg-gradient-to-b from-[#f2f2f9] to-[#f3f6ff] p-6 lg:p-8">
                 <img
                   src={c.image}
                   alt={c.alt}
                   loading="lazy"
-                  className="h-full w-full object-contain transition-transform duration-500 group-hover:scale-[1.03]"
+                  className="h-full w-auto max-w-full object-contain transition-transform duration-500 group-hover:scale-[1.03]"
                 />
               </div>
               <div className="flex flex-col gap-2 p-5 lg:p-6">
