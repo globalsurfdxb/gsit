@@ -524,30 +524,27 @@
       "items": [
         {
           "name": "Dahua",
-          "logo": "/assets/images/cctv-solutions/partners/partner-dahua.png"
+          "logo": "/assets/images/cctv-solutions/partners/partner-dahua.svg"
         },
         {
           "name": "Hanwha Vision",
-          "logo": "/assets/images/cctv-solutions/partners/partner-hanwha-vision.png"
+          "logo": "/assets/images/cctv-solutions/partners/partner-hanwha-vision.svg"
         },
         {
-          "name": "Axis Communications"
-        },
-        {
-          "name": "Avigilon",
-          "logo": "/assets/images/cctv-solutions/partners/partner-avigilon.png"
-        },
+          "name": "Axis Communications",
+          "logo": "/assets/images/cctv-solutions/partners/partner-axis.svg"
+        }, 
         {
           "name": "Bosch",
-          "logo": "/assets/images/cctv-solutions/partners/partner-bosch.png"
+          "logo": "/assets/images/cctv-solutions/partners/partner-bosch.svg"
         },
         {
           "name": "Pelco",
-          "logo": "/assets/images/cctv-solutions/partners/partner-pelco.png"
+          "logo": "/assets/images/cctv-solutions/partners/partner-pelco.svg"
         },
         {
           "name": "Milestone Systems",
-          "logo": "/assets/images/cctv-solutions/partners/partner-milestone-systems.png"
+          "logo": "/assets/images/cctv-solutions/partners/partner-milestone-systems.svg"
         }
       ]
     },
@@ -1033,14 +1030,14 @@
     ],
     "buttons": [
       {
-        "text": "Book a site survey",
-        "href": "#cctv-quote",
-        "dark": true
+        "text": "hello@gs-it.ae",
+        "href": "mailto:hello@gs-it.ae",
+        "icon": "Mail"
       },
       {
         "text": "Call {phone}",
         "href": "{phone_href}",
-        "dark": false
+        "icon": "Phone"
       }
     ],
     "form": {
@@ -1048,42 +1045,20 @@
       "subtitle": "Tell us what you need to cover. An engineer will review it and prepare an itemised quote.",
       "labels": {
         "name": "Name*",
-        "phone": "Phone*",
+        "namePlaceholder": "your name",
+        "company": "Company*",
+        "companyPlaceholder": "company name",
         "email": "Email*",
-        "need": "What do you need?",
-        "needPlaceholder": "Select one",
-        "message": "Tell us about your site",
-        "messagePlaceholder": "e.g. Warehouse in Al Quoz. Six cameras now, need to cover two loading bays."
+        "emailPlaceholder": "your email address",
+        "phone": "Phone*",
+        "phonePlaceholder": "+971",
+        "message": "Tell us more",
+        "messagePlaceholder": "Timeline, fit-out stage, number of floors"
       },
-      "needs": [
-        "New CCTV system",
-        "Upgrade or expansion",
-        "SIRA approved CCTV",
-        "Other"
-      ],
-      "submitText": "Request a CCTV quote",
+      "submitText": "Send Inquiry",
       "sendingText": "Sending...",
       "successText": "Thanks. An engineer will be in touch shortly.",
       "errorText": "Something went wrong. Please try again or call us."
-    },
-    "email": {
-      "text": "Or email",
-      "address": "hello@gs-it.ae"
-    },
-    "shortcuts": [
-      {
-        "title": "Send your floor plan",
-        "text": "Email it to hello@gs-it.ae for a first coverage suggestion.",
-        "strong": "hello@gs-it.ae"
-      },
-      {
-        "title": "Check SIRA needs",
-        "text": "See if your site must be SIRA approved."
-      },
-      {
-        "title": "Upgrade assessment",
-        "text": "Find out what to keep and what to replace."
-      }
-    ]
+    }
   }
 }

@@ -6,7 +6,7 @@ export const bannerData = {
   highlightLast: 3,
   description: "GS IT designs and deploys secure, scalable wireless networks across UAE, built for high-density environments, outdoor coverage, and enterprise-grade performance.",
   backgroundImage: "/assets/images/wi-fi-solutions/banner.jpeg",
-  mobbanner: "/assets/images/wi-fi-solutions/banner.jpeg",
+  mobbanner: "/assets/images/wi-fi-solutions/mob-banner.jpeg",
   points: [
     { value: `${portfolioData.years}+`, desc: "Years in IT Deployment" },
     { value: "Wi-Fi 6/6E/7", desc: "Future-ready solutions" },

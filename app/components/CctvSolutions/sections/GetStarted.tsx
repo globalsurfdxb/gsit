@@ -1,7 +1,6 @@
 "use client";
 
 import { useState, type FormEvent, type ReactNode } from "react";
-import { ChevronDown } from "lucide-react";
 import SectionTag from "@/app/components/common/Heading/SectionTag";
 import HeadingTag from "@/app/components/common/Heading/HeadingTag";
 import CustomButton from "@/app/components/common/CustomButton";
@@ -16,22 +15,23 @@ export interface GetStartedData {
   description: string;
   backgroundImage: string;
   steps: { title: string; description: string }[];
-  buttons: { text: string; href: string; dark: boolean }[];
-  email?: { text: string; address: string }; // "Or email hello@gs-it.ae" line under the buttons
-  shortcuts?: { title: string; text: string; strong?: string }[]; // other ways to start; `strong` is bolded inside the text
+  // icon: lucide icon shown before the text (e.g. "Mail", "Phone"); buttons with an icon have no arrow
+  buttons: { text: string; href: string; dark?: boolean; icon?: string }[];
   form: {
     title: string;
     subtitle: string;
     labels: {
       name: string;
-      phone: string;
+      namePlaceholder: string;
+      company: string;
+      companyPlaceholder: string;
       email: string;
-      need: string;
-      needPlaceholder: string;
+      emailPlaceholder: string;
+      phone: string;
+      phonePlaceholder: string;
       message: string;
       messagePlaceholder: string;
     };
-    needs: string[];
     submitText: string;
     sendingText: string;
     successText: string;
@@ -42,9 +42,9 @@ export interface GetStartedData {
 type Status = "idle" | "sending" | "success" | "error";
 
 const inputClass =
-  "w-full rounded-[10px] border border-[#E5E5E5] bg-[#F7F9FC] px-3 py-2.5 text-16 text-[#333] outline-none transition-colors placeholder:text-paragraphlte focus:border-primary focus:ring-2 focus:ring-primary/15";
+  "w-full rounded-[10px] border border-[#E5E5E5] bg-white/90 px-3 py-3 text-16 text-[#333] outline-none transition-colors placeholder:text-paragraphlte focus:border-primary focus:ring-2 focus:ring-primary/15";
 
-// "Get started": closing CTA with the three next steps and a CCTV quote form.
+// "Get started": closing CTA with the three next steps, email and call buttons, and a CCTV quote form.
 // Submits to /api/form-submissions under the "cctv_quote_request" form key.
 export default function GetStarted({ data, id }: { data: GetStartedData; id?: string }) {
   const { form } = data;
@@ -77,6 +77,14 @@ export default function GetStarted({ data, id }: { data: GetStartedData; id?: st
       setErrorMessage(Object.keys(errors).length ? "" : cause instanceof Error ? cause.message : form.errorText);
     }
   }
+
+  // Name, company, email and phone: all required, one per row
+  const fields = [
+    { key: "name", name: "Name", type: "text", autoComplete: "name", label: labels.name, placeholder: labels.namePlaceholder },
+    { key: "company", name: "Company", type: "text", autoComplete: "organization", label: labels.company, placeholder: labels.companyPlaceholder },
+    { key: "email", name: "EmailId", type: "email", autoComplete: "email", label: labels.email, placeholder: labels.emailPlaceholder },
+    { key: "phone", name: "Phone", type: "tel", autoComplete: "tel", label: labels.phone, placeholder: labels.phonePlaceholder },
+  ];
 
   return (
     <section
@@ -111,20 +119,14 @@ export default function GetStarted({ data, id }: { data: GetStartedData; id?: st
                 key={b.text}
                 text={b.text}
                 href={b.href}
-                icon="ArrowRight"
+                leadingIcon={b.icon}
+                icon={b.icon ? "" : "ArrowRight"}
                 bgButton={b.dark ? "bg-primary" : "bg-white"}
-                dark={b.dark}
+                dark={!!b.dark}
+                className="md:min-w-[260px] [&_.btntext]:first-letter:normal-case"
               />
             ))}
           </div>
-          {data.email && (
-            <p className="mt-4 text-16 text-paragraph">
-              {data.email.text}{" "}
-              <a href={`mailto:${data.email.address}`} className="text-primary underline underline-offset-4 hover:no-underline">
-                {data.email.address}
-              </a>
-            </p>
-          )}
         </div>
 
         <form
@@ -135,37 +137,26 @@ export default function GetStarted({ data, id }: { data: GetStartedData; id?: st
           <h3 className="text-27-medium text-primary">{form.title}</h3>
           <p className="mt-2 text-18 text-paragraph">{form.subtitle}</p>
 
-          <div className="mt-5 grid grid-cols-1 gap-x-4 gap-y-1 sm:grid-cols-2">
-            <Field label={labels.name} htmlFor="cq-name" className="sm:col-span-2">
-              <input id="cq-name" name="Name" type="text" required autoComplete="name" aria-invalid={Boolean(fieldErrors.name)} aria-describedby="cq-name-error" onChange={clearError("name")} className={inputClass} />
-              <FieldError id="cq-name-error" message={fieldErrors.name} />
-            </Field>
+          <div className="mt-5 flex flex-col gap-1">
+            {fields.map((f) => (
+              <Field key={f.key} label={f.label} htmlFor={`cq-${f.key}`}>
+                <input
+                  id={`cq-${f.key}`}
+                  name={f.name}
+                  type={f.type}
+                  required
+                  autoComplete={f.autoComplete}
+                  placeholder={f.placeholder}
+                  aria-invalid={Boolean(fieldErrors[f.key])}
+                  aria-describedby={`cq-${f.key}-error`}
+                  onChange={clearError(f.key)}
+                  className={inputClass}
+                />
+                <FieldError id={`cq-${f.key}-error`} message={fieldErrors[f.key]} />
+              </Field>
+            ))}
 
-            <Field label={labels.email} htmlFor="cq-email">
-              <input id="cq-email" name="EmailId" type="email" required autoComplete="email" placeholder="you@company.com" aria-invalid={Boolean(fieldErrors.email)} aria-describedby="cq-email-error" onChange={clearError("email")} className={inputClass} />
-              <FieldError id="cq-email-error" message={fieldErrors.email} />
-            </Field>
-
-            <Field label={labels.phone} htmlFor="cq-phone">
-              <input id="cq-phone" name="Phone" type="tel" required autoComplete="tel" placeholder="+971" aria-invalid={Boolean(fieldErrors.phone)} aria-describedby="cq-phone-error" onChange={clearError("phone")} className={inputClass} />
-              <FieldError id="cq-phone-error" message={fieldErrors.phone} />
-            </Field>
-
-            <Field label={labels.need} htmlFor="cq-need" className="sm:col-span-2">
-              <div className="relative mb-5">
-                <select id="cq-need" name="Need" defaultValue="" className={`${inputClass} appearance-none pr-9`}>
-                  <option value="">{labels.needPlaceholder}</option>
-                  {form.needs.map((n) => (
-                    <option key={n} value={n}>
-                      {n}
-                    </option>
-                  ))}
-                </select>
-                <ChevronDown className="pointer-events-none absolute top-1/2 right-3 size-5 -translate-y-1/2 text-primary" strokeWidth={1.2} />
-              </div>
-            </Field>
-
-            <Field label={labels.message} htmlFor="cq-message" className="sm:col-span-2">
+            <Field label={labels.message} htmlFor="cq-message">
               <textarea
                 id="cq-message"
                 name="Comment"
@@ -192,37 +183,15 @@ export default function GetStarted({ data, id }: { data: GetStartedData; id?: st
             )}
           </p>
         </form>
-
-        {data.shortcuts && (
-          <ul className="grid gap-3 md:grid-cols-3 lg:col-span-2">
-            {data.shortcuts.map((s) => {
-              const [before, after] = s.strong ? s.text.split(s.strong) : [s.text, undefined];
-              return (
-                <li key={s.title} className="rounded-2xl border border-white/70 bg-white/75 p-4 backdrop-blur-md lg:p-5">
-                  <h3 className="text-18 font-medium text-primary">{s.title}</h3>
-                  <p className="mt-1 text-16 text-paragraph">
-                    {before}
-                    {s.strong && after !== undefined && (
-                      <>
-                        <b className="font-medium text-[#333]">{s.strong}</b>
-                        {after}
-                      </>
-                    )}
-                  </p>
-                </li>
-              );
-            })}
-          </ul>
-        )}
       </div>
     </section>
   );
 }
 
-function Field({ label, htmlFor, className = "", children }: { label: string; htmlFor: string; className?: string; children: ReactNode }) {
+function Field({ label, htmlFor, children }: { label: string; htmlFor: string; children: ReactNode }) {
   return (
-    <div className={`flex flex-col gap-2 ${className}`}>
-      <label htmlFor={htmlFor} className="text-16 text-paragraph">
+    <div className="flex flex-col gap-2">
+      <label htmlFor={htmlFor} className="text-16 text-[#333]">
         {label}
       </label>
       {children}
