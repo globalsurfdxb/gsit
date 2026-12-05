@@ -98,7 +98,13 @@ export default function DeploymentProcessSection({
                   />
                 </div>
                 <h4 className="mt-4 text-18-medium font-medium text-primary">{item.title}</h4>
-                <p className="mt-4 text-18 text-paragraphlte">{item.description}</p>
+                <p className="mt-4 text-18 text-paragraphlte">
+                  {item.description.includes("<a ") ? (
+                    <span dangerouslySetInnerHTML={{ __html: item.description }} />
+                  ) : (
+                    item.description
+                  )}
+                </p>
               </div>
             ))}
           </div>

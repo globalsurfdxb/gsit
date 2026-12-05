@@ -1,5 +1,6 @@
 import { DoorClosed, User } from "lucide-react";
-import { portfolioData } from "../common/data";
+import { portfolioData, TrustedbyData as sharedTrustedbyData } from "../common/data";
+import { SITE } from "../common/site";
 
 export const bannerData = {
   tag: "Video Conferencing Solutions Dubai, UAE · Since 2013 ",
@@ -8,6 +9,8 @@ export const bannerData = {
   description:
     "GS IT installs reliable video conferencing equipment scaled to your space, helping teams collaborate clearly with authorized hardware on your chosen platform. ",
   backgroundImage: "/assets/images/video-conf/banner.jpeg",
+  backgroundImageAlt:
+    "Video conferencing solutions in Dubai for modern business meeting rooms",
   mobbanner: "/assets/images/video-conf/video-conf-mob1.jpeg",
   points: [
     { value: `Since 2013`, desc: "Deploying AV solutions in the UAE " },
@@ -32,6 +35,22 @@ export const bannerData = {
     },
   ],
 };
+
+const clientLogoAltTexts = [
+  "INB client logo",
+  "American School client logo",
+  "MultiBank Group client logo",
+  "Bayara client logo",
+  "Emaar client logo",
+];
+
+export const videoConferencingTrustedByData = sharedTrustedbyData.map(
+  (client, index) => ({
+    ...client,
+    alt: clientLogoAltTexts[index] ?? client.alt,
+  }),
+);
+
 export const rightFitData = {
   tag: "Overview",
   heading:
@@ -84,7 +103,7 @@ export const rightFitData = {
       titleLine1: "One Partner from",
       titleLine2: "Survey to Support",
       description:
-        "A single vendor manages site evaluation, hardware installation, and maintenance. ",
+        "A single vendor manages site evaluation, hardware installation, and <a href='/it-amc-dubai' class='font-medium no-underline text-primary transition-colors duration-200 hover:text-[#4578FF]'>maintenance</a>. ",
       featured: false,
       pattern: true,
     },
@@ -169,6 +188,7 @@ export const videoConferencingItems = {
       people: "2-4 People",
       description:
         "Purpose-built systems for quick team discussions that deliver a smooth meeting experience for 2-4 people.",
+      imageAlt: "Huddle room video conferencing setup for small teams",
       tags: [
         "All-in-one video bar ",
         "Echo tuned to the room ",
@@ -185,6 +205,7 @@ export const videoConferencingItems = {
       people: "5–8 People",
       description:
         "Video conferencing systems that help growing teams connect with clients and remote staff without complexity.",
+      imageAlt: "Small meeting room video conferencing system",
       tags: [
         "Group and speaker framing",
         "Extension mic for far seats",
@@ -201,6 +222,7 @@ export const videoConferencingItems = {
       people: "9–12 People",
       description:
         "Designed for structured discussions where clear communication and dependable room coverage are essential.",
+      imageAlt: "Medium conference room video conferencing setup",
       tags: ["PTZ or dual cameras", "Table or ceiling mics", "All-in-one display"],
       image: "/assets/images/video-conf/custom-solution/medium-conference.jpeg",
     },
@@ -213,6 +235,8 @@ export const videoConferencingItems = {
       people: "13–20 People",
       description:
         "Multi-camera systems and distributed audio ensure every participant can be seen and heard across larger spaces.",
+      imageAlt:
+        "Large boardroom video conferencing system with integrated audio and video",
       tags: [
         "Mic-based speaker tracking",
         "DSP-based audio system",
@@ -229,6 +253,7 @@ export const videoConferencingItems = {
       people: "21+ People",
       description:
         "Designed for instructor-led sessions where clear presentation delivery and audience participation matter equally.",
+      imageAlt: "Training room video conferencing and presentation setup",
       tags: [
         "Presenter and audience tracking",
         "Audience microphones",
@@ -267,42 +292,42 @@ export const smarterEquipmentData = {
   items: [
     {
       image: "/assets/images/video-conf/tech-components/ptz-camers.jpeg",
-      imageAlt: "PTZ conference room camera",
+      imageAlt: "PTZ and wide-angle cameras for video conferencing rooms",
       title: "PTZ & Wide-Angle Cameras",
       description:
         "Pan-tilt-zoom and fixed-angle conference cameras matched to the room's seating count and depth.",
     },
     {
       image: "/assets/images/video-conf/tech-components/room-audio.jpeg",
-      imageAlt: "Room audio and microphone array pucks",
+      imageAlt: "Conference room audio system and microphone arrays",
       title: "Room Audio & Microphone Arrays",
       description:
         "Advanced ceiling and table mic systems with DSP processing for clear voice capture across the room. ",
     },
     {
       image: "/assets/images/video-conf/tech-components/video-bar.jpeg",
-      imageAlt: "Video bar mounted below a display for a compact meeting space",
+      imageAlt: "All-in-one video bars for compact meeting rooms",
       title: "Video Bars for Compact Spaces",
       description:
         "All-in-one camera, microphone and speaker units that suit huddle and small rooms up to around eight seats.",
     },
     {
       image: "/assets/images/video-conf/tech-components/wireless-byod.jpeg",
-      imageAlt: "Wireless video conferencing presentation puck",
+      imageAlt: "Wireless screen sharing and BYOD video conferencing solution",
       title: "Wireless Sharing & BYOD ",
       description:
         "Cable-free content sharing from any device on a segmented network without drivers or app installation.",
     },
     {
       image: "/assets/images/video-conf/tech-components/controll-system.jpeg",
-      imageAlt: "Control Systems",
+      imageAlt: "Integrated video conferencing room control system",
       title: "Control Systems",
       description:
         "One touch panel runs cameras, displays, audio and lighting, with presets programmed for each room by our in-house team.",
     },
     {
       image: "/assets/images/video-conf/tech-components/all-in-one-1.jpeg",
-      imageAlt: "All-in-One Display Solutions",
+      imageAlt: "Interactive display solutions for video conferencing rooms",
       title: "All-in-One Display Solutions",
       description:
         "Touch-enabled panels for annotation, co-editing and content sharing during video conference sessions. ",
@@ -353,7 +378,7 @@ export const approachData = {
   heading: "How We Deploy Video \n Conferencing Solutions in Dubai",
   highlightLast: 4,
   subhead:
-    "We always deploy audio video meeting solutions following a structured process. Each stage is completed and signed off before the next begins, so there are no specification gaps at installation and no configuration surprises at commissioning.",
+    "We always deploy <a href='/meeting-room-solutions' class='font-medium no-underline text-primary transition-colors duration-200 hover:text-[#4578FF]'>audio video meeting solutions</a> following a structured process. Each stage is completed and signed off before the next begins, so there are no specification gaps at installation and no configuration surprises at commissioning.",
   data: [
     {
       number: "01",
@@ -383,7 +408,7 @@ export const approachData = {
       number: "05",
       title: "Installation & Cabling",
       description:
-        "Cameras, microphones, displays and cabling installed neatly and coordinated with your fit-out team.",
+        "Cameras, microphones, displays and <a href='/structured-cabling-company' class='font-medium no-underline text-primary transition-colors duration-200 hover:text-[#4578FF]'>cabling</a> installed neatly and coordinated with your fit-out team.",
     },
     {
       number: "06",
@@ -650,6 +675,7 @@ export const partnersData = {
   heading: "Hardware Backed by \n Direct Manufacturer Partnerships ",
   highlightLast: 3,
   imageSrc: "/assets/images/video-conf/GS.AV.svg",
+  imageAlt: "GS AV logo",
   rightDescription:
     "We choose equipment for the room, not the other way round. Crestron, QSC and Yealink are brands we're authorised dealers for.",
 };
@@ -880,7 +906,7 @@ export const whyChooseUsData = {
     {
       title: "Proactive AMC Coverage",
       description:
-        "Round-the-clock remote help desk backed by scheduled preventive visits and field response.",
+        "Round-the-clock <a href='/remote-it-support-dubai' class='font-medium no-underline text-[#CFE0FF] transition-colors duration-200 hover:text-white'>remote help desk</a> backed by scheduled preventive visits and field response.",
     },
   ],
 };
@@ -926,10 +952,10 @@ export const challengesData = {
       problemLabel: "The Problem",
       problemTitle: "Bandwidth lags cause dropped calls",
       problemDescription:
-        "Room devices on shared Wi-Fi or an unplanned network segment lose quality whenever office traffic peaks.",
+        "Room devices on shared <a href='/wifi-solutions' class='font-medium no-underline text-primary transition-colors duration-200 hover:text-[#4578FF]'>Wi-Fi</a> or an unplanned network segment lose quality whenever office traffic peaks.",
       solutionLabel: "Our solution",
       solutionDescription:
-        "AV hardware receives dedicated network segmentation, prioritized bandwidth, and precise firewall access.",
+        "AV hardware receives dedicated network segmentation, prioritized bandwidth, and precise <a href='/next-generation-firewall' class='font-medium no-underline text-primary transition-colors duration-200 hover:text-[#4578FF]'>firewall access</a>.",
     },
     {
       id: "inconsistent-controls",
@@ -956,6 +982,8 @@ export const challengesData = {
 
 export const recomData = {
   backgroundImage: "/assets/images/video-conf/ctabanner.jpeg",
+  backgroundImageAlt:
+    "Professional using a video conferencing system for a business meeting",
   mobbanner: "/assets/images/video-conf/mobctabanner.jpg",
   tag: "",
   heading: "Ready to upgrade your \n video conferencing setup? ",
@@ -1038,3 +1066,136 @@ export const faqHeaderData = {
     },
   ],
 };
+export const seo = {
+  title: "Expert Video Conferencing Solutions in Dubai | GS IT",
+  description:
+    "We provide top video conferencing solutions, systems, and equipment in Dubai. Elevate your meetings with GS IT's advanced video conferencing technology.",
+  openGraph: {
+    siteName: "GS IT - IT Solutions Company Dubai",
+    title: "Video Conferencing Solutions in Dubai | GS IT",
+    description:
+      "Enhance business communication with professional video conferencing solutions in Dubai. GS IT provides video conferencing systems, meeting room integration and reliable AV solutions for businesses.",
+    type: "website" as const,
+    url: `${SITE}/video-conferencing-solutions`,
+    image: {
+      url: "https://cdn.gs-it.ae/images/video-conferencing-solutions/banner.jpeg",
+      alt: "GS IT Video Conferencing Solutions for Business Meeting Rooms in Dubai",
+    },
+  },
+  structuredData: {
+    localBusiness: {
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      name: "GS IT",
+      legalName: "Global Surf IT Infrastructure",
+      slogan: "One Partner. Every Layer of Your IT.",
+      description:
+        "We are a leading professional IT solutions company in Dubai, offering a wide range of IT services and solutions.",
+      image: `${SITE}/images/logo.png`,
+      url: `${SITE}/`,
+      telephone: "+971 4 578 6518",
+      email: "hello@gs-it.ae",
+      address: {
+        "@type": "PostalAddress",
+        streetAddress: "SIT Tower, Dubai Silicon Oasis",
+        addressLocality: "Dubai",
+        postalCode: "13653",
+        addressCountry: "UAE",
+      },
+      areaServed: {
+        "@type": "Place",
+        hasMap:
+          "https://www.google.com/maps/place/GS+IT/@25.117789,55.390675,15z/data=!4m6!3m5!1s0x3e5f5cde90620b7d:0xa24385ca7c1fab07!8m2!3d25.1177885!4d55.3906747%22",
+        geo: {
+          "@type": "GeoCoordinates",
+          latitude: 25.117789,
+          longitude: 55.390675,
+        },
+      },
+      openingHoursSpecification: {
+        "@type": "OpeningHoursSpecification",
+        dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+        opens: "08:30",
+        closes: "17:30",
+      },
+      sameAs: [
+        "https://twitter.com/gsituae",
+        "https://www.facebook.com/gsituae/",
+        "https://www.linkedin.com/company/gsituae/",
+        "https://www.instagram.com/gsituae/",
+      ],
+      aggregateRating: {
+        "@type": "AggregateRating",
+        ratingValue: 4.8,
+        ratingCount: 82,
+        reviewCount: 82,
+      },
+      review: [
+        {
+          "@type": "Review",
+          author: {
+            "@type": "Person",
+            name: "Mark Jestony Catolos",
+            jobTitle: "AV & Theatre Technical Team",
+            worksFor: {
+              "@type": "Organization",
+              name: "Raha International School",
+            },
+          },
+          reviewBody:
+            "From the initial site visit to final commissioning, GS IT delivered a flawless audiovisual setup on schedule. Our IB Diploma Drama & Theatre facility at Raha International School is now fully equipped with state-of-the-art lighting and sound infrastructure.",
+        },
+      ],
+    },
+    service: {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      name: "Video Conferencing Solutions Dubai",
+      alternateName: "Professional Video Conferencing and Collaboration Solutions",
+      description:
+        "GS IT provides professional video conferencing solutions in Dubai, delivering customized systems for huddle rooms, small meeting rooms, medium conference rooms, large boardrooms, and training spaces. Solutions include PTZ cameras, video bars, microphone arrays, audio systems, interactive displays, wireless sharing, and integrated room controls, with support for Microsoft Teams, Zoom, and Webex.",
+      url: `${SITE}/video-conferencing-solutions`,
+      image: `${SITE}/images/gsit-logo.svg`,
+      slogan: "Complete IT Solutions",
+      areaServed: {
+        "@type": "City",
+        name: "Dubai",
+        "@id": `${SITE}/contact-it-services-dubai#City`,
+      },
+      provider: {
+        "@type": "Organization",
+        name: "GS IT",
+        "@id": `${SITE}/#Organization`,
+        url: `${SITE}/`,
+        logo: `${SITE}/images/gsit-logo.svg`,
+        description:
+          "GS IT (Global Surf IT Infrastructure) provides IT infrastructure, audio visual, collaboration, and technology solutions for businesses in Dubai.",
+        telephone: "+971 4 578 6518",
+        email: "support@gs-it.ae",
+        address: {
+          "@type": "PostalAddress",
+          streetAddress: "SIT Tower, Dubai Silicon Oasis",
+          postOfficeBoxNumber: "13653",
+          addressLocality: "Dubai",
+          addressCountry: "AE",
+        },
+        knowsLanguage: "English",
+        slogan: "Complete IT Solutions",
+        sameAs: [
+          "https://twitter.com/gsituae",
+          "https://www.facebook.com/gsituae/",
+          "https://www.linkedin.com/company/gsituae/",
+        ],
+        contactPoint: {
+          "@type": "ContactPoint",
+          name: "GS IT Support Contact Point",
+          "@id": `${SITE}/contact-it-services-dubai#ContactPoint`,
+          telephone: "+971 4 578 6518",
+          email: "support@gs-it.ae",
+          availableLanguage: "English",
+        },
+      },
+    },
+  },
+};
+

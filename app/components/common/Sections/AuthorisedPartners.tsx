@@ -12,6 +12,7 @@ interface BlogCard {
   rightDescription?: string;
   subhead?: string;
   imageSrc: string;
+  imageAlt?: string;
 }
 
 export interface CategoryLogos {
@@ -74,7 +75,7 @@ export default function AuthorisedPartners({
             <div className="flex  flex-wrap md:flex-col gap-2 lg:gap-4 p-[16px] lg:p-[24px] pr-0 max-w-[550px] border-l-[2px] border-l-primary">
               <Image
                 src={headerData.imageSrc}
-                alt=""
+                alt={headerData.imageAlt ?? ""}
                 width={100}
                 height={50}
                 className="h-[26px] w-auto self-start lg:h-[32px]"

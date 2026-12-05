@@ -125,5 +125,7 @@ export async function submitFormSubmission(
     throw new Error(result?.message || "Unable to submit this form");
   }
 
-  return response.json();
+  const result = await response.json();
+  window.location.assign("/thank-you");
+  return result;
 }

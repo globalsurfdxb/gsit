@@ -36,9 +36,11 @@ export default function OfficeSetupSection({
 
             <div className="mt-4 lg:mt-6.5 space-y-5 lg:space-y-6 max-w-[88ch]">
               {data.paragraphs.map((text, i) => (
-                <p key={i} className="text-18 text-paragraph">
-                  {text}
-                </p>
+                <p
+                  key={i}
+                  className="text-18 text-paragraph"
+                  dangerouslySetInnerHTML={{ __html: text }}
+                />
               ))}
             </div>
           </div>

@@ -44,7 +44,9 @@ export interface FeatureItem {
   subheading?: string; // blue line directly under the heading, e.g. "Tested link by link. Documented port by port."
   bullets?: string[]; // short dot-bullet points in a row under the buttons (in place of the stats)
   backgroundImage: string;
+  backgroundImageAlt?: string;
   mobbanner: string;
+  mobbannerAlt?: string;
   keypoints?: string[]; // shown as a checklist under the description
   buttons: ButtonItem[];
   points?: PointsItem[];
@@ -55,6 +57,7 @@ interface BannerProps {
   padding?: string;
   descstyle?: string;
   classpointdes?: string;
+  subtitleClassName?: string;
   // Width of the hero text column, chosen per breakpoint. Each is a key
   // ("65" | "60" | "57" | "50") mapped to a CSS width via the .hero-cw-* rules
   // in globals.css (57 → 57.47%). lg applies from 1024px up; 3xl overrides it
@@ -66,12 +69,28 @@ interface BannerProps {
   // Full-width overlay on every desktop size (md and up, including 3xl),
   // replacing the default overlay that is hidden from 3xl.
   desktopOverlay?: boolean;
+  // Optional content ordering and marker styles used by service-page heroes.
+  // Defaults preserve the existing banner layout on all current pages.
+  bannerCtaBeforeDescription?: boolean;
+  bannerCtaClassName?: string;
+  keypointsAfterButtons?: boolean;
+  keypointsStyle?: "check" | "bullet";
+  keypointsColumns?: 2 | 4;
+  keypointTextClassName?: string;
+  descriptionClassName?: string;
   // Show backgroundImage whole, in a framed box (right side on desktop, top on
   // mobile) instead of as a full-bleed photo. For product cut-out shots.
   productShot?: boolean;
+  contentClass?: string;
 }
 // Partner badge: label above a logo on a white card
-function HeroBadge({ badge, className }: { badge: BadgeItem; className: string }) {
+function HeroBadge({
+  badge,
+  className,
+}: {
+  badge: BadgeItem;
+  className: string;
+}) {
   // Label above a text wordmark (no logo image)
   if (badge.mark) {
     return (
@@ -80,7 +99,11 @@ function HeroBadge({ badge, className }: { badge: BadgeItem; className: string }
         aria-label={badge.alt}
         className={`flex flex-col items-center gap-1.5 rounded-xl bg-white px-5 py-3.5 shadow-[0_4px_18px_rgb(2_2_58_/_0.06)] ${className}`}
       >
-        {badge.label && <small className="text-[10px] uppercase tracking-[0.06em] text-paragraph">{badge.label}</small>}
+        {badge.label && (
+          <small className="text-[10px] uppercase tracking-[0.06em] text-paragraph">
+            {badge.label}
+          </small>
+        )}
         <span className="text-[18px] font-bold leading-[1.2] tracking-[0.12em] text-[#111]">
           {badge.mark.text}
           <span className="text-primary">{badge.mark.accent}</span>
@@ -117,7 +140,9 @@ function HeroBadge({ badge, className }: { badge: BadgeItem; className: string }
     <div
       className={`flex flex-col items-start gap-2 rounded-2xl border border-[#e3e8f0] bg-white px-4 py-3 shadow-[0_16px_24px_0_#114a9f24] min-[900px]:gap-2.5 min-[900px]:px-5 min-[900px]:py-4 ${className}`}
     >
-      <span className="text-[12px] uppercase tracking-[0.06em] text-paragraph">{badge.label}</span>
+      <span className="text-[12px] uppercase tracking-[0.06em] text-paragraph">
+        {badge.label}
+      </span>
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img
         src={badge.logo}
@@ -140,20 +165,85 @@ export default function BannerMain({
   contentMaxWidth,
   darkMode = false,
   desktopOverlay = false,
+  bannerCtaBeforeDescription = false,
+  bannerCtaClassName = "",
+  keypointsAfterButtons = false,
+  keypointsStyle = "check",
+  keypointsColumns = 2,
+  keypointTextClassName = "",
+  descriptionClassName = "",
   productShot = false,
+  subtitleClassName = "",
+  contentClass = "",
 }: BannerProps) {
   const descW = parseMaxW(descstyle);
   const keypoints = (bannerData.keypoints ?? []).filter((p) => p.trim() !== "");
+  const keypointList =
+    keypoints.length > 0 ? (
+      <ul
+        className={`mt-5 xl:mt-52 grid w-fit gap-2 md:gap-x-6 md:gap-y-[42px] ${
+          keypointsColumns === 4
+            ? "grid-cols-2 lg:grid-cols-4"
+            : "grid-cols-1 md:grid-cols-2"
+        }`}
+      >
+        {keypoints.map((point, i) => (
+          <li
+            key={i}
+            className={`flex gap-2 ${keypointsStyle === "bullet" ? "items-start" : "items-center"}`}
+          >
+            {keypointsStyle === "bullet" ? (
+              <span
+                aria-hidden="true"
+                className="mt-[8px] size-1.5 shrink-0 rounded-full bg-primary"
+              />
+            ) : (
+              <span
+                aria-hidden="true"
+                className="flex h-5 w-5 min-w-5 items-center justify-center rounded-full bg-primary"
+              >
+                <svg
+                  width="8"
+                  height="6"
+                  viewBox="0 0 8 6"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M0.75 2.75L2.75 4.75L6.75 0.75"
+                    stroke="white"
+                    strokeWidth="1.5"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                  />
+                </svg>
+              </span>
+            )}
+            <span
+              className={`${darkMode ? "!text-white" : "text-primary"} text-18 ${keypointTextClassName}`}
+            >
+              {point}
+            </span>
+          </li>
+        ))}
+      </ul>
+    ) : null;
 
   const sourceRef = useRef<HTMLDivElement>(null);
-
 
   return (
     <section className={`rounded-2xl ${productShot ? "bg-white" : ""}`}>
       {/* Phones: image on top, fading into the content below. Tablet and up use the background image. */}
       {!productShot && bannerData.mobbanner && (
         <div className="relative md:hidden ">
-          <Image src={bannerData.mobbanner} width={300} height={400} alt="" className="w-full rounded-t-2xl min-h-[340px]" />
+          <Image
+            src={bannerData.mobbanner}
+            width={300}
+            height={400}
+            alt=""
+            className="w-full rounded-t-2xl min-h-[340px]"
+          />
+
           <div
             aria-hidden="true"
             className="pointer-events-none absolute inset-0 bottom-[-1px]"
@@ -170,189 +260,211 @@ export default function BannerMain({
         style={
           productShot
             ? undefined
-            : ({ "--banner-bg": `url('${bannerData.backgroundImage}')` } as React.CSSProperties)
+            : bannerData.backgroundImageAlt
+              ? undefined
+              : ({
+                  "--banner-bg": `url('${bannerData.backgroundImage}')`,
+                } as React.CSSProperties)
         }
       >
-      {productShot ? (
-        <div
-          aria-hidden="true"
-          className="absolute inset-x-4 top-4 h-[300px] rounded-xl bg-[#f8f8f8] bg-[length:72%_auto] bg-center bg-no-repeat md:inset-x-auto md:bottom-6 md:right-6 md:top-6 md:h-auto md:w-[42%] md:bg-[length:74%_auto] md:bg-[position:center_42%]"
-          style={{ backgroundImage: `url('${bannerData.backgroundImage}')` }}
-        />
-      ) : desktopOverlay ? (
-        <div
-          className="hidden md:block absolute inset-0 rounded-2xl"
-          style={{
-            backgroundImage: darkMode
-              ? "linear-gradient(90deg, #0d418ea1 0%, #0d418ea1 46%, #082c646b 62%, #1253b400 82%)"
-              : "linear-gradient(90deg, #fff 0%, #fff 46%, rgb(255 255 255 / 70%) 62%, rgb(255 255 255 / 0) 82%)",
-          }}
-        />
-      ) : (
-        <div
-          className="hidden rounded-2xl md:block 3xl:hidden -left-13 md:left-0 absolute inset-0 md:max-w-[100%] 2xl:max-w-[90%]"
-          style={{
-            backgroundImage: darkMode
-              ? "linear-gradient(270.05deg, #1253b400 .04%, #082c646b 28.62%, #0d418ea1 55.84% 93.96%)"
-              : "linear-gradient(270.05deg, #e3e2e400 .04%, #ffffffad 28.62%, #fff 55.84% 93.96%)",
-          }}
-        />
-      )}
-
-      {/* Desktop badge sits in the banner's bottom-right corner (inside the photo frame for productShot) */}
-      {bannerData.badge && (
-        <HeroBadge
-          badge={bannerData.badge}
-          className={`absolute z-[2] hidden min-[768px]:flex ${
-            productShot ? "bottom-12 right-12" : "bottom-7 right-[26px] lg:right-[50px]"
-          }`}
-        />
-      )}
-
-      
-      <div
-        className={`container rounded-b-2xl lg:rounded-b-2xl md:!bg-none md:!bg-transparent ${productShot ? "" : darkMode ? "bg-[#0f4aa0]" : "bg-white"}`}
-        style={{
-          backgroundImage: productShot
-            ? "none"
-            : darkMode
-            ? "linear-gradient(0deg, #0f4aa0 0%, #0f4aa029 45.14%, rgb(26 43 147 / 64%) 76.96%)"
-            : "linear-gradient(0deg,#FFFFFF 0%, #FFFFFF 45.14%, rgba(255, 255, 255, 0) 76.96%)",
-        }}
-      >
-        <div className="">
+        {!productShot && bannerData.backgroundImageAlt && (
+          <Image
+            src={bannerData.backgroundImage}
+            alt={bannerData.backgroundImageAlt}
+            fill
+            sizes="100vw"
+            className="hidden rounded-2xl object-cover object-right md:block"
+          />
+        )}
+        {productShot ? (
           <div
-            className={`${productShot ? "pt-[332px] pb-4" : "pt-2 pb-4"} md:py-52 relative`}
-            ref={sourceRef}
-          >
+            aria-hidden="true"
+            className="absolute inset-x-4 top-4 h-[300px] rounded-xl bg-[#f8f8f8] bg-[length:72%_auto] bg-center bg-no-repeat md:inset-x-auto md:bottom-6 md:right-6 md:top-6 md:h-auto md:w-[42%] md:bg-[length:74%_auto] md:bg-[position:center_42%]"
+            style={{ backgroundImage: `url('${bannerData.backgroundImage}')` }}
+          />
+        ) : desktopOverlay ? (
+          <div
+            className="hidden md:block absolute inset-0 rounded-2xl"
+            style={{
+              backgroundImage: darkMode
+                ? "linear-gradient(90deg, #0d418ea1 0%, #0d418ea1 46%, #082c646b 62%, #1253b400 82%)"
+                : "linear-gradient(90deg, #fff 0%, #fff 46%, rgb(255 255 255 / 70%) 62%, rgb(255 255 255 / 0) 82%)",
+            }}
+          />
+        ) : (
+          <div
+            className="hidden rounded-2xl md:block 3xl:hidden -left-13 md:left-0 absolute inset-0 md:max-w-[100%] 2xl:max-w-[90%]"
+            style={{
+              backgroundImage: darkMode
+                ? "linear-gradient(270.05deg, #1253b400 .04%, #082c646b 28.62%, #0d418ea1 55.84% 93.96%)"
+                : "linear-gradient(270.05deg, #e3e2e400 .04%, #ffffffad 28.62%, #fff 55.84% 93.96%)",
+            }}
+          />
+        )}
+
+        {/* Desktop badge sits in the banner's bottom-right corner (inside the photo frame for productShot) */}
+        {bannerData.badge && (
+          <HeroBadge
+            badge={bannerData.badge}
+            className={`absolute z-[2] hidden min-[768px]:flex ${
+              productShot
+                ? "bottom-12 right-12"
+                : "bottom-7 right-[26px] lg:right-[50px]"
+            }`}
+          />
+        )}
+
+        <div
+          className={`container relative z-[1] rounded-b-2xl lg:rounded-b-2xl md:!bg-none md:!bg-transparent ${productShot ? "" : darkMode ? "bg-[#0f4aa0]" : "bg-white"}`}
+          style={{
+            backgroundImage: productShot
+              ? "none"
+              : darkMode
+                ? "linear-gradient(0deg, #0f4aa0 0%, #0f4aa029 45.14%, rgb(26 43 147 / 64%) 76.96%)"
+                : "linear-gradient(0deg,#FFFFFF 0%, #FFFFFF 45.14%, rgba(255, 255, 255, 0) 76.96%)",
+          }}
+        >
+          <div className="">
             <div
-              className={`relative hero-cw-lg-${contentWidthLg} hero-cw-3xl-${contentWidth3xl} ${productShot ? "md:max-w-[52%]" : ""}`}
-              style={
-                contentMaxWidth
-                  ? { width: "100%", maxWidth: `${contentMaxWidth}px` }
-                  : undefined
-              }
+              className={`${productShot ? "pt-[332px] pb-4" : "pt-2 pb-4"} md:py-52 relative`}
+              ref={sourceRef}
             >
-              {bannerData.badge && (
-                <HeroBadge badge={bannerData.badge} className="relative mb-5 w-fit min-[768px]:hidden" />
-              )}
-              {bannerData.crumbs && (
-                <nav
-                  aria-label="Breadcrumb"
-                  className={`mb-52 flex flex-wrap gap-1.5 text-[13px] ${darkMode ? "text-white" : "text-paragraph"}`}
-                >
-                  {bannerData.crumbs.map((c, i) => (
-                    <Fragment key={i}>
-                      {i > 0 && <span aria-hidden="true" className="opacity-50">/</span>}
-                      {c.href ? (
-                        <Link href={c.href} className="hover:text-primary">
-                          {c.label}
-                        </Link>
-                      ) : (
-                        <span aria-current="page">{c.label}</span>
-                      )}
-                    </Fragment>
-                  ))}
-                </nav>
-              )}
-              <div className={`${darkMode ? "darkstle" : ""} `}>
-                <SectionTag text={bannerData.tag} />
-              </div>
-              <div className="my-4   md:mt-[26px]">
-                <HeadingTag
-                  as="h1"
-                  highlightLast={bannerData.highlightLast}
-                  className={`${darkMode ? "headingstyle" : ""} text-heading  lg:!whitespace-pre-normal md:!whitespace-pre-line  `}
-                  text={bannerData.heading}
-                  titlebrake="hidden "
-                />
-                {bannerData.subheading && (
-                  <p className={`${darkMode ? "!text-white" : "text-primary"} mt-2 text-[20px] leading-[1.4] tracking-[-0.02em] lg:text-24`}>
-                    {bannerData.subheading}
-                  </p>
-                )}
-              </div>
-              <p
-                className={`${descW.rest} ${descW.hasMaxW ? "cms-maxw" : ""} ${darkMode ? "!text-white" : "text-paragraph"} lg:text-paragraph text-[16px]  lg:text-[18px] 3xl:text-[24px] leading-[1.625] lg:leading-[1.778] 3xl:leading-[1.334] tracking-[-3%] `}
-                style={descW.style as React.CSSProperties}
+              <div
+                className={`relative hero-cw-lg-${contentWidthLg} hero-cw-3xl-${contentWidth3xl} ${productShot ? "md:max-w-[52%]" : ""}  ${contentClass}`}
+                style={
+                  contentMaxWidth
+                    ? { width: "100%", maxWidth: `${contentMaxWidth}px` }
+                    : undefined
+                }
               >
-                <Linked value={{ text: bannerData.description, links: bannerData.descriptionLinks }} />
-              </p>
-              {bannerData.bannercta && (
-                <div>
-                  <p className="text-18 font-medium text-primary tracking-[-3%] mt-4 lg:mt-6 py-[3px]">
-                    {bannerData.bannercta}
-                  </p>
-                </div>
-              )}
-              {/* Optional checklist of short selling points (empty strings are skipped) */}
-              {keypoints.length > 0 && (
-                <ul className="mt-5 xl:mt-10.5 grid grid-cols-1 md:grid-cols-2 w-fit gap-2 md:gap-x-6 md:gap-y-4">
-                  {keypoints.map((point, i) => (
-                    <li key={i} className="flex items-center gap-2">
-                      <span
-                        aria-hidden="true"
-                        className="flex h-5 w-5 min-w-5 items-center justify-center rounded-full bg-primary"
-                      >
-                        <svg width="8" height="6" viewBox="0 0 8 6" fill="none" xmlns="http://www.w3.org/2000/svg">
-                          <path d="M0.75 2.75L2.75 4.75L6.75 0.75" stroke="white" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
-                        </svg>
-                      </span>
-                      <span className={`${darkMode ? "!text-white" : "text-primary"} text-18`}>{point}</span>
-                    </li>
-                  ))}
-                </ul>
-              )}
-              <div className="flex flex-col-reverse md:block">
-                <div className="flex flex-col md:flex-row items-center gap-4 pt-52">
-                  {bannerData.buttons.map((btn, i) => (
-                    <CustomButton
-                      key={i}
-                      text={btn.text}
-                      icon={btn.icon}
-                      bgButton={btn.bgButton}
-                      dark={btn.dark}
-                      href={btn.href}
-                      hoverScroll={btn.hoverScroll}
-                    />
-                  ))}
-                </div>
-                {bannerData.bullets && bannerData.bullets.length > 0 && (
-                  <ul className="mt-52 flex flex-wrap gap-x-10 gap-y-3 xl:gap-x-[88px]">
-                    {bannerData.bullets.map((b, i) => (
-                      <li key={i} className={`flex items-center gap-3 text-18 ${darkMode ? "!text-white" : "text-primary"}`}>
-                        <span aria-hidden="true" className="size-[5px] rounded-full bg-current" />
-                        {b}
-                      </li>
-                    ))}
-                  </ul>
+                {bannerData.badge && (
+                  <HeroBadge
+                    badge={bannerData.badge}
+                    className="relative mb-5 w-fit min-[768px]:hidden"
+                  />
                 )}
-                {bannerData.points && bannerData.points.length > 1 && (
-                  <div className="mt-52"> 
-                    <div className={` ${
-            productShot ? "grid grid-cols-2  xl:flex w-fit gap-4  xl:gap-7  3xl:gap-10.5" : "grid grid-cols-2  lg:flex w-fit gap-4  xl:gap-7  3xl:gap-10.5"} `}>
-                      {bannerData.points?.map((point, i) => (
-                        <div key={i} className={`${classpointdes} lg:flex-1`}>
-                          <p
-                            className={`${darkMode ? "!text-[#BFD9FF]" : "text-primary"} text-24 variant font-medium !leading-[1.6] lg:!leading-[1.3334] tracking-[-3%] `}
-                          >
-                            {point.value}
-                          </p>
-                          <p
-                            className={`mt-2 ${darkMode ? "!text-white" : "text-paragraph"} text-16 font-medium lg:font-normal xl:!whitespace-pre-line`}
-                          >
-                            {point.desc}
-                          </p>
-                        </div>
-                      ))}
-                    </div>
+                {bannerData.crumbs && (
+                  <nav
+                    aria-label="Breadcrumb"
+                    className={`mb-52 flex flex-wrap gap-1.5 text-[13px] ${darkMode ? "text-white" : "text-paragraph"}`}
+                  >
+                    {bannerData.crumbs.map((c, i) => (
+                      <Fragment key={i}>
+                        {i > 0 && (
+                          <span aria-hidden="true" className="opacity-50">
+                            /
+                          </span>
+                        )}
+                        {c.href ? (
+                          <Link href={c.href} className="hover:text-primary">
+                            {c.label}
+                          </Link>
+                        ) : (
+                          <span aria-current="page">{c.label}</span>
+                        )}
+                      </Fragment>
+                    ))}
+                  </nav>
+                )}
+                <div className={`${darkMode ? "darkstle" : ""} `}>
+                  <SectionTag text={bannerData.tag} />
+                </div>
+                <div className="my-4   md:mt-[26px]">
+                  <HeadingTag
+                    as="h1"
+                    highlightLast={bannerData.highlightLast}
+                    className={`${darkMode ? "headingstyle" : ""} text-heading  lg:!whitespace-pre-normal md:!whitespace-pre-line  `}
+                    text={bannerData.heading}
+                    titlebrake="hidden "
+                  />
+                  {bannerData.subheading && (
+                    <p
+                      className={`${darkMode ? "!text-white" : "text-primary"} mt-2 text-[20px] leading-[1.4] tracking-[-0.02em] lg:text-24 ${subtitleClassName}`}
+                    >
+                      {bannerData.subheading}
+                    </p>
+                  )}
+                </div>
+                {bannerCtaBeforeDescription && bannerData.bannercta && (
+                  <div>
+                    <p
+                      className={`text-18 font-medium text-primary tracking-[-3%] py-[3px] ${bannerCtaBeforeDescription ? "mb-2 lg:mb-4" : ""} ${bannerCtaClassName}`}
+                    >
+                      {bannerData.bannercta}
+                    </p>
                   </div>
                 )}
+                <p
+                  className={`${descW.rest} ${descW.hasMaxW ? "cms-maxw" : ""} ${darkMode ? "!text-white" : "text-paragraph"} lg:text-paragraph text-[16px]  lg:text-[18px] 3xl:text-[24px] leading-[1.625] lg:leading-[1.778] 3xl:leading-[1.334] tracking-[-3%] ${descriptionClassName}`}
+                  style={descW.style as React.CSSProperties}
+                >
+                  <Linked value={{ text: bannerData.description, links: bannerData.descriptionLinks }} />
+                </p>
+                {!bannerCtaBeforeDescription && bannerData.bannercta && (
+                  <div>
+                    <p
+                      className={`text-18 font-medium text-primary tracking-[-3%] mt-4 lg:mt-6 py-[3px] ${bannerCtaClassName}`}
+                    >
+                      {bannerData.bannercta}
+                    </p>
+                  </div>
+                )}
+                {!keypointsAfterButtons && keypointList}
+                <div
+                  className={`flex ${keypointsAfterButtons ? "flex-col" : "flex-col-reverse"} md:block`}
+                >
+                  <div className="flex flex-col md:flex-row items-center gap-4 pt-52">
+                    {bannerData.buttons.map((btn, i) => (
+                      <CustomButton
+                        key={i}
+                        text={btn.text}
+                        icon={btn.icon}
+                        bgButton={btn.bgButton}
+                        dark={btn.dark}
+                        href={btn.href}
+                        hoverScroll={btn.hoverScroll}
+                      />
+                    ))}
+                  </div>
+                  {keypointsAfterButtons && keypointList}
+                  {bannerData.bullets && bannerData.bullets.length > 0 && (
+                    <ul className="mt-52 grid grid-cols-2 xl:grid-cols-4 gap-x-10 gap-y-3 xl:gap-x-[42px] list-disc pl-8 marker:text-primary">
+                      {bannerData.bullets.map((b, i) => (
+                        <li
+                          key={i}
+                          className={`text-18 ${darkMode ? "!text-white" : "text-primary"}`}
+                        >
+                          {b}
+                        </li>
+                      ))}
+                    </ul>
+                  )}
+
+                  {bannerData.points && bannerData.points.length > 1 && (
+                    <div className="mt-52">
+                      <div className="w-full grid grid-cols-2  lg:flex gap-4  xl:gap-7  3xl:gap-10.5">
+                        {bannerData.points?.map((point, i) => (
+                          <div key={i} className={`${classpointdes} lg:flex-1`}>
+                            <p
+                              className={`${darkMode ? "!text-[#BFD9FF]" : "text-primary"} text-24 variant font-medium !leading-[1.6] lg:!leading-[1.3334] tracking-[-3%] `}
+                            >
+                              {point.value}
+                            </p>
+                            <p
+                              className={`mt-2 ${darkMode ? "!text-white" : "text-paragraph"} text-16 font-medium lg:font-normal xl:!whitespace-pre-line`}
+                            >
+                              {point.desc}
+                            </p>
+                          </div>
+                        ))}
+                      </div>
+                    </div>
+                  )}
+                </div>
               </div>
             </div>
           </div>
         </div>
-      </div>
       </div>
     </section>
   );

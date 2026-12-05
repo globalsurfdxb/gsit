@@ -150,7 +150,13 @@ function RoomPanel({
 
             <div className="mt-auto pt-4">
               <p className="text-18 text-paragraph">What the room should support</p>
-              <p className="mt-4 text-18 text-paragraphlte">{scenario.support}</p>
+              <p className="mt-4 text-18 text-paragraphlte">
+                {scenario.support.includes("<a ") ? (
+                  <span dangerouslySetInnerHTML={{ __html: scenario.support }} />
+                ) : (
+                  scenario.support
+                )}
+              </p>
             </div>
           </article>
         ))}

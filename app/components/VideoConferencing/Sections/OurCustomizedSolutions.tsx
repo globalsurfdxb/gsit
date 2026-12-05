@@ -13,6 +13,7 @@ interface itemstype {
   peopleIcon: string;
   people: string | null;
   description: string;
+  imageAlt: string;
   tags: string[];
   image: string;
 }
@@ -148,7 +149,7 @@ export default function OurCustomizedSolutions({
                       <div className="relative w-full aspect-[17/10] md:aspect-[20/10] overflow-hidden bg-gray-100 mb-4 lg:hidden">
                         <Image
                           src={item.image}
-                          alt={item.title}
+                          alt={item.imageAlt}
                           fill
                           className="object-cover"
                         />
@@ -187,7 +188,7 @@ export default function OurCustomizedSolutions({
           <div className="relative w-full lg:aspect-[14/10] xl:aspect-[11.56/10] h-full overflow-hidden bg-gray-100 hidden lg:block ">
             <Image
               src={activeItem.image}
-              alt={activeItem.title}
+              alt={activeItem.imageAlt}
               fill
               className="object-cover"
               priority

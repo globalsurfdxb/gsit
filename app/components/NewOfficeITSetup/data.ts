@@ -47,10 +47,10 @@ export const BannerFormItem = {
   highlightLast: 5,
   paragraphs: [
     "GS IT delivers the entire IT setup for new offices under one coordinated team. We combine IT infrastructure, networking, cloud, cybersecurity, AV, and ELV systems, including CCTV, access control, and communication, into a single integrated setup.",
-    "From structured cabling and endpoint security to meeting room AV, we precisely manage every project phase through planning, supply, installation, testing, and handover. Once live, our ongoing AMC plans protect your workplace with uninterrupted IT operations.",
+    "From <a href='/structured-cabling-company' class='font-medium no-underline text-primary transition-colors duration-200 hover:text-[#4578FF]'>structured cabling</a> and <a href='/endpoint-security' class='font-medium no-underline text-primary transition-colors duration-200 hover:text-[#4578FF]'>endpoint security</a> to <a href='/meeting-room-solutions' class='font-medium no-underline text-primary transition-colors duration-200 hover:text-[#4578FF]'>meeting room AV</a>, we precisely manage every project phase through planning, supply, installation, testing, and handover. Once live, our ongoing AMC plans protect your workplace with uninterrupted IT operations.",
   ],
   image: "/assets/images/new-office-it-setup/main.jpeg",
-  imageAlt: "Modern open-plan office with workstations and greenery",
+  imageAlt: "New Office IT Setup Soutions",
 };
 export const servicesGridData = {
   tag: "Our Services",

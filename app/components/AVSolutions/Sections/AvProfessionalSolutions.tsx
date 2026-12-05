@@ -7,6 +7,7 @@ import SectionHeader, {
 
 interface SolutionItem {
   title: string;
+  imageAlt: string;
   description: string;
   image: string;
   href: string;
@@ -46,7 +47,7 @@ export default function AvProfessionalSolutions({
               <div className="relative aspect-[383/270] w-full shrink-0 overflow-hidden sm:w-[48.5%]">
                 <Image
                   src={item.image}
-                  alt={item.title}
+                  alt={item.imageAlt}
                   fill
                   sizes="(min-width: 1280px) 24vw, (min-width: 640px) 48vw, 100vw"
                   className="object-cover transition-transform duration-500 group-hover:scale-105"
