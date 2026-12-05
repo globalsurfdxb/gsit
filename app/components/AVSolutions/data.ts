@@ -57,6 +57,7 @@ export const solutionstitleData = {
         description:
           "Modern meeting spaces for smarter teamwork and better communication.",
         image: "/assets/images/avsolution/workplace1.jpeg",
+        url: "/meeting-room-solutions",
         highlighted: true,
       },
       {
@@ -66,6 +67,7 @@ export const solutionstitleData = {
         description:
           "High quality virtual collaboration for connected and productive business meetings.",
         image: "/assets/images/avsolution/workplace2.jpeg",
+        url: "/video-conferencing-solutions",
         highlighted: false,
       },
       {
@@ -75,6 +77,7 @@ export const solutionstitleData = {
         description:
           "Advanced voice conferencing for productive discussions across any meeting environment.",
         image: "/assets/images/avsolution/workplace3.jpeg",
+        url: "/audio-conferencing",
         highlighted: false,
       },
       {
@@ -84,6 +87,7 @@ export const solutionstitleData = {
         description:
           "Integrated boardroom AV for seamless meetings, presentations, and decision making.",
         image: "/assets/images/avsolution/workplace4.jpeg",
+        url: "/boardroom-av-solutions",
         highlighted: false,
       },
     ],
@@ -99,6 +103,7 @@ export const solutionstitleData = {
         description:
           "Smart touch displays designed for collaboration presentations and audience engagement.",
         image: "/assets/images/avsolution/display1.jpeg",
+        url: "/interactive-display-solutions",
         highlighted: true,
       },
       {
@@ -108,6 +113,7 @@ export const solutionstitleData = {
         description:
           "Large scale display solutions delivering powerful and captivating visual experiences.",
         image: "/assets/images/avsolution/display2.jpeg",
+        url: "/video-wall-solutions",
         highlighted: false,
       },
       {
@@ -117,6 +123,7 @@ export const solutionstitleData = {
         description:
           "Digital communication platforms for promotions announcements and real time updates.",
         image: "/assets/images/avsolution/display3.jpeg",
+        url: "/digital-signage-solutions",
         highlighted: false,
       },
       {
@@ -141,6 +148,7 @@ export const solutionstitleData = {
         description:
           "Professional announcement systems for effective communication across multiple facilities.",
         image: "/assets/images/avsolution/audio1.jpeg",
+        url: "/pa-solutions",
         highlighted: true,
       },
       {
@@ -183,6 +191,7 @@ export const solutionstitleData = {
         description:
           "Technology-driven classrooms supporting interactive learning and student participation.",
         image: "/assets/images/avsolution/venue2.jpeg",
+        url: "/smart-classroom-solutions",
         highlighted: false,
       },
       {
@@ -327,36 +336,40 @@ export const AvProfessionalSolutionsData = {
   tag: "AV Professional Services",
   heading: "AV Professional Solutions that \n Elevate Engagement",
   subhead:
-    "Expert AV consulting and professional services to assess requirements, design customized solutions, manage implementation, and provide ongoing support for reliable, high-performing audio visual systems.",
+    "Expert <a href='/av-consulting-services' class='font-medium no-underline text-primary transition-colors duration-200 hover:text-[#4578FF]'>AV consulting</a> and professional services to assess requirements, design customized solutions, manage implementation, and provide ongoing support for reliable, high-performing audio visual systems.",
   highlightLast: 2,
   items: [
     {
       title: "AV Consulting & Design",
+      imageAlt: "AV Consulting & Design",
       description:
         "We assess your space, usage, and equipment needs to create practical AV designs that support communication, collaboration, and daily operations.",
       image: "/assets/images/avsolution/ser1.jpeg",
-      href: "#",
+      href: "/av-consulting-services",
     },
     {
       title: "AV Integration & Installation",
+      imageAlt: "AV Integration & Installation",
       description:
         "We integrate AV equipment and handle professional installation, connecting displays, audio, conferencing, and control systems for dependable day-to-day operation.",
       image: "/assets/images/avsolution/ser2.jpeg",
-      href: "#",
+      href: "/av-installation",
     },
     {
       title: "AV Programming",
+      imageAlt: "AV Programming",
       description:
         "We program AV control systems to simplify device management, automate routine functions, and give users straightforward control over connected equipment.",
       image: "/assets/images/avsolution/ser3.jpeg",
-      href: "#",
+      href: "/av-programming",
     },
     {
       title: "AV Annual Maintenance Contract (AMC)",
+      imageAlt: "AV Annual Maintenance Contract (AMC)",
       description:
         "We program AV control systems to simplify device management, automate routine functions, and give users straightforward control over connected equipment.",
       image: "/assets/images/avsolution/ser4.jpeg",
-      href: "#",
+      href: "/it-amc-dubai",
     },
   ],
 };
@@ -548,7 +561,7 @@ export const faqHeaderData = {
   },   
   {
     question: "How are AV solutions evolving with cloud computing?",
-    answer: 'Audio Visual (AV) solutions are evolving from hardware-centric, on-premises systems into software-defined, cloud-managed platforms, enabling remote management, enhanced scalability, and reduced infrastructure costs. This transition to "AV-over-IP" (AVoIP) allowsbusinesses to connect to disparate AV components such as displays, microphones, and cameras over existing IT networks, which are then controlled via centralized, cloud-based dashboards.',
+    answer: 'Audio Visual (AV) solutions are evolving from hardware-centric, on-premises systems into software-defined, cloud-managed platforms, enabling remote management, enhanced scalability, and reduced infrastructure costs. This transition to AV-over-IP (AVoIP) allows businesses to connect to disparate AV components such as displays, microphones, and cameras over existing IT networks, which are then controlled via centralized, cloud-based dashboards.',
   },   
   {
     question: "Why choose GS IT as your audio video company in Dubai?",
@@ -560,7 +573,7 @@ export const faqHeaderData = {
   },   
   {
     question: "What are the maintenance requirements for Audio Visual solutions?",
-    answer: "AV solutions need frequent maintenance to work well and last. Quarterly or biannual system checks, firmware updates, and equipment cleaning constitute preventive maintenance. Cable connections, system operation, display calibration, and control system programming updates are routine chores. Users should often test and change audio components' levels and EQ settings. Based on usage, projectors need lamp replacement and filter cleaning. Regular security and performance updates are needed for networked components. Your audio visualsolution provider in Dubai can help you create a maintenance program to prevent system failures and extend equipment life. Remote monitoring can help identify issues before they escalate",
+    answer: "AV solutions need frequent maintenance to work well and last. Quarterly or biannual system checks, firmware updates, and equipment cleaning constitute preventive maintenance. Cable connections, system operation, display calibration, and control system programming updates are routine chores. Users should often test and change audio components' levels and EQ settings. Based on usage, projectors need lamp replacement and filter cleaning. Regular security and performance updates are needed for networked components. Your audio visual solution provider in Dubai can help you create a maintenance program to prevent system failures and extend equipment life. Remote monitoring can help identify issues before they escalate.",
   },      
 ]
 };

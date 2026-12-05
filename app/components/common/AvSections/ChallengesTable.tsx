@@ -54,7 +54,10 @@ export default function ChallengesTable({ data, variant, subtitleClass }: Props)
                   <div>
                     <span className="mb-2 block text-16 text-[#007D1F] md:hidden">{data.solutionLabel}</span>
                     <h3 className={cellTitle}>{row.solution.title}</h3>
-                    <p className={cellText}>{row.solution.text}</p>
+                    <p
+                      className={cellText}
+                      dangerouslySetInnerHTML={{ __html: row.solution.text }}
+                    />
                   </div>
                   {row.solution.tagline && (
                   <p className="mt-3 text-18 text-[#007D1F] lg:mt-4">{row.solution.tagline}</p>)}

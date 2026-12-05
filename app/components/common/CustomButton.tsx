@@ -15,6 +15,7 @@ interface ButtonProps {
   dark?: boolean;
   hoverBg?: string;
   className?:string
+  boxShadow?: string;
   leadingIcon?: string; // lucide icon name shown before the text, e.g. "Phone"
 }
 
@@ -43,7 +44,8 @@ export default function CustomButton({
   bgButton = "bg-primary",
   dark = false,
   hoverBg = "",
-  className
+  className,
+  boxShadow,
 }: ButtonProps) {
   const [isPressed, setIsPressed] = useState(false); 
   const { scrollTo }: LenisContextType = useLenis();
@@ -76,9 +78,11 @@ export default function CustomButton({
         isPressed ? "scale-95" : "scale-100"
       } ${className}`}
       style={
-        dark
-          ? { boxShadow: "0px 0px 4px 0px #0000000A" }
-          : { boxShadow: "none" }
+        boxShadow
+          ? { boxShadow }
+          : dark
+            ? { boxShadow: "0px 0px 4px 0px #0000000A" }
+            : { boxShadow: "none" }
       }
     >
       {/* Desktop hover bg — slides in from left */}

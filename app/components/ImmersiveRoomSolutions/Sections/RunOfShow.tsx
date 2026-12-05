@@ -109,7 +109,10 @@ export default function RunOfShow({ data, variant, subtitleClass }: Props) {
                 </span>
                 <div>
                   <h3 className="text-18 font-medium text-[#2b2b2b]">{sp.title}</h3>
-                  <p className="mt-2 text-18 text-paragraphlte">{seg[sp.key]}</p>
+                  <p
+                    className="mt-2 text-18 text-paragraphlte"
+                    dangerouslySetInnerHTML={{ __html: seg[sp.key] }}
+                  />
                 </div>
               </div>
             ))}

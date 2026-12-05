@@ -42,7 +42,11 @@ export default function FeatureCard({ data, className = "" }: FeatureCardProps) 
           featured ? "text-white" : "text-[#52525280]"
         }`}
       >
-        {description}
+        {description.includes("<a ") ? (
+          <span dangerouslySetInnerHTML={{ __html: description }} />
+        ) : (
+          description
+        )}
       </p>
     </div>
   );

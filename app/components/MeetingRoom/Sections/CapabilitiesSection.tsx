@@ -61,7 +61,11 @@ export default function CapabilitiesSection({
               </h3>
 
               <p className=" text-18 text-paragraph my-4">
-                {item.text}
+                {item.text.includes("<a ") ? (
+                  <span dangerouslySetInnerHTML={{ __html: item.text }} />
+                ) : (
+                  item.text
+                )}
               </p>
 
               {/* mt-auto keeps the outcome lines aligned across a row */}

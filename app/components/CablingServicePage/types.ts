@@ -1,0 +1,113 @@
+import type { SectionHeaderData } from "@/app/components/common/Heading/SectionHeader";
+
+export interface ServiceItem {
+  image: string;
+  imageAlt: string;
+  kind: string;
+  title: string;
+  description: string;
+  list?: string[];
+  includes?: string;
+  cta?: string;
+}
+
+export interface WhyReason {
+  icon: string;
+  title: string;
+  description: string;
+}
+
+export interface TestimonialItem {
+  name: string;
+  role: string;
+  quote: string;
+  image?: string;
+  companyLogo: string;
+  companyName: string;
+  logoWidth: number;
+}
+
+export interface ServicesSectionData {
+  header: SectionHeaderData;
+  services: ServiceItem[];
+}
+
+export interface AttentionSectionData {
+  header: SectionHeaderData;
+  items: string[][];
+  button: { text: string; href: string };
+}
+
+export interface RackComparisonSectionData {
+  header: SectionHeaderData;
+  before: string[];
+  after: string[];
+}
+
+export interface LiveWorkSectionData {
+  header: SectionHeaderData;
+  rules: string[];
+}
+
+export interface RepairProcessSectionData {
+  header: SectionHeaderData;
+  steps: string[][];
+  tables: {
+    title: string;
+    subtitle: string;
+    rows: string[][];
+    widenFirstFix?: boolean;
+  }[];
+  closing: {
+    title: string;
+    description: string;
+    buttonText: string;
+    buttonHref: string;
+  };
+}
+
+export interface PricingSectionData {
+  header: SectionHeaderData;
+  factors: string[][];
+  button: { text: string; href: string };
+}
+
+export interface WhyChooseSectionData {
+  header: SectionHeaderData;
+  reasons: WhyReason[];
+  testimonials: TestimonialItem[];
+  metrics?: { value: string; label: string }[];
+}
+
+export interface RelatedServicesSectionData {
+  header: SectionHeaderData;
+  services: string[][];
+  intro: {
+    beforeLink: string;
+    linkText: string;
+    linkHref: string;
+    afterLink: string;
+  };
+}
+
+export interface ContactSectionData {
+  image: string;
+  imageAlt: string;
+  tag: string;
+  heading: string;
+  highlightLast?: number;
+  description: string;
+  steps: string[][];
+  phone: string;
+  phoneHref: string;
+  formTitle: string;
+  formSubtitle: string;
+  messageLabel: string;
+  messagePlaceholder: string;
+  uploadLabel: string;
+  submitText: string;
+  submitHref: string;
+  formFields?: { label: string; type: "text" | "tel" | "email" }[];
+  uploadButtonText?: string;
+  emptyFileText?: string;
+}

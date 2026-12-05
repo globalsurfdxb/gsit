@@ -84,9 +84,10 @@ export const AVAMCSection: React.FC<AVAMCSectionProps> = ({
                       <h4 className="text-18 leading-[1.4444444444]  font-semibold text-white mb-2">
                         {item.title}
                       </h4>
-                      <p className="text-18 text-[#F0F0F0] leading-[1.444]">
-                        {item.description}
-                      </p>
+                      <p
+                        className="text-18 text-[#F0F0F0] leading-[1.444]"
+                        dangerouslySetInnerHTML={{ __html: item.description }}
+                      />
                     </div>
                   </div>
                 ))}

@@ -55,9 +55,10 @@ export const ChallengesSection: React.FC<ChallengesSectionProps> = ({
                     <h3 className="text-24 font-medium  text-[#525252]">
                       {item.problemTitle}
                     </h3>
-                    <p className="text-[#A9A9A9] text-18 ">
-                      {item.problemDescription}
-                    </p>
+                    <p
+                      className="text-[#A9A9A9] text-18 "
+                      dangerouslySetInnerHTML={{ __html: item.problemDescription }}
+                    />
                   </div>
                 </div>
 
@@ -67,9 +68,10 @@ export const ChallengesSection: React.FC<ChallengesSectionProps> = ({
                     <span className="text-4 leading-[1.625]  text-[#007D1F]  block">
                       {item.solutionLabel}
                     </span>
-                    <p className="text-[#525252] text-18">
-                      {item.solutionDescription}
-                    </p>
+                    <p
+                      className="text-[#525252] text-18"
+                      dangerouslySetInnerHTML={{ __html: item.solutionDescription }}
+                    />
                   </div>
                 </div>
               </div>
