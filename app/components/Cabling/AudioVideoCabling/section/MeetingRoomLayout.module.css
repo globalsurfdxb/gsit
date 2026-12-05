@@ -1,0 +1,110 @@
+/* Scoped styles for the interactive meeting-room cabling diagram (AV cabling page only). */
+
+/* Native scrollbar hidden: DiagramScroller draws its own themed bar. */
+.noScrollbar {
+  scrollbar-width: none;
+}
+
+.noScrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.iso {
+  display: block;
+  width: 100%;
+  height: auto;
+  min-width: 600px;
+  background: #fff;
+}
+
+.lbl {
+  font: 600 11px "DM Sans", Arial, sans-serif;
+  letter-spacing: 0.12em;
+  fill: #8a97aa;
+}
+
+.pin {
+  cursor: pointer;
+}
+
+.pinC {
+  transition: fill 0.2s, r 0.2s;
+}
+
+.pinT {
+  font: 700 14px "DM Sans", Arial, sans-serif;
+  fill: #fff;
+  pointer-events: none;
+}
+
+.pinOn .pinC {
+  fill: #1d5fd6;
+  r: 19;
+  stroke: #fed78a;
+  stroke-width: 3;
+}
+
+.iso [data-z],
+.zobj {
+  transition: opacity 0.35s ease, filter 0.35s ease;
+}
+
+.flow {
+  animation: flow 1.5s linear infinite;
+  opacity: 0.85;
+}
+
+.trunkFlow {
+  animation: flow 1.6s linear infinite;
+}
+
+@keyframes flow {
+  to {
+    stroke-dashoffset: -34;
+  }
+}
+
+/* A zone is selected: dim everything, then bring the selected zone back. */
+.iso[data-active] .halo,
+.iso[data-active] .run,
+.iso[data-active] .flow,
+.iso[data-active] .zobj:not(.rack) {
+  opacity: 0.16;
+}
+
+.iso[data-active] .flow {
+  animation-play-state: paused;
+}
+
+.iso[data-active="1"] [data-z="1"],
+.iso[data-active="2"] [data-z="2"],
+.iso[data-active="3"] [data-z="3"] {
+  opacity: 1 !important;
+}
+
+.iso[data-active="1"] .flow[data-z="1"],
+.iso[data-active="2"] .flow[data-z="2"],
+.iso[data-active="3"] .flow[data-z="3"] {
+  animation-play-state: running;
+}
+
+.iso[data-active="1"] .run[data-z="1"],
+.iso[data-active="2"] .run[data-z="2"] {
+  filter: drop-shadow(0 0 3px rgba(29, 95, 214, 0.9));
+}
+
+.iso[data-active="1"] .halo[data-z="1"],
+.iso[data-active="2"] .halo[data-z="2"] {
+  opacity: 0.7 !important;
+}
+
+.iso[data-active="3"] .rack {
+  filter: drop-shadow(0 0 10px rgba(15, 163, 166, 0.85));
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .flow,
+  .trunkFlow {
+    animation: none !important;
+  }
+}

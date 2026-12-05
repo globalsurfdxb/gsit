@@ -40,7 +40,7 @@ export default function ContactSection({ data }: { data: ContactSectionData }) {
             <HeadingTag
               as="h2"
               text={data.heading}
-              highlightLast={14}
+              highlightLast={data.highlightLast ?? 14}
               className="text-heading"
               titlebrake="hidden"
             />

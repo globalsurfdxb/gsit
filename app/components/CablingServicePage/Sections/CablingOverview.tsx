@@ -7,7 +7,7 @@ interface CablingOverviewData {
   image: string;
   imageAlt: string;
   services: { title: string; description: string }[];
-  outcomesLabel: string;
+  outcomesLabel?: string;
   outcomes: { title: string; description: string }[];
 }
 
@@ -32,7 +32,7 @@ export default function CablingOverview({
           <div className="grid gap-6 lg:col-start-1 lg:row-start-1">
             {leftItems.map((item) => (
               <article key={item.title} className="flex min-h-[188px] flex-col justify-center rounded-2xl bg-[linear-gradient(237deg,#f6f6f6_0%,#fff_100%)] p-6">
-                <h3 className="text-[24px] font-bold leading-[1.5] tracking-[-0.03em] text-primary">{item.title}</h3>
+                <h3 className="text-[24px] font-medium leading-[1.5] tracking-[-0.03em] text-primary">{item.title}</h3>
                 <p className="mt-4 text-[18px] leading-[26px] text-[#A9A9A9]">{item.description}</p>
               </article>
             ))}
@@ -49,10 +49,12 @@ export default function CablingOverview({
             ))}
           </div>
         </div>
-        <div className="mt-[52px]">
-          <SectionTag text={data.outcomesLabel} />
-        </div>
-        <div className="mt-6 grid gap-6 border-t border-[#D3D3D3] pt-6 md:grid-cols-3 md:gap-[42px]">
+        {data.outcomesLabel && (
+          <div className="mt-[52px]">
+            <SectionTag text={data.outcomesLabel} />
+          </div>
+        )}
+        <div className={`${data.outcomesLabel ? "mt-6" : "mt-[52px]"} grid gap-6 border-t border-[#D3D3D3] pt-6 md:grid-cols-3 md:gap-[42px]`}>
           {data.outcomes.map((outcome) => (
             <article key={outcome.title}>
               <h3 className="text-[24px] font-medium leading-[1.5] tracking-[-0.03em] text-paragraph">{outcome.title}</h3>

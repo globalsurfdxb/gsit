@@ -21,7 +21,7 @@ export const dataCenterAssets = {
   heroMobile: `${assetRoot}/hero-mobile.jpg`,
   overview: `${assetRoot}/overview.jpg`,
   standards: `${assetRoot}/standards.jpg`,
-  survey: `${assetRoot}/survey.jpg`,
+  contact: `${assetRoot}/contact.jpg`,
 };
 
 const heroData: FeatureItem = {
@@ -300,7 +300,7 @@ const relatedServicesData: RelatedServicesData = {
   header: {
     tag: "Related services",
     heading: "More Services for\nYour Data Room",
-    highlightLast: 2,
+    highlightLast: 3,
   },
   intro: {
     beforeLink: "Data center cabling is part of our",
@@ -397,7 +397,7 @@ const faqData: FaqData = {
 };
 
 const contactData: ContactSectionData = {
-  image: dataCenterAssets.survey,
+  image: dataCenterAssets.contact,
   imageAlt: "Data center cabling survey",
   tag: "Request a survey",
   heading: "Tell Us About Your Data Room.\nWe Will Plan Every Link.",

@@ -55,6 +55,7 @@ interface BannerProps {
   padding?: string;
   descstyle?: string;
   classpointdes?: string;
+  subtitleClassName?: string;
   // Width of the hero text column, chosen per breakpoint. Each is a key
   // ("65" | "60" | "57" | "50") mapped to a CSS width via the .hero-cw-* rules
   // in globals.css (57 → 57.47%). lg applies from 1024px up; 3xl overrides it
@@ -78,6 +79,7 @@ interface BannerProps {
   // Show backgroundImage whole, in a framed box (right side on desktop, top on
   // mobile) instead of as a full-bleed photo. For product cut-out shots.
   productShot?: boolean;
+  contentClass?: string;
 }
 // Partner badge: label above a logo on a white card
 function HeroBadge({
@@ -169,6 +171,8 @@ export default function BannerMain({
   keypointTextClassName = "",
   descriptionClassName = "",
   productShot = false,
+  subtitleClassName = "",
+  contentClass = "",
 }: BannerProps) {
   const descW = parseMaxW(descstyle);
   const keypoints = (bannerData.keypoints ?? []).filter((p) => p.trim() !== "");
@@ -324,7 +328,7 @@ export default function BannerMain({
               ref={sourceRef}
             >
               <div
-                className={`relative hero-cw-lg-${contentWidthLg} hero-cw-3xl-${contentWidth3xl} ${productShot ? "md:max-w-[52%]" : ""}`}
+                className={`relative hero-cw-lg-${contentWidthLg} hero-cw-3xl-${contentWidth3xl} ${productShot ? "md:max-w-[52%]" : ""}  ${contentClass}`}
                 style={
                   contentMaxWidth
                     ? { width: "100%", maxWidth: `${contentMaxWidth}px` }
@@ -373,7 +377,7 @@ export default function BannerMain({
                   />
                   {bannerData.subheading && (
                     <p
-                      className={`${darkMode ? "!text-white" : "text-primary"} mt-2 text-[20px] leading-[1.4] tracking-[-0.02em] lg:text-24`}
+                      className={`${darkMode ? "!text-white" : "text-primary"} mt-2 text-[20px] leading-[1.4] tracking-[-0.02em] lg:text-24 ${subtitleClassName}`}
                     >
                       {bannerData.subheading}
                     </p>
@@ -422,16 +426,12 @@ export default function BannerMain({
                   </div>
                   {keypointsAfterButtons && keypointList}
                   {bannerData.bullets && bannerData.bullets.length > 0 && (
-                    <ul className="mt-52 flex flex-wrap gap-x-10 gap-y-3 xl:gap-x-[88px]">
+                    <ul className="mt-52 grid grid-cols-2 xl:grid-cols-4 gap-x-10 gap-y-3 xl:gap-x-[42px] list-disc pl-8 marker:text-primary">
                       {bannerData.bullets.map((b, i) => (
                         <li
                           key={i}
-                          className={`flex items-center gap-3 text-18 ${darkMode ? "!text-white" : "text-primary"}`}
+                          className={`text-18 ${darkMode ? "!text-white" : "text-primary"}`}
                         >
-                          <span
-                            aria-hidden="true"
-                            className="size-[5px] rounded-full bg-current"
-                          />
                           {b}
                         </li>
                       ))}
@@ -441,11 +441,8 @@ export default function BannerMain({
                   {bannerData.points && bannerData.points.length > 1 && (
                     <div className="mt-52">
                       <div
-                        className={` ${
-                          productShot
-                            ? "grid grid-cols-2  xl:flex w-fit gap-4  xl:gap-7  3xl:gap-10.5"
-                            : "grid grid-cols-2  lg:flex w-fit gap-4  xl:gap-7  3xl:gap-10.5"
-                        } `}
+                        className="w-full grid grid-cols-2  lg:flex gap-4  xl:gap-7  3xl:gap-10.5"
+                       
                       >
                         {bannerData.points?.map((point, i) => (
                           <div key={i} className={`${classpointdes} lg:flex-1`}>

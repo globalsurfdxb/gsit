@@ -6,8 +6,9 @@ export interface ServiceItem {
   kind: string;
   title: string;
   description: string;
-  list: string[];
-  cta: string;
+  list?: string[];
+  includes?: string;
+  cta?: string;
 }
 
 export interface WhyReason {
@@ -94,6 +95,7 @@ export interface ContactSectionData {
   imageAlt: string;
   tag: string;
   heading: string;
+  highlightLast?: number;
   description: string;
   steps: string[][];
   phone: string;

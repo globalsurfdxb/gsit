@@ -43,6 +43,9 @@
   .hero-cw-3xl-50 {
     width: 50%;
   }
+  .hero-cw-3xl-55 {
+    width: 55.25%;
+  }
 }
 
 /* Hero section padding from CMS values (see lib/utils/cmsPadding). Each edge is
