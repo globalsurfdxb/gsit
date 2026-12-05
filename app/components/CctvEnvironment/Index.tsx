@@ -1,0 +1,35 @@
+import BannerMain from "@/app/components/common/Banner/BannerMain";
+import TrustedBy from "@/app/components/common/TrustedBy";
+import FaqSection from "@/app/components/common/Faq/FaqSection";
+import { fillPortfolio } from "@/app/components/common/fillPortfolio";
+import { clientLogos } from "@/app/components/CctvAmc/data";
+import { EnvSectionView } from "./Sections";
+import ConsultCta from "./ConsultCta";
+import type { EnvPageData } from "./types";
+
+// CCTV environment page (split-hero template from the CCTV handoff): hero, clients, the page's sections in order, FAQs, consultation form
+const Index = ({ data: raw }: { data: EnvPageData }) => {
+  const data = fillPortfolio(raw); // {phone}, {phone_href}, {years} tokens
+  const logos = Array.isArray(data.clients) ? clientLogos.filter((l) => (data.clients as string[]).includes(l.alt)) : clientLogos;
+  return (
+    <>
+      <BannerMain
+        bannerData={data.banner}
+        descstyle="max-w-[65ch]"
+        desktopOverlay
+      />
+      {data.clients && <TrustedBy TrustedbyData={logos} label="Our clients" />}
+      {data.sections.map((s) => (
+        <EnvSectionView key={s.id} section={s} />
+      ))}
+      <FaqSection
+        faqHeaderData={data.faq}
+        faqData={data.faq.faqData}
+        variant={"default"}
+      />
+      <ConsultCta data={data.consult} />
+    </>
+  );
+};
+
+export default Index;

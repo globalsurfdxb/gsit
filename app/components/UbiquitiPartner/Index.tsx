@@ -27,7 +27,7 @@ const Index = () => (
   <>
     <BannerMain bannerData={bannerData as BannerData} descstyle="max-w-[60ch]" desktopOverlay />
     <OverviewBento data={whyUnifiData} variant={"defaultBorder"} subtitleClass="max-w-[52ch]" />
-    <RangeGroups data={rangeData} variant={"defaultBorder"} subtitleClass="max-w-[52ch]" />
+    <RangeGroups data={rangeData} variant={"defaultBorder"} subtitleClass="max-w-[30ch] 2xl:max-w-[56ch]" />
     <ServicesGrid data={managementData} columns={4} variant={"defaultBorder"} subtitleClass="max-w-[52ch]" />
     <OptionCards data={deploymentData} variant={"defaultBorder"} subtitleClass="max-w-[52ch]" />
     <ServicesGrid data={servicesData} columns={4} variant={"defaultBorder"} subtitleClass="max-w-[52ch]" />

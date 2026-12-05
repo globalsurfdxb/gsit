@@ -5,7 +5,7 @@ import LucideIcon from "@/app/components/common/LucideIcon";
 import CustomButton from "@/app/components/common/CustomButton";
 
 export interface ServiceItem {
-  icon: string;
+  icon?: string; // lucide icon name; text-only card without it
   title: string;
   description: string;
   highlight?: boolean; // tinted card, e.g. the lead trait
@@ -26,6 +26,7 @@ export interface ServicesDataType {
   buttons?: { text: string; href: string; dark?: boolean }[]; // optional actions under the grid
   note?: { label: string; text: string }; // optional info box under the grid, e.g. "Please note: ..."
   related?: { text: string; links: TextLink[] }; // optional line of links under the grid, e.g. related partner pages
+  platforms?: { strong?: string; text: string; chips: string[] }; // optional chip band under the grid, e.g. where a product works
 }
 
 const linkClass = "text-primary underline underline-offset-[3px] hover:no-underline";
@@ -69,14 +70,32 @@ export default function ServicesGrid({ data, variant, subtitleClass, columns = 4
               key={i}
               className={`flex min-w-0 flex-col gap-3.5 rounded-2xl transition-colors duration-300 border p-6 border-[#efefef] bg-[#fcfcfc]  `}
             >
-              <span className="grid size-11 place-items-center rounded-lg border border-[#ebf2fd] bg-[#eef5ff] text-primary">
-                <LucideIcon name={item.icon} className="size-5.5 text-primary" strokeWidth={1} />
-              </span>
+              {item.icon && (
+                <span className="grid size-11 place-items-center rounded-lg border border-[#ebf2fd] bg-[#eef5ff] text-primary">
+                  <LucideIcon name={item.icon} className="size-5.5 text-primary" strokeWidth={1} />
+                </span>
+              )}
               <h3 className="text-[20px] font-medium leading-[1.35] tracking-[-0.03em] text-[#111]">{item.title}</h3>
               <p className="text-16 text-paragraph">{linkify(item.description, item.links)}</p>
             </article>
           ))}
         </div>
+
+        {data.platforms && (
+          <div className="mt-5 grid gap-4 rounded-2xl bg-linear-to-r from-[#eef4fd] to-[#eaf1fc] p-5 lg:grid-cols-[260px_1fr] lg:items-center lg:px-7 lg:py-6">
+            <p className="text-16 text-paragraph">
+              {data.platforms.strong && <strong className="font-medium text-[#111]">{data.platforms.strong} </strong>}
+              {data.platforms.text}
+            </p>
+            <div className="flex flex-wrap gap-2.5">
+              {data.platforms.chips.map((c) => (
+                <span key={c} className="rounded-lg bg-white px-4 py-2.5 text-16 font-medium tracking-[-0.01em] text-[#111]">
+                  {c}
+                </span>
+              ))}
+            </div>
+          </div>
+        )}
 
         {data.related && (
           <p className="mt-5 text-[15px] text-paragraph">{linkify(data.related.text, data.related.links)}</p>

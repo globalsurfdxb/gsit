@@ -13,7 +13,7 @@ export interface CategoryGroup {
   id?: string; // anchor for the jump links
   image?: string; // omit for a text-only card
   alt?: string;
-  tag: string;
+  tag?: string; // small label above the title; omit for none
   title: string;
   lead: string;
   categories: { title: string; text: string }[];
@@ -121,9 +121,11 @@ export default function CategoryGroups({ data, variant, subtitleClass, children 
                 ))}
 
               <div className={`flex min-w-0 flex-col gap-2.5 p-4 lg:px-8 lg:py-7 ${cards ? "flex-1 md:p-6 xl:px-8" : ""}`}>
-                <span className="self-start rounded-sm border border-[#ebf2fd] bg-[#eef5ff] px-2 py-0.5 text-[12px] uppercase tracking-[0.06em] text-primary">
-                  {group.tag}
-                </span>
+                {group.tag && (
+                  <span className="self-start rounded-sm border border-[#ebf2fd] bg-[#eef5ff] px-2 py-0.5 text-[12px] uppercase tracking-[0.06em] text-primary">
+                    {group.tag}
+                  </span>
+                )}
                 <h3 className="text-[22px] font-medium leading-[1.3] tracking-[-0.03em] text-[#111]">{group.title}</h3>
                 <p className="text-16 text-paragraph">{group.lead}</p>
 

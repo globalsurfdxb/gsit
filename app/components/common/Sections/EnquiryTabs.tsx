@@ -145,7 +145,7 @@ export default function EnquiryTabs({ data, id = "start" }: { data: EnquiryTabsD
     try {
       await submitFormElement(form, {
         category: "product_enquiry",
-        formKey: "fortinet_tabbed_enquiry",
+        formKey: data.formKey ?? "fortinet_tabbed_enquiry",
       });
       const firstName = (values.name ?? "").trim().split(" ")[0];
       setDoneText(

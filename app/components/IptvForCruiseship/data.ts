@@ -6,7 +6,7 @@ export const bannerData = {
   highlightLast: 6,
   description: "GS IT designs and installs maritime IPTV systems for cruise operators sailing Gulf itineraries. Cabin screens and public displays run from a single onboard headend.",
   backgroundImage: "/assets/images/iptv-cruiseship/banner.jpeg", 
-  mobbanner: "/assets/images/iptv-cruiseship/mobbanner.jpg", 
+  mobbanner: "/assets/images/iptv-cruiseship/mob-banner.jpeg", 
   points:[
    { value: `${portfolioData.years}+ Years`, desc:"of IT & AV delivery across the UAE"},
    { value: `Multicast Core`, desc:"Shared feeds without \nper-screen load"},

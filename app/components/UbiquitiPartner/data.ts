@@ -101,7 +101,7 @@ const family = (
 export const rangeData: RangeGroupsData = {
   tag: "Product range",
   heading: "UniFi Product Families\n Available Through GS IT",
-  highlightLast: 3,
+  highlightLast: 4,
   subhead: "Run each family on the same UniFi apps and add new devices as your space grows.",
   tabsLabel: "UniFi product families",
   families: [

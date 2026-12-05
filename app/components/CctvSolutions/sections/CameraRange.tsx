@@ -44,7 +44,7 @@ export default function CameraRange({ data }: { data: CameraRangeData }) {
             {detail.levels.map((l, i) => (
               <li
                 key={l.title}
-                className="flex flex-col rounded-2xl bg-[linear-gradient(256.69deg,#F6F6F6_-142.56%,#FFFFFF_108.03%)] p-5 shadow-[0_0_12px_0_#0000000a] 2xl:p-6"
+                className="flex flex-col rounded-2xl bg-[linear-gradient(256.69deg,#F6F6F6_-142.56%,#FFFFFF_108.03%)] p-5 2xl:p-6"
               >
                 <p className="text-16 text-primary">{l.value}</p>
                 <h4 className="mt-1 text-24 font-medium tracking-[-3%] text-primary">{l.title}</h4>

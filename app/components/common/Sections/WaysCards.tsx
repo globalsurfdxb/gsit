@@ -20,6 +20,7 @@ export interface WaysDataType {
   subhead: string;
   data: WayItem[];
   buttons?: { text: string; icon: string; bgButton: string; dark: boolean; href: string }[]; // under the cards
+  columns?: 2 | 3; // cards per row on wide screens; default: 2 for two cards, otherwise 3
 }
 
 interface Props {
@@ -37,7 +38,7 @@ export default function WaysCards({ data, variant, subtitleClass }: Props) {
       <div className="container">
         <SectionHeader data={data} variant={variant} subtitleClass={subtitleClass} />
 
-        <div className={`mt-52 grid gap-3 ${data.data.length === 2 ? "min-[900px]:grid-cols-2" : "min-[900px]:grid-cols-3"}`}>
+        <div className={`mt-52 grid gap-3 ${(data.columns ?? (data.data.length === 2 ? 2 : 3)) === 2 ? "min-[900px]:grid-cols-2" : "min-[900px]:grid-cols-3"}`}>
           {data.data.map((way) => (
             <article key={way.title} className={`flex min-w-0 flex-col gap-3 rounded-2xl px-6 py-[26px] ${way.dark ? DARK : LIGHT}`}>
               {way.icon && (
