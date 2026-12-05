@@ -7,6 +7,7 @@ import SectionTag from "@/app/components/common/SectionTag";
 import HeadingTag from "@/app/components/common/HeadingTag";
 import { parseMaxW } from "@/lib/utils/cmsMaxWidth";
 import Image from "next/image";
+import { Linked } from "@/app/components/common/TextLinks";
 
 export interface ButtonItem {
   text: string;
@@ -38,6 +39,7 @@ export interface FeatureItem {
   heading: string;
   highlightLast: number;
   description: string;
+  descriptionLinks?: { text: string; href: string }[]; // phrases in the description that link to another page
   bannercta?: string;
   subheading?: string; // blue line directly under the heading, e.g. "Tested link by link. Documented port by port."
   bullets?: string[]; // short dot-bullet points in a row under the buttons (in place of the stats)
@@ -274,7 +276,7 @@ export default function BannerMain({
                 className={`${descW.rest} ${descW.hasMaxW ? "cms-maxw" : ""} ${darkMode ? "!text-white" : "text-paragraph"} lg:text-paragraph text-[16px]  lg:text-[18px] 3xl:text-[24px] leading-[1.625] lg:leading-[1.778] 3xl:leading-[1.334] tracking-[-3%] `}
                 style={descW.style as React.CSSProperties}
               >
-                {bannerData.description}
+                <Linked value={{ text: bannerData.description, links: bannerData.descriptionLinks }} />
               </p>
               {bannerData.bannercta && (
                 <div>

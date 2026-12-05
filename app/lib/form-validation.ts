@@ -5,6 +5,8 @@ export type FormFieldErrors = Partial<Record<string, string>>;
 export const OPTIONAL_PHONE_FORM_KEYS = new Set([
   "general_enquiry_popup",
   "acronis_callback",
+  "cctv_amc_enquiry",
+  "cctv_consultation",
 ]);
 
 const CONTACT_FIELD_ALIASES: Record<string, ContactInputField> = {

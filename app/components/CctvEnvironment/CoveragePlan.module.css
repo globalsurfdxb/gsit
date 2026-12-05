@@ -1,0 +1,32 @@
+/* Camera plan states, as in the handoff (.pl-cm / .pl-ring / .pl-cv inside the plan SVG) */
+.plan :global(.pl-cm) {
+  cursor: pointer;
+  outline: none;
+}
+.plan :global(.pl-cm:focus-visible) {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+}
+.plan :global(.pl-ring) {
+  fill: none;
+  stroke: #114a9f;
+  stroke-width: 2;
+  opacity: 0;
+}
+.plan :global(.pl-cm:hover .pl-ring),
+.plan :global(.pl-cm.is-on .pl-ring) {
+  opacity: 1;
+}
+.plan.on :global(.pl-cv:not(.is-on)) {
+  opacity: 0.18;
+}
+.plan :global(.pl-cv.is-on polygon) {
+  stroke-dasharray: none;
+  stroke-opacity: 1;
+  stroke-width: 1.6;
+}
+.plan svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}

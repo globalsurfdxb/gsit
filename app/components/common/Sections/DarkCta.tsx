@@ -8,7 +8,7 @@ export interface DarkCtaData {
   highlightLast: number;
   text?: string;
   steps?: string[]; // numbered next steps under the heading
-  backgroundImage: string;
+  backgroundImage?: string; // omit for a plain dark band
   imageAlt?: string; // empty for a purely decorative background
   button: { text: string; href: string };
   phone?: { label: string; text: string; href: string };
@@ -33,13 +33,15 @@ export default function DarkCta({ data, id }: { data: DarkCtaData; id?: string }
 
   return (
     <section id={id} className="relative scroll-mt-4 overflow-hidden rounded-2xl bg-[#061642]">
-      <img
-        src={data.backgroundImage}
-        alt={data.imageAlt ?? ""}
-        aria-hidden={data.imageAlt ? undefined : true}
-        loading="lazy"
-        className="absolute inset-0 h-full w-full object-cover object-right opacity-40 md:opacity-100"
-      />
+      {data.backgroundImage && (
+        <img
+          src={data.backgroundImage}
+          alt={data.imageAlt ?? ""}
+          aria-hidden={data.imageAlt ? undefined : true}
+          loading="lazy"
+          className="absolute inset-0 h-full w-full object-cover object-right opacity-40 md:opacity-100"
+        />
+      )}
       {/* Darken the copy side so the text stays readable over the photo */}
       <div className="absolute inset-0 bg-linear-to-r from-black/70 via-black/30 to-transparent" />
       <div className="container relative py-82 2xl:py-[100px]">

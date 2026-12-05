@@ -73,6 +73,8 @@ const nextConfig: NextConfig = {
         ["/j-series", "/synology-partner-dubai"],
         ["/synology-nas", "/synology-partner-dubai"],
         ["/synology-solutions", "/synology-partner-dubai"],
+        // Old Veeam page replaced by the Veeam partner page (security partner pages handoff, approved 4 Dec 2026)
+        ["/veeam-data-backup", "/veeam-partner-dubai"],
         // Older IdeaHub models go to their current replacements
         ["/store/interactive-display/huawei/ideahub-es2-plus", "/store/interactive-display/huawei/ideahub-es3"],
         ["/store/interactive-display/huawei/ideahub-es2", "/store/interactive-display/huawei/ideahub-es3"],

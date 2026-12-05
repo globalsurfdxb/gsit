@@ -47,6 +47,7 @@ export interface EnquiryTabsData {
   messagePlaceholder: string;
   initial?: Record<string, string>; // starting values, e.g. the product page's own model
   page: string; // hidden "page" field
+  formKey?: "fortinet_tabbed_enquiry" | "security_partner_enquiry" | "neat_enquiry" | "cctv_amc_enquiry"; // how leads are filed (default: Fortinet tabbed enquiry)
   hidden?: Record<string, string>; // more hidden fields sent with the form, e.g. { product_page: "FortiSwitch 124G" }
   linkFields?: string[]; // fields a link can fill (enquiryHref fields option); a link that does not set one clears it
   glance?: { strong: string; text: string }; // optional line under the CTA note, e.g. "Fortinet Authorized Partner · ..."
