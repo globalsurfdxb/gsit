@@ -305,7 +305,7 @@ const relatedServicesData: RelatedServicesData = {
   intro: {
     beforeLink: "Data center cabling is part of our",
     linkText: "structured cabling services",
-    linkHref: "https://www.gs-it.ae/structured-cabling-company",
+    linkHref: "/structured-cabling",
     afterLink: ". These services are often planned alongside it.",
   },
   services: [
