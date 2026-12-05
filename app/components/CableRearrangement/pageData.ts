@@ -93,7 +93,7 @@ export const cableRearrangementPageData: CablingServicePageConfig = {
         intro: {
           beforeLink: "Sometimes the best fix is new cabling. These services are part of our",
           linkText: "structured cabling services",
-          linkHref: "https://www.gs-it.ae/structured-cabling-company",
+          linkHref: "/structured-cabling",
           afterLink: ".",
         },
       },

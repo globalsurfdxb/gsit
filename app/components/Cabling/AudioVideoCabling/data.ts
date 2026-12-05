@@ -87,13 +87,13 @@ const explainer = {
   links: {
     structuredCabling: {
       text: "structured cabling services",
-      href: "https://www.gs-it.ae/structured-cabling-company",
+      href: "/structured-cabling",
     },
   },
   callout: {
     text: "AV design, equipment and programming are handled by our audio visual solutions team, or by your own integrator. This page covers the cabling the AV system runs on.",
     linkText: "audio visual solutions",
-    href: "https://www.gs-it.ae/audio-video-solutions",
+    href: "/audio-video-solutions",
   },
   mobile: {
     header: {
@@ -111,7 +111,7 @@ const explainer = {
     links: {
       structuredCabling: {
         text: "structured cabling services",
-        href: "https://www.gs-it.ae/structured-cabling-company",
+        href: "/structured-cabling",
       },
     },
     callout: {
@@ -464,7 +464,7 @@ const relatedServices = {
       category: "Infrastructure",
       title: "Structured cabling",
       description: "Data, voice and fibre for the whole building.",
-      href: "https://www.gs-it.ae/structured-cabling-company",
+      href: "/structured-cabling",
     },
   ],
 };
