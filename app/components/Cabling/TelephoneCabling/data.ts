@@ -503,30 +503,80 @@ const faq = {
   },
   variant: "default" as const,
   numberOfListLeft: 9,
-  faqData: [
-    {
-      question: "What is telephone cabling?",
-      answer:
-        "Telephone cabling is the wiring that connects every phone, fax and alarm line in a building back to the phone system and the operator line. In a modern office it is mostly Cat6 runs from each desk to a patch panel and PoE switch, plus a voice frame for any analogue lines that remain.",
-    },
-    { question: "What cable do IP phones need?", answer: "" },
-    { question: "Can one cable serve both the phone and the computer?", answer: "" },
-    { question: "Do IP phones need a power adapter?", answer: "" },
-    { question: "Will our phones work during a power cut?", answer: "" },
-    { question: "What is a voice frame, or Krone frame?", answer: "" },
-    { question: "Does a cloud phone system change the cabling?", answer: "" },
-    { question: "Can old telephone cabling be reused for IP phones?", answer: "" },
-    { question: "Do offices still need analogue telephone lines?", answer: "" },
-    { question: "Who connects the operator line?", answer: "" },
-    { question: "Can you cable a new office before the phone system is chosen?", answer: "" },
-    { question: "How many phone points does an office need?", answer: "" },
-    { question: "What do we receive at handover?", answer: "" },
-    { question: "How long does telephone cabling take?", answer: "" },
-    { question: "How much does telephone cabling cost in Dubai?", answer: "" },
-    { question: "Do you supply the phones and phone system as well?", answer: "" },
-    { question: "Do you support the telephone cabling after installation?", answer: "" },
-    { question: "Is fibre used in telephone cabling?", answer: "" },
-  ],
+ faqData: [
+  {
+    question: "What is telephone cabling?",
+    answer: "Telephone cabling is the wiring that connects every phone, fax and alarm line in a building back to the phone system and the operator line. In a modern office it is mostly Cat6 runs from each desk to a patch panel and PoE switch, plus a voice frame for any analogue lines that remain.",
+  },
+  {
+    question: "What cable do IP phones need?",
+    answer: "IP phones use the same Cat6 network cabling as computers: one solid-copper run from the desk outlet to a patch panel and switch in the comms room, within the 100-metre Ethernet limit. Because any port can carry voice or data, the same cabling stays useful if you change phone system later.",
+  },
+  {
+    question: "Can one cable serve both the phone and the computer?",
+    answer: "Yes. Most IP phones have a second network port, so the computer can plug into the phone and share one cable. For new fit-outs we still recommend separate outlets: it keeps the computer at full speed if the phone port is slower, and one fault does not take both offline.",
+  },
+  {
+    question: "Do IP phones need a power adapter?",
+    answer: "Usually not. Most desk IP phones take power over the network cable (PoE) from the switch in the comms room, and draw only a few watts. Conference phones and DECT bases may need more or use their own adapter. We size the PoE switch from your phone list so every port has power.",
+  },
+  {
+    question: "Will our phones work during a power cut?",
+    answer: "Only if the equipment they depend on stays powered. PoE phones go off when the switch loses power, so the switch, the on-site phone system and the internet router need a UPS. With a cloud phone system, the router and internet line must stay up as well. We size the UPS for that equipment.",
+  },
+  {
+    question: "What is a voice frame, or Krone frame?",
+    answer: "A voice frame is a wall-mounted block of disconnection modules, often called a Krone or LSA frame, where telephone pairs are terminated and cross-connected. It is where the operator's copper lines and any analogue extensions meet, and it lets each line be tested or moved without re-cabling.",
+  },
+  {
+    question: "Does a cloud phone system change the cabling?",
+    answer: "The desk cabling stays the same: one Cat6 run per phone to a PoE switch. What changes is the comms room. There is no PBX in the rack; phones reach the cloud system through your router and internet line, so internet capacity and router power become more important. Analogue devices need an adapter.",
+  },
+  {
+    question: "Can old telephone cabling be reused for IP phones?",
+    answer: "Cat5e or Cat6 runs that test well can normally carry IP phones. Older voice-grade cable such as Cat3 or multi-pair telephone cable can carry analogue lines only, not Ethernet. We test and map the existing cabling first, reuse what passes and replace the rest, so you pay only for new runs.",
+  },
+  {
+    question: "Do offices still need analogue telephone lines?",
+    answer: "Some equipment still does: fax machines, some fire and intruder alarm panels, lift emergency phones and older franking machines. Before an upgrade we list these lines and agree with the alarm or lift company whether they stay analogue, move to an adapter or need a different connection.",
+  },
+  {
+    question: "Who connects the operator line?",
+    answer: "The operator, etisalat or du, brings its line to the handover point in the building or your comms room. We cable from that point: the operator box, the voice frame or router, and every extension beyond it. We coordinate dates with the operator so phones and internet go live together.",
+  },
+  {
+    question: "Can you cable a new office before the phone system is chosen?",
+    answer: "Yes. Because IP phones use standard network cabling, desk outlets, the patch panel and the switch can be installed during the fit-out and work with whichever IP or cloud phone system you choose. Only analogue lines and the PoE budget need the final device list, which can follow later.",
+  },
+  {
+    question: "How many phone points does an office need?",
+    answer: "Plan one network outlet for each desk phone, one per meeting-room conference phone, one per DECT base and one at reception, plus any analogue fax or alarm lines. Most offices also add 10 to 20 percent spare outlets so new desks and phones do not need new cabling.",
+  },
+  {
+    question: "What do we receive at handover?",
+    answer: "You receive test results for every network run, an extension map that links each phone or line to its outlet, patch-panel port, switch port or frame pair, and labelled outlets and panels. Your phone system provider and IT team can use the map to move or add extensions without tracing cable.",
+  },
+  {
+    question: "How long does telephone cabling take?",
+    answer: "It depends on the number of extensions and whether the office is empty or occupied. A typical small office is usually cabled in a few days, and larger or multi-floor projects take one to two weeks. Work in occupied offices can be scheduled after hours to avoid disruption.",
+  },
+  {
+    question: "How much does telephone cabling cost in Dubai?",
+    answer: "The main factors are the number of phone and data outlets, cable distance to the comms room, comms-room equipment such as the frame, patch panel, PoE switch and UPS, the analogue lines kept, and whether work is after hours. We survey or review your floor plan and send an itemised quotation.",
+  },
+  {
+    question: "Do you supply the phones and phone system as well?",
+    answer: "This page covers the cabling. GS IT's IP phone solutions team supplies and configures IP phones, on-site IP PBX and cloud phone systems, so cabling, phones and set-up can be delivered as one project, or we can cable for another provider.",
+  },
+  {
+    question: "Do you support the telephone cabling after installation?",
+    answer: "Yes. We move, add and repatch extensions when teams change, fault-find dead phones and lines, and keep the extension map up to date. Ongoing support can be included in a GS IT support contract, with remote help and on-site visits as agreed.",
+  },
+  {
+    question: "Is fibre used in telephone cabling?",
+    answer: "Fibre usually carries the operator's line into the building and links comms rooms on different floors. The connection to each phone is still copper, because phones need PoE. In a multi-floor office we use fibre between floors and Cat6 from each floor's rack to the desks.",
+  },
+],
 };
 
 /* ───────────── Start with the phone list (CTA) ───────────── */

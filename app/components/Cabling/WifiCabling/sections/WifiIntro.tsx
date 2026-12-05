@@ -52,20 +52,14 @@ function Paragraph({ p }: { p: RichParagraph }) {
  * photo on the right fading into white (stacks with the photo on top below lg).
  */
 export default function WifiIntro({ data }: { data: WifiIntroData }) {
+
+  console.log(data.image, "data.imageMobile");
   return (
     <section id="overview" className="relative isolate overflow-hidden rounded-2xl bg-white">
-      {/* Desktop photo + fade */}
+      {/* Desktop photo: a full-width image with the access point on the right and its own
+          white fade on the left, so it covers the whole section, anchored right. */}
       <div className="absolute inset-0 -z-10 hidden lg:block" aria-hidden="true">
-        <div className="absolute inset-y-0 right-0 w-[47.36%]">
-          <Image src={data.image} alt="" fill sizes="50vw" className="object-cover object-top-left" />
-        </div>
-        <div
-          className="absolute inset-y-0 left-0 w-[62.02%]"
-          style={{
-            background:
-              "linear-gradient(269.31deg, rgba(229,229,229,0) 2.25%, rgba(232,232,232,.8) 8.62%, #E9E9E9 14.64%, #F5F5F5 30.73%, #fff 93.58%)",
-          }}
-        />
+        <Image src={data.image} alt="" fill sizes="100vw" className="object-cover object-right" />
       </div>
 
       {/* Mobile / tablet photo */}
