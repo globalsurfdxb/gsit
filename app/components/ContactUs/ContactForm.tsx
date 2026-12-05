@@ -17,8 +17,8 @@ const FIELDS = [
 ] as const;
 
 const input =
-  "w-full border-0 border-b border-[#d3d3d3] bg-transparent px-0 py-3.5    text-16 text-[#111] outline-none transition-colors placeholder:text-[#9a9a9a] focus:border-primary aria-[invalid=true]:border-[#c41a1a] lg:text-18";
-const label = "text-16 text-[#111]";
+  "w-full border-0 border-b border-[#d3d3d3] bg-transparent px-0 py-3.5 text-paragraph text-16 text-[#111] outline-none transition-colors placeholder:text-[#9a9a9a] focus:border-primary aria-[invalid=true]:border-[#c41a1a] lg:text-18";
+const label = "text-16 text-[#111] font-medium";
 
 // Contact page form: underlined fields, a submit button and what happens next
 export default function ContactForm() {
@@ -91,7 +91,7 @@ export default function ContactForm() {
         <button
           type="submit"
           disabled={status === "sending"}
-          className="min-w-[220px] mt-2 lg:mt-4 cursor-pointer rounded-full bg-primary px-10 py-3.5 text-16 text-white transition-colors hover:bg-[#152d7a] disabled:opacity-70"
+          className="min-w-[220px] mt-3 lg:mt-6 cursor-pointer rounded-full bg-primary px-10 py-3.5 text-16 text-white transition-colors hover:bg-[#152d7a] disabled:opacity-70"
         >
           {status === "sending" ? "Sending…" : formCopy.submit}
         </button>

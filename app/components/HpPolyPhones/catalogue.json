@@ -1,0 +1,729 @@
+{
+  "products": [
+    {
+      "id": "edge-v800-v850",
+      "type": [
+        "desk"
+      ],
+      "platform": [
+        "sip"
+      ],
+      "use": [
+        "exec"
+      ],
+      "tag": "Desk phone",
+      "title": "HP Poly Edge V800 / V850",
+      "text": "Large-screen desk phone for executives and reception desks.",
+      "pills": [
+        "Open SIP"
+      ],
+      "bestFor": "Executives, reception",
+      "specs": [
+        {
+          "label": "Display",
+          "value": "5-inch colour"
+        },
+        {
+          "label": "Line keys",
+          "value": "12"
+        },
+        {
+          "label": "Wireless",
+          "value": "Wi-Fi and Bluetooth on V850"
+        }
+      ],
+      "image": "/assets/images/hp-poly/hp-poly-edge-v800.webp",
+      "alt": "HP Poly Edge V800 desk phone"
+    },
+    {
+      "id": "edge-v650",
+      "type": [
+        "desk"
+      ],
+      "platform": [
+        "sip"
+      ],
+      "use": [
+        "office"
+      ],
+      "tag": "Desk phone",
+      "title": "HP Poly Edge V650",
+      "text": "Colour desk phone for busy office users who handle many lines.",
+      "pills": [
+        "Open SIP"
+      ],
+      "bestFor": "Office collaborators",
+      "specs": [
+        {
+          "label": "Display",
+          "value": "3.5-inch colour"
+        },
+        {
+          "label": "Line keys",
+          "value": "8"
+        },
+        {
+          "label": "Wireless",
+          "value": "Wi-Fi and Bluetooth"
+        }
+      ],
+      "image": "/assets/images/hp-poly/hp-poly-edge-v650.webp",
+      "alt": "HP Poly Edge V650 desk phone"
+    },
+    {
+      "id": "edge-v400-v450",
+      "type": [
+        "desk"
+      ],
+      "platform": [
+        "sip"
+      ],
+      "use": [
+        "office"
+      ],
+      "tag": "Desk phone",
+      "title": "HP Poly Edge V400 / V450",
+      "text": "Everyday colour desk phone for knowledge workers.",
+      "pills": [
+        "Open SIP"
+      ],
+      "bestFor": "Knowledge workers",
+      "specs": [
+        {
+          "label": "Display",
+          "value": "3.5-inch colour"
+        },
+        {
+          "label": "Line keys",
+          "value": "8"
+        },
+        {
+          "label": "Wireless",
+          "value": "Wi-Fi and Bluetooth on V450"
+        }
+      ],
+      "image": "/assets/images/hp-poly/hp-poly-edge-v400.webp",
+      "alt": "HP Poly Edge V400 desk phone"
+    },
+    {
+      "id": "edge-v250",
+      "type": [
+        "desk"
+      ],
+      "platform": [
+        "sip"
+      ],
+      "use": [
+        "frontline"
+      ],
+      "tag": "Desk phone",
+      "title": "HP Poly Edge V250 / V250 Plus",
+      "text": "Compact Wi-Fi desk phone for frontline and hard-to-cable spots.",
+      "pills": [
+        "Open SIP"
+      ],
+      "bestFor": "Frontline staff",
+      "specs": [
+        {
+          "label": "Display",
+          "value": "2.4-inch colour, 2.8-inch on Plus"
+        },
+        {
+          "label": "Line keys",
+          "value": "4"
+        },
+        {
+          "label": "Wireless",
+          "value": "Wi-Fi and Bluetooth"
+        }
+      ],
+      "image": "/assets/images/hp-poly/hp-poly-edge-v250.webp",
+      "alt": "HP Poly Edge V250 desk phone"
+    },
+    {
+      "id": "edge-v200",
+      "type": [
+        "desk"
+      ],
+      "platform": [
+        "sip"
+      ],
+      "use": [
+        "common"
+      ],
+      "tag": "Desk phone",
+      "title": "HP Poly Edge V200",
+      "text": "Simple desk phone for lobbies, corridors and common areas.",
+      "pills": [
+        "Open SIP"
+      ],
+      "bestFor": "Common areas",
+      "specs": [
+        {
+          "label": "Display",
+          "value": "2.5-inch monochrome"
+        },
+        {
+          "label": "Line keys",
+          "value": "4"
+        }
+      ],
+      "image": "/assets/images/hp-poly/hp-poly-edge-v200.webp",
+      "alt": "HP Poly Edge V200 desk phone"
+    },
+    {
+      "id": "edge-v-expansion-module",
+      "type": [
+        "acc"
+      ],
+      "platform": [
+        "sip"
+      ],
+      "use": [
+        "exec"
+      ],
+      "tag": "Accessory",
+      "title": "HP Poly Edge V Expansion Module",
+      "text": "Add-on key module that turns an Edge V into an attendant console.",
+      "pills": [
+        "Open SIP"
+      ],
+      "bestFor": "Receptions, operators",
+      "specs": [
+        {
+          "label": "Display",
+          "value": "5-inch"
+        },
+        {
+          "label": "Keys",
+          "value": "22 per page, 3 pages"
+        },
+        {
+          "label": "Works with",
+          "value": "V450, V650, V800, V850"
+        }
+      ],
+      "image": "/assets/images/hp-poly/hp-poly-edge-v-expansion-module.webp",
+      "alt": "HP Poly Edge V expansion module"
+    },
+    {
+      "id": "edge-e400",
+      "type": [
+        "desk"
+      ],
+      "platform": [
+        "sip"
+      ],
+      "use": [
+        "office",
+        "exec"
+      ],
+      "tag": "Desk phone",
+      "title": "HP Poly Edge E400 Series",
+      "text": "Feature-rich desk phone for hybrid office users.",
+      "pills": [
+        "Open SIP"
+      ],
+      "bestFor": "Office users, managers",
+      "specs": [
+        {
+          "label": "Audio",
+          "value": "Poly noise reduction"
+        },
+        {
+          "label": "Platform",
+          "value": "Open SIP"
+        }
+      ],
+      "image": "/assets/images/hp-poly/hp-poly-edge-e400.webp",
+      "alt": "HP Poly Edge E400 series desk phone"
+    },
+    {
+      "id": "edge-e300",
+      "type": [
+        "desk"
+      ],
+      "platform": [
+        "sip"
+      ],
+      "use": [
+        "office"
+      ],
+      "tag": "Desk phone",
+      "title": "HP Poly Edge E300 Series",
+      "text": "Easy-to-use desk phone with a full business feature set.",
+      "pills": [
+        "Open SIP"
+      ],
+      "bestFor": "General office desks",
+      "specs": [
+        {
+          "label": "Audio",
+          "value": "Poly noise reduction"
+        },
+        {
+          "label": "Platform",
+          "value": "Open SIP"
+        }
+      ],
+      "image": "/assets/images/hp-poly/hp-poly-edge-e300.webp",
+      "alt": "HP Poly Edge E300 series desk phone"
+    },
+    {
+      "id": "edge-e100-e220",
+      "type": [
+        "desk"
+      ],
+      "platform": [
+        "sip"
+      ],
+      "use": [
+        "common",
+        "frontline"
+      ],
+      "tag": "Desk phone",
+      "title": "HP Poly Edge E100 / E220",
+      "text": "Entry-level colour desk phones for hot desks and shared spaces.",
+      "pills": [
+        "Open SIP"
+      ],
+      "bestFor": "Hot desks, common areas",
+      "specs": [
+        {
+          "label": "Display",
+          "value": "Colour"
+        },
+        {
+          "label": "Platform",
+          "value": "Open SIP"
+        }
+      ],
+      "image": "/assets/images/hp-poly/hp-poly-edge-e220.webp",
+      "alt": "HP Poly Edge E220 desk phone"
+    },
+    {
+      "id": "ccx-700",
+      "type": [
+        "desk"
+      ],
+      "platform": [
+        "sip"
+      ],
+      "use": [
+        "exec"
+      ],
+      "tag": "Business media phone",
+      "title": "HP Poly CCX 700",
+      "text": "Video desk phone with a built-in camera for managers and executives.",
+      "pills": [
+        "Open SIP"
+      ],
+      "bestFor": "Executives",
+      "specs": [
+        {
+          "label": "Screen",
+          "value": "7-inch touch"
+        },
+        {
+          "label": "Video",
+          "value": "Built-in camera"
+        },
+        {
+          "label": "Platform",
+          "value": "Open SIP"
+        }
+      ],
+      "image": "/assets/images/hp-poly/hp-poly-ccx-700.webp",
+      "alt": "HP Poly CCX 700 business media phone with camera"
+    },
+    {
+      "id": "ccx-600",
+      "type": [
+        "desk"
+      ],
+      "platform": [
+        "teams",
+        "sip"
+      ],
+      "use": [
+        "exec"
+      ],
+      "tag": "Business media phone",
+      "title": "HP Poly CCX 600",
+      "text": "Large touchscreen media phone for managers and executives.",
+      "pills": [
+        "Teams",
+        "Open SIP"
+      ],
+      "bestFor": "Managers, executives",
+      "specs": [
+        {
+          "label": "Screen",
+          "value": "7-inch colour touch"
+        },
+        {
+          "label": "Wireless",
+          "value": "Wi-Fi and Bluetooth"
+        }
+      ],
+      "image": "/assets/images/hp-poly/hp-poly-ccx-600.webp",
+      "alt": "HP Poly CCX 600 business media phone"
+    },
+    {
+      "id": "ccx-500-505",
+      "type": [
+        "desk"
+      ],
+      "platform": [
+        "teams",
+        "sip"
+      ],
+      "use": [
+        "office"
+      ],
+      "tag": "Business media phone",
+      "title": "HP Poly CCX 500 / 505",
+      "text": "Mid-range touchscreen phone for knowledge workers.",
+      "pills": [
+        "Teams",
+        "Open SIP"
+      ],
+      "bestFor": "Office, knowledge workers",
+      "specs": [
+        {
+          "label": "Screen",
+          "value": "Colour touch"
+        },
+        {
+          "label": "Wireless",
+          "value": "Bluetooth; Wi-Fi on CCX 505"
+        }
+      ],
+      "image": "/assets/images/hp-poly/hp-poly-ccx-505.webp",
+      "alt": "HP Poly CCX 505 business media phone"
+    },
+    {
+      "id": "ccx-400",
+      "type": [
+        "desk"
+      ],
+      "platform": [
+        "teams",
+        "sip"
+      ],
+      "use": [
+        "common"
+      ],
+      "tag": "Business media phone",
+      "title": "HP Poly CCX 400",
+      "text": "Entry touchscreen phone for common areas and shared desks.",
+      "pills": [
+        "Teams",
+        "Open SIP"
+      ],
+      "bestFor": "Common areas",
+      "specs": [
+        {
+          "label": "Screen",
+          "value": "Colour touch"
+        },
+        {
+          "label": "Interface",
+          "value": "Simple, single-purpose"
+        }
+      ],
+      "image": "/assets/images/hp-poly/hp-poly-ccx-400.webp",
+      "alt": "HP Poly CCX 400 business media phone"
+    },
+    {
+      "id": "ccx-350",
+      "type": [
+        "desk"
+      ],
+      "platform": [
+        "teams"
+      ],
+      "use": [
+        "office",
+        "common"
+      ],
+      "tag": "Teams desk phone",
+      "title": "HP Poly CCX 350",
+      "text": "Entry-level Microsoft Teams phone with a physical dial pad.",
+      "pills": [
+        "Teams"
+      ],
+      "bestFor": "Teams users on a budget",
+      "specs": [
+        {
+          "label": "Platform",
+          "value": "Microsoft Teams"
+        },
+        {
+          "label": "Keypad",
+          "value": "Physical dial pad"
+        }
+      ],
+      "image": "/assets/images/hp-poly/hp-poly-ccx-350.webp",
+      "alt": "HP Poly CCX 350 Microsoft Teams desk phone"
+    },
+    {
+      "id": "trio-c60",
+      "type": [
+        "conf"
+      ],
+      "platform": [
+        "teams",
+        "zoom",
+        "sip"
+      ],
+      "use": [
+        "rooms"
+      ],
+      "tag": "Conference phone",
+      "title": "HP Poly Trio C60",
+      "text": "Smart conference phone for any meeting room.",
+      "pills": [
+        "Teams",
+        "Zoom",
+        "Open SIP"
+      ],
+      "bestFor": "Small to medium meeting rooms",
+      "specs": [
+        {
+          "label": "Screen",
+          "value": "5-inch colour touch"
+        },
+        {
+          "label": "Connects",
+          "value": "Ethernet, Wi-Fi, Bluetooth"
+        }
+      ],
+      "image": "/assets/images/hp-poly/hp-poly-trio-c60.webp",
+      "alt": "HP Poly Trio C60 conference phone"
+    },
+    {
+      "id": "trio-8300",
+      "type": [
+        "conf"
+      ],
+      "platform": [
+        "sip"
+      ],
+      "use": [
+        "rooms"
+      ],
+      "tag": "Conference phone",
+      "title": "HP Poly Trio 8300",
+      "text": "Conference phone for small meeting rooms.",
+      "pills": [
+        "Open SIP"
+      ],
+      "bestFor": "Small meeting rooms",
+      "specs": [
+        {
+          "label": "Connects",
+          "value": "Ethernet, Bluetooth"
+        },
+        {
+          "label": "Platform",
+          "value": "Open SIP"
+        }
+      ],
+      "image": "/assets/images/hp-poly/hp-poly-trio-8300.webp",
+      "alt": "HP Poly Trio 8300 conference phone"
+    },
+    {
+      "id": "sync-60",
+      "type": [
+        "spk"
+      ],
+      "platform": [
+        "usb"
+      ],
+      "use": [
+        "rooms"
+      ],
+      "tag": "Speakerphone",
+      "title": "HP Poly Sync 60",
+      "text": "Smart speakerphone for conference rooms.",
+      "pills": [
+        "USB / Bluetooth"
+      ],
+      "bestFor": "Conference rooms",
+      "specs": [
+        {
+          "label": "Connects",
+          "value": "USB and Bluetooth"
+        }
+      ],
+      "image": "/assets/images/hp-poly/hp-poly-sync-60.webp",
+      "alt": "HP Poly Sync 60 speakerphone"
+    },
+    {
+      "id": "sync-40",
+      "type": [
+        "spk"
+      ],
+      "platform": [
+        "usb"
+      ],
+      "use": [
+        "rooms"
+      ],
+      "tag": "Speakerphone",
+      "title": "HP Poly Sync 40",
+      "text": "Smart speakerphone for flexible and huddle rooms.",
+      "pills": [
+        "USB / Bluetooth"
+      ],
+      "bestFor": "Huddle rooms",
+      "specs": [
+        {
+          "label": "Connects",
+          "value": "USB and Bluetooth"
+        }
+      ],
+      "image": "/assets/images/hp-poly/hp-poly-sync-40.webp",
+      "alt": "HP Poly Sync 40 speakerphone"
+    },
+    {
+      "id": "sync-20",
+      "type": [
+        "spk"
+      ],
+      "platform": [
+        "usb"
+      ],
+      "use": [
+        "office"
+      ],
+      "tag": "Speakerphone",
+      "title": "HP Poly Sync 20",
+      "text": "Personal speakerphone for the desk or travel.",
+      "pills": [
+        "USB / Bluetooth"
+      ],
+      "bestFor": "Personal use",
+      "specs": [
+        {
+          "label": "Connects",
+          "value": "USB and Bluetooth"
+        }
+      ],
+      "image": "/assets/images/hp-poly/hp-poly-sync-20.webp",
+      "alt": "HP Poly Sync 20 personal speakerphone"
+    },
+    {
+      "id": "sync-10",
+      "type": [
+        "spk"
+      ],
+      "platform": [
+        "usb"
+      ],
+      "use": [
+        "office"
+      ],
+      "tag": "Speakerphone",
+      "title": "HP Poly Sync 10",
+      "text": "All-in-one USB speakerphone for home offices.",
+      "pills": [
+        "USB / Bluetooth"
+      ],
+      "bestFor": "Home offices",
+      "specs": [
+        {
+          "label": "Connects",
+          "value": "USB"
+        }
+      ],
+      "image": "/assets/images/hp-poly/hp-poly-sync-10.webp",
+      "alt": "HP Poly Sync 10 USB speakerphone"
+    },
+    {
+      "id": "rove-handsets",
+      "type": [
+        "dect"
+      ],
+      "platform": [
+        "sip"
+      ],
+      "use": [
+        "frontline"
+      ],
+      "tag": "DECT phone",
+      "title": "HP Poly Rove 20, 30 and 40",
+      "text": "Wireless DECT handsets for staff who move around the building.",
+      "pills": [
+        "Open SIP"
+      ],
+      "bestFor": "Warehouses, hospitality, healthcare",
+      "specs": [
+        {
+          "label": "Type",
+          "value": "DECT IP handsets"
+        },
+        {
+          "label": "Security",
+          "value": "Encrypted calls"
+        }
+      ],
+      "image": "/assets/images/hp-poly/hp-poly-rove-handsets.webp",
+      "alt": "HP Poly Rove DECT handsets"
+    },
+    {
+      "id": "rove-bases",
+      "type": [
+        "dect"
+      ],
+      "platform": [
+        "sip"
+      ],
+      "use": [
+        "frontline"
+      ],
+      "tag": "DECT base",
+      "title": "HP Poly Rove bases and repeater",
+      "text": "Single-cell and multi-cell DECT bases, plus a repeater to extend coverage.",
+      "pills": [
+        "Open SIP"
+      ],
+      "bestFor": "Small sites to multi-floor buildings",
+      "specs": [
+        {
+          "label": "Type",
+          "value": "DECT IP bases and repeater"
+        },
+        {
+          "label": "Coverage",
+          "value": "Single-cell, multi-cell, repeater"
+        }
+      ],
+      "image": "/assets/images/hp-poly/hp-poly-rove-bases.webp",
+      "alt": "HP Poly Rove DECT base stations and repeater"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Which HP Poly desk phone should we choose?",
+      "answer": "Match the phone to the role. The Edge V200 or CCX 400 suits common areas, the Edge V400 or E300 suits most office desks, the Edge V650 or CCX 505 suits heavy phone users, and the Edge V800, V850 or CCX 600 suits executives and receptions. We confirm the mix during the survey."
+    },
+    {
+      "question": "Do HP Poly phones work with Microsoft Teams?",
+      "answer": "Yes, on selected models. The CCX 350, CCX 400, CCX 500/505 and CCX 600 come in Microsoft Teams versions, and the Trio C60 has a Teams edition. The Edge V and Edge E families are open SIP phones for IP PBX and cloud phone systems."
+    },
+    {
+      "question": "Will HP Poly phones work with our existing phone system?",
+      "answer": "In most cases, yes. HP Poly open SIP phones register to most IP PBX and cloud phone platforms. We check compatibility with your system before you order and provision the phones in bulk."
+    },
+    {
+      "question": "Are Poly VVX phones still available?",
+      "answer": "No. HP Poly has stopped selling the VVX 150, 250, 350 and 450. The Edge E and the new Edge V families are the current replacements. Existing VVX phones keep working, and we can replace them in stages."
+    },
+    {
+      "question": "What is the difference between the Trio C60 and a Sync speakerphone?",
+      "answer": "The Trio C60 is a network conference phone that stays in the room and joins calls on its own. A Sync speakerphone connects to a laptop or phone over USB or Bluetooth and uses whatever app is running on it."
+    }
+  ]
+}

@@ -1,0 +1,461 @@
+import type { LogitechProductData } from "@/app/components/CiscoProduct/Index";
+import { CT_IMG as IMG, CT_DATASHEETS as DS, ctCrumbs, ctSizes, ctHeroButtons, ctEnquiry } from "./shared";
+
+// Generated from the Clevertouch handoff: pages/store/interactive-displays/clevertouch/pro-series-3/index.html
+export const proSeries3: LogitechProductData = {
+  slug: "pro-series-3",
+  seo: {
+    title: "Clevertouch Pro Series 3 Interactive Display Dubai | GS IT",
+    description: "Clevertouch Pro Series 3 interactive display from GS IT in Dubai. Android 16, Google EDLA, 50 touch points, in 65, 75, 86 and 98 inch 4K sizes.",
+  },
+  name: "Clevertouch Pro Series 3",
+  image: `${IMG}/front-view-of-the-clevertouch-pro-series-3-interactive.webp`,
+  heroData: {
+    crumbs: ctCrumbs("Pro Series 3"),
+    gallery: [
+      {
+        src: `${IMG}/front-view-of-the-clevertouch-pro-series-3-interactive.webp`,
+        alt: "Front view of the Clevertouch Pro Series 3 interactive display",
+      },
+      {
+        src: `${IMG}/angled-view-of-the-clevertouch-pro-series-3-interactive.webp`,
+        alt: "Angled view of the Clevertouch Pro Series 3 interactive display",
+      },
+      {
+        src: `${IMG}/clevertouch-pro-series-3-displays-shown-in-65-75-86-and-98.webp`,
+        alt: "Clevertouch Pro Series 3 displays shown in 65, 75, 86 and 98 inch sizes",
+      },
+    ],
+    tag: "Interactive Display for Collaboration",
+    heading: "Clevertouch\n Pro Series 3",
+    highlightLast: 3,
+    description: "A 4K UHD touchscreen for classrooms and meeting spaces, with whiteboarding, wireless casting and everyday apps running on the display itself.",
+    keys: [
+      { label: "Touch", value: "50 touch points" },
+      { label: "Platform", value: "Android 16, Google EDLA" },
+      { label: "Memory", value: "16GB RAM, 128GB storage" },
+      { label: "Audio", value: "2 × 25W + 20W subwoofer" },
+    ],
+    models: ctSizes(["65″", "75″", "86″", "98″"]),
+    buttons: ctHeroButtons,
+  },
+  featuresData: {
+    tag: "Features",
+    heading: "Everyday Reliability\n on One Shared Screen",
+    highlightLast: 4,
+    subhead: "The Clevertouch Pro Series 3 pairs natural, responsive interaction with thoughtful efficiency to support everyday room sessions.",
+    data: [
+      {
+        icon: "<path d=\"M4 20l4-1 11-11-3-3L5 16z\"/><path d=\"M14 6l3 3\"/>",
+        title: "50-Point Precision Touch",
+        description: "Up to 50 touch points register at once, and the two included styluses have separate pen identities.",
+        highlight: true,
+      },
+      {
+        icon: "<path d=\"M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z\"/><path d=\"M8.5 12l2.5 2.5 4.5-5\"/>",
+        title: "Google EDLA Certified",
+        description: "Certification opens the Google Play Store, Google cloud services and Microsoft apps on the display.",
+      },
+      {
+        icon: "<path d=\"M4 9h4l5-4v14l-5-4H4z\"/><path d=\"M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12\"/>",
+        title: "2.1 Sound With Subwoofer",
+        description: "Two 25W speakers pair with a 20W subwoofer, and an 8-mic array picks up sound up to 8m.",
+      },
+      {
+        icon: "<rect x=\"3\" y=\"6\" width=\"13\" height=\"12\" rx=\"2\"/><path d=\"M7 10h5M7 14h3\"/><path d=\"M18.5 8.5a5 5 0 0 1 0 7M21 6.5a8 8 0 0 1 0 11\"/>",
+        title: "NFC Card Sign-In",
+        description: "A tap of an NFC card, fob or device loads the user’s personal profile.",
+      },
+      {
+        icon: "<path d=\"M5 19c0-8 5-13 14-14 0 9-5 14-13 14z\"/><path d=\"M5 19l7-7\"/>",
+        title: "Lower Energy Use",
+        description: "Clevertouch rates energy costs 20% lower than earlier generations, and standby draws under 0.5W.",
+      },
+      {
+        icon: "<rect x=\"5\" y=\"8\" width=\"14\" height=\"8\" rx=\"4\"/><path d=\"M9 12h6\"/>",
+        title: "USB-C With 65W Charging",
+        description: "The front USB-C port carries video, audio, touch and network, with up to 65W charging.",
+      },
+    ],
+  },
+  overviewData: {
+    tag: "Overview",
+    heading: "Daily Focus Without the Friction",
+    highlightLast: 3,
+    paragraphs: [
+      "The Pro Series 3 adapts to the rhythm of a busy room, shifting from an interactive whiteboard during active sessions to digital signage when idle. Tapping an NFC card opens personal cloud drives immediately, while CleverShare lets participants cast from their own devices.",
+    ],
+    checks: [
+      "EDLA security features include data encryption, two-step authentication and remote lock or wipe.",
+      "CleverShare can show up to nine connected screens at the same time.",
+      "The fanless design keeps the display quiet while it runs.",
+      "An Intel-spec 80-pin OPS slot accepts an optional PC module.",
+    ],
+    image: `${IMG}/presenter-sharing-content-on-a-clevertouch-pro-series-3.webp`,
+    alt: "Presenter sharing content on a Clevertouch Pro Series 3 display",
+  },
+  focusData: {
+    tag: "Software",
+    heading: "Apps Ready on the Display",
+    highlightLast: 3,
+    subhead: "Clevertouch includes these apps at no extra cost, and Google Play adds access to many more.",
+    imageFit: "cover",
+    columns: 4,
+    data: [
+      {
+        image: `${IMG}/lynx-whiteboard-on-a-clevertouch-display.webp`,
+        alt: "LYNX Whiteboard on a Clevertouch display",
+        label: "Write",
+        title: "LYNX Whiteboard",
+        description: "Sessions can use timers, spinners and live voting.",
+      },
+      {
+        image: `${IMG}/clevershare-on-a-laptop-and-a-phone.webp`,
+        alt: "CleverShare on a laptop and a phone",
+        label: "Cast",
+        title: "CleverShare",
+        description: "Up to 50 devices connect, with touch-back control.",
+      },
+      {
+        image: `${IMG}/cleverlive-message-editor-on-a-laptop.webp`,
+        alt: "CleverLive message editor on a laptop",
+        label: "Notify",
+        title: "CleverLive",
+        description: "Alerts and announcements can appear full screen.",
+      },
+      {
+        image: `${IMG}/clevermdm-dashboard-on-a-laptop-2.webp`,
+        alt: "CleverMDM dashboard on a laptop",
+        label: "Manage",
+        title: "CleverMDM",
+        description: "Screens can be updated and fixed without a room visit.",
+      },
+    ],
+    note: {
+      title: "Native Casting Options",
+      text: "The display also supports AirPlay, Miracast (WiFi Direct) and Chromecast for wireless casting from compatible devices.",
+    },
+  },
+  packageData: {
+    tag: "Package Content",
+    heading: "Everything Supplied\n in the Pro Series 3 Box",
+    highlightLast: 6,
+    layout: "two",
+    items: [
+      {
+        icon: "<rect x=\"3\" y=\"4\" width=\"18\" height=\"13\" rx=\"1.5\"/><path d=\"M8 21h8M12 17v4\"/>",
+        text: "Clevertouch Pro Series 3 display",
+      },
+      {
+        icon: "<path d=\"M4 20c0-6 4-6 8-8s8-2 8-8\"/><rect x=\"2\" y=\"18\" width=\"4\" height=\"4\" rx=\"1\"/><rect x=\"18\" y=\"2\" width=\"4\" height=\"4\" rx=\"1\"/>",
+        text: "3 m HDMI cable",
+      },
+      {
+        icon: "<path d=\"M4 20c0-6 4-6 8-8s8-2 8-8\"/><rect x=\"2\" y=\"18\" width=\"4\" height=\"4\" rx=\"1\"/><rect x=\"18\" y=\"2\" width=\"4\" height=\"4\" rx=\"1\"/>",
+        text: "3 m USB cable (A-B)",
+      },
+      {
+        icon: "<path d=\"M4 20c0-6 4-6 8-8s8-2 8-8\"/><rect x=\"2\" y=\"18\" width=\"4\" height=\"4\" rx=\"1\"/><rect x=\"18\" y=\"2\" width=\"4\" height=\"4\" rx=\"1\"/>",
+        text: "1.5 m USB-C cable",
+      },
+      {
+        icon: "<path d=\"M9 3v5M15 3v5M7 8h10v4a5 5 0 0 1-10 0z\"/><path d=\"M12 17v4\"/>",
+        text: "3 m regional power cable",
+      },
+      {
+        icon: "<rect x=\"8\" y=\"2\" width=\"8\" height=\"20\" rx=\"3\"/><circle cx=\"12\" cy=\"7\" r=\"1.5\"/><path d=\"M10.5 12h3M10.5 15h3\"/>",
+        text: "Remote control & 2 batteries",
+      },
+      { icon: "<path d=\"M4 20l4-1 11-11-3-3L5 16z\"/>", text: "2 dual recognition styluses" },
+      {
+        icon: "<path d=\"M5 12.5a10 10 0 0 1 14 0\"/><path d=\"M8 15.5a5.5 5.5 0 0 1 8 0\"/><circle cx=\"12\" cy=\"19\" r=\"1\"/>",
+        text: "Clevertouch WiFi module",
+      },
+      {
+        icon: "<path d=\"M7 3h7l4 4v14H7z\"/><path d=\"M14 3v4h4M9.5 12h6M9.5 16h6\"/>",
+        text: "User guide & quick install guide",
+      },
+    ],
+  },
+  specsData: {
+    tag: "Specifications",
+    heading: "Full Details for\n Planning Your Installation",
+    highlightLast: 3,
+    subhead: "Check these details before choosing a size for a room.",
+    datasheet: { text: "Download datasheet (PDF)", href: `${DS}/clevertouch-pro-series-3-datasheet.pdf` },
+    columns: [
+      [
+        {
+          title: "Display",
+          open: true,
+          rows: [
+            { label: "Diagonal sizes", value: "65″ 4K, 75″ 4K, 86″ 4K, 98″ 4K" },
+            { label: "Screen type", value: "VA (65″ and 75″), IPS (86″), ADS LCD (98″), all with direct LED backlight" },
+            { label: "Resolution", value: "4K UHD, 3840 × 2160 at 60Hz" },
+            { label: "Aspect ratio", value: "16:9" },
+            { label: "Display colours", value: "1.07 billion (10-bit)" },
+            { label: "Response time", value: "6.5ms" },
+            { label: "Refresh rate", value: "60Hz" },
+            { label: "Viewing angle", value: "178°" },
+            { label: "Brightness", value: "450 cd/m²" },
+            { label: "Contrast ratio", value: "5000:1 (65″), 5500:1 (75″), 1200:1 (86″ and 98″)" },
+            { label: "Dynamic contrast ratio", value: "6000:1" },
+            { label: "DC dimming (flicker free)", value: "Yes" },
+            { label: "Glass hardness", value: "Tempered glass, Mohs level 7" },
+            { label: "Glass thickness", value: "3.2mm (65″, 75″ and 86″), 4mm (98″)" },
+            {
+              label: "Glass type",
+              value: "Low parallax with 0mm air gap, heat tempered, anti-glare and anti-smudge Super Glide surface",
+            },
+            { label: "Main board", value: "RK3576" },
+            { label: "NTSC", value: "72%" },
+            { label: "Life of screen", value: "50,000 hours minimum" },
+            { label: "Anti-bacterial power button", value: "Yes" },
+          ],
+        },
+        {
+          title: "Touch & Writing",
+          rows: [
+            { label: "Writing technology", value: "High precision IR" },
+            { label: "Continuous touch points", value: "50" },
+            { label: "Touch resolution", value: "32768 × 32768" },
+            { label: "Response time", value: "≤2.5ms" },
+            { label: "Touch accuracy", value: "±1mm" },
+            { label: "Minimum object size", value: "2mm" },
+            { label: "Touch tools", value: "Finger, passive pen, opaque objects" },
+            { label: "Pens included", value: "2 dual recognition styluses (3mm/7mm tips)" },
+            { label: "Pen identities", value: "2" },
+            { label: "Pen holder", value: "Integrated magnetic pen holders" },
+            { label: "Pen & touch differentiation", value: "Yes" },
+            { label: "Simultaneous writing", value: "Yes" },
+            { label: "Palm rejection", value: "Yes" },
+            { label: "Annotation over any source", value: "Yes" },
+            { label: "Ink-in tools", value: "Yes, in LYNX Whiteboard" },
+            { label: "Tracking rate", value: "≥1m/s" },
+            { label: "Scan rate", value: "400Hz" },
+            { label: "Touch compatibility", value: "Windows 10, Linux, Mac, Android, Chrome" },
+            { label: "Gestures & edge swipes", value: "Windows supported; macOS with an additional driver" },
+            {
+              label: "Essential apps",
+              value: "Whiteboard, Annotate, Timer, Media Players, Browser, PDF Reader, Screen Record, Spinner, Compass, Ruler, Protractor, Geo Triangle",
+            },
+          ],
+        },
+        {
+          title: "Computing",
+          rows: [
+            { label: "Operating system", value: "Android 16" },
+            { label: "System version", value: "LUX 16" },
+            { label: "Google certification", value: "EDLA (Enterprise Device Licence Agreement)" },
+            { label: "App access", value: "Google Play Store apps, Microsoft apps and Google cloud services" },
+            { label: "Video conferencing apps", value: "Access to Microsoft Teams, Google Meet, Zoom and similar apps" },
+            { label: "RAM", value: "16GB" },
+            { label: "Internal storage", value: "128GB" },
+            { label: "Expandable storage", value: "Up to 640GB via SD card" },
+            { label: "CPU", value: "Quad core A72 + quad core A53" },
+            { label: "GPU", value: "Mali G52 MC3" },
+            { label: "Android resolution", value: "4K" },
+            { label: "System architecture", value: "64-bit" },
+          ],
+        },
+        {
+          title: "Audio",
+          rows: [
+            { label: "Speakers", value: "2 × 25W dual front-facing, bass-enhanced, + 20W subwoofer" },
+            { label: "Sound channel", value: "2.1" },
+            { label: "Microphone", value: "8-microphone line array" },
+            { label: "Sound pickup", value: "180° angle, up to 8m" },
+            { label: "Frequency domain", value: "32kHz" },
+            { label: "Super Wide Sound", value: "Yes" },
+            { label: "Audio out", value: "Yes" },
+            { label: "SPDIF / fibre", value: "Yes" },
+          ],
+        },
+        {
+          title: "Power & Environment",
+          rows: [
+            { label: "Power requirements", value: "100–240V, 50/60Hz; 4.0A (65″ and 75″), 5.0A (86″ and 98″)" },
+            { label: "Typical consumption", value: "73.88W (65″), 72.86W (75″), 91.89W (86″), 136.73W (98″)" },
+            { label: "Standby consumption", value: "<0.5W" },
+            { label: "Ultra quiet fanless design", value: "Yes" },
+            { label: "Operating temperature", value: "0 to 40 °C" },
+            { label: "Storage temperature", value: "−20 to 60 °C" },
+            { label: "Humidity", value: "10% to 90% RH (operating and storage)" },
+            { label: "Altitude", value: "Below 5000 metres" },
+          ],
+        },
+      ],
+      [
+        {
+          title: "Connectivity",
+          open: true,
+          rows: [
+            { label: "HDMI in", value: "3 (HDMI 2.1)" },
+            { label: "HDMI out", value: "1 (clones content to another display)" },
+            { label: "DisplayPort", value: "1" },
+            { label: "VGA in", value: "1" },
+            {
+              label: "USB-C",
+              value: "1 front (video, audio, touch, network, 65W charging); 1 side (video, audio, touch, network)",
+            },
+            { label: "USB-A 3.2", value: "4 (2 front, 2 side)" },
+            { label: "USB-A 2.0", value: "1 (system upgrade)" },
+            { label: "USB touch (type B)", value: "2 (USB 3.2)" },
+            { label: "LAN", value: "1 in, 1 out (RJ45)" },
+            { label: "RS-232", value: "1" },
+            { label: "Wake-on-LAN", value: "Yes" },
+            { label: "Audio in / optical out", value: "1 / 1" },
+            { label: "Headphone", value: "1 (3.5mm)" },
+            { label: "OPS slot", value: "1 (Intel spec, 80-pin)" },
+            { label: "WiFi", value: "WiFi 6E, IEEE 802.11a/b/g/n/ac/ax with 2 × 2 MIMO, IPv6 compatible, up to 1Gbps" },
+            { label: "Clevertouch WiFi module", value: "Integrated" },
+            { label: "Bluetooth", value: "5.2, integrated" },
+            { label: "NFC reader / writer", value: "Integrated" },
+            { label: "Auto brightness sensor", value: "Yes" },
+            { label: "Camera", value: "Optional extra" },
+          ],
+        },
+        {
+          title: "Apps & Features",
+          rows: [
+            {
+              label: "Whiteboard",
+              value: "LYNX Whiteboard with online lesson planning and LynxCloud; handwriting recognition with LYNX Pro",
+            },
+            { label: "Screen mirroring", value: "CleverShare, free for the life of the screen, with touch-back" },
+            { label: "Other casting", value: "AirPlay, Miracast (WiFi Direct), Chromecast" },
+            { label: "Digital signage", value: "CleverLive embedded signage, alerts and announcements" },
+            { label: "Room booking", value: "CleverLive Rooms, with MS Exchange and Outlook 365 calendar sync" },
+            { label: "Welcome page", value: "CleverLauncher, customisable with logo, clocks and apps" },
+            { label: "Remote management", value: "CleverMDM, one-year licence" },
+            { label: "Cloud accounts", value: "OneDrive, Google Drive, LYNX Cloud" },
+            { label: "Account profiles", value: "Yes, with NFC sign-in" },
+            { label: "Windows", value: "Unlimited multi-floating resizable windows, split screen" },
+            { label: "Video", value: "H.264 and H.265, HD hardware encoding and decoding" },
+            {
+              label: "Other features",
+              value: "BYOM, OpenSDK support, intelligent O&M, QR code for saving work, whiteboard annotation",
+            },
+            { label: "Updates", value: "Over-the-air" },
+          ],
+        },
+        {
+          title: "Physical",
+          rows: [
+            { label: "VESA mount", value: "600 × 400mm (65″), 800 × 400mm (75″), 800 × 600mm (86″ and 98″)" },
+            { label: "VESA screws", value: "M8 × 25mm" },
+            {
+              label: "Panel dimensions",
+              value: "1488 × 908 × 86mm (65″), 1709.4 × 1031 × 85.5mm (75″), 1957 × 1171 × 97mm (86″), 2219.6 × 1318.4 × 89mm (98″)",
+            },
+            {
+              label: "Packed dimensions",
+              value: "1628 × 1014 × 185mm (65″), 1863 × 1155 × 225mm (75″), 2110 × 1304 × 225mm (86″), 2406 × 1485 × 280mm (98″)",
+            },
+            { label: "Net weight", value: "35.05kg (65″), 46.75kg (75″), 55.00kg (86″), 84.35kg (98″)" },
+            { label: "Gross weight", value: "41.85kg (65″), 56.55kg (75″), 70.15kg (86″), 108.48kg (98″)" },
+          ],
+        },
+        {
+          title: "Compliance & Warranty",
+          rows: [
+            { label: "Regulatory certification", value: "CE, FCC, UL, Energy Star, EEC" },
+            { label: "Product codes", value: "1541350 (65″), 1541351 (75″), 1541352 (86″)" },
+            {
+              label: "Warranty",
+              value: "Up to seven years, with term and upgrade options varying by region; contact GS IT for the UAE term",
+            },
+          ],
+        },
+      ],
+    ],
+  },
+  faqHeaderData: {
+    tag: "FAQs",
+    heading: "Pro Series 3 Questions, Answered",
+    highlightLast: 2,
+    faqData: [
+      {
+        question: "Which sizes does the Clevertouch Pro Series 3 come in?",
+        answer: "It comes in 65, 75, 86 and 98 inch sizes, all with 4K UHD resolution at 60Hz and 450 cd/m² brightness. The panel type and contrast ratio differ by size, so check the specifications for the model you plan to buy.",
+      },
+      {
+        question: "Is the Pro Series 3 suitable for both classrooms and offices?",
+        answer: "Yes. Clevertouch designed it for classrooms and modern workspaces. LYNX Whiteboard, CleverShare and access to apps such as Microsoft Teams, Google Meet and Zoom cover teaching, presenting and video calls, and a camera is an optional extra.",
+      },
+      {
+        question: "What does Google EDLA certification add?",
+        answer: "It gives the display certified access to Google Play, Google cloud services and Microsoft apps. EDLA is a Google program that also brings security features such as data encryption, two-step authentication and remote lock or wipe.",
+      },
+      {
+        question: "How many people can write on the screen at once?",
+        answer: "Several people can work together, as the IR touch frame tracks up to 50 points. The two included styluses have separate pen identities, and palm rejection keeps a resting hand from leaving marks.",
+      },
+      {
+        question: "Can a laptop connect with one cable?",
+        answer: "Yes, through the front USB-C port. It carries video, audio, touch and network on one cable and charges the laptop at up to 65W. A side USB-C port and three HDMI 2.1 inputs are also available.",
+      },
+      {
+        question: "Does the display need a separate computer?",
+        answer: "No. It runs Android 16 with 16GB of RAM and 128GB of storage, expandable up to 640GB with an SD card. For Windows, an optional PC module fits the Intel-spec 80-pin OPS slot.",
+      },
+      {
+        question: "Can it show messages when no one is using it?",
+        answer: "Yes. With CleverLive, the display can show announcements, emergency information and scheduled full-screen messages between sessions.",
+      },
+      {
+        question: "How do IT teams manage several displays?",
+        answer: "They use CleverMDM, which Clevertouch provides for centralised device management, and the datasheet lists a one-year licence. The display also supports Wake-on-LAN and has an RS-232 port.",
+      },
+      {
+        question: "How is the Pro Series 3 mounted?",
+        answer: "It uses standard VESA points: 600 × 400mm on the 65″, 800 × 400mm on the 75″, and 800 × 600mm on the 86″ and 98″ models. A wall mount is not included in the box, and GS IT can arrange installation.",
+      },
+      {
+        question: "What warranty comes with the Pro Series 3?",
+        answer: "Clevertouch offers up to seven years of warranty cover, and the term varies by region. Contact GS IT to confirm the warranty that applies to your order in the UAE.",
+      },
+    ],
+  },
+  relatedData: {
+    tag: "Related Products",
+    heading: "Other Displays\n in the Clevertouch Range",
+    highlightLast: 4,
+    subhead: "These models suit other room types, interfaces and security needs.",
+    linkLabel: "View product",
+    columns: 5,
+    items: [
+      {
+        title: "IMPACT Lux 2",
+        image: `${IMG}/clevertouch-impact-lux-2-interactive-display-2.webp`,
+        href: "/store/interactive-displays/clevertouch/impact-lux-2",
+      },
+      {
+        title: "CORE by Clevertouch",
+        image: `${IMG}/core-by-clevertouch-interactive-display.webp`,
+        href: "/store/interactive-displays/clevertouch/core",
+      },
+      {
+        title: "LUX for Enterprise 2",
+        image: `${IMG}/clevertouch-lux-for-enterprise-2-interactive-display-2.webp`,
+        href: "/store/interactive-displays/clevertouch/lux-for-enterprise-2",
+      },
+      {
+        title: "Clevertouch Edge",
+        image: `${IMG}/clevertouch-edge-interactive-display-2.webp`,
+        href: "/store/interactive-displays/clevertouch/edge",
+      },
+      {
+        title: "Clevertouch SECURE",
+        image: `${IMG}/clevertouch-secure-interactive-display-2.webp`,
+        href: "/store/interactive-displays/clevertouch/secure",
+      },
+    ],
+  },
+  enquiry: ctEnquiry({
+    tag: "Enquiry",
+    heading: "Talk to GS IT\n About Pro Series 3",
+    highlightLast: 4,
+    text: "Tell us about your rooms, and our team will advise on screen size, mounting and delivery for your project.",
+  }, ["65″", "75″", "86″", "98″"]),
+};

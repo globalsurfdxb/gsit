@@ -344,7 +344,7 @@ export default function BannerMain({
                 {bannerData.crumbs && (
                   <nav
                     aria-label="Breadcrumb"
-                    className={`mb-[18px] flex flex-wrap gap-1.5 text-[13px] ${darkMode ? "text-white" : "text-paragraph"}`}
+                    className={`mb-52 flex flex-wrap gap-1.5 text-[13px] ${darkMode ? "text-white" : "text-paragraph"}`}
                   >
                     {bannerData.crumbs.map((c, i) => (
                       <Fragment key={i}>
@@ -440,10 +440,7 @@ export default function BannerMain({
 
                   {bannerData.points && bannerData.points.length > 1 && (
                     <div className="mt-52">
-                      <div
-                        className="w-full grid grid-cols-2  lg:flex gap-4  xl:gap-7  3xl:gap-10.5"
-                       
-                      >
+                      <div className="w-full grid grid-cols-2  lg:flex gap-4  xl:gap-7  3xl:gap-10.5">
                         {bannerData.points?.map((point, i) => (
                           <div key={i} className={`${classpointdes} lg:flex-1`}>
                             <p

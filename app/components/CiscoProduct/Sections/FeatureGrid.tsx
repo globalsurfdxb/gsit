@@ -2,6 +2,7 @@
 import SectionHeader from "@/app/components/common/Heading/SectionHeader";
 import SvgIcon from "@/app/components/common/Sections/SvgIcon";
 import CustomButton from "@/app/components/common/CustomButton";
+import { ArrowRight } from "lucide-react";
 import { platformLogos } from "../shared";
 
 export type PlatformKey = keyof typeof platformLogos;
@@ -19,8 +20,11 @@ export interface FeatureGridData {
     title: string;
     description: string;
     highlight?: boolean;
+    label?: string; // small uppercase line above an image card's title, e.g. "Share" (Clevertouch app cards)
+    outcome?: string; // icon cards: short result line with an arrow at the bottom, e.g. "Fewer trips to each room are needed."
     list?: { label: string; items: string[] };
   }[];
+  imageFit?: "cover"; // image cards show a full-bleed photo instead of a contained product shot
   platforms?: { title: string; logos: PlatformKey[] }; // certified platform logos under the grid
   columns?: 2 | 4; // two or four cards per row on wide screens (default three)
   diagram?: { svg: string; label: string }; // inline SVG drawing above the cards; label is its text description
@@ -59,15 +63,20 @@ export default function FeatureGrid({ data, variant, subtitleClass }: Props) {
           {data.data.map((item) =>
             item.image ? (
               <article key={item.title} className="flex min-w-0 flex-col overflow-hidden rounded-2xl border border-[#efefef] bg-white">
-                <div className={`relative ${data.columns === 2 ? "aspect-[16/7]" : "aspect-video"} border-b border-[#efefef] bg-gradient-to-b from-[#f2f2f9] to-[#f3f6ff]`}>
+                <div className={`relative ${data.columns === 2 ? "aspect-[16/7]" : "aspect-video"} border-b border-[#efefef] ${data.imageFit === "cover" ? "overflow-hidden bg-[#f3f6ff]" : "bg-gradient-to-b from-[#f2f2f9] to-[#f3f6ff]"}`}>
                   <img
                     src={item.image}
                     alt={item.alt ?? ""}
                     loading="lazy"
-                    className="absolute left-[10%] top-[12%] h-[76%] w-[80%] object-contain mix-blend-multiply"
+                    className={
+                      data.imageFit === "cover"
+                        ? "absolute inset-0 h-full w-full object-cover"
+                        : "absolute left-[10%] top-[12%] h-[76%] w-[80%] object-contain mix-blend-multiply"
+                    }
                   />
                 </div>
                 <div className="grid content-start gap-2.5 px-6 pb-6 pt-[22px]">
+                  {item.label && <p className="text-[12px] font-medium uppercase tracking-[0.06em] text-primary">{item.label}</p>}
                   <h3 className="text-[20px] font-medium leading-[1.35] tracking-[-0.03em] text-[#111]">{item.title}</h3>
                   <p className="text-16 text-paragraph">{item.description}</p>
                   {item.list && (
@@ -97,6 +106,12 @@ export default function FeatureGrid({ data, variant, subtitleClass }: Props) {
               </span>
               <h3 className="text-[20px] font-medium leading-[1.35] tracking-[-0.03em] text-[#111]">{item.title}</h3>
               <p className="text-16 text-paragraph">{item.description}</p>
+              {item.outcome && (
+                <p className="mt-auto flex items-start gap-2 border-t border-[#efefef] pt-3.5 text-16 text-primary">
+                  <ArrowRight aria-hidden="true" strokeWidth={1.4} className="mt-[3px] size-4 shrink-0" />
+                  {item.outcome}
+                </p>
+              )}
             </article>
             ),
           )}

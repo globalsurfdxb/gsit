@@ -1,5 +1,5 @@
 /* eslint-disable @next/next/no-img-element */
-import type { ReactNode } from "react";
+import { Fragment, type ReactNode } from "react";
 import SectionHeader from "@/app/components/common/Heading/SectionHeader";
 import CustomButton from "@/app/components/common/CustomButton";
 
@@ -20,6 +20,7 @@ export interface CategoryGroup {
   bestFor?: string[]; // "Best for:" chips under the categories
   buttons?: CategoryGroupButton[];
   featured?: boolean; // tinted card, e.g. an upgrades / replacement card
+  split?: { title: string; text: string }; // sub-heading shown before this group, e.g. a brand line ("Q-SYS platform")
 }
 
 export interface CategoryGroupsData {
@@ -28,7 +29,10 @@ export interface CategoryGroupsData {
   highlightLast: number;
   subhead: string;
   data: CategoryGroup[];
-  imageFit?: "contain"; // product shots: whole image on white, instead of filling the box
+  // contain: product shots, whole image on white instead of filling the box
+  // banner: wide dark product banners or photos, shown whole across the top of the card with the details below;
+  // two cards per row on large screens
+  imageFit?: "contain" | "banner";
   layout?: "rows" | "cards"; // rows (default): image beside text; cards: two columns, photo on top
   jump?: { label: string; href: string }[]; // quick links to each group
   platforms?: {
@@ -49,6 +53,7 @@ interface Props {
 export default function CategoryGroups({ data, variant, subtitleClass, children }: Props) {
   const { platforms } = data;
   const contain = data.imageFit === "contain";
+  const banner = data.imageFit === "banner";
   const cards = data.layout === "cards";
 
   return (
@@ -70,17 +75,23 @@ export default function CategoryGroups({ data, variant, subtitleClass, children 
           </nav>
         )}
 
-        <div className={`mt-52 grid gap-3 ${cards ? "lg:grid-cols-2 lg:gap-4" : ""}`}>
+        <div className={`mt-52 grid gap-3 ${cards || banner ? "lg:grid-cols-2 lg:gap-4" : ""}`}>
           {data.data.map((group, i) => (
+            <Fragment key={i}>
+            {group.split && (
+              <div className={`flex flex-col gap-1 border-b border-[#efefef] pb-3 md:flex-row md:items-baseline md:gap-4 ${i > 0 ? "mt-6 lg:mt-8" : ""} ${cards ? "lg:col-span-2" : ""}`}>
+                <h3 className="text-24 font-medium tracking-[-3%] text-primary">{group.split.title}</h3>
+                <p className="text-16 text-paragraph">{group.split.text}</p>
+              </div>
+            )}
             <article
-              key={i}
               id={group.id}
               className={`group/card scroll-mt-4 overflow-hidden rounded-2xl border ${
                 group.featured ? "border-[#c7d9fb] bg-linear-to-b from-[#f2f2f9] to-[#f3f6ff]" : "border-[#efefef] bg-white"
               } ${
                 cards
                   ? "flex flex-col transition-[border-color,box-shadow] duration-300 hover:border-[#c7d9fb] hover:shadow-[0_16px_24px_0_#114a9f24]"
-                  : `grid ${group.image ? "lg:grid-cols-[340px_1fr]" : ""}`
+                  : `grid ${group.image ? (banner ? "" : "lg:grid-cols-[340px_1fr]") : ""}`
               }`}
             >
               {group.image &&
@@ -92,6 +103,11 @@ export default function CategoryGroups({ data, variant, subtitleClass, children 
                       loading="lazy"
                       className="h-full w-full object-cover transition-transform duration-500 group-hover/card:scale-[1.02] motion-reduce:transition-none motion-reduce:group-hover/card:scale-100"
                     />
+                  </div>
+                ) : banner ? (
+                  // Every image fills the same 5:2 box, so all images in the section are the same height
+                  <div className="aspect-[5/2] overflow-hidden border-b border-[#efefef] bg-[#0b0b0f]">
+                    <img src={group.image} alt={group.alt ?? ""} loading="lazy" className="h-full w-full object-cover" />
                   </div>
                 ) : (
                   <div className={`aspect-[390/246] lg:aspect-auto lg:h-full ${contain ? "bg-white" : "bg-[#f3f3f3]"}`}>
@@ -111,7 +127,7 @@ export default function CategoryGroups({ data, variant, subtitleClass, children 
                 <h3 className="text-[22px] font-medium leading-[1.3] tracking-[-0.03em] text-[#111]">{group.title}</h3>
                 <p className="text-16 text-paragraph">{group.lead}</p>
 
-                <ul className={`mt-2 grid gap-2.5 ${cards ? "xl:grid-cols-2" : "sm:grid-cols-2 xl:grid-cols-3"}`}>
+                <ul className={`mt-2 grid gap-2.5 ${cards ? "xl:grid-cols-2" : banner ? "sm:grid-cols-2" : "sm:grid-cols-2 xl:grid-cols-3"}`}>
                   {group.categories.map((cat) => (
                     <li
                       key={cat.title}
@@ -152,6 +168,7 @@ export default function CategoryGroups({ data, variant, subtitleClass, children 
                 )}
               </div>
             </article>
+            </Fragment>
           ))}
         </div>
 

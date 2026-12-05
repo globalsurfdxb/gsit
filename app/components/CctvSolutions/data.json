@@ -1,0 +1,1089 @@
+{
+  "bannerData": {
+    "crumbs": [
+      {
+        "label": "Home",
+        "href": "/"
+      },
+      {
+        "label": "ELV & Physical Security",
+        "href": "/elv"
+      },
+      {
+        "label": "CCTV Solutions"
+      }
+    ],
+    "tag": "CCTV solutions provider · Dubai",
+    "heading": "CCTV Company in Dubai\n Designed around your site.",
+    "highlightLast": 4,
+    "description": "We design, supply and install CCTV systems that cover the areas you actually need covered, record what you need to keep, and give your team one clear view of every site. From a single office to a multi-building estate, with SIRA compliance where your site requires it.",
+    "backgroundImage": "/assets/images/cctv-solutions/banner.jpg",
+    "mobbanner": "/assets/images/cctv-solutions/mob-banner.jpg",
+    "buttons": [
+      {
+        "text": "Book a free site survey",
+        "icon": "ArrowRight",
+        "bgButton": "bg-primary",
+        "dark": true,
+        "href": "#contact"
+      },
+      {
+        "text": "Call {phone}",
+        "icon": "ArrowRight",
+        "bgButton": "bg-white",
+        "dark": false,
+        "href": "{phone_href}"
+      }
+    ],
+    "points": [
+      {
+        "value": "{years}+ years",
+        "desc": "Delivering security systems in the UAE"
+      },
+      {
+        "value": "SIRA approved",
+        "desc": "CCTV company for regulated sites"
+      },
+      {
+        "value": "1,500+",
+        "desc": "UAE businesses served"
+      },
+      {
+        "value": "One partner",
+        "desc": "Cameras, network and access control"
+      }
+    ]
+  },
+  "solutionData": {
+    "tag": "The Solution",
+    "heading": "Five layers.\n One working system.",
+    "highlightLast": 3,
+    "subhead": "A camera is only as useful as the recording, network and software behind it. We design all five layers together, so footage is clear, stored for as long as you need it, and easy to find when something happens.",
+    "image": "/assets/images/cctv-solutions/solution.jpg",
+    "imageAlt": "Sample office floor plan with three cameras and their coverage over the reception, open office and server room",
+    "imageCard": {
+      "label": "Sample camera layout",
+      "chip": "Illustrative example"
+    },
+    "items": [
+      {
+        "title": "Survey & design",
+        "subtitle": "Coverage before cameras",
+        "description": "Site walk, risk zones and a coverage plan that shows what every camera sees."
+      },
+      {
+        "title": "Cameras",
+        "subtitle": "Matched to each zone",
+        "description": "Bullet, dome, PTZ, ANPR, thermal and multi-sensor, chosen by distance, light and detail needed."
+      },
+      {
+        "title": "Recording & storage",
+        "subtitle": "Sized to your retention",
+        "description": "NVRs and storage planned for the days of footage you must keep, with failover where it matters."
+      },
+      {
+        "title": "VMS, network & integration",
+        "subtitle": "One view of every site",
+        "description": "Video management, a secure camera network and links to access control, intercom and alarms."
+      }
+    ]
+  },
+  "environmentData": {
+    "tag": "Solutions by environment",
+    "heading": "Every site is different.\n We design for yours.",
+    "highlightLast": 4,
+    "subhead": "A warehouse loses stock at the loading bay. A hotel needs clear records at the front desk. Pick your environment to see what we cover, the cameras we typically use, and the full solution page.",
+    "items": [
+      {
+        "id": "commercial",
+        "tab": "Commercial buildings",
+        "tabSub": "Towers & business centres",
+        "label": "Multi-tenant towers and business centres",
+        "title": "Commercial building CCTV",
+        "description": "Shared lobbies, busy car parks and many tenants make commercial buildings hard to cover evenly. We design one system for the whole building, monitored from your security room.",
+        "points": [
+          "Lobbies, reception and lift cars",
+          "Car park ramps and entries with ANPR",
+          "Loading docks and service corridors",
+          "Roof, plant rooms and perimeter"
+        ],
+        "cameras": [
+          "Dome",
+          "Bullet",
+          "ANPR",
+          "PTZ"
+        ],
+        "note": "Central VMS for the security room, with access by role for facilities and management.",
+        "button": {
+          "text": "Explore commercial building CCTV",
+          "href": "#contact"
+        },
+        "image": "/assets/images/cctv-solutions/environments/cctv-commercial.webp",
+        "imageAlt": "Modern commercial towers in Dubai"
+      },
+      {
+        "id": "offices",
+        "tab": "Corporate offices",
+        "tabSub": "Single floor to HQ",
+        "label": "Single floors to multi-site headquarters",
+        "title": "Office CCTV",
+        "description": "Offices need protection at the edges: who comes in, who reaches the server room, what leaves the building. We cover those points without putting cameras over desks.",
+        "points": [
+          "Main entrance and reception",
+          "Server, comms and records rooms",
+          "Emergency exits and stairwells",
+          "Asset stores and shared areas"
+        ],
+        "cameras": [
+          "Dome",
+          "Fisheye",
+          "Bullet"
+        ],
+        "note": "Linked with access control, so every door event comes with video.",
+        "button": {
+          "text": "Explore office CCTV",
+          "href": "#contact"
+        },
+        "image": "/assets/images/cctv-solutions/environments/cctv-offices.webp",
+        "imageAlt": "Open-plan corporate office"
+      },
+      {
+        "id": "retail",
+        "tab": "Retail stores",
+        "tabSub": "Single store to chain",
+        "label": "Single stores to multi-branch chains",
+        "title": "Retail store CCTV",
+        "description": "Shrinkage happens at the till, the high-value shelf and the back door. We cover those points clearly enough to settle a dispute, and give head office one view of every branch.",
+        "points": [
+          "Tills and POS, with clear views of transactions",
+          "High-value shelves and display cases",
+          "Stockrooms and back-of-house doors",
+          "Store entrance, framed for faces"
+        ],
+        "cameras": [
+          "Fisheye",
+          "Dome",
+          "Bullet"
+        ],
+        "note": "People counting and heat mapping available to show footfall and busy zones.",
+        "button": {
+          "text": "Explore retail CCTV",
+          "href": "#contact"
+        },
+        "image": "/assets/images/cctv-solutions/environments/cctv-retail.webp",
+        "imageAlt": "Retail checkout counter"
+      },
+      {
+        "id": "warehouses",
+        "tab": "Warehouses",
+        "tabSub": "Logistics & industrial",
+        "label": "Logistics, storage and industrial sites",
+        "title": "Warehouse CCTV",
+        "description": "Large floors, high racking and 24-hour operations need long-range cameras and clear night coverage. We cover goods from the gate to the rack and back out again.",
+        "points": [
+          "Loading bays and dock doors",
+          "Racking aisles and pick zones",
+          "Yard, gate and vehicle entry with ANPR",
+          "Perimeter fence, day and night"
+        ],
+        "cameras": [
+          "Bullet",
+          "PTZ",
+          "ANPR",
+          "Thermal"
+        ],
+        "note": "Footage from loading bays tied to vehicle records, so a missing pallet is quick to trace.",
+        "button": {
+          "text": "Explore warehouse CCTV",
+          "href": "#contact"
+        },
+        "image": "/assets/images/cctv-solutions/environments/cctv-warehouses.webp",
+        "imageAlt": "Warehouse racking and floor"
+      },
+      {
+        "id": "residential",
+        "tab": "Residential buildings",
+        "tabSub": "Towers & communities",
+        "label": "Apartment towers and gated communities",
+        "title": "Residential building CCTV",
+        "description": "Residents expect safety without being watched. We cover entrances, parking and shared amenities, and keep cameras away from private spaces.",
+        "points": [
+          "Building entrances and lobbies",
+          "Car parks with ANPR at entry",
+          "Lifts, corridors and stairwells",
+          "Pool, gym and common areas"
+        ],
+        "cameras": [
+          "Dome",
+          "Bullet",
+          "ANPR"
+        ],
+        "note": "Building management views every block from one platform.",
+        "button": {
+          "text": "Explore residential CCTV",
+          "href": "#contact"
+        },
+        "image": "/assets/images/cctv-solutions/environments/cctv-residential.webp",
+        "imageAlt": "Residential apartment buildings"
+      },
+      {
+        "id": "healthcare",
+        "tab": "Hospitals & clinics",
+        "tabSub": "Hospitals & pharmacies",
+        "label": "Hospitals, clinics and pharmacies",
+        "title": "Hospital CCTV",
+        "description": "Healthcare sites must protect patients, staff and medicines without recording where privacy matters most. We cover entrances, pharmacies and restricted zones, and keep cameras out of treatment areas.",
+        "points": [
+          "Entrances, emergency and reception",
+          "Pharmacies and medicine stores",
+          "Restricted zones and records rooms",
+          "Car parks and ambulance bays"
+        ],
+        "cameras": [
+          "Dome",
+          "Bullet",
+          "Fisheye",
+          "ANPR"
+        ],
+        "note": "Delivered to SIRA requirements where the facility is regulated.",
+        "button": {
+          "text": "Explore hospital CCTV",
+          "href": "#contact"
+        },
+        "image": "/assets/images/cctv-solutions/environments/cctv-healthcare.webp",
+        "imageAlt": "Hospital corridor and reception area"
+      },
+      {
+        "id": "education",
+        "tab": "Educational institutions",
+        "tabSub": "Schools & colleges",
+        "label": "Schools, colleges and universities",
+        "title": "School & campus CCTV",
+        "description": "Campuses need to know who comes through the gate and keep students safe, without watching classrooms. We cover entry points, corridors and grounds, with footage limited to authorised staff.",
+        "points": [
+          "Gates, entrances and visitor reception",
+          "Corridors, stairwells and common areas",
+          "Playgrounds, sports areas and grounds",
+          "Bus bays and car parks"
+        ],
+        "cameras": [
+          "Dome",
+          "Bullet",
+          "PTZ",
+          "ANPR"
+        ],
+        "note": "Access by role, so only authorised staff can view or export footage.",
+        "button": {
+          "text": "Explore school CCTV",
+          "href": "#contact"
+        },
+        "image": "/assets/images/cctv-solutions/environments/cctv-education.webp",
+        "imageAlt": "School campus with students"
+      },
+      {
+        "id": "hospitality",
+        "tab": "Hotels & hospitality",
+        "tabSub": "Hotels & resorts",
+        "label": "Hotels, resorts and serviced apartments",
+        "title": "Hotel CCTV",
+        "description": "Hotels need clear records at the front desk, control over back-of-house and vendor entry, and in most cases SIRA approval. We design for guest privacy and regulatory review together.",
+        "points": [
+          "Front desk and lobby",
+          "Guest entrances and lift lobbies",
+          "Back-of-house and vendor entry",
+          "Car park and drop-off"
+        ],
+        "cameras": [
+          "Dome",
+          "Fisheye",
+          "Bullet",
+          "ANPR"
+        ],
+        "note": "Delivered to SIRA requirements where the property is regulated.",
+        "button": {
+          "text": "Explore hotel CCTV",
+          "href": "#contact"
+        },
+        "image": "/assets/images/cctv-solutions/environments/cctv-hospitality.webp",
+        "imageAlt": "Hotel reception desk with guests"
+      },
+      {
+        "id": "outdoor",
+        "tab": "Outdoor & perimeter",
+        "tabSub": "Fences, gates, yards",
+        "label": "Perimeters, gates and open ground",
+        "title": "Outdoor CCTV",
+        "description": "Outdoor cameras face heat, dust, glare and darkness. We choose housings, mounts and camera types for those conditions, so coverage holds at night and in summer.",
+        "points": [
+          "Fence lines and boundary walls",
+          "Gates and vehicle entries",
+          "Open yards and parking",
+          "Building facades and roofs"
+        ],
+        "cameras": [
+          "Bullet",
+          "PTZ",
+          "Thermal",
+          "ANPR"
+        ],
+        "note": "Intrusion zones and line crossing raise alerts before someone reaches the building.",
+        "button": {
+          "text": "Explore outdoor CCTV",
+          "href": "#contact"
+        },
+        "image": "/assets/images/cctv-solutions/environments/cctv-outdoor.webp",
+        "imageAlt": "Outdoor CCTV camera on a building corner"
+      },
+      {
+        "id": "temporary",
+        "tab": "Temporary sites",
+        "tabSub": "Construction & events",
+        "label": "Construction sites, exhibitions and events",
+        "title": "Temporary site CCTV",
+        "description": "Construction projects and events need coverage quickly, and the layout changes as the work moves. We plan systems that go up fast, move with the site and come down cleanly.",
+        "points": [
+          "Site gates and vehicle entry",
+          "Material stores and plant",
+          "Perimeter hoarding and fences",
+          "Event entrances and high-value displays"
+        ],
+        "cameras": [
+          "Bullet",
+          "PTZ",
+          "Thermal"
+        ],
+        "note": "Remote viewing lets project managers check the site out of hours.",
+        "button": {
+          "text": "Explore temporary site CCTV",
+          "href": "#contact"
+        },
+        "image": "/assets/images/cctv-solutions/environments/cctv-temporary.webp",
+        "imageAlt": "Construction site with cranes"
+      },
+      {
+        "id": "homes",
+        "tab": "Villas & homes",
+        "tabSub": "Private residences",
+        "label": "Villas and private residences",
+        "title": "Home CCTV",
+        "description": "At home you want to see who is at the gate and know the property is secure when you travel. We install a discreet system you can check from your phone.",
+        "points": [
+          "Gate and driveway",
+          "Front door and deliveries",
+          "Garden, pool and back entrances",
+          "Garage and parking"
+        ],
+        "cameras": [
+          "Bullet",
+          "Dome"
+        ],
+        "note": "Live and recorded video on your phone, with access for family members you choose.",
+        "button": {
+          "text": "Explore home CCTV",
+          "href": "#contact"
+        },
+        "image": "/assets/images/cctv-solutions/environments/cctv-homes.webp",
+        "imageAlt": "Delivery at a villa front door"
+      }
+    ],
+    "footer": {
+      "text": "Site not listed here?",
+      "link": {
+        "text": "Tell us about it",
+        "href": "#contact"
+      },
+      "after": "and we will design coverage around how it is used."
+    }
+  },
+  "cameraRange": {
+    "tag": "Camera range",
+    "heading": "The right camera\n for every zone.",
+    "highlightLast": 3,
+    "subhead": "Each camera is specified by what it must capture: a face at the door, a plate at the gate, movement on a dark perimeter.",
+    "types": [
+      {
+        "title": "Bullet",
+        "description": "Entrances, facades, car parks"
+      },
+      {
+        "title": "Dome",
+        "description": "Lobbies, corridors, offices"
+      },
+      {
+        "title": "PTZ",
+        "description": "Yards and large open areas"
+      },
+      {
+        "title": "ANPR",
+        "description": "Gates, barriers, basements"
+      },
+      {
+        "title": "Thermal",
+        "description": "Perimeters and unlit areas"
+      },
+      {
+        "title": "Fisheye & multi-sensor",
+        "description": "Retail floors, halls, junctions"
+      }
+    ],
+    "detail": {
+      "title": "Clear enough to identify, by design",
+      "description": "\"HD\" on a box says nothing about what you will see at 15 metres. We design every view to a detail level from the international standard IEC 62676-4, measured in pixels per metre at the target distance.",
+      "levels": [
+        {
+          "value": "25 px/m",
+          "title": "Detect",
+          "description": "Someone is there. Perimeters, open yards."
+        },
+        {
+          "value": "62 px/m",
+          "title": "Observe",
+          "description": "Clothing and actions. Corridors, car parks."
+        },
+        {
+          "value": "125 px/m",
+          "title": "Recognise",
+          "description": "A known person, with confidence. Lobbies, aisles."
+        },
+        {
+          "value": "250 px/m",
+          "title": "Identify",
+          "description": "A face or plate, beyond doubt. Doors, tills, gates."
+        }
+      ]
+    }
+  },
+  "beyondCamera": {
+    "tag": "Beyond the camera",
+    "heading": "Beyond recording.\n Footage you can act on.",
+    "highlightLast": 5,
+    "subhead": "Recording is the easy part. The value is in finding the right two minutes fast, getting alerted before an incident grows, and seeing every site from one screen.",
+    "features": [
+      {
+        "icon": "SquarePlay",
+        "title": "Central video management",
+        "description": "One VMS for every camera, building and branch, with role-based access for security, facilities and management.",
+        "outcome": "Every site, one screen."
+      },
+      {
+        "icon": "Database",
+        "title": "Recording you can rely on",
+        "description": "Storage sized to your retention period, with redundancy and power backup planned for critical recorders.",
+        "outcome": "No gaps when you need the footage."
+      },
+      {
+        "icon": "ChartNoAxesCombined",
+        "title": "Video analytics",
+        "description": "Line crossing, intrusion zones, people counting and heat mapping, configured to the alerts your team will act on.",
+        "outcome": "Alerts instead of hours of review."
+      },
+      {
+        "icon": "CarFront",
+        "title": "Vehicle recognition",
+        "description": "ANPR at gates and car parks, logged and searchable, and linkable to barriers and visitor lists.",
+        "outcome": "Every vehicle on record."
+      },
+      {
+        "icon": "HouseWifi",
+        "title": "Secure remote viewing",
+        "description": "Live and recorded video on desktop and mobile, set up with named users and controlled permissions.",
+        "outcome": "Check any site from anywhere."
+      },
+      {
+        "icon": "ShieldCheck",
+        "title": "Integrated security",
+        "description": "CCTV linked to {{access control}}, intercom and alarm events, so a door alarm opens the right camera.",
+        "link": "/elv",
+        "outcome": "Events and video in one place."
+      }
+    ],
+    "aiAddons": {
+      "title": "AI add-ons",
+      "items": [
+        {
+          "title": "Person & vehicle detection",
+          "description": "Ignores shadows, animals and moving trees."
+        },
+        {
+          "title": "Smart video search",
+          "description": "Find clips by person, vehicle or event."
+        },
+        {
+          "title": "Queue monitoring",
+          "description": "Flags queues longer than a set length."
+        },
+        {
+          "title": "Loitering detection",
+          "description": "Flags people who stay too long in an area."
+        }
+      ],
+      "note": "Availability depends on the cameras and video management software chosen for your site."
+    },
+    "partners": {
+      "title": "Technology partners",
+      "items": [
+        {
+          "name": "Dahua",
+          "logo": "/assets/images/cctv-solutions/partners/partner-dahua.png"
+        },
+        {
+          "name": "Hanwha Vision",
+          "logo": "/assets/images/cctv-solutions/partners/partner-hanwha-vision.png"
+        },
+        {
+          "name": "Axis Communications"
+        },
+        {
+          "name": "Avigilon",
+          "logo": "/assets/images/cctv-solutions/partners/partner-avigilon.png"
+        },
+        {
+          "name": "Bosch",
+          "logo": "/assets/images/cctv-solutions/partners/partner-bosch.png"
+        },
+        {
+          "name": "Pelco",
+          "logo": "/assets/images/cctv-solutions/partners/partner-pelco.png"
+        },
+        {
+          "name": "Milestone Systems",
+          "logo": "/assets/images/cctv-solutions/partners/partner-milestone-systems.png"
+        }
+      ]
+    },
+    "platform": {
+      "title": "How we choose your platform",
+      "items": [
+        {
+          "title": "Compliance first",
+          "description": "For SIRA-regulated sites, only models on SIRA's approved list are shortlisted."
+        },
+        {
+          "title": "Then scale",
+          "description": "A single site may need only a recorder. Several buildings or branches need a central VMS."
+        },
+        {
+          "title": "Then lifespan",
+          "description": "We weigh firmware support, security record and spare-part availability, not just the purchase price."
+        }
+      ],
+      "note": "We work across several brands, so the recommendation follows your site, not our stock."
+    }
+  },
+  "elvBand": {
+    "text": "Part of our",
+    "link": {
+      "text": "ELV services in Dubai",
+      "href": "/elv"
+    },
+    "chips": [
+      {
+        "text": "CCTV"
+      },
+      {
+        "text": "Access control"
+      },
+      {
+        "text": "Intercom"
+      },
+      {
+        "text": "CCTV cabling",
+        "href": "/structured-cabling"
+      }
+    ]
+  },
+  "securityPrivacy": {
+    "tag": "Security & privacy",
+    "heading": "Secured like IT.\n Not like a gadget.",
+    "highlightLast": 4,
+    "subhead": "A camera is a computer on your network. Installed carelessly, it is an open door. Because we also run cyber security for our clients, we set CCTV up the same way we would secure a server.",
+    "columns": [
+      {
+        "title": "Cyber security",
+        "items": [
+          {
+            "title": "Separate camera network.",
+            "description": "Cameras sit on their own VLAN, isolated from your office systems."
+          },
+          {
+            "title": "No default passwords.",
+            "description": "Unique credentials on every device, handed over to you."
+          },
+          {
+            "title": "Firmware kept current.",
+            "description": "Known vulnerabilities patched at commissioning."
+          },
+          {
+            "title": "Controlled remote access.",
+            "description": "Named users, set permissions, and no open ports to the internet."
+          }
+        ]
+      },
+      {
+        "title": "Privacy",
+        "items": [
+          {
+            "title": "Privacy masking.",
+            "description": "Windows, neighbouring property and private areas blocked out of view."
+          },
+          {
+            "title": "Audio off by default.",
+            "description": "Recording audio is restricted in Dubai, so it stays disabled unless authorised."
+          },
+          {
+            "title": "Access by role.",
+            "description": "Security, facilities and management each see only what they need."
+          },
+          {
+            "title": "Defined retention.",
+            "description": "Footage kept for the period you need, then overwritten."
+          }
+        ]
+      }
+    ]
+  },
+  "siraBand": {
+    "tag": "SIRA regulated sites",
+    "heading": "Need SIRA approval?\n We handle it end to end.",
+    "highlightLast": 6,
+    "subhead": "Hotels, hospitals, malls, warehouses and other regulated sites in Dubai need SIRA-compliant CCTV. Our SIRA page covers who needs approval, the process from SPC to NOC, and the technical standards.",
+    "button": {
+      "text": "SIRA approved CCTV company in Dubai",
+      "href": "#contact"
+    }
+  },
+  "upgrade": {
+    "tag": "Already have CCTV?",
+    "heading": "Upgrade what you have.\n Keep what still works.",
+    "highlightLast": 4,
+    "subhead": "You do not always need to start again. We assess your current system and replace only what falls short, so the budget goes where it changes the result.",
+    "button": {
+      "text": "Request an upgrade assessment",
+      "href": "#contact"
+    },
+    "steps": [
+      {
+        "title": "Audit",
+        "description": "We check every camera, recorder and cable run against what you need today."
+      },
+      {
+        "title": "Keep",
+        "description": "Cabling, mounts and cameras that still meet the brief stay in place."
+      },
+      {
+        "title": "Replace in stages",
+        "description": "Weak views and old recorders are upgraded first. Analog systems can move to IP step by step, with recording kept running."
+      }
+    ]
+  },
+  "whatWeFix": {
+    "tag": "What we fix",
+    "heading": "Most CCTV fails quietly.\n Until you need it.",
+    "highlightLast": 4,
+    "subhead": "The usual problems are not broken cameras. They are design gaps nobody noticed until an incident review came up empty.",
+    "headers": {
+      "problem": "The problem",
+      "solution": "How we solve it"
+    },
+    "rows": [
+      {
+        "problem": {
+          "title": "Blind spots where incidents happen",
+          "description": "Cameras were placed where cabling was easy, not where risk is. Doors, tills and loading bays fall between views."
+        },
+        "solution": {
+          "title": "Coverage planned zone by zone",
+          "description": "Every critical point is mapped and assigned a camera before anything is mounted."
+        }
+      },
+      {
+        "problem": {
+          "title": "Footage too poor to identify anyone",
+          "description": "Wide shots, backlit entrances and dark car parks give you shapes, not faces or plates."
+        },
+        "solution": {
+          "title": "Detail specified per camera",
+          "description": "We set the detail each view must deliver, then choose resolution, lens and low-light performance to match."
+        }
+      },
+      {
+        "problem": {
+          "title": "Recordings missing when you look",
+          "description": "Storage fills early, recorders fail silently, or a power cut wipes the hours that mattered."
+        },
+        "solution": {
+          "title": "Retention and resilience by design",
+          "description": "Storage is sized to your retention period, with health alerts, redundancy and power backup on critical recorders."
+        }
+      },
+      {
+        "problem": {
+          "title": "Internal theft or misconduct",
+          "description": "Losses at the till, in the stockroom or after hours, with no clear record of who was there."
+        },
+        "solution": {
+          "title": "Cameras on the points that matter",
+          "description": "Cash points, stock areas and restricted rooms covered, with permissions so only authorised staff can view or export footage."
+        }
+      },
+      {
+        "problem": {
+          "title": "Power cuts that stop recording",
+          "description": "A short outage switches recorders and switches off, leaving a gap exactly when something happens."
+        },
+        "solution": {
+          "title": "UPS on the recording chain",
+          "description": "Recorders and network switches connected to UPS backup, so short interruptions do not stop recording."
+        }
+      },
+      {
+        "problem": {
+          "title": "Too many apps, no single view",
+          "description": "Each building or branch runs its own recorder, login and app. Nobody sees the whole picture."
+        },
+        "solution": {
+          "title": "One platform across every site",
+          "description": "A central VMS brings all cameras, users and alerts together, with access set by role."
+        }
+      }
+    ]
+  },
+  "quoteFactors": {
+    "tag": "Your quote",
+    "heading": "What shapes\n your CCTV quote.",
+    "highlightLast": 3,
+    "subhead": "Two quotes for \"16 cameras\" can describe very different systems. These six factors explain most of the difference, and they are what our survey measures.",
+    "items": [
+      {
+        "title": "Number of views",
+        "description": "Set by the areas you must cover, not a round number of cameras."
+      },
+      {
+        "title": "Detail level",
+        "description": "Identifying faces at a door needs more resolution or a tighter lens than watching a car park."
+      },
+      {
+        "title": "Retention period",
+        "description": "Keeping 90 days of footage needs about three times the storage of 30 days."
+      },
+      {
+        "title": "Cabling and distances",
+        "description": "Long runs, ceiling access and outdoor routes add materials and labour."
+      },
+      {
+        "title": "Software and analytics",
+        "description": "VMS licences, ANPR and analytics are priced per camera or per feature."
+      },
+      {
+        "title": "Regulatory requirements",
+        "description": "SIRA-regulated sites need approved equipment, approval drawings and inspection support."
+      }
+    ],
+    "note": "Every proposal is itemised by these factors, so you can compare it line by line with any other quote."
+  },
+  "delivery": {
+    "tag": "How we deliver",
+    "heading": "From site survey\n to handover.",
+    "highlightLast": 2,
+    "subhead": "Six stages, each with a clear output you sign off before the next one starts. No surprises at handover.",
+    "items": [
+      {
+        "title": "Site survey",
+        "description": "We walk the site, map risk zones and note lighting, distances and cable routes."
+      },
+      {
+        "title": "Design & proposal",
+        "description": "Camera layout, coverage plan and storage sizing, shared as drawings for your approval."
+      },
+      {
+        "title": "Supply",
+        "description": "Cameras, recorders, VMS licences and network hardware from our technology partners."
+      },
+      {
+        "title": "Cabling & installation",
+        "description": "Cabling built to TIA/EIA standards and Fluke tested, then cameras mounted and aligned."
+      },
+      {
+        "title": "Configuration & integration",
+        "description": "Recording, analytics, user access and remote viewing set up, and linked to your other systems."
+      },
+      {
+        "title": "Testing & handover",
+        "description": "Every view checked against the design, documentation handed over and your team trained."
+      }
+    ],
+    "note": "Each stage is run by the specialists for that stage: design engineers, installation crews and system configuration engineers, under one project lead.",
+    "timeline": {
+      "title": "What sets your timeline",
+      "items": [
+        {
+          "title": "Building size",
+          "description": "Floors, area and the number of zones to cover."
+        },
+        {
+          "title": "Building type",
+          "description": "An occupied office, a live warehouse and a new fit-out each need different access and sequencing."
+        },
+        {
+          "title": "Camera quantity",
+          "description": "Set by coverage needs and, on SIRA sites, by the building's licensed activity."
+        },
+        {
+          "title": "Regulatory review",
+          "description": "SIRA-regulated sites add approval and inspection time to the schedule."
+        }
+      ],
+      "note": "Your proposal includes a project schedule built from the survey, so you know the handover date before work starts. We can phase installation or work after hours where your operations need it."
+    }
+  },
+  "handover": {
+    "tag": "Handover",
+    "heading": "What you receive\n on handover day.",
+    "highlightLast": 3,
+    "subhead": "The system is yours, fully documented. Any engineer, including your own team, can understand and run it.",
+    "tested": {
+      "title": "Tested with you before sign-off",
+      "items": [
+        "Live view of every camera reviewed together",
+        "A recording found and a clip exported by your team",
+        "Remote viewing tested on an authorised phone",
+        "Handover record signed with camera locations and test results"
+      ]
+    },
+    "deliverables": [
+      {
+        "title": "As-built drawings.",
+        "description": "Final camera positions and cable routes."
+      },
+      {
+        "title": "Camera schedule.",
+        "description": "Each camera's location, view, detail level and retention."
+      },
+      {
+        "title": "Admin credentials.",
+        "description": "Full ownership transferred to you, not held by us."
+      },
+      {
+        "title": "Configuration backup.",
+        "description": "So the system can be restored quickly after a failure."
+      },
+      {
+        "title": "User training.",
+        "description": "Your team learns to search, export and share footage."
+      },
+      {
+        "title": "Test report.",
+        "description": "Every view checked against the approved design."
+      }
+    ],
+    "amc": {
+      "title": "CCTV AMC",
+      "description": "Starts at handover, alongside the warranty. Preventive visits, firmware updates, cleaning and repairs under one annual contract, with a 10-minute remote response on critical issues.",
+      "button": {
+        "text": "View CCTV AMC services",
+        "href": "/cctv-installation-and-maintenance"
+      }
+    }
+  },
+  "projects": {
+    "tag": "Recent CCTV projects",
+    "heading": "Sites like yours,\n already delivered.",
+    "highlightLast": 2,
+    "subhead": "120+ CCTV projects delivered across the UAE, from single stores to regulated multi-building sites.",
+    "items": [
+      {
+        "category": "Warehouse & logistics",
+        "title": "A logistics company",
+        "scope": "48 cameras · ANPR at gate · thermal perimeter · 31 days retention",
+        "result": "Stock disputes traced to the loading bay in minutes, with gate movements and perimeter events centrally searchable.",
+        "image": "/assets/images/cctv-solutions/warehouse-logistics.jpg",
+        "imageAlt": "Logistics warehouse with racking and pallets"
+      },
+      {
+        "category": "Hotel · SIRA approved",
+        "title": "A hospitality group",
+        "scope": "64 cameras · SPC to NOC · VideoGuard · central VMS",
+        "result": "Security plan certified and SIRA inspection passed first time, with VideoGuard connectivity and central VMS handover.",
+        "image": "/assets/images/cctv-solutions/sira-approved.jpg",
+        "imageAlt": "Hotel reception desk with guests checking in"
+      },
+      {
+        "category": "Retail chain",
+        "title": "A retail chain",
+        "scope": "12 stores · 180 cameras · one VMS for head office",
+        "result": "Every branch viewable from head office, with role-based access and central incident review.",
+        "image": "/assets/images/cctv-solutions/retail-chain.jpg",
+        "imageAlt": "Glass-fronted retail store on a shopping street"
+      }
+    ]
+  },
+  "whyUs": {
+    "tag": "Why GS IT",
+    "heading": "CCTV that works with\n every layer of your IT.",
+    "highlightLast": 5,
+    "subhead": "Most CCTV contractors stop at the camera. We also run the network it sits on, the access control it links to and the IT that stores it, so one partner answers for the whole system.",
+    "features": [
+      {
+        "icon": "ShieldCheck",
+        "title": "SIRA approved",
+        "description": "Regulated sites delivered to SIRA requirements by certified technicians."
+      },
+      {
+        "icon": "Handshake",
+        "title": "One partner, every layer",
+        "description": "CCTV, network, access control and IT from one accountable team."
+      },
+      {
+        "icon": "GraduationCap",
+        "title": "{years}+ years in the UAE",
+        "description": "Security and IT systems delivered for 1,500+ businesses."
+      },
+      {
+        "icon": "Cable",
+        "title": "Tested cabling",
+        "description": "Built to TIA/EIA standards and Fluke tested before handover."
+      },
+      {
+        "icon": "SquareArrowDownLeft",
+        "title": "Designed to scale",
+        "description": "One office or many sites, managed from a single platform."
+      },
+      {
+        "icon": "ShieldUser",
+        "title": "98% client retention",
+        "description": "Rated {google_score}/5 on Google by the businesses we support."
+      }
+    ]
+  },
+  "reviewsHeader": {
+    "tag": "Client reviews",
+    "heading": "Trusted by\n 1,500+ UAE businesses.",
+    "highlightLast": 3
+  },
+  "faqHeaderData": {
+    "tag": "FAQs",
+    "heading": "CCTV solutions,\n answered.",
+    "highlightLast": 3,
+    "faqData": [
+      {
+        "question": "How much does a CCTV system cost in Dubai?",
+        "answer": "It depends on six things: the number of views, the detail level each one needs, how long footage is kept, cabling distances, software and analytics, and whether SIRA applies. We don't publish fixed prices because two \"16-camera\" systems can be very different. After a site survey you get an itemised proposal you can compare line by line. See what shapes your quote."
+      },
+      {
+        "question": "How many cameras do I need?",
+        "answer": "The count follows from what you must cover, not the other way round. We map each area you need to watch and the detail it needs (detect, observe, recognise or identify), then place the fewest cameras that achieve it. The survey gives you a coverage plan showing what every camera will see."
+      },
+      {
+        "question": "Does my business need SIRA approval for CCTV?",
+        "answer": "It depends on your trade activity and building. Many hotels, hospitals, malls, warehouses and commercial buildings in Dubai fall under SIRA requirements. Our SIRA approved CCTV company in Dubai page explains who needs approval and how the process works."
+      },
+      {
+        "question": "Can you upgrade our existing CCTV instead of replacing it?",
+        "answer": "Yes. We audit what you have, keep the cabling, mounts and cameras that still meet your needs, and replace only what falls short. Analog systems can be moved to IP in stages while recording keeps running."
+      },
+      {
+        "question": "How long does installation take?",
+        "answer": "It depends on the size and type of the building, the number of cameras, and whether SIRA approval is needed. On SIRA sites, the camera quantity is set by the building's licensed activity, and approval and inspection add to the schedule. After the survey, your proposal includes a project schedule with a handover date. We can phase installation or work after hours where your operations need it."
+      },
+      {
+        "question": "What warranty and support do we get?",
+        "answer": "Equipment carries the manufacturer's warranty, and our workmanship is covered for 12 months from handover. We recommend a CCTV AMC from day one, alongside the warranty: it covers preventive visits, firmware updates, cleaning and repairs, with a 10-minute remote response on critical issues."
+      },
+      {
+        "question": "Can CCTV cameras be hacked?",
+        "answer": "Any networked device can be, if it is set up carelessly. We put cameras on a separate network, replace every default password, update firmware at commissioning and avoid opening ports to the internet. Remote access is limited to named users with set permissions."
+      },
+      {
+        "question": "Who can see our footage?",
+        "answer": "Only the people you authorise. Access is set by role, admin credentials are handed over to you, and privacy masking blocks out areas that should not be recorded. Audio recording stays disabled unless it is authorised."
+      },
+      {
+        "question": "How long is CCTV footage stored?",
+        "answer": "As long as your business or regulator requires. We size recorders and storage to that retention period and to the number and resolution of cameras. Regulated sites follow SIRA's retention rules for their activity."
+      },
+      {
+        "question": "Which CCTV brands do you work with?",
+        "answer": "We supply cameras and recorders from Dahua, Hanwha Vision, Axis Communications, Avigilon, Bosch and Pelco, and video management from Milestone. We work across several brands: on regulated sites we shortlist SIRA-approved models first, then match the platform to your scale, features and budget."
+      },
+      {
+        "question": "What can thermal cameras, ANPR and video analytics do?",
+        "answer": "Thermal cameras detect people and vehicles by heat, which helps on dark perimeters, but they cannot identify faces or read plates, so we pair them with standard cameras. ANPR reads number plates reliably when the camera is placed and angled for a specific lane. Video analytics raise alerts for events such as line crossing or intrusion, and are tuned on site to limit false alarms."
+      }
+    ]
+  },
+  "getStarted": {
+    "tag": "Get started",
+    "heading": "Know what your cameras\n will see before you buy.",
+    "highlightLast": 9,
+    "description": "Tell us about your site. We will survey it, design the coverage and show you the plan before you commit to anything.",
+    "backgroundImage": "/assets/images/cctv-solutions/cta-banner.jpg",
+    "steps": [
+      {
+        "title": "Share your site",
+        "description": "Location, size and what you need to protect."
+      },
+      {
+        "title": "Survey & coverage plan",
+        "description": "Our engineers visit and map every camera view."
+      },
+      {
+        "title": "Proposal you can compare",
+        "description": "Itemised design, equipment and timeline."
+      }
+    ],
+    "buttons": [
+      {
+        "text": "Book a site survey",
+        "href": "#cctv-quote",
+        "dark": true
+      },
+      {
+        "text": "Call {phone}",
+        "href": "{phone_href}",
+        "dark": false
+      }
+    ],
+    "form": {
+      "title": "Request a CCTV quote",
+      "subtitle": "Tell us what you need to cover. An engineer will review it and prepare an itemised quote.",
+      "labels": {
+        "name": "Name*",
+        "phone": "Phone*",
+        "email": "Email*",
+        "need": "What do you need?",
+        "needPlaceholder": "Select one",
+        "message": "Tell us about your site",
+        "messagePlaceholder": "e.g. Warehouse in Al Quoz. Six cameras now, need to cover two loading bays."
+      },
+      "needs": [
+        "New CCTV system",
+        "Upgrade or expansion",
+        "SIRA approved CCTV",
+        "Other"
+      ],
+      "submitText": "Request a CCTV quote",
+      "sendingText": "Sending...",
+      "successText": "Thanks. An engineer will be in touch shortly.",
+      "errorText": "Something went wrong. Please try again or call us."
+    },
+    "email": {
+      "text": "Or email",
+      "address": "hello@gs-it.ae"
+    },
+    "shortcuts": [
+      {
+        "title": "Send your floor plan",
+        "text": "Email it to hello@gs-it.ae for a first coverage suggestion.",
+        "strong": "hello@gs-it.ae"
+      },
+      {
+        "title": "Check SIRA needs",
+        "text": "See if your site must be SIRA approved."
+      },
+      {
+        "title": "Upgrade assessment",
+        "text": "Find out what to keep and what to replace."
+      }
+    ]
+  }
+}

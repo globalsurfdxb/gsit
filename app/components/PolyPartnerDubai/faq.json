@@ -1,0 +1,28 @@
+{
+  "faq": [
+    {
+      "question": "Is GS IT an HP Poly partner in Dubai?",
+      "answer": "Yes. GS IT supplies, installs and supports HP Poly video conferencing systems and phones for businesses across Dubai and the UAE. We source genuine HP Poly products with the manufacturer warranty, and our own teams handle room design, installation and support after go-live."
+    },
+    {
+      "question": "Is Poly the same as Polycom?",
+      "answer": "Yes. Plantronics acquired Polycom in 2018, the combined company became Poly in 2019, and HP acquired Poly in 2022. The products are now sold as HP Poly. Studio video bars, Trio conference phones and the CCX and Edge desk phones all come from this same line."
+    },
+    {
+      "question": "Which HP Poly products does GS IT supply?",
+      "answer": "We supply the HP Poly Studio X and Studio V video bars, the G7500 and Studio G62 modular systems, Studio Room Compute for Microsoft Teams Rooms and Zoom Rooms, cameras, microphones and touch controllers, plus Edge and CCX desk phones, Trio conference phones, Sync speakerphones and Rove DECT phones."
+    },
+    {
+      "question": "Do HP Poly systems work with Microsoft Teams and Zoom?",
+      "answer": "Yes. Studio X video bars run Microsoft Teams Rooms, Zoom Rooms and Google Meet natively. Studio V USB video bars work with any meeting platform running on a laptop or room PC. Many HP Poly desk and conference phones have Teams versions, and most also run on open SIP phone systems."
+    },
+    {
+      "question": "Can we see an HP Poly system before we buy?",
+      "answer": "Yes. We survey your rooms and demo the proposed system in your own meeting room on your Teams or Zoom account. We order hardware only after you approve the proposal."
+    },
+    {
+      "question": "Can you replace our old Polycom phones and room systems?",
+      "answer": "Yes. Many older Polycom models, such as the VVX phones and the Studio X30, X50 and X70 video bars, are no longer sold. We map each one to its current HP Poly replacement, reuse cabling and displays where they are suitable, and migrate your settings."
+    }
+  ]
+}
