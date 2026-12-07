@@ -18,6 +18,7 @@ export const sophosEnquiry = (o: {
   links: { text: string; href?: string }[];
   art: string;
   artSolid?: boolean;
+  inline?: boolean; // heading on one line, the second part in light blue
   tabs: Pick<EnquiryTab, "value" | "label" | "title">[];
   fields: EnquiryField[];
   initial?: Record<string, string>;
@@ -29,7 +30,7 @@ export const sophosEnquiry = (o: {
   highlightLast: 0,
   steps: o.steps,
   note: "",
-  dark: { sub: o.sub, links: o.links, art: o.art, artSolid: o.artSolid },
+  dark: { sub: o.sub, links: o.links, art: o.art, artSolid: o.artSolid, inline: o.inline },
   legend: "What do you need?",
   tabs: o.tabs.map((t) => ({ ...t, pickName: t.label, doneName: t.label.toLowerCase() })),
   fields: o.fields,

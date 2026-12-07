@@ -1,0 +1,25 @@
+import type { Metadata } from "next";
+import { SITE } from "@/app/components/common/site";
+import type { SophosCategoryData } from "./Index";
+
+// Metadata and structured data for the Sophos category pages
+
+export const sophosCategoryMetadata = (data: SophosCategoryData): Metadata => {
+  const url = `${SITE}/${data.slug}`;
+  const image = `${SITE}${data.seo.image}`;
+  return {
+    title: data.seo.title,
+    description: data.seo.description,
+    alternates: { canonical: url },
+    robots: { index: true, follow: true },
+    openGraph: { type: "website", siteName: "GS IT", url, title: data.seo.title, description: data.seo.description, images: [image] },
+    twitter: { card: "summary_large_image", title: data.seo.title, description: data.seo.description, images: [image] },
+  };
+};
+
+// Organization, CollectionPage (product list), FAQPage and BreadcrumbList from the handoff, pointed at this site
+export const sophosCategoryJsonLd = (data: SophosCategoryData) =>
+  JSON.stringify(data.jsonLd)
+    .replaceAll("https://www.gs-it.ae/images/", `${SITE}/assets/images/`)
+    .replaceAll("https://www.gs-it.ae", SITE)
+    .replace(/</g, "\\u003c");

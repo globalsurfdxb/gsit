@@ -3,7 +3,11 @@ import PillLink from "./PillLink";
 
 export interface PartnerHeroData {
   art: string; // product art on the right, faded at the edges
-  badge: { src: string; alt: string };
+  // wide photo instead of the centred product art (Sophos category pages): its width/height ratio and
+  // the point of the photo (0 to 1 across and down) placed at the centre of the art box
+  artFocus?: { ratio: string; x: number; y: number };
+  badge?: { src: string; alt: string }; // partner badge above the tag; category pages show crumbs instead
+  crumbs?: { label: string; href?: string }[]; // href only where the page exists; the last one is white
   tag: string;
   heading: [string, string]; // white line, light-blue line
   sub: string;
@@ -12,7 +16,7 @@ export interface PartnerHeroData {
   stats: { value: string; label: string }[];
 }
 
-// Navy hero: partner badge, two-line heading, intro, two buttons and a row of stats; art on the right
+// Navy hero: partner badge (or crumbs), two-line heading, intro, two buttons and a row of stats; art on the right
 // (behind the copy, dimmed, up to 1000px; a strip above the copy on phones)
 export default function PartnerHero({ data }: { data: PartnerHeroData }) {
   return (
@@ -21,17 +25,50 @@ export default function PartnerHero({ data }: { data: PartnerHeroData }) {
         aria-hidden="true"
         className="absolute inset-x-0 top-0 h-[240px] overflow-hidden [mask-image:linear-gradient(180deg,#000_70%,transparent)] min-[761px]:bottom-0 min-[761px]:h-auto min-[761px]:opacity-25 min-[761px]:[mask-image:linear-gradient(90deg,transparent,#000_12%,#000_94%,transparent)] min-[1001px]:left-auto min-[1001px]:w-1/2 min-[1001px]:opacity-100"
       >
-        <i
-          className="absolute left-1/2 top-1/2 aspect-[900/604] h-full -translate-x-1/2 -translate-y-1/2 bg-[length:100%_100%] bg-center bg-no-repeat"
-          style={{ backgroundImage: `url('${data.art}')` }}
-        />
+        {data.artFocus ? (
+          <i
+            className="absolute left-1/2 top-1/2 h-full bg-[length:100%_100%] bg-center bg-no-repeat"
+            style={{
+              backgroundImage: `url('${data.art}')`,
+              aspectRatio: data.artFocus.ratio,
+              translate: `${-data.artFocus.x * 100}% ${-data.artFocus.y * 100}%`,
+            }}
+          />
+        ) : (
+          <i
+            className="absolute left-1/2 top-1/2 aspect-[900/604] h-full -translate-x-1/2 -translate-y-1/2 bg-[length:100%_100%] bg-center bg-no-repeat"
+            style={{ backgroundImage: `url('${data.art}')` }}
+          />
+        )}
       </div>
 
       <div className="container relative pb-12 pt-[230px] min-[761px]:pt-[59px]">
         <div className="min-[1001px]:max-w-[min(860px,50%)]">
-          <div className="mb-7 inline-flex items-center rounded-xl bg-white px-4 py-2.5">
-            <img src={data.badge.src} alt={data.badge.alt} width={152} height={36} fetchPriority="high" className="block h-auto w-[150px]" />
-          </div>
+          {data.crumbs && (
+            <nav aria-label="Breadcrumb" className="mb-[51px] text-[13px] leading-[1.5] text-[#afc0e4]">
+              {data.crumbs.map((c, i) => (
+                <span key={c.label}>
+                  {i > 0 && <span className="mx-2 opacity-60">/</span>}
+                  {i === data.crumbs!.length - 1 ? (
+                    <span className="text-white" aria-current="page">
+                      {c.label}
+                    </span>
+                  ) : c.href ? (
+                    <a href={c.href} className="hover:text-white">
+                      {c.label}
+                    </a>
+                  ) : (
+                    c.label
+                  )}
+                </span>
+              ))}
+            </nav>
+          )}
+          {data.badge && (
+            <div className="mb-7 inline-flex items-center rounded-xl bg-white px-4 py-2.5">
+              <img src={data.badge.src} alt={data.badge.alt} width={152} height={36} fetchPriority="high" className="block h-auto w-[150px]" />
+            </div>
+          )}
           <div className="flex gap-2">
             <span aria-hidden="true" className="relative top-2 size-2.5 min-w-2.5 bg-[#7fb2ff]" />
             <span className="text-[12px] uppercase leading-[2.167] text-[#c9d5ee] md:text-18 md:leading-[1.6255] lg:leading-[1.625] 3xl:leading-[1.445]">{data.tag}</span>

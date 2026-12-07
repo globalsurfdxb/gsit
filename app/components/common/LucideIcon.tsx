@@ -1,5 +1,6 @@
 import Image from "next/image";
 import * as Icons from "lucide-react";
+import SvgIcon from "@/app/components/common/Sections/SvgIcon";
 
 interface LucideIconProps {
   name: string;
@@ -20,6 +21,9 @@ export default function LucideIcon({ name, className, strokeWidth = 1 }: LucideI
       />
     );
   }
+
+  // inner markup of a 24×24 outline SVG from a page design (starts with "<")
+  if (name.startsWith("<")) return <SvgIcon markup={name} className={className} strokeWidth={strokeWidth} />;
 
   // otherwise treat as Lucide icon name
   const Icon = (Icons as unknown as Record<string, React.FC<{ className?: string; strokeWidth?: number }>>)[name];

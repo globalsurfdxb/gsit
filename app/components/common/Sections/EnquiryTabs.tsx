@@ -46,6 +46,16 @@ export default function EnquiryTabs({ data, id = "start" }: { data: EnquiryTabsD
 
   const current = data.tabs.find((t) => t.value === tab)!;
   const photo = !!data.image; // background-photo layout
+  // A step is plain text, or a title with its text under it
+  const stepText = (step: EnquiryTabsData["steps"][number], titleCls = "") =>
+    typeof step === "string" ? (
+      step
+    ) : (
+      <>
+        <b className={`block font-medium ${titleCls}`}>{step.title}</b>
+        {step.text}
+      </>
+    );
   const dark = data.dark; // dark navy layout
   const fields = data.fields.filter(
     (f) =>
@@ -258,7 +268,10 @@ export default function EnquiryTabs({ data, id = "start" }: { data: EnquiryTabsD
             </div>
             <h2 id={`${id}-heading`} className="home-banner-heading">
               {data.heading.split("\n").map((line, i) => (
-                <span key={i} className={`block ${i > 0 ? "text-[#7fb2ff]" : "text-white"}`}>{line.trim()}</span>
+                <span key={i} className={`${dark.inline ? "" : "block"} ${i > 0 ? "text-[#7fb2ff]" : "text-white"}`}>
+                  {dark.inline && i > 0 ? " " : ""}
+                  {line.trim()}
+                </span>
               ))}
             </h2>
             {dark.sub && <p className="text-18 !leading-[1.45] text-[#d3dcf0]">{dark.sub}</p>}
@@ -266,7 +279,7 @@ export default function EnquiryTabs({ data, id = "start" }: { data: EnquiryTabsD
               {data.steps.map((step, i) => (
                 <li key={i} className="grid grid-cols-[28px_1fr] items-start gap-3 text-[15.5px] leading-[1.45] text-[#d3dcf0]">
                   <b className="grid size-7 place-items-center rounded-lg bg-primary text-[13px] font-medium text-white">{i + 1}</b>
-                  <span>{step}</span>
+                  <span>{stepText(step)}</span>
                 </li>
               ))}
             </ol>
@@ -300,6 +313,7 @@ export default function EnquiryTabs({ data, id = "start" }: { data: EnquiryTabsD
           <div id={`${id}-heading`}>
             <HeadingTag as="h2" text={data.heading} highlightLast={data.highlightLast} />
           </div>
+          {data.intro && <p className="max-w-[60ch] text-18 text-paragraph">{data.intro}</p>}
           {photo ? (
             <>
               {/* Large step numbers, then the note above a rule and a plain glance line */}
@@ -307,11 +321,27 @@ export default function EnquiryTabs({ data, id = "start" }: { data: EnquiryTabsD
                 {data.steps.map((step, i) => (
                   <li key={i} className="grid grid-cols-[auto_1fr] items-baseline gap-3 text-18 text-primary">
                     <b className="text-[24px] font-normal">{String(i + 1).padStart(2, "0")}</b>
-                    <span>{step}</span>
+                    {typeof step === "string" ? (
+                      <span>{step}</span>
+                    ) : (
+                      <span>
+                        {step.title}
+                        <span className="mt-1 block text-16 text-paragraph">{step.text}</span>
+                      </span>
+                    )}
                   </li>
                 ))}
               </ol>
-              <p className="mt-2 border-b border-[#d3d3d3] pb-4 text-18 text-primary">{data.note}</p>
+              {data.note && <p className="mt-2 border-b border-[#d3d3d3] pb-4 text-18 text-primary">{data.note}</p>}
+              {data.contacts && (
+                <p className="mt-2 flex flex-wrap gap-x-6 gap-y-2 text-18">
+                  {data.contacts.map((c) => (
+                    <a key={c.href} href={c.href} className="text-primary underline underline-offset-4 hover:no-underline">
+                      {c.text}
+                    </a>
+                  ))}
+                </p>
+              )}
               {data.glance && (
                 <p className="text-18 text-paragraph">
                   <b className="font-medium text-[#111]">{data.glance.strong}</b> {data.glance.text}
@@ -324,7 +354,7 @@ export default function EnquiryTabs({ data, id = "start" }: { data: EnquiryTabsD
                 {data.steps.map((step, i) => (
                   <li key={i} className="grid grid-cols-[28px_1fr] items-start gap-3 text-[15.5px] text-paragraph">
                     <b className="grid size-7 place-items-center rounded-lg bg-primary text-[13px] font-medium text-white">{i + 1}</b>
-                    <span>{step}</span>
+                    <span>{stepText(step)}</span>
                   </li>
                 ))}
               </ol>
@@ -368,6 +398,7 @@ export default function EnquiryTabs({ data, id = "start" }: { data: EnquiryTabsD
                   className={photo ? "text-24 font-normal tracking-[-0.02em] text-primary" : "text-[20px] font-medium tracking-[-0.02em] text-[#111]"}
                 >
                   {current.title}
+                  {data.formSub && <span className="mt-1.5 block text-16 font-normal tracking-normal text-paragraph">{data.formSub}</span>}
                 </h3>
                 {source && (
                   <span className="inline-flex items-center gap-2 rounded-full border border-[#c7d9fb] bg-white py-1 pl-3 pr-1 text-[13.5px] text-primary">

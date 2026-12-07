@@ -19,7 +19,7 @@ export default function GridwithNumber({ data, gridclass="grid-cols-1 md:grid-co
         <div className={`grid ${gridclass} gap-x-4 xl:gap-x-7.5 gap-y-10 md:gap-y-13`}>
           {data.map((step, i) => (
             <div key={i} className="relative ">
-              <span className="absolute z-10 bg-white -top-4 md:-top-5 lg:-top-6 left-0 text-[40px] md:text-[50px] lg:text-[62px] leading-none font-semibold text-[#DAE7F0] select-none">
+              <span className="absolute z-10 bg-white -top-4 md:-top-5 lg:-top-8 left-0 text-[40px] md:text-[50px] lg:text-[62px] leading-none font-semibold text-[#DAE7F0] select-none">
                 {step.number}
               </span>
               <div className={`relative ${boxheight} border border-[#D3D3D3] rounded-lg p-6    h-full`}>

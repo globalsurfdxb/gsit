@@ -1,5 +1,6 @@
 "use client";
 
+import type { ReactNode } from "react";
 import SectionHeader from "@/app/components/common/Heading/SectionHeader";
 import Grid from "./Grid";
 import Cta from "@/app/components/common/Cta";
@@ -44,6 +45,7 @@ interface BannerProps {
   subtitleClass?: string;
   variant: "default" | "defaultBorder" | "subtitle" | "subtitleBorder";
   classdesc?: string;
+  children?: ReactNode; // extra content under the steps, e.g. a note or an image-and-CTA panel
 }
 
 export default function NumberBox({
@@ -53,6 +55,7 @@ export default function NumberBox({
   variant,
   subtitleClass,
   classdesc,
+  children,
 }: BannerProps) {
   return (
     <section className="bg-white py-82 rounded-2xl">
@@ -82,6 +85,7 @@ export default function NumberBox({
             items={approachData.handoverData.items}
           />
         )}
+        {children}
       </div>
     </section>
   );
