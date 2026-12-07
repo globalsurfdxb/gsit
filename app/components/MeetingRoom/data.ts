@@ -98,7 +98,7 @@ export const roomConfigTabsData = {
       description:
         "Turn a compact room into a ready-to-use space for quick catch-ups, interviews and focused hybrid calls.",
       idealFor: "Daily stand-ups, interviews, quick client calls",
-      image: "/assets/images/meetingroom/huddle.jpeg", // update path / CDN
+      image: "/assets/images/meetingroom/huddle-1.jpeg", // update path / CDN
       imageAlt: "Huddle room setup with video conferencing display and integrated audio",
       features: [
         { icon: "/assets/images/icons/userroundgroup.svg", title: "Make room for people", text: "Keep the table clear and equipment compact." },
