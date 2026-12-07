@@ -1,7 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useMemo, useState } from "react";
-import { Check, ChevronLeft, ChevronRight, Copy, Eye, RefreshCw, Trash2 } from "lucide-react";
+import { Check, ChevronLeft, ChevronRight, Copy, Eye, Paperclip, RefreshCw, Trash2 } from "lucide-react";
 import AdminLoader from "@/app/components/admin/common/AdminLoader";
 import { FORM_CATEGORIES, FORM_SUBMISSION_STATUSES, type FormSubmission } from "@/app/types/formSubmission";
 import {
@@ -52,6 +52,12 @@ function displayAnswer(value: unknown) {
   if (Array.isArray(value)) return value.join(", ");
   if (value === null || value === undefined || value === "") return "—";
   return String(value);
+}
+
+function displaySize(bytes: number) {
+  if (bytes < 1024) return `${bytes} B`;
+  if (bytes < 1024 * 1024) return `${Math.round(bytes / 1024)} KB`;
+  return `${(bytes / (1024 * 1024)).toFixed(1)} MB`;
 }
 
 function displayDate(value: string) {
@@ -359,6 +365,12 @@ export default function FormSubmissionsPage() {
                       <Eye className="h-4 w-4" />
                       View {row.answers.length} answer{row.answers.length === 1 ? "" : "s"}
                     </button>
+                    {(row.attachments?.length ?? 0) > 0 && (
+                      <p className="mt-1.5 inline-flex items-center gap-1 text-xs text-gray-500">
+                        <Paperclip className="h-3.5 w-3.5" />
+                        {row.attachments!.length} file{row.attachments!.length === 1 ? "" : "s"}
+                      </p>
+                    )}
                   </td>
                 </tr>
               ))}
@@ -460,6 +472,36 @@ export default function FormSubmissionsPage() {
                     </dl>
                   )}
                 </section>
+
+                {(selectedSubmission.attachments?.length ?? 0) > 0 && (
+                  <section className="rounded-xl bg-[#f5f7fa] p-4">
+                    <h3 className="mb-2 text-sm font-semibold text-gray-900">Attachments</h3>
+                    <ul className="grid gap-2">
+                      {selectedSubmission.attachments!.map((file, index) => (
+                        <li key={`${file.path}-${index}`} className="flex items-center justify-between gap-3 rounded-lg border border-slate-200 bg-white p-3">
+                          <div className="min-w-0">
+                            <p className="text-xs font-medium text-gray-500">{file.label}</p>
+                            <p className="mt-1 break-all text-sm text-gray-900">{file.name}</p>
+                            <p className="text-xs text-gray-500">{displaySize(file.size)}</p>
+                          </div>
+                          {previewSamples ? (
+                            <span className="shrink-0 text-xs text-gray-400">Sample</span>
+                          ) : (
+                            <a
+                              href={`/api/admin/form-submissions/${selectedSubmission._id}/attachments/${index}`}
+                              target="_blank"
+                              rel="noreferrer"
+                              className="inline-flex shrink-0 items-center gap-1.5 rounded-lg border border-gray-200 px-3 py-2 text-sm font-medium text-[#114A9F] hover:bg-gray-50"
+                            >
+                              <Paperclip className="h-4 w-4" /> Open file
+                            </a>
+                          )}
+                        </li>
+                      ))}
+                    </ul>
+                    <p className="mt-2 text-xs text-gray-500">Files are stored privately in Dropbox; each link works for a few hours.</p>
+                  </section>
+                )}
               </div>
             </>
           )}

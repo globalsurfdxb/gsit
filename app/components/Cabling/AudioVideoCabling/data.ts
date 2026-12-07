@@ -1,7 +1,7 @@
 import type { FeatureItem } from "@/app/components/common/Banner/BannerMain";
 import type { SectionHeaderData } from "@/app/components/common/Heading/SectionHeader";
 import type { PricingSectionData } from "@/app/components/CablingServicePage/types";
-import { testimonials } from "../../CableRearrangement/data";
+import { testimonials } from "../CableRearrangement/data";
 
 // Add the downloaded Figma images at these paths. SVG icons and shared review
 // assets are referenced from their existing locations in the application.

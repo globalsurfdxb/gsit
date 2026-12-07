@@ -5,7 +5,7 @@ import type {
   PricingSectionData,
   RelatedServicesSectionData,
 } from "@/app/components/CablingServicePage/types";
-import { testimonials } from "../../CableRearrangement/data";
+import { testimonials } from "../CableRearrangement/data";
 
 const assetRoot = "/assets/images/cabling/villa-cabling";
 

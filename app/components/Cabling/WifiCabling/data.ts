@@ -12,7 +12,7 @@ import {
 } from "lucide-react";
 import type { FeatureItem } from "@/app/components/common/Banner/BannerMain";
 import type { SectionHeaderData } from "@/app/components/common/Heading/SectionHeader";
-import { testimonials } from "../../CableRearrangement/data";
+import { testimonials } from "../CableRearrangement/data";
 
 // Asset paths only — add the exported images at these locations.
 const assetRoot = "/assets/images/cabling/wifi";

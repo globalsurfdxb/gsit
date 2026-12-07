@@ -8,9 +8,9 @@ export const heroData: HeroData = {
   description:
     "GS IT sorts out the cabling you already have: copper and fiber, in racks, comms rooms and ceilings, whoever installed it.",
   bannercta: "Untidy racks organized, faulty links fixed, and records you can trust.",
-  backgroundImage: "/assets/images/cable-rearrangement/banner-desk.jpg",
+  backgroundImage: "/assets/images/cabling/banner-desk.jpg",
   backgroundImageAlt: "Network rack with bundled data cables",
-  mobbanner: "/assets/images/cable-rearrangement/hero-mobile.jpg",
+  mobbanner: "/assets/images/cabling/hero-mobile.jpg",
   mobbannerAlt: "Network racks in a data center",
   keypoints: [
     "Rack clean-ups",
@@ -63,7 +63,7 @@ export const services = [
   {
     image: "/assets/images/structured-cabling/Cabling-repair.jpg",
     imageAlt: "Fiber optic cable splicing",
-    kind: "Planned job",
+    kind: "Call-out",
     title: "Cabling repair",
     description:
       "Copper and fiber faults located with test equipment and fixed at the source.",
@@ -214,19 +214,19 @@ export const reasons = [
     description: "We trace, test and record what is there, whoever put it in.",
   },
   {
-    icon: "Brain",
-    title: "Work planned around operations",
-    description: "Phased by zone, with night and weekend work when you need it.",
+    icon: "Cable",
+    title: "Copper and fiber",
+    description: "One team for data cabling, fiber links and racks.",
   },
   {
-    icon: "FileText",
-    title: "Itemized quotes by zone",
-    description: "See the cost of each zone and approve the work in stages.",
+    icon: "CalendarClock",
+    title: "Planned around you",
+    description: "Agreed work windows and changes one section at a time.",
   },
   {
-    icon: "Headphones",
-    title: "Support after handover",
-    description: "New links, moves and clean-ups, with records kept current.",
+    icon: "Network",
+    title: "Cabling and network together",
+    description: "Our structured cabling and network teams work as one.",
   },
 ];
 
@@ -264,17 +264,18 @@ export const testimonials: TestimonialItem[] = [
 
 export const relatedHeader = {
   tag: "Related services",
-  heading: "More Services for\nNew Cabling",
+  heading: "When the Job Needs\nNew Cabling",
   highlightLast: 2,
   subhead:
     "Sometimes the best fix is new cabling. These services are part of our structured cabling services.",
 };
 
 export const relatedServices = [
-  ["Fiber", "Optic fiber splicing", "New fiber spliced terminated and tested."],
-  ["Offices", "Office cabling", "New data points for desks, rooms and floors."],
-  ["Racks", "Data center cabling", "New links between racks and rows."],
-  ["Wireless", "Wi-Fi cabling", "Cabling for new access points."],
+  // [category, title, description, page link]
+  ["Fiber", "Optic fiber splicing", "New fiber spliced, terminated and tested.", "/fiber-optic-splicing"],
+  ["Offices", "Office cabling", "New data points for desks, rooms and floors.", "/office-cabling"],
+  ["Racks", "Data center cabling", "New links between racks and rows.", "/data-center-cabling"],
+  ["Wireless", "Wi-Fi cabling", "Cabling for new access points.", "/wifi-cabling"],
 ];
 
 export const faqHeader = {
@@ -292,47 +293,47 @@ export const faqs = [
   {
     question: "Can you rearrange cabling without stopping our business?",
     answer:
-      "Yes. We trace and plan the work first, then change one rack or section at a time in an agreed work window. Critical links are tested after each change.",
+      "Yes, in most cases. We trace every cable before anything is moved, agree work windows such as evenings or weekends, and change one rack or section at a time. Critical links are checked after each change. If a short outage is unavoidable, it is planned and agreed with you in advance.",
   },
   {
     question: "Do you work on cabling installed by another company?",
     answer:
-      "Yes. We can trace, test, rearrange and document existing copper and fiber cabling, regardless of who installed it.",
+      "Yes. Most rearrangement and repair jobs are on cabling installed by others. We start by tracing and testing what is there, then label and record it, so you end up with one set of records for the whole system.",
   },
   {
     question: "How do you find a cabling fault?",
     answer:
-      "We test the link with the right equipment, trace the cable to its route and endpoints, repair the fault at its source, then retest and update the records.",
+      "We test the link instead of guessing. For copper, a cable tester shows wiring faults, opens, shorts and the distance to the problem. For fiber, we inspect and clean the connectors first, then measure loss and use an OTDR to find a break or high-loss point along the cable.",
   },
   {
     question: "Can a damaged network cable be repaired, or does it need replacing?",
     answer:
-      "It depends on the cable and where it is damaged. We test and inspect it first. Damaged copper runs are replaced rather than joined; damaged fiber may be re-spliced where suitable.",
+      "It depends on where the damage is. A faulty jack, outlet or patch panel port is re-terminated. A copper data cable that is cut or crushed inside a wall or ceiling is replaced, because joints in horizontal cabling reduce performance and are not allowed by cabling standards. Damaged fiber can be re-spliced.",
   },
   {
     question: "Do you repair fiber optic cables?",
     answer:
-      "Yes. We inspect and clean connectors, test loss, locate breaks with OTDR equipment and re-splice fiber where required.",
+      "Yes. Many fiber faults are dirty or damaged connectors, which we inspect, clean or re-terminate. If the cable itself is cut or crushed, we locate the damage with an OTDR, re-splice the fibers or replace the damaged section, and retest the link before it goes back into service.",
   },
   {
     question: "What if the cable is not the problem?",
     answer:
-      "We share the test results with your IT team so they can check the switch port, power over Ethernet or connected device.",
+      "Then we tell you. If the cabling tests clean, the fault is usually a switch port, power over Ethernet, a device or its settings. We hand our test results to your IT team, or GS IT network engineers can take it from there.",
   },
   {
     question: "Do you provide emergency cable repair?",
     answer:
-      "Contact us with the affected location and what has stopped working. We will discuss the fault and arrange the next available response.",
+      "Yes. Our team can attend on demand for urgent cabling faults, such as a link that has gone down or cables damaged during building work. Call us with the location and what has stopped working, and we will advise on the fastest next step.",
   },
   {
     question: "How often should cabling be maintained?",
     answer:
-      "It depends on the site and how often equipment changes. Regular checks are useful for busy comms rooms, frequently changing offices and critical environments.",
+      "We recommend an inspection every 6 to 12 months, depending on how busy the network is and how often equipment changes. A visit covers racks, patch cords, labels and records, and retests any problem links.",
   },
   {
     question: "How much does cable rearrangement or repair cost?",
     answer:
-      "We price after a site visit or from clear rack photos. The quote lists labor, parts and testing separately.",
+      "It depends on the number of racks and ports, how many cables are unidentified, the condition of the cabling, the work window and any parts needed. We price after a site visit or from rack photos, and the quotation lists labor, parts and testing separately.",
   },
 ];
 
@@ -345,4 +346,76 @@ export const contactData = {
     ["Site visit or first test", "We check the racks, or test the link to find the fault."],
     ["Quotation and schedule", "You receive an itemized quote and a time to do the work."],
   ],
+};
+
+export const cableRearrangementData = {
+  hero: heroData,
+  services: { header: servicesHeader, services },
+  attention: {
+    header: attentionHeader,
+    items: attentionItems,
+    button: { text: "Ask an engineer", href: "#request" },
+  },
+  rackComparison: { header: rackHeader, before: rackBefore, after: rackAfter },
+  liveWork: { header: liveHeader, rules: liveWorkRules },
+  repairProcess: {
+    header: repairHeader,
+    steps: repairSteps,
+    tables: [
+      {
+        title: "Copper cabling",
+        subtitle: "Data points, patch panels and cable runs",
+        rows: copperFaults,
+      },
+      {
+        title: "Fiber cabling",
+        subtitle: "Backbones, links between floors and buildings",
+        rows: fiberFaults,
+        widenFirstFix: true,
+      },
+    ],
+    closing: {
+      title: "Not the cable?",
+      description:
+        "If the link tests clean, the fault is usually a switch port, power over Ethernet or the device itself. We pass our results to your IT team, or GS IT network engineers can take over.",
+      buttonText: "Report a fault",
+      buttonHref: "#request",
+    },
+  },
+  pricing: {
+    header: priceHeader,
+    factors: priceFactors,
+    button: { text: "Request a quote", href: "#request" },
+  },
+  whyChoose: { header: whyHeader, reasons, testimonials },
+  relatedServices: {
+    header: relatedHeader,
+    services: relatedServices,
+    intro: {
+      beforeLink: "Sometimes the best fix is new cabling. These services are part of our",
+      linkText: "structured cabling services",
+      linkHref: "/structured-cabling",
+      afterLink: ".",
+    },
+  },
+  faq: {
+    faqHeaderData: faqHeader,
+    faqData: faqs,
+    variant: "default" as const,
+    numberOfListLeft: 5,
+  },
+  contact: {
+    image: "/assets/images/cabling/rearrange-cable-footer.jpg",
+    imageAlt: "Network cabling inside a server room",
+    ...contactData,
+    phone: "+971 4 578 6518",
+    phoneHref: "tel:+97145786518",
+    formTitle: "What do you need?",
+    formSubtitle: "Lets discuss your IT support needs",
+    messageLabel: "Tell us more",
+    messagePlaceholder: "Timeline, fit-out stage, number of floors",
+    uploadLabel: "Floor plan",
+    submitText: "Send Inquiry",
+    submitHref: "mailto:hello@gs-it.ae?subject=Cabling%20support%20request",
+  },
 };

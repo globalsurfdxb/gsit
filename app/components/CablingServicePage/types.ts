@@ -106,7 +106,8 @@ export interface ContactSectionData {
   messagePlaceholder: string;
   uploadLabel: string;
   submitText: string;
-  submitHref: string;
+  /** No longer used: the form now posts to /api/form-submissions. */
+  submitHref?: string;
   formFields?: { label: string; type: "text" | "tel" | "email" }[];
   uploadButtonText?: string;
   emptyFileText?: string;

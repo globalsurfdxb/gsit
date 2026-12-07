@@ -1,8 +1,67 @@
 import { NextRequest, NextResponse } from "next/server";
 import { connectDB } from "@/lib/db/connect";
 import FormSubmission from "@/app/models/FormSubmission";
-import { FORM_KEY_CATEGORIES, type CreateFormSubmissionInput, type FormAnswer } from "@/app/types/formSubmission";
+import {
+  FORM_KEY_CATEGORIES,
+  FORM_UPLOAD_EXTENSIONS,
+  FORM_UPLOAD_MAX_BYTES,
+  FORM_UPLOAD_MAX_FILES,
+  type CreateFormSubmissionInput,
+  type FormAnswer,
+  type FormAttachment,
+} from "@/app/types/formSubmission";
 import { OPTIONAL_PHONE_FORM_KEYS, validateContact, validateNumericAnswers } from "@/app/lib/form-validation";
+import { deleteDropboxFile, uploadPrivateToDropbox } from "@/lib/utils/connectDropbox";
+
+type UploadInput = { field: string; label: string; file: File };
+type RequestBody = Partial<CreateFormSubmissionInput> & { files?: unknown };
+
+/** Reads a JSON body, or a multipart body with the JSON in "payload" and files in "files". */
+async function readBody(request: NextRequest): Promise<{ body: RequestBody; uploads: UploadInput[] } | null> {
+  const contentType = request.headers.get("content-type") ?? "";
+  if (!contentType.includes("multipart/form-data")) {
+    return { body: (await request.json()) as RequestBody, uploads: [] };
+  }
+
+  const form = await request.formData();
+  const rawPayload = form.get("payload");
+  if (typeof rawPayload !== "string") return null;
+  const body = JSON.parse(rawPayload) as RequestBody;
+  const files = form.getAll("files").filter((item): item is File => typeof item !== "string");
+  const meta = Array.isArray(body.files) ? body.files : [];
+  if (files.length !== meta.length) return null;
+
+  const uploads: UploadInput[] = [];
+  for (const [index, file] of files.entries()) {
+    const item = meta[index] as { field?: unknown; label?: unknown } | null;
+    const field = cleanString(item?.field, 100);
+    if (!field) return null;
+    uploads.push({ field, label: cleanString(item?.label, 200) || field, file });
+  }
+  return { body, uploads };
+}
+
+function uploadErrors(uploads: UploadInput[]) {
+  const errors: Record<string, string> = {};
+  if (uploads.length > FORM_UPLOAD_MAX_FILES) {
+    errors[uploads[0].field] = `Attach up to ${FORM_UPLOAD_MAX_FILES} files.`;
+    return errors;
+  }
+  for (const { field, file } of uploads) {
+    const extension = file.name.split(".").pop()?.toLowerCase() ?? "";
+    if (!(FORM_UPLOAD_EXTENSIONS as readonly string[]).includes(extension)) {
+      errors[field] = `Upload a ${FORM_UPLOAD_EXTENSIONS.map((item) => item.toUpperCase()).join(", ")} file.`;
+    } else if (file.size === 0 || file.size > FORM_UPLOAD_MAX_BYTES) {
+      errors[field] = `Files must be ${FORM_UPLOAD_MAX_BYTES / (1024 * 1024)} MB or smaller.`;
+    }
+  }
+  return errors;
+}
+
+function safeFileName(name: string) {
+  const cleaned = name.replace(/\s+/g, "-").replace(/[^a-z0-9.-]/gi, "").replace(/^[.-]+/, "");
+  return cleaned.slice(-120) || "file";
+}
 
 function cleanString(value: unknown, maxLength = 500) {
   return typeof value === "string" ? value.trim().slice(0, maxLength) : "";
@@ -28,7 +87,11 @@ function isAnswer(value: unknown): value is FormAnswer {
 
 export async function POST(request: NextRequest) {
   try {
-    const body = (await request.json()) as Partial<CreateFormSubmissionInput>;
+    const parsed = await readBody(request);
+    if (!parsed) {
+      return NextResponse.json({ message: "Invalid form upload" }, { status: 400 });
+    }
+    const { body, uploads } = parsed;
     const formKey = cleanString(body.formKey, 80) as keyof typeof FORM_KEY_CATEGORIES;
     const expectedCategory = FORM_KEY_CATEGORIES[formKey];
     const pageUrl = cleanString(body.pageUrl, 2048);
@@ -81,6 +144,52 @@ export async function POST(request: NextRequest) {
       );
     }
 
+    const fileErrors = uploadErrors(uploads);
+    if (Object.keys(fileErrors).length > 0) {
+      return NextResponse.json(
+        {
+          message: "Please check the attached file.",
+          errors: Object.entries(fileErrors).map(([field, message]) => ({ field, message })),
+        },
+        { status: 400 },
+      );
+    }
+
+    // Upload before saving, so a saved enquiry never points at a missing file.
+    const attachments: FormAttachment[] = [];
+    if (uploads.length > 0) {
+      const month = new Date().toISOString().slice(0, 7);
+      try {
+        for (const { field, label, file } of uploads) {
+          const path = await uploadPrivateToDropbox(
+            file,
+            `/form-uploads/${month}/${Date.now()}-${crypto.randomUUID().slice(0, 8)}-${safeFileName(file.name)}`,
+          );
+          attachments.push({
+            field,
+            label,
+            name: cleanString(file.name, 255),
+            size: file.size,
+            type: cleanString(file.type, 100),
+            path,
+          });
+        }
+      } catch (error) {
+        console.error("Form file upload failed", error);
+        await Promise.allSettled(attachments.map((item) => deleteDropboxFile(item.path)));
+        return NextResponse.json(
+          {
+            message: "We could not upload your file.",
+            errors: [{
+              field: uploads[attachments.length]?.field ?? uploads[0].field,
+              message: "We could not upload this file. Please try again, or send the form without it.",
+            }],
+          },
+          { status: 502 },
+        );
+      }
+    }
+
     const payload = {
       category: expectedCategory,
       formKey,
@@ -95,10 +204,17 @@ export async function POST(request: NextRequest) {
             ? cleanString(answer.value, 5000)
             : answer.value,
       })),
+      attachments,
     };
 
     await connectDB();
-    const submission = await FormSubmission.create(payload);
+    let submission;
+    try {
+      submission = await FormSubmission.create(payload);
+    } catch (error) {
+      await Promise.allSettled(attachments.map((item) => deleteDropboxFile(item.path)));
+      throw error;
+    }
     return NextResponse.json(
       { message: "Form submitted successfully", id: submission._id },
       { status: 201 },

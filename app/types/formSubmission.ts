@@ -27,6 +27,7 @@ export const FORM_KEY_CATEGORIES = {
   yealink_quote_request: "product_enquiry",
   yealink_demo_request: "demo_request",
   cctv_quote_request: "consultation_request",
+  cabling_enquiry: "consultation_request",
 } as const satisfies Record<string, FormCategory>;
 
 export type FormKey = keyof typeof FORM_KEY_CATEGORIES;
@@ -57,6 +58,25 @@ export interface FormAnswer {
 
 export type FormAnswers = FormAnswer[];
 
+/** A visitor-uploaded file, stored privately in Dropbox (no public link). */
+export interface FormAttachment {
+  /** Field the file came from, e.g. "floorPlan". */
+  field: string;
+  /** Visible label of that field, e.g. "Floor plan". */
+  label: string;
+  /** Original file name as uploaded. */
+  name: string;
+  size: number;
+  type: string;
+  /** Dropbox path; admins open it through a short-lived link. */
+  path: string;
+}
+
+/** Limits for visitor file uploads, shared by the browser check and the API. */
+export const FORM_UPLOAD_MAX_FILES = 3;
+export const FORM_UPLOAD_MAX_BYTES = 10 * 1024 * 1024;
+export const FORM_UPLOAD_EXTENSIONS = ["pdf", "png", "jpg", "jpeg", "webp", "heic", "dwg", "dxf"] as const;
+
 /** Shape of a saved public form submission. */
 export interface FormSubmission {
   category: FormCategory;
@@ -66,6 +86,8 @@ export interface FormSubmission {
   contact: FormContact;
   /** Form-specific values such as product, message, preferred date, or model. */
   answers: FormAnswers;
+  /** Files uploaded with the form, if any. Missing on records saved before uploads existed. */
+  attachments?: FormAttachment[];
   status: FormSubmissionStatus;
   submittedAt: Date;
   updatedAt: Date;

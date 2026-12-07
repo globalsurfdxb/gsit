@@ -6,6 +6,11 @@ import type {
   FormKey,
 } from "@/app/types/formSubmission";
 import {
+  FORM_UPLOAD_EXTENSIONS,
+  FORM_UPLOAD_MAX_BYTES,
+  FORM_UPLOAD_MAX_FILES,
+} from "@/app/types/formSubmission";
+import {
   FormValidationError,
   OPTIONAL_PHONE_FORM_KEYS,
   contactFieldForName,
@@ -64,13 +69,40 @@ function normalizeContact(values: Record<string, string[]>, form: HTMLFormElemen
   return { contact, answers };
 }
 
+/** A file picked in a form, with the field it came from. */
+export type FormUpload = { field: string; label: string; file: File };
+
+function validateUploads(uploads: FormUpload[]): FormFieldErrors {
+  const errors: FormFieldErrors = {};
+  if (uploads.length > FORM_UPLOAD_MAX_FILES) {
+    errors[uploads[0].field] = `Attach up to ${FORM_UPLOAD_MAX_FILES} files.`;
+    return errors;
+  }
+  for (const { field, file } of uploads) {
+    const extension = file.name.split(".").pop()?.toLowerCase() ?? "";
+    if (!(FORM_UPLOAD_EXTENSIONS as readonly string[]).includes(extension)) {
+      errors[field] = `Upload a ${FORM_UPLOAD_EXTENSIONS.map((item) => item.toUpperCase()).join(", ")} file.`;
+    } else if (file.size > FORM_UPLOAD_MAX_BYTES) {
+      errors[field] = `Files must be ${FORM_UPLOAD_MAX_BYTES / (1024 * 1024)} MB or smaller.`;
+    }
+  }
+  return errors;
+}
+
 export async function submitFormElement(
   form: HTMLFormElement,
   metadata: { category: FormCategory; formKey: FormKey },
 ) {
   const grouped: Record<string, string[]> = {};
+  const uploads: FormUpload[] = [];
   for (const [key, value] of new FormData(form).entries()) {
-    if (typeof value !== "string") continue;
+    if (typeof value !== "string") {
+      // Empty file inputs still submit a nameless 0-byte File; skip those.
+      if (value.size > 0 || value.name) {
+        uploads.push({ field: key, label: fieldLabel(key, form.elements.namedItem(key) as Element | null), file: value });
+      }
+      continue;
+    }
     (grouped[key] ??= []).push(value);
   }
 
@@ -80,6 +112,7 @@ export async function submitFormElement(
       phoneRequired: !OPTIONAL_PHONE_FORM_KEYS.has(metadata.formKey),
     }),
     ...validateNumberControls(form),
+    ...validateUploads(uploads),
   };
   if (Object.keys(fieldErrors).length > 0) throw new FormValidationError(fieldErrors);
 
@@ -88,25 +121,41 @@ export async function submitFormElement(
     pageUrl: window.location.href,
     contact,
     answers,
-  });
+  }, uploads);
 }
 
 export async function submitFormSubmission(
   payload: CreateFormSubmissionInput,
+  uploads: FormUpload[] = [],
 ) {
   const fieldErrors = {
     ...validateContact(payload.contact ?? {}, {
       phoneRequired: !OPTIONAL_PHONE_FORM_KEYS.has(payload.formKey),
     }),
     ...validateNumericAnswers(payload.formKey, payload.answers ?? []),
+    ...validateUploads(uploads),
   };
   if (Object.keys(fieldErrors).length > 0) throw new FormValidationError(fieldErrors);
 
-  const response = await fetch(API_URL, {
-    method: "POST",
-    headers: { "Content-Type": "application/json" },
-    body: JSON.stringify({ ...payload, pageUrl: window.location.href }),
-  });
+  const body = { ...payload, pageUrl: window.location.href };
+  let response: Response;
+  if (uploads.length > 0) {
+    // Files go as multipart: the JSON payload in "payload", each file in "files",
+    // and payload.files describing which field each file (by position) came from.
+    const multipart = new FormData();
+    multipart.append(
+      "payload",
+      JSON.stringify({ ...body, files: uploads.map(({ field, label }) => ({ field, label })) }),
+    );
+    for (const { file } of uploads) multipart.append("files", file);
+    response = await fetch(API_URL, { method: "POST", body: multipart });
+  } else {
+    response = await fetch(API_URL, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(body),
+    });
+  }
 
   if (!response.ok) {
     const result = await response.json().catch(() => null);

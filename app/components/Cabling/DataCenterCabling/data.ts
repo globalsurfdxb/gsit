@@ -5,7 +5,7 @@ import type {
   ContactSectionData,
   WhyChooseSectionData,
 } from "@/app/components/CablingServicePage/types";
-import { testimonials } from "@/app/components/CableRearrangement/data";
+import { testimonials } from "@/app/components/Cabling/CableRearrangement/data";
 import type Pricing from "@/app/components/CablingServicePage/Sections/Pricing";
 import type RelatedServices from "@/app/components/CablingServicePage/Sections/RelatedServices";
 import type FaqSection from "@/app/components/common/Faq/FaqSection";
