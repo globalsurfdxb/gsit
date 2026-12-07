@@ -1,30 +1,28 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect, useMemo, useState } from "react";
-import { ArrowRight, CalendarDays, RefreshCw, TrendingUp } from "lucide-react";
+import { useEffect, useMemo, useState, type ReactNode } from "react";
+import { ArrowDownRight, ArrowRight, ArrowUpRight, CalendarDays, Minus, RefreshCw } from "lucide-react";
 import AdminLoader from "@/app/components/admin/common/AdminLoader";
-import { FORM_CATEGORIES, type FormCategory, type FormSubmissionStatus } from "@/app/types/formSubmission";
-
-type DashboardRecent = {
-  _id: string;
-  category: FormCategory;
-  formKey: string;
-  pageUrl: string;
-  contact: { name?: string; email?: string };
-  status: FormSubmissionStatus;
-  submittedAt: string;
-};
+import {
+  FORM_CATEGORIES,
+  FORM_SUBMISSION_STATUSES,
+  type FormCategory,
+  type FormSubmissionStatus,
+} from "@/app/types/formSubmission";
 
 type DashboardSummary = {
   total: number;
+  previousTotal: number;
   statuses: Partial<Record<FormSubmissionStatus, number>>;
   categories: Partial<Record<FormCategory, number>>;
   topPages: { pageUrl: string; count: number }[];
   timeline: { date: string; count: number }[];
   topProducts: { name: string; count: number }[];
-  recent: DashboardRecent[];
 };
+
+type Range = { start: string; end: string };
+type Preset = "today" | "7" | "30" | "90" | "365" | "custom";
 
 const categoryLabels: Record<FormCategory, string> = {
   general_enquiry: "General enquiry",
@@ -41,64 +39,111 @@ const statusLabels: Record<FormSubmissionStatus, string> = {
   closed: "Closed",
 };
 
-const statusBadgeStyles: Record<FormSubmissionStatus, string> = {
-  new: "bg-amber-50 text-amber-800",
-  in_progress: "bg-sky-50 text-sky-800",
-  contacted: "bg-emerald-50 text-emerald-800",
-  closed: "bg-slate-100 text-slate-700",
+// Chart colours (validated for colour-blind separation). Text never uses these;
+// a light fill takes dark text inside it.
+const SERIES = "#257de0";
+const statusColors: Record<FormSubmissionStatus, { fill: string; ink: string }> = {
+  new: { fill: "#257de0", ink: "#ffffff" },
+  in_progress: { fill: "#f47230", ink: "#ffffff" },
+  contacted: { fill: "#00b894", ink: "#ffffff" },
+  closed: { fill: "#f2a600", ink: "#0b0b0b" },
 };
+
+const PRESETS: { key: Preset; label: string }[] = [
+  { key: "today", label: "Today" },
+  { key: "7", label: "7 days" },
+  { key: "30", label: "30 days" },
+  { key: "90", label: "90 days" },
+  { key: "365", label: "12 months" },
+  { key: "custom", label: "Custom" },
+];
 
 const emptySummary: DashboardSummary = {
   total: 0,
+  previousTotal: 0,
   statuses: {},
   categories: {},
   topPages: [],
   timeline: [],
   topProducts: [],
-  recent: [],
 };
 
-function dateInputValue(date: Date) {
-  return date.toISOString().slice(0, 10);
+const DAY_MS = 86400000;
+
+/** YYYY-MM-DD for the admin's own calendar day. */
+function localDateValue(date: Date) {
+  const pad = (value: number) => String(value).padStart(2, "0");
+  return `${date.getFullYear()}-${pad(date.getMonth() + 1)}-${pad(date.getDate())}`;
 }
 
-function rangeForPreset(preset: string) {
+function rangeForPreset(preset: Exclude<Preset, "custom">): Range {
   const end = new Date();
   const start = new Date(end);
-  if (preset === "today") start.setDate(end.getDate());
-  else if (preset === "week") start.setDate(end.getDate() - 6);
-  else if (preset === "month") start.setDate(end.getDate() - 29);
-  else start.setFullYear(end.getFullYear() - 1);
-  return { start: dateInputValue(start), end: dateInputValue(end) };
+  if (preset !== "today") start.setDate(end.getDate() - (Number(preset) - 1));
+  return { start: localDateValue(start), end: localDateValue(end) };
 }
 
-function makeChartBuckets(startValue: string, endValue: string, values: DashboardSummary["timeline"], monthly: boolean) {
+function daysInRange(range: Range) {
+  return Math.round((Date.parse(`${range.end}T00:00:00Z`) - Date.parse(`${range.start}T00:00:00Z`)) / DAY_MS) + 1;
+}
+
+function shortDate(value: string, withYear = false) {
+  return new Date(`${value}T00:00:00Z`).toLocaleDateString(undefined, {
+    day: "numeric",
+    month: "short",
+    ...(withYear ? { year: "numeric" } : {}),
+    timeZone: "UTC",
+  });
+}
+
+function makeBuckets(range: Range, values: DashboardSummary["timeline"], monthly: boolean) {
   const counts = new Map(values.map((item) => [item.date, item.count]));
-  const start = new Date(`${startValue}T00:00:00.000Z`);
-  const end = new Date(`${endValue}T00:00:00.000Z`);
-  const buckets: { date: string; count: number; label: string }[] = [];
+  const start = new Date(`${range.start}T00:00:00.000Z`);
+  const end = new Date(`${range.end}T00:00:00.000Z`);
+  const buckets: { key: string; count: number; label: string; longLabel: string }[] = [];
   if (monthly) {
     const cursor = new Date(Date.UTC(start.getUTCFullYear(), start.getUTCMonth(), 1));
     const last = new Date(Date.UTC(end.getUTCFullYear(), end.getUTCMonth(), 1));
     while (cursor <= last) {
       const key = cursor.toISOString().slice(0, 7);
-      buckets.push({ date: key, count: counts.get(key) ?? 0, label: cursor.toLocaleDateString(undefined, { month: "short", year: "2-digit", timeZone: "UTC" }) });
+      buckets.push({
+        key,
+        count: counts.get(key) ?? 0,
+        label: cursor.toLocaleDateString(undefined, { month: "short", timeZone: "UTC" }),
+        longLabel: cursor.toLocaleDateString(undefined, { month: "long", year: "numeric", timeZone: "UTC" }),
+      });
       cursor.setUTCMonth(cursor.getUTCMonth() + 1);
     }
   } else {
     const cursor = new Date(start);
     while (cursor <= end) {
       const key = cursor.toISOString().slice(0, 10);
-      buckets.push({ date: key, count: counts.get(key) ?? 0, label: cursor.toLocaleDateString(undefined, { day: "numeric", month: "short", timeZone: "UTC" }) });
+      buckets.push({
+        key,
+        count: counts.get(key) ?? 0,
+        label: shortDate(key),
+        longLabel: new Date(`${key}T00:00:00Z`).toLocaleDateString(undefined, {
+          weekday: "short", day: "numeric", month: "short", year: "numeric", timeZone: "UTC",
+        }),
+      });
       cursor.setUTCDate(cursor.getUTCDate() + 1);
     }
   }
   return buckets;
 }
 
-function dateLabel(value: string) {
-  const date = new Date(value);
-  return Number.isNaN(date.valueOf()) ? "—" : date.toLocaleString();
+/** A rounded top value and evenly spaced ticks (0, 5, 10, 15...) for the y-axis. */
+function niceScale(max: number) {
+  if (max <= 4) return { top: Math.max(max, 1), ticks: Array.from({ length: Math.max(max, 1) + 1 }, (_, i) => i) };
+  const rough = max / 4;
+  const power = 10 ** Math.floor(Math.log10(rough));
+  const step = [1, 2, 5, 10].map((n) => n * power).find((n) => n >= rough) ?? rough;
+  const top = Math.ceil(max / step) * step;
+  return { top, ticks: Array.from({ length: top / step + 1 }, (_, i) => i * step) };
+}
+
+function percent(part: number, whole: number) {
+  return whole > 0 ? Math.round((part / whole) * 100) : 0;
 }
 
 function pagePath(value: string) {
@@ -111,248 +156,436 @@ function pagePath(value: string) {
 
 export default function EnquiriesDashboardPage() {
   const [summary, setSummary] = useState<DashboardSummary>(emptySummary);
-  const [loading, setLoading] = useState(true);
+  const [loaded, setLoaded] = useState(false);
+  const [refreshing, setRefreshing] = useState(true);
   const [error, setError] = useState("");
   const [reload, setReload] = useState(0);
-  const initialRange = rangeForPreset("week");
-  const [rangeStart, setRangeStart] = useState(initialRange.start);
-  const [rangeEnd, setRangeEnd] = useState(initialRange.end);
-  const [appliedRange, setAppliedRange] = useState(initialRange);
+  const [preset, setPreset] = useState<Preset>("30");
+  const [range, setRange] = useState<Range>(() => rangeForPreset("30"));
+  const [customStart, setCustomStart] = useState(range.start);
+  const [customEnd, setCustomEnd] = useState(range.end);
   const [rangeError, setRangeError] = useState("");
-  const monthly = new Date(`${appliedRange.end}T00:00:00Z`).valueOf() - new Date(`${appliedRange.start}T00:00:00Z`).valueOf() > 90 * 86400000;
+
+  const days = daysInRange(range);
+  const monthly = days > 92;
 
   useEffect(() => {
     let active = true;
-    const loadSummary = async () => {
+    const load = async () => {
       try {
-        const query = new URLSearchParams({ start: appliedRange.start, end: appliedRange.end, bucket: monthly ? "month" : "day" });
+        const query = new URLSearchParams({ start: range.start, end: range.end, bucket: monthly ? "month" : "day" });
         const response = await fetch(`/api/admin/form-submissions/summary?${query.toString()}`);
         const result = await response.json();
-        if (!response.ok) throw new Error(result.message ?? "Could not load enquiry dashboard");
+        if (!response.ok) throw new Error(result.message ?? "Could not load the dashboard");
         if (active) {
           setSummary({ ...emptySummary, ...result });
           setError("");
         }
       } catch (cause) {
-        if (active) setError(cause instanceof Error ? cause.message : "Could not load enquiry dashboard");
+        if (active) setError(cause instanceof Error ? cause.message : "Could not load the dashboard");
       } finally {
-        if (active) setLoading(false);
+        if (active) {
+          setLoaded(true);
+          setRefreshing(false);
+        }
       }
     };
-    void loadSummary();
+    void load();
     return () => { active = false; };
-  }, [appliedRange, monthly, reload]);
+  }, [range, monthly, reload]);
 
-  const maxCategoryCount = Math.max(1, ...FORM_CATEGORIES.map((category) => summary.categories[category] ?? 0));
-  const maxPageCount = Math.max(1, ...summary.topPages.map((page) => page.count));
-  const maxProductCount = Math.max(1, ...summary.topProducts.map((product) => product.count));
-  const chartBuckets = useMemo(() => makeChartBuckets(appliedRange.start, appliedRange.end, summary.timeline, monthly), [appliedRange, summary.timeline, monthly]);
-  const maxChartCount = Math.max(1, ...chartBuckets.map((item) => item.count));
+  const buckets = useMemo(() => makeBuckets(range, summary.timeline, monthly), [range, summary.timeline, monthly]);
+  const busiest = buckets.reduce<(typeof buckets)[number] | null>(
+    (best, item) => (item.count > 0 && (!best || item.count > best.count) ? item : best),
+    null,
+  );
 
-  const choosePreset = (preset: string) => {
-    const nextRange = rangeForPreset(preset);
-    setRangeStart(nextRange.start);
-    setRangeEnd(nextRange.end);
-    setLoading(true);
-    setAppliedRange(nextRange);
+  const choosePreset = (key: Preset) => {
+    setPreset(key);
     setRangeError("");
+    if (key === "custom") return;
+    const next = rangeForPreset(key);
+    setCustomStart(next.start);
+    setCustomEnd(next.end);
+    setRefreshing(true);
+    setRange(next);
   };
 
   const applyCustomRange = () => {
-    if (!rangeStart || !rangeEnd || rangeStart > rangeEnd) {
-      setRangeError("Choose a valid start and end date.");
+    if (!customStart || !customEnd || customStart > customEnd) {
+      setRangeError("Choose a start date on or before the end date.");
       return;
     }
     setRangeError("");
-    setLoading(true);
-    setAppliedRange({ start: rangeStart, end: rangeEnd });
+    setRefreshing(true);
+    setRange({ start: customStart, end: customEnd });
   };
+
+  const handled = summary.total - (summary.statuses.new ?? 0);
+  const periodName = days === 1 ? "the previous day" : `the previous ${days} days`;
 
   return (
     <div className="flex flex-col gap-6 pb-10">
       <header className="flex flex-wrap items-start justify-between gap-4">
         <div>
           <h1 className="text-2xl font-semibold text-gray-900">Enquiry dashboard</h1>
-          <p className="mt-1 text-sm text-gray-500">A summary of saved enquiries and where they came from.</p>
+          <p className="mt-1 text-sm text-gray-500">
+            {days === 1 ? shortDate(range.start, true) : `${shortDate(range.start, true)} – ${shortDate(range.end, true)}`}
+          </p>
         </div>
-        <div className="flex gap-2">
-          <button
-            type="button"
-            onClick={() => { setLoading(true); setReload((current) => current + 1); }}
-            className="inline-flex items-center gap-2 rounded-lg border border-gray-200 bg-white px-3 py-2 text-sm font-medium text-gray-700 hover:bg-gray-50"
-          >
-            <RefreshCw className="h-4 w-4" /> Refresh
-          </button>
-          <Link href="/admin/form-submissions" className="inline-flex items-center gap-2 rounded-lg bg-[#114A9F] px-3 py-2 text-sm font-medium text-white hover:bg-[#0b3c83]">
-            View submissions <ArrowRight className="h-4 w-4" />
-          </Link>
-        </div>
+        <Link
+          href="/admin/form-submissions"
+          className="inline-flex items-center gap-2 rounded-lg bg-[#114A9F] px-3 py-2 text-sm font-medium text-white hover:bg-[#0b3c83]"
+        >
+          View submissions <ArrowRight className="h-4 w-4" />
+        </Link>
       </header>
+
+      {/* One filter row; it scopes every figure below. */}
+      <section aria-label="Date range" className="flex flex-wrap items-center gap-3">
+        <div role="group" aria-label="Date range" className="inline-flex flex-wrap rounded-lg border border-gray-200 bg-white p-1">
+          {PRESETS.map((item) => (
+            <button
+              key={item.key}
+              type="button"
+              aria-pressed={preset === item.key}
+              onClick={() => choosePreset(item.key)}
+              className={`rounded-md px-3 py-1.5 text-sm font-medium transition-colors ${
+                preset === item.key ? "bg-[#114A9F] text-white" : "text-gray-600 hover:bg-gray-50"
+              }`}
+            >
+              {item.label}
+            </button>
+          ))}
+        </div>
+        {preset === "custom" && (
+          <div className="flex flex-wrap items-center gap-2">
+            <label className="sr-only" htmlFor="range-from">From</label>
+            <input
+              id="range-from"
+              type="date"
+              value={customStart}
+              max={customEnd || undefined}
+              onChange={(event) => setCustomStart(event.target.value)}
+              className="rounded-lg border border-gray-200 bg-white px-3 py-2 text-sm text-gray-800"
+            />
+            <span className="text-sm text-gray-400">to</span>
+            <label className="sr-only" htmlFor="range-to">To</label>
+            <input
+              id="range-to"
+              type="date"
+              value={customEnd}
+              min={customStart || undefined}
+              max={localDateValue(new Date())}
+              onChange={(event) => setCustomEnd(event.target.value)}
+              className="rounded-lg border border-gray-200 bg-white px-3 py-2 text-sm text-gray-800"
+            />
+            <button
+              type="button"
+              onClick={applyCustomRange}
+              className="inline-flex items-center gap-2 rounded-lg border border-gray-200 bg-white px-3 py-2 text-sm font-medium text-gray-700 hover:bg-gray-50"
+            >
+              <CalendarDays className="h-4 w-4" /> Apply
+            </button>
+          </div>
+        )}
+        <button
+          type="button"
+          onClick={() => { setRefreshing(true); setReload((current) => current + 1); }}
+          aria-label="Refresh"
+          title="Refresh"
+          className="ml-auto inline-flex items-center gap-2 rounded-lg border border-gray-200 bg-white px-3 py-2 text-sm font-medium text-gray-700 hover:bg-gray-50"
+        >
+          <RefreshCw className={`h-4 w-4 ${refreshing && loaded ? "animate-spin" : ""}`} /> Refresh
+        </button>
+        {rangeError && <p role="alert" className="w-full text-sm text-red-600">{rangeError}</p>}
+      </section>
 
       {error && <p role="alert" className="rounded-lg border border-red-200 bg-red-50 px-4 py-3 text-sm text-red-700">{error}</p>}
 
-      <section className="rounded-xl bg-white p-5 shadow-sm" aria-label="Filter enquiry dashboard by date">
-        <div className="flex flex-wrap items-center justify-between gap-4">
-          <div>
-            <h2 className="font-semibold text-gray-900">Enquiry activity</h2>
-            <p className="mt-1 text-xs text-gray-500">Showing {new Date(`${appliedRange.start}T00:00:00Z`).toLocaleDateString()} – {new Date(`${appliedRange.end}T00:00:00Z`).toLocaleDateString()}</p>
-          </div>
-          <div className="flex flex-wrap gap-2" role="group" aria-label="Quick date ranges">
-            {[["today", "Today"], ["week", "Last 7 days"], ["month", "Last 30 days"], ["year", "Last 12 months"]].map(([key, label]) => {
-              const range = rangeForPreset(key);
-              const active = appliedRange.start === range.start && appliedRange.end === range.end;
-              return <button key={key} type="button" onClick={() => choosePreset(key)} className={`rounded-lg px-3 py-2 text-sm font-medium ${active ? "bg-[#114A9F] text-white" : "border border-gray-200 text-gray-600 hover:bg-gray-50"}`}>{label}</button>;
-            })}
-          </div>
-        </div>
-        <div className="mt-4 flex flex-wrap items-end gap-3 border-t border-gray-100 pt-4">
-          <label className="grid gap-1 text-xs font-medium text-gray-500">From<input type="date" value={rangeStart} max={rangeEnd || undefined} onChange={(event) => setRangeStart(event.target.value)} className="rounded-lg border border-gray-200 px-3 py-2 text-sm text-gray-800" /></label>
-          <label className="grid gap-1 text-xs font-medium text-gray-500">To<input type="date" value={rangeEnd} min={rangeStart || undefined} max={dateInputValue(new Date())} onChange={(event) => setRangeEnd(event.target.value)} className="rounded-lg border border-gray-200 px-3 py-2 text-sm text-gray-800" /></label>
-          <button type="button" onClick={applyCustomRange} className="inline-flex items-center gap-2 rounded-lg border border-gray-200 px-3 py-2 text-sm font-medium text-gray-700 hover:bg-gray-50"><CalendarDays className="h-4 w-4" /> Apply dates</button>
-          {rangeError && <p role="alert" className="text-sm text-red-600">{rangeError}</p>}
-        </div>
-        <div className="mt-6">
-          {chartBuckets.length === 0 || summary.total === 0 ? <div className="flex h-44 items-center justify-center rounded-lg bg-gray-50 text-sm text-gray-500">No enquiries in this date range.</div> : (
-            <div className="flex h-44 items-end gap-1.5 overflow-x-auto px-1 pb-7" role="img" aria-label={`Enquiry counts by ${monthly ? "month" : "day"}`}>
-              {chartBuckets.map((item) => <div key={item.date} title={`${item.label}: ${item.count} enquiries`} className="group relative flex h-full min-w-2 flex-1 items-end justify-center">
-                <div className="w-full max-w-10 rounded-t bg-blue-500 transition-colors group-hover:bg-blue-700" style={{ height: `${Math.max(item.count ? 8 : 0, (item.count / maxChartCount) * 100)}%` }} />
-                {(chartBuckets.length <= 14 || monthly || chartBuckets.indexOf(item) % 5 === 0) && <span className="absolute -bottom-6 whitespace-nowrap text-[10px] text-gray-500">{item.label}</span>}
-              </div>)}
-            </div>
-          )}
-          <div className="mt-2 flex items-center gap-2 text-xs text-gray-500"><TrendingUp className="h-3.5 w-3.5 text-blue-600" /> {summary.total.toLocaleString()} enquiries in this range</div>
-        </div>
-      </section>
-
-      {loading ? <AdminLoader /> : (
-        <>
-          <section className="grid gap-4 sm:grid-cols-2 xl:grid-cols-5" aria-label="Submission totals by status">
-            <MetricCard title="All submissions" value={summary.total} accent="bg-blue-600" />
-            <MetricCard title="New" value={summary.statuses.new ?? 0} accent="bg-amber-500" />
-            <MetricCard title="In progress" value={summary.statuses.in_progress ?? 0} accent="bg-indigo-500" />
-            <MetricCard title="Contacted" value={summary.statuses.contacted ?? 0} accent="bg-cyan-600" />
-            <MetricCard title="Closed" value={summary.statuses.closed ?? 0} accent="bg-emerald-600" />
+      {!loaded ? <AdminLoader /> : (
+        // While new numbers load, the old ones stay in place, faded.
+        <div className={`flex flex-col gap-6 transition-opacity ${refreshing ? "opacity-60" : ""}`} aria-busy={refreshing}>
+          <section className="grid gap-4 sm:grid-cols-2 xl:grid-cols-4" aria-label="Key figures">
+            <StatTile
+              label="Enquiries"
+              value={summary.total.toLocaleString()}
+              footer={<Delta current={summary.total} previous={summary.previousTotal} periodName={periodName} />}
+            />
+            <StatTile
+              label="Awaiting reply"
+              value={(summary.statuses.new ?? 0).toLocaleString()}
+              footer={summary.total > 0
+                ? `${percent(summary.statuses.new ?? 0, summary.total)}% of enquiries are still new`
+                : "Nothing waiting"}
+            />
+            <StatTile
+              label="Picked up"
+              value={`${percent(handled, summary.total)}%`}
+              footer={`${handled.toLocaleString()} of ${summary.total.toLocaleString()} moved past "New"`}
+            />
+            <StatTile
+              label={monthly ? "Average per month" : "Average per day"}
+              value={(summary.total / Math.max(monthly ? buckets.length : days, 1)).toLocaleString(undefined, { maximumFractionDigits: 1 })}
+              footer={busiest ? `Busiest: ${busiest.longLabel} (${busiest.count})` : "No enquiries yet"}
+            />
           </section>
 
-          <section className="grid gap-5 xl:grid-cols-3">
-            <div className="rounded-xl bg-white p-5 shadow-sm">
-              <div className="mb-5 flex items-center justify-between">
-                <div>
-                  <h2 className="font-semibold text-gray-900">By category</h2>
-                  <p className="mt-1 text-xs text-gray-500">Submission purpose</p>
-                </div>
-                <Link href="/admin/form-submissions" className="text-sm font-medium text-[#114A9F] hover:underline">Open list</Link>
-              </div>
-              <div className="grid gap-4">
-                {FORM_CATEGORIES.map((category) => {
-                  const count = summary.categories[category] ?? 0;
-                  return (
-                    <div key={category}>
-                      <div className="mb-1.5 flex items-center justify-between text-sm">
-                        <span className="text-gray-700">{categoryLabels[category]}</span>
-                        <span className="font-medium text-gray-900">{count}</span>
-                      </div>
-                      <div className="h-2 overflow-hidden rounded-full bg-gray-100">
-                        <div className="h-full rounded-full bg-[#114A9F]" style={{ width: `${(count / maxCategoryCount) * 100}%` }} />
-                      </div>
-                    </div>
-                  );
-                })}
-              </div>
-            </div>
-
-            <div className="rounded-xl bg-white p-5 shadow-sm">
-              <div className="mb-5">
-                <h2 className="font-semibold text-gray-900">Top enquired products</h2>
-                <p className="mt-1 text-xs text-gray-500">Most requested products in this date range</p>
-              </div>
-              {summary.topProducts.length === 0 ? <p className="rounded-lg bg-gray-50 p-4 text-sm text-gray-500">No product names found in this range.</p> : <div className="grid gap-4">{summary.topProducts.map((product) => <div key={product.name}>
-                <div className="mb-1.5 flex items-center justify-between gap-3 text-sm"><span className="truncate text-gray-700" title={product.name}>{product.name}</span><span className="shrink-0 font-medium text-gray-900">{product.count}</span></div>
-                <div className="h-2 overflow-hidden rounded-full bg-gray-100"><div className="h-full rounded-full bg-emerald-500" style={{ width: `${(product.count / maxProductCount) * 100}%` }} /></div>
-              </div>)}</div>}
-            </div>
-
-            <div className="rounded-xl bg-white p-5 shadow-sm">
-              <div className="mb-5">
-                <h2 className="font-semibold text-gray-900">Top source pages</h2>
-                <p className="mt-1 text-xs text-gray-500">Pages with the most saved submissions</p>
-              </div>
-              {summary.topPages.length === 0 ? (
-                <p className="rounded-lg bg-gray-50 p-4 text-sm text-gray-500">No page data yet.</p>
-              ) : (
-                <div className="grid gap-4">
-                  {summary.topPages.map((item) => (
-                    <div key={item.pageUrl}>
-                      <div className="mb-1.5 flex items-center justify-between gap-3 text-sm">
-                        <a href={item.pageUrl} target="_blank" rel="noreferrer" title={item.pageUrl} className="truncate text-[#114A9F] hover:underline">
-                          {pagePath(item.pageUrl)}
-                        </a>
-                        <span className="shrink-0 font-medium text-gray-900">{item.count}</span>
-                      </div>
-                      <div className="h-2 overflow-hidden rounded-full bg-gray-100">
-                        <div className="h-full rounded-full bg-violet-500" style={{ width: `${(item.count / maxPageCount) * 100}%` }} />
-                      </div>
-                    </div>
-                  ))}
-                </div>
-              )}
-            </div>
-          </section>
-
-          <section className="overflow-hidden rounded-xl bg-white shadow-sm">
-            <div className="flex items-center justify-between gap-4 px-5 py-4">
-              <div>
-                <h2 className="font-semibold text-gray-900">Recent submissions</h2>
-                <p className="mt-1 text-xs text-gray-500">Latest 8 saved forms</p>
-              </div>
-              <Link href="/admin/form-submissions" className="text-sm font-medium text-[#114A9F] hover:underline">View all</Link>
-            </div>
-            {summary.recent.length === 0 ? (
-              <p className="border-t border-gray-100 px-5 py-8 text-center text-sm text-gray-500">No submissions yet.</p>
-            ) : (
-              <div className="overflow-x-auto">
-                <table className="w-full min-w-[750px] text-left text-sm">
-                  <thead className="bg-gray-50 text-xs uppercase tracking-wide text-gray-500">
-                    <tr>
-                      <th className="px-5 py-3">Contact</th>
-                      <th className="px-5 py-3">Category</th>
-                      <th className="px-5 py-3">Page</th>
-                      <th className="px-5 py-3">Submitted</th>
-                      <th className="px-5 py-3">Status</th>
-                    </tr>
+          <section className="rounded-xl bg-white p-5 shadow-sm">
+            <h2 className="font-semibold text-gray-900">Enquiries over time</h2>
+            <p className="mt-1 text-xs text-gray-500">Saved enquiries per {monthly ? "month" : "day"}</p>
+            <ColumnChart buckets={buckets} />
+            <details className="mt-3 text-sm">
+              <summary className="cursor-pointer text-xs font-medium text-[#114A9F]">View as table</summary>
+              <div className="mt-2 max-h-64 overflow-y-auto rounded-lg border border-gray-100">
+                <table className="w-full text-left text-sm">
+                  <thead className="sticky top-0 bg-gray-50 text-xs text-gray-500">
+                    <tr><th className="px-3 py-2 font-medium">{monthly ? "Month" : "Date"}</th><th className="px-3 py-2 text-right font-medium">Enquiries</th></tr>
                   </thead>
-                  <tbody>
-                    {summary.recent.map((item) => (
-                      <tr key={item._id} className="border-t border-gray-100">
-                        <td className="px-5 py-3">
-                          <p className="font-medium text-gray-900">{item.contact?.name || "Name not provided"}</p>
-                          <p className="text-xs text-gray-500">{item.contact?.email}</p>
-                        </td>
-                        <td className="px-5 py-3 text-gray-700">{categoryLabels[item.category]}</td>
-                        <td className="max-w-64 truncate px-5 py-3 text-gray-600" title={item.pageUrl}>{pagePath(item.pageUrl)}</td>
-                        <td className="whitespace-nowrap px-5 py-3 text-gray-600">{dateLabel(item.submittedAt)}</td>
-                        <td className="px-5 py-3">
-                          <span className={`rounded-full px-2.5 py-1 text-xs font-medium ${statusBadgeStyles[item.status]}`}>{statusLabels[item.status]}</span>
-                        </td>
+                  <tbody className="tabular-nums">
+                    {buckets.map((item) => (
+                      <tr key={item.key} className="border-t border-gray-100">
+                        <td className="px-3 py-1.5 text-gray-700">{item.longLabel}</td>
+                        <td className="px-3 py-1.5 text-right text-gray-900">{item.count}</td>
                       </tr>
                     ))}
                   </tbody>
                 </table>
               </div>
-            )}
+            </details>
           </section>
-        </>
+
+          <section className="grid gap-5 lg:grid-cols-2">
+            <div className="rounded-xl bg-white p-5 shadow-sm">
+              <h2 className="font-semibold text-gray-900">Follow-up status</h2>
+              <p className="mt-1 text-xs text-gray-500">Where this period&apos;s enquiries are now</p>
+              <StatusBar statuses={summary.statuses} total={summary.total} />
+            </div>
+            <div className="rounded-xl bg-white p-5 shadow-sm">
+              <h2 className="font-semibold text-gray-900">By type</h2>
+              <p className="mt-1 text-xs text-gray-500">What visitors asked for</p>
+              <RankedBars
+                empty="No enquiries in this range."
+                rows={FORM_CATEGORIES
+                  .map((category) => ({ key: category, label: categoryLabels[category], count: summary.categories[category] ?? 0 }))
+                  .sort((a, b) => b.count - a.count)}
+              />
+            </div>
+          </section>
+
+          <section className="grid gap-5 lg:grid-cols-2">
+            <div className="rounded-xl bg-white p-5 shadow-sm">
+              <h2 className="font-semibold text-gray-900">Top products</h2>
+              <p className="mt-1 text-xs text-gray-500">Products named most often in enquiries</p>
+              <RankedBars
+                empty="No product names in this range."
+                rows={summary.topProducts.map((item) => ({ key: item.name, label: item.name, count: item.count }))}
+              />
+            </div>
+            <div className="rounded-xl bg-white p-5 shadow-sm">
+              <h2 className="font-semibold text-gray-900">Top pages</h2>
+              <p className="mt-1 text-xs text-gray-500">Pages that sent the most enquiries</p>
+              <RankedBars
+                empty="No page data in this range."
+                rows={summary.topPages.map((item) => ({
+                  key: item.pageUrl,
+                  label: pagePath(item.pageUrl),
+                  href: item.pageUrl,
+                  count: item.count,
+                }))}
+              />
+            </div>
+          </section>
+        </div>
       )}
     </div>
   );
 }
 
-function MetricCard({ title, value, accent }: { title: string; value: number; accent: string }) {
+function StatTile({ label, value, footer }: { label: string; value: string; footer: ReactNode }) {
   return (
-    <article className="relative overflow-hidden rounded-xl bg-white p-5 shadow-sm">
-      <span className={`absolute inset-y-0 left-0 w-1 ${accent}`} />
-      <p className="text-sm text-gray-500">{title}</p>
-      <p className="mt-2 text-3xl font-semibold tracking-tight text-gray-900">{value.toLocaleString()}</p>
+    <article className="rounded-xl bg-white p-5 shadow-sm">
+      <p className="text-sm text-gray-500">{label}</p>
+      <p className="mt-2 text-3xl font-semibold tracking-tight text-gray-900">{value}</p>
+      <div className="mt-2 text-xs text-gray-500">{footer}</div>
     </article>
+  );
+}
+
+function Delta({ current, previous, periodName }: { current: number; previous: number; periodName: string }) {
+  if (previous === 0) {
+    return <span>{current > 0 ? `None in ${periodName}` : `None in ${periodName} either`}</span>;
+  }
+  const change = Math.round(((current - previous) / previous) * 100);
+  if (change === 0) {
+    return <span className="inline-flex items-center gap-1"><Minus className="h-3.5 w-3.5" aria-hidden /> Same as {periodName}</span>;
+  }
+  const up = change > 0;
+  const Icon = up ? ArrowUpRight : ArrowDownRight;
+  return (
+    <span className="inline-flex items-center gap-1">
+      <span className={`inline-flex items-center gap-0.5 font-medium ${up ? "text-[#006c10]" : "text-red-700"}`}>
+        <Icon className="h-3.5 w-3.5" aria-hidden />
+        {up ? "+" : "−"}{Math.abs(change)}%
+      </span>
+      vs {periodName} ({previous.toLocaleString()})
+    </span>
+  );
+}
+
+function ColumnChart({ buckets }: { buckets: { key: string; count: number; label: string; longLabel: string }[] }) {
+  const [active, setActive] = useState<number | null>(null);
+  const { top, ticks } = niceScale(Math.max(0, ...buckets.map((item) => item.count)));
+  const labelEvery = Math.max(1, Math.ceil(buckets.length / 8));
+  const hovered = active === null ? null : buckets[active];
+
+  return (
+    <div className="mt-5 flex gap-3">
+      {/* y-axis ticks */}
+      <div className="relative h-56 w-8 shrink-0 text-right text-[11px] tabular-nums text-gray-500" aria-hidden>
+        {ticks.map((tick) => (
+          <span key={tick} className="absolute right-0 -translate-y-1/2" style={{ bottom: `${(tick / top) * 100}%` }}>
+            {tick.toLocaleString()}
+          </span>
+        ))}
+      </div>
+      <div className="min-w-0 flex-1">
+        <div className="relative h-56">
+          {/* hairline gridlines; the zero line is the baseline */}
+          {ticks.map((tick) => (
+            <div
+              key={tick}
+              aria-hidden
+              className={`absolute inset-x-0 h-px ${tick === 0 ? "bg-[#c2c2c2]" : "bg-[#e7e7e7]"}`}
+              style={{ bottom: `${(tick / top) * 100}%` }}
+            />
+          ))}
+          <div className="absolute inset-0 flex items-end gap-0.5" role="list" aria-label="Enquiries per period">
+            {buckets.map((item, index) => (
+              <button
+                key={item.key}
+                type="button"
+                role="listitem"
+                aria-label={`${item.longLabel}: ${item.count} ${item.count === 1 ? "enquiry" : "enquiries"}`}
+                onPointerEnter={() => setActive(index)}
+                onPointerLeave={() => setActive(null)}
+                onFocus={() => setActive(index)}
+                onBlur={() => setActive(null)}
+                className="group flex h-full min-w-0 flex-1 cursor-default items-end justify-center rounded-sm outline-none focus-visible:bg-blue-50"
+              >
+                <span
+                  className="block w-full max-w-6 rounded-t-[4px] transition-opacity group-hover:opacity-80"
+                  style={{
+                    height: item.count ? `max(2px, ${(item.count / top) * 100}%)` : 0,
+                    backgroundColor: SERIES,
+                  }}
+                />
+              </button>
+            ))}
+          </div>
+          {hovered && active !== null && (
+            <div
+              role="status"
+              className="pointer-events-none absolute z-10 -translate-x-1/2 rounded-lg border border-black/10 bg-white px-3 py-2 shadow-md"
+              style={{
+                left: `${((active + 0.5) / buckets.length) * 100}%`,
+                bottom: `calc(${(hovered.count / top) * 100}% + 8px)`,
+              }}
+            >
+              <p className="text-base font-semibold text-gray-900">{hovered.count.toLocaleString()}</p>
+              <p className="whitespace-nowrap text-xs text-gray-500">{hovered.longLabel}</p>
+            </div>
+          )}
+        </div>
+        {/* x-axis labels */}
+        <div className="mt-2 flex gap-0.5 text-[11px] text-gray-500" aria-hidden>
+          {buckets.map((item, index) => (
+            <span key={item.key} className="min-w-0 flex-1 overflow-visible whitespace-nowrap text-center">
+              {index % labelEvery === 0 ? item.label : ""}
+            </span>
+          ))}
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function StatusBar({ statuses, total }: { statuses: DashboardSummary["statuses"]; total: number }) {
+  if (total === 0) {
+    return <p className="mt-5 rounded-lg bg-gray-50 p-4 text-sm text-gray-500">No enquiries in this range.</p>;
+  }
+  const parts = FORM_SUBMISSION_STATUSES.map((status) => ({ status, count: statuses[status] ?? 0 }));
+  return (
+    <div className="mt-5">
+      <div
+        className="flex h-7 gap-0.5"
+        role="img"
+        aria-label={parts.map((part) => `${statusLabels[part.status]}: ${part.count} (${percent(part.count, total)}%)`).join(", ")}
+      >
+        {parts.filter((part) => part.count > 0).map((part) => {
+          const share = percent(part.count, total);
+          return (
+            <div
+              key={part.status}
+              title={`${statusLabels[part.status]}: ${part.count} (${share}%)`}
+              className="flex items-center rounded-[4px] px-2 text-xs font-medium"
+              style={{ width: `${(part.count / total) * 100}%`, backgroundColor: statusColors[part.status].fill, color: statusColors[part.status].ink }}
+            >
+              {/* The share is printed only where it fits; the legend always has it. */}
+              {share >= 12 ? `${share}%` : ""}
+            </div>
+          );
+        })}
+      </div>
+      <ul className="mt-4 grid grid-cols-2 gap-x-6 gap-y-3">
+        {parts.map((part) => (
+          <li key={part.status} className="flex items-center justify-between gap-3 text-sm">
+            <span className="inline-flex items-center gap-2 text-gray-700">
+              <span aria-hidden className="h-2.5 w-2.5 rounded-sm" style={{ backgroundColor: statusColors[part.status].fill }} />
+              {statusLabels[part.status]}
+            </span>
+            <span className="tabular-nums text-gray-900">
+              {part.count.toLocaleString()} <span className="text-gray-500">· {percent(part.count, total)}%</span>
+            </span>
+          </li>
+        ))}
+      </ul>
+    </div>
+  );
+}
+
+function RankedBars({
+  rows,
+  empty,
+}: {
+  rows: { key: string; label: string; count: number; href?: string }[];
+  empty: string;
+}) {
+  const max = Math.max(1, ...rows.map((row) => row.count));
+  if (rows.every((row) => row.count === 0)) {
+    return <p className="mt-5 rounded-lg bg-gray-50 p-4 text-sm text-gray-500">{empty}</p>;
+  }
+  return (
+    <ul className="mt-5 grid gap-3.5">
+      {rows.map((row) => (
+        <li key={row.key}>
+          {row.href ? (
+            <a href={row.href} target="_blank" rel="noreferrer" title={row.href} className="block truncate text-sm text-[#114A9F] hover:underline">
+              {row.label}
+            </a>
+          ) : (
+            <p className="truncate text-sm text-gray-700" title={row.label}>{row.label}</p>
+          )}
+          {/* The value sits at the tip of its bar. */}
+          <div className="mt-1.5 flex items-center gap-2">
+            <div
+              className="h-2.5 shrink-0 rounded-r-[4px]"
+              style={{ width: row.count ? `max(2px, calc((100% - 3rem) * ${row.count / max}))` : 0, backgroundColor: SERIES }}
+            />
+            <span className="text-sm font-medium tabular-nums text-gray-900">{row.count.toLocaleString()}</span>
+          </div>
+        </li>
+      ))}
+    </ul>
   );
 }

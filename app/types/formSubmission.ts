@@ -58,7 +58,7 @@ export interface FormAnswer {
 
 export type FormAnswers = FormAnswer[];
 
-/** A visitor-uploaded file, stored privately in Dropbox (no public link). */
+/** A visitor-uploaded file, stored in Dropbox with a share link. */
 export interface FormAttachment {
   /** Field the file came from, e.g. "floorPlan". */
   field: string;
@@ -68,8 +68,10 @@ export interface FormAttachment {
   name: string;
   size: number;
   type: string;
-  /** Dropbox path; admins open it through a short-lived link. */
+  /** Dropbox path, used to delete the file or create its link. */
   path: string;
+  /** Dropbox share link. Older uploads have none; it is created when first opened. */
+  url?: string;
 }
 
 /** An internal note an admin adds to a submission. Never shown to visitors. */
@@ -82,7 +84,9 @@ export const FORM_NOTE_MAX_LENGTH = 2000;
 
 /** Limits for visitor file uploads, shared by the browser check and the API. */
 export const FORM_UPLOAD_MAX_FILES = 3;
-export const FORM_UPLOAD_MAX_BYTES = 10 * 1024 * 1024;
+// Vercel accepts requests up to about 4.5 MB, so all files together must stay under 4 MB.
+export const FORM_UPLOAD_MAX_BYTES = 4 * 1024 * 1024;
+export const FORM_UPLOAD_MAX_TOTAL_BYTES = 4 * 1024 * 1024;
 export const FORM_UPLOAD_EXTENSIONS = ["pdf", "png", "jpg", "jpeg", "webp", "heic", "dwg", "dxf"] as const;
 
 /** Shape of a saved public form submission. */

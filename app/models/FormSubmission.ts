@@ -29,6 +29,7 @@ const FormAttachmentSchema = new Schema<FormAttachment>(
     size: { type: Number, required: true },
     type: { type: String, default: "", trim: true },
     path: { type: String, required: true, trim: true },
+    url: { type: String, trim: true },
   },
   { _id: false },
 );

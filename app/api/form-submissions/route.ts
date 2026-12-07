@@ -6,12 +6,15 @@ import {
   FORM_UPLOAD_EXTENSIONS,
   FORM_UPLOAD_MAX_BYTES,
   FORM_UPLOAD_MAX_FILES,
+  FORM_UPLOAD_MAX_TOTAL_BYTES,
   type CreateFormSubmissionInput,
   type FormAnswer,
   type FormAttachment,
 } from "@/app/types/formSubmission";
 import { OPTIONAL_PHONE_FORM_KEYS, validateContact, validateNumericAnswers } from "@/app/lib/form-validation";
 import { deleteDropboxFile, uploadPrivateToDropbox } from "@/lib/utils/connectDropbox";
+import { getPublicDropboxLink } from "@/app/lib/form-attachments";
+import { fileMatchesExtension } from "@/app/lib/file-signature";
 import { clientIp, hitRateLimit, tooManyRequests } from "@/app/lib/rate-limit";
 
 // Generous limits per visitor IP: real enquiries never reach them, bots do.
@@ -19,6 +22,11 @@ const FORM_LIMIT = 12;
 const FORM_WINDOW_MS = 10 * 60 * 1000;
 const UPLOAD_LIMIT = 10;
 const UPLOAD_WINDOW_MS = 60 * 60 * 1000;
+
+// Largest request accepted, checked before the body is read: the files plus room
+// for the form answers and multipart overhead. Without files, answers only.
+const MAX_MULTIPART_BYTES = FORM_UPLOAD_MAX_TOTAL_BYTES + 512 * 1024;
+const MAX_JSON_BYTES = 1024 * 1024;
 
 type UploadInput = { field: string; label: string; file: File };
 type RequestBody = Partial<CreateFormSubmissionInput> & { files?: unknown };
@@ -48,7 +56,7 @@ async function readBody(request: NextRequest): Promise<{ body: RequestBody; uplo
   return { body, uploads };
 }
 
-function uploadErrors(uploads: UploadInput[]) {
+async function uploadErrors(uploads: UploadInput[]) {
   const errors: Record<string, string> = {};
   if (uploads.length > FORM_UPLOAD_MAX_FILES) {
     errors[uploads[0].field] = `Attach up to ${FORM_UPLOAD_MAX_FILES} files.`;
@@ -60,7 +68,14 @@ function uploadErrors(uploads: UploadInput[]) {
       errors[field] = `Upload a ${FORM_UPLOAD_EXTENSIONS.map((item) => item.toUpperCase()).join(", ")} file.`;
     } else if (file.size === 0 || file.size > FORM_UPLOAD_MAX_BYTES) {
       errors[field] = `Files must be ${FORM_UPLOAD_MAX_BYTES / (1024 * 1024)} MB or smaller.`;
+    } else if (!(await fileMatchesExtension(file, extension))) {
+      errors[field] = `This file does not look like a real ${extension.toUpperCase()} file. Please save or export it again and re-upload.`;
     }
+  }
+  const total = uploads.reduce((sum, { file }) => sum + file.size, 0);
+  if (Object.keys(errors).length === 0 && total > FORM_UPLOAD_MAX_TOTAL_BYTES) {
+    errors[uploads[uploads.length - 1].field] =
+      `Attached files must be ${FORM_UPLOAD_MAX_TOTAL_BYTES / (1024 * 1024)} MB or smaller in total.`;
   }
   return errors;
 }
@@ -103,8 +118,22 @@ export async function POST(request: NextRequest) {
         formLimit.retryAfterSeconds,
       );
     }
+    // Turn away oversized requests from their declared size, before reading them.
+    const isMultipart = (request.headers.get("content-type") ?? "").includes("multipart/form-data");
+    const declaredSize = Number(request.headers.get("content-length") ?? 0);
+    if (declaredSize > (isMultipart ? MAX_MULTIPART_BYTES : MAX_JSON_BYTES)) {
+      return NextResponse.json(
+        {
+          message: isMultipart
+            ? `Attached files must be ${FORM_UPLOAD_MAX_TOTAL_BYTES / (1024 * 1024)} MB or smaller in total.`
+            : "This form is too large to send.",
+        },
+        { status: 413 },
+      );
+    }
+
     // The site only sends multipart when files are attached.
-    if ((request.headers.get("content-type") ?? "").includes("multipart/form-data")) {
+    if (isMultipart) {
       const uploadLimit = await hitRateLimit(`form-upload:${ip}`, UPLOAD_LIMIT, UPLOAD_WINDOW_MS);
       if (!uploadLimit.allowed) {
         return tooManyRequests(
@@ -171,7 +200,7 @@ export async function POST(request: NextRequest) {
       );
     }
 
-    const fileErrors = uploadErrors(uploads);
+    const fileErrors = await uploadErrors(uploads);
     if (Object.keys(fileErrors).length > 0) {
       return NextResponse.json(
         {
@@ -192,7 +221,15 @@ export async function POST(request: NextRequest) {
             file,
             `/form-uploads/${month}/${Date.now()}-${crypto.randomUUID().slice(0, 8)}-${safeFileName(file.name)}`,
           );
+          let url: string;
+          try {
+            url = await getPublicDropboxLink(path);
+          } catch (error) {
+            await deleteDropboxFile(path).catch(() => {});
+            throw error;
+          }
           attachments.push({
+            url,
             field,
             label,
             name: cleanString(file.name, 255),

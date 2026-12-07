@@ -4,11 +4,11 @@ import { connectDB } from "@/lib/db/connect";
 import FormSubmission from "@/app/models/FormSubmission";
 import type { FormAttachment } from "@/app/types/formSubmission";
 import { verifyAdmin } from "@/lib/utils/verifyAdmin";
-import { getDropboxTemporaryLink } from "@/lib/utils/connectDropbox";
+import { getPublicDropboxLink } from "@/app/lib/form-attachments";
 
-// Visitor uploads are private in Dropbox. An admin opens one through this route,
-// which looks the file up by submission + position (never by a client-given path)
-// and redirects to a short-lived Dropbox link.
+// Opens a visitor upload: redirects to its Dropbox share link. Older uploads were
+// saved without a link, so one is created the first time they are opened and kept.
+// The file is looked up by submission + position, never by a client-given path.
 export async function GET(
   request: NextRequest,
   { params }: { params: Promise<{ id: string; index: string }> },
@@ -33,7 +33,11 @@ export async function GET(
       return NextResponse.json({ message: "Attachment not found" }, { status: 404 });
     }
 
-    const link = await getDropboxTemporaryLink(attachment.path);
+    let link = attachment.url;
+    if (!link) {
+      link = await getPublicDropboxLink(attachment.path);
+      await FormSubmission.updateOne({ _id: id }, { $set: { [`attachments.${position}.url`]: link } });
+    }
     const response = NextResponse.redirect(link);
     response.headers.set("Cache-Control", "no-store");
     return response;

@@ -739,7 +739,7 @@ export default function FormSubmissionsPage() {
                             <p className="text-xs text-gray-500">{displaySize(file.size)}</p>
                           </div>
                           <a
-                              href={`/api/admin/form-submissions/${selectedSubmission._id}/attachments/${index}`}
+                              href={file.url || `/api/admin/form-submissions/${selectedSubmission._id}/attachments/${index}`}
                               target="_blank"
                               rel="noreferrer"
                               className="inline-flex shrink-0 items-center gap-1.5 rounded-lg border border-gray-200 px-3 py-2 text-sm font-medium text-[#114A9F] hover:bg-gray-50"
@@ -749,7 +749,6 @@ export default function FormSubmissionsPage() {
                         </li>
                       ))}
                     </ul>
-                    <p className="mt-2 text-xs text-gray-500">Files are stored privately in Dropbox; each link works for a few hours.</p>
                   </section>
                 )}
 

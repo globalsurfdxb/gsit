@@ -9,6 +9,7 @@ import {
   FORM_UPLOAD_EXTENSIONS,
   FORM_UPLOAD_MAX_BYTES,
   FORM_UPLOAD_MAX_FILES,
+  FORM_UPLOAD_MAX_TOTAL_BYTES,
 } from "@/app/types/formSubmission";
 import {
   FormValidationError,
@@ -86,6 +87,11 @@ function validateUploads(uploads: FormUpload[]): FormFieldErrors {
       errors[field] = `Files must be ${FORM_UPLOAD_MAX_BYTES / (1024 * 1024)} MB or smaller.`;
     }
   }
+  const total = uploads.reduce((sum, { file }) => sum + file.size, 0);
+  if (Object.keys(errors).length === 0 && total > FORM_UPLOAD_MAX_TOTAL_BYTES) {
+    errors[uploads[uploads.length - 1].field] =
+      `Attached files must be ${FORM_UPLOAD_MAX_TOTAL_BYTES / (1024 * 1024)} MB or smaller in total.`;
+  }
   return errors;
 }
 
@@ -116,12 +122,31 @@ export async function submitFormElement(
   };
   if (Object.keys(fieldErrors).length > 0) throw new FormValidationError(fieldErrors);
 
-  return submitFormSubmission({
+  const result = await submitFormSubmission({
     ...metadata,
     pageUrl: window.location.href,
     contact,
     answers,
   }, uploads);
+  // Empty the fields, so the browser does not refill them when the visitor comes back.
+  form.reset();
+  return result;
+}
+
+/**
+ * Sends the visitor to the thank-you page. If they press Back, the browser may
+ * show this page exactly as they left it (back/forward cache), with the form still
+ * filled in and the button still "Submitting". Reloading it then starts every form fresh.
+ */
+function goToThankYouPage() {
+  window.addEventListener(
+    "pageshow",
+    (event) => {
+      if (event.persisted) window.location.reload();
+    },
+    { once: true },
+  );
+  window.location.assign("/thank-you");
 }
 
 export async function submitFormSubmission(
@@ -175,6 +200,6 @@ export async function submitFormSubmission(
   }
 
   const result = await response.json();
-  window.location.assign("/thank-you");
+  goToThankYouPage();
   return result;
 }
