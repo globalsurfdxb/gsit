@@ -20,15 +20,18 @@ export interface FeatureGridData {
     title: string;
     description: string;
     highlight?: boolean;
-    label?: string; // small uppercase line above an image card's title, e.g. "Share" (Clevertouch app cards)
+    label?: string; // small uppercase line above an image card's title, e.g. "Share" (Clevertouch app cards); on icon cards a blue line such as "Stage 1"
     outcome?: string; // icon cards: short result line with an arrow at the bottom, e.g. "Fewer trips to each room are needed."
     list?: { label: string; items: string[] };
+    badge?: { text: string; included?: boolean }; // icon cards: small pill after the title, e.g. "Optional" or green "Included" (Sophos pages)
   }[];
   imageFit?: "cover"; // image cards show a full-bleed photo instead of a contained product shot
   platforms?: { title: string; logos: PlatformKey[] }; // certified platform logos under the grid
   columns?: 2 | 4; // two or four cards per row on wide screens (default three)
   diagram?: { svg: string; label: string }; // inline SVG drawing above the cards; label is its text description
   note?: { title: string; text: string; icon?: string; button?: { text: string; href: string } }; // highlight box under the cards; icon and button optional
+  table?: { columns: string[]; rows: string[][] }; // table above the cards; the first cell of each row is bold (Sophos access points: power guide)
+  hover?: boolean; // icon cards tint and the icon fills blue on hover (Sophos category pages)
 }
 
 interface Props {
@@ -55,8 +58,40 @@ export default function FeatureGrid({ data, variant, subtitleClass }: Props) {
           />
         )}
 
+        {data.table && (
+          <div className="mt-52 overflow-x-auto">
+            <table className="w-full border-separate border-spacing-0 overflow-hidden rounded-2xl border border-[#efefef] bg-white text-left text-16">
+              <thead>
+                <tr>
+                  {data.table.columns.map((c) => (
+                    <th key={c} className="border-b border-[#efefef] bg-[#eef5ff] px-[22px] py-[18px] align-top font-medium text-primary">
+                      {c}
+                    </th>
+                  ))}
+                </tr>
+              </thead>
+              <tbody>
+                {data.table.rows.map((r, i) => (
+                  <tr key={r[0]}>
+                    {r.map((cell, j) => (
+                      <td
+                        key={j}
+                        className={`px-[22px] py-[18px] align-top ${i < data.table!.rows.length - 1 ? "border-b border-[#efefef]" : ""} ${
+                          j === 0 ? "font-medium text-[#111]" : "text-paragraph"
+                        }`}
+                      >
+                        {cell}
+                      </td>
+                    ))}
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        )}
+
         <div
-          className={`${diagram ? "mt-3" : "mt-52"} grid gap-3 md:grid-cols-2 ${
+          className={`${diagram ? "mt-3" : data.table ? "mt-6" : "mt-52"} grid gap-3 md:grid-cols-2 ${
             data.columns === 4 ? "min-[1100px]:grid-cols-4" : data.columns === 2 ? "" : "min-[1100px]:grid-cols-3"
           }`}
         >
@@ -99,12 +134,31 @@ export default function FeatureGrid({ data, variant, subtitleClass }: Props) {
               key={item.title}
               className={`flex min-w-0 flex-col gap-3.5 rounded-2xl border p-6 ${
                 item.highlight ? "border-[#efefef] bg-[#fcfcfc]" : "border-[#efefef] bg-[#fcfcfc]"
-              }`}
+              } ${data.hover ? "group transition-[border-color,background] duration-300 hover:border-[#c7d9fb] hover:bg-linear-to-b hover:from-[#f2f2f9] hover:to-[#f3f6ff]" : ""}`}
             >
-              <span className="grid size-11 place-items-center rounded-lg border border-[#ebf2fd] bg-[#eef5ff] text-primary">
+              <span
+                className={`grid size-11 place-items-center rounded-lg border border-[#ebf2fd] bg-[#eef5ff] text-primary ${
+                  data.hover ? "transition-colors duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:border-primary group-hover:bg-primary group-hover:text-white" : ""
+                }`}
+              >
                 <SvgIcon markup={item.icon ?? ""} className="size-5.5" />
               </span>
-              <h3 className="text-[20px] font-medium leading-[1.35] tracking-[-0.03em] text-[#111]">{item.title}</h3>
+              {item.label && <p className="mb-2 text-[14px] font-semibold text-primary">{item.label}</p>}
+              <h3 className="text-[20px] font-medium leading-[1.35] tracking-[-0.03em] text-[#111]">
+                {item.title}
+                {item.badge && (
+                  <>
+                    {" "}
+                    <span
+                      className={`inline-block whitespace-nowrap rounded-3xl border px-2.5 py-0.5 align-[3px] text-[12.5px] font-normal leading-[18px] tracking-normal ${
+                        item.badge.included ? "border-[#d4ecd9] bg-[#eef8f0] text-[#0a7a1e]" : "border-[#d7e6fb] bg-[#eef5ff] text-primary"
+                      }`}
+                    >
+                      {item.badge.text}
+                    </span>
+                  </>
+                )}
+              </h3>
               <p className="text-16 text-paragraph">{item.description}</p>
               {item.outcome && (
                 <p className="mt-auto flex items-start gap-2 border-t border-[#efefef] pt-3.5 text-16 text-primary">

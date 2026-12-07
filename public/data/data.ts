@@ -57,36 +57,16 @@ export const footerData = {
 // data/headerData.ts
 export const headerData = {
   logo: "/assets/images/logo.svg",
+  // dropdown: shows a chevron; its panel lists children (empty until the menu items are supplied)
   nav: [
-    {
-      label: "Company",
-      href: "/",
-      children: [],
-    },
-    {
-      label: "Services",
-      href: "/",
-      children: [],
-    },
-    {
-      label: "Solutions",
-      href: "/",
-      children: [],
-    },
-    {
-      label: "Product Store",
-      href: "/",
-      bold: true,
-      children: [],
-    },
-    {
-      label: "Insights",
-      href: "/",
-      children: [],
-    },
+    { label: "Solutions", href: "/", dropdown: true, children: [] as { label: string; href: string }[] },
+    { label: "Product & licensing", href: "/", dropdown: true, children: [] as { label: string; href: string }[] },
+    { label: "Case studies", href: "/", dropdown: false, children: [] as { label: string; href: string }[] },
+    { label: "Company", href: "/", dropdown: true, children: [] as { label: string; href: string }[] },
+    { label: "Contact", href: "/contact-it-services-dubai", dropdown: false, children: [] as { label: string; href: string }[] },
   ],
   cta: {
-    label: "Contact Us",
+    label: "Book a free IT assessment",
     href: "/contact-it-services-dubai",
   },
 };

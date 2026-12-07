@@ -19,6 +19,7 @@ export interface OverviewData {
   facts?: OverviewFact[];
   checks?: string[]; // tick list under the copy (MAXHUB pages); the photo then fills an equal-width column
   imagePosition?: string; // object-position of that photo, e.g. "45% center"
+  factsFirst?: boolean; // stat grid on the left on wide screens, still under the copy on phones (Sophos pages)
 }
 
 // Copy on the left; on the right either a stat grid (facts) or a product-in-room photo
@@ -29,7 +30,7 @@ export default function OverviewBlock({ data }: { data: OverviewData }) {
   return (
     <section className="bg-white py-82 rounded-2xl">
       <div
-        className={`container grid items-center gap-7 xl:gap-12 items-start ${
+        className={`container grid gap-7 xl:gap-12 ${data.factsFirst ? "items-center" : "items-start"} ${
           hasFacts
             ? "lg:grid-cols-2 lg:gap-14"
             : split
@@ -43,7 +44,7 @@ export default function OverviewBlock({ data }: { data: OverviewData }) {
             as="h2"
             text={data.heading}
             highlightLast={data.highlightLast}
-            className="home-banner-heading !text-[clamp(26px,1.7vw_+_12px,44px)] !leading-[1.2]"
+            className={`home-banner-heading !text-[clamp(26px,1.7vw_+_12px,44px)] !leading-[1.2] ${data.factsFirst ? "text-balance" : ""}`}
           />
           {data.paragraphs.map((p) => (
             <p key={p} className="max-w-[78ch] text-18 text-paragraph">
@@ -65,7 +66,7 @@ export default function OverviewBlock({ data }: { data: OverviewData }) {
         </div>
 
         {hasFacts ? (
-          <div className="grid grid-cols-2 gap-3">
+          <div className={`grid grid-cols-2 gap-3 ${data.factsFirst ? "lg:order-first" : ""}`}>
             {data.facts!.map((fact) => (
               <div
                 key={fact.label}

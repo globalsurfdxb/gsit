@@ -17,6 +17,7 @@ export interface EnquiryField {
   show: string[]; // tabs this field appears on
   full?: boolean; // span both columns
   empty?: string; // select: label of the blank first option
+  noEmpty?: boolean; // select: no blank first option; the value starts from `initial`
   options?: (string | EnquiryOption)[];
   groups?: { label: string; options: (string | EnquiryOption)[] }[]; // select: options in labelled groups (after any plain options)
   placeholder?: string;
@@ -37,7 +38,7 @@ export interface EnquiryTabsData {
   tag: string;
   heading: string;
   highlightLast: number;
-  steps: string[];
+  steps: (string | { title: string; text: string })[]; // a step with a title shows it bold above its text
   note: string;
   legend: string; // "What do you need?"
   tabs: EnquiryTab[];
@@ -51,6 +52,11 @@ export interface EnquiryTabsData {
   hidden?: Record<string, string>; // more hidden fields sent with the form, e.g. { product_page: "FortiSwitch 124G" }
   linkFields?: string[]; // fields a link can fill (enquiryHref fields option); a link that does not set one clears it
   glance?: { strong: string; text: string }; // optional line under the CTA note, e.g. "Fortinet Authorized Partner · ..."
+  // optional dark navy section (Sophos pages): intro line under the heading, a line of text and links under the steps, art under them
+  dark?: { sub?: string; links?: { text: string; href?: string }[]; art?: string; artSolid?: boolean; inline?: boolean }; // artSolid: softer edge fade (switch art); inline: heading lines run on in one line (Sophos category pages)
+  intro?: string; // optional paragraph under the heading (background-photo layout)
+  contacts?: { text: string; href: string }[]; // optional phone / email links under the steps (background-photo layout)
+  formSub?: string; // optional line under the form title
   image?: string; // optional background photo: the copy sits on a white fade and the form on a frosted card (AV consulting page)
   endpoint: string;
   submitText: string;
