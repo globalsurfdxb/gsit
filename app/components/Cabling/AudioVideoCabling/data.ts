@@ -40,9 +40,9 @@ const hero: FeatureItem = {
   description:
     "GS IT installs the cabling behind meeting rooms, boardrooms, video walls and audio systems: Cat6A, HDBaseT and AV-over-IP runs, table and floor boxes, speaker lines and the AV rack, labelled to your AV schematic and tested before the equipment arrives.",
   backgroundImage: audioVideoCablingAssets.heroDesktop,
-  backgroundImageAlt: "Audio video cabling installation in a meeting room",
+  backgroundImageAlt: "Audio and video cables with RCA, S-video and optical connectors",
   mobbanner: audioVideoCablingAssets.heroMobile,
-  mobbannerAlt: "Audio video cabling installation in a meeting room",
+  mobbannerAlt: "Audio and video cables with RCA, S-video and optical connectors",
   buttons: [
     {
       text: "Send your room layout",
@@ -76,7 +76,7 @@ const explainer = {
   } satisfies SectionHeaderData,
   image: audioVideoCablingAssets.explainer,
   imageMobile: audioVideoCablingAssets.explainerMobile,
-  imageAlt: "Cabling routed behind audio visual equipment",
+  imageAlt: "Audio and video cables with RCA, S-video and optical connectors",
   paragraphs: [
     "Audio video cabling is the cable, containment and termination that carries video, sound, control and power between displays, cameras, microphones, speakers and the AV rack. Most of it is now Cat6A inside walls and ceilings; HDMI and USB cover only the last few metres.",
     "Most AV faults that look like equipment problems, such as flickering screens, dropping cameras or humming speakers, start with a cable that is too long, too close to power or the wrong type.",
@@ -95,18 +95,20 @@ const explainer = {
     linkText: "audio visual solutions",
     href: "/audio-video-solutions",
   },
+  // Mobile copy: same content as desktop. The mobile layout links the
+  // "structured cabling services" phrase in the 2nd paragraph, so the first two
+  // desktop paragraphs are joined here.
   mobile: {
     header: {
-      tag: "The wired side of wireless",
-      heading: "Wi-Fi Is Wireless.\nThe Network Behind It Isn't.",
-      highlightLast: 5,
+      tag: "AV cabling explained",
+      heading: "Great AV Rooms Look Wireless.\nThe Cabling Is Just Hidden Well.",
+      highlightLast: 4,
       subhead:
-        "Every business access point needs a wired path back to the network. This service plans and installs that physical path.",
+        "Behind every clean meeting room is a set of runs, boxes and labels planned before the walls were finished.",
     },
     paragraphs: [
-      "A ceiling-mounted access point is only one part of a business Wi-Fi installation. Behind it are cable pathways, terminations, network-room connections and switching that must work together.",
-      "GS IT’s Wi-Fi cabling service focuses on the physical network layer: agreed access-point outlets, copper cabling, pathways, network-room terminations and required fibre uplinks. It sits within our structured cabling services in Dubai.",
-      "The cabling plan follows the agreed wireless design. Access-point positions should be coordinated with the floor plan, building materials, expected device density and the intended use of each area.",
+      "Audio video cabling is the cable, containment and termination that carries video, sound, control and power between displays, cameras, microphones, speakers and the AV rack. Most of it is now Cat6A inside walls and ceilings; HDMI and USB cover only the last few metres. Most AV faults that look like equipment problems, such as flickering screens, dropping cameras or humming speakers, start with a cable that is too long, too close to power or the wrong type.",
+      "GS IT cables new rooms during the fit-out, works to the AV integrator’s schematic, and re-cables rooms already in use. It sits within our structured cabling services.",
     ],
     links: {
       structuredCabling: {
@@ -115,7 +117,9 @@ const explainer = {
       },
     },
     callout: {
-      text: "A cabling installation provides the connection path to an access point. On its own it does not guarantee Wi-Fi coverage, remove radio interference or set wireless capacity; those also depend on the RF design, access-point capability, configuration and the environment.",
+      text: "AV design, equipment and programming are handled by our audio visual solutions team, or by your own integrator. This page covers the cabling the AV system runs on.",
+      linkText: "audio visual solutions",
+      href: "/audio-video-solutions",
     },
   },
 };
@@ -396,8 +400,8 @@ const handover = {
 const pricing: PricingSectionData = {
   header: {
     tag: "Cost & quotation",
-    heading: "What Affects AV Cabling Cost in Dubai?",
-    highlightLast: 3,
+    heading: "What Affects AV\nCabling Cost in Dubai?",
+    highlightLast: 4,
     subhead:
       "We price from your room layout or AV schematic, and the quotation lists rooms, runs, boxes and containment separately.",
   },
@@ -588,8 +592,8 @@ const contact = {
     "New fit-out, extra rooms or a room that keeps failing: share what you have and we will come back with a cabling plan and an itemised quote.",
   points: [
     "Room layout or AV schematic",
-    "AV rack or credenza location",
     "Display, camera and speaker positions",
+    "AV rack or credenza location",
     "Fit-out stage and target dates",
   ],
   button: {
