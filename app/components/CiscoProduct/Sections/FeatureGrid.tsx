@@ -23,6 +23,7 @@ export interface FeatureGridData {
     label?: string; // small uppercase line above an image card's title, e.g. "Share" (Clevertouch app cards)
     outcome?: string; // icon cards: short result line with an arrow at the bottom, e.g. "Fewer trips to each room are needed."
     list?: { label: string; items: string[] };
+    badge?: { text: string; included?: boolean }; // icon cards: small pill after the title, e.g. "Optional" or green "Included" (Sophos pages)
   }[];
   imageFit?: "cover"; // image cards show a full-bleed photo instead of a contained product shot
   platforms?: { title: string; logos: PlatformKey[] }; // certified platform logos under the grid
@@ -104,7 +105,21 @@ export default function FeatureGrid({ data, variant, subtitleClass }: Props) {
               <span className="grid size-11 place-items-center rounded-lg border border-[#ebf2fd] bg-[#eef5ff] text-primary">
                 <SvgIcon markup={item.icon ?? ""} className="size-5.5" />
               </span>
-              <h3 className="text-[20px] font-medium leading-[1.35] tracking-[-0.03em] text-[#111]">{item.title}</h3>
+              <h3 className="text-[20px] font-medium leading-[1.35] tracking-[-0.03em] text-[#111]">
+                {item.title}
+                {item.badge && (
+                  <>
+                    {" "}
+                    <span
+                      className={`inline-block whitespace-nowrap rounded-3xl border px-2.5 py-0.5 align-[3px] text-[12.5px] font-normal leading-[18px] tracking-normal ${
+                        item.badge.included ? "border-[#d4ecd9] bg-[#eef8f0] text-[#0a7a1e]" : "border-[#d7e6fb] bg-[#eef5ff] text-primary"
+                      }`}
+                    >
+                      {item.badge.text}
+                    </span>
+                  </>
+                )}
+              </h3>
               <p className="text-16 text-paragraph">{item.description}</p>
               {item.outcome && (
                 <p className="mt-auto flex items-start gap-2 border-t border-[#efefef] pt-3.5 text-16 text-primary">

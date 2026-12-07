@@ -1,0 +1,427 @@
+import type { SophosProductData } from "../Index";
+import { enquiryHref as enq } from "@/app/components/common/Sections/enquiry";
+import { sophosBadge, sophosEnquiry } from "./sophos-shared";
+
+// Links that open the quote form below
+const quoteHref = enq("new-deployment", { src: "Hero: Get a Quote" });
+const askUsHref = enq("new-deployment", { src: "Specs: Ask us" });
+
+// From the Sophos pages handoff: pages/store/endpoint-security/sophos/mobile/index.html
+export const mobile: SophosProductData = {
+  slug: "mobile",
+  seo: {
+    title: "Sophos Mobile in Dubai & UAE | Mobile Security | GS IT",
+    description: "Sophos Mobile in Dubai: manage and secure company and personal phones and tablets. Licensed, set up and supported by GS IT, a Sophos Gold Partner.",
+  },
+  name: "Sophos Mobile",
+  image: "/assets/images/sophos/products/sophos-mobile.webp",
+  category: { label: "Sophos Endpoint Security", href: "/sophos-endpoint-security" },
+  heroData: {
+    crumbs: [
+      { label: "GS IT Store" },
+      { label: "Endpoint Security" },
+      { label: "Sophos", brand: true },
+      { label: "Sophos Mobile" },
+    ],
+    image: { src: "/assets/images/sophos/products/sophos-mobile.webp", alt: "Sophos Mobile product visual" },
+    badge: sophosBadge,
+    tag: "Device Management & Threat Defense",
+    heading: ["Sophos", "Mobile"],
+    lead: "Manages company and personal phones and tablets, and protects them from phishing, risky apps and unsafe networks, from one console. Licensed and deployed in Dubai and across the UAE by GS IT.",
+    pills: ["MDM + mobile threat defense", "Company & BYOD", "Managed in Fusion"],
+    keys: [
+      { label: "Functions", value: "MDM and MTD" },
+      { label: "Ownership", value: "Corporate and BYOD" },
+      { label: "Threats", value: "Phishing, apps, networks" },
+      { label: "Apps & content", value: "Deploy and configure" },
+      { label: "Compliance", value: "Automated actions" },
+      { label: "Privacy", value: "Business data kept separate" },
+      { label: "Integrations", value: "Sophos XDR and MDR" },
+      { label: "Console", value: "Sophos Fusion" },
+    ],
+    summaryTitle: "In Short",
+    summary: [
+      { label: "Management", text: "devices, apps, content and policies in one place" },
+      { label: "Protection", text: "blocks phishing and risky websites" },
+      { label: "Privacy", text: "separates business and personal data" },
+      { label: "Response", text: "mobile threats visible in XDR and MDR" },
+    ],
+    quoteHref: quoteHref,
+    datasheet: "/assets/datasheets/sophos/Sophos_Mobile_Data_Sheet.pdf",
+  },
+  trust: [
+    {
+      icon: "<path d=\"M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6l8-3z\"/>",
+      title: "Genuine Sophos Licensing",
+      text: "Subscriptions issued through official Sophos channels",
+    },
+    {
+      icon: "<path d=\"M14.5 5.5a4 4 0 0 0 5 5L12 18l-3 3-3-3 3-3 7.5-7.5\"/>",
+      title: "Guided Rollout",
+      text: "Agents deployed and policies tuned with your team",
+    },
+    {
+      icon: "<path d=\"M9 14L4 9l5-5\"/><path d=\"M4 9h11a5 5 0 0 1 0 10h-3\"/>",
+      title: "Migration From Old Antivirus",
+      text: "Previous tools removed in a planned order",
+    },
+    {
+      icon: "<path d=\"M6 16V11a6 6 0 0 1 12 0v5l2 2H4l2-2z\"/><path d=\"M10 20a2 2 0 0 0 4 0\"/>",
+      title: "Renewal Tracking",
+      text: "Licenses and device counts reviewed before expiry",
+    },
+  ],
+  optionsData: {
+    tag: "Coverage Options",
+    heading: "Devices & Ownership Models",
+    highlightLast: 3,
+    subhead: "Set controls that match who owns each device and how your team works.",
+    columns: 4,
+    data: [
+      {
+        icon: "<rect x=\"5\" y=\"11\" width=\"14\" height=\"10\" rx=\"2\"/><path d=\"M8 11V8a4 4 0 0 1 8 0v3\"/>",
+        title: "Corporate-Owned Devices",
+        description: "Apply full controls, deploy apps and enforce compliance on company phones and tablets.",
+      },
+      {
+        icon: "<path d=\"M12 3l9 5-9 5-9-5 9-5z\"/><path d=\"M3 13l9 5 9-5\"/>",
+        title: "Personal Devices (BYOD)",
+        description: "Keep business apps and data separate while respecting user privacy.",
+      },
+      {
+        icon: "<path d=\"M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6l8-3z\"/>",
+        title: "Mobile Threat Defense",
+        description: "Detect malicious apps, phishing, risky sites and unsafe Wi-Fi connections.",
+      },
+      {
+        icon: "<circle cx=\"11\" cy=\"11\" r=\"6\"/><path d=\"M20 20l-4.5-4.5\"/>",
+        title: "XDR & MDR Integration",
+        description: "Send mobile detections to Sophos XDR or MDR for investigation and response.",
+      },
+    ],
+  },
+  capabilitiesData: {
+    tag: "Defense Layers",
+    heading: "Mobile Capability Overview",
+    highlightLast: 1,
+    subhead: "Each layer is managed in Sophos Fusion with the rest of your Sophos estate.",
+    items: [
+      {
+        icon: "<rect x=\"4\" y=\"4\" width=\"6\" height=\"6\"/><rect x=\"14\" y=\"4\" width=\"6\" height=\"6\"/><rect x=\"4\" y=\"14\" width=\"6\" height=\"6\"/><path d=\"M14 14h2v2M18 18h2v2M14 20h2\"/>",
+        title: "Fast Enrollment",
+        text: "Speeds up device enrollment and policy rollout across your mobile estate.",
+      },
+      {
+        icon: "<path d=\"M3 7l9-4 9 4-9 4-9-4z\"/><path d=\"M3 7v10l9 4 9-4V7\"/><path d=\"M12 11v10\"/>",
+        title: "App & Content Delivery",
+        text: "Deploy and configure business apps and content to the right users.",
+      },
+      {
+        icon: "<path d=\"M6 16V11a6 6 0 0 1 12 0v5l2 2H4l2-2z\"/><path d=\"M10 20a2 2 0 0 0 4 0\"/>",
+        title: "Compliance Automation",
+        text: "Takes automatic action when a device falls out of compliance.",
+      },
+      {
+        icon: "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18\"/>",
+        title: "Phishing & Web Protection",
+        text: "Blocks phishing and risky websites on phones and tablets.",
+      },
+      {
+        icon: "<path d=\"M2 18h3M7 14h3v4M12 10h3v8M17 6h3v12\"/>",
+        title: "Network Risk Detection",
+        text: "Flags unsafe network connections that could expose data.",
+      },
+      {
+        icon: "<path d=\"M7 18h10a4 4 0 0 0 .6-8A6 6 0 0 0 6 9.5 4.3 4.3 0 0 0 7 18z\"/>",
+        title: "One Console With Endpoints",
+        text: "Manage mobile devices next to Sophos-protected computers in Sophos Fusion.",
+      },
+    ],
+  },
+  fitData: {
+    tag: "Who It Suits",
+    heading: "For Mixed Company & Personal Phones",
+    highlightLast: 3,
+    factsFirst: true,
+    paragraphs: [
+      "Sophos Mobile suits organizations that issue company phones, allow personal devices, or both. You set controls for each ownership model from the same console.",
+      "It pairs device management with mobile threat defense, so phishing links, risky apps and unsafe Wi-Fi are caught on the device. Detections can feed Sophos XDR or MDR. Enrollment and policy rollout are fast, so new devices are protected quickly.",
+    ],
+    facts: [
+      { value: "2", label: "ownership models: corporate and BYOD" },
+      { value: "MDM", label: "and mobile threat defense in one product" },
+      { value: "1M+", label: "downloads of the Sophos Mobile app" },
+      { value: "1", label: "console with your endpoints", dark: true },
+    ],
+  },
+  specsData: {
+    tag: "Specifications",
+    heading: "Sophos Mobile in Detail",
+    highlightLast: 2,
+    subhead: "Details taken from Sophos product documentation, grouped by category.",
+    note: "Need a side-by-side with another model?",
+    noteLink: { text: "Ask us.", href: askUsHref },
+    datasheet: { text: "Sophos Mobile datasheet (PDF)", href: "/assets/datasheets/sophos/Sophos_Mobile_Data_Sheet.pdf" },
+    columns: [
+      [
+        {
+          title: "Management",
+          rows: [
+            { label: "Device management", value: "Devices, apps, content, policies and compliance" },
+            { label: "Ownership models", value: "Corporate-owned and personal (BYOD)" },
+            { label: "Enrollment", value: "Accelerated enrollment and policy deployment" },
+            { label: "Compliance", value: "Automated actions for non-compliant devices" },
+            { label: "Privacy", value: "Business data kept separate from personal information" },
+          ],
+        },
+        {
+          title: "Threat Defense",
+          rows: [
+            { label: "Web", value: "Blocks phishing and risky websites" },
+            { label: "Apps", value: "Detects malicious or unwanted apps" },
+            { label: "Networks", value: "Identifies risky network connections" },
+            { label: "Response", value: "Mobile detections available to Sophos XDR and Sophos MDR" },
+          ],
+        },
+      ],
+      [
+        {
+          title: "Platform",
+          rows: [
+            { label: "Console", value: "Sophos Fusion, with Sophos-protected endpoints" },
+            { label: "Product", value: "Mobile device management and mobile threat defense in one experience" },
+          ],
+        },
+      ],
+    ],
+    source: "Source: Sophos published specifications, Sophos Mobile solution brief. Features depend on operating system, configuration and license tier. We confirm entitlements with Sophos before you order.",
+  },
+  faqHeaderData: {
+    tag: "Customer Answers",
+    heading: "Common Questions on Sophos Mobile",
+    highlightLast: 3,
+    faqData: [
+      {
+        question: "Can Sophos Mobile manage personal phones?",
+        answer: "Yes. It supports BYOD programs with controls suited to personal devices, keeping business data separate from personal information so users keep their privacy. Users can see which data the company manages, which helps with acceptance.",
+      },
+      {
+        question: "Does Sophos Mobile protect against phishing?",
+        answer: "Yes. Its mobile threat defense blocks phishing and risky websites, detects malicious or unwanted apps and flags unsafe network connections. It protects users on any network, including public Wi-Fi in cafes and airports.",
+      },
+      {
+        question: "Can I push apps to company phones?",
+        answer: "Yes. You can deploy and configure business apps and content, and automate actions when a device falls out of compliance. New staff get the right apps automatically when their device enrolls.",
+      },
+      {
+        question: "Is it managed separately from our laptops?",
+        answer: "No. Sophos Mobile runs in Sophos Fusion, so mobile devices appear in the same console as your Sophos-protected computers. This gives one view of company devices and their security status.",
+      },
+      {
+        question: "Do mobile threats show up in XDR or MDR?",
+        answer: "Yes. Sophos lists detection and response for mobile threats through Sophos XDR and Sophos MDR. Analysts can then connect a phishing click on a phone with activity on a laptop.",
+      },
+      {
+        question: "How does GS IT roll out Sophos Mobile?",
+        answer: "We set up enrollment, build policies for company and personal devices and enroll a pilot group first. Then we extend the rollout to all users. Feedback from the pilot group shapes the final policies.",
+      },
+    ],
+  },
+  relatedData: {
+    tag: "More Protection",
+    heading: "Other Sophos Security Products",
+    highlightLast: 2,
+    subhead: "See which products work with this one or extend its coverage.",
+    items: [
+      {
+        title: "Sophos Endpoint",
+        text: "Prevention-first protection for devices",
+        image: "/assets/images/sophos/cards/sophos-endpoint-card.webp",
+        href: "/store/endpoint-security/sophos/endpoint",
+      },
+      {
+        title: "Sophos Workspace Protection",
+        text: "Browser-based protection for hybrid work",
+        image: "/assets/images/sophos/cards/sophos-workspace-protection-card.webp",
+        href: "/store/endpoint-security/sophos/workspace-protection",
+      },
+      {
+        title: "Sophos XDR",
+        text: "One view across endpoint, network and cloud",
+        image: "/assets/images/sophos/cards/sophos-xdr-card.webp",
+        href: "/store/endpoint-security/sophos/xdr",
+      },
+    ],
+  },
+  enquiry: sophosEnquiry({
+    page: "sophos-mobile",
+    product: "Sophos Mobile",
+    heading: "Get a Quote\nfor Sophos Mobile",
+    sub: "Tell us how many phones and tablets you manage, and who owns them.",
+    steps: [
+      "Tell us how many laptops, servers and mobiles you run.",
+      "We match the protection tier to your team and risk level.",
+      "You get a proposal with the rollout plan, timeline and quote.",
+    ],
+    links: [
+      { text: "Part of our range as a " },
+      { text: "Sophos Gold Partner in Dubai", href: "/sophos-partner-dubai" },
+      { text: ". See also our " },
+      { text: "cyber security services in Dubai", href: "/cyber-security" },
+      { text: "." },
+    ],
+    art: "/assets/images/sophos/sophos-quote-art-endpoint.webp",
+    tabs: [
+      { value: "new-deployment", label: "New deployment", title: "Request an Endpoint Security Quote" },
+      { value: "add-edr-xdr-or-mdr", label: "Add EDR, XDR or MDR", title: "Add Detection & Response" },
+      { value: "license-renewal", label: "License renewal", title: "Renew Your Sophos License" },
+      { value: "move-from-another-vendor", label: "Move from another vendor", title: "Plan Your Move to Sophos" },
+    ],
+    fields: [
+      {
+        name: "product",
+        label: "Product",
+        type: "select",
+        show: ["new-deployment"],
+        full: true,
+        empty: "Not sure yet",
+        options: [
+          "Sophos Endpoint",
+          "Sophos EDR",
+          "Sophos XDR",
+          "Sophos MDR",
+          "Sophos Workload Protection",
+          "Sophos Mobile",
+          "Sophos Workspace Protection",
+        ],
+      },
+      {
+        name: "devices",
+        label: "Number of devices",
+        type: "select",
+        show: ["new-deployment"],
+        options: ["Up to 25", "26 to 100", "101 to 500", "501 to 2,000", "Over 2,000"],
+      },
+      {
+        name: "managed",
+        label: "Who will run it?",
+        type: "select",
+        show: ["new-deployment"],
+        empty: "Not sure",
+        options: ["Our IT team", "Sophos MDR"],
+      },
+      {
+        name: "timeline",
+        label: "Timeline",
+        type: "select",
+        show: ["new-deployment"],
+        full: true,
+        empty: "Not sure yet",
+        options: ["Within a month", "In 1 to 3 months", "Later this year"],
+      },
+      {
+        name: "current",
+        label: "Sophos product in use",
+        type: "select",
+        show: ["add-edr-xdr-or-mdr"],
+        options: ["Sophos Endpoint", "Sophos EDR", "Sophos XDR"],
+      },
+      {
+        name: "target",
+        label: "Move to",
+        type: "select",
+        show: ["add-edr-xdr-or-mdr"],
+        empty: "Not sure yet",
+        options: ["Sophos EDR", "Sophos XDR", "Sophos MDR", "Sophos MDR Plus"],
+      },
+      {
+        name: "devices",
+        label: "Number of devices",
+        type: "select",
+        show: ["add-edr-xdr-or-mdr"],
+        options: ["Up to 25", "26 to 100", "101 to 500", "501 to 2,000", "Over 2,000"],
+      },
+      {
+        name: "timeline",
+        label: "Timeline",
+        type: "select",
+        show: ["add-edr-xdr-or-mdr"],
+        empty: "Not sure yet",
+        options: ["Within a month", "In 1 to 3 months", "Later this year"],
+      },
+      {
+        name: "product",
+        label: "Product",
+        type: "select",
+        show: ["license-renewal"],
+        empty: "Not sure yet",
+        options: [
+          "Sophos Endpoint",
+          "Sophos EDR",
+          "Sophos XDR",
+          "Sophos MDR",
+          "Sophos Workload Protection",
+          "Sophos Mobile",
+          "Sophos Workspace Protection",
+        ],
+      },
+      {
+        name: "devices",
+        label: "Number of devices",
+        type: "select",
+        show: ["license-renewal"],
+        options: ["Up to 25", "26 to 100", "101 to 500", "501 to 2,000", "Over 2,000"],
+      },
+      { name: "expiry", label: "License expiry date", type: "month", show: ["license-renewal"] },
+      {
+        name: "term",
+        label: "Term",
+        type: "select",
+        show: ["license-renewal"],
+        empty: "Not sure yet",
+        options: ["1 year", "3 years"],
+      },
+      {
+        name: "vendor",
+        label: "Antivirus or EDR in use",
+        type: "text",
+        show: ["move-from-another-vendor"],
+        placeholder: "e.g. the product you use today",
+      },
+      {
+        name: "product",
+        label: "Product",
+        type: "select",
+        show: ["move-from-another-vendor"],
+        empty: "Not sure yet",
+        options: [
+          "Sophos Endpoint",
+          "Sophos EDR",
+          "Sophos XDR",
+          "Sophos MDR",
+          "Sophos Workload Protection",
+          "Sophos Mobile",
+          "Sophos Workspace Protection",
+        ],
+      },
+      {
+        name: "devices",
+        label: "Number of devices",
+        type: "select",
+        show: ["move-from-another-vendor"],
+        options: ["Up to 25", "26 to 100", "101 to 500", "501 to 2,000", "Over 2,000"],
+      },
+      {
+        name: "timeline",
+        label: "Timeline",
+        type: "select",
+        show: ["move-from-another-vendor"],
+        empty: "Not sure yet",
+        options: ["Within a month", "In 1 to 3 months", "Later this year"],
+      },
+    ],
+    initial: { product: "Sophos Mobile" },
+    messagePlaceholder: "Operating systems, servers, cloud platforms, current antivirus",
+    smallText: "Our team will review your request and reply with next steps.",
+  }),
+};

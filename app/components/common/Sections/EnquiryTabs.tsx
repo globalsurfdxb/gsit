@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef, useState, type FormEvent } from "react";
+import { Fragment, useEffect, useRef, useState, type FormEvent } from "react";
 import { ArrowRight, CheckCircle2, ChevronDown } from "lucide-react";
 import SectionTag from "@/app/components/common/SectionTag";
 import HeadingTag from "@/app/components/common/HeadingTag";
@@ -46,6 +46,7 @@ export default function EnquiryTabs({ data, id = "start" }: { data: EnquiryTabsD
 
   const current = data.tabs.find((t) => t.value === tab)!;
   const photo = !!data.image; // background-photo layout
+  const dark = data.dark; // dark navy layout
   const fields = data.fields.filter(
     (f) =>
       f.show.includes(tab) &&
@@ -186,7 +187,7 @@ export default function EnquiryTabs({ data, id = "start" }: { data: EnquiryTabsD
               onChange={(e) => set(f.name, e.target.value)}
               className={`${input} cursor-pointer appearance-none pr-10`}
             >
-              <option value="">{f.empty ?? "Select"}</option>
+              {!f.noEmpty && <option value="">{f.empty ?? "Select"}</option>}
               {(f.options ?? []).map(opt).filter((o) => visible(o, tab)).map((o) => (
                 <option key={o.label} value={val(o)}>
                   {o.label}
@@ -238,7 +239,7 @@ export default function EnquiryTabs({ data, id = "start" }: { data: EnquiryTabsD
     <section
       id={id}
       aria-labelledby={`${id}-heading`}
-      className={`scroll-mt-8 rounded-2xl bg-white py-82 ${photo ? "relative isolate overflow-hidden" : ""}`}
+      className={`scroll-mt-8 rounded-2xl py-82 ${dark ? "bg-[#000c27] text-white" : "bg-white"} ${photo ? "relative isolate overflow-hidden" : ""}`}
     >
       {photo && (
         <>
@@ -249,6 +250,51 @@ export default function EnquiryTabs({ data, id = "start" }: { data: EnquiryTabsD
       )}
       <div className="container grid items-start gap-8 lg:grid-cols-[1fr_1.2fr] lg:gap-14">
         {/* CTA copy */}
+        {dark ? (
+          <div className="flex flex-col gap-4 lg:sticky lg:top-8">
+            <div className="flex gap-2">
+              <span aria-hidden="true" className="relative top-2 size-2.5 min-w-2.5 bg-[#7fb2ff]" />
+              <span className="text-[12px] uppercase leading-[2.167] text-[#c9d5ee] md:text-18 md:leading-[1.6255] lg:leading-[1.625] 3xl:leading-[1.445]">{data.tag}</span>
+            </div>
+            <h2 id={`${id}-heading`} className="home-banner-heading">
+              {data.heading.split("\n").map((line, i) => (
+                <span key={i} className={`block ${i > 0 ? "text-[#7fb2ff]" : "text-white"}`}>{line.trim()}</span>
+              ))}
+            </h2>
+            {dark.sub && <p className="text-18 !leading-[1.45] text-[#d3dcf0]">{dark.sub}</p>}
+            <ol className="mt-2 grid list-none gap-2.5 p-0">
+              {data.steps.map((step, i) => (
+                <li key={i} className="grid grid-cols-[28px_1fr] items-start gap-3 text-[15.5px] leading-[1.45] text-[#d3dcf0]">
+                  <b className="grid size-7 place-items-center rounded-lg bg-primary text-[13px] font-medium text-white">{i + 1}</b>
+                  <span>{step}</span>
+                </li>
+              ))}
+            </ol>
+            {data.note && <p className="text-[14.5px] text-[#d3dcf0]">{data.note}</p>}
+            {dark.links && (
+              <p className="mt-1 text-[14px] leading-[21px] text-white/70">
+                {dark.links.map((l, i) =>
+                  l.href ? (
+                    <a key={i} href={l.href} className="text-white underline underline-offset-[3px]">{l.text}</a>
+                  ) : (
+                    <Fragment key={i}>{l.text}</Fragment>
+                  ),
+                )}
+              </p>
+            )}
+            {dark.art && (
+              <div
+                aria-hidden="true"
+                className={`mx-auto mt-5 hidden aspect-[900/603] w-full max-w-[520px] bg-cover bg-center lg:block ${
+                  dark.artSolid
+                    ? "[mask-image:radial-gradient(ellipse_50%_50%_at_50%_50%,#000_72%,transparent_100%)]"
+                    : "[mask-image:radial-gradient(ellipse_50%_50%_at_50%_50%,#000_52%,transparent_100%)]"
+                }`}
+                style={{ backgroundImage: `url('${dark.art}')` }}
+              />
+            )}
+          </div>
+        ) : (
         <div className="grid gap-4 lg:sticky lg:top-8">
           <SectionTag text={data.tag} />
           <div id={`${id}-heading`}>
@@ -291,6 +337,7 @@ export default function EnquiryTabs({ data, id = "start" }: { data: EnquiryTabsD
             </>
           )}
         </div>
+        )}
 
         {/* Form card */}
         <div

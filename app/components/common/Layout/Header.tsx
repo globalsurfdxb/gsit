@@ -8,7 +8,22 @@ import { headerData } from "@/public/data/data";
 import CustomButton from "@/app/components/common/CustomButton";
 import { Search } from 'lucide-react';
 import { useLenis } from "@/app/components/common/Layout/LenisProvider";
+import { usePathname } from "next/navigation";
+import Breadcrumb, { type Crumb } from "@/app/components/common/Breadcrumb";
 
+// Breadcrumb from the URL: Home, then one crumb per path segment ("-" shown as a space).
+// Each crumb links to the path up to that segment; the last one is the current page (no link). None on the home page.
+function crumbsFor(pathname: string): Crumb[] | null {
+  const parts = pathname.split("/").filter(Boolean);
+  if (!parts.length) return null;
+  return [
+    { label: "Home", href: "/" },
+    ...parts.map((part, i) => ({
+      label: decodeURIComponent(part).replace(/-/g, " "),
+      href: i < parts.length - 1 ? `/${parts.slice(0, i + 1).join("/")}` : undefined,
+    })),
+  ];
+}
 // capsule spacing values, in px — { top-margin, side-margin } per state
 const SPACING = {
   top: { mobile: { mt: 24, mx: 16 }, desktop: { mt: 32, mx: 32 } },   // "mt-6 mx-4" / "lg:mt-8 lg:mx-8"
@@ -16,6 +31,8 @@ const SPACING = {
 };
 
 export default function Header() {
+  const pathname = usePathname();
+  const crumbs = crumbsFor(pathname);
   const [scrolled, setScrolled] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
   const [hidden, setHidden] = useState(false);
@@ -226,6 +243,8 @@ export default function Header() {
                   </div>
                 </div>
               </div>
+
+              {/* {crumbs && <Breadcrumb crumbs={crumbs} />} */}
             </motion.div>
           </motion.div>
         </motion.header>
