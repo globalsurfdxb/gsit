@@ -12,6 +12,13 @@ import {
 } from "@/app/types/formSubmission";
 import { OPTIONAL_PHONE_FORM_KEYS, validateContact, validateNumericAnswers } from "@/app/lib/form-validation";
 import { deleteDropboxFile, uploadPrivateToDropbox } from "@/lib/utils/connectDropbox";
+import { clientIp, hitRateLimit, tooManyRequests } from "@/app/lib/rate-limit";
+
+// Generous limits per visitor IP: real enquiries never reach them, bots do.
+const FORM_LIMIT = 12;
+const FORM_WINDOW_MS = 10 * 60 * 1000;
+const UPLOAD_LIMIT = 10;
+const UPLOAD_WINDOW_MS = 60 * 60 * 1000;
 
 type UploadInput = { field: string; label: string; file: File };
 type RequestBody = Partial<CreateFormSubmissionInput> & { files?: unknown };
@@ -87,6 +94,26 @@ function isAnswer(value: unknown): value is FormAnswer {
 
 export async function POST(request: NextRequest) {
   try {
+    // Checked before the body is read, so a flood is turned away cheaply.
+    const ip = clientIp(request);
+    const formLimit = await hitRateLimit(`form:${ip}`, FORM_LIMIT, FORM_WINDOW_MS);
+    if (!formLimit.allowed) {
+      return tooManyRequests(
+        (wait) => `You have sent several forms in a short time. Please try again in ${wait}.`,
+        formLimit.retryAfterSeconds,
+      );
+    }
+    // The site only sends multipart when files are attached.
+    if ((request.headers.get("content-type") ?? "").includes("multipart/form-data")) {
+      const uploadLimit = await hitRateLimit(`form-upload:${ip}`, UPLOAD_LIMIT, UPLOAD_WINDOW_MS);
+      if (!uploadLimit.allowed) {
+        return tooManyRequests(
+          (wait) => `You have uploaded several files recently. Please try again in ${wait}, or send the form without the file.`,
+          uploadLimit.retryAfterSeconds,
+        );
+      }
+    }
+
     const parsed = await readBody(request);
     if (!parsed) {
       return NextResponse.json({ message: "Invalid form upload" }, { status: 400 });

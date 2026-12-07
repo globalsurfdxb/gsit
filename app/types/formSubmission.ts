@@ -72,6 +72,14 @@ export interface FormAttachment {
   path: string;
 }
 
+/** An internal note an admin adds to a submission. Never shown to visitors. */
+export interface FormNote {
+  text: string;
+  createdAt: Date;
+}
+
+export const FORM_NOTE_MAX_LENGTH = 2000;
+
 /** Limits for visitor file uploads, shared by the browser check and the API. */
 export const FORM_UPLOAD_MAX_FILES = 3;
 export const FORM_UPLOAD_MAX_BYTES = 10 * 1024 * 1024;
@@ -88,6 +96,8 @@ export interface FormSubmission {
   answers: FormAnswers;
   /** Files uploaded with the form, if any. Missing on records saved before uploads existed. */
   attachments?: FormAttachment[];
+  /** Internal team notes, oldest first. Missing on records saved before notes existed. */
+  notes?: FormNote[];
   status: FormSubmissionStatus;
   submittedAt: Date;
   updatedAt: Date;

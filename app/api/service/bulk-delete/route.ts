@@ -1,8 +1,13 @@
 import { NextRequest, NextResponse } from "next/server";
+import { verifyAdmin } from "@/lib/utils/verifyAdmin";
 import { connectDB } from "@/lib/db/connect";
 import Service from "@/app/models/Service";
 
 export async function POST(req: NextRequest) {
+  if (!(await verifyAdmin(req))) {
+    return NextResponse.json({ message: "Unauthorized" }, { status: 401 });
+  }
+
   try {
     const { ids } = await req.json();
 

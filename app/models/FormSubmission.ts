@@ -1,6 +1,6 @@
 import mongoose, { Schema } from "mongoose";
-import type { FormAnswer, FormAttachment, FormContact, FormSubmission as FormSubmissionType } from "@/app/types/formSubmission";
-import { FORM_KEY_CATEGORIES, FORM_SUBMISSION_STATUSES } from "@/app/types/formSubmission";
+import type { FormAnswer, FormAttachment, FormContact, FormNote, FormSubmission as FormSubmissionType } from "@/app/types/formSubmission";
+import { FORM_KEY_CATEGORIES, FORM_NOTE_MAX_LENGTH, FORM_SUBMISSION_STATUSES } from "@/app/types/formSubmission";
 
 const FormContactSchema = new Schema<FormContact>(
   {
@@ -33,6 +33,14 @@ const FormAttachmentSchema = new Schema<FormAttachment>(
   { _id: false },
 );
 
+const FormNoteSchema = new Schema<FormNote>(
+  {
+    text: { type: String, required: true, trim: true, maxlength: FORM_NOTE_MAX_LENGTH },
+    createdAt: { type: Date, default: Date.now },
+  },
+  { _id: false },
+);
+
 const FormSubmissionSchema = new Schema<FormSubmissionType>(
   {
     category: {
@@ -52,6 +60,7 @@ const FormSubmissionSchema = new Schema<FormSubmissionType>(
     contact: { type: FormContactSchema, default: () => ({}) },
     answers: { type: [FormAnswerSchema], default: [] },
     attachments: { type: [FormAttachmentSchema], default: [] },
+    notes: { type: [FormNoteSchema], default: [] },
     status: {
       type: String,
       enum: FORM_SUBMISSION_STATUSES,

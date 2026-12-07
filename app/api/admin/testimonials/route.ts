@@ -1,8 +1,13 @@
 import { NextRequest, NextResponse } from "next/server";
+import { verifyAdmin } from "@/lib/utils/verifyAdmin";
 import { connectDB } from "@/lib/db/connect";
 import Testimonial from "@/app/models/Testimonial";
 
 export async function GET(req: NextRequest) {
+  if (!(await verifyAdmin(req))) {
+    return NextResponse.json({ message: "Unauthorized" }, { status: 401 });
+  }
+
   try {
     await connectDB();
 
@@ -39,6 +44,10 @@ export async function GET(req: NextRequest) {
 }
 
 export async function POST(req: NextRequest) {
+  if (!(await verifyAdmin(req))) {
+    return NextResponse.json({ message: "Unauthorized" }, { status: 401 });
+  }
+
   try {
     const body = await req.json();
     await connectDB();
