@@ -35,7 +35,7 @@ const arrowIcon = "/assets/images/icons/fullarrow.svg";
 const links = {
   cctvInstallation: "/cctv-installation-and-maintenance",
   siraApproval: "#",
-  cctvAmc: "#",
+  cctvAmc: "/cctv-amc-services-dubai",
   structuredCabling: "/structured-cabling",
 };
 
@@ -48,9 +48,11 @@ const hero: FeatureItem = {
   description:
     "GS IT plans, installs and tests the cabling behind business CCTV: solid-copper runs to every camera, concealed and labelled routes, PoE and UPS at the recorder, and fibre for cameras beyond copper distance.",
   backgroundImage: cctvCablingAssets.heroDesktop,
-  backgroundImageAlt: "CCTV camera cabling installation",
+  backgroundImageAlt:
+    "Security camera mounted in front of a network rack with yellow fibre patch cords",
   mobbanner: cctvCablingAssets.heroMobile,
-  mobbannerAlt: "CCTV camera cabling installation",
+  mobbannerAlt:
+    "Security camera mounted in front of a network rack with yellow fibre patch cords",
   buttons: [
     {
       text: "Send your camera layout",
@@ -85,7 +87,7 @@ const explainer = {
   } satisfies SectionHeaderData,
   image: cctvCablingAssets.explainer,
   imageMobile: cctvCablingAssets.explainerMobile,
-  imageAlt: "CCTV camera and cabling",
+  imageAlt: "CCTV camera beside network switches with blue and yellow patch cables",
   paragraphs: [
     "CCTV cabling is the cable network that carries video, power and control between each camera and the recorder. On an IP system that means one solid-copper Cat6 or better run per camera, terminated at a patch panel and PoE switch, with fibre for cameras too far away for copper.",
     "In Dubai, the cabling is part of what SIRA audits before a security system is certified. Under-spec cable, visible wiring or missing labels can hold up certification even when the cameras themselves are approved models.",
@@ -188,8 +190,8 @@ const siraRules = {
   diagram: {
     ariaLabel:
       "Isometric cut-away of a small commercial ground floor. Ceiling dome cameras in reception, the office and the stock room each have their own copper cable run through the ceiling tray to the CCTV room. A wall camera on the outside corner is fed through metal conduit. A pole-mounted PTZ camera in the car park is reached by fibre in an underground duct to a field cabinet. In the CCTV room, the rack holds the patch panel, PoE switch, recorder and UPS, and each cable carries a label at both ends.",
-    figureTitle: "Illustrative floor plan",
-    figureSubtitle: "Camera locations · cable routes",
+    figureTitle: "Illustrative site",
+    figureSubtitle: "Camera runs + CCTV rack",
     allLabel: "All cabling",
     legend: [
       { key: "camera", label: "Camera" },
@@ -204,7 +206,7 @@ const siraRules = {
       id: "1",
       number: "01",
       title: "Indoor cameras",
-      chip: "Indoor cameras",
+      chip: "Indoor",
       description:
         "Each camera gets its own solid-copper Cat6 or better run, concealed above the ceiling, in the wall or in plastic conduit. SIRA does not accept copper-clad aluminium or copper-coated steel, and visible wiring is avoided.",
     },
@@ -220,13 +222,13 @@ const siraRules = {
       id: "3",
       number: "03",
       title: "CCTV rack & power",
-      chip: "CCTV rack & power",
+      chip: "Rack & power",
       description:
         "Every cable is labelled at both ends with its camera ID. The recorder, PoE switch and cameras run on a UPS that keeps the system recording for at least 30 minutes in a power cut.",
     },
   ],
   rules: {
-    title: "Re-cabling existing CCTV",
+    title: "The rules at a glance",
     source:
       "Source: SIRA Preventive Systems Manual, Administrative Resolution No. 13 of 2025",
     items: [
@@ -256,7 +258,7 @@ const cableBySystem = {
   rows: [
     {
       image: cctvCablingAssets.cableBySystem.ipCameras,
-      imageAlt: "IP CCTV camera",
+      imageAlt: "IP camera pigtail with RJ45 network and DC power connectors",
       signal: "IP cameras",
       cabling:
         "Cat6 or Cat6A solid copper, one run per camera, PoE from the switch. Cat6A for PTZ and high-power cameras or long runs near the limit.",
@@ -265,7 +267,7 @@ const cableBySystem = {
     },
     {
       image: cctvCablingAssets.cableBySystem.fibreLinks,
-      imageAlt: "Fibre optic cable links",
+      imageAlt: "Armoured fibre optic cable with coloured fibres",
       signal: "Fibre links",
       cabling:
         "Single-mode or multimode fibre from the CCTV rack to field cabinets in car parks, perimeters and other buildings.",
@@ -274,7 +276,7 @@ const cableBySystem = {
     },
     {
       image: cctvCablingAssets.cableBySystem.analogueCoax,
-      imageAlt: "Coaxial cable with BNC connectors",
+      imageAlt: "Coaxial cables with copper cores and braided shields",
       signal: "Existing analogue / HD-over-coax",
       cabling:
         "75-ohm all-copper coax with crimp BNC connectors, kept where it tests well and reused with HD-over-coax or Ethernet-over-coax.",
@@ -484,7 +486,7 @@ const relatedServices = {
       href: "/cctv-cabling",
     },
     {
-      category: "After care",
+      category: "Aftercare",
       title: "CCTV AMC",
       description: "Preventive visits and repairs through the year.",
       href: links.cctvAmc,
@@ -636,8 +638,8 @@ const contact = {
     "Outdoor, car-park or lift cameras",
   ],
   button: {
-    text: "Send your room layout",
-    href: "mailto:hello@gs-it.ae?subject=CCTV%20cabling%20camera%20layout",
+    text: "Send your layout",
+    href: "mailto:hello@gs-it.ae?subject=CCTV%20cabling%20-%20camera%20layout",
   },
   phone: "+971 4 578 6518",
   phoneHref: "tel:+97145786518",

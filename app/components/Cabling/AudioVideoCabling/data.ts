@@ -592,8 +592,10 @@ const contact = {
     "New fit-out, extra rooms or a room that keeps failing: share what you have and we will come back with a cabling plan and an itemised quote.",
   points: [
     "Room layout or AV schematic",
-    "Display, camera and speaker positions",
+    // Listed column by column (the CTA grid fills top-to-bottom), so on screen
+    // it reads row by row like the HTML: layout | positions, rack | fit-out.
     "AV rack or credenza location",
+    "Display, camera and speaker positions",
     "Fit-out stage and target dates",
   ],
   button: {
