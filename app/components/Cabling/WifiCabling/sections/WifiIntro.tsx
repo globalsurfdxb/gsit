@@ -53,7 +53,6 @@ function Paragraph({ p }: { p: RichParagraph }) {
  */
 export default function WifiIntro({ data }: { data: WifiIntroData }) {
 
-  console.log(data.image, "data.imageMobile");
   return (
     <section id="overview" className="relative isolate overflow-hidden rounded-2xl bg-white">
       {/* Desktop photo: a full-width image with the access point on the right and its own

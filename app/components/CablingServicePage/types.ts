@@ -17,6 +17,8 @@ export interface WhyReason {
   description: string;
   /** Optional: a phrase inside `description` rendered as a link. */
   link?: { text: string; href: string };
+  /** Optional: several linked phrases inside `description`. */
+  links?: { text: string; href: string }[];
 }
 
 export interface TestimonialItem {

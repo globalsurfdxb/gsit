@@ -64,7 +64,7 @@ function CenterCard({ node }: { node: RelatedNode }) {
               <Image src={CENTER_GLOW} alt="" fill unoptimized />
             </div>
           </div> */}
-          <Image src={node.image} alt={node.title || node.category} fill sizes="193px" className="relative object-cover" />
+          <Image src={node.image} alt={node.title || node.category} fill sizes="193px" className="relative object-fit" />
         </div>
       )}
       <div className="flex flex-col items-center gap-4">

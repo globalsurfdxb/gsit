@@ -22,15 +22,15 @@ export const warehouseAssetPlaceholders = {
 
 
 const heroData: FeatureItem = {
-  tag: "Warehouse Cabling Services · Dubai",
+  tag: "Warehouse cabling services · Dubai",
   heading: "Warehouse Cabling in Dubai",
   highlightLast: 3,
   subheading: "A network that reaches every aisle, dock door and yard.",
   description: "GS IT cables warehouses and distribution centers for Wi-Fi, scanners, dock readers, cameras and sensors. We plan around your racking and roof height, protect cabling from heat, dust and forklifts, and install around live operations.",
   backgroundImage: warehouseAssetPlaceholders.heroDesktop,
-  backgroundImageAlt: "Warehouse racking and cabling",
+  backgroundImageAlt: "Warehouse aisle with pallet racking and staff picking orders",
   mobbanner: warehouseAssetPlaceholders.heroMobile,
-  mobbannerAlt: "Warehouse racking and cabling",
+  mobbannerAlt: "Warehouse aisle with pallet racking and staff picking orders",
   keypoints: ["New warehouses", "Expansions and new racking", "Wi-Fi and scanner upgrades", "Cold stores and 3PL sites"],
   buttons: [
     { text: "Request a site walk", icon: "/assets/images/icons/fullarrow.svg", bgButton: "bg-primary", dark: true, href: "#request" },
@@ -150,10 +150,11 @@ const relatedServicesData: RelatedServicesData = {
     afterLink: ". These services are often planned alongside it.",
   },
   services: [
-    ["Wireless", "Wi-Fi cabling", "Cabling and PoE for every access point."],
-    ["Security", "CCTV cabling", "Camera runs cabled to SIRA rules."],
-    ["Backbone", "Optic fiber splicing", "Fiber links between zones and buildings."],
-    ["Warehouse office", "Office cabling", "Desks, meeting rooms and the comms room."],
+    // [category, title, description, page link]
+    ["Wireless", "Wi-Fi cabling", "Cabling and PoE for every access point.", "/wifi-cabling"],
+    ["Security", "CCTV cabling", "Camera runs cabled to SIRA rules.", "/cctv-cabling"],
+    ["Backbone", "Optic fiber splicing", "Fiber links between zones and buildings.", "/fiber-optic-splicing"],
+    ["Warehouse office", "Office cabling", "Desks, meeting rooms and the comms room.", "/office-cabling"],
   ],
 };
 
@@ -178,7 +179,7 @@ const faqData: FaqData = {
 const contactData: ContactSectionData = {
   image: warehouseAssetPlaceholders.survey,
   imageAlt: "Warehouse cabling site survey",
-  tag: "Request a survey",
+  tag: "Request a site walk",
   heading: "Tell Us About Your Warehouse.\nWe Will Plan Every Zone.",
   description: "A floor plan or racking layout helps, but it is not required. A few details are enough to get started.",
   steps: [
@@ -220,7 +221,7 @@ export const warehouseCablingData = {
   overview: {
     header: overviewHeader,
     image: warehouseAssetPlaceholders.overview,
-    imageAlt: "Warehouse aisle with racking and a forklift",
+    imageAlt: "Ceiling-mounted Wi-Fi access point",
     services: overviewServices,
     outcomesLabel: "What this means for you",
     outcomes: [
@@ -240,7 +241,7 @@ export const warehouseCablingData = {
     header: protectionHeader,
     description: "Warehouse cabling fails when it is installed like office cabling. We route and protect it for the conditions it will meet.",
     image: warehouseAssetPlaceholders.protection,
-    imageAlt: "Protected cable trays in a warehouse comms area",
+    imageAlt: "Cable trays with orange and gray cables running along the roof structure",
     caption: "Cable trays at roof level keep cabling clear of racking and forklifts.",
     items: protectionItems,
   },

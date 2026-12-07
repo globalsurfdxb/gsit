@@ -39,7 +39,7 @@ const links = {
   structuredCabling: "/structured-cabling",
   wifiSolutions: "/wi-fi-solutions",
   officeCabling: "/office-cabling",
-  wifiSupport: "/wifi-support-and-maintenance", // no route in the app yet
+  wifiSupport: "/managed-wi-fi-solutions",
 };
 
 /* ───────────── Hero ───────────── */
@@ -61,6 +61,13 @@ const hero: FeatureItem = {
       bgButton: "bg-primary",
       dark: true,
       href: "#request",
+    },
+    {
+      text: "See how it works",
+      icon: arrowIcon,
+      bgButton: "bg-white",
+      dark: false,
+      href: "#how-it-works",
     },
   ],
 };
@@ -531,9 +538,9 @@ const faq = {
     },
     {
       question: "Do you cable outdoor and warehouse access points?",
-      // HTML links "warehouse cabling" to /warehouse-cabling; FAQ answers render as plain text.
       answer:
         "Yes. Outdoor positions use cable and enclosures rated for sun and weather, with sealed entries. Warehouses often need high-level mounting and longer distances, so a fiber-linked rack is placed closer to the access points. See our warehouse cabling page for more.",
+      link: { text: "warehouse cabling", href: "/warehouse-cabling" },
     },
     {
       question: "Is fire-stopping needed where cables pass through walls?",
@@ -571,7 +578,7 @@ const faq = {
 /* ───────────── Plan the wired foundation (CTA) ───────────── */
 const contact = {
   image: wifiCablingAssets.contact,
-  imageAlt: "Ethernet cable plugged into a Wi-Fi router",
+  imageAlt: "Adding Wi-Fi Access Points or Upgrading Your Wireless Network?",
   tag: "Plan the wired foundation",
   heading: "Adding Wi-Fi Access Points\nor Upgrading Your Wireless Network?",
   highlightLast: 9,

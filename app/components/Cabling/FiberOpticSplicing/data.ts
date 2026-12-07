@@ -25,13 +25,12 @@ export const heroData: HeroData = {
   heading: "Fiber Optic Splicing in Dubai",
   highlightLast: 2,
   bannercta: "Low-loss fiber joints for buildings, campuses and data rooms.",
-  // Figma copy (same as the Cable Rearrangement hero) — confirm before going live.
   description:
-    "GS IT sorts out the cabling you already have: copper and fiber, in racks, comms rooms and ceilings, whoever installed it.",
+    "GS IT fusion splices, terminates and tests the fiber that links your floors, buildings and data rooms, so every link is proven before it goes live.",
   backgroundImage: fiberSplicingAssets.heroDesktop,
-  backgroundImageAlt: "Fiber optic connector close-up",
+  backgroundImageAlt: "Technician loading fiber into a fusion splicer",
   mobbanner: fiberSplicingAssets.heroMobile,
-  mobbannerAlt: "Fiber optic connector close-up",
+  mobbannerAlt: "Technician loading fiber into a fusion splicer",
   keypoints: ["Fusion splicing", "Termination", "Extending and rerouting", "Loss and OTDR testing"],
   buttons: [
     { text: "Request splicing", icon: arrowIcon, bgButton: "bg-primary", dark: true, href: "#request" },
@@ -43,9 +42,8 @@ export const heroData: HeroData = {
 export const services = {
   header: {
     tag: "Our fiber services",
-    // Figma heading (same as the Cable Rearrangement page) — confirm before going live.
-    heading: "Cable Rearrangement,\n Repair and Maintenance Services",
-    highlightLast: 4,
+    heading: "Fiber Splicing Services,\n From Joint to Test Report",
+    highlightLast: 5,
     subhead:
       "For fiber you own: risers, links between floors and buildings, warehouse and campus sites, and data rooms.",
   } satisfies SectionHeaderData,
@@ -53,28 +51,28 @@ export const services = {
   services: [
     {
       image: fiberSplicingAssets.services.fusion,
-      imageAlt: "Technician using a fusion splicer",
+      imageAlt: "Fusion splicing",
       title: "Fusion splicing",
       description: "Fibers welded together with an arc for the lowest possible loss.",
       jobs: ["New backbone and riser links", "Links between buildings", "Pigtails onto patch panels"],
     },
     {
       image: fiberSplicingAssets.services.termination,
-      imageAlt: "Fiber patch cords with ST and SC connectors",
+      imageAlt: "Termination",
       title: "Termination",
       description: "Connectors fitted to each fiber, ready for switches and panels.",
       jobs: ["New fiber cable in a rack", "Changing connector types", "Replacing damaged connectors"],
     },
     {
       image: fiberSplicingAssets.services.testing,
-      imageAlt: "Optical tester connected to a fiber link",
+      imageAlt: "Loss and OTDR testing",
       title: "Loss and OTDR testing",
       description: "Loss tests and OTDR traces that prove each fiber meets its budget.",
       jobs: ["Handover of new fiber", "Checking an existing link", "Checks before a speed upgrade"],
     },
     {
       image: fiberSplicingAssets.services.extending,
-      imageAlt: "Technician testing a fiber link on site",
+      imageAlt: "Extending and rerouting",
       title: "Extending and rerouting",
       description: "New cable spliced onto an existing link, then tested end to end.",
       jobs: ["Moving a rack or comms room", "Changes after a fit-out", "Joining a new building to the link"],
@@ -178,7 +176,7 @@ export const splicePoints = {
   } satisfies SectionHeaderData,
   buttons: [
     { text: "Request splicing", href: "#request", primary: true },
-    { text: "Call +971 4 578 6518", href: "tel:+97145786518" },
+    { text: "+971 4 578 6518", href: "tel:+97145786518" },
   ],
   listTitle: "Three places we splice",
   points: [
@@ -240,6 +238,7 @@ export const reasons = [
     icon: "Layers",
     title: "Fiber and copper together",
     description: "The same team handles your structured cabling.",
+    link: { text: "structured cabling", href: "/structured-cabling" },
   },
   {
     icon: "FileText",
@@ -252,16 +251,17 @@ export { testimonials };
 
 /* ───────────── Related services (shared section) ───────────── */
 export const relatedHeader = {
-  tag: "Related Services",
+  tag: "Related services",
   heading: "Where Fiber\nIs Usually Needed",
   highlightLast: 3,
 };
 
 export const relatedServices = [
-  ["Racks", "Data center cabling", "Fiber between racks, rows and rooms."],
-  ["Sites", "Warehouse cabling", "Fiber to zone cabinets across large sites."],
-  ["Floors", "Office cabling", "Fiber backbones between floors and comms rooms."],
-  ["Repairs", "Cable repair and rearrangement", "Damaged or untidy cabling fixed and re-labeled."],
+  // [category, title, description, page link]
+  ["Racks", "Data center cabling", "Fiber between racks, rows and rooms.", "/data-center-cabling"],
+  ["Sites", "Warehouse cabling", "Fiber to zone cabinets across large sites.", "/warehouse-cabling"],
+  ["Floors", "Office cabling", "Fiber backbones between floors and comms rooms.", "/office-cabling"],
+  ["Repairs", "Cable repair and rearrangement", "Damaged or untidy cabling fixed and re-labeled.", "/cable-rearrangement"],
 ];
 
 /* ───────────── FAQs (answers from html/optic-fiber-splicing_4.html) ───────────── */
@@ -327,15 +327,16 @@ export const faqs = [
 /* ───────────── Request fiber work (shared contact section) ───────────── */
 export const contactData = {
   image: fiberSplicingAssets.contact,
-  imageAlt: "Fiber patch panel in a network rack",
+  imageAlt: "Tell Us About Your Fiber. We Will Splice and Test It.",
   tag: "Request fiber work",
-  heading: "Send Us a Photo of the Rack.\nWe Will Tell You What It Needs.",
+  heading: "Tell Us About Your Fiber.\nWe Will Splice and Test It.",
   description: "A route description or drawing helps, but it is not required.",
   steps: [
     ["We review your details", "An engineer checks the route, fiber type and number of fibers."],
     ["Site check", "We inspect the route, splice points and existing panels."],
     ["Quotation and schedule", "You receive an itemized quote and a time to do the work."],
   ],
+  callLabel: "Prefer to call?",
   phone: "+971 4 578 6518",
   phoneHref: "tel:+97145786518",
   formTitle: "What do you need?",

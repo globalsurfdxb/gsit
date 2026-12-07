@@ -403,7 +403,7 @@ const faqData: FaqData = {
 
 const contactData: ContactSectionData = {
   image: dataCenterAssets.contact,
-  imageAlt: "",
+  imageAlt: "Tell Us About Your Data Room. We Will Plan Every Link.",
   tag: "Request a survey",
   heading: "Tell Us About Your Data Room.\nWe Will Plan Every Link.",
   description:

@@ -26,9 +26,9 @@ const hero: FeatureItem = {
   description:
     "GS IT cables your home network from one tidy cabinet to every room, every floor and the gate outside. In new villas we cable before the walls close. In lived-in homes we work room by room.",
   backgroundImage: villaAssets.heroDesktop,
-  backgroundImageAlt: "Villa cabling installation",
+  backgroundImageAlt: "Row of modern two-story villas in a Dubai community",
   mobbanner: villaAssets.heroMobile,
-  mobbannerAlt: "Villa cabling installation",
+  mobbannerAlt: "Row of modern two-story villas in a Dubai community",
   bullets: [
     "New villas and fit-outs",
     "Lived-in villas",
@@ -274,7 +274,8 @@ const pricing: PricingSectionData = {
     tag: "Pricing",
     heading: "What Affects the Price\nof Villa Cabling?",
     highlightLast: 3,
-    subhead: "Points, cable, routes and labor priced separately.",
+    subhead:
+      "We price after a walk-through. The quotation lists points, cable, routes and labor separately, so you can see what each part costs.",
   },
   factors: [
     [
@@ -314,6 +315,10 @@ const whyChoose = {
       icon: "Cctv",
       title: "Cabling, Wi-Fi and cameras together",
       description: "The same company can cable and set up your Wi-Fi and CCTV.",
+      links: [
+        { text: "Wi-Fi", href: "/wifi-cabling" },
+        { text: "CCTV", href: "/cctv-cabling" },
+      ],
     },
     {
       icon: "House",
@@ -354,21 +359,24 @@ const relatedServices: RelatedServicesSectionData = {
     afterLink: ". These services are often planned alongside it.",
   },
   services: [
-    ["Wi-Fi", "Wi-Fi cabling", "Ceiling access points cabled and set up."],
+    ["Wi-Fi", "Wi-Fi cabling", "Ceiling access points cabled and set up.", "/wifi-cabling"],
     [
       "Security",
       "CCTV cabling",
       "Cameras around the villa, cabled to a recorder.",
+      "/cctv-cabling",
     ],
     [
       "Entertainment",
       "Audio/video cabling",
       "Cabling for TVs, home cinema and speakers.",
+      "/audio-video-cabling",
     ],
     [
       "Clean-ups",
       "Cable rearrangement",
       "Messy cabinets re-dressed, labeled and fixed.",
+      "/cable-rearrangement",
     ],
   ],
 };
@@ -481,7 +489,7 @@ export const villaCablingData = {
   overview: {
     header: overviewHeader,
     image: villaAssets.overview,
-    imageAlt: "Villa network cabling",
+    imageAlt: "Color-coded cables ready for termination",
     services: overviewServices,
     outcomesLabel: "What this means for you",
     outcomes: overviewOutcomes,
@@ -498,14 +506,14 @@ export const villaCablingData = {
   standards: {
     header: standardsHeader,
     image: villaAssets.standards,
-    imageAlt: "Cable installation inside a villa",
+    imageAlt: "Technician testing network cables at a patch panel",
     caption: "Every cable is tested before the walls and ceilings are closed.",
     items: standards,
   },
   delivery: {
     header: deliveryHeader,
     steps: deliverySteps,
-    workLabel: "What we provide",
+    workLabel: "In a lived-in villa",
     rules: deliveryRules,
   },
   handover: {
@@ -520,6 +528,7 @@ export const villaCablingData = {
         ["GF-LV-TV", "Living room, TV wall", "TV · RG6", "Pass"],
         ["FF-B2-01", "Bedroom 2, desk", "Data · Cat6A", "Pass"],
         ["FF-AP-01", "First floor landing", "Wi-Fi · Cat6A", "Pass"],
+        ["EX-GT-01", "Gate intercom", "Intercom · Cat6A", "Pass"],
       ],
       disclaimer:
         "*Illustrative format only, not a GS IT test report or a record of an installed villa.",

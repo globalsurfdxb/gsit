@@ -239,7 +239,7 @@ export const testimonials: TestimonialItem[] = [
     companyName: "Gulf Cryo",
     logoWidth: 70,
     quote:
-      "“Caring team, looks out for what you want and makes sure to give you the outcome you want, quickly, you’ll find them next to you in critical moments.”",
+      "“Caring team, looks out for what you want and makes sure to give you the outcome you want, quick, you’ll find them next to you in critical moments.”",
   },
   {
     name: "Karim El Shennawy",

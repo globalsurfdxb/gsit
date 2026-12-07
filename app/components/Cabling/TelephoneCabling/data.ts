@@ -48,9 +48,9 @@ const hero: FeatureItem = {
   description:
     "GS IT installs the cabling behind business phones: Cat6 to every desk and meeting room, the PoE switch and UPS that keep phones powered, the voice frame where the operator line lands, and the analogue lines your fax, alarm or lift still need.",
   backgroundImage: telephoneCablingAssets.heroDesktop,
-  backgroundImageAlt: "Office telephone cabling installation",
+  backgroundImageAlt: "Office desk phone in front of a telecom rack with blue patch cables",
   mobbanner: telephoneCablingAssets.heroMobile,
-  mobbannerAlt: "Office telephone cabling installation",
+  mobbannerAlt: "Office desk phone in front of a telecom rack with blue patch cables",
   buttons: [
     {
       text: "Send your phone list",
@@ -60,7 +60,7 @@ const hero: FeatureItem = {
       href: "#request",
     },
     {
-      text: "Follow a call to desk",
+      text: "Follow a call to the desk",
       icon: arrowIcon,
       bgButton: "bg-white",
       dark: false,
@@ -85,9 +85,10 @@ const explainer = {
   } satisfies SectionHeaderData,
   image: telephoneCablingAssets.explainer,
   imageMobile: telephoneCablingAssets.explainerMobile,
-  imageAlt: "Office desk phone and telephone cabling",
+  imageAlt: "IP desk phone beside an Ethernet cable with exposed twisted pairs",
   paragraphs: [
-    "Telephone cabling is the wiring that connects every phone, fax and alarm line back to the phone system and the operator line. In a modern office that means Cat6 runs to each phone, a PoE switch to power them, and a voice frame for the analogue lines that remain.",
+    "Telephone cabling is the wiring that connects every phone, fax and alarm line back to the phone system and the operator line.",
+    "In a modern office that means Cat6 runs to each phone, a PoE switch to power them, and a voice frame for the analogue lines that remain.",
     "The phone system can sit in your comms room or in the cloud. Either way the desk cabling is the same, so it can go in during the fit-out, before the phones are chosen, and stay useful when the system changes.",
     "GS IT cables new offices, moves and adds extensions in working offices, and prepares the cabling when a business changes phone system. It sits within our structured cabling services.",
   ],
@@ -236,7 +237,7 @@ const phoneSystems = {
   rows: [
     {
       image: telephoneCablingAssets.phoneSystems.ipCloud,
-      imageAlt: "IP desk phone",
+      imageAlt: "Row of modern IP desk phones with colour screens",
       signal: "IP & cloud phones",
       cabling:
         "Cat6 run per phone outlet to a patch panel and PoE switch. The same cabling serves an on-site IP-PBX or a cloud system.",
@@ -244,7 +245,7 @@ const phoneSystems = {
     },
     {
       image: telephoneCablingAssets.phoneSystems.analogue,
-      imageAlt: "Analogue telephone handset",
+      imageAlt: "Black analogue desk telephone",
       signal: "Analogue lines",
       cabling:
         "Single pair per line from the voice frame, on Cat6 outlets or existing telephone cable, for fax, alarm, lift and basic handsets.",
@@ -253,7 +254,7 @@ const phoneSystems = {
     },
     {
       image: telephoneCablingAssets.phoneSystems.digital,
-      imageAlt: "Digital proprietary desk phone",
+      imageAlt: "Multi-line digital desk phone on an office desk",
       signal: "Digital (proprietary) phones",
       cabling:
         "Existing pairs to the old PBX kept running until the cut-over, then replaced or reused as Cat6 runs for IP phones.",
@@ -327,8 +328,8 @@ const whenToCall = {
 const delivery = {
   header: {
     tag: "How it is delivered",
-    heading: "Plan Power and Cable Pathways\n Before Installation",
-    highlightLast: 2,
+    heading: "From Phone List\n to Ringing Extensions",
+    highlightLast: 3,
     subhead:
       "Phones go live on the day only when the operator, the phone vendor and the cabling are planned together.",
   } satisfies SectionHeaderData,
@@ -384,7 +385,7 @@ const handover = {
     "One extension map handed to your phone provider",
   ],
   schedule: {
-    title: "Example · AP connection schedule",
+    title: "Example · Extension map",
     label: "Handover record",
     columns: ["Ext.", "Location", "Outlet", "Panel / frame", "Switch", "Test"],
     rows: [
@@ -597,7 +598,7 @@ const contact = {
   ],
   button: {
     text: "Send your phone list",
-    href: "mailto:hello@gs-it.ae?subject=Telephone%20cabling%20-%20phone%20list",
+    href: "mailto:hello@gs-it.ae?subject=Telephone%20cabling%20-%20floor%20plan%20and%20phone%20list",
   },
   phone: "+971 4 578 6518",
   phoneHref: "tel:+97145786518",

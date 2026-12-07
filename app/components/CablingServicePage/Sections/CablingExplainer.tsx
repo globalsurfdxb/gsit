@@ -200,7 +200,8 @@ function Paragraphs({
         <p key={`${index}-${paragraph.slice(0, 20)}`}>
           <LinkedParagraph
             text={paragraph}
-            link={index === (mobile ? 1 : 2) ? link : undefined}
+            // Linked in whichever paragraph contains the phrase (LinkedParagraph checks).
+            link={link}
             boldLead={!mobile && index === 0 ? data.boldLead : undefined}
             mobile={mobile}
           />

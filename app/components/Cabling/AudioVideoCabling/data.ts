@@ -95,9 +95,7 @@ const explainer = {
     linkText: "audio visual solutions",
     href: "/audio-video-solutions",
   },
-  // Mobile copy: same content as desktop. The mobile layout links the
-  // "structured cabling services" phrase in the 2nd paragraph, so the first two
-  // desktop paragraphs are joined here.
+  // Mobile copy: same content as desktop, in two paragraphs.
   mobile: {
     header: {
       tag: "AV cabling explained",

@@ -57,10 +57,10 @@ const config: CablingServicePageConfig = {
         header: relatedHeader,
         services: relatedServices,
         intro: {
-          beforeLink: "Sometimes the best fix is new cabling. These services are part of our",
+          beforeLink: "Fiber splicing is part of our",
           linkText: "structured cabling services",
           linkHref: "/structured-cabling",
-          afterLink: ".",
+          afterLink: ". These projects usually include fiber links.",
         },
       },
     },
