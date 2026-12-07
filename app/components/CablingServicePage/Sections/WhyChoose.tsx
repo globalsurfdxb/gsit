@@ -1,3 +1,4 @@
+import Link from "next/link";
 import LucideIcon from "@/app/components/common/LucideIcon";
 import ClientTestimonials from "./ClientTestimonials";
 import type { WhyChooseSectionData } from "../types";
@@ -14,7 +15,17 @@ export default function WhyChoose({ data }: { data: WhyChooseSectionData }) {
             </span>
             <h3 className="mt-6 text-24-medium leading-[1.5] text-primary">{reason.title}</h3>
             <p className="mt-6 text-[clamp(16px,0.97vw,18px)] leading-[26px] text-[#A9A9A9]">
-              {reason.description}
+              {reason.link && reason.description.includes(reason.link.text) ? (
+                <>
+                  {reason.description.split(reason.link.text)[0]}
+                  <Link href={reason.link.href} className="font-bold underline underline-offset-2">
+                    {reason.link.text}
+                  </Link>
+                  {reason.description.split(reason.link.text).slice(1).join(reason.link.text)}
+                </>
+              ) : (
+                reason.description
+              )}
             </p>
           </article>
         ))}

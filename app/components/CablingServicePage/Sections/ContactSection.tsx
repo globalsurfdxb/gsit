@@ -58,14 +58,19 @@ export default function ContactSection({ data }: { data: ContactSectionData }) {
               </li>
             ))}
           </ol>
-          <Link href={data.phoneHref} className="mt-7 inline-flex min-h-[58px] items-center gap-3 rounded-full border border-primary px-[52px] py-4 text-[20px] leading-none text-primary">
+          {data.callLabel && (
+            <p className="mt-7 text-[18px] leading-[1.45] text-paragraph">{data.callLabel}</p>
+          )}
+          <Link href={data.phoneHref} className={`${data.callLabel ? "mt-3" : "mt-7"} inline-flex min-h-[58px] items-center gap-3 rounded-full border border-primary px-[52px] py-4 text-[20px] leading-none text-primary`}>
             <Phone size={22} strokeWidth={1.5} />{data.phone}
           </Link>
         </div>
 
         <div className="mx-auto w-full max-w-[542px] rounded-2xl border border-[#E8E8E8] bg-white p-6 shadow-[0_3px_14px_rgba(0,0,0,0.08)] lg:border-white/80 lg:bg-white/90 lg:shadow-[0_8px_30px_rgb(0_0_0_/_0.12)] lg:backdrop-blur-md">
           <h3 className="text-[24px] font-medium leading-[1.35] tracking-[-0.03em] text-primary">{data.formTitle}</h3>
-          <p className="mt-1 text-[18px] leading-[1.45] text-paragraph">{data.formSubtitle}</p>
+          {data.formSubtitle && (
+            <p className="mt-1 text-[18px] leading-[1.45] text-paragraph">{data.formSubtitle}</p>
+          )}
           <CablingContactForm data={data} />
         </div>
       </div>

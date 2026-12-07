@@ -15,6 +15,8 @@ export interface WhyReason {
   icon: string;
   title: string;
   description: string;
+  /** Optional: a phrase inside `description` rendered as a link. */
+  link?: { text: string; href: string };
 }
 
 export interface TestimonialItem {
@@ -101,7 +103,10 @@ export interface ContactSectionData {
   phone: string;
   phoneHref: string;
   formTitle: string;
-  formSubtitle: string;
+  /** Optional: omit to show no line under the form title. */
+  formSubtitle?: string;
+  /** Optional: small label shown above the phone button, e.g. "Prefer to call?". */
+  callLabel?: string;
   messageLabel: string;
   messagePlaceholder: string;
   uploadLabel: string;
