@@ -1,10 +1,15 @@
 import { NextRequest, NextResponse } from "next/server";
+import { verifyAdmin } from "@/lib/utils/verifyAdmin";
 import { connectDB } from "@/lib/db/connect";
 import SiteVariables from "@/app/models/SiteVariables";
 import { KEY_PATTERN, SiteVariable } from "@/lib/variables/definitions";
 import { getSiteVariableList } from "@/lib/variables/server";
 
-export async function GET() {
+export async function GET(req: NextRequest) {
+  if (!(await verifyAdmin(req))) {
+    return NextResponse.json({ message: "Unauthorized" }, { status: 401 });
+  }
+
   try {
     return NextResponse.json({ data: await getSiteVariableList() });
   } catch (error) {
@@ -14,6 +19,10 @@ export async function GET() {
 }
 
 export async function PATCH(req: NextRequest) {
+  if (!(await verifyAdmin(req))) {
+    return NextResponse.json({ message: "Unauthorized" }, { status: 401 });
+  }
+
   try {
     const body = await req.json();
     const incoming: unknown[] = Array.isArray(body?.variables) ? body.variables : [];

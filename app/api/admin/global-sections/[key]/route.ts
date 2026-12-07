@@ -1,13 +1,18 @@
 import { NextRequest, NextResponse } from "next/server";
+import { verifyAdmin } from "@/lib/utils/verifyAdmin";
 import { connectDB } from "@/lib/db/connect";
 import GlobalSection from "@/app/models/GlobalSection";
 
 const ALLOWED_KEYS = ["trusted-by"];
 
 export async function GET(
-  _req: NextRequest,
+  req: NextRequest,
   { params }: { params: Promise<{ key: string }> },
 ) {
+  if (!(await verifyAdmin(req))) {
+    return NextResponse.json({ message: "Unauthorized" }, { status: 401 });
+  }
+
   try {
     const { key } = await params;
     if (!ALLOWED_KEYS.includes(key)) {
@@ -34,6 +39,10 @@ export async function PATCH(
   req: NextRequest,
   { params }: { params: Promise<{ key: string }> },
 ) {
+  if (!(await verifyAdmin(req))) {
+    return NextResponse.json({ message: "Unauthorized" }, { status: 401 });
+  }
+
   try {
     const { key } = await params;
     if (!ALLOWED_KEYS.includes(key)) {

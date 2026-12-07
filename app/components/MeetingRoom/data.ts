@@ -77,7 +77,9 @@ export const rightFitData = {
     videoUrl: "/assets/videos/meeting-room.mp4",
   // videoUrl: "https://www.youtube.com/embed/2kVbUEsn8uk?si=wc77rvXdgdY6whzA",
   }
-};export const roomConfigTabsData = {
+};
+
+export const roomConfigTabsData = {
   tag: "Room Configurations", // update, header copy wasn't in the PHP you sent
   heading: "Solutions Sized for \n Every Meeting Environment",
   highlightLast: 3,
@@ -96,7 +98,7 @@ export const rightFitData = {
       description:
         "Turn a compact room into a ready-to-use space for quick catch-ups, interviews and focused hybrid calls.",
       idealFor: "Daily stand-ups, interviews, quick client calls",
-      image: "/assets/images/meetingroom/rc1.jpeg", // update path / CDN
+      image: "/assets/images/meetingroom/huddle.jpeg", // update path / CDN
       imageAlt: "Huddle room setup with video conferencing display and integrated audio",
       features: [
         { icon: "/assets/images/icons/userroundgroup.svg", title: "Make room for people", text: "Keep the table clear and equipment compact." },
@@ -133,7 +135,7 @@ export const rightFitData = {
       description:
         "A room for five to eight people to share updates, meet customers and work through ideas together.",
       idealFor: "Team meetings, project reviews, client discussions",
-      image: "/assets/images/meetingroom/rc2.jpeg",
+      image: "/assets/images/meetingroom/small-meeting.png",
       imageAlt: "Small meeting room with conference table and wall-mounted display",
       features: [
         { icon: "Volume2", title: "Hear the whole table", text: "Make voices clear at both the near and far seats." },
@@ -169,7 +171,7 @@ export const rightFitData = {
       description:
         "A room for nine to twelve people to review work across departments, present to stakeholders and run collaborative sessions.",
       idealFor: "Department meetings, hybrid workshops, presentations",
-      image: "/assets/images/meetingroom/rc3.jpeg",
+      image: "/assets/images/meetingroom/medium.png",
       imageAlt: "Medium conference room with integrated meeting room technology",
       features: [
         { icon: "Armchair", title: "Reach every seat", text: "Plan microphone coverage for a longer table." },
@@ -205,7 +207,7 @@ export const rightFitData = {
       description:
         "A boardroom for thirteen to twenty people, built for leadership discussions, formal reviews and meetings across locations.",
       idealFor: "Board meetings, leadership reviews, executive presentations",
-      image: "/assets/images/meetingroom/rc4.jpeg",
+      image: "/assets/images/meetingroom/large.png",
       imageAlt: "Executive boardroom with dual displays and video conferencing equipment",
       features: [
         { icon: "Volume2", title: "Give every voice equal presence", text: "Cover long tables and quieter speakers consistently." },
@@ -241,7 +243,7 @@ export const rightFitData = {
       description:
         "For audiences of twenty-one or more, or rooms with changing layouts, start with how the space will be used.",
       idealFor: "Town halls & presentations, large-scale training sessions",
-      image: "/assets/images/meetingroom/rc5.jpeg",
+      image: "/assets/images/meetingroom/training-room.png",
       imageAlt: "Training room with presentation display and ceiling projector",
       features: [
         { icon: "AudioLines", title: "Reach the back of the room", text: "Keep speech clear and content readable for the full audience." },

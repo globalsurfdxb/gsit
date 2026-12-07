@@ -1,6 +1,31 @@
+import Link from "next/link";
 import LucideIcon from "@/app/components/common/LucideIcon";
 import ClientTestimonials from "./ClientTestimonials";
-import type { WhyChooseSectionData } from "../types";
+import type { WhyChooseSectionData, WhyReason } from "../types";
+
+/** Description text with each linked phrase (from `link` and/or `links`) turned into a link. */
+function ReasonDescription({ reason }: { reason: WhyReason }) {
+  const links = [...(reason.link ? [reason.link] : []), ...(reason.links ?? [])].filter((link) =>
+    reason.description.includes(link.text),
+  );
+  if (links.length === 0) return <>{reason.description}</>;
+
+  const pattern = new RegExp(`(${links.map((l) => l.text.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("|")})`);
+  return (
+    <>
+      {reason.description.split(pattern).map((part, index) => {
+        const link = links.find((l) => l.text === part);
+        return link ? (
+          <Link key={index} href={link.href} className="font-bold underline underline-offset-2">
+            {part}
+          </Link>
+        ) : (
+          part
+        );
+      })}
+    </>
+  );
+}
 
 /** "Why choose GS IT" reasons grid + the shared client testimonials. */
 export default function WhyChoose({ data }: { data: WhyChooseSectionData }) {
@@ -14,7 +39,7 @@ export default function WhyChoose({ data }: { data: WhyChooseSectionData }) {
             </span>
             <h3 className="mt-6 text-24-medium leading-[1.5] text-primary">{reason.title}</h3>
             <p className="mt-6 text-[clamp(16px,0.97vw,18px)] leading-[26px] text-[#A9A9A9]">
-              {reason.description}
+              <ReasonDescription reason={reason} />
             </p>
           </article>
         ))}

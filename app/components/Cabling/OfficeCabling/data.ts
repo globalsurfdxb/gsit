@@ -26,9 +26,9 @@ const hero: FeatureItem = {
   description:
     "GS IT plans, installs and tests the network cabling for new offices, office upgrades and moves. We work with your fit-out team and building management, and hand over a labeled, documented network that is easy to manage and expand.",
   backgroundImage: officeAssets.heroDesktop,
-  backgroundImageAlt: "Office cable installation above a ceiling",
+  backgroundImageAlt: "GS IT engineer patching network cables in an office comms rack",
   mobbanner: officeAssets.heroMobile,
-  mobbannerAlt: "Office cable installation above a ceiling",
+  mobbannerAlt: "GS IT engineer patching network cables in an office comms rack",
   bullets: [
     "New office fit-outs",
     "Upgrades in working offices",
@@ -121,7 +121,7 @@ const planning = {
       "We count points from your floor plan and choose how cable reaches each desk from your floor, ceiling and furniture.",
   } satisfies SectionHeaderData,
   tableTitle: "Typical points per space",
-  columns: ["Space", "Space", "Usual outlet"],
+  columns: ["Space", "Points", "Usual outlet"],
   rows: [
     ["Open-plan desk", "2 per desk", "Floor box or service pole"],
     ["Hot desk or bench", "1–2 per position", "Desk-mounted"],
@@ -224,7 +224,7 @@ const standards = {
     after: ".",
   },
   image: officeAssets.standards,
-  imageAlt: "Technician working on office ceiling cabling",
+  imageAlt: "Office patch panel with blue network patch cords and one orange cord",
 };
 
 const handover = {
@@ -336,6 +336,7 @@ const whyChoose: WhyChooseSectionData = {
       title: "One team for cabling and IT",
       description:
         "The same company can set up your network, Wi-Fi, phones and IT support.",
+      link: { text: "Wi-Fi", href: "/wifi-cabling" },
     },
     {
       icon: "Handshake",
@@ -380,13 +381,15 @@ const relatedServices: RelatedServicesSectionData = {
       "Moving in",
       "New office IT setup",
       "Network, Wi-Fi, phones and IT ready for your first day.",
+      "/new-office-it-setup",
     ],
-    ["Wireless", "Wi-Fi cabling", "Cabling and PoE for every access point."],
-    ["Security", "CCTV cabling", "Camera runs cabled to SIRA rules."],
+    ["Wireless", "Wi-Fi cabling", "Cabling and PoE for every access point.", "/wifi-cabling"],
+    ["Security", "CCTV cabling", "Camera runs cabled to SIRA rules.", "/cctv-cabling"],
     [
       "Meeting rooms",
       "Audio video cabling",
       "Displays, cameras and speakers in every room.",
+      "/audio-video-cabling",
     ],
   ],
 };
@@ -472,6 +475,7 @@ const contact: ContactSectionData = {
     ],
     ["Itemized quotation", "You receive a clear quote and a proposed program."],
   ],
+  callLabel: "Prefer to call?",
   phone: "+971 4 578 6518",
   phoneHref: "tel:+97145786518",
   formTitle: "What do you need?",
@@ -496,7 +500,7 @@ export const officeCablingData = {
   overview: {
     header: overviewHeader,
     image: officeAssets.overview,
-    imageAlt: "Office cabling installation",
+    imageAlt: "Open-plan office with cabled bench desks and monitors",
     services: overviewServices,
     outcomes: overviewOutcomes,
   },

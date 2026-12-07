@@ -6,8 +6,29 @@ interface CablingExplainerCopy {
   header: SectionHeaderData;
   paragraphs: string[];
   links?: { structuredCabling?: { text: string; href: string } };
-  callout?: { text: string; linkText?: string; href?: string };
+  callout?: {
+    text: string;
+    linkText?: string;
+    href?: string;
+    /** Optional: several linked phrases in the callout (takes priority over linkText/href). */
+    links?: { text: string; href: string }[];
+  };
   boldLead?: string;
+}
+
+/** Splits text on each phrase in `links` and turns matches into links. */
+function linkPhrases(text: string, links: { text: string; href: string }[], className: string) {
+  const escaped = links.map((l) => l.text.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"));
+  return text.split(new RegExp(`(${escaped.join("|")})`)).map((part, i) => {
+    const link = links.find((l) => l.text === part);
+    return link ? (
+      <Link key={i} href={link.href} className={className}>
+        {part}
+      </Link>
+    ) : (
+      part
+    );
+  });
 }
 
 interface CablingExplainerData extends CablingExplainerCopy {
@@ -28,7 +49,8 @@ function LinkedParagraph({
   boldLead?: string;
   mobile?: boolean;
 }) {
-  const linkParts = link ? text.split(link.text) : undefined;
+  // Only link when the phrase is actually in this paragraph.
+  const linkParts = link && text.includes(link.text) ? text.split(link.text) : undefined;
   const leadParts = boldLead ? text.split(boldLead) : undefined;
 
   return (
@@ -80,7 +102,9 @@ function Callout({
           : "mt-[42px] border-l-2 border-primary px-4 py-2 text-[18px] leading-[26px] text-primary"
       }
     >
-      {data.linkText && data.href && parts ? (
+      {data.links && data.links.length > 0 ? (
+        linkPhrases(data.text, data.links, "font-bold underline underline-offset-2")
+      ) : data.linkText && data.href && parts ? (
         <>
           {parts[0]}
           <Link
@@ -176,7 +200,8 @@ function Paragraphs({
         <p key={`${index}-${paragraph.slice(0, 20)}`}>
           <LinkedParagraph
             text={paragraph}
-            link={index === (mobile ? 1 : 2) ? link : undefined}
+            // Linked in whichever paragraph contains the phrase (LinkedParagraph checks).
+            link={link}
             boldLead={!mobile && index === 0 ? data.boldLead : undefined}
             mobile={mobile}
           />

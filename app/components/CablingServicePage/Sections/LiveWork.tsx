@@ -1,4 +1,4 @@
-import Image from "next/image";
+import { Check } from "lucide-react";
 import SectionHeader from "@/app/components/common/Heading/SectionHeader";
 import type { LiveWorkSectionData } from "../types";
 
@@ -20,14 +20,12 @@ export default function LiveWork({ data }: { data: LiveWorkSectionData }) {
                   key={rule}
                   className="flex min-w-0 items-start gap-2 text-[clamp(16px,0.97vw,18px)] font-medium leading-[1.2] tracking-[-0.03em] text-paragraph"
                 >
-                  <Image
-                    src="/assets/images/cable-rearrangement/live-work-check.svg"
-                    alt=""
+                  <span
                     aria-hidden="true"
-                    width={24}
-                    height={24}
-                    className="shrink-0"
-                  />
+                    className="grid size-6 shrink-0 place-items-center rounded-full bg-primary text-white"
+                  >
+                    <Check className="size-3.5" strokeWidth={2.5} />
+                  </span>
                   {rule}
                 </li>
               ))}

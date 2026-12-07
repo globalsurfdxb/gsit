@@ -3,8 +3,7 @@ import { uploadToDropbox } from "@/lib/utils/connectDropbox";
 import { verifyAdmin } from "@/lib/utils/verifyAdmin";
 
 export async function POST(request: NextRequest) {
-  const isAdmin = verifyAdmin(request);
-  if (!isAdmin) {
+  if (!(await verifyAdmin(request))) {
     return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
   }
   try {
@@ -20,7 +19,7 @@ export async function POST(request: NextRequest) {
       return NextResponse.json({ error: "No file uploaded" }, { status: 400 });
     }
 
-    const filePath = `/uploads/${fileType}/${Date.now()}${file.name.replace(/\s+/g, "-").replace(/[()]/g, "").replace(/[^a-z0-9.-]/g, "")}`;
+    const filePath = `/uploads/${fileType}/${Date.now()}${file.name.replace(/\s+/g, "-").replace(/[()]/g, "").replace(/[^a-z0-9.-]/gi, "")}`;
     const uploadResult = await uploadToDropbox(file, filePath);
 
     return NextResponse.json(

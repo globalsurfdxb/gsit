@@ -1,7 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
 import { connectDB } from "@/lib/db/connect";
 import FormSubmission from "@/app/models/FormSubmission";
-import { FORM_CATEGORIES, FORM_SUBMISSION_STATUSES } from "@/app/types/formSubmission";
+import { submissionFilterFromParams } from "@/app/lib/form-submission-filters";
 import { verifyAdmin } from "@/lib/utils/verifyAdmin";
 
 export async function GET(request: NextRequest) {
@@ -13,25 +13,23 @@ export async function GET(request: NextRequest) {
     const { searchParams } = new URL(request.url);
     const page = Math.max(Number(searchParams.get("page")) || 1, 1);
     const limit = Math.min(Math.max(Number(searchParams.get("limit")) || 20, 1), 100);
-    const category = searchParams.get("category") ?? "";
-    const status = searchParams.get("status") ?? "";
-    const filter: Record<string, string> = {};
-
-    if (FORM_CATEGORIES.includes(category as (typeof FORM_CATEGORIES)[number])) {
-      filter.category = category;
-    }
-    if (FORM_SUBMISSION_STATUSES.includes(status as (typeof FORM_SUBMISSION_STATUSES)[number])) {
-      filter.status = status;
-    }
+    const filter = submissionFilterFromParams(searchParams);
+    // Same filters without category, so the category tabs can show their counts.
+    const filterWithoutCategory = { ...filter };
+    delete filterWithoutCategory.category;
 
     await connectDB();
-    const [data, total] = await Promise.all([
+    const [data, total, categoryCounts] = await Promise.all([
       FormSubmission.find(filter)
         .sort({ submittedAt: -1 })
         .skip((page - 1) * limit)
         .limit(limit)
         .lean(),
       FormSubmission.countDocuments(filter),
+      FormSubmission.aggregate([
+        { $match: filterWithoutCategory },
+        { $group: { _id: "$category", count: { $sum: 1 } } },
+      ]),
     ]);
 
     return NextResponse.json({
@@ -39,6 +37,7 @@ export async function GET(request: NextRequest) {
       total,
       page,
       totalPages: Math.max(Math.ceil(total / limit), 1),
+      categoryCounts: Object.fromEntries(categoryCounts.map((item) => [item._id, item.count])),
     });
   } catch (error) {
     console.error("Failed to fetch form submissions", error);

@@ -244,7 +244,7 @@ export const cablingTypesData = {
       cards: [
         { image: `${SC_IMG}/office-cabling.jpeg`,href:"/office-cabling", title: "Office Cabling", text: "Desks, meeting rooms and access points" },
         { image: `${SC_IMG}/warehouse-cabling.jpeg`,href:"/warehouse-cabling", title: "Warehouse Cabling", text: "Long runs, fibre and protected containment" },
-        { image: `${SC_IMG}/data-centre-cabling1.jpeg`,href:"/data-centre-cabling", title: "Data Centre Cabling", text: "High-density copper and fibre between racks" },
+        { image: `${SC_IMG}/data-centre-cabling1.jpeg`,href:"/data-center-cabling", title: "Data Centre Cabling", text: "High-density copper and fibre between racks" },
         { image: `${SC_IMG}/villa-cabling.jpeg`,href:"/villa-cabling", title: "Villa Cabling", text: "Concealed cabling with minimal building work" },
       ],
     },
@@ -260,8 +260,8 @@ export const cablingTypesData = {
     {
       title: "Fiber and existing cabling",
       cards: [
-        { image: `${SC_IMG}/opticfibresplicing.jpeg`,href:"/optic-fibre-splicing", title: "Optic Fibre Splicing", text: "Fusion splicing, termination and loss testing" },
-        { image: `${SC_IMG}/cable-rearrangement-repair.jpeg`,href:"/cable-rearrangement-repair", title: "Cable Rearrangement & Repair", text: "Fault fixing, re-labelling and rack tidy-ups" },
+        { image: `${SC_IMG}/opticfibresplicing.jpeg`,href:"/fiber-optic-splicing", title: "Optic Fibre Splicing", text: "Fusion splicing, termination and loss testing" },
+        { image: `${SC_IMG}/cable-rearrangement-repair.jpeg`,href:"/cable-rearrangement", title: "Cable Rearrangement & Repair", text: "Fault fixing, re-labelling and rack tidy-ups" },
       ],
     },
   ],

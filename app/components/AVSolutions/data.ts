@@ -360,7 +360,7 @@ export const AvProfessionalSolutionsData = {
       imageAlt: "AV Programming",
       description:
         "We program AV control systems to simplify device management, automate routine functions, and give users straightforward control over connected equipment.",
-      image: "/assets/images/avsolution/ser3.jpeg",
+      image: "/assets/images/avsolution/av-programming.jpg",
       href: "/av-programming",
     },
     {
@@ -368,7 +368,7 @@ export const AvProfessionalSolutionsData = {
       imageAlt: "AV Annual Maintenance Contract (AMC)",
       description:
         "We program AV control systems to simplify device management, automate routine functions, and give users straightforward control over connected equipment.",
-      image: "/assets/images/avsolution/ser4.jpeg",
+      image: "/assets/images/avsolution/amc.jpg",
       href: "/it-amc-dubai",
     },
   ],

@@ -32,9 +32,13 @@ export async function GET(request: NextRequest) {
     const exclusiveEnd = new Date(endDate);
     exclusiveEnd.setUTCDate(exclusiveEnd.getUTCDate() + 1);
     const match = { submittedAt: { $gte: startDate, $lt: exclusiveEnd } };
+    // The same number of days just before the range, for the "vs previous period" change.
+    const previousStart = new Date(startDate.valueOf() - (exclusiveEnd.valueOf() - startDate.valueOf()));
+    const previousMatch = { submittedAt: { $gte: previousStart, $lt: startDate } };
     const dateFormat = bucket === "month" ? "%Y-%m" : "%Y-%m-%d";
-    const [total, groupedStatuses, groupedCategories, topPages, recent, timeline, topProducts] = await Promise.all([
+    const [total, previousTotal, groupedStatuses, groupedCategories, topPages, timeline, topProducts] = await Promise.all([
       FormSubmission.countDocuments(match),
+      FormSubmission.countDocuments(previousMatch),
       FormSubmission.aggregate([{ $match: match }, { $group: { _id: "$status", count: { $sum: 1 } } }]),
       FormSubmission.aggregate([{ $match: match }, { $group: { _id: "$category", count: { $sum: 1 } } }]),
       FormSubmission.aggregate([
@@ -43,11 +47,6 @@ export async function GET(request: NextRequest) {
         { $sort: { count: -1, _id: 1 } },
         { $limit: 5 },
       ]),
-      FormSubmission.find(match)
-        .select("category formKey pageUrl contact.name contact.email status submittedAt")
-        .sort({ submittedAt: -1 })
-        .limit(8)
-        .lean(),
       FormSubmission.aggregate([
         { $match: match },
         { $group: { _id: { $dateToString: { format: dateFormat, date: "$submittedAt", timezone: "UTC" } }, count: { $sum: 1 } } },
@@ -70,12 +69,12 @@ export async function GET(request: NextRequest) {
 
     return NextResponse.json({
       total,
+      previousTotal,
       statuses,
       categories,
       topPages: topPages.map((item) => ({ pageUrl: item._id, count: item.count })),
       timeline: timeline.map((item) => ({ date: item._id, count: item.count })),
       topProducts: topProducts.map((item) => ({ name: item._id, count: item.count })),
-      recent,
     });
   } catch (error) {
     console.error("Failed to fetch enquiry dashboard summary", error);
