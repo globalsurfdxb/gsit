@@ -1,0 +1,869 @@
+{
+ "slug": "xdr-solutions-dubai",
+ "seo": {
+  "title": "XDR Solutions in Dubai, UAE | GS IT",
+  "description": "Understand XDR solutions in Dubai. Compare Sophos, Microsoft Defender, CrowdStrike and Cortex XDR for connected threat detection and response.",
+  "ogTitle": "XDR Solutions in Dubai, UAE | GS IT",
+  "ogDescription": "Understand XDR solutions in Dubai. Compare Sophos, Microsoft Defender, CrowdStrike and Cortex XDR for connected threat detection and response.",
+  "image": "/assets/images/cybersecurity/security-pages/xdr-hero-data-hub.webp",
+  "imageWidth": 2000,
+  "imageHeight": 1150,
+  "imageAlt": "XDR hub connecting endpoint, identity, email, network and cloud security signals",
+  "twitterTitle": "XDR Solutions in Dubai, UAE | GS IT",
+  "twitterDescription": "Understand XDR solutions in Dubai. Compare Sophos, Microsoft Defender, CrowdStrike and Cortex XDR for connected threat detection and response."
+ },
+ "jsonLd": [
+  {
+   "@context": "https://schema.org",
+   "@type": "ProfessionalService",
+   "@id": "https://www.gs-it.ae/#organization",
+   "name": "GS IT",
+   "legalName": "Global Surf IT Infrastructure",
+   "alternateName": "GS IT (Global Surf IT Infrastructure)",
+   "slogan": "One Partner. Every Layer of Your IT.",
+   "description": "We are a leading professional IT solutions company in Dubai, offering a wide range of IT services and solutions.",
+   "url": "https://www.gs-it.ae/",
+   "logo": {
+    "@type": "ImageObject",
+    "url": "https://www.gs-it.ae/images/logo.png",
+    "width": 136,
+    "height": 41
+   },
+   "image": "https://www.gs-it.ae/images/logo.png",
+   "telephone": "+971 4 578 6518",
+   "email": "hello@gs-it.ae",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "901, SIT Tower, Dubai Silicon Oasis",
+    "addressLocality": "Dubai",
+    "addressRegion": "Dubai",
+    "postalCode": "13653",
+    "addressCountry": "AE"
+   },
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 25.117789,
+    "longitude": 55.390675
+   },
+   "hasMap": "https://www.google.com/maps/place/GS+IT/@25.117789,55.390675,15z/data=!4m6!3m5!1s0x3e5f5cde90620b7d:0xa24385ca7c1fab07!8m2!3d25.1177885!4d55.3906747",
+   "openingHoursSpecification": [
+    {
+     "@type": "OpeningHoursSpecification",
+     "dayOfWeek": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday"
+     ],
+     "opens": "08:30",
+     "closes": "17:30"
+    }
+   ],
+   "areaServed": [
+    {
+     "@type": "City",
+     "name": "Dubai"
+    },
+    {
+     "@type": "Country",
+     "name": "United Arab Emirates"
+    }
+   ],
+   "sameAs": [
+    "https://twitter.com/gsituae",
+    "https://www.facebook.com/gsituae/",
+    "https://www.linkedin.com/company/gsituae/",
+    "https://www.instagram.com/gsituae/"
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "WebPage",
+   "@id": "https://www.gs-it.ae/xdr-solutions-dubai#webpage",
+   "url": "https://www.gs-it.ae/xdr-solutions-dubai",
+   "name": "XDR Solutions in Dubai, UAE | GS IT",
+   "description": "Understand XDR solutions in Dubai. Compare Sophos, Microsoft Defender, CrowdStrike and Cortex XDR for connected threat detection and response.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@type": "WebSite",
+    "@id": "https://www.gs-it.ae/#website",
+    "url": "https://www.gs-it.ae/",
+    "name": "GS IT",
+    "publisher": {
+     "@id": "https://www.gs-it.ae/#organization"
+    }
+   },
+   "primaryImageOfPage": {
+    "@type": "ImageObject",
+    "url": "https://cdn.gs-it.ae/images/security-pages/xdr-hero-data-hub.webp",
+    "width": 2000,
+    "height": 1150
+   },
+   "breadcrumb": {
+    "@id": "https://www.gs-it.ae/xdr-solutions-dubai#breadcrumb"
+   },
+   "about": {
+    "@id": "https://www.gs-it.ae/xdr-solutions-dubai#service"
+   },
+   "mainEntity": {
+    "@id": "https://www.gs-it.ae/xdr-solutions-dubai#service"
+   },
+   "publisher": {
+    "@id": "https://www.gs-it.ae/#organization"
+   }
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "BreadcrumbList",
+   "@id": "https://www.gs-it.ae/xdr-solutions-dubai#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://www.gs-it.ae/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Cybersecurity",
+     "item": "https://www.gs-it.ae/cyber-security-solutions-dubai"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "XDR Solutions",
+     "item": "https://www.gs-it.ae/xdr-solutions-dubai"
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.gs-it.ae/xdr-solutions-dubai#service",
+   "name": "XDR Solutions",
+   "serviceType": "XDR Solutions",
+   "url": "https://www.gs-it.ae/xdr-solutions-dubai",
+   "description": "Extended Detection and Response helps security teams detect and investigate threats across supported endpoints, identities, email, networks and cloud services.",
+   "image": {
+    "@type": "ImageObject",
+    "url": "https://cdn.gs-it.ae/images/security-pages/xdr-hero-data-hub.webp",
+    "width": 2000,
+    "height": 1150
+   },
+   "provider": {
+    "@id": "https://www.gs-it.ae/#organization"
+   },
+   "areaServed": [
+    {
+     "@type": "City",
+     "name": "Dubai"
+    },
+    {
+     "@type": "Country",
+     "name": "United Arab Emirates"
+    }
+   ],
+   "audience": {
+    "@type": "BusinessAudience",
+    "name": "Businesses in Dubai and the UAE"
+   },
+   "mainEntityOfPage": {
+    "@id": "https://www.gs-it.ae/xdr-solutions-dubai#webpage"
+   },
+   "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "XDR services",
+    "itemListElement": [
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Cross-Layer Detection",
+       "description": "Identify suspicious activity across connected endpoints, identities, email, networks and cloud services."
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Alert Correlation",
+       "description": "Connect related alerts and activity into a consolidated incident view."
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Incident Investigation",
+       "description": "Give analysts broader context to understand affected systems, accounts and event relationships."
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Threat Prioritization",
+       "description": "Help teams focus investigation on incidents based on available risk and threat context."
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Automated Investigation",
+       "description": "Use supported product workflows to enrich or investigate alerts automatically where configured."
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Response & Containment",
+       "description": "Support approved actions, such as isolating an affected device, where product features and permissions allow."
+      }
+     }
+    ]
+   },
+   "isRelatedTo": [
+    {
+     "@type": "Service",
+     "name": "Managed SOC and MDR Services",
+     "url": "https://www.gs-it.ae/soc-as-a-service"
+    },
+    {
+     "@type": "Service",
+     "name": "Vulnerability Management Services",
+     "url": "https://www.gs-it.ae/vulnerability-management"
+    },
+    {
+     "@type": "Service",
+     "name": "VAPT Testing Services",
+     "url": "https://www.gs-it.ae/vapt-testing-services"
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "@id": "https://www.gs-it.ae/xdr-solutions-dubai#faq",
+   "isPartOf": {
+    "@id": "https://www.gs-it.ae/xdr-solutions-dubai#webpage"
+   },
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What is XDR in cybersecurity?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Extended Detection and Response (XDR) helps security teams detect and investigate threats that span endpoints, identities, email, networks or cloud services. It correlates related activity from supported sources to provide a more connected incident view."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How does XDR work?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "XDR correlates related alerts and activity from supported sources into a single incident so analysts can see which systems and accounts are affected. Teams can take approved containment actions, such as isolating an affected device, where the product and permissions allow."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What is the difference between EDR and XDR?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "EDR focuses on detecting and responding to threats on endpoints. XDR extends correlation and investigation across additional supported sources such as identity, email, network and cloud services."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What is the difference between XDR and MDR?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "XDR is a technology approach that correlates security signals across supported sources. MDR is a managed service in which security specialists monitor, investigate and respond to threats. An MDR provider may use an XDR platform as part of service delivery."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Which security sources can XDR connect?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Depending on the platform, connectors and licensed modules, XDR may correlate signals from endpoints, identities, email, networks, firewalls and cloud services."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can XDR automatically contain threats?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Some XDR products support automated investigation and response actions, such as isolating an affected device. Available actions depend on the product, configuration, integrations, licensing and granted permissions."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Which XDR solution is suitable for my business?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The suitable solution depends on your existing security tools, required data sources, endpoint standard, integrations, licensing and response requirements. Review the capabilities and supported connectors of each platform before selection."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does XDR replace a SIEM platform?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Not necessarily. XDR focuses on correlating and investigating security activity across supported sources. SIEM platforms provide broader log collection, analysis, correlation and reporting capabilities. Some products overlap, and the right architecture depends on operational and compliance requirements."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is XDR suitable for small and medium-sized businesses?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "XDR may be suitable where a business needs visibility across multiple security layers. The appropriate option depends on the size and complexity of the environment, existing tools, licensing costs and who will operate the platform."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What should I check before choosing an XDR platform?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Review connector availability, supported workloads, licensing, response capabilities, integration requirements, data retention and the operational skills needed to investigate and respond to incidents."
+     }
+    }
+   ]
+  }
+ ],
+ "hero": {
+  "crumbs": [
+   {
+    "label": "Home",
+    "href": "/"
+   },
+   {
+    "label": "Cybersecurity",
+    "href": "/cyber-security"
+   },
+   {
+    "label": "XDR Solutions"
+   }
+  ],
+  "tag": "Extended Detection & Response · Dubai, UAE",
+  "heading": "XDR Solutions for Connected\nThreat Detection",
+  "highlightLast": 2,
+  "subheading": "Connect security signals. Investigate incidents. Coordinate response.",
+  "description": "Extended Detection and Response (XDR) helps security teams detect and investigate threats that span endpoints, identities, email, networks or cloud services. For organizations in Dubai and across the UAE, platform selection should account for existing security tools, supported integrations, licensing and response requirements.",
+  "backgroundImage": "/assets/images/cybersecurity/security-pages/xdr-hero-data-hub.webp",
+  "backgroundImageAlt": "XDR hub connecting endpoint, identity, email, network and cloud security signals",
+  "mobbanner": "/assets/images/cybersecurity/security-pages/xdr-hero-data-hub.webp",
+  "mobbannerAlt": "XDR hub connecting endpoint, identity, email, network and cloud security signals",
+  "keypoints": [
+   "Compare Sophos, Microsoft, CrowdStrike & Cortex XDR",
+   "Check connectors, licensing & response actions",
+   "Plan who monitors & responds"
+  ],
+  "buttons": [
+   {
+    "text": "Discuss Your Requirements",
+    "icon": "ArrowRight",
+    "bgButton": "bg-primary",
+    "dark": true,
+    "href": "#xd-quote"
+   },
+   {
+    "text": "Call +971 4 578 6518",
+    "icon": "ArrowRight",
+    "bgButton": "bg-white",
+    "dark": false,
+    "href": "tel:+97145786518"
+   }
+  ],
+  "points": []
+ },
+ "sections": [
+  {
+   "id": "xd-overview",
+   "head": {
+    "tag": "XDR overview",
+    "heading": "What Is Extended Detection\n& Response (XDR)?",
+    "highlightLast": 3,
+    "subhead": "XDR connects security signals from different systems so teams can investigate a threat as one incident rather than separate alerts."
+   },
+   "type": "overview",
+   "paragraphs": [
+    "XDR correlates related alerts and activity from supported sources into a single incident so analysts can see which systems and accounts are affected. Teams can take approved containment actions, such as isolating an affected device, where the product and permissions allow."
+   ],
+   "list": [
+    {
+     "n": "01",
+     "kicker": "What it is used for",
+     "title": "Detect & investigate cross-environment threats",
+     "text": "Helps security teams identify threats that may involve more than one device, account, application or infrastructure layer."
+    },
+    {
+     "n": "02",
+     "kicker": "How it helps",
+     "title": "Bring related security activity together",
+     "text": "Correlates alerts and activity from supported sources into incidents, helping analysts investigate with broader context."
+    }
+   ],
+   "callout": {
+    "strong": "In simple terms:",
+    "text": "XDR connects security signals from different systems so teams can investigate a threat as one incident rather than separate alerts."
+   },
+   "image": {
+    "src": "/assets/images/cybersecurity/security-pages/xdr-incident-dashboard.webp",
+    "alt": "XDR incident dashboard correlating alerts from email, endpoint and identity into one incident",
+    "width": 1600,
+    "height": 874
+   }
+  },
+  {
+   "id": "xd-signals",
+   "head": {
+    "tag": "Connected security signals",
+    "heading": "Which Security Areas\nCan XDR Connect?",
+    "highlightLast": 3,
+    "subhead": "XDR can correlate activity across multiple security layers, depending on the platform, integrations and licensed modules."
+   },
+   "note": "The available data sources and response actions vary by XDR product, configuration, connector support and licensing.",
+   "type": "cards",
+   "items": [
+    {
+     "icon": "<rect x=\"3\" y=\"4\" width=\"18\" height=\"12\" rx=\"1.5\"/><path d=\"M8 20h8M12 16v4\"/>",
+     "title": "Endpoints",
+     "text": "Device activity, endpoint alerts and suspicious processes."
+    },
+    {
+     "icon": "<circle cx=\"12\" cy=\"8\" r=\"4\"/><path d=\"M4 21v-1a8 8 0 0 1 16 0v1\"/>",
+     "title": "Identities",
+     "text": "Account activity, authentication events and identity risks."
+    },
+    {
+     "icon": "<rect x=\"3\" y=\"5\" width=\"18\" height=\"14\" rx=\"2\"/><path d=\"M3 7l9 6 9-6\"/>",
+     "title": "Email",
+     "text": "Suspicious messages, links, attachments and email threats."
+    },
+    {
+     "icon": "<rect x=\"9\" y=\"2\" width=\"6\" height=\"5\" rx=\"1\"/><rect x=\"2\" y=\"17\" width=\"6\" height=\"5\" rx=\"1\"/><rect x=\"16\" y=\"17\" width=\"6\" height=\"5\" rx=\"1\"/><path d=\"M12 7v5M5 17v-3h14v3\"/>",
+     "title": "Networks",
+     "text": "Network activity, firewall events and related indicators."
+    },
+    {
+     "icon": "<path d=\"M7 18a5 5 0 0 1-.6-9.96A6 6 0 0 1 18 8a4.5 4.5 0 0 1-.5 10z\"/>",
+     "title": "Cloud Services",
+     "text": "Supported cloud workloads, applications and activity."
+    }
+   ]
+  },
+  {
+   "id": "xd-how",
+   "head": {
+    "tag": "Operational flow",
+    "heading": "How XDR\nWorks",
+    "highlightLast": 1,
+    "subhead": "XDR connects related security activity and helps analysts move from separate alerts to a more complete incident investigation."
+   },
+   "type": "steps",
+   "items": [
+    {
+     "number": "01",
+     "title": "Collect security signals",
+     "description": "Gather telemetry and alerts from supported endpoint, identity, email, network and cloud sources."
+    },
+    {
+     "number": "02",
+     "title": "Correlate related activity",
+     "description": "Link related alerts and events to identify activity that may belong to the same security incident."
+    },
+    {
+     "number": "03",
+     "title": "Investigate the incident",
+     "description": "Review the connected timeline and identify affected systems, users and potential incident scope."
+    },
+    {
+     "number": "04",
+     "title": "Coordinate response",
+     "description": "Use approved containment or remediation actions where supported by the product, configuration and permissions."
+    }
+   ],
+   "proc": {
+    "image": {
+     "src": "/assets/images/cybersecurity/security-pages/xdr-analyst-office.webp",
+     "alt": "Security analyst reviewing a correlated incident on an XDR console",
+     "width": 1386,
+     "height": 1135
+    },
+    "caption": "From separate alerts to one incident.",
+    "title": "Assess the right XDR approach for your business",
+    "text": "Discuss your existing security platforms, required integrations and threat investigation needs. GS IT can help you understand the XDR options relevant to your environment.",
+    "buttons": [
+     {
+      "text": "Discuss Your Requirements",
+      "href": "#xd-quote",
+      "outline": false
+     },
+     {
+      "text": "Call +971 4 578 6518",
+      "href": "tel:+97145786518",
+      "outline": true
+     }
+    ],
+    "checks": [
+     "Review your current security stack",
+     "Check connector & licensing fit",
+     "Define response permissions",
+     "Plan who runs the platform"
+    ]
+   }
+  },
+  {
+   "id": "xd-capabilities",
+   "head": {
+    "tag": "Key capabilities",
+    "heading": "Core XDR\nCapabilities",
+    "highlightLast": 1,
+    "subhead": "The value of XDR comes from connecting security context across supported tools and helping teams investigate and respond with better visibility."
+   },
+   "type": "cards",
+   "items": [
+    {
+     "icon": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 12l6-6M12 3v3M12 12a4 4 0 1 0 4 4\"/>",
+     "title": "Cross-Layer Detection",
+     "text": "Identify suspicious activity across connected endpoints, identities, email, networks and cloud services."
+    },
+    {
+     "icon": "<path d=\"M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1\"/><path d=\"M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1\"/>",
+     "title": "Alert Correlation",
+     "text": "Connect related alerts and activity into a consolidated incident view."
+    },
+    {
+     "icon": "<circle cx=\"11\" cy=\"11\" r=\"7\"/><path d=\"M20 20l-4-4\"/>",
+     "title": "Incident Investigation",
+     "text": "Give analysts broader context to understand affected systems, accounts and event relationships."
+    },
+    {
+     "icon": "<path d=\"M5 21V4M5 4h11l-2 4 2 4H5\"/>",
+     "title": "Threat Prioritization",
+     "text": "Help teams focus investigation on incidents based on available risk and threat context."
+    },
+    {
+     "icon": "<path d=\"M13 2L4 14h7l-1 8 9-12h-7z\"/>",
+     "title": "Automated Investigation",
+     "text": "Use supported product workflows to enrich or investigate alerts automatically where configured."
+    },
+    {
+     "icon": "<path d=\"M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z\"/><path d=\"M8.5 12l2.5 2.5 4.5-5\"/>",
+     "title": "Response & Containment",
+     "text": "Support approved actions, such as isolating an affected device, where product features and permissions allow."
+    }
+   ]
+  },
+  {
+   "id": "xd-platforms",
+   "head": {
+    "tag": "XDR platform options",
+    "heading": "XDR Shortlist for\nthe UAE Market",
+    "highlightLast": 3,
+    "subhead": "These platforms connect security data across supported environments. Compare what each product does and when it may be relevant, then confirm connector availability, licensing and response capabilities."
+   },
+   "note": "Product capabilities, supported connectors, response actions, licensing and UAE availability can vary by edition, configuration and service agreement. UAE provider listings are reference sources only and do not establish GS IT’s authorized partner status. Confirm current product availability, provider status and exact service scope before publication or procurement.",
+   "type": "providers",
+   "cards": [
+    {
+     "logo": {
+      "src": "/assets/images/cybersecurity/security-pages/logo-sophos.webp",
+      "alt": "Sophos logo",
+      "width": 376,
+      "height": 36
+     },
+     "vendor": "Sophos",
+     "title": "Sophos XDR",
+     "blocks": [
+      {
+       "label": "What it does",
+       "text": "Combines signals from Sophos and supported third-party endpoint, firewall, identity, email and cloud tools to support investigation and response."
+      },
+      {
+       "label": "When to consider it",
+       "text": "Consider if you already use Sophos Endpoint or Firewall, or want to retain supported tools from other vendors. Confirm which connectors support response actions."
+      }
+     ]
+    },
+    {
+     "logo": {
+      "src": "/assets/images/cybersecurity/security-pages/logo-microsoft-defender.webp",
+      "alt": "Microsoft Defender logo",
+      "width": 72,
+      "height": 36
+     },
+     "vendor": "Microsoft",
+     "title": "Microsoft Defender XDR",
+     "blocks": [
+      {
+       "label": "What it does",
+       "text": "Correlates signals from licensed and enabled Defender products across endpoints, identities, email and cloud apps. Supports automated investigation and response."
+      },
+      {
+       "label": "When to consider it",
+       "text": "Consider if your security data is already in Microsoft Defender and Microsoft 365. Confirm which workloads are licensed and enabled."
+      }
+     ]
+    },
+    {
+     "logo": {
+      "src": "/assets/images/cybersecurity/security-pages/logo-crowdstrike.webp",
+      "alt": "CrowdStrike logo",
+      "width": 81,
+      "height": 36
+     },
+     "vendor": "CrowdStrike",
+     "title": "Falcon Insight XDR",
+     "blocks": [
+      {
+       "label": "What it does",
+       "text": "Extends Falcon endpoint detection and response with context from supported identity, cloud and mobile modules to help teams investigate and contain incidents."
+      },
+      {
+       "label": "When to consider it",
+       "text": "Consider if Falcon is your endpoint standard or you want to expand from endpoint detection and response. Confirm which additional modules are needed."
+      }
+     ]
+    },
+    {
+     "logo": {
+      "src": "/assets/images/cybersecurity/security-pages/logo-cortex.webp",
+      "alt": "Cortex by Palo Alto Networks logo",
+      "width": 213,
+      "height": 36
+     },
+     "vendor": "Palo Alto Networks",
+     "title": "Cortex XDR",
+     "blocks": [
+      {
+       "label": "What it does",
+       "text": "Links endpoint data with supported network, cloud, identity and email signals to help analysts investigate incidents and coordinate response."
+      },
+      {
+       "label": "When to consider it",
+       "text": "Consider if you use Palo Alto Networks firewalls and want to correlate network and endpoint activity. Confirm which data sources the edition supports."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "xd-selection",
+   "head": {
+    "tag": "Platform selection",
+    "heading": "Choosing an XDR Platform\nfor Your Environment",
+    "highlightLast": 3,
+    "subhead": "Start with your current security stack and the data you need to connect. The platform with the most features is not automatically the best fit."
+   },
+   "type": "numbered",
+   "items": [
+    {
+     "title": "Review existing security tools",
+     "text": "Identify your current endpoint, firewall, identity, email and cloud security products before evaluating integrations."
+    },
+    {
+     "title": "Check connector coverage",
+     "text": "Confirm which data sources are supported and whether connectors provide visibility only or also enable response actions."
+    },
+    {
+     "title": "Confirm licensing & modules",
+     "text": "Check the required product plan, add-on modules, workload eligibility and any separate licensing dependencies."
+    },
+    {
+     "title": "Define response permissions",
+     "text": "Agree which actions can be automated, which require analyst approval and who is authorized to initiate containment."
+    },
+    {
+     "title": "Assess investigation needs",
+     "text": "Consider incident correlation, investigation context, alert prioritization and the workflows your security team needs."
+    },
+    {
+     "title": "Plan for operations",
+     "text": "Consider who will monitor incidents, investigate findings, manage integrations and coordinate remediation."
+    }
+   ]
+  },
+  {
+   "id": "xd-compare",
+   "head": {
+    "tag": "Related security services",
+    "heading": "How XDR Fits With\nEDR, MDR & SIEM",
+    "highlightLast": 4,
+    "subhead": "These security approaches can work together, but they address different parts of threat detection and response."
+   },
+   "type": "define",
+   "items": [
+    {
+     "highlight": false,
+     "acronym": "EDR",
+     "title": "Endpoint Detection & Response",
+     "text": "Focuses on detecting, investigating and responding to suspicious activity on endpoints such as laptops and servers."
+    },
+    {
+     "highlight": true,
+     "acronym": "XDR",
+     "title": "Extended Detection & Response",
+     "text": "Expands detection and investigation across multiple supported security layers, correlating related activity into incidents."
+    },
+    {
+     "highlight": false,
+     "acronym": "MDR",
+     "title": "Managed Detection & Response",
+     "text": "A managed service where security specialists monitor, investigate and respond to threats, potentially using XDR technology."
+    },
+    {
+     "highlight": false,
+     "acronym": "SIEM",
+     "title": "Security Information & Event Management",
+     "text": "Collects and analyzes security logs and events from connected sources to support monitoring, correlation, investigation and reporting."
+    }
+   ],
+   "duo": [
+    {
+     "title": "How they can work together",
+     "text": "An organization may use EDR or XDR technology internally, while a managed SOC or MDR provider supports monitoring and incident response."
+    },
+    {
+     "title": "Define the required outcome",
+     "text": "Choose based on whether you need endpoint protection, cross-layer threat correlation, specialist managed response or centralized log analysis."
+    }
+   ]
+  },
+  {
+   "id": "xd-related",
+   "head": {
+    "tag": "Related services",
+    "heading": "Related\nSecurity Services",
+    "highlightLast": 2,
+    "subhead": "Other GS IT cybersecurity services that work alongside this one."
+   },
+   "type": "related",
+   "items": [
+    {
+     "href": "/soc-as-a-service",
+     "image": "/assets/images/cybersecurity/security-pages/soc-hero-shield.webp",
+     "title": "Managed SOC & MDR",
+     "text": "Monitoring, investigation & response support."
+    },
+    {
+     "href": "/vulnerability-management",
+     "image": "/assets/images/cybersecurity/security-pages/vm-hero-risk-desk.webp",
+     "title": "Vulnerability management",
+     "text": "Find, prioritize & track security weaknesses."
+    },
+    {
+     "href": "/vapt-testing-services",
+     "image": "/assets/images/cybersecurity/security-pages/vapt-assessment-dashboard.webp",
+     "title": "VAPT services",
+     "text": "Authorized testing of networks, apps & APIs."
+    }
+   ]
+  },
+  {
+   "id": "xd-faq",
+   "head": {
+    "tag": "FAQs",
+    "heading": "XDR Solutions\nQuestions",
+    "highlightLast": 1,
+    "subhead": "Can’t find your question? Call +971 4 578 6518 or email hello@gs-it.ae."
+   },
+   "type": "faq",
+   "items": [
+    {
+     "question": "What is XDR in cybersecurity?",
+     "answer": "Extended Detection and Response (XDR) helps security teams detect and investigate threats that span endpoints, identities, email, networks or cloud services. It correlates related activity from supported sources to provide a more connected incident view."
+    },
+    {
+     "question": "How does XDR work?",
+     "answer": "XDR correlates related alerts and activity from supported sources into a single incident so analysts can see which systems and accounts are affected. Teams can take approved containment actions, such as isolating an affected device, where the product and permissions allow."
+    },
+    {
+     "question": "What is the difference between EDR and XDR?",
+     "answer": "EDR focuses on detecting and responding to threats on endpoints. XDR extends correlation and investigation across additional supported sources such as identity, email, network and cloud services."
+    },
+    {
+     "question": "What is the difference between XDR and MDR?",
+     "answer": "XDR is a technology approach that correlates security signals across supported sources. MDR is a managed service in which security specialists monitor, investigate and respond to threats. An MDR provider may use an XDR platform as part of service delivery."
+    },
+    {
+     "question": "Which security sources can XDR connect?",
+     "answer": "Depending on the platform, connectors and licensed modules, XDR may correlate signals from endpoints, identities, email, networks, firewalls and cloud services."
+    },
+    {
+     "question": "Can XDR automatically contain threats?",
+     "answer": "Some XDR products support automated investigation and response actions, such as isolating an affected device. Available actions depend on the product, configuration, integrations, licensing and granted permissions."
+    },
+    {
+     "question": "Which XDR solution is suitable for my business?",
+     "answer": "The suitable solution depends on your existing security tools, required data sources, endpoint standard, integrations, licensing and response requirements. Review the capabilities and supported connectors of each platform before selection."
+    },
+    {
+     "question": "Does XDR replace a SIEM platform?",
+     "answer": "Not necessarily. XDR focuses on correlating and investigating security activity across supported sources. SIEM platforms provide broader log collection, analysis, correlation and reporting capabilities. Some products overlap, and the right architecture depends on operational and compliance requirements."
+    },
+    {
+     "question": "Is XDR suitable for small and medium-sized businesses?",
+     "answer": "XDR may be suitable where a business needs visibility across multiple security layers. The appropriate option depends on the size and complexity of the environment, existing tools, licensing costs and who will operate the platform."
+    },
+    {
+     "question": "What should I check before choosing an XDR platform?",
+     "answer": "Review connector availability, supported workloads, licensing, response capabilities, integration requirements, data retention and the operational skills needed to investigate and respond to incidents."
+    }
+   ]
+  }
+ ],
+ "cta": {
+  "id": "xd-quote",
+  "image": "/assets/images/cybersecurity/security-pages/xdr-hero-data-hub.webp",
+  "tag": "Free consultation",
+  "heading": "Assess the Right XDR Approach\nfor Your Business",
+  "highlightLast": 3,
+  "lead": "Discuss your existing security platforms, required integrations and threat investigation needs. GS IT can help you understand the XDR options relevant to your environment.",
+  "steps": [
+   {
+    "title": "Share your security stack",
+    "text": "Endpoint, firewall, identity, email and cloud tools you use today."
+   },
+   {
+    "title": "Requirements review",
+    "text": "We map the data sources, integrations and response needs."
+   },
+   {
+    "title": "Platform options",
+    "text": "A shortlist of XDR options that fit your environment."
+   }
+  ],
+  "contacts": [
+   {
+    "href": "tel:+97145786518",
+    "text": "+971 4 578 6518"
+   },
+   {
+    "href": "mailto:hello@gs-it.ae",
+    "text": "hello@gs-it.ae"
+   }
+  ],
+  "formTitle": "Discuss Your XDR Requirements",
+  "formSub": "Tell us about your environment and we’ll come back with the XDR options that fit.",
+  "select": {
+   "name": "Service",
+   "label": "What do you need?",
+   "empty": "Select a service",
+   "options": [
+    "XDR platform selection",
+    "XDR with managed SOC or MDR",
+    "Replace or extend existing EDR",
+    "Other"
+   ]
+  },
+  "messageLabel": "Tell us about your environment",
+  "messagePlaceholder": "About 250 endpoints, Microsoft 365, FortiGate firewalls, current EDR is…",
+  "submit": "Get a Free Consultation"
+ }
+}

@@ -22,6 +22,7 @@ export interface SpecGroupsDataType {
   tables?: SpecTable[]; // or several tables, each under its own heading
   panes?: SpecPane[]; // or tabs, one per component, each with its own groups and datasheet
   note?: string; // e.g. the part number the specs apply to
+  noteLink?: { text: string; href: string }; // link after the note, e.g. "Ask us." to the quote form
   datasheet?: { text: string; href: string };
   source?: string; // optional small print under the groups, e.g. where the figures come from
 }
@@ -40,7 +41,17 @@ export default function SpecGroups({ data, variant, subtitleClass }: Props) {
 
         {(data.note || data.datasheet) && (
           <div className="mt-52 mb-4 flex flex-wrap items-center justify-end gap-x-6 gap-y-3">
-            {data.note && <p className="text-[14px] text-paragraph">{data.note}</p>}
+            {data.note && (
+              <p className="text-[14px] text-paragraph">
+                {data.note}
+                {data.noteLink && (
+                  <>
+                    {" "}
+                    <a href={data.noteLink.href} className="text-primary hover:underline">{data.noteLink.text}</a>
+                  </>
+                )}
+              </p>
+            )}
             {data.datasheet && (
               <a href={data.datasheet.href} target="_blank" rel="noopener" className="inline-flex items-center gap-2 text-16 font-medium text-primary hover:underline">
                 <Download strokeWidth={1} className="size-[18px]" />
