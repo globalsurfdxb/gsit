@@ -13,8 +13,7 @@ import {
   type FormAttachment,
 } from "@/app/types/formSubmission";
 import { OPTIONAL_PHONE_FORM_KEYS, validateContact, validateNumericAnswers } from "@/app/lib/form-validation";
-import { deleteDropboxFile, uploadPrivateToDropbox } from "@/lib/utils/connectDropbox";
-import { getPublicDropboxLink } from "@/app/lib/form-attachments";
+import { uploadToDropbox } from "@/lib/utils/connectDropbox";
 import { fileMatchesExtension } from "@/app/lib/file-signature";
 import { clientIp, hitRateLimit, tooManyRequests } from "@/app/lib/rate-limit";
 import { RECAPTCHA_HEADER } from "@/app/lib/recaptcha";
@@ -226,17 +225,10 @@ export async function POST(request: NextRequest) {
       const month = new Date().toISOString().slice(0, 7);
       try {
         for (const { field, label, file } of uploads) {
-          const path = await uploadPrivateToDropbox(
-            file,
-            `/form-uploads/${month}/${Date.now()}-${crypto.randomUUID().slice(0, 8)}-${safeFileName(file.name)}`,
-          );
-          let url: string;
-          try {
-            url = await getPublicDropboxLink(path);
-          } catch (error) {
-            await deleteDropboxFile(path).catch(() => {});
-            throw error;
-          }
+          const path = `/form-uploads/${month}/${Date.now()}-${crypto.randomUUID().slice(0, 8)}-${safeFileName(file.name)}`;
+          // Same upload as the CMS: the file, then a public direct link to it.
+          // Files of a submission that fails later stay in Dropbox (not deleted).
+          const url = await uploadToDropbox(file, path);
           attachments.push({
             url,
             field,
@@ -249,7 +241,6 @@ export async function POST(request: NextRequest) {
         }
       } catch (error) {
         console.error("Form file upload failed", error);
-        await Promise.allSettled(attachments.map((item) => deleteDropboxFile(item.path)));
         return NextResponse.json(
           {
             message: "We could not upload your file.",
@@ -281,13 +272,7 @@ export async function POST(request: NextRequest) {
     };
 
     await connectDB();
-    let submission;
-    try {
-      submission = await FormSubmission.create(payload);
-    } catch (error) {
-      await Promise.allSettled(attachments.map((item) => deleteDropboxFile(item.path)));
-      throw error;
-    }
+    const submission = await FormSubmission.create(payload);
     // Email the form's mail group once the visitor has their answer; a mail failure is only logged.
     const adminUrl = `${new URL(request.url).origin}/admin/form-submissions`;
     after(() => notifySubmission(payload, adminUrl));

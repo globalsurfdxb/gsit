@@ -16,7 +16,7 @@ export default function VideoPlayer({ thumbnail, videoUrl, label, mobthumbnail, 
   const [playing, setPlaying] = useState(false);
   const [muted, setMuted] = useState(true);
 
-  console.log("VideoPlayer props:", { thumbnail, mobthumbnailAlt,label });
+
 
   return (
   <div className={`relative w-full aspect-video rounded-2xl overflow-hidden border-6 border-[#E6E6E6] shadow-[0px_16px_24px_0px_#114A9F24] md:aspect-[16/9] lg:aspect-auto lg:h-full ${className}`}>
