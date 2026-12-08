@@ -119,7 +119,7 @@ export const data: EnvPageData = {
         "heading": "CCTV in Hospitals:\n Uninterrupted Security Coverage",
         "highlightLast": 3,
         "intro": {
-          "text": "With 13+ years of regulated surveillance projects, we install hospital CCTV that protects patients, staff and medical assets, speeds up emergency response and gives clear evidence when facts must be verified."
+          "text": "With {years}+ years of regulated surveillance projects, we install hospital CCTV that protects patients, staff and medical assets, speeds up emergency response and gives clear evidence when facts must be verified."
         }
       },
       "items": [
