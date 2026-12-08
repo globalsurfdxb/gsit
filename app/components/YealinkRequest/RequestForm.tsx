@@ -4,6 +4,7 @@ import { useEffect, useState, type FormEvent } from "react";
 import { useRouter } from "next/navigation";
 import { ArrowRight, ChevronDown } from "lucide-react";
 import { submitFormElement } from "@/app/lib/form-submissions";
+import RecaptchaCheckbox from "@/app/components/common/forms/RecaptchaCheckbox";
 import FieldError from "@/app/components/common/forms/FieldError";
 import { fieldErrorsFrom, type FormFieldErrors } from "@/app/lib/form-validation";
 import type { RequestFormData } from "./data";
@@ -298,6 +299,7 @@ export default function RequestForm({ data }: { data: RequestFormData }) {
       </fieldset>
 
       <div className="grid gap-3">
+        <RecaptchaCheckbox />
         <button
           type="submit"
           disabled={status === "sending"}

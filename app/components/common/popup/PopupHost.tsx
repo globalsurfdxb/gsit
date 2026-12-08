@@ -4,6 +4,7 @@ import { useEffect, useRef, useState, type FormEvent } from "react";
 import { ArrowRight, X } from "lucide-react";
 import { popups, type PopupField } from "./popupConfig";
 import { submitFormElement } from "@/app/lib/form-submissions";
+import RecaptchaCheckbox from "@/app/components/common/forms/RecaptchaCheckbox";
 import FieldError from "@/app/components/common/forms/FieldError";
 import { contactFieldForName, fieldErrorsFrom, type FormFieldErrors } from "@/app/lib/form-validation";
 
@@ -185,6 +186,7 @@ export default function PopupHost() {
                 />
               ))}
 
+              <RecaptchaCheckbox className="sm:col-span-2" />
               <button
                 type="submit"
                 disabled={status === "sending"}

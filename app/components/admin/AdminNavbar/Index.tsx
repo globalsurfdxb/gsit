@@ -17,6 +17,7 @@ import {
   Settings,
   Phone,
   Inbox,
+  UserRoundSearch,
 } from "lucide-react";
 
 type Category = { _id: string; title: string; slug: string };
@@ -91,6 +92,7 @@ const AdminNavbar = () => {
       ],
     },
     { name: "Services", href: "/admin/services", icon: Briefcase },
+    { name: "Careers", href: "/admin/careers", icon: UserRoundSearch },
     {
       name: "Common",
       href: "##",

@@ -6,6 +6,7 @@ import SectionTag from "@/app/components/common/SectionTag";
 import HeadingTag from "@/app/components/common/HeadingTag";
 import { useLenis, type LenisContextType } from "@/app/components/common/Layout/LenisProvider";
 import { submitFormElement } from "@/app/lib/form-submissions";
+import RecaptchaCheckbox from "@/app/components/common/forms/RecaptchaCheckbox";
 import FieldError from "@/app/components/common/forms/FieldError";
 import { fieldErrorsFrom, formErrorMessage, validateContact, validateNumberControls } from "@/app/lib/form-validation";
 
@@ -499,6 +500,7 @@ export default function EnquiryTabs({ data, id = "start" }: { data: EnquiryTabsD
               ))}
               <input type="hidden" name="source_button" value={source} />
 
+              <RecaptchaCheckbox />
               <div className={photo ? "grid gap-3 text-center" : "flex flex-col gap-3 sm:flex-row sm:items-center"}>
                 <button
                   type="submit"

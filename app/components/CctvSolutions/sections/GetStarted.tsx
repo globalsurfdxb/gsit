@@ -6,6 +6,7 @@ import HeadingTag from "@/app/components/common/Heading/HeadingTag";
 import CustomButton from "@/app/components/common/CustomButton";
 import FieldError from "@/app/components/common/forms/FieldError";
 import { submitFormElement } from "@/app/lib/form-submissions";
+import RecaptchaCheckbox from "@/app/components/common/forms/RecaptchaCheckbox";
 import { fieldErrorsFrom, type FormFieldErrors } from "@/app/lib/form-validation";
 
 export interface GetStartedData {
@@ -168,6 +169,7 @@ export default function GetStarted({ data, id }: { data: GetStartedData; id?: st
             </Field>
           </div>
 
+          <RecaptchaCheckbox />
           <button
             type="submit"
             disabled={status === "sending"}

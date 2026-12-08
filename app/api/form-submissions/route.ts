@@ -17,6 +17,8 @@ import { deleteDropboxFile, uploadPrivateToDropbox } from "@/lib/utils/connectDr
 import { getPublicDropboxLink } from "@/app/lib/form-attachments";
 import { fileMatchesExtension } from "@/app/lib/file-signature";
 import { clientIp, hitRateLimit, tooManyRequests } from "@/app/lib/rate-limit";
+import { RECAPTCHA_HEADER } from "@/app/lib/recaptcha";
+import { verifyRecaptcha } from "@/app/lib/recaptcha-server";
 
 // Generous limits per visitor IP: real enquiries never reach them, bots do.
 const FORM_LIMIT = 12;
@@ -131,6 +133,12 @@ export async function POST(request: NextRequest) {
         },
         { status: 413 },
       );
+    }
+
+    // The token comes in a header, so a bot is turned away before its body or files are read.
+    const recaptcha = await verifyRecaptcha(request.headers.get(RECAPTCHA_HEADER), ip);
+    if (!recaptcha.ok) {
+      return NextResponse.json({ message: recaptcha.message }, { status: recaptcha.status });
     }
 
     // The site only sends multipart when files are attached.

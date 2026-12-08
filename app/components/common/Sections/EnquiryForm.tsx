@@ -6,6 +6,7 @@ import SectionTag from "@/app/components/common/SectionTag";
 import { useSyncedModel } from "./ModelSync";
 import HeadingTag from "@/app/components/common/HeadingTag";
 import { submitFormElement } from "@/app/lib/form-submissions";
+import RecaptchaCheckbox from "@/app/components/common/forms/RecaptchaCheckbox";
 import FieldError from "@/app/components/common/forms/FieldError";
 import {
   contactFieldForName,
@@ -202,6 +203,7 @@ export default function EnquiryForm({ data }: { data: EnquiryDataType }) {
 
               <input type="hidden" name="Product" value={data.product} />
 
+              <RecaptchaCheckbox className="sm:col-span-2" />
               <div className="flex flex-col gap-3 sm:col-span-2 sm:flex-row sm:items-center sm:justify-between">
                 <button
                   type="submit"

@@ -3,6 +3,7 @@
 import { useState, type FormEvent } from "react";
 import { CheckCircle2 } from "lucide-react";
 import { submitFormElement } from "@/app/lib/form-submissions";
+import RecaptchaCheckbox from "@/app/components/common/forms/RecaptchaCheckbox";
 import FieldError from "@/app/components/common/forms/FieldError";
 import { fieldErrorsFrom, formErrorMessage, type FormFieldErrors } from "@/app/lib/form-validation";
 import { formCopy } from "./data";
@@ -88,6 +89,7 @@ export default function ContactForm() {
       <input type="hidden" name="page" value="contact-it-services-dubai" />
 
       <div>
+        <RecaptchaCheckbox />
         <button
           type="submit"
           disabled={status === "sending"}

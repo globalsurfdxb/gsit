@@ -14,8 +14,8 @@ export async function GET(req: NextRequest) {
     const groups = await MailGroup.find().sort({ isDefault: -1, createdAt: 1 }).lean();
     return NextResponse.json({
       data: groups,
-      configured: Boolean(process.env.RESEND_API_KEY),
-      from: process.env.MAIL_FROM || "GS IT Website <onboarding@resend.dev>",
+      configured: Boolean(process.env.RESEND_API_KEY_GS),
+      from: process.env.MAIL_FROM_GS || "GS IT Website <onboarding@resend.dev>",
     });
   } catch (error) {
     console.error(error);

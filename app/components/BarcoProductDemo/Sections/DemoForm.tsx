@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState, type FormEvent } from "react";
 import { CalendarDays, ChevronDown, ChevronLeft, ChevronRight } from "lucide-react";
 import { submitFormElement } from "@/app/lib/form-submissions";
+import RecaptchaCheckbox from "@/app/components/common/forms/RecaptchaCheckbox";
 import FieldError from "@/app/components/common/forms/FieldError";
 import { fieldErrorsFrom, type FormFieldErrors } from "@/app/lib/form-validation";
 
@@ -394,6 +395,7 @@ export default function DemoForm({ data }: { data: DemoFormData }) {
             {dateErr && <p className={errCls}>{data.dateError}</p>}
           </fieldset>
 
+          <RecaptchaCheckbox />
           <button
             type="submit"
             disabled={status === "sending"}

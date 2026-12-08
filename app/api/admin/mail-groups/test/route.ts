@@ -7,7 +7,7 @@ export async function POST(req: NextRequest) {
   if (!(await verifyAdmin(req))) {
     return NextResponse.json({ message: "Unauthorized" }, { status: 401 });
   }
-  if (!process.env.RESEND_API_KEY) {
+  if (!process.env.RESEND_API_KEY_GS) {
     return NextResponse.json({ message: "RESEND_API_KEY is not set on the server" }, { status: 400 });
   }
   try {

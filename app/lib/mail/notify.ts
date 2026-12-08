@@ -35,8 +35,8 @@ export async function groupForForm(formKey: string) {
 }
 
 function mailConfig() {
-  const apiKey = process.env.RESEND_API_KEY;
-  const from = process.env.MAIL_FROM || "GS IT Website <onboarding@resend.dev>";
+  const apiKey = process.env.RESEND_API_KEY_GS;
+  const from = process.env.MAIL_FROM_GS || "GS IT Website <onboarding@resend.dev>";
   return apiKey ? { resend: new Resend(apiKey), from } : null;
 }
 
