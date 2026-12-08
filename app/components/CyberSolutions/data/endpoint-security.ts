@@ -21,6 +21,19 @@ export const endpointSecurity: CyberSolutionPage = {
     twitterDescription: "Endpoint protection & EDR for laptops, desktops, servers & POS systems, managed from one console by GS IT in Dubai & the UAE.",
   },
   hero: {
+     crumbs: [
+   {
+    label: "Home",
+    href: "/"
+   },
+   {
+    label: "Cybersecurity",
+    href: "/cyber-security"
+   },
+   {
+    label: "Endpoint Security"
+   }
+  ],
     tag: "Endpoint Security Solution Dubai, UAE · Since 2013",
     heading: "Securing Your Digital Perimeter:\nEndpoint Security Solution in Dubai",
     highlightLast: 5,

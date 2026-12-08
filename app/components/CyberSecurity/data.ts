@@ -337,9 +337,9 @@ export const servicesData = {
       title: "Protect Every Device and Inbox",
       description: "Phishing emails and compromised laptops are the most common ways in. Secure both, wherever your people work.",
       services: [
-        { icon: "endpoint", title: "Endpoint Security & EDR", href: "/endpoint-security-edr", text: "Protects laptops, desktops, and servers from malware, ransomware, and unauthorized access, with threat detection and response built in." },
+        { icon: "endpoint", title: "Endpoint Security & EDR", href: "/endpoint-security", text: "Protects laptops, desktops, and servers from malware, ransomware, and unauthorized access, with threat detection and response built in." },
         { icon: "email", title: "Email Security", href: "/email-security", text: "Prevents phishing, spam, and malicious emails from reaching your users and compromising data." },
-        { icon: "mdm", title: "Device Management (MDM / UEM)", href: "/device-management-mdm-uem", text: "Enrol, configure, and secure company and personal devices from one console, so business data stays protected on any device." },
+        { icon: "mdm", title: "Device Management (MDM / UEM)", href: "/device-management-solutions", text: "Enrol, configure, and secure company and personal devices from one console, so business data stays protected on any device." },
       ],
     },
     {
@@ -359,9 +359,9 @@ export const servicesData = {
       title: "See It Early. Act Fast.",
       description: "Find weaknesses before attackers do, and catch the ones already inside before data moves.",
       services: [
-        { icon: "soc", title: "Managed SOC & MDR", href: "/managed-soc-mdr", text: "24/7 security monitoring and rapid threat response delivered by cybersecurity experts who investigate and contain threats for you." },
-        { icon: "xdr", title: "XDR Solutions", href: "/xdr-solutions", text: "Connects signals from endpoints, email, network, and cloud in one platform, so an attack shows up as one story, not scattered alerts." },
-        { icon: "vapt", title: "Security Testing (VAPT)", href: "/vapt", text: "Controlled attacks on your network and applications that show exactly where an attacker could get in, and how to close it." },
+        { icon: "soc", title: "Managed SOC & MDR", href: "/soc-as-a-service", text: "24/7 security monitoring and rapid threat response delivered by cybersecurity experts who investigate and contain threats for you." },
+        { icon: "xdr", title: "XDR Solutions", href: "/xdr-solutions-dubai", text: "Connects signals from endpoints, email, network, and cloud in one platform, so an attack shows up as one story, not scattered alerts." },
+        { icon: "vapt", title: "Security Testing (VAPT)", href: "/vapt-testing-services", text: "Controlled attacks on your network and applications that show exactly where an attacker could get in, and how to close it." },
         { icon: "vuln", title: "Vulnerability Management", href: "/vulnerability-management", text: "Continuously identify and fix security weaknesses before they can be exploited." },
       ],
     },

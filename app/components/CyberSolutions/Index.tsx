@@ -1,5 +1,7 @@
 import BannerMain from "@/app/components/common/Banner/BannerMain";
 import IconCardGrid from "@/app/components/common/IconCardGrid";
+import OverviewBento from "@/app/components/common/Sections/OverviewBento";
+import FooterCta from "@/app/components/common/Banner/FooterCta";
 import GridNumber from "@/app/components/common/GridNumber";
 import FaqSection from "@/app/components/common/Faq/FaqSection";
 import EnquiryTabs from "@/app/components/common/Sections/EnquiryTabs";
@@ -7,11 +9,10 @@ import type { EnquiryTabsData } from "@/app/components/common/Sections/enquiry";
 import Deliver from "./Sections/Deliver";
 import Intro from "./Sections/Intro";
 import HighlightCompare from "./Sections/HighlightCompare";
-import ThreatBento from "./Sections/ThreatBento";
 import StatCards from "./Sections/StatCards";
 import WhyLead from "./Sections/WhyLead";
 import Platform from "./Sections/Platform";
-import CtaPanel from "./Sections/CtaPanel";
+import { DARK } from "./Sections/ui";
 import type { CyberSolutionPage, Section } from "./types";
 
 const ARROW = "/assets/images/icons/fullarrow.svg";
@@ -33,11 +34,10 @@ const enquiry = (page: CyberSolutionPage): EnquiryTabsData => {
     steps: [],
     note: "",
     dark: {
+      bg: DARK, // same navy gradient as the WhyLead card
       sub: c.text,
-      links: c.contacts.flatMap((x, i) => [
-        { text: `${i ? " · " : ""}${x.label}: ` },
-        { text: x.text, href: x.href },
-      ]),
+      // "Call us" + number -> "Call +971 …" (a bare email would get a capital first letter from the button)
+      buttons: c.contacts.map((x) => ({ text: `${x.label.replace(/ us$/i, "")} ${x.text}`, href: x.href, icon: x.href.startsWith("tel:") ? "Phone" : "Mail" })),
     },
     legend: "",
     tabs: [{ value: "consultation", label: c.formTitle, title: c.formTitle, pickName: c.formTitle, doneName: "consultation" }],
@@ -113,7 +113,23 @@ function Block({ s }: { s: Section }) {
         </div>
       );
     case "bento":
-      return <ThreatBento {...s} />;
+      return (
+        <div id={s.id} className="scroll-mt-8">
+          <OverviewBento
+            variant="defaultBorder"
+            subtitleClass="max-w-[52ch]"
+            data={{
+              ...s.head,
+              layout: "side",
+              data: s.items.map((it) =>
+                "solution" in it
+                  ? { variant: "dark", tall: true, icon: it.icon, label: it.tag, title: it.title, dim: it.muted, text: [it.text], list: it.list }
+                  : { variant: "light", icon: it.icon, label: it.tag, title: it.title, dim: "", text: [it.text], noteLabel: it.fix.label, note: it.fix.text },
+              ),
+            }}
+          />
+        </div>
+      );
     case "stats":
       return <StatCards {...s} />;
     case "why":
@@ -121,7 +137,25 @@ function Block({ s }: { s: Section }) {
     case "platform":
       return <Platform {...s} />;
     case "cta":
-      return <CtaPanel {...s} />;
+      return (
+        <div id={s.id} className="scroll-mt-8">
+          <FooterCta
+            data={{
+              backgroundImage: "/assets/images/cybersecurity/cta.jpeg",
+              mobbanner: "/assets/images/cybersecurity/mobcta.jpg",
+              tag: s.tag,
+              heading: s.heading,
+              highlightLast: s.highlightLast,
+              description: s.text,
+              points: s.checks,
+              cta: s.button.text,
+              ctaHref: s.button.href,
+            }}
+            descclass="max-w-[60ch]"
+            sectionspace="pt-[393px] pb-4 md:py-82 2xl:py-[100px] 3xl:py-[135px]"
+          />
+        </div>
+      );
     case "faq":
       return (
         <div id={s.id} className="scroll-mt-8">
@@ -138,6 +172,7 @@ export default function CyberSolution({ page }: { page: CyberSolutionPage }) {
     <>
       <BannerMain
         bannerData={{
+          crumbs: h.crumbs,
           tag: h.tag,
           heading: h.heading,
           highlightLast: h.highlightLast,

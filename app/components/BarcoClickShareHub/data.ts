@@ -76,7 +76,7 @@ export const modelsData = {
       points: ["One 5th-gen ClickShare Button", "One display, up to 5120 × 2160", "Wireless 4K content sharing"],
       fitLabel: "Best for",
       fit: "small meeting rooms standardising on Microsoft Teams.",
-      link: { text: "View ClickShare Hub Core", href: '' },
+      link: { text: "View ClickShare Hub Core", href: '/barco/room-systems/clickshare-hub-core' },
     },
     {
       media: "shot",
@@ -87,7 +87,7 @@ export const modelsData = {
       points: ["Two 5th-gen ClickShare Buttons", "Dual display support", "Extra USB-C connections for larger setups"],
       fitLabel: "Best for",
       fit: "medium meeting rooms that need two displays.",
-      link: { text: "View ClickShare Hub Pro", href: '' },
+      link: { text: "View ClickShare Hub Pro", href: '/barco/room-systems/clickshare-hub-pro' },
     },
   ],
 };

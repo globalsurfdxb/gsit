@@ -21,6 +21,19 @@ export const emailSecurity: CyberSolutionPage = {
     twitterDescription: "GS IT is an email security provider in Dubai offering managed email security services, email security gateway & encryption solutions that stop phishing, BEC & ransomware.",
   },
   hero: {
+     crumbs: [
+   {
+    label: "Home",
+    href: "/"
+   },
+   {
+    label: "Cybersecurity",
+    href: "/cyber-security"
+   },
+   {
+    label: "Email Security"
+   }
+  ],
     tag: "Email Security Solutions Dubai, UAE · Since 2013",
     heading: "Neutralize Mailbox Threats with\nEmail Security Solutions in Dubai",
     highlightLast: 5,
