@@ -87,6 +87,7 @@ const AdminNavbar = () => {
       children: [
         { name: "Dashboard", href: "/admin/enquiries" },
         { name: "Submissions", href: "/admin/form-submissions" },
+        { name: "Mail Groups", href: "/admin/mail-groups" },
       ],
     },
     { name: "Services", href: "/admin/services", icon: Briefcase },

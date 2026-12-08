@@ -1,4 +1,5 @@
-import { NextRequest, NextResponse } from "next/server";
+import { NextRequest, NextResponse, after } from "next/server";
+import { notifySubmission } from "@/app/lib/mail/notify";
 import { connectDB } from "@/lib/db/connect";
 import FormSubmission from "@/app/models/FormSubmission";
 import {
@@ -279,6 +280,9 @@ export async function POST(request: NextRequest) {
       await Promise.allSettled(attachments.map((item) => deleteDropboxFile(item.path)));
       throw error;
     }
+    // Email the form's mail group once the visitor has their answer; a mail failure is only logged.
+    const adminUrl = `${new URL(request.url).origin}/admin/form-submissions`;
+    after(() => notifySubmission(payload, adminUrl));
     return NextResponse.json(
       { message: "Form submitted successfully", id: submission._id },
       { status: 201 },

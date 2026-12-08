@@ -36,7 +36,7 @@ export async function GET(request: NextRequest) {
     const previousStart = new Date(startDate.valueOf() - (exclusiveEnd.valueOf() - startDate.valueOf()));
     const previousMatch = { submittedAt: { $gte: previousStart, $lt: startDate } };
     const dateFormat = bucket === "month" ? "%Y-%m" : "%Y-%m-%d";
-    const [total, previousTotal, groupedStatuses, groupedCategories, topPages, timeline, topProducts] = await Promise.all([
+    const [total, previousTotal, groupedStatuses, groupedCategories, topPages, timeline, topProducts, topForms, recent] = await Promise.all([
       FormSubmission.countDocuments(match),
       FormSubmission.countDocuments(previousMatch),
       FormSubmission.aggregate([{ $match: match }, { $group: { _id: "$status", count: { $sum: 1 } } }]),
@@ -62,6 +62,18 @@ export async function GET(request: NextRequest) {
         { $sort: { count: -1, _id: 1 } },
         { $limit: 5 },
       ]),
+      FormSubmission.aggregate([
+        { $match: match },
+        { $group: { _id: "$formKey", count: { $sum: 1 } } },
+        { $sort: { count: -1, _id: 1 } },
+        { $limit: 6 },
+      ]),
+      // Latest enquiries in the range, for the dashboard's "Recent enquiries" list.
+      FormSubmission.find(match)
+        .sort({ submittedAt: -1 })
+        .limit(6)
+        .select({ formKey: 1, category: 1, status: 1, submittedAt: 1, "contact.name": 1, "contact.email": 1, "contact.company": 1 })
+        .lean(),
     ]);
 
     const statuses = Object.fromEntries(groupedStatuses.map((item) => [item._id, item.count]));
@@ -75,6 +87,8 @@ export async function GET(request: NextRequest) {
       topPages: topPages.map((item) => ({ pageUrl: item._id, count: item.count })),
       timeline: timeline.map((item) => ({ date: item._id, count: item.count })),
       topProducts: topProducts.map((item) => ({ name: item._id, count: item.count })),
+      topForms: topForms.map((item) => ({ formKey: item._id, count: item.count })),
+      recent,
     });
   } catch (error) {
     console.error("Failed to fetch enquiry dashboard summary", error);

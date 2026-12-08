@@ -1,8 +1,8 @@
 "use client";
 
-import { useCallback, useEffect, useMemo, useState } from "react";
+import { useCallback, useEffect, useMemo, useState, type ReactNode } from "react";
 import * as SheetPrimitive from "@radix-ui/react-dialog";
-import { Check, ChevronLeft, ChevronRight, Copy, Download, Paperclip, RefreshCw, Search, Trash2, X } from "lucide-react";
+import { Check, ChevronLeft, ChevronRight, Copy, Download, ExternalLink, FileText, Mail, Paperclip, Phone, RefreshCw, Search, Trash2, X } from "lucide-react";
 import AdminLoader from "@/app/components/admin/common/AdminLoader";
 import {
   FORM_CATEGORIES,
@@ -104,6 +104,24 @@ function receivedLabel(value: string) {
   return date.toLocaleDateString(undefined, { day: "numeric", month: "short", year: "numeric" });
 }
 
+function initials(name: string) {
+  const parts = name.trim().split(/[\s@.]+/).filter(Boolean);
+  if (parts.length === 0) return "?";
+  return (parts[0][0] + (parts.length > 1 && !name.includes("@") ? parts[parts.length - 1][0] : "")).toUpperCase();
+}
+
+function PanelSection({ title, hint, children }: { title: string; hint?: string; children: ReactNode }) {
+  return (
+    <section className="rounded-xl border border-slate-200 bg-white p-4">
+      <div className="mb-3 flex items-baseline justify-between gap-3">
+        <h3 className="text-sm font-semibold text-gray-900">{title}</h3>
+        {hint && <span className="text-xs text-gray-400">{hint}</span>}
+      </div>
+      {children}
+    </section>
+  );
+}
+
 export default function FormSubmissionsPage() {
   const [rows, setRows] = useState<SubmissionRow[]>([]);
   const [category, setCategory] = useState("");
@@ -134,6 +152,27 @@ export default function FormSubmissionsPage() {
   const [noteDraft, setNoteDraft] = useState("");
   const [savingNote, setSavingNote] = useState(false);
   const [noteError, setNoteError] = useState("");
+
+  // A submission to open once it is in the list (from the dashboard's links).
+  const [pendingOpenId, setPendingOpenId] = useState("");
+
+  // Links from the dashboard: ?formKey=…, ?q=… and ?open=<id>. Read after mount so
+  // the server render and the first client render match.
+  useEffect(() => {
+    const params = new URLSearchParams(window.location.search);
+    const linkedForm = params.get("formKey");
+    // The URL is read once after mount; reading it during render would make the
+    // server and client renders differ.
+    // eslint-disable-next-line react-hooks/set-state-in-effect
+    if (linkedForm && linkedForm in FORM_KEY_CATEGORIES) setFormKey(linkedForm);
+    const linkedSearch = params.get("q")?.trim();
+    if (linkedSearch) {
+      setSearchInput(linkedSearch);
+      setSearch(linkedSearch);
+    }
+    const linkedId = params.get("open");
+    if (linkedId) setPendingOpenId(linkedId);
+  }, []);
 
   // Search waits until typing pauses, so each keystroke doesn't hit the API.
   useEffect(() => {
@@ -308,6 +347,17 @@ export default function FormSubmissionsPage() {
     setNoteDraft("");
     setNoteError("");
   };
+
+  useEffect(() => {
+    if (!pendingOpenId || loading) return;
+    if (rows.some((row) => row._id === pendingOpenId)) {
+      // Opening the panel is a direct response to the link, done once.
+      // eslint-disable-next-line react-hooks/set-state-in-effect
+      setSelectedId(pendingOpenId);
+      setPanelOpen(true);
+      setPendingOpenId("");
+    }
+  }, [pendingOpenId, loading, rows]);
 
   const hasFilters = Boolean(category || formKey || status || rangePreset || search);
   const inputClass = "rounded-lg border border-gray-200 bg-white px-3 py-2 text-sm text-gray-900";
@@ -631,14 +681,20 @@ export default function FormSubmissionsPage() {
           >
           {selectedSubmission && selectedView && (
             <>
-              <div className="flex items-start justify-between gap-4 border-b border-gray-100 px-6 py-4">
-                <div className="min-w-0">
-                  <SheetPrimitive.Title className="text-base font-semibold text-gray-900">
-                    {selectedSubmission.contact.name || "Submission details"}
-                  </SheetPrimitive.Title>
-                  <SheetPrimitive.Description className="mt-0.5 text-sm text-gray-500">
-                    {selectedView.title} · Received {displayDate(selectedSubmission.submittedAt)}
-                  </SheetPrimitive.Description>
+              <div className="flex items-start justify-between gap-4 border-b border-gray-100 bg-white px-6 py-4">
+                <div className="flex min-w-0 items-center gap-3">
+                  <span aria-hidden className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-[#114A9F] text-sm font-semibold text-white">
+                    {initials(selectedSubmission.contact.name || selectedSubmission.contact.email)}
+                  </span>
+                  <div className="min-w-0">
+                    <SheetPrimitive.Title className="truncate text-base font-semibold text-gray-900">
+                      {selectedSubmission.contact.name || "Submission details"}
+                    </SheetPrimitive.Title>
+                    <SheetPrimitive.Description className="mt-0.5 truncate text-sm text-gray-500">
+                      {selectedSubmission.contact.company ? `${selectedSubmission.contact.company} · ` : ""}
+                      <span title={displayDate(selectedSubmission.submittedAt)}>Received {receivedLabel(selectedSubmission.submittedAt)}</span>
+                    </SheetPrimitive.Description>
+                  </div>
                 </div>
                 <SheetPrimitive.Close className="rounded-full p-1.5 text-gray-400 transition-colors hover:bg-gray-100 hover:text-gray-600">
                   <X className="h-5 w-5" />
@@ -646,178 +702,209 @@ export default function FormSubmissionsPage() {
                 </SheetPrimitive.Close>
               </div>
 
-              <div className="grid flex-1 content-start gap-4 overflow-y-auto px-6 py-5">
-                {/* Which form this came from, kept apart from the visitor's answers. */}
-                <section className="grid grid-cols-1 gap-px overflow-hidden rounded-xl border border-slate-200 bg-slate-200 sm:grid-cols-2">
-                  <div className="bg-white p-3">
-                    <p className="text-xs font-medium text-gray-500">Category</p>
-                    <span className={`mt-1 inline-flex rounded-full px-2.5 py-1 text-xs font-medium ring-1 ring-inset ${categoryBadgeStyles[selectedSubmission.category]}`}>
-                      {categoryLabels[selectedSubmission.category]}
-                    </span>
-                  </div>
-                  <div className="bg-white p-3">
-                    <p className="text-xs font-medium text-gray-500">Form</p>
-                    <p className="mt-1 text-sm font-semibold text-gray-900">{selectedView.title}</p>
-                  </div>
-                  {selectedView.variant && (
-                    <div className="bg-amber-50 p-3">
-                      <p className="text-xs font-medium text-gray-500">Form type chosen by visitor</p>
-                      <p className="mt-1 text-sm font-semibold text-amber-800">{selectedView.variant.title}</p>
-                      {selectedView.variant.options.length > 1 && (
-                        <p className="mt-1 text-xs text-gray-500">
-                          This form has {selectedView.variant.options.length} types: {selectedView.variant.options.join(", ")}
+              {/* The scroll area holds a plain block, so sections keep their full height
+                  instead of being squeezed (which clipped the status cell before). */}
+              <div className="flex-1 overflow-y-auto bg-slate-50">
+                <div className="flex flex-col gap-4 px-6 py-5">
+                  {/* Which form this came from, kept apart from the visitor's answers. */}
+                  <section className="overflow-hidden rounded-xl border border-slate-200 bg-white">
+                    <div className="grid grid-cols-2 divide-x divide-slate-100">
+                      <div className="p-4">
+                        <p className="text-xs font-medium text-gray-500">Category</p>
+                        <span className={`mt-1.5 inline-flex rounded-full px-2.5 py-1 text-xs font-medium ring-1 ring-inset ${categoryBadgeStyles[selectedSubmission.category]}`}>
+                          {categoryLabels[selectedSubmission.category]}
+                        </span>
+                      </div>
+                      <div className="p-4">
+                        <label htmlFor="panel-status" className="text-xs font-medium text-gray-500">Status</label>
+                        <select
+                          id="panel-status"
+                          value={selectedSubmission.status}
+                          disabled={savingId === selectedSubmission._id}
+                          onChange={(event) => void updateStatus(selectedSubmission._id, event.target.value)}
+                          className={`mt-1 block w-full rounded-lg border px-2.5 py-1.5 text-sm font-medium disabled:cursor-not-allowed disabled:opacity-70 ${statusControlStyles[selectedSubmission.status]}`}
+                        >
+                          {FORM_SUBMISSION_STATUSES.map((value) => <option key={value} value={value}>{statusLabels[value]}</option>)}
+                        </select>
+                      </div>
+                    </div>
+                    <div className="border-t border-slate-100 p-4">
+                      <p className="text-xs font-medium text-gray-500">Form</p>
+                      <p className="mt-1 text-sm font-semibold text-gray-900">{selectedView.title}</p>
+                      {selectedView.variant && (
+                        <p className="mt-2 text-xs text-gray-500">
+                          <span className="mr-1.5 inline-flex rounded-md border border-amber-200 bg-amber-50 px-2 py-0.5 font-medium text-amber-800">
+                            Type: {selectedView.variant.title}
+                          </span>
+                          {selectedView.variant.options.length > 1 && `One of ${selectedView.variant.options.join(", ")}`}
                         </p>
                       )}
                     </div>
-                  )}
-                  <div className="bg-white p-3">
-                    <p className="text-xs font-medium text-gray-500">Status</p>
-                    <select
-                      value={selectedSubmission.status}
-                      disabled={savingId === selectedSubmission._id}
-                      onChange={(event) => void updateStatus(selectedSubmission._id, event.target.value)}
-                      aria-label="Update status"
-                      className={`mt-1 rounded-lg border px-2 py-1.5 text-sm font-medium disabled:cursor-not-allowed disabled:opacity-70 ${statusControlStyles[selectedSubmission.status]}`}
-                    >
-                      {FORM_SUBMISSION_STATUSES.map((value) => <option key={value} value={value}>{statusLabels[value]}</option>)}
-                    </select>
-                  </div>
-                  <div className="bg-white p-3 sm:col-span-2">
-                    <p className="text-xs font-medium text-gray-500">Submitted from</p>
-                    <a href={selectedSubmission.pageUrl} target="_blank" rel="noreferrer" className="mt-1 block break-all text-sm text-[#114A9F] hover:underline">
-                      {selectedSubmission.pageUrl}
-                    </a>
-                  </div>
-                </section>
-
-                {selectedView.summary.length > 0 && (
-                  <section className="rounded-xl bg-[#f2f7ff] p-4">
-                    <h3 className="mb-2 text-sm font-semibold text-gray-900">What they asked for</h3>
-                    <dl className="grid gap-2 sm:grid-cols-2">
-                      {selectedView.summary.map((item) => (
-                        <div key={item.key} className="rounded-lg border border-blue-100 bg-white p-3">
-                          <dt className="text-xs font-medium text-gray-500">{item.label}</dt>
-                          <dd className="mt-1 whitespace-pre-wrap wrap-break-word text-[15px] font-semibold text-gray-900">{item.value}</dd>
-                        </div>
-                      ))}
-                    </dl>
+                    <div className="border-t border-slate-100 p-4">
+                      <p className="text-xs font-medium text-gray-500">Submitted from</p>
+                      <a
+                        href={selectedSubmission.pageUrl}
+                        target="_blank"
+                        rel="noreferrer"
+                        title={selectedSubmission.pageUrl}
+                        className="mt-1 inline-flex max-w-full items-center gap-1 text-sm text-[#114A9F] hover:underline"
+                      >
+                        <span className="truncate">{pagePath(selectedSubmission.pageUrl)}</span>
+                        <ExternalLink className="h-3.5 w-3.5 shrink-0" />
+                      </a>
+                    </div>
                   </section>
-                )}
 
-                {selectedView.message && (
-                  <section className="rounded-xl bg-[#f5f7fa] p-4">
-                    <h3 className="mb-2 text-sm font-semibold text-gray-900">{selectedView.message.label}</h3>
-                    <p className="whitespace-pre-wrap wrap-break-word rounded-lg border border-slate-200 border-l-[3px] border-l-primary bg-white p-3 text-sm text-gray-900">
-                      {selectedView.message.value}
-                    </p>
-                  </section>
-                )}
-
-                {selectedView.details.length > 0 && (
-                  <section className="rounded-xl bg-[#f5f7fa] p-4">
-                    <h3 className="mb-2 text-sm font-semibold text-gray-900">Other details</h3>
-                    <dl className="grid gap-2 sm:grid-cols-2">
-                      {selectedView.details.map((item) => (
-                        <div key={item.key} className="rounded-lg border border-slate-200 bg-white p-3">
-                          <dt className="text-xs font-medium text-gray-500">{item.label}</dt>
-                          <dd className="mt-1 whitespace-pre-wrap wrap-break-word text-sm text-gray-900">{item.value}</dd>
-                        </div>
-                      ))}
-                    </dl>
-                  </section>
-                )}
-
-                {(selectedSubmission.attachments?.length ?? 0) > 0 && (
-                  <section className="rounded-xl bg-[#f5f7fa] p-4">
-                    <h3 className="mb-2 text-sm font-semibold text-gray-900">Files</h3>
-                    <ul className="grid gap-2">
-                      {selectedSubmission.attachments!.map((file, index) => (
-                        <li key={`${file.path}-${index}`} className="flex items-center justify-between gap-3 rounded-lg border border-slate-200 bg-white p-3">
-                          <div className="min-w-0">
-                            <p className="text-xs font-medium text-gray-500">{file.label}</p>
-                            <p className="mt-1 break-all text-sm text-gray-900">{file.name}</p>
-                            <p className="text-xs text-gray-500">{displaySize(file.size)}</p>
+                  {selectedView.summary.length > 0 && (
+                    <PanelSection title="What they asked for">
+                      <dl className="grid gap-2 sm:grid-cols-2">
+                        {selectedView.summary.map((item) => (
+                          <div key={item.key} className="rounded-lg bg-[#f2f7ff] p-3">
+                            <dt className="text-xs font-medium text-gray-500">{item.label}</dt>
+                            <dd className="mt-1 whitespace-pre-wrap wrap-break-word text-[15px] font-semibold text-gray-900">{item.value}</dd>
                           </div>
-                          <a
+                        ))}
+                      </dl>
+                    </PanelSection>
+                  )}
+
+                  {selectedView.message && (
+                    <PanelSection title={selectedView.message.label}>
+                      <p className="whitespace-pre-wrap wrap-break-word rounded-lg border-l-[3px] border-l-primary bg-slate-50 px-3 py-2.5 text-sm leading-relaxed text-gray-900">
+                        {selectedView.message.value}
+                      </p>
+                    </PanelSection>
+                  )}
+
+                  {selectedView.details.length > 0 && (
+                    <PanelSection title="Other details">
+                      <dl className="grid gap-x-4 gap-y-3 sm:grid-cols-2">
+                        {selectedView.details.map((item) => (
+                          <div key={item.key}>
+                            <dt className="text-xs font-medium text-gray-500">{item.label}</dt>
+                            <dd className="mt-0.5 whitespace-pre-wrap wrap-break-word text-sm text-gray-900">{item.value}</dd>
+                          </div>
+                        ))}
+                      </dl>
+                    </PanelSection>
+                  )}
+
+                  {(selectedSubmission.attachments?.length ?? 0) > 0 && (
+                    <PanelSection title={`Files (${selectedSubmission.attachments!.length})`}>
+                      <ul className="grid gap-2">
+                        {selectedSubmission.attachments!.map((file, index) => (
+                          <li key={`${file.path}-${index}`} className="flex items-center gap-3 rounded-lg border border-slate-200 p-3">
+                            <span aria-hidden className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-blue-50 text-[#114A9F]">
+                              <FileText className="h-5 w-5" />
+                            </span>
+                            <div className="min-w-0 flex-1">
+                              <p className="truncate text-sm font-medium text-gray-900" title={file.name}>{file.name}</p>
+                              <p className="truncate text-xs text-gray-500">{file.label} · {displaySize(file.size)}</p>
+                            </div>
+                            <a
                               href={file.url || `/api/admin/form-submissions/${selectedSubmission._id}/attachments/${index}`}
                               target="_blank"
                               rel="noreferrer"
-                              className="inline-flex shrink-0 items-center gap-1.5 rounded-lg border border-gray-200 px-3 py-2 text-sm font-medium text-[#114A9F] hover:bg-gray-50"
+                              className="inline-flex shrink-0 items-center gap-1.5 rounded-lg border border-gray-200 px-3 py-1.5 text-sm font-medium text-[#114A9F] hover:bg-gray-50"
                             >
-                              <Paperclip className="h-4 w-4" /> Open file
+                              <Paperclip className="h-4 w-4" /> Open
                             </a>
-                        </li>
-                      ))}
-                    </ul>
-                  </section>
-                )}
-
-                <section className="rounded-xl bg-[#f2f7ff] p-4">
-                  <h3 className="mb-2 text-sm font-semibold text-gray-900">Contact</h3>
-                  <dl className="grid gap-2 sm:grid-cols-2">
-                    {[
-                      ["Name", selectedSubmission.contact.name],
-                      ["Company", selectedSubmission.contact.company],
-                      ["Email", selectedSubmission.contact.email],
-                      ["Phone", selectedSubmission.contact.phone],
-                    ].filter(([, value]) => value).map(([label, value]) => (
-                      <div key={label} className="rounded-lg border border-blue-100 bg-white p-3">
-                        <dt className="text-xs font-medium text-gray-500">{label}</dt>
-                        <dd className="mt-1 wrap-break-word text-sm text-gray-900">{value}</dd>
-                      </div>
-                    ))}
-                  </dl>
-                </section>
-
-                <section className="rounded-xl bg-[#f5f7fa] p-4">
-                  <h3 className="mb-2 text-sm font-semibold text-gray-900">Team notes</h3>
-                  {(selectedSubmission.notes?.length ?? 0) === 0 ? (
-                    <p className="mb-2 text-sm text-gray-500">No notes yet. Notes are only visible to admins.</p>
-                  ) : (
-                    <ul className="mb-3 grid gap-2">
-                      {selectedSubmission.notes!.map((note, index) => (
-                        <li key={index} className="rounded-lg border border-slate-200 bg-white p-3">
-                          <p className="whitespace-pre-wrap wrap-break-word text-sm text-gray-900">{note.text}</p>
-                          <p className="mt-1 text-xs text-gray-500">{displayDate(note.createdAt)}</p>
-                        </li>
-                      ))}
-                    </ul>
+                          </li>
+                        ))}
+                      </ul>
+                    </PanelSection>
                   )}
-                  <>
-                      <textarea
-                        value={noteDraft}
-                        onChange={(event) => { setNoteDraft(event.target.value); setNoteError(""); }}
-                        rows={2}
-                        maxLength={FORM_NOTE_MAX_LENGTH}
-                        placeholder="For example: Called, sending the quote tomorrow"
-                        aria-label="New note"
-                        className="w-full resize-y rounded-lg border border-gray-200 bg-white px-3 py-2 text-sm text-gray-900"
-                      />
-                      {noteError && <p role="alert" className="mt-1 text-xs text-red-600">{noteError}</p>}
-                      <button
-                        type="button"
-                        onClick={() => void addNote()}
-                        disabled={savingNote}
-                        className="mt-2 rounded-lg border border-gray-200 bg-white px-3 py-2 text-sm font-medium text-gray-700 hover:bg-gray-50 disabled:cursor-not-allowed disabled:opacity-60"
-                      >
-                        {savingNote ? "Saving…" : "Add note"}
-                      </button>
-                  </>
-                </section>
 
-                {selectedView.technical.length > 0 && (
-                  <details className="rounded-xl border border-slate-200 px-4 py-3">
-                    <summary className="cursor-pointer text-sm text-gray-500">Technical fields ({selectedView.technical.length})</summary>
-                    <dl className="mt-2 grid gap-1">
-                      {selectedView.technical.map((item) => (
-                        <div key={item.key} className="flex flex-wrap gap-2 text-xs">
-                          <dt className="font-medium text-gray-500">{item.key}</dt>
-                          <dd className="break-all text-gray-700">{item.value}</dd>
+                  <PanelSection title="Contact">
+                    <dl className="grid gap-x-4 gap-y-3 sm:grid-cols-2">
+                      {([
+                        ["Name", selectedSubmission.contact.name, ""],
+                        ["Company", selectedSubmission.contact.company, ""],
+                        ["Email", selectedSubmission.contact.email, "email"],
+                        ["Phone", selectedSubmission.contact.phone, "phone"],
+                      ] as const).filter(([, value]) => value).map(([label, value, kind]) => (
+                        <div key={label} className="min-w-0">
+                          <dt className="text-xs font-medium text-gray-500">{label}</dt>
+                          <dd className="mt-0.5 flex items-center gap-1 text-sm text-gray-900">
+                            {kind ? (
+                              <>
+                                <a
+                                  href={kind === "email" ? `mailto:${value}` : `tel:${value.replace(/\s+/g, "")}`}
+                                  className="inline-flex min-w-0 items-center gap-1.5 text-[#114A9F] hover:underline"
+                                >
+                                  {kind === "email" ? <Mail className="h-3.5 w-3.5 shrink-0" /> : <Phone className="h-3.5 w-3.5 shrink-0" />}
+                                  <span className="break-all">{value}</span>
+                                </a>
+                                <button
+                                  type="button"
+                                  onClick={() => void copyContactValue(selectedSubmission._id, kind, value)}
+                                  aria-label={kind === "email" ? "Copy email address" : "Copy phone number"}
+                                  title={copiedContact === `${selectedSubmission._id}:${kind}` ? "Copied" : "Copy"}
+                                  className="inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-md text-gray-400 hover:bg-gray-100 hover:text-gray-900"
+                                >
+                                  {copiedContact === `${selectedSubmission._id}:${kind}` ? <Check className="h-3.5 w-3.5 text-green-700" /> : <Copy className="h-3.5 w-3.5" />}
+                                </button>
+                              </>
+                            ) : (
+                              <span className="wrap-break-word">{value}</span>
+                            )}
+                          </dd>
                         </div>
                       ))}
                     </dl>
-                  </details>
-                )}
+                    {copyError?.field.startsWith(`${selectedSubmission._id}:`) && <p role="alert" className="mt-2 text-xs text-red-600">{copyError.message}</p>}
+                  </PanelSection>
+
+                  <PanelSection title="Team notes" hint="Only visible to admins">
+                    {(selectedSubmission.notes?.length ?? 0) === 0 ? (
+                      <p className="mb-3 text-sm text-gray-500">No notes yet.</p>
+                    ) : (
+                      <ol className="mb-4 grid gap-3 border-l-2 border-slate-100 pl-4">
+                        {selectedSubmission.notes!.map((note, index) => (
+                          <li key={index} className="relative">
+                            <span aria-hidden className="absolute -left-[21px] top-1.5 h-2.5 w-2.5 rounded-full border-2 border-white bg-[#114A9F]" />
+                            <p className="whitespace-pre-wrap wrap-break-word text-sm text-gray-900">{note.text}</p>
+                            <p className="mt-0.5 text-xs text-gray-500">{displayDate(note.createdAt)}</p>
+                          </li>
+                        ))}
+                      </ol>
+                    )}
+                    <textarea
+                      value={noteDraft}
+                      onChange={(event) => { setNoteDraft(event.target.value); setNoteError(""); }}
+                      rows={2}
+                      maxLength={FORM_NOTE_MAX_LENGTH}
+                      placeholder="For example: Called, sending the quote tomorrow"
+                      aria-label="New note"
+                      className="w-full resize-y rounded-lg border border-gray-200 bg-white px-3 py-2 text-sm text-gray-900 focus:border-[#114A9F] focus:outline-none focus:ring-2 focus:ring-[#114A9F]/15"
+                    />
+                    {noteError && <p role="alert" className="mt-1 text-xs text-red-600">{noteError}</p>}
+                    <div className="mt-2 flex justify-end">
+                      <button
+                        type="button"
+                        onClick={() => void addNote()}
+                        disabled={savingNote || !noteDraft.trim()}
+                        className="rounded-lg bg-[#114A9F] px-3.5 py-2 text-sm font-medium text-white hover:bg-[#0b3c83] disabled:cursor-not-allowed disabled:opacity-50"
+                      >
+                        {savingNote ? "Saving…" : "Add note"}
+                      </button>
+                    </div>
+                  </PanelSection>
+
+                  {selectedView.technical.length > 0 && (
+                    <details className="rounded-xl border border-slate-200 bg-white px-4 py-3">
+                      <summary className="cursor-pointer text-sm text-gray-500">Technical fields ({selectedView.technical.length})</summary>
+                      <dl className="mt-2 grid gap-1">
+                        {selectedView.technical.map((item) => (
+                          <div key={item.key} className="flex flex-wrap gap-2 text-xs">
+                            <dt className="font-medium text-gray-500">{item.key}</dt>
+                            <dd className="break-all text-gray-700">{item.value}</dd>
+                          </div>
+                        ))}
+                      </dl>
+                    </details>
+                  )}
+                </div>
               </div>
             </>
           )}
