@@ -1,3 +1,5 @@
+import type { CrumbItem } from "@/app/components/common/Banner/BannerMain";
+
 // Page data for the cybersecurity solution pages (/endpoint-security, /email-security,
 // /device-management-solutions). One file per page in ./data, generated word for word from the design handoff.
 
@@ -108,6 +110,7 @@ export interface CyberSolutionPage {
     twitterDescription: string;
   };
   hero: {
+    crumbs?: CrumbItem[]; // breadcrumb above the tag; leave href off the current page
     tag: string;
     heading: string;
     highlightLast: number;
