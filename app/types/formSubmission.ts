@@ -27,6 +27,7 @@ export const FORM_KEY_CATEGORIES = {
   yealink_quote_request: "product_enquiry",
   yealink_demo_request: "demo_request",
   cctv_quote_request: "consultation_request",
+  cabling_enquiry: "consultation_request",
 } as const satisfies Record<string, FormCategory>;
 
 export type FormKey = keyof typeof FORM_KEY_CATEGORIES;
@@ -57,6 +58,37 @@ export interface FormAnswer {
 
 export type FormAnswers = FormAnswer[];
 
+/** A visitor-uploaded file, stored in Dropbox with a share link. */
+export interface FormAttachment {
+  /** Field the file came from, e.g. "floorPlan". */
+  field: string;
+  /** Visible label of that field, e.g. "Floor plan". */
+  label: string;
+  /** Original file name as uploaded. */
+  name: string;
+  size: number;
+  type: string;
+  /** Dropbox path, used to delete the file or create its link. */
+  path: string;
+  /** Dropbox share link. Older uploads have none; it is created when first opened. */
+  url?: string;
+}
+
+/** An internal note an admin adds to a submission. Never shown to visitors. */
+export interface FormNote {
+  text: string;
+  createdAt: Date;
+}
+
+export const FORM_NOTE_MAX_LENGTH = 2000;
+
+/** Limits for visitor file uploads, shared by the browser check and the API. */
+export const FORM_UPLOAD_MAX_FILES = 3;
+// Vercel accepts requests up to about 4.5 MB, so all files together must stay under 4 MB.
+export const FORM_UPLOAD_MAX_BYTES = 4 * 1024 * 1024;
+export const FORM_UPLOAD_MAX_TOTAL_BYTES = 4 * 1024 * 1024;
+export const FORM_UPLOAD_EXTENSIONS = ["pdf", "png", "jpg", "jpeg", "webp", "heic", "dwg", "dxf"] as const;
+
 /** Shape of a saved public form submission. */
 export interface FormSubmission {
   category: FormCategory;
@@ -66,6 +98,10 @@ export interface FormSubmission {
   contact: FormContact;
   /** Form-specific values such as product, message, preferred date, or model. */
   answers: FormAnswers;
+  /** Files uploaded with the form, if any. Missing on records saved before uploads existed. */
+  attachments?: FormAttachment[];
+  /** Internal team notes, oldest first. Missing on records saved before notes existed. */
+  notes?: FormNote[];
   status: FormSubmissionStatus;
   submittedAt: Date;
   updatedAt: Date;

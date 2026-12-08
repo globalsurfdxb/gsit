@@ -15,6 +15,10 @@ export interface WhyReason {
   icon: string;
   title: string;
   description: string;
+  /** Optional: a phrase inside `description` rendered as a link. */
+  link?: { text: string; href: string };
+  /** Optional: several linked phrases inside `description`. */
+  links?: { text: string; href: string }[];
 }
 
 export interface TestimonialItem {
@@ -101,12 +105,16 @@ export interface ContactSectionData {
   phone: string;
   phoneHref: string;
   formTitle: string;
-  formSubtitle: string;
+  /** Optional: omit to show no line under the form title. */
+  formSubtitle?: string;
+  /** Optional: small label shown above the phone button, e.g. "Prefer to call?". */
+  callLabel?: string;
   messageLabel: string;
   messagePlaceholder: string;
   uploadLabel: string;
   submitText: string;
-  submitHref: string;
+  /** No longer used: the form now posts to /api/form-submissions. */
+  submitHref?: string;
   formFields?: { label: string; type: "text" | "tel" | "email" }[];
   uploadButtonText?: string;
   emptyFileText?: string;

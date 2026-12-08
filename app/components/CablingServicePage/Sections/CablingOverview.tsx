@@ -6,6 +6,8 @@ interface CablingOverviewData {
   header: SectionHeaderData;
   image: string;
   imageAlt: string;
+  /** Optional: caption shown under the image. */
+  imageCaption?: string;
   services: { title: string; description: string }[];
   outcomesLabel?: string;
   outcomes: { title: string; description: string }[];
@@ -37,9 +39,18 @@ export default function CablingOverview({
               </article>
             ))}
           </div>
-          <div className="relative min-h-[320px] overflow-hidden rounded-[32px] sm:min-h-[420px] lg:col-start-2 lg:row-start-1 lg:min-h-0">
-            <Image src={data.image} alt={data.imageAlt} fill sizes="(min-width: 1024px) 30vw, 100vw" className="object-cover" />
-          </div>
+          {data.imageCaption ? (
+            <figure className="flex flex-col lg:col-start-2 lg:row-start-1">
+              <div className="relative min-h-[320px] flex-1 overflow-hidden rounded-[32px] sm:min-h-[420px] lg:min-h-0">
+                <Image src={data.image} alt={data.imageAlt} fill sizes="(min-width: 1024px) 30vw, 100vw" className="object-cover" />
+              </div>
+              <figcaption className="mt-4 shrink-0 text-[18px] leading-[26px] text-[#A9A9A9]">{data.imageCaption}</figcaption>
+            </figure>
+          ) : (
+            <div className="relative min-h-[320px] overflow-hidden rounded-[32px] sm:min-h-[420px] lg:col-start-2 lg:row-start-1 lg:min-h-0">
+              <Image src={data.image} alt={data.imageAlt} fill sizes="(min-width: 1024px) 30vw, 100vw" className="object-cover" />
+            </div>
+          )}
           <div className="grid gap-6 lg:col-start-3 lg:row-start-1">
             {rightItems.map((item) => (
               <article key={item.title} className="flex min-h-[188px] flex-col justify-center rounded-2xl bg-[linear-gradient(237deg,#f6f6f6_0%,#fff_100%)] p-6">

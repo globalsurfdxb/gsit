@@ -1,6 +1,6 @@
 import mongoose, { Schema } from "mongoose";
-import type { FormAnswer, FormContact, FormSubmission as FormSubmissionType } from "@/app/types/formSubmission";
-import { FORM_KEY_CATEGORIES, FORM_SUBMISSION_STATUSES } from "@/app/types/formSubmission";
+import type { FormAnswer, FormAttachment, FormContact, FormNote, FormSubmission as FormSubmissionType } from "@/app/types/formSubmission";
+import { FORM_KEY_CATEGORIES, FORM_NOTE_MAX_LENGTH, FORM_SUBMISSION_STATUSES } from "@/app/types/formSubmission";
 
 const FormContactSchema = new Schema<FormContact>(
   {
@@ -17,6 +17,27 @@ const FormAnswerSchema = new Schema<FormAnswer>(
     key: { type: String, required: true, trim: true },
     label: { type: String, required: true, trim: true },
     value: { type: Schema.Types.Mixed, required: true },
+  },
+  { _id: false },
+);
+
+const FormAttachmentSchema = new Schema<FormAttachment>(
+  {
+    field: { type: String, required: true, trim: true },
+    label: { type: String, required: true, trim: true },
+    name: { type: String, required: true, trim: true },
+    size: { type: Number, required: true },
+    type: { type: String, default: "", trim: true },
+    path: { type: String, required: true, trim: true },
+    url: { type: String, trim: true },
+  },
+  { _id: false },
+);
+
+const FormNoteSchema = new Schema<FormNote>(
+  {
+    text: { type: String, required: true, trim: true, maxlength: FORM_NOTE_MAX_LENGTH },
+    createdAt: { type: Date, default: Date.now },
   },
   { _id: false },
 );
@@ -39,6 +60,8 @@ const FormSubmissionSchema = new Schema<FormSubmissionType>(
     pageUrl: { type: String, required: true, trim: true, index: true },
     contact: { type: FormContactSchema, default: () => ({}) },
     answers: { type: [FormAnswerSchema], default: [] },
+    attachments: { type: [FormAttachmentSchema], default: [] },
+    notes: { type: [FormNoteSchema], default: [] },
     status: {
       type: String,
       enum: FORM_SUBMISSION_STATUSES,

@@ -6,7 +6,7 @@ export default function Pricing({ data }: { data: PricingSectionData }) {
   return (
     <section className="rounded-2xl bg-white py-82">
       <div className="container grid gap-8 xl:grid-cols-2 xl:gap-[clamp(32px,2.8vw,52px)]">
-        <div className="min-w-0">
+        <div className="lg:sticky lg:top-10 min-w-0">
           <SectionHeader data={data.header} variant="subtitle" subtitleClass="max-w-full" />
           <div className="mt-6 lg:mt-8">
             <CustomButton

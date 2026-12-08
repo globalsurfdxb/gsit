@@ -1,11 +1,16 @@
 import { NextRequest, NextResponse } from "next/server";
+import { verifyAdmin } from "@/lib/utils/verifyAdmin";
 import { connectDB } from "@/lib/db/connect";
 import Service from "@/app/models/Service";
 
 export async function GET(
-  _req: NextRequest,
+  req: NextRequest,
   { params }: { params: Promise<{ id: string }> },
 ) {
+  if (!(await verifyAdmin(req))) {
+    return NextResponse.json({ message: "Unauthorized" }, { status: 401 });
+  }
+
   try {
     const { id } = await params;
     await connectDB();
@@ -29,6 +34,10 @@ export async function PATCH(
   req: NextRequest,
   { params }: { params: Promise<{ id: string }> },
 ) {
+  if (!(await verifyAdmin(req))) {
+    return NextResponse.json({ message: "Unauthorized" }, { status: 401 });
+  }
+
   try {
     const { id } = await params;
     const body = await req.json();

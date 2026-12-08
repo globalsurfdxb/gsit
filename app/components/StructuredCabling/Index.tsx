@@ -13,7 +13,7 @@ import FooterCta from "@/app/components/common/Banner/FooterCta";
 import ContactStrip from "@/app/components/common/Sections/ContactStrip";
 import TechPartners from "@/app/components/common/PartnersSlider";
 import FaqSection from '@/app/components/common/Faq/FaqSection';
-import { TrustedbyData, testimonialsData } from "@/app/components/common/data";
+import { TrustedbyData } from "@/app/components/common/data";
 import { bannerData, whatIsCablingData, servicesProvideData, upgradeMilestonesData, cableChoiceData, qualityVerifyData, handoverData, whyChooseData, pricingFactorsData, cablingTypesData, ctaBannerData, partnersData, logoData, faqHeaderData } from "./data";
 const Index = () => {
   return (

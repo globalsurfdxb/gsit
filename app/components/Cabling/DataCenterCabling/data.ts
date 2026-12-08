@@ -5,7 +5,7 @@ import type {
   ContactSectionData,
   WhyChooseSectionData,
 } from "@/app/components/CablingServicePage/types";
-import { testimonials } from "@/app/components/CableRearrangement/data";
+import { testimonials } from "@/app/components/Cabling/CableRearrangement/data";
 import type Pricing from "@/app/components/CablingServicePage/Sections/Pricing";
 import type RelatedServices from "@/app/components/CablingServicePage/Sections/RelatedServices";
 import type FaqSection from "@/app/components/common/Faq/FaqSection";
@@ -32,9 +32,9 @@ const heroData: FeatureItem = {
   description:
     "GS IT installs the fiber and copper links between your racks, keeps them tidy and clear of the cooling, and labels every port. In live rooms we work in agreed time windows, so your systems keep running.",
   backgroundImage: dataCenterAssets.heroDesktop,
-  backgroundImageAlt: "Technician installing cables in a data center",
+  backgroundImageAlt: "GS IT engineer connecting patch cords in a data center rack",
   mobbanner: dataCenterAssets.heroMobile,
-  mobbannerAlt: "Technician installing cables in a data center",
+  mobbannerAlt: "GS IT engineer connecting patch cords in a data center rack",
   keypoints: [
     "New server rooms",
     "Data hall expansions",
@@ -96,9 +96,8 @@ const overviewServices = [
 
 const planningHeader: SectionHeaderData = {
   tag: "Planning",
-  // This heading is transcribed from the supplied Figma frame.
-  heading: "A New Villa\nor One You Live In?",
-  highlightLast: 5,
+  heading: "Which Room\nAre We Cabling?",
+  highlightLast: 3,
   subhead:
     "Pick the one closest to yours. Each needs a different amount of cabling, so you only pay for what your room needs.",
 };
@@ -141,7 +140,7 @@ const roomPlans = [
 
 const standardsHeader: SectionHeaderData = {
   tag: "Installation standards",
-  heading: "Which Room\nAre We Cabling?",
+  heading: "Built for Airflow,\nDensity and Change",
   highlightLast: 3,
   subhead:
     "Data rooms change often and depend on cooling. Our cabling stays tidy through years of changes and keeps air moving.",
@@ -221,10 +220,10 @@ const handoverHeader: SectionHeaderData = {
 
 const handoverChecklist = [
   "Test results for every copper and fiber link",
-  "Port map from end to end of every link",
-  "Records updated after every change we make",
   "One ID on each rack, panel, port and cable",
+  "Port map from end to end of every link",
   "Rack drawings showing panels, managers and spare space",
+  "Records updated after every change we make",
 ];
 
 const pricingData: PricingData = {
@@ -270,6 +269,7 @@ const whyChooseData: WhyChooseSectionData = {
       title: "Cabling, servers and network",
       description:
         "The same company can supply and support your servers, switching and cabling.",
+      link: { text: "servers, switching and cabling", href: "/server-and-storage" },
     },
     {
       icon: "Workflow",
@@ -308,16 +308,20 @@ const relatedServicesData: RelatedServicesData = {
     linkHref: "/structured-cabling",
     afterLink: ". These services are often planned alongside it.",
   },
+  // [category, title, description, page link]. A card without a link goes to
+  // /structured-cabling.
   services: [
     [
       "Hardware",
       "Server solutions",
       "Servers and storage, supplied and supported.",
+      "/server-and-storage",
     ],
     [
       "Backbone",
       "Optic fiber splicing",
       "Fiber links spliced and tested between rooms.",
+      "/fiber-optic-splicing",
     ],
     [
       "Moves",
@@ -328,6 +332,7 @@ const relatedServicesData: RelatedServicesData = {
       "Clean-ups",
       "Cable rearrangement",
       "Untidy racks re-dressed, labeled and documented.",
+      "/cable-rearrangement",
     ],
   ],
 };
@@ -398,7 +403,7 @@ const faqData: FaqData = {
 
 const contactData: ContactSectionData = {
   image: dataCenterAssets.contact,
-  imageAlt: "Data center cabling survey",
+  imageAlt: "Tell Us About Your Data Room. We Will Plan Every Link.",
   tag: "Request a survey",
   heading: "Tell Us About Your Data Room.\nWe Will Plan Every Link.",
   description:
@@ -406,14 +411,18 @@ const contactData: ContactSectionData = {
   steps: [
     [
       "We review your requirement",
-      "An engineer looks at your details and any plans you share.",
+      "An engineer looks at your details, rack layout and any drawings.",
     ],
-    ["Site walk", "We check racks, live ports, cooling and existing labels."],
+    [
+      "Survey, where needed",
+      "We check racks, pathways, cooling paths and existing labels.",
+    ],
     [
       "Itemized quotation",
-      "You receive a quote for the links, pathways and work windows.",
+      "You receive a quote, a change plan and a proposed program.",
     ],
   ],
+  callLabel: "Prefer to call?",
   phone: "+971 4 578 6518",
   phoneHref: "tel:+97145786518",
   formTitle: "What do you need?",
@@ -449,7 +458,8 @@ export const dataCenterCablingData = {
   overview: {
     header: overviewHeader,
     image: dataCenterAssets.overview,
-    imageAlt: "Technician working on server rack cabling",
+    imageAlt: "Network rack with blue patch cords and horizontal cable managers",
+    imageCaption: "Patch panels with managers and correct-length cords.",
     services: overviewServices,
     outcomesLabel: "What this means for you",
     outcomes: [
@@ -472,7 +482,8 @@ export const dataCenterCablingData = {
   standards: {
     header: standardsHeader,
     image: dataCenterAssets.standards,
-    imageAlt: "Overhead cable pathways in a data center",
+    imageAlt: "Labeled blue and yellow fiber patch cords in a rack",
+    caption: "Labeled fiber patch cords, routed through managers.",
     items: standardsItems,
   },
   delivery: {

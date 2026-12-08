@@ -59,12 +59,12 @@ function CenterCard({ node }: { node: RelatedNode }) {
       {node.image && (
         <div className="relative h-[121px] w-[193px] shrink-0">
           {/* Soft glow at the top edge of the image, as in the design */}
-          <div aria-hidden="true" className="absolute left-1/2 top-[-4px] h-[33px] w-[175px] -translate-x-1/2">
+          {/* <div aria-hidden="true" className="absolute left-1/2 top-[-4px] h-[33px] w-[175px] -translate-x-1/2">
             <div className="absolute inset-[-79.25%_-3%_-79.72%_-3.3%]">
               <Image src={CENTER_GLOW} alt="" fill unoptimized />
             </div>
-          </div>
-          <Image src={node.image} alt={node.title || node.category} fill sizes="193px" className="relative object-cover" />
+          </div> */}
+          <Image src={node.image} alt={node.title || node.category} fill sizes="193px" className="relative object-fit" />
         </div>
       )}
       <div className="flex flex-col items-center gap-4">

@@ -5,7 +5,7 @@ import { verifyAdmin } from "@/lib/utils/verifyAdmin";
 // /admin/login, and a signed-in admin gets bounced away from /admin/login
 // (including via the browser back button, which just re-requests the page)
 // straight to /admin instead of seeing the login form again.
-export async function middleware(request: NextRequest) {
+export async function proxy(request: NextRequest) {
   const { pathname } = request.nextUrl;
   const isAuthed = await verifyAdmin(request);
 

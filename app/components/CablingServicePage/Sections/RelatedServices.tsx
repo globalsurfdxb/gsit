@@ -15,14 +15,17 @@ function ServiceCard({
   category,
   title,
   description,
+  href,
 }: {
   category: string;
   title: string;
   description: string;
+  /** Optional page link (4th tuple item); falls back to the structured cabling page. */
+  href?: string;
 }) {
   return (
     <Link
-      href="/structured-cabling"
+      href={href || "/structured-cabling"}
       className="group flex min-h-[269px] w-full min-w-0 flex-col justify-between rounded-2xl border border-[#D3D3D3] bg-white p-6 text-primary hover:shadow-[0_3px_10px_rgba(0,0,0,0.07)] transition-[background-color,border-color,box-shadow] duration-300 hover:border-[#114A9F] hover:bg-[linear-gradient(145deg,#1A2E6E_0%,#1A3FA0_100%)] hover:text-white hover:shadow-[0_6px_16px_rgba(0,0,0,0.12)] active:border-[#114A9F] active:bg-[linear-gradient(145deg,#1A2E6E_0%,#1A3FA0_100%)] active:text-white active:shadow-[0_6px_16px_rgba(0,0,0,0.12)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary"
     >
       <span
@@ -118,12 +121,13 @@ export default function RelatedServices({
             onSlideChange={(swiper) => setActiveIndex(swiper.realIndex)}
             className="!overflow-visible"
           >
-            {data.services.map(([category, title, description]) => (
+            {data.services.map(([category, title, description, href]) => (
               <SwiperSlide key={title} className="!flex !h-auto">
                 <ServiceCard
                   category={category}
                   title={title}
                   description={description}
+                  href={href}
                 />
               </SwiperSlide>
             ))}
@@ -146,12 +150,13 @@ export default function RelatedServices({
         </div>
 
         <div className="mt-52 hidden grid-cols-4 gap-[30px] 2xl:grid">
-          {data.services.map(([category, title, description]) => (
+          {data.services.map(([category, title, description, href]) => (
             <ServiceCard
               key={title}
               category={category}
               title={title}
               description={description}
+              href={href}
             />
           ))}
         </div>
