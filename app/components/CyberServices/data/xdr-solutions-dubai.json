@@ -566,9 +566,9 @@
     "tag": "XDR platform options",
     "heading": "XDR Shortlist for\nthe UAE Market",
     "highlightLast": 3,
-    "subhead": "These platforms connect security data across supported environments. Compare what each product does and when it may be relevant, then confirm connector availability, licensing and response capabilities."
+    "subhead": ""
    },
-   "note": "Product capabilities, supported connectors, response actions, licensing and UAE availability can vary by edition, configuration and service agreement. UAE provider listings are reference sources only and do not establish GS IT’s authorized partner status. Confirm current product availability, provider status and exact service scope before publication or procurement.",
+   "note": "",
    "type": "providers",
    "cards": [
     {

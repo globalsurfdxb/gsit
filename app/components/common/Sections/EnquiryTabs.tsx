@@ -4,6 +4,7 @@ import { Fragment, useEffect, useRef, useState, type FormEvent } from "react";
 import { ArrowRight, CheckCircle2, ChevronDown } from "lucide-react";
 import SectionTag from "@/app/components/common/SectionTag";
 import HeadingTag from "@/app/components/common/HeadingTag";
+import CustomButton from "@/app/components/common/CustomButton";
 import { useLenis, type LenisContextType } from "@/app/components/common/Layout/LenisProvider";
 import { submitFormElement } from "@/app/lib/form-submissions";
 import RecaptchaCheckbox from "@/app/components/common/forms/RecaptchaCheckbox";
@@ -250,7 +251,7 @@ export default function EnquiryTabs({ data, id = "start" }: { data: EnquiryTabsD
     <section
       id={id}
       aria-labelledby={`${id}-heading`}
-      className={`scroll-mt-8 rounded-2xl py-82 ${dark ? "bg-[#000c27] text-white" : "bg-white"} ${photo ? "relative isolate overflow-hidden" : ""}`}
+      className={`scroll-mt-8 rounded-2xl py-82 ${dark ? `${dark.bg ?? "bg-[#000c27]"} text-white` : "bg-white"} ${photo ? "relative isolate overflow-hidden" : ""}`}
     >
       {photo && (
         <>
@@ -295,6 +296,21 @@ export default function EnquiryTabs({ data, id = "start" }: { data: EnquiryTabsD
                   ),
                 )}
               </p>
+            )}
+            {dark.buttons && (
+              <div className="mt-2 flex flex-col gap-3 md:flex-row md:flex-wrap">
+                {dark.buttons.map((b, i) => (
+                  <CustomButton
+                    key={b.href}
+                    text={b.text}
+                    href={b.href}
+                    leadingIcon={b.icon}
+                    icon={b.icon ? "" : "/assets/images/icons/fullarrow.svg"}
+                    dark={i === 0}
+                    bgButton={i === 0 ? "bg-primary" : "bg-white"}
+                  />
+                ))}
+              </div>
             )}
             {dark.art && (
               <div

@@ -697,9 +697,9 @@
     "tag": "Managed SOC & MDR providers",
     "heading": "Managed Detection & Response\nService Options",
     "highlightLast": 2,
-    "subhead": "Different providers offer different levels of monitoring, investigation and response. Review the service scope and supported security environment to understand which option may suit your organization."
+    "subhead": ""
    },
-   "note": "Provider service availability, supported data sources, integrations, licensing and response capabilities vary by product, plan and service agreement. These are provider service examples, not a claim that GS IT is an authorized reseller or delivery partner. Confirm provider eligibility and the exact service scope before making a recommendation.",
+   "note": "",
    "type": "providers",
    "cards": [
     {
