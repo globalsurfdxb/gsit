@@ -66,7 +66,7 @@ export const headerData = {
     { label: "Contact", href: "/contact-it-services-dubai", dropdown: false, children: [] as { label: string; href: string }[] },
   ],
   cta: {
-    label: "Book a free IT assessment",
+    label: "Contact Us",
     href: "/contact-it-services-dubai",
   },
 };
