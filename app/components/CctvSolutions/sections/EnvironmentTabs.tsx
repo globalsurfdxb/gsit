@@ -185,7 +185,7 @@ export default function EnvironmentTabs({ data }: { data: EnvironmentData }) {
                     </span>
                     <ChevronDown
                       aria-hidden="true"
-                      strokeWidth={1.2}
+                      strokeWidth={1}
                       className={`size-6 shrink-0 text-primary transition-transform duration-300 ${isOpen ? "rotate-180" : ""}`}
                     />
                   </button>

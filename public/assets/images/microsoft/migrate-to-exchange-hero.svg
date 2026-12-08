@@ -1,0 +1,24 @@
+<svg viewBox="0 0 570 334" role="img" aria-label="Exchange Server to Exchange Online: Mailboxes, Calendars, Contacts, Shared mailboxes, Public folders, Mail routing" xmlns="http://www.w3.org/2000/svg">
+<defs><linearGradient id="mg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1a2e6e"></stop><stop offset="1" stop-color="#2f5fd6"></stop></linearGradient>
+<marker id="ar" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#114a9f"></path></marker></defs>
+<rect x="30" y="40" width="200" height="110" rx="18" fill="#fff" stroke="#c7d9fb" stroke-width="1.5"></rect>
+<text x="130" y="88" text-anchor="middle" font-family="DM Sans,Arial,sans-serif" font-size="13" fill="#5a6372">From</text>
+<text x="130" y="112" text-anchor="middle" font-family="DM Sans,Arial,sans-serif" font-size="18" font-weight="500" fill="#111" letter-spacing="-.3">Exchange Server</text>
+<path d="M240 95 H322" stroke="#114a9f" stroke-width="2.5" stroke-dasharray="6 6" marker-end="url(#ar)"></path>
+<rect x="340" y="40" width="200" height="110" rx="18" fill="url(#mg)"></rect>
+<text x="440" y="88" text-anchor="middle" font-family="DM Sans,Arial,sans-serif" font-size="13" fill="#dbe6ff">To</text>
+<text x="440" y="112" text-anchor="middle" font-family="DM Sans,Arial,sans-serif" font-size="18" font-weight="500" fill="#fff" letter-spacing="-.3">Exchange Online</text>
+<g transform="translate(40 190)"><rect width="150" height="50" rx="12" fill="#fff" stroke="#c7d9fb"></rect>
+<g transform="translate(12 13)" fill="none" stroke="#114a9f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><g transform="scale(1)"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="M3 7l9 6 9-6"></path></g></g>
+<text x="44" y="30" font-family="DM Sans,Arial,sans-serif" font-size="13" font-weight="500" fill="#111">Mailboxes</text></g><g transform="translate(210 190)"><rect width="150" height="50" rx="12" fill="#fff" stroke="#c7d9fb"></rect>
+<g transform="translate(12 13)" fill="none" stroke="#114a9f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><g transform="scale(1)"><rect x="4" y="5" width="16" height="15" rx="2"></rect><path d="M4 10h16M9 3v4M15 3v4"></path></g></g>
+<text x="44" y="30" font-family="DM Sans,Arial,sans-serif" font-size="13" font-weight="500" fill="#111">Calendars</text></g><g transform="translate(380 190)"><rect width="150" height="50" rx="12" fill="#fff" stroke="#c7d9fb"></rect>
+<g transform="translate(12 13)" fill="none" stroke="#114a9f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><g transform="scale(1)"><circle cx="9" cy="8" r="3.2"></circle><circle cx="17" cy="9.5" r="2.5"></circle><path d="M3 20c.6-3.3 2.9-5 6-5s5.4 1.7 6 5M15 15.3c2.6-.3 4.6 1.2 5.2 4.7"></path></g></g>
+<text x="44" y="30" font-family="DM Sans,Arial,sans-serif" font-size="13" font-weight="500" fill="#111">Contacts</text></g><g transform="translate(40 254)"><rect width="150" height="50" rx="12" fill="#fff" stroke="#c7d9fb"></rect>
+<g transform="translate(12 13)" fill="none" stroke="#114a9f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><g transform="scale(1)"><rect x="4" y="4" width="7" height="7" rx="1.5"></rect><rect x="13" y="4" width="7" height="7" rx="1.5"></rect><rect x="4" y="13" width="7" height="7" rx="1.5"></rect><rect x="13" y="13" width="7" height="7" rx="1.5"></rect></g></g>
+<text x="44" y="30" font-family="DM Sans,Arial,sans-serif" font-size="13" font-weight="500" fill="#111">Shared mailboxes</text></g><g transform="translate(210 254)"><rect width="150" height="50" rx="12" fill="#fff" stroke="#c7d9fb"></rect>
+<g transform="translate(12 13)" fill="none" stroke="#114a9f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><g transform="scale(1)"><path d="M3 6.5A1.5 1.5 0 0 1 4.5 5H9l2 2h8.5A1.5 1.5 0 0 1 21 8.5v9A1.5 1.5 0 0 1 19.5 19h-15A1.5 1.5 0 0 1 3 17.5z"></path></g></g>
+<text x="44" y="30" font-family="DM Sans,Arial,sans-serif" font-size="13" font-weight="500" fill="#111">Public folders</text></g><g transform="translate(380 254)"><rect width="150" height="50" rx="12" fill="#fff" stroke="#c7d9fb"></rect>
+<g transform="translate(12 13)" fill="none" stroke="#114a9f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><g transform="scale(1)"><circle cx="12" cy="5" r="2.5"></circle><circle cx="5" cy="19" r="2.5"></circle><circle cx="19" cy="19" r="2.5"></circle><path d="M12 7.5v4M12 11.5L5 16.5M12 11.5l7 5"></path></g></g>
+<text x="44" y="30" font-family="DM Sans,Arial,sans-serif" font-size="13" font-weight="500" fill="#111">Mail routing</text></g>
+</svg>

@@ -79,7 +79,7 @@ export default function CoverageTabs({ data, variant, subtitleClass }: Props) {
                   <span
                     className={`grid size-[46px] flex-none place-items-center rounded-lg transition-colors ${on ? "bg-primary text-white" : "bg-[#f3f6fb] text-paragraph/60 group-hover:text-primary"}`}
                   >
-                    <LucideIcon name={t.icon} className="size-5.5" strokeWidth={1.2} />
+                    <LucideIcon name={t.icon} className="size-5.5" strokeWidth={1} />
                   </span>
                   <span className="grid gap-2 pt-1">
                     <span className={`text-24 font-normal leading-[1.3] tracking-[-0.02em] transition-colors ${on ? "text-primary" : "text-[#4a4a4a] group-hover:text-primary"}`}>{t.title}</span>

@@ -1,5 +1,5 @@
  export const portfolioData = {
-  years: "13",
+  years: "14",
   clients: "1500",
   employees: "150",
   projects: "4500",
@@ -182,7 +182,7 @@ export const IndustriesHeaderData = {
 ],
 industryCTA : {
   title: "Your Industry",
-  description: "Do not see yours? 150+ clients across all sectors, we have got you covered.",
+  description: `Do not see yours? ${portfolioData.clients}+ clients across all sectors, we have got you covered.`,
   href: "/",
 }
 };

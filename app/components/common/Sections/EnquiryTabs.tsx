@@ -1,7 +1,7 @@
 "use client";
 
 import { Fragment, useEffect, useRef, useState, type FormEvent } from "react";
-import { ArrowRight, CheckCircle2, ChevronDown } from "lucide-react";
+import { ArrowRight, Check, CheckCircle2, ChevronDown } from "lucide-react";
 import SectionTag from "@/app/components/common/SectionTag";
 import HeadingTag from "@/app/components/common/HeadingTag";
 import CustomButton from "@/app/components/common/CustomButton";
@@ -32,6 +32,26 @@ const input =
 const labelCls = "text-[14px] font-medium text-[#111]";
 
 type Status = "idle" | "sending" | "done" | "error";
+
+// The glance line, with any linked phrases (each at its first match) as links
+function glanceText(g: NonNullable<EnquiryTabsData["glance"]>) {
+  if (!g.links?.length) return g.text;
+  const out: React.ReactNode[] = [];
+  let rest = g.text;
+  g.links.forEach((l, i) => {
+    const at = rest.indexOf(l.text);
+    if (at < 0) return;
+    out.push(<Fragment key={`t${i}`}>{rest.slice(0, at)}</Fragment>);
+    out.push(
+      <a key={`l${i}`} href={l.href} className="text-primary underline underline-offset-[3px] hover:no-underline">
+        {l.text}
+      </a>,
+    );
+    rest = rest.slice(at + l.text.length);
+  });
+  out.push(<Fragment key="end">{rest}</Fragment>);
+  return out;
+}
 
 export default function EnquiryTabs({ data, id = "start" }: { data: EnquiryTabsData; id?: string }) {
   const { scrollTo }: LenisContextType = useLenis();
@@ -361,12 +381,31 @@ export default function EnquiryTabs({ data, id = "start" }: { data: EnquiryTabsD
               )}
               {data.glance && (
                 <p className="text-18 text-paragraph">
-                  <b className="font-medium text-[#111]">{data.glance.strong}</b> {data.glance.text}
+                  <b className="font-medium text-[#111]">{data.glance.strong}</b> {glanceText(data.glance)}
                 </p>
               )}
             </>
           ) : (
             <>
+              {data.ticks && (
+                <ul className="mt-1.5 grid list-none gap-2.5 p-0">
+                  {data.ticks.map((t) => (
+                    <li key={t} className="grid grid-cols-[22px_1fr] items-start gap-3 text-[15.5px] text-[#111]">
+                      <span className="mt-0.5 grid size-5 place-items-center rounded-full bg-[#eef5ff] text-primary">
+                        <Check aria-hidden="true" strokeWidth={2.6} className="size-[13px]" />
+                      </span>
+                      {t}
+                    </li>
+                  ))}
+                </ul>
+              )}
+              {data.need && (
+                <>
+                  <h3 className="mt-2 text-16 font-medium text-[#111]">{data.need.title}</h3>
+                  <p className="mt-1.5 text-[15px] text-paragraph">{data.need.text}</p>
+                </>
+              )}
+              {data.stepsTitle && <h3 className="mt-2 text-16 font-medium text-[#111]">{data.stepsTitle}</h3>}
               <ol className="mt-2 grid list-none gap-2.5 p-0">
                 {data.steps.map((step, i) => (
                   <li key={i} className="grid grid-cols-[28px_1fr] items-start gap-3 text-[15.5px] text-paragraph">
@@ -378,7 +417,7 @@ export default function EnquiryTabs({ data, id = "start" }: { data: EnquiryTabsD
               <p className="mt-1 border-t border-[#e3e8f0] pt-4 text-[14.5px] text-paragraph">{data.note}</p>
               {data.glance && (
                 <p className="rounded-xl bg-bgF5F9FC px-4 py-3 text-[14.5px] text-paragraph">
-                  <b className="font-medium text-[#111]">{data.glance.strong}</b> {data.glance.text}
+                  <b className="font-medium text-[#111]">{data.glance.strong}</b> {glanceText(data.glance)}
                 </p>
               )}
             </>
@@ -525,7 +564,7 @@ export default function EnquiryTabs({ data, id = "start" }: { data: EnquiryTabsD
                     photo ? "" : "sm:w-auto"
                   }`}
                 >
-                  {status === "sending" ? data.sendingText : data.submitText}
+                  {status === "sending" ? data.sendingText : (current.submitText ?? data.submitText)}
                   {!photo && <ArrowRight strokeWidth={1} className="size-5" aria-hidden="true" />}
                 </button>
                 <p className="text-[13px] text-paragraph">{data.smallText}</p>

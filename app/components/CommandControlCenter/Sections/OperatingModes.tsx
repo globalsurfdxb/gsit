@@ -116,8 +116,8 @@ function WallPlan({ mode, focus }: { mode: Mode; focus: SpecKey | null }) {
             </g>
           );
         })}
-        {[1, 2, 3].map((c) => <line key={`c${c}`} x1={X0 + c * TW} y1={Y0} x2={X0 + c * TW} y2={Y0 + TH * 3} stroke="#1C1F26" strokeWidth={1.2} />)}
-        {[1, 2].map((r) => <line key={`r${r}`} x1={X0} y1={Y0 + r * TH} x2={X0 + TW * 4} y2={Y0 + r * TH} stroke="#1C1F26" strokeWidth={1.2} />)}
+        {[1, 2, 3].map((c) => <line key={`c${c}`} x1={X0 + c * TW} y1={Y0} x2={X0 + c * TW} y2={Y0 + TH * 3} stroke="#1C1F26" strokeWidth={1} />)}
+        {[1, 2].map((r) => <line key={`r${r}`} x1={X0} y1={Y0 + r * TH} x2={X0 + TW * 4} y2={Y0 + r * TH} stroke="#1C1F26" strokeWidth={1} />)}
         <text x={260} y={Y0 + TH * 3 + 22} textAnchor="middle" fontSize={11} fill="#525252">Video wall · front view</text>
       </g>
 
