@@ -57,14 +57,14 @@ export const footerData = {
 // data/headerData.ts
 export const headerData = {
   logo: "/assets/images/logo.svg",
-  // dropdown: shows a chevron; its panel lists children (empty until the menu items are supplied)
+  // menu: opens that menu (components/common/Layout/menu) and shows a chevron; the others are plain links
   nav: [
-    { label: "Solutions", href: "/", dropdown: true, children: [] as { label: string; href: string }[] },
-    { label: "Product & licensing", href: "/", dropdown: true, children: [] as { label: string; href: string }[] },
-    { label: "Case studies", href: "/", dropdown: false, children: [] as { label: string; href: string }[] },
-    { label: "Company", href: "/", dropdown: true, children: [] as { label: string; href: string }[] },
-    { label: "Contact", href: "/contact-it-services-dubai", dropdown: false, children: [] as { label: string; href: string }[] },
-  ],
+    { label: "Solutions", href: "/", menu: "solutions" },
+    { label: "Product & licensing", href: "/", menu: "products" },
+    { label: "Case studies", href: "/" },
+    { label: "Company", href: "/", menu: "company" },
+    { label: "Contact", href: "/contact-it-services-dubai" },
+  ] as { label: string; href: string; menu?: "solutions" | "products" | "company" }[],
   cta: {
     label: "Book a free IT assessment",
     href: "/contact-it-services-dubai",

@@ -11,9 +11,15 @@ import OptionCards from "@/app/components/common/Sections/OptionCards";
 import WaysCards from "@/app/components/common/Sections/WaysCards";
 import MediaBlock from "@/app/components/common/Sections/MediaBlock";
 import EnquiryTabs from "@/app/components/common/Sections/EnquiryTabs";
+import CtaBand from "@/app/components/common/Sections/CtaBand";
+import ListCards, { ListCardRow } from "@/app/components/common/Sections/ListCards";
+import ArchitectureFlow from "@/app/components/common/Sections/ArchitectureFlow";
+import { WhyFigures } from "@/app/components/common/Sections/WhyMetrics";
+import { OptionTableBlock } from "@/app/components/common/Sections/OptionCards";
 import type { MicrosoftPageData, Section } from "./types";
 
-// Microsoft partner, category and product pages: hero, the page's sections in order, FAQ and the enquiry form
+// Microsoft partner, category and product pages (and pages in the same design, e.g. /cloud-migration):
+// hero, the page's sections in order, FAQ and the enquiry form
 
 const head = { variant: "defaultBorder", subtitleClass: "max-w-[52ch]" } as const;
 
@@ -44,13 +50,16 @@ function Block({ s }: { s: Section }) {
     case "services":
       return (
         <Anchor id={s.id}>
-          <ServicesGrid data={s.data} columns={s.columns} {...head} />
+          <ServicesGrid data={s.data} columns={s.columns} tint={s.tint} {...head}>
+            {s.figures && <WhyFigures items={s.figures} />}
+            {s.band && <CtaBand data={s.band} />}
+          </ServicesGrid>
         </Anchor>
       );
     case "steps":
       return (
         <Anchor id={s.id}>
-          <ProcedureSteps data={s.data} {...head}>
+          <ProcedureSteps data={s.data} columns={s.columns} {...head}>
             {s.buttons && (
               <div className="mt-5 flex flex-wrap gap-4">
                 {s.buttons.map((b) => (
@@ -58,6 +67,9 @@ function Block({ s }: { s: Section }) {
                 ))}
               </div>
             )}
+            {s.cards && <ListCardRow items={s.cards} white className="mt-3" />}
+            {s.table && <OptionTableBlock table={s.table} />}
+            {s.band && <CtaBand data={s.band} />}
           </ProcedureSteps>
         </Anchor>
       );
@@ -79,12 +91,28 @@ function Block({ s }: { s: Section }) {
       );
     case "media":
       return <MediaBlock id={s.id} data={s.data} {...head} />;
+    case "architecture":
+      return (
+        <Anchor id={s.id}>
+          <ArchitectureFlow data={s.data} {...head} />
+        </Anchor>
+      );
+    case "lists":
+      return (
+        <Anchor id={s.id}>
+          <ListCards data={s.data} {...head} />
+        </Anchor>
+      );
   }
 }
 
 const MicrosoftPage = ({ data }: { data: MicrosoftPageData }) => (
   <>
-    <BannerMain bannerData={data.hero} descstyle="max-w-[60ch]" productShot framed />
+    {data.heroPhoto ? (
+      <BannerMain bannerData={data.hero} descstyle="max-w-[60ch]" />
+    ) : (
+      <BannerMain bannerData={data.hero} descstyle="max-w-[60ch]" productShot framed />
+    )}
     {data.sections.map((s, i) => (
       <Block key={i} s={s} />
     ))}

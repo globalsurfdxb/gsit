@@ -59,7 +59,7 @@ export default function WhatIsCabling({ data, variant, subtitleClass }: Overview
           {data.cards.map((c) => (
             <article key={c.title} className="flex min-w-0 flex-col rounded-2xl bg-bgF5F9FC p-6">
               <span className="grid size-[58px] place-items-center rounded-lg bg-[#e8eef7] text-primary">
-                <LucideIcon name={c.icon} className="size-6" strokeWidth={1.2} />
+                <LucideIcon name={c.icon} className="size-6" strokeWidth={1} />
               </span>
               <h3 className="mt-10 text-[20px] font-normal leading-[1.4] tracking-[-0.02em] text-primary lg:mt-12 lg:text-24">{c.title}</h3>
               <p className="mt-4 text-16 leading-[1.625] text-paragraph lg:text-18">{c.text}</p>
