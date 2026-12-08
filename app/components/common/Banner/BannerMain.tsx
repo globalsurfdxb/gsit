@@ -81,6 +81,9 @@ interface BannerProps {
   // Show backgroundImage whole, in a framed box (right side on desktop, top on
   // mobile) instead of as a full-bleed photo. For product cut-out shots.
   productShot?: boolean;
+  // With productShot: the image fills a rounded, shadowed frame at its own shape (screenshots, photos,
+  // illustrations) instead of sitting small on a grey panel. Uses backgroundImageAlt as its alt text.
+  framed?: boolean;
   contentClass?: string;
 }
 // Partner badge: label above a logo on a white card
@@ -173,6 +176,7 @@ export default function BannerMain({
   keypointTextClassName = "",
   descriptionClassName = "",
   productShot = false,
+  framed = false,
   subtitleClassName = "",
   contentClass = "",
 }: BannerProps) {
@@ -276,7 +280,17 @@ export default function BannerMain({
             className="hidden rounded-2xl object-cover object-right md:block"
           />
         )}
-        {productShot ? (
+        {productShot && framed ? (
+          <div className="absolute inset-x-4 top-4 flex h-[300px] items-center justify-center md:inset-x-auto md:bottom-6 md:right-6 md:top-6 md:h-auto md:w-[44%] lg:right-[50px] lg:w-[42%]">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src={bannerData.backgroundImage}
+              alt={bannerData.backgroundImageAlt ?? ""}
+              fetchPriority="high"
+              className="block h-auto max-h-full w-auto max-w-full rounded-2xl object-contain shadow-[0_18px_40px_rgb(26_46_110_/_0.12)]"
+            />
+          </div>
+        ) : productShot ? (
           <div
             aria-hidden="true"
             className="absolute inset-x-4 top-4 h-[300px] rounded-xl bg-[#f8f8f8] bg-[length:72%_auto] bg-center bg-no-repeat md:inset-x-auto md:bottom-6 md:right-6 md:top-6 md:h-auto md:w-[42%] md:bg-[length:74%_auto] md:bg-[position:center_42%]"

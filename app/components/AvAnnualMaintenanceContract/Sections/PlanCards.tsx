@@ -79,7 +79,7 @@ export default function PlanCards({ id, data, variant, subtitleClass }: Props) {
           <details className="group mt-52 rounded-2xl bg-bgF5F9FC">
             <summary className="flex cursor-pointer list-none items-center justify-between gap-6 p-6 [&::-webkit-details-marker]:hidden">
               <span className="text-24 font-normal tracking-[-0.02em] text-primary">{data.compare.title}</span>
-              <ChevronDown strokeWidth={1.2} aria-hidden className="size-6 flex-none text-primary transition-transform duration-300 group-open:rotate-180" />
+              <ChevronDown strokeWidth={1} aria-hidden className="size-6 flex-none text-primary transition-transform duration-300 group-open:rotate-180" />
             </summary>
             <div className="overflow-x-auto px-6 pb-6">
               <table className="w-full min-w-[560px] border-collapse text-left text-18">

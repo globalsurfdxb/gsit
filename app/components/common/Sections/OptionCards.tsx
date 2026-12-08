@@ -16,10 +16,12 @@ export interface OptionCard {
 
 export interface OptionTable {
   id?: string; // anchor, e.g. "vmsizes"
-  title: string;
+  title?: string; // heading above the table; omit when the section heading covers it
   columns: string[]; // header labels; the last column holds the row link
   rows: { cells: string[]; link?: { text: string; href: string } }[];
   note?: string;
+  intro?: string; // line under the title
+  pill?: number; // index of a column shown as small tags, e.g. a migration path
 }
 
 export interface OptionCardsData {
@@ -27,7 +29,7 @@ export interface OptionCardsData {
   heading: string;
   highlightLast: number;
   subhead: string;
-  data: OptionCard[];
+  data: OptionCard[]; // empty for a table-only section
   table?: OptionTable; // optional table under the cards (e.g. VM sizes)
   buttons?: Button[];
   columns?: 3 | 4; // cards per row on wide screens (default 3)
@@ -40,17 +42,79 @@ interface Props {
   id?: string;
 }
 
+const cell = "border-b border-[#e3e8f0] px-4 py-3.5 text-left align-top lg:px-5";
+
+// Table with an optional title and intro above it; first: right under the section heading.
+// Also used on its own under other sections (e.g. migration paths under the process steps)
+export function OptionTableBlock({ table, first }: { table: OptionTable; first?: boolean }) {
+  return (
+    <>
+      {table.title && (
+        <h3 id={table.id} className="mt-10 scroll-mt-4 text-[22px] font-medium tracking-[-0.03em] text-[#111]">
+          {table.title}
+        </h3>
+      )}
+      {table.intro && <p className="mt-2 max-w-[70ch] text-16 text-paragraph">{table.intro}</p>}
+      {/* The table scrolls sideways on narrow screens instead of squashing the columns */}
+      <div className={`${table.title ? "mt-4" : first ? "mt-52" : "mt-10"} overflow-x-auto rounded-2xl border border-[#e3e8f0]`}>
+        <table className="w-full min-w-[560px] border-collapse text-16">
+          <thead className="bg-bgF5F9FC">
+            <tr>
+              {table.columns.map((c, i) => (
+                <th key={i} scope="col" className={`${cell} text-[14px] font-medium text-[#111]`}>
+                  {i === table.columns.length - 1 && table.rows.some((r) => r.link) ? <span className="sr-only">{c}</span> : c}
+                </th>
+              ))}
+            </tr>
+          </thead>
+          <tbody>
+            {table.rows.map((r) => (
+              <tr key={r.cells[0]} className="last:[&>*]:border-b-0">
+                {r.cells.map((v, i) =>
+                  i === 0 ? (
+                    <th key={i} scope="row" className={`${cell} font-medium text-[#111]`}>
+                      {v}
+                    </th>
+                  ) : (
+                    <td key={i} className={`${cell} text-paragraph`}>
+                      {i === table.pill ? (
+                        <span className="inline-block whitespace-nowrap rounded-sm border border-[#ebf2fd] bg-[#eef5ff] px-2.5 py-0.5 text-[13px] font-medium uppercase tracking-[0.04em] text-primary">
+                          {v}
+                        </span>
+                      ) : (
+                        v
+                      )}
+                    </td>
+                  ),
+                )}
+                {r.link && (
+                  <td className={`${cell} text-right`}>
+                    <Link href={r.link.href} className="font-medium text-primary hover:underline">
+                      {r.link.text}
+                    </Link>
+                  </td>
+                )}
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      {table.note && <p className="mt-4  text-[14.5px] text-paragraph">{table.note}</p>}
+    </>
+  );
+}
+
 // Three option cards (kicker, title, text, "Best for" line, optional link),
 // with an optional comparison table and buttons underneath
 export default function OptionCards({ data, variant, subtitleClass, id }: Props) {
   const { table, buttons } = data;
-  const cell = "border-b border-[#e3e8f0] px-4 py-3.5 text-left align-top lg:px-5";
 
   return (
     <section id={id} className="scroll-mt-4 rounded-2xl bg-white py-82">
       <div className="container">
         <SectionHeader data={data} variant={variant} subtitleClass={subtitleClass} />
 
+        {data.data.length > 0 && (
         <div className={`mt-52 grid gap-3 ${data.columns === 4 ? "md:grid-cols-2 xl:grid-cols-4" : "md:grid-cols-3"}`}>
           {data.data.map((c) => (
             <article
@@ -85,53 +149,9 @@ export default function OptionCards({ data, variant, subtitleClass, id }: Props)
             </article>
           ))}
         </div>
-
-        {table && (
-          <>
-            <h3 id={table.id} className="mt-10 scroll-mt-4 text-[22px] font-medium tracking-[-0.03em] text-[#111]">
-              {table.title}
-            </h3>
-            {/* The table scrolls sideways on narrow screens instead of squashing the columns */}
-            <div className="mt-4 overflow-x-auto rounded-2xl border border-[#e3e8f0]">
-              <table className="w-full min-w-[560px] border-collapse text-16">
-                <thead className="bg-bgF5F9FC">
-                  <tr>
-                    {table.columns.map((c, i) => (
-                      <th key={i} scope="col" className={`${cell} text-[14px] font-medium text-[#111]`}>
-                        {i === table.columns.length - 1 && table.rows.some((r) => r.link) ? <span className="sr-only">{c}</span> : c}
-                      </th>
-                    ))}
-                  </tr>
-                </thead>
-                <tbody>
-                  {table.rows.map((r) => (
-                    <tr key={r.cells[0]} className="last:[&>*]:border-b-0">
-                      {r.cells.map((v, i) =>
-                        i === 0 ? (
-                          <th key={i} scope="row" className={`${cell} font-medium text-[#111]`}>
-                            {v}
-                          </th>
-                        ) : (
-                          <td key={i} className={`${cell} text-paragraph`}>
-                            {v}
-                          </td>
-                        ),
-                      )}
-                      {r.link && (
-                        <td className={`${cell} text-right`}>
-                          <Link href={r.link.href} className="font-medium text-primary hover:underline">
-                            {r.link.text}
-                          </Link>
-                        </td>
-                      )}
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
-            </div>
-            {table.note && <p className="mt-4  text-[14.5px] text-paragraph">{table.note}</p>}
-          </>
         )}
+
+        {table && <OptionTableBlock table={table} first={!data.data.length} />}
 
         {buttons && (
           <div className="mt-5 flex flex-wrap gap-4">
