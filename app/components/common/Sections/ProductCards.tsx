@@ -1,4 +1,5 @@
 /* eslint-disable @next/next/no-img-element */
+import { Fragment, type ReactNode } from "react";
 import Link from "next/link";
 import { Check } from "lucide-react";
 import SectionHeader from "@/app/components/common/Heading/SectionHeader";
@@ -14,7 +15,7 @@ export interface ProductCard {
   lead: string;
   points: string[];
   licence: { label: string; text: string }; // e.g. "Licensing" ...
-  link: { text: string; href: string }; // product page
+  link?: { text: string; href: string }; // product page; omit for a card with only the enquiry button
   enquire: { text: string; href: string }; // opens the quote form
 }
 
@@ -24,6 +25,9 @@ export interface ProductCardsData {
   highlightLast: number;
   subhead: string;
   data: ProductCard[];
+  note?: string; // small print under the buttons
+  noteLinks?: { text: string; href: string }[]; // phrases in the note that link to another page
+  buttons?: { text: string; icon: string; bgButton: string; dark: boolean; href: string }[]; // under the cards
 }
 
 interface Props {
@@ -31,6 +35,26 @@ interface Props {
   variant: "default" | "defaultBorder" | "subtitle" | "subtitleBorder";
   subtitleClass?: string;
   id?: string;
+}
+
+// Text with some phrases linked, each at its first match, in order
+function linkify(text: string, links?: { text: string; href: string }[]): ReactNode {
+  if (!links?.length) return text;
+  const out: ReactNode[] = [];
+  let rest = text;
+  links.forEach((l, i) => {
+    const at = rest.indexOf(l.text);
+    if (at < 0) return;
+    out.push(<Fragment key={`t${i}`}>{rest.slice(0, at)}</Fragment>);
+    out.push(
+      <Link key={`l${i}`} href={l.href} className="text-primary underline underline-offset-[3px] hover:no-underline">
+        {l.text}
+      </Link>,
+    );
+    rest = rest.slice(at + l.text.length);
+  });
+  out.push(<Fragment key="end">{rest}</Fragment>);
+  return out;
 }
 
 // Two-up product cards for a solution page: what each product does, how it is licensed, and links to it
@@ -47,7 +71,7 @@ export default function ProductCards({ data, variant, subtitleClass, id }: Props
               id={p.id}
               className="group flex min-w-0 scroll-mt-6 flex-col gap-3.5 rounded-2xl border border-[#efefef] bg-white p-5 transition-colors duration-300 hover:border-[#c7d9fb] lg:p-7"
             >
-              {p.image && (
+              {p.image && p.link && (
                 // Bleeds to the card edges; the card's padding is cancelled with negative margins
                 <Link
                   href={p.link.href}
@@ -89,12 +113,21 @@ export default function ProductCards({ data, variant, subtitleClass, id }: Props
               </p>
 
               <div className="mt-auto flex flex-wrap gap-3 pt-1">
-                <CustomButton text={p.link.text} icon="ArrowRight" bgButton="bg-primary" dark href={p.link.href} />
+                {p.link && <CustomButton text={p.link.text} icon="ArrowRight" bgButton="bg-primary" dark href={p.link.href} />}
                 <CustomButton text={p.enquire.text} icon="" bgButton="bg-white" dark={false} href={p.enquire.href} />
               </div>
             </article>
           ))}
         </div>
+
+        {data.buttons && (
+          <div className="mt-5 flex flex-wrap gap-4">
+            {data.buttons.map((b) => (
+              <CustomButton key={b.text} text={b.text} icon={b.icon} bgButton={b.bgButton} dark={b.dark} href={b.href} />
+            ))}
+          </div>
+        )}
+        {data.note && <p className="mt-4 text-[14.5px] text-paragraph">{linkify(data.note, data.noteLinks)}</p>}
       </div>
     </section>
   );

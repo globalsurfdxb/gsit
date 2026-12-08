@@ -32,6 +32,26 @@ const labelCls = "text-[14px] font-medium text-[#111]";
 
 type Status = "idle" | "sending" | "done" | "error";
 
+// The glance line, with any linked phrases (each at its first match) as links
+function glanceText(g: NonNullable<EnquiryTabsData["glance"]>) {
+  if (!g.links?.length) return g.text;
+  const out: React.ReactNode[] = [];
+  let rest = g.text;
+  g.links.forEach((l, i) => {
+    const at = rest.indexOf(l.text);
+    if (at < 0) return;
+    out.push(<Fragment key={`t${i}`}>{rest.slice(0, at)}</Fragment>);
+    out.push(
+      <a key={`l${i}`} href={l.href} className="text-primary underline underline-offset-[3px] hover:no-underline">
+        {l.text}
+      </a>,
+    );
+    rest = rest.slice(at + l.text.length);
+  });
+  out.push(<Fragment key="end">{rest}</Fragment>);
+  return out;
+}
+
 export default function EnquiryTabs({ data, id = "start" }: { data: EnquiryTabsData; id?: string }) {
   const { scrollTo }: LenisContextType = useLenis();
   const [tab, setTab] = useState(data.tabs[0].value);
@@ -360,7 +380,7 @@ export default function EnquiryTabs({ data, id = "start" }: { data: EnquiryTabsD
               )}
               {data.glance && (
                 <p className="text-18 text-paragraph">
-                  <b className="font-medium text-[#111]">{data.glance.strong}</b> {data.glance.text}
+                  <b className="font-medium text-[#111]">{data.glance.strong}</b> {glanceText(data.glance)}
                 </p>
               )}
             </>
@@ -377,7 +397,7 @@ export default function EnquiryTabs({ data, id = "start" }: { data: EnquiryTabsD
               <p className="mt-1 border-t border-[#e3e8f0] pt-4 text-[14.5px] text-paragraph">{data.note}</p>
               {data.glance && (
                 <p className="rounded-xl bg-bgF5F9FC px-4 py-3 text-[14.5px] text-paragraph">
-                  <b className="font-medium text-[#111]">{data.glance.strong}</b> {data.glance.text}
+                  <b className="font-medium text-[#111]">{data.glance.strong}</b> {glanceText(data.glance)}
                 </p>
               )}
             </>

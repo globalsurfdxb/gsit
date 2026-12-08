@@ -51,7 +51,7 @@ export interface EnquiryTabsData {
   formKey?: "fortinet_tabbed_enquiry" | "security_partner_enquiry" | "neat_enquiry" | "cctv_amc_enquiry"; // how leads are filed (default: Fortinet tabbed enquiry)
   hidden?: Record<string, string>; // more hidden fields sent with the form, e.g. { product_page: "FortiSwitch 124G" }
   linkFields?: string[]; // fields a link can fill (enquiryHref fields option); a link that does not set one clears it
-  glance?: { strong: string; text: string }; // optional line under the CTA note, e.g. "Fortinet Authorized Partner · ..."
+  glance?: { strong: string; text: string; links?: { text: string; href: string }[] }; // optional line under the CTA note, e.g. "Fortinet Authorized Partner · ..."
   // optional dark navy section (Sophos pages): intro line under the heading, a line of text and links under the steps, art under them
   dark?: { sub?: string; links?: { text: string; href?: string }[]; buttons?: { text: string; href: string; icon?: string }[]; bg?: string; art?: string; artSolid?: boolean; inline?: boolean }; // buttons: pill buttons under the steps (icon: lucide name shown before the text), the first filled, the rest white; bg: background classes in place of the default navy; artSolid: softer edge fade (switch art); inline: heading lines run on in one line (Sophos category pages)
   intro?: string; // optional paragraph under the heading (background-photo layout)

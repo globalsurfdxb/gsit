@@ -19,6 +19,9 @@ export interface Family {
   foot?: { label: string; chips: string[] }; // e.g. "Ranges:" with Meraki, Catalyst...
   link?: { text: string; href: string };
   enquire?: { text: string; href: string }; // second button, e.g. "Ask about it"; shows both as buttons
+  contain?: boolean; // show the image whole on a light panel (an illustration) instead of filling the box
+  wide?: boolean; // span both columns, with the categories four to a row (e.g. "Still running older software?")
+  button?: boolean; // show a lone link as a filled button instead of a text link
 }
 
 export interface FamilyGroupsData {
@@ -91,17 +94,21 @@ export default function FamilyGroups({ data, variant, subtitleClass }: Props) {
               // A text-only card (no photo, e.g. "Replacing older models?") gets a grey background
               className={`group flex scroll-mt-4 flex-col overflow-hidden rounded-2xl border border-[#efefef] transition-[border-color,box-shadow] duration-300 hover:border-[#c7d9fb] hover:shadow-[0_16px_24px_0_#114a9f24] ${
                 f.image ? "bg-white" : "bg-[#f3f6ff]"
-              }`}
+              } ${f.wide ? "lg:col-span-2" : ""}`}
             >
               {f.image && (
-                <div className={`${data.mediaClass ?? "aspect-video"} overflow-hidden border-b border-[#efefef] bg-[#eef3f8]`}>
+                <div
+                  className={`${data.mediaClass ?? "aspect-video"} overflow-hidden border-b border-[#efefef] ${
+                    f.contain ? "relative bg-linear-to-b from-[#f3f6ff] to-[#eef3fb]" : "bg-[#eef3f8]"
+                  }`}
+                >
                   <img
                     src={f.image}
                     alt={f.alt ?? ""}
                     width={800}
                     height={450}
                     loading="lazy"
-                    className="h-full w-full object-cover transition-transform duration-600 ease-out group-hover:scale-[1.03] motion-reduce:group-hover:scale-100"
+                    className={`${f.contain ? "absolute inset-0 size-full object-contain p-4 xl:p-6" : "h-full w-full object-cover"} transition-transform duration-600 ease-out group-hover:scale-[1.03] motion-reduce:group-hover:scale-100`}
                   />
                 </div>
               )}
@@ -115,7 +122,7 @@ export default function FamilyGroups({ data, variant, subtitleClass }: Props) {
                 <h3 className="text-[22px] font-medium leading-[1.3] tracking-[-0.03em] text-[#111]">{f.title}</h3>
                 <p className="text-16 text-paragraph">{f.lead}</p>
 
-                <ul className="mt-2 grid gap-2 xl:grid-cols-2">
+                <ul className={`mt-2 grid gap-2 ${f.wide ? "md:grid-cols-2 xl:grid-cols-4" : "xl:grid-cols-2"}`}>
                   {f.categories.map((cat) => (
                     <li
                       key={cat.title}
@@ -158,6 +165,10 @@ export default function FamilyGroups({ data, variant, subtitleClass }: Props) {
                       dark={!f.link}
                       href={f.enquire.href}
                     />
+                  </div>
+                ) : f.link && f.button ? (
+                  <div className="mt-auto pt-3.5">
+                    <CustomButton text={f.link.text} icon="ArrowRight" bgButton="bg-primary" dark href={f.link.href} />
                   </div>
                 ) : (
                   f.link && (

@@ -16,7 +16,7 @@ export interface OptionCard {
 
 export interface OptionTable {
   id?: string; // anchor, e.g. "vmsizes"
-  title: string;
+  title?: string; // heading above the table; omit when the section heading covers it
   columns: string[]; // header labels; the last column holds the row link
   rows: { cells: string[]; link?: { text: string; href: string } }[];
   note?: string;
@@ -27,7 +27,7 @@ export interface OptionCardsData {
   heading: string;
   highlightLast: number;
   subhead: string;
-  data: OptionCard[];
+  data: OptionCard[]; // empty for a table-only section
   table?: OptionTable; // optional table under the cards (e.g. VM sizes)
   buttons?: Button[];
   columns?: 3 | 4; // cards per row on wide screens (default 3)
@@ -51,6 +51,7 @@ export default function OptionCards({ data, variant, subtitleClass, id }: Props)
       <div className="container">
         <SectionHeader data={data} variant={variant} subtitleClass={subtitleClass} />
 
+        {data.data.length > 0 && (
         <div className={`mt-52 grid gap-3 ${data.columns === 4 ? "md:grid-cols-2 xl:grid-cols-4" : "md:grid-cols-3"}`}>
           {data.data.map((c) => (
             <article
@@ -85,14 +86,17 @@ export default function OptionCards({ data, variant, subtitleClass, id }: Props)
             </article>
           ))}
         </div>
+        )}
 
         {table && (
           <>
-            <h3 id={table.id} className="mt-10 scroll-mt-4 text-[22px] font-medium tracking-[-0.03em] text-[#111]">
-              {table.title}
-            </h3>
+            {table.title && (
+              <h3 id={table.id} className="mt-10 scroll-mt-4 text-[22px] font-medium tracking-[-0.03em] text-[#111]">
+                {table.title}
+              </h3>
+            )}
             {/* The table scrolls sideways on narrow screens instead of squashing the columns */}
-            <div className="mt-4 overflow-x-auto rounded-2xl border border-[#e3e8f0]">
+            <div className={`${table.title ? "mt-4" : data.data.length ? "mt-10" : "mt-52"} overflow-x-auto rounded-2xl border border-[#e3e8f0]`}>
               <table className="w-full min-w-[560px] border-collapse text-16">
                 <thead className="bg-bgF5F9FC">
                   <tr>

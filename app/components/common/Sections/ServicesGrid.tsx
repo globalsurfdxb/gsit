@@ -1,5 +1,6 @@
 import { Fragment, type ReactNode } from "react";
 import Link from "next/link";
+import { ArrowRight } from "lucide-react";
 import SectionHeader from "@/app/components/common/Heading/SectionHeader";
 import LucideIcon from "@/app/components/common/LucideIcon";
 import CustomButton from "@/app/components/common/CustomButton";
@@ -10,6 +11,7 @@ export interface ServiceItem {
   description: string;
   highlight?: boolean; // tinted card, e.g. the lead trait
   links?: TextLink[]; // phrases in the description that link to another page (first match of each)
+  link?: TextLink; // the card's own page: links the title and adds e.g. "Learn more" at the bottom
 }
 
 export interface TextLink {
@@ -75,8 +77,25 @@ export default function ServicesGrid({ data, variant, subtitleClass, columns = 4
                   <LucideIcon name={item.icon} className="size-5.5 text-primary" strokeWidth={1} />
                 </span>
               )}
-              <h3 className="text-[20px] font-medium leading-[1.35] tracking-[-0.03em] text-[#111]">{item.title}</h3>
+              <h3 className="text-[20px] font-medium leading-[1.35] tracking-[-0.03em] text-[#111]">
+                {item.link ? (
+                  <Link href={item.link.href} className="transition-colors hover:text-primary">
+                    {item.title}
+                  </Link>
+                ) : (
+                  item.title
+                )}
+              </h3>
               <p className="text-16 text-paragraph">{linkify(item.description, item.links)}</p>
+              {item.link && (
+                <Link
+                  href={item.link.href}
+                  className="group/more mt-auto inline-flex items-center gap-1.5 self-start pt-1 text-16 font-medium text-primary hover:underline"
+                >
+                  {item.link.text}
+                  <ArrowRight aria-hidden="true" strokeWidth={1} className="size-4 transition-transform duration-300 group-hover/more:translate-x-1" />
+                </Link>
+              )}
             </article>
           ))}
         </div>
