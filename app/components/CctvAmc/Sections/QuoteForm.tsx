@@ -6,6 +6,7 @@ import HeadingTag from "@/app/components/common/Heading/HeadingTag";
 import SvgIcon from "@/app/components/common/Sections/SvgIcon";
 import FieldError from "@/app/components/common/forms/FieldError";
 import { submitFormElement } from "@/app/lib/form-submissions";
+import RecaptchaCheckbox from "@/app/components/common/forms/RecaptchaCheckbox";
 import { fieldErrorsFrom, type FormFieldErrors } from "@/app/lib/form-validation";
 
 export interface QuoteData {
@@ -151,6 +152,7 @@ export default function QuoteForm({ data, id }: { data: QuoteData; id?: string }
                 {field("email", "EmailId", "Email*", "email", "name@company.com", true, "email")}
                 {field("phone", "Phone", "Phone", "tel", "+971", false, "tel")}
               </div>
+              <RecaptchaCheckbox />
               <button
                 type="submit"
                 disabled={status === "sending"}

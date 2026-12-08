@@ -3,6 +3,7 @@
 import { useId, useState, type FormEvent } from "react";
 import { Upload } from "lucide-react";
 import { submitFormElement } from "@/app/lib/form-submissions";
+import RecaptchaCheckbox from "@/app/components/common/forms/RecaptchaCheckbox";
 import { contactFieldForName, fieldErrorsFrom, formErrorMessage, type FormFieldErrors } from "@/app/lib/form-validation";
 import { FORM_UPLOAD_EXTENSIONS } from "@/app/types/formSubmission";
 import type { ContactSectionData } from "../types";
@@ -142,6 +143,7 @@ export default function CablingContactForm({ data }: { data: ContactSectionData 
           <span id={`${id}-file-error`} role="alert" className={errorCls}>{errors[FILE_FIELD]}</span>
         )}
       </div>
+      <RecaptchaCheckbox />
       <button
         type="submit"
         disabled={sending}

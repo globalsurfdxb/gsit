@@ -1,4 +1,5 @@
-import { NextRequest, NextResponse } from "next/server";
+import { NextRequest, NextResponse, after } from "next/server";
+import { notifySubmission } from "@/app/lib/mail/notify";
 import { connectDB } from "@/lib/db/connect";
 import FormSubmission from "@/app/models/FormSubmission";
 import {
@@ -16,6 +17,8 @@ import { deleteDropboxFile, uploadPrivateToDropbox } from "@/lib/utils/connectDr
 import { getPublicDropboxLink } from "@/app/lib/form-attachments";
 import { fileMatchesExtension } from "@/app/lib/file-signature";
 import { clientIp, hitRateLimit, tooManyRequests } from "@/app/lib/rate-limit";
+import { RECAPTCHA_HEADER } from "@/app/lib/recaptcha";
+import { verifyRecaptcha } from "@/app/lib/recaptcha-server";
 
 // Generous limits per visitor IP: real enquiries never reach them, bots do.
 const FORM_LIMIT = 12;
@@ -130,6 +133,12 @@ export async function POST(request: NextRequest) {
         },
         { status: 413 },
       );
+    }
+
+    // The token comes in a header, so a bot is turned away before its body or files are read.
+    const recaptcha = await verifyRecaptcha(request.headers.get(RECAPTCHA_HEADER), ip);
+    if (!recaptcha.ok) {
+      return NextResponse.json({ message: recaptcha.message }, { status: recaptcha.status });
     }
 
     // The site only sends multipart when files are attached.
@@ -279,6 +288,9 @@ export async function POST(request: NextRequest) {
       await Promise.allSettled(attachments.map((item) => deleteDropboxFile(item.path)));
       throw error;
     }
+    // Email the form's mail group once the visitor has their answer; a mail failure is only logged.
+    const adminUrl = `${new URL(request.url).origin}/admin/form-submissions`;
+    after(() => notifySubmission(payload, adminUrl));
     return NextResponse.json(
       { message: "Form submitted successfully", id: submission._id },
       { status: 201 },

@@ -2,14 +2,36 @@
 
 import Link from "next/link";
 import { useEffect, useMemo, useState, type ReactNode } from "react";
-import { ArrowDownRight, ArrowRight, ArrowUpRight, CalendarDays, Minus, RefreshCw } from "lucide-react";
+import {
+  ArrowDownRight,
+  ArrowRight,
+  ArrowUpRight,
+  CalendarDays,
+  CheckCircle2,
+  Clock3,
+  Inbox,
+  Minus,
+  RefreshCw,
+  TrendingUp,
+  type LucideIcon,
+} from "lucide-react";
 import AdminLoader from "@/app/components/admin/common/AdminLoader";
+import { formDefinition } from "@/app/lib/form-registry";
 import {
   FORM_CATEGORIES,
   FORM_SUBMISSION_STATUSES,
   type FormCategory,
   type FormSubmissionStatus,
 } from "@/app/types/formSubmission";
+
+type RecentEnquiry = {
+  _id: string;
+  formKey: string;
+  category: FormCategory;
+  status: FormSubmissionStatus;
+  submittedAt: string;
+  contact?: { name?: string; email?: string; company?: string };
+};
 
 type DashboardSummary = {
   total: number;
@@ -19,8 +41,11 @@ type DashboardSummary = {
   topPages: { pageUrl: string; count: number }[];
   timeline: { date: string; count: number }[];
   topProducts: { name: string; count: number }[];
+  topForms: { formKey: string; count: number }[];
+  recent: RecentEnquiry[];
 };
 
+type Bucket = { key: string; count: number; label: string; longLabel: string };
 type Range = { start: string; end: string };
 type Preset = "today" | "7" | "30" | "90" | "365" | "custom";
 
@@ -39,14 +64,30 @@ const statusLabels: Record<FormSubmissionStatus, string> = {
   closed: "Closed",
 };
 
-// Chart colours (validated for colour-blind separation). Text never uses these;
-// a light fill takes dark text inside it.
+// Chart colours, validated for colour-blind separation (dataviz palette slots 1–5).
+// Text never uses these: a coloured swatch sits beside text in the normal ink.
 const SERIES = "#257de0";
-const statusColors: Record<FormSubmissionStatus, { fill: string; ink: string }> = {
-  new: { fill: "#257de0", ink: "#ffffff" },
-  in_progress: { fill: "#f47230", ink: "#ffffff" },
-  contacted: { fill: "#00b894", ink: "#ffffff" },
-  closed: { fill: "#f2a600", ink: "#0b0b0b" },
+const statusColors: Record<FormSubmissionStatus, string> = {
+  new: "#257de0",
+  in_progress: "#f47230",
+  contacted: "#00b894",
+  closed: "#f2a600",
+};
+// Fixed per category, so a category keeps its colour whatever the counts are.
+const categoryColors: Record<FormCategory, string> = {
+  product_enquiry: "#257de0",
+  callback_request: "#f47230",
+  consultation_request: "#00b894",
+  demo_request: "#f2a600",
+  general_enquiry: "#ee7fac",
+};
+
+// Status pills reuse the submissions page's styling, so both screens match.
+const statusPillStyles: Record<FormSubmissionStatus, string> = {
+  new: "bg-amber-50 text-amber-800 ring-amber-200",
+  in_progress: "bg-sky-50 text-sky-800 ring-sky-200",
+  contacted: "bg-emerald-50 text-emerald-800 ring-emerald-200",
+  closed: "bg-slate-100 text-slate-700 ring-slate-200",
 };
 
 const PRESETS: { key: Preset; label: string }[] = [
@@ -66,6 +107,8 @@ const emptySummary: DashboardSummary = {
   topPages: [],
   timeline: [],
   topProducts: [],
+  topForms: [],
+  recent: [],
 };
 
 const DAY_MS = 86400000;
@@ -100,7 +143,7 @@ function makeBuckets(range: Range, values: DashboardSummary["timeline"], monthly
   const counts = new Map(values.map((item) => [item.date, item.count]));
   const start = new Date(`${range.start}T00:00:00.000Z`);
   const end = new Date(`${range.end}T00:00:00.000Z`);
-  const buckets: { key: string; count: number; label: string; longLabel: string }[] = [];
+  const buckets: Bucket[] = [];
   if (monthly) {
     const cursor = new Date(Date.UTC(start.getUTCFullYear(), start.getUTCMonth(), 1));
     const last = new Date(Date.UTC(end.getUTCFullYear(), end.getUTCMonth(), 1));
@@ -154,6 +197,25 @@ function pagePath(value: string) {
   }
 }
 
+function timeAgo(value: string) {
+  const date = new Date(value);
+  if (Number.isNaN(date.valueOf())) return "";
+  const minutes = Math.round((Date.now() - date.valueOf()) / 60000);
+  if (minutes < 1) return "Just now";
+  if (minutes < 60) return `${minutes} min ago`;
+  const hours = Math.round(minutes / 60);
+  if (hours < 24) return `${hours} h ago`;
+  const days = Math.round(hours / 24);
+  if (days < 7) return `${days} d ago`;
+  return date.toLocaleDateString(undefined, { day: "numeric", month: "short" });
+}
+
+function initials(name: string) {
+  const parts = name.trim().split(/\s+/).filter(Boolean);
+  if (parts.length === 0) return "?";
+  return (parts[0][0] + (parts.length > 1 ? parts[parts.length - 1][0] : "")).toUpperCase();
+}
+
 export default function EnquiriesDashboardPage() {
   const [summary, setSummary] = useState<DashboardSummary>(emptySummary);
   const [loaded, setLoaded] = useState(false);
@@ -195,7 +257,7 @@ export default function EnquiriesDashboardPage() {
   }, [range, monthly, reload]);
 
   const buckets = useMemo(() => makeBuckets(range, summary.timeline, monthly), [range, summary.timeline, monthly]);
-  const busiest = buckets.reduce<(typeof buckets)[number] | null>(
+  const busiest = buckets.reduce<Bucket | null>(
     (best, item) => (item.count > 0 && (!best || item.count > best.count) ? item : best),
     null,
   );
@@ -221,7 +283,8 @@ export default function EnquiriesDashboardPage() {
     setRange({ start: customStart, end: customEnd });
   };
 
-  const handled = summary.total - (summary.statuses.new ?? 0);
+  const awaiting = summary.statuses.new ?? 0;
+  const handled = summary.total - awaiting;
   const periodName = days === 1 ? "the previous day" : `the previous ${days} days`;
 
   return (
@@ -305,88 +368,127 @@ export default function EnquiriesDashboardPage() {
 
       {!loaded ? <AdminLoader /> : (
         // While new numbers load, the old ones stay in place, faded.
-        <div className={`flex flex-col gap-6 transition-opacity ${refreshing ? "opacity-60" : ""}`} aria-busy={refreshing}>
+        <div className={`flex flex-col gap-5 transition-opacity ${refreshing ? "opacity-60" : ""}`} aria-busy={refreshing}>
           <section className="grid gap-4 sm:grid-cols-2 xl:grid-cols-4" aria-label="Key figures">
             <StatTile
+              icon={Inbox}
+              tone="bg-blue-50 text-[#114A9F]"
               label="Enquiries"
               value={summary.total.toLocaleString()}
               footer={<Delta current={summary.total} previous={summary.previousTotal} periodName={periodName} />}
             />
             <StatTile
+              icon={Clock3}
+              tone="bg-amber-50 text-amber-700"
               label="Awaiting reply"
-              value={(summary.statuses.new ?? 0).toLocaleString()}
-              footer={summary.total > 0
-                ? `${percent(summary.statuses.new ?? 0, summary.total)}% of enquiries are still new`
-                : "Nothing waiting"}
+              value={awaiting.toLocaleString()}
+              footer={summary.total > 0 ? `${percent(awaiting, summary.total)}% are still new` : "Nothing waiting"}
             />
             <StatTile
+              icon={CheckCircle2}
+              tone="bg-emerald-50 text-emerald-700"
               label="Picked up"
               value={`${percent(handled, summary.total)}%`}
               footer={`${handled.toLocaleString()} of ${summary.total.toLocaleString()} moved past "New"`}
             />
             <StatTile
+              icon={TrendingUp}
+              tone="bg-violet-50 text-violet-700"
               label={monthly ? "Average per month" : "Average per day"}
               value={(summary.total / Math.max(monthly ? buckets.length : days, 1)).toLocaleString(undefined, { maximumFractionDigits: 1 })}
               footer={busiest ? `Busiest: ${busiest.longLabel} (${busiest.count})` : "No enquiries yet"}
             />
           </section>
 
-          <section className="rounded-xl bg-white p-5 shadow-sm">
-            <h2 className="font-semibold text-gray-900">Enquiries over time</h2>
-            <p className="mt-1 text-xs text-gray-500">Saved enquiries per {monthly ? "month" : "day"}</p>
-            <ColumnChart buckets={buckets} />
-            <details className="mt-3 text-sm">
-              <summary className="cursor-pointer text-xs font-medium text-[#114A9F]">View as table</summary>
-              <div className="mt-2 max-h-64 overflow-y-auto rounded-lg border border-gray-100">
-                <table className="w-full text-left text-sm">
-                  <thead className="sticky top-0 bg-gray-50 text-xs text-gray-500">
-                    <tr><th className="px-3 py-2 font-medium">{monthly ? "Month" : "Date"}</th><th className="px-3 py-2 text-right font-medium">Enquiries</th></tr>
-                  </thead>
-                  <tbody className="tabular-nums">
-                    {buckets.map((item) => (
-                      <tr key={item.key} className="border-t border-gray-100">
-                        <td className="px-3 py-1.5 text-gray-700">{item.longLabel}</td>
-                        <td className="px-3 py-1.5 text-right text-gray-900">{item.count}</td>
-                      </tr>
-                    ))}
-                  </tbody>
-                </table>
-              </div>
-            </details>
+          <section className="grid gap-5 lg:grid-cols-3">
+            <Card
+              className="lg:col-span-2"
+              title="Enquiries over time"
+              subtitle={`Saved enquiries per ${monthly ? "month" : "day"}`}
+            >
+              <AreaChart buckets={buckets} />
+              <details className="mt-3 text-sm">
+                <summary className="cursor-pointer text-xs font-medium text-[#114A9F]">View as table</summary>
+                <div className="mt-2 max-h-64 overflow-y-auto rounded-lg border border-gray-100">
+                  <table className="w-full text-left text-sm">
+                    <thead className="sticky top-0 bg-gray-50 text-xs text-gray-500">
+                      <tr><th className="px-3 py-2 font-medium">{monthly ? "Month" : "Date"}</th><th className="px-3 py-2 text-right font-medium">Enquiries</th></tr>
+                    </thead>
+                    <tbody className="tabular-nums">
+                      {buckets.map((item) => (
+                        <tr key={item.key} className="border-t border-gray-100">
+                          <td className="px-3 py-1.5 text-gray-700">{item.longLabel}</td>
+                          <td className="px-3 py-1.5 text-right text-gray-900">{item.count}</td>
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
+              </details>
+            </Card>
+            <Card title="Follow-up status" subtitle="Where this period's enquiries are now">
+              <Donut
+                empty="No enquiries in this range."
+                centerLabel="enquiries"
+                slices={FORM_SUBMISSION_STATUSES.map((status) => ({
+                  key: status,
+                  label: statusLabels[status],
+                  count: summary.statuses[status] ?? 0,
+                  color: statusColors[status],
+                }))}
+              />
+            </Card>
           </section>
 
-          <section className="grid gap-5 lg:grid-cols-2">
-            <div className="rounded-xl bg-white p-5 shadow-sm">
-              <h2 className="font-semibold text-gray-900">Follow-up status</h2>
-              <p className="mt-1 text-xs text-gray-500">Where this period&apos;s enquiries are now</p>
-              <StatusBar statuses={summary.statuses} total={summary.total} />
-            </div>
-            <div className="rounded-xl bg-white p-5 shadow-sm">
-              <h2 className="font-semibold text-gray-900">By type</h2>
-              <p className="mt-1 text-xs text-gray-500">What visitors asked for</p>
-              <RankedBars
+          <section className="grid gap-5 lg:grid-cols-3">
+            <Card
+              className="lg:col-span-2"
+              title="Recent enquiries"
+              subtitle="The latest enquiries in this range"
+              action={<Link href="/admin/form-submissions" className="text-xs font-medium text-[#114A9F] hover:underline">See all</Link>}
+            >
+              <RecentList items={summary.recent} />
+            </Card>
+            <Card title="By type" subtitle="What visitors asked for">
+              <Donut
                 empty="No enquiries in this range."
-                rows={FORM_CATEGORIES
-                  .map((category) => ({ key: category, label: categoryLabels[category], count: summary.categories[category] ?? 0 }))
+                centerLabel="enquiries"
+                slices={FORM_CATEGORIES
+                  .map((category) => ({
+                    key: category,
+                    label: categoryLabels[category],
+                    count: summary.categories[category] ?? 0,
+                    color: categoryColors[category],
+                  }))
                   .sort((a, b) => b.count - a.count)}
               />
-            </div>
+            </Card>
           </section>
 
-          <section className="grid gap-5 lg:grid-cols-2">
-            <div className="rounded-xl bg-white p-5 shadow-sm">
-              <h2 className="font-semibold text-gray-900">Top products</h2>
-              <p className="mt-1 text-xs text-gray-500">Products named most often in enquiries</p>
-              <RankedBars
+          <section className="grid gap-5 lg:grid-cols-3">
+            <Card title="Top forms" subtitle="Forms that brought the most enquiries">
+              <RankedList
+                empty="No enquiries in this range."
+                total={summary.total}
+                rows={summary.topForms.map((item) => ({
+                  key: item.formKey,
+                  label: formDefinition(item.formKey).title,
+                  href: `/admin/form-submissions?formKey=${encodeURIComponent(item.formKey)}`,
+                  internal: true,
+                  count: item.count,
+                }))}
+              />
+            </Card>
+            <Card title="Top products" subtitle="Products named most often">
+              <RankedList
                 empty="No product names in this range."
                 rows={summary.topProducts.map((item) => ({ key: item.name, label: item.name, count: item.count }))}
               />
-            </div>
-            <div className="rounded-xl bg-white p-5 shadow-sm">
-              <h2 className="font-semibold text-gray-900">Top pages</h2>
-              <p className="mt-1 text-xs text-gray-500">Pages that sent the most enquiries</p>
-              <RankedBars
+            </Card>
+            <Card title="Top pages" subtitle="Pages that sent the most enquiries">
+              <RankedList
                 empty="No page data in this range."
+                total={summary.total}
                 rows={summary.topPages.map((item) => ({
                   key: item.pageUrl,
                   label: pagePath(item.pageUrl),
@@ -394,7 +496,7 @@ export default function EnquiriesDashboardPage() {
                   count: item.count,
                 }))}
               />
-            </div>
+            </Card>
           </section>
         </div>
       )}
@@ -402,11 +504,55 @@ export default function EnquiriesDashboardPage() {
   );
 }
 
-function StatTile({ label, value, footer }: { label: string; value: string; footer: ReactNode }) {
+function Card({
+  title,
+  subtitle,
+  action,
+  className = "",
+  children,
+}: {
+  title: string;
+  subtitle: string;
+  action?: ReactNode;
+  className?: string;
+  children: ReactNode;
+}) {
   return (
-    <article className="rounded-xl bg-white p-5 shadow-sm">
-      <p className="text-sm text-gray-500">{label}</p>
-      <p className="mt-2 text-3xl font-semibold tracking-tight text-gray-900">{value}</p>
+    <div className={`flex flex-col rounded-2xl border border-gray-100 bg-white p-5 shadow-sm ${className}`}>
+      <div className="flex items-start justify-between gap-3">
+        <div>
+          <h2 className="font-semibold text-gray-900">{title}</h2>
+          <p className="mt-0.5 text-xs text-gray-500">{subtitle}</p>
+        </div>
+        {action}
+      </div>
+      {children}
+    </div>
+  );
+}
+
+function StatTile({
+  icon: Icon,
+  tone,
+  label,
+  value,
+  footer,
+}: {
+  icon: LucideIcon;
+  tone: string;
+  label: string;
+  value: string;
+  footer: ReactNode;
+}) {
+  return (
+    <article className="rounded-2xl border border-gray-100 bg-white p-5 shadow-sm">
+      <div className="flex items-center justify-between gap-3">
+        <p className="text-sm font-medium text-gray-500">{label}</p>
+        <span className={`inline-flex h-9 w-9 items-center justify-center rounded-xl ${tone}`} aria-hidden>
+          <Icon className="h-[18px] w-[18px]" />
+        </span>
+      </div>
+      <p className="mt-3 text-3xl font-semibold tracking-tight text-gray-900 tabular-nums">{value}</p>
       <div className="mt-2 text-xs text-gray-500">{footer}</div>
     </article>
   );
@@ -423,8 +569,8 @@ function Delta({ current, previous, periodName }: { current: number; previous: n
   const up = change > 0;
   const Icon = up ? ArrowUpRight : ArrowDownRight;
   return (
-    <span className="inline-flex items-center gap-1">
-      <span className={`inline-flex items-center gap-0.5 font-medium ${up ? "text-[#006c10]" : "text-red-700"}`}>
+    <span className="inline-flex flex-wrap items-center gap-1">
+      <span className={`inline-flex items-center gap-0.5 rounded-full px-1.5 py-0.5 font-medium ${up ? "bg-green-50 text-[#006c10]" : "bg-red-50 text-red-700"}`}>
         <Icon className="h-3.5 w-3.5" aria-hidden />
         {up ? "+" : "−"}{Math.abs(change)}%
       </span>
@@ -433,16 +579,28 @@ function Delta({ current, previous, periodName }: { current: number; previous: n
   );
 }
 
-function ColumnChart({ buckets }: { buckets: { key: string; count: number; label: string; longLabel: string }[] }) {
+/** Smoothed area chart with a crosshair and tooltip on hover or keyboard focus. */
+function AreaChart({ buckets }: { buckets: Bucket[] }) {
   const [active, setActive] = useState<number | null>(null);
   const { top, ticks } = niceScale(Math.max(0, ...buckets.map((item) => item.count)));
   const labelEvery = Math.max(1, Math.ceil(buckets.length / 8));
-  const hovered = active === null ? null : buckets[active];
+  const n = buckets.length;
+  // Each point sits in the middle of its hover column, so the two always line up.
+  const points = buckets.map((item, index) => ({ x: ((index + 0.5) / n) * 100, y: 100 - (item.count / top) * 100 }));
+
+  const line = points.reduce((path, point, index) => {
+    if (index === 0) return `M ${point.x} ${point.y}`;
+    const prev = points[index - 1];
+    const midX = (prev.x + point.x) / 2;
+    return `${path} C ${midX} ${prev.y}, ${midX} ${point.y}, ${point.x} ${point.y}`;
+  }, "");
+  const area = points.length ? `${line} L ${points[points.length - 1].x} 100 L ${points[0].x} 100 Z` : "";
+  const hovered = active === null ? null : { bucket: buckets[active], point: points[active] };
+  const showDots = n <= 31;
 
   return (
     <div className="mt-5 flex gap-3">
-      {/* y-axis ticks */}
-      <div className="relative h-56 w-8 shrink-0 text-right text-[11px] tabular-nums text-gray-500" aria-hidden>
+      <div className="relative h-60 w-8 shrink-0 text-right text-[11px] tabular-nums text-gray-500" aria-hidden>
         {ticks.map((tick) => (
           <span key={tick} className="absolute right-0 -translate-y-1/2" style={{ bottom: `${(tick / top) * 100}%` }}>
             {tick.toLocaleString()}
@@ -450,17 +608,56 @@ function ColumnChart({ buckets }: { buckets: { key: string; count: number; label
         ))}
       </div>
       <div className="min-w-0 flex-1">
-        <div className="relative h-56">
-          {/* hairline gridlines; the zero line is the baseline */}
+        <div className="relative h-60">
           {ticks.map((tick) => (
             <div
               key={tick}
               aria-hidden
-              className={`absolute inset-x-0 h-px ${tick === 0 ? "bg-[#c2c2c2]" : "bg-[#e7e7e7]"}`}
+              className={`absolute inset-x-0 h-px ${tick === 0 ? "bg-[#c2c2c2]" : "bg-[#eeeeee]"}`}
               style={{ bottom: `${(tick / top) * 100}%` }}
             />
           ))}
-          <div className="absolute inset-0 flex items-end gap-0.5" role="list" aria-label="Enquiries per period">
+          <svg className="absolute inset-0 h-full w-full overflow-visible" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden>
+            <defs>
+              <linearGradient id="enquiry-area" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stopColor={SERIES} stopOpacity="0.28" />
+                <stop offset="100%" stopColor={SERIES} stopOpacity="0.02" />
+              </linearGradient>
+            </defs>
+            <path d={area} fill="url(#enquiry-area)" />
+            <path d={line} fill="none" stroke={SERIES} strokeWidth={2} strokeLinejoin="round" strokeLinecap="round" vectorEffect="non-scaling-stroke" />
+          </svg>
+          {/* Dots are HTML, so they stay round while the SVG stretches. */}
+          {showDots && points.map((point, index) => buckets[index].count > 0 && (
+            <span
+              key={buckets[index].key}
+              aria-hidden
+              className="pointer-events-none absolute h-2 w-2 -translate-x-1/2 translate-y-1/2 rounded-full border-2 border-white"
+              style={{ left: `${point.x}%`, bottom: `${100 - point.y}%`, backgroundColor: SERIES }}
+            />
+          ))}
+          {hovered && (
+            <>
+              <div aria-hidden className="pointer-events-none absolute inset-y-0 w-px bg-gray-300" style={{ left: `${hovered.point.x}%` }} />
+              <span
+                aria-hidden
+                className="pointer-events-none absolute h-3 w-3 -translate-x-1/2 translate-y-1/2 rounded-full border-2 border-white shadow"
+                style={{ left: `${hovered.point.x}%`, bottom: `${100 - hovered.point.y}%`, backgroundColor: SERIES }}
+              />
+              <div
+                role="status"
+                className="pointer-events-none absolute z-10 -translate-x-1/2 rounded-lg border border-black/10 bg-white px-3 py-2 shadow-md"
+                style={{
+                  left: `min(max(${hovered.point.x}%, 4.5rem), calc(100% - 4.5rem))`,
+                  bottom: `calc(${Math.min(100 - hovered.point.y, 78)}% + 12px)`,
+                }}
+              >
+                <p className="text-base font-semibold text-gray-900">{hovered.bucket.count.toLocaleString()}</p>
+                <p className="whitespace-nowrap text-xs text-gray-500">{hovered.bucket.longLabel}</p>
+              </div>
+            </>
+          )}
+          <div className="absolute inset-0 flex" role="list" aria-label="Enquiries per period">
             {buckets.map((item, index) => (
               <button
                 key={item.key}
@@ -471,34 +668,12 @@ function ColumnChart({ buckets }: { buckets: { key: string; count: number; label
                 onPointerLeave={() => setActive(null)}
                 onFocus={() => setActive(index)}
                 onBlur={() => setActive(null)}
-                className="group flex h-full min-w-0 flex-1 cursor-default items-end justify-center rounded-sm outline-none focus-visible:bg-blue-50"
-              >
-                <span
-                  className="block w-full max-w-6 rounded-t-[4px] transition-opacity group-hover:opacity-80"
-                  style={{
-                    height: item.count ? `max(2px, ${(item.count / top) * 100}%)` : 0,
-                    backgroundColor: SERIES,
-                  }}
-                />
-              </button>
+                className="h-full min-w-0 flex-1 cursor-default outline-none focus-visible:bg-blue-50/60"
+              />
             ))}
           </div>
-          {hovered && active !== null && (
-            <div
-              role="status"
-              className="pointer-events-none absolute z-10 -translate-x-1/2 rounded-lg border border-black/10 bg-white px-3 py-2 shadow-md"
-              style={{
-                left: `${((active + 0.5) / buckets.length) * 100}%`,
-                bottom: `calc(${(hovered.count / top) * 100}% + 8px)`,
-              }}
-            >
-              <p className="text-base font-semibold text-gray-900">{hovered.count.toLocaleString()}</p>
-              <p className="whitespace-nowrap text-xs text-gray-500">{hovered.longLabel}</p>
-            </div>
-          )}
         </div>
-        {/* x-axis labels */}
-        <div className="mt-2 flex gap-0.5 text-[11px] text-gray-500" aria-hidden>
+        <div className="mt-2 flex text-[11px] text-gray-500" aria-hidden>
           {buckets.map((item, index) => (
             <span key={item.key} className="min-w-0 flex-1 overflow-visible whitespace-nowrap text-center">
               {index % labelEvery === 0 ? item.label : ""}
@@ -510,42 +685,83 @@ function ColumnChart({ buckets }: { buckets: { key: string; count: number; label
   );
 }
 
-function StatusBar({ statuses, total }: { statuses: DashboardSummary["statuses"]; total: number }) {
+type Slice = { key: string; label: string; count: number; color: string };
+
+/** Donut with the total in the middle; hovering a slice or legend row focuses it. */
+function Donut({ slices, empty, centerLabel }: { slices: Slice[]; empty: string; centerLabel: string }) {
+  const [active, setActive] = useState<string | null>(null);
+  const total = slices.reduce((sum, slice) => sum + slice.count, 0);
   if (total === 0) {
-    return <p className="mt-5 rounded-lg bg-gray-50 p-4 text-sm text-gray-500">No enquiries in this range.</p>;
+    return <p className="mt-5 rounded-lg bg-gray-50 p-4 text-sm text-gray-500">{empty}</p>;
   }
-  const parts = FORM_SUBMISSION_STATUSES.map((status) => ({ status, count: statuses[status] ?? 0 }));
+
+  // Circumference 100, so each slice's length is its percentage.
+  const RADIUS = 15.9155;
+  const visible = slices.filter((slice) => slice.count > 0);
+  const gap = visible.length > 1 ? 1.2 : 0;
+  const arcs = visible.map((slice, index) => {
+    const length = (slice.count / total) * 100;
+    // Each slice starts where the ones before it end.
+    const start = visible.slice(0, index).reduce((sum, item) => sum + (item.count / total) * 100, 0);
+    return { ...slice, dash: Math.max(length - gap, 0.4), start };
+  });
+  const focused = slices.find((slice) => slice.key === active) ?? null;
+
   return (
-    <div className="mt-5">
-      <div
-        className="flex h-7 gap-0.5"
-        role="img"
-        aria-label={parts.map((part) => `${statusLabels[part.status]}: ${part.count} (${percent(part.count, total)}%)`).join(", ")}
-      >
-        {parts.filter((part) => part.count > 0).map((part) => {
-          const share = percent(part.count, total);
-          return (
-            <div
-              key={part.status}
-              title={`${statusLabels[part.status]}: ${part.count} (${share}%)`}
-              className="flex items-center rounded-[4px] px-2 text-xs font-medium"
-              style={{ width: `${(part.count / total) * 100}%`, backgroundColor: statusColors[part.status].fill, color: statusColors[part.status].ink }}
+    <div className="mt-4 flex flex-1 flex-col items-center gap-5 sm:flex-row lg:flex-col xl:flex-row">
+      <div className="relative h-40 w-40 shrink-0">
+        <svg
+          viewBox="0 0 42 42"
+          className="h-full w-full -rotate-90"
+          role="img"
+          aria-label={slices.map((slice) => `${slice.label}: ${slice.count} (${percent(slice.count, total)}%)`).join(", ")}
+        >
+          <circle cx="21" cy="21" r={RADIUS} fill="none" stroke="#f1f3f6" strokeWidth="5" />
+          {arcs.map((arc) => (
+            <circle
+              key={arc.key}
+              cx="21"
+              cy="21"
+              r={RADIUS}
+              fill="none"
+              stroke={arc.color}
+              strokeWidth={active === arc.key ? 6.5 : 5}
+              strokeDasharray={`${arc.dash} ${100 - arc.dash}`}
+              strokeDashoffset={-arc.start}
+              className="cursor-pointer transition-all duration-200"
+              style={{ opacity: active && active !== arc.key ? 0.3 : 1 }}
+              onPointerEnter={() => setActive(arc.key)}
+              onPointerLeave={() => setActive(null)}
             >
-              {/* The share is printed only where it fits; the legend always has it. */}
-              {share >= 12 ? `${share}%` : ""}
-            </div>
-          );
-        })}
+              <title>{`${arc.label}: ${arc.count} (${percent(arc.count, total)}%)`}</title>
+            </circle>
+          ))}
+        </svg>
+        <div className="pointer-events-none absolute inset-0 flex flex-col items-center justify-center text-center">
+          <span className="text-2xl font-semibold tabular-nums text-gray-900">
+            {(focused ? focused.count : total).toLocaleString()}
+          </span>
+          <span className="max-w-24 truncate text-[11px] text-gray-500">
+            {focused ? `${percent(focused.count, total)}% · ${focused.label}` : centerLabel}
+          </span>
+        </div>
       </div>
-      <ul className="mt-4 grid grid-cols-2 gap-x-6 gap-y-3">
-        {parts.map((part) => (
-          <li key={part.status} className="flex items-center justify-between gap-3 text-sm">
-            <span className="inline-flex items-center gap-2 text-gray-700">
-              <span aria-hidden className="h-2.5 w-2.5 rounded-sm" style={{ backgroundColor: statusColors[part.status].fill }} />
-              {statusLabels[part.status]}
+      <ul className="grid w-full min-w-0 gap-1">
+        {slices.map((slice) => (
+          <li
+            key={slice.key}
+            onPointerEnter={() => setActive(slice.key)}
+            onPointerLeave={() => setActive(null)}
+            className={`flex items-center justify-between gap-3 rounded-lg px-2 py-1.5 text-sm transition-colors ${
+              active === slice.key ? "bg-gray-50" : ""
+            }`}
+          >
+            <span className="inline-flex min-w-0 items-center gap-2 text-gray-700">
+              <span aria-hidden className="h-2.5 w-2.5 shrink-0 rounded-full" style={{ backgroundColor: slice.color }} />
+              <span className="truncate">{slice.label}</span>
             </span>
-            <span className="tabular-nums text-gray-900">
-              {part.count.toLocaleString()} <span className="text-gray-500">· {percent(part.count, total)}%</span>
+            <span className="shrink-0 tabular-nums text-gray-900">
+              {slice.count.toLocaleString()} <span className="text-xs text-gray-500">{percent(slice.count, total)}%</span>
             </span>
           </li>
         ))}
@@ -554,38 +770,95 @@ function StatusBar({ statuses, total }: { statuses: DashboardSummary["statuses"]
   );
 }
 
-function RankedBars({
+function RecentList({ items }: { items: RecentEnquiry[] }) {
+  if (items.length === 0) {
+    return <p className="mt-5 rounded-lg bg-gray-50 p-4 text-sm text-gray-500">No enquiries in this range.</p>;
+  }
+  return (
+    <ul className="mt-3 divide-y divide-gray-100">
+      {items.map((item) => {
+        const name = item.contact?.name || item.contact?.email || "Name not provided";
+        const query = new URLSearchParams({ open: item._id });
+        const searchValue = item.contact?.email || item.contact?.name;
+        if (searchValue) query.set("q", searchValue);
+        return (
+          <li key={item._id}>
+            <Link
+              href={`/admin/form-submissions?${query.toString()}`}
+              className="-mx-2 flex items-center gap-3 rounded-lg px-2 py-2.5 transition-colors hover:bg-gray-50"
+            >
+              <span
+                aria-hidden
+                className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-full text-xs font-semibold text-white"
+                style={{ backgroundColor: categoryColors[item.category] ?? SERIES }}
+              >
+                {initials(item.contact?.name || item.contact?.email || "")}
+              </span>
+              <span className="min-w-0 flex-1">
+                <span className="block truncate text-sm font-medium text-gray-900">{name}</span>
+                <span className="block truncate text-xs text-gray-500">
+                  {formDefinition(item.formKey).title}
+                  {item.contact?.company ? ` · ${item.contact.company}` : ""}
+                </span>
+              </span>
+              <span className="hidden shrink-0 text-xs text-gray-500 sm:block">{timeAgo(item.submittedAt)}</span>
+              <span className={`shrink-0 rounded-full px-2.5 py-0.5 text-xs font-medium ring-1 ring-inset ${statusPillStyles[item.status]}`}>
+                {statusLabels[item.status]}
+              </span>
+            </Link>
+          </li>
+        );
+      })}
+    </ul>
+  );
+}
+
+/** Numbered top-N list: rank, name, count and share of all enquiries. */
+function RankedList({
   rows,
   empty,
+  total,
 }: {
-  rows: { key: string; label: string; count: number; href?: string }[];
+  rows: { key: string; label: string; count: number; href?: string; internal?: boolean }[];
   empty: string;
+  total?: number;
 }) {
-  const max = Math.max(1, ...rows.map((row) => row.count));
   if (rows.every((row) => row.count === 0)) {
     return <p className="mt-5 rounded-lg bg-gray-50 p-4 text-sm text-gray-500">{empty}</p>;
   }
   return (
-    <ul className="mt-5 grid gap-3.5">
-      {rows.map((row) => (
-        <li key={row.key}>
-          {row.href ? (
-            <a href={row.href} target="_blank" rel="noreferrer" title={row.href} className="block truncate text-sm text-[#114A9F] hover:underline">
-              {row.label}
-            </a>
-          ) : (
-            <p className="truncate text-sm text-gray-700" title={row.label}>{row.label}</p>
-          )}
-          {/* The value sits at the tip of its bar. */}
-          <div className="mt-1.5 flex items-center gap-2">
-            <div
-              className="h-2.5 shrink-0 rounded-r-[4px]"
-              style={{ width: row.count ? `max(2px, calc((100% - 3rem) * ${row.count / max}))` : 0, backgroundColor: SERIES }}
-            />
-            <span className="text-sm font-medium tabular-nums text-gray-900">{row.count.toLocaleString()}</span>
-          </div>
+    <ol className="mt-3 grid gap-1">
+      {rows.map((row, index) => (
+        <li key={row.key} className="flex items-center gap-3 rounded-lg px-2 py-2 hover:bg-gray-50">
+          <span
+            aria-hidden
+            className={`inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-md text-xs font-semibold ${
+              index === 0 ? "bg-[#114A9F] text-white" : "bg-gray-100 text-gray-600"
+            }`}
+          >
+            {index + 1}
+          </span>
+          <span className="min-w-0 flex-1">
+            {row.href ? (
+              row.internal ? (
+                <Link href={row.href} title={row.label} className="block truncate text-sm text-gray-800 hover:text-[#114A9F] hover:underline">
+                  {row.label}
+                </Link>
+              ) : (
+                <a href={row.href} target="_blank" rel="noreferrer" title={row.href} className="block truncate text-sm text-gray-800 hover:text-[#114A9F] hover:underline">
+                  {row.label}
+                </a>
+              )
+            ) : (
+              <span className="block truncate text-sm text-gray-800" title={row.label}>{row.label}</span>
+            )}
+          </span>
+          <span className="shrink-0 text-sm font-semibold tabular-nums text-gray-900">{row.count.toLocaleString()}</span>
+          {total ? (
+            <span className="w-10 shrink-0 text-right text-xs tabular-nums text-gray-500">{percent(row.count, total)}%</span>
+          ) : null}
         </li>
       ))}
-    </ul>
+    </ol>
   );
 }

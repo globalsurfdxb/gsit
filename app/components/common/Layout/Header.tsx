@@ -33,6 +33,8 @@ const SPACING = {
 export default function Header() {
   const pathname = usePathname();
   const crumbs = crumbsFor(pathname);
+  // No "Contact Us" button on the page it links to.
+  const showCta = pathname?.replace(/\/+$/, "") !== headerData.cta.href;
   const [scrolled, setScrolled] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
   const [hidden, setHidden] = useState(false);
@@ -188,13 +190,15 @@ export default function Header() {
                         <Search strokeWidth={2} className="w-6 h-6 text-primary transition-transform duration-300 group-hover:rotate-12 active:rotate-0" />
                       </button>
                     </div>
-                    <CustomButton
-                      text={headerData.cta.label}
-                      href={headerData.cta.href}
-                      icon="/assets/images/icons/fullarrow.svg"
-                      bgButton="bg-primary    !py-3   3xl:!py-4"
-                      dark={true}
-                    />
+                    {showCta && (
+                      <CustomButton
+                        text={headerData.cta.label}
+                        href={headerData.cta.href}
+                        icon="/assets/images/icons/fullarrow.svg"
+                        bgButton="bg-primary    !py-3   3xl:!py-4"
+                        dark={true}
+                      />
+                    )}
                   </div>
 
                   {/* Mobile hamburger */}
@@ -232,15 +236,17 @@ export default function Header() {
                       </svg>
                     </Link>
                   ))}
-                  <div className="pt-4 pb-2">
-                    <CustomButton
-                      text={headerData.cta.label}
-                      href={headerData.cta.href}
-                      icon="/assets/images/icons/fullarrow.svg"
-                      bgButton="bg-primary"
-                      dark={true}
-                    />
-                  </div>
+                  {showCta && (
+                    <div className="pt-4 pb-2">
+                      <CustomButton
+                        text={headerData.cta.label}
+                        href={headerData.cta.href}
+                        icon="/assets/images/icons/fullarrow.svg"
+                        bgButton="bg-primary"
+                        dark={true}
+                      />
+                    </div>
+                  )}
                 </div>
               </div>
 

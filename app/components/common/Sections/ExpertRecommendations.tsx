@@ -5,6 +5,7 @@ import Image from "next/image";
 import { ChevronDown } from "lucide-react";
 import SectionHeader from "@/app/components/common/Heading/SectionHeader";
 import { submitFormElement } from "@/app/lib/form-submissions";
+import RecaptchaCheckbox from "@/app/components/common/forms/RecaptchaCheckbox";
 import FieldError from "@/app/components/common/forms/FieldError";
 import { contactFieldForName, fieldErrorsFrom, type FormFieldErrors } from "@/app/lib/form-validation";
 
@@ -265,6 +266,7 @@ export default function ConsultationSection({
               })}
 
               <div className="sm:col-span-2 pt-1">
+                <RecaptchaCheckbox />
                 <button
                   type="submit"
                   disabled={submitStatus === "sending"}
