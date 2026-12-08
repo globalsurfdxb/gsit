@@ -8,6 +8,7 @@ import CustomButton from "@/app/components/common/CustomButton";
 import SectionTag from "@/app/components/common/SectionTag";
 import HeadingTag from "@/app/components/common/HeadingTag";
 import { submitFormSubmission } from "@/app/lib/form-submissions";
+import RecaptchaCheckbox from "@/app/components/common/forms/RecaptchaCheckbox";
 import FieldError from "@/app/components/common/forms/FieldError";
 import { fieldErrorsFrom, type FormFieldErrors } from "@/app/lib/form-validation";
 import type { FormKey } from "@/app/types/formSubmission";
@@ -123,6 +124,7 @@ export default function BannerWithForm({
 
   const handleSubmit = async (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();
+    const formElement = e.currentTarget;
     setSubmitting(true);
     setSubmitMessage("");
     setSubmitError(false);
@@ -134,7 +136,7 @@ export default function BannerWithForm({
         pageUrl: window.location.href,
         contact: { name: values.name, email: values.email, phone: values.phone },
         answers: [{ key: "users", label: "Number of users", value: values.users }],
-      });
+      }, [], formElement);
       await onSubmit?.(values);
       setValues({ name: "", email: "", phone: "", users: "" });
       setSubmitMessage("Thanks, your request has been received.");
@@ -346,6 +348,7 @@ export default function BannerWithForm({
                 </div>
               </div>
 
+              <RecaptchaCheckbox />
               <motion.button
                 type="submit"
                 disabled={submitting}

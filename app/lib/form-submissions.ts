@@ -20,10 +20,12 @@ import {
   validateNumericAnswers,
   type FormFieldErrors,
 } from "@/app/lib/form-validation";
+import { RECAPTCHA_HEADER, readRecaptchaToken } from "@/app/lib/recaptcha";
 
 const API_URL = "/api/form-submissions";
 
-const INTERNAL_FIELDS = new Set(["page", "referralpageurl", "popup"]);
+// grecaptcharesponse: the token Google puts in the form, sent separately, not as an answer.
+const INTERNAL_FIELDS = new Set(["page", "referralpageurl", "popup", "grecaptcharesponse"]);
 
 function fieldLabel(name: string, control?: Element | null) {
   const associatedLabels = control && "labels" in control
@@ -127,7 +129,7 @@ export async function submitFormElement(
     pageUrl: window.location.href,
     contact,
     answers,
-  }, uploads);
+  }, uploads, form);
   // Empty the fields, so the browser does not refill them when the visitor comes back.
   form.reset();
   return result;
@@ -152,6 +154,8 @@ function goToThankYouPage() {
 export async function submitFormSubmission(
   payload: CreateFormSubmissionInput,
   uploads: FormUpload[] = [],
+  /** The form holding the reCAPTCHA checkbox. */
+  form?: HTMLFormElement | null,
 ) {
   const fieldErrors = {
     ...validateContact(payload.contact ?? {}, {
@@ -163,23 +167,31 @@ export async function submitFormSubmission(
   if (Object.keys(fieldErrors).length > 0) throw new FormValidationError(fieldErrors);
 
   const body = { ...payload, pageUrl: window.location.href };
+  // Null while reCAPTCHA is not configured; the server then does not ask for one.
+  const recaptcha = await readRecaptchaToken(form);
+  const recaptchaHeaders: Record<string, string> = recaptcha ? { [RECAPTCHA_HEADER]: recaptcha.token } : {};
   let response: Response;
-  if (uploads.length > 0) {
-    // Files go as multipart: the JSON payload in "payload", each file in "files",
-    // and payload.files describing which field each file (by position) came from.
-    const multipart = new FormData();
-    multipart.append(
-      "payload",
-      JSON.stringify({ ...body, files: uploads.map(({ field, label }) => ({ field, label })) }),
-    );
-    for (const { file } of uploads) multipart.append("files", file);
-    response = await fetch(API_URL, { method: "POST", body: multipart });
-  } else {
-    response = await fetch(API_URL, {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify(body),
-    });
+  try {
+    if (uploads.length > 0) {
+      // Files go as multipart: the JSON payload in "payload", each file in "files",
+      // and payload.files describing which field each file (by position) came from.
+      const multipart = new FormData();
+      multipart.append(
+        "payload",
+        JSON.stringify({ ...body, files: uploads.map(({ field, label }) => ({ field, label })) }),
+      );
+      for (const { file } of uploads) multipart.append("files", file);
+      response = await fetch(API_URL, { method: "POST", headers: recaptchaHeaders, body: multipart });
+    } else {
+      response = await fetch(API_URL, {
+        method: "POST",
+        headers: { "Content-Type": "application/json", ...recaptchaHeaders },
+        body: JSON.stringify(body),
+      });
+    }
+  } finally {
+    // The token is now used up: a retry needs a fresh tick.
+    recaptcha?.reset();
   }
 
   if (!response.ok) {

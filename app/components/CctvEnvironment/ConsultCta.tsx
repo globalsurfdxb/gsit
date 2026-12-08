@@ -7,6 +7,7 @@ import FieldError from "@/app/components/common/forms/FieldError";
 import { contactData } from "@/app/components/common/data";
 import { Linked } from "@/app/components/common/TextLinks";
 import { submitFormElement } from "@/app/lib/form-submissions";
+import RecaptchaCheckbox from "@/app/components/common/forms/RecaptchaCheckbox";
 import { fieldErrorsFrom, type FormFieldErrors } from "@/app/lib/form-validation";
 import type { ConsultData } from "./types";
 
@@ -181,6 +182,7 @@ export default function ConsultCta({ data }: { data: ConsultData }) {
                       />
                     </div>
                   </div>
+                  <RecaptchaCheckbox />
                   <button
                     type="submit"
                     disabled={status === "sending"}

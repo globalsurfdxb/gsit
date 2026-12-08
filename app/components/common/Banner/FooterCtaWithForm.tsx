@@ -13,6 +13,7 @@ import HeadingTag from "@/app/components/common/HeadingTag";
 import CustomButton from "../CustomButton";
 import { ChevronDown } from "lucide-react";
 import { submitFormSubmission } from "@/app/lib/form-submissions";
+import RecaptchaCheckbox from "@/app/components/common/forms/RecaptchaCheckbox";
 import FieldError from "@/app/components/common/forms/FieldError";
 import { contactFieldForName, fieldErrorsFrom, type ContactField, type FormFieldErrors } from "@/app/lib/form-validation";
 import type { FormKey } from "@/app/types/formSubmission";
@@ -175,6 +176,7 @@ export default function FooterCtaWithForm({
 
   const handleSubmit = async (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();
+    const formElement = e.currentTarget;
     setSubmitting(true);
     setSubmitMessage("");
     setSubmitError(false);
@@ -199,7 +201,7 @@ export default function FooterCtaWithForm({
         pageUrl: window.location.href,
         contact,
         answers,
-      });
+      }, [], formElement);
       await onSubmit?.(values);
       setValues(emptyValues(fields));
       setSubmitMessage("Thanks, your request has been received.");
@@ -428,6 +430,7 @@ export default function FooterCtaWithForm({
                   );
                 })}
 
+                <RecaptchaCheckbox />
                 <motion.button
                   type="submit"
                   disabled={submitting}

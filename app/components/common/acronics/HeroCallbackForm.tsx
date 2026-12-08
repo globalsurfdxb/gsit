@@ -3,6 +3,7 @@
 import { useState, type FormEvent } from "react";
 import { ChevronDown } from "lucide-react";
 import { submitFormElement } from "@/app/lib/form-submissions";
+import RecaptchaCheckbox from "@/app/components/common/forms/RecaptchaCheckbox";
 import FieldError from "@/app/components/common/forms/FieldError";
 import { fieldErrorsFrom, type FormFieldErrors } from "@/app/lib/form-validation";
 
@@ -95,6 +96,7 @@ export default function HeroCallbackForm({ data }: { data: HeroFormData }) {
       </div>
 
       <div>
+        <RecaptchaCheckbox />
         <button
           type="submit"
           disabled={status === "sending"}
