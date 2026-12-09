@@ -735,21 +735,8 @@ body {
   }
 }
 
-.enquiry-dialog::backdrop {
-  background: rgb(10 31 68 / 0);
-  transition:
-    background-color 0.3s ease,
-    overlay 0.3s allow-discrete,
-    display 0.3s allow-discrete;
-}
-.enquiry-dialog[open]::backdrop {
-  background: rgb(10 31 68 / 0.6);
-}
-@starting-style {
-  .enquiry-dialog[open]::backdrop {
-    background: rgb(10 31 68 / 0);
-  }
-}
+/* The popup's dark backdrop is a separate element in PopupHost.tsx: the dialog
+   opens with show(), not showModal(), so ::backdrop no longer applies. */
 
 @media (prefers-reduced-motion: reduce) {
   .enquiry-dialog,
