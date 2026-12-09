@@ -13,15 +13,8 @@ export const bannerData = {
       icon: "/assets/images/icons/fullarrow.svg",
       bgButton: "bg-primary",
       dark: true,
-      href: "#",
-    },
-    {
-      text: "Get a Free Quote",
-      icon: "/assets/images/icons/fullarrow.svg",
-      bgButton: "bg-white",
-      dark: false,
-      href: "#",
-    },
+      href: "/contact-it-services-dubai",
+    } 
   ],
 };
 
@@ -30,7 +23,7 @@ export const issuesData = {
 title:'Struggling with these issues?',
 highlightLast:2,
 cta:'Lets Fix Your Network',
-href:'',
+href:'/contact-it-services-dubai',
 items:[
   { id: "outages", text: "Network outages your users discover before the IT team does" },
   { id: "legacy-cabling", text: "Legacy cabling limiting the performance of modern systems" },
@@ -168,6 +161,7 @@ cta:{
   description:"We assess it at no cost before any commitment ",
   button:'Get a Free Consultation',
   background:"bg-[#F5F9FC]", 
+  href:"/contact-it-services-dubai"
 }
 };
 export const CoreFeaturesData = {
@@ -221,20 +215,11 @@ export const partnersHeaderData = {
   highlightLast: 1 
   }; 
  export const TechnologyAlliancesData = [
-  { src: "/assets/images/logo/partner1.svg", alt: "" },
-  { src: "/assets/images/logo/partner2.svg", alt: "" },
-  { src: "/assets/images/logo/partner3.svg", alt: "" },
-  { src: "/assets/images/logo/partner4.svg", alt: "" },
-  { src: "/assets/images/logo/partner5.svg", alt: "" },
-  { src: "/assets/images/logo/partner6.svg", alt: "" },
-  { src: "/assets/images/logo/partner7.svg", alt: "" },
-  { src: "/assets/images/logo/partner8.svg", alt: "" },
-  { src: "/assets/images/logo/partner9.svg", alt: "" },
-  { src: "/assets/images/logo/partner10.svg", alt: "" }, 
-  { src: "/assets/images/logo/partner12.svg", alt: "" }, 
-  { src: "/assets/images/logo/partner13.svg", alt: "" }, 
-  { src: "/assets/images/logo/partner14.svg", alt: "" }, 
-  { src: "/assets/images/logo/partner15.svg", alt: "" },  
+  { src: `/assets/images/structured-cabling/cl1.svg`, alt: "CommScope" },
+  { src: `/assets/images/structured-cabling/cl2.svg`, alt: "R&M" },
+  { src: `/assets/images/structured-cabling/cl3.svg`, alt: "Legrand" },
+  { src: `/assets/images/structured-cabling/cl4.svg`, alt: "Panduit" },
+  { src: `/assets/images/structured-cabling/cl5.svg`, alt: "Schneider Electric" },
 ];
  export const whygsData = {
   tag: "Why Choose GS IT",
@@ -276,6 +261,7 @@ export const recomData = {
   highlightLast: 3,
   description:"We assess what you have, tell you what it needs, and scope a solution that fits your business and your budget.",
   cta: "Book Your Free Site Survey",
+  ctaHref: "/contact-it-services-dubai",
   points:['Structured Network Architecture ','Secure Infrastructure Deployment','Hybrid Connectivity Solutions','SLA-Backed Service Contracts '  ]
 }; 
 export const faqHeaderData = {
@@ -338,16 +324,7 @@ export const solutionstitleData = {
     {
       id: "networking",
       label: "Networking & Connectivity",
-      cards: [
-        {
-          id: "enterprise-networking",
-          titleLine1: "Enterprise",
-          titleLine2: "Networking",
-          description:
-            "Advanced LAN/WAN with VLAN segmentation and high-availability design across UAE sites.",
-          image: "/assets/images/network-infrastructure/networking1.jpg",
-          highlighted: true,
-        },
+      cards: [ 
         {
           id: "managed-wifi-solutions",
           titleLine1: "Managed Wi-Fi",

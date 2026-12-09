@@ -80,7 +80,7 @@ function LinkGroup({ group, onNavigate }: { group: MenuGroup; onNavigate: () => 
             <Item
               link={it}
               onNavigate={onNavigate}
-              className={`block p-2   text-[15px] font-medium leading-[1.734] text-paragraph ${it.href ? "transition-colors hover:text-primary" : ""}`}
+              className={`block p-1 2xl:p-2   text-[14px] 2xl:text-[15px] font-medium leading-[1.734] text-paragraph ${it.href ? "transition-colors hover:text-primary" : ""}`}
             />
           </li>
         ))}
@@ -182,7 +182,7 @@ export function SolutionsPanel({ onNavigate }: { onNavigate: () => void }) {
         <>
           <PanelHeading title={cat.label} subtitle={cat.subtitle} link={cat.overview} onNavigate={onNavigate} />
 
-          <div className="mt-7.5 grid grid-cols-3 gap-6">
+          <div className="mt-7.5 grid grid-cols-2 xl:grid-cols-3 gap-6">
             {cat.groups.map((g) => (
               <LinkGroup key={g.label} group={g} onNavigate={onNavigate} />
             ))}
@@ -393,7 +393,7 @@ export function PartnersPanel({ onNavigate }: { onNavigate: () => void }) {
   const right = (
     <>
       <PanelHeading title={partnersMenu.title} subtitle={partnersMenu.subtitle} link={partnersMenu.all} onNavigate={onNavigate} />
-      <div className="mt-7.5 grid grid-cols-4 gap-6">
+      <div className="mt-7.5 grid grid-cols-2 xl:grid-cols-3 2xl:grid-cols-4 gap-6">
         {partnersMenu.columns.map((col, ci) => (
           <div key={ci} className="grid min-w-0 content-start gap-6">
             {col.map((g) => (
@@ -410,15 +410,27 @@ export function PartnersPanel({ onNavigate }: { onNavigate: () => void }) {
 
 // ---------- Mobile ----------
 
+// Mobile version of the panel heading link ("… overview", "All technology partners")
+function MobileOverviewLink({ link, onNavigate }: { link: MenuLink; onNavigate: () => void }) {
+  return (
+    <Item link={link} onNavigate={onNavigate} className="group/ov inline-flex items-center gap-1 pt-2 text-[14px]   text-paragraph">
+      {link.label}
+      </Item>
+  );
+}
+
 // Accordion version of the three menus for phones and tablets
 export function MobileMenuSection({ menu, onNavigate }: { menu: MenuKey; onNavigate: () => void }) {
   const [open, setOpen] = useState<string | null>(null);
   const toggle = (k: string) => setOpen(open === k ? null : k);
-  const sub = "block py-2 pl-4 text-[15px] text-primary";
+  const sub = "block py-1 pl-4 text-[14px] text-paragraph";
   const groupList = (groups: MenuGroup[]) =>
     groups.map((g) => (
       <div key={g.label} className="mt-2">
-        <p className="pl-4 text-[12px] font-semibold uppercase tracking-[0.04em] text-primary">{g.label}</p>
+        <div className="flex items-center gap-2">
+          <span aria-hidden="true" className="size-2.5 shrink-0 bg-primary"></span>
+          <p className="  text-[12px] font-semibold uppercase tracking-[0.04em] text-primary">{g.label}</p>
+        </div>
         {g.items.map((it) => (
           <Item key={it.label} link={it} onNavigate={onNavigate} className={sub} />
         ))}
@@ -427,7 +439,7 @@ export function MobileMenuSection({ menu, onNavigate }: { menu: MenuKey; onNavig
 
   if (menu === "company")
     return (
-      <ul className="grid list-none gap-1 p-0 pb-2 pl-3">
+      <ul className="grid list-none gap-1 p-0 pb-2 px-3">
         {companyMenu.links.map((l) => (
           <li key={l.label}>
             {l.partners ? (
@@ -441,7 +453,12 @@ export function MobileMenuSection({ menu, onNavigate }: { menu: MenuKey; onNavig
                   {l.label}
                   <ChevronDown aria-hidden="true" strokeWidth={1} className={`size-4 transition-transform duration-300 ${open === l.label ? "rotate-180" : ""}`} />
                 </button>
-                {open === l.label && <div className="pb-2">{groupList(partnersMenu.columns.flat())}</div>}
+                {open === l.label && (
+                  <div className="pl-2 pb-2">
+                    <MobileOverviewLink link={partnersMenu.all} onNavigate={onNavigate} />
+                    {groupList(partnersMenu.columns.flat())}
+                  </div>
+                )}
               </>
             ) : (
               <Item link={l} onNavigate={onNavigate} className="block py-2 text-[15px] text-primary" />
@@ -457,10 +474,10 @@ export function MobileMenuSection({ menu, onNavigate }: { menu: MenuKey; onNavig
           key: c.label,
           icon: c.icon,
           body: (
-            <>
-              <Item link={c.overview} onNavigate={onNavigate} className="block py-2 pl-4 text-[15px] font-medium text-primary" />
+            <div className="pl-4">
+              <MobileOverviewLink link={c.overview} onNavigate={onNavigate} />
               {groupList(c.groups)}
-            </>
+            </div>
           ),
         }))
       : allGroups.map((g) => ({
@@ -470,20 +487,20 @@ export function MobileMenuSection({ menu, onNavigate }: { menu: MenuKey; onNavig
         }));
 
   return (
-    <ul className="grid list-none p-0 pb-2 pl-3">
+    <ul className="grid list-none p-0 pb-2 px-3">
       {sections.map((s) => (
         <li key={s.key}>
           <button
             type="button"
             onClick={() => toggle(s.key)}
             aria-expanded={open === s.key}
-            className="flex w-full items-center gap-3 py-2.5 text-left text-[15px] text-primary"
+            className="flex w-full items-center gap-3 py-2 text-left text-[15px] text-primary"
           >
             <LucideIcon name={s.icon} className="size-[18px] shrink-0" strokeWidth={1} />
             <span className="flex-1">{s.key}</span>
             <ChevronDown aria-hidden="true" strokeWidth={1} className={`size-4 transition-transform duration-300 ${open === s.key ? "rotate-180" : ""}`} />
           </button>
-          {open === s.key && <div className="pb-2">{s.body}</div>}
+          {open === s.key && <div className=" pb-2">{s.body}</div>}
         </li>
       ))}
     </ul>
