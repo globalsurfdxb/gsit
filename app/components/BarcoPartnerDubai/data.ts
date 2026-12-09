@@ -1,5 +1,7 @@
 const CDN = "/assets/images/barco"; 
 const DEMO_URL = "/barco-product-demo";
+// "Request a quote" link on each ClickShare family card
+const QUOTE = { text: "Request a quote", href: "/contact-it-services-dubai" };
  import { portfolioData } from "@/app/components/common/data";
 
 // "Authorized Barco partner" badge shown in the banner of every Barco page
@@ -11,11 +13,11 @@ export const barcoBadge = {
 
 export const bannerData = {
   badge: barcoBadge,
-  tag: "Barco Authorized Supplier and Reseller",
+  tag: "Barco Authorized Supplier & Reseller",
   heading: "Barco Meeting Room Devices\nPartner in Dubai",
   highlightLast: 3,
   description:
-    "GS IT supplies, installs and supports Barco ClickShare across the UAE. We demo it in your own room first, recommend the ClickShare model that fits how that room meets, and order only once you agree.",
+    "GS IT supplies, installs and supports Barco ClickShare wireless meeting room solutions across the UAE. We demonstrate the system in your own meeting room, recommend the right model for each space, and supply units only after you approve.",
   backgroundImage: `${CDN}/barco.jpg`,
   mobbanner: `${CDN}/barco.jpg`,
   buttons: [
@@ -24,7 +26,7 @@ export const bannerData = {
   ], 
    points: [
                   { value: `${portfolioData.years}+ years`, desc: "delivering IT and AV in the UAE" },
-                  { value: `${portfolioData.clients}+`, desc: "clients served" },
+                  { value: `${Number(portfolioData.clients).toLocaleString("en-US")}+`, desc: "clients served" },
                   { value: `${portfolioData.employees}+`, desc: "in-house specialists" },
                   { value: `${portfolioData.google_score}`, desc: "Google rating" },
             ],
@@ -32,36 +34,32 @@ export const bannerData = {
 
 export const overviewData = {
   tag: "Why Barco ClickShare",
-  heading: "Meetings start when\nsomeone clicks a button",
+  heading: "Start Every Meeting\nwith One-Click Wireless Sharing",
   highlightLast: 4,
   subhead:
-    "ClickShare replaces the HDMI cable and adapter box with a wireless link from any laptop to the room display. Guests share without installing software or joining your network settings.",
+    "Cable and adapter issues delay meetings and make switching presenters harder. Barco ClickShare replaces them with wireless sharing that works with the laptops, displays and meeting platforms you already use.",
   data: [
     {
       variant: "photo",
       image: `${CDN}/pre2.jpg`,
       alt: "Meeting room with content shared wirelessly to the wall display",
-      title: "Share from any laptop",
+      title: "Share from Any Device",
       dim: "Button, app or screen mirroring",
-      text: [
-        "Plug in the ClickShare Button, use the ClickShare app, or mirror from a phone or tablet. Whoever presents next takes over in one click.",
-      ],
+      text: ["Present using the ClickShare Button, the app or screen mirroring, and switch presenters with one click."],
     },
     {
       variant: "dark",
-      big: "0 cables",
-      title: "A clear meeting table",
-      dim: "Base unit sits behind the display",
-      text: [
-        "The base unit mounts out of sight and holds the room connections, so the table carries laptops and nothing else.",
-      ],
+      big: "Cable-free",
+      title: "A clean workstation with",
+      dim: "the base unit out of sight",
+      text: ["The base unit mounts out of sight and holds all the room connections, keeping the table free of cables."],
     },
     {
       variant: "light",
-      title: "Fits the room you have",
+      title: "Works with Your Existing Setup",
       dim: "Teams, Zoom, Webex and more",
       text: [
-        "ClickShare Conference connects your laptop to the room's existing camera, microphones and speakers, so a call on any platform uses the room's AV instead of the laptop's.",
+        "ClickShare Conference connects your laptop to the room's existing camera, microphones and speakers, so calls on any platform run on the room's AV instead of the laptop's.",
         "When no one is presenting, the display can show room information or digital signage.",
       ],
     },
@@ -70,10 +68,10 @@ export const overviewData = {
 
 export const rangeData = {
   tag: "The ClickShare range we supply",
-  heading: "Four ClickShare families,\nmatched to how each room meets",
+  heading: "Four ClickShare Families\nfor Every Type of Meeting Room",
   highlightLast: 6,
   subhead:
-    "The right family depends on how the room meets: presenting to people inside it, running calls from laptops, needing camera and audio in one device, or standardising on a certified Teams room.",
+    "Every meeting room is used differently. We help you choose the right ClickShare family for each space and quote official channel pricing, with volume rates for multi-room projects.",
   data: [
     {
       media: "photo",
@@ -82,59 +80,67 @@ export const rangeData = {
       tag: "Wireless presentation",
       title: "ClickShare Present",
       points: [
-        "Wireless content sharing from laptops, phones and tablets",
-        "Runs on its own or alongside an existing Teams Rooms or Zoom Rooms setup",
-        "Display shows signage when no meeting is live",
+        "Wireless sharing from laptops, phones and tablets",
+        "Works alone or with Teams Rooms and Zoom Rooms",
+        "Shows digital signage when no meeting is running",
       ],
       fitLabel: "Best for",
-      fit: "huddle rooms, training rooms and boardrooms that present in-room.",
+      fit: "huddle rooms, training rooms and boardrooms.",
+      link: QUOTE,
     },
     {
       media: "photo",
-      image: `${CDN}/conf1.jpg`,
+      image: `${CDN}/conf1.jpeg`,
       alt: "Hybrid meeting using the room camera and display through ClickShare",
       tag: "Wireless conferencing",
       title: "ClickShare Conference",
       points: [
-        "Bring-your-own-meeting: start the call on your laptop, run it on the room camera, mics and speakers",
-        "Works with any conferencing platform and most room AV peripherals",
-        "Guided room experience and room-status display",
+        "Bring-your-own-meeting on the room camera, mics and speakers",
+        "Works with any conferencing platform",
+        "Supports most room AV peripherals",
+        "On-screen guidance and room status display",
       ],
       fitLabel: "Best for",
-      fit: "hybrid rooms where people join calls on whatever platform the client uses.",
+      fit: "hybrid rooms that join calls on any platform.",
+      link: QUOTE,
     },
     {
       media: "product",
-      image: `${CDN}/conf1.jpg`,
+      image: `${CDN}/conf1.jpeg`,
       alt: "Barco ClickShare Bar Pro video bar with two ClickShare Buttons",
       tag: "All-in-one video bar",
       title: "ClickShare Bar",
       points: [
-        "Camera, speakers and microphones in one bar, with ClickShare wireless sharing built in",
-        "Bring-your-own-meeting: run Teams or Zoom from your laptop on the bar's camera and audio",
-        "Bar Core: single screen, one Button. Bar Pro: dual screen, two Buttons, wired room dock for 4K, touchback and annotation",
+        "Camera, speakers and mics in one bar, with ClickShare built in",
+        "Bring-your-own-meeting: run Teams or Zoom from your laptop",
+        "Bar Core: single screen and one ClickShare Button",
+        "Bar Pro: dual screen, two Buttons and a wired 4K dock",
+        "Bar Pro also supports touchback and annotation",
       ],
       fitLabel: "Best for",
-      fit: "small meeting rooms that need video calls without a separate camera and speaker setup.",
+      fit: "small rooms needing an all-in-one video setup.",
+      link: QUOTE,
     },
     {
       media: "product",
-      image: `${CDN}/conf1.jpg`,
+      image: `${CDN}/conf1.jpeg`,
       alt: "Barco ClickShare Hub Core base unit with a ClickShare Button",
       tag: "Room system",
       title: "ClickShare Hub",
       points: [
-        "Hub Core and Hub Pro, offered by Barco as Teams-certified bundles with Sennheiser TeamConnect Bar S and Bar M",
-        "Built on Microsoft's Device Ecosystem Platform (MDEP)",
-        "One system for Teams calls and in-room presenting, including by guests",
+        "Available as Hub Core and Hub Pro",
+        "Teams-certified bundles with Sennheiser TeamConnect Bar S or M",
+        "Built on Microsoft Device Ecosystem Platform (MDEP)",
+        "Handles Teams calls and in-room sharing, including for guests",
       ],
       fitLabel: "Best for",
-      fit: "small and medium rooms standardising on Microsoft Teams.",
+      fit: "small and medium rooms using Microsoft Teams.",
+      link: QUOTE,
     },
   ],
   platforms: {
     strong: "Works alongside",
-    text: "the meeting platforms and room hardware you already run.",
+    text: "the meeting platforms and room hardware you already use.",
     logos: [
       { src: `${CDN}/teams.png`, alt: "Microsoft Teams" },
       { src: `${CDN}/zoom.png`, alt: "Zoom" },
@@ -147,72 +153,55 @@ export const rangeData = {
 
 export const servicesData = {
   tag: "What GS IT delivers",
-  heading: "From the first demo\nto support after go-live",
-  highlightLast: 4,
-  subhead: "One partner handles the ClickShare hardware, the room it plugs into, and the network it runs on.",
+  heading: "Your Rooms\nExpertly Deployed",
+  highlightLast: 2,
+  subhead:
+    "Rely on official Barco channel expertise to deploy your rooms, with an optional Annual Maintenance Contract (AMC) customized to your needs.",
   data: [
-    {
-      icon: "House",
-      title: "Room assessment and on-site demo",
-      description:
-        "We survey each room, check display inputs and network, and run a live ClickShare demo on your own laptops.",
-    },
-    {
-      icon: "ShieldCheck",
-      title: "Genuine Barco supply",
-      description: "ClickShare units sourced through Barco's official channel, with manufacturer warranty intact.",
-    },
-    {
-      icon: "Wrench",
-      title: "Installation and configuration",
-      description:
-        "Dedicated AV installers mount and cable the base unit; our programmers handle network, security settings and peripherals.",
-    },
-    {
-      icon: "Headset",
-      title: "Support after go-live",
-      description:
-        "Firmware updates, user handover and a 15-minute response on critical issues for clients on a support agreement.",
-    },
+    { icon: "ShieldCheck", title: "Genuine Barco Supply", description: "Units come through Barco's official channel with full warranty." },
+    { icon: "Monitor", title: "Room AV Integration", description: "We connect ClickShare to most room displays, cameras and audio." },
+    { icon: "Network", title: "Network & Security Setup", description: "Our IT team sets up network access, security and guest sharing." },
+    { icon: "Headset", title: "Customized Support Plans", description: "AMC plans with firmware updates and 15-minute critical response." },
   ],
 };
 
 export const problemsData = {
-  tag: "Problems and solutions",
-  heading: "Where meetings lose time,\nand how ClickShare solves it",
-  highlightLast: 5,
-  subhead: "The issues we hear most when a client first calls about their meeting rooms.",
+  tag: "Problems & solutions",
+  heading: "Solving Daily\nMeeting Room Delays",
+  highlightLast: 3,
+  subhead:
+    "Most delays in meeting rooms come from a few recurring issues. Here are the ones our clients raise most often, along with the ClickShare fix for each.",
   problemLabel: "Problem",
   solutionLabel: "With ClickShare",
   data: [
     {
       problem: {
-        title: "The first ten minutes go to cables and adapters",
-        text: "USB-C, HDMI and DisplayPort laptops in one room, with the right adapter always missing.",
+        title: "Meetings start late due to cable issues",
+        text: "Laptops use USB-C, HDMI or DisplayPort ports, and the matching adapter is often missing.",
       },
       solution: {
-        title: "One wireless connection for every laptop",
-        text: "The Button or app works the same on any laptop, so the meeting starts on time.",
+        title: "One wireless connection for all laptops",
+        text: "The ClickShare Button and app work the same on every laptop, so meetings start on time.",
       },
     },
     {
       problem: {
-        title: "Visitors cannot present without IT",
-        text: "Guest laptops are blocked from the corporate network, and someone has to fetch IT.",
+        title: "Guests need IT support to present content",
+        text: "Guest laptops are kept off the corporate network, so IT must arrange access for each one.",
       },
       solution: {
-        title: "Guests share without touching your network",
-        text: "Visitors share through the Button or guest connection, kept separate from corporate access.",
+        title: "Secure guest sharing off your network",
+        text: "Visitors share through the Button or a guest connection kept separate from your network.",
       },
     },
     {
       problem: {
-        title: "Hybrid calls run on a laptop microphone",
-        text: "Remote attendees hear one person clearly and the rest of the room faintly.",
+        title: "Remote attendees struggle to hear",
+        text: "The call runs on one laptop microphone, so remote attendees miss voices across the room.",
       },
       solution: {
-        title: "The call moves onto the room's AV",
-        text: "ClickShare Conference routes the laptop's call through the room camera, mics and speakers.",
+        title: "Calls run on the room's audio and video",
+        text: "ClickShare Conference routes the call through the room's camera, microphones and speakers.",
       },
     },
   ],
@@ -220,69 +209,103 @@ export const problemsData = {
 
 export const procedureData = {
   tag: "Deployment procedure",
-  heading: "See it working in your room\nbefore you buy anything",
-  highlightLast: 4,
-  subhead: "Procurement starts only after you have seen the demo and agreed the proposal.",
+  heading: "Try ClickShare in Your\nRoom Before Committing",
+  highlightLast: 3,
+  subhead: "Experience Barco ClickShare in your actual office setup before making any financial investment or commitment.",
   data: [
-    { title: "Room survey", text: "Displays, inputs, network and how each room is used." },
-    { title: "On-site demo", text: "A working ClickShare unit in your room, on your laptops.", highlight: true },
-    { title: "Proposal", text: "Model per room, scope and timeline. Procurement begins only on your approval." },
-    { title: "Installation", text: "Mounting, cabling, network and security configuration, then testing." },
-    { title: "Handover and support", text: "User walkthrough, documentation and ongoing support." },
+    { title: "Room Survey", text: "We check each room's displays and network." },
+    { title: "On-Site Demo", text: "You see a live demo on your own laptops.", highlight: true },
+    { title: "Proposal", text: "You approve the models, scope and timeline." },
+    { title: "Installation & Testing", text: "We mount, cable, configure and test units." },
+    { title: "Handover & Training", text: "Users get training and full documentation." },
   ],
 };
 
 export const whyData = {
   tag: "Why GS IT",
-  heading: "One partner.\nEvery layer of your IT.",
-  highlightLast: 5,
+  heading: "Why Choose GS IT\nas Your Barco Partner",
+  highlightLast: 4,
   subhead:
-    "ClickShare depends on the display, the network and the meeting platform. We support all three, so a fault has one owner.",
+    "Working with GS IT means your ClickShare rooms are planned, supplied and maintained by one team that understands IT, AV, ELV and security.",
+  reasons: [
+    {
+      icon: "Layers",
+      title: "One Partner, Every Room Tech",
+      description: "In-house IT, AV, ELV, and security expertise for friction-free room deployments in the UAE.",
+    },
+    {
+      icon: "Truck",
+      title: "Shorter Lead Times",
+      description: "ClickShare units are held in the UAE, so approved projects move to installation faster.",
+    },
+    {
+      icon: "ClipboardList",
+      title: "Licensing & Subscriptions",
+      description: "We track licence and warranty dates, remind you before expiry and handle every renewal.",
+    },
+  ],
   data: [
-    { value: "98%", title: "Client retention", text: "Most clients stay with us after the first project." },
-    { value: "15 min", title: "Critical response", text: "Response time on critical issues under our support agreements." },
-    { value: "150+", title: "Specialists in-house", text: "Separate teams for AV installation, programming and network." },
+    { value: "98%", title: "Client retention after the first project" },
+    { value: "15 min", title: "Critical response time for AMC clients" },
+    { value: `${portfolioData.employees}+`, title: "In-house specialists across disciplines" },
   ],
 };
- 
- 
+
 export const faqHeaderData = {
   tag: "FAQs",
-  heading: "Barco ClickShare \n questions answered",
+  heading: "Barco ClickShare\nQuestions Answered",
   highlightLast: 2,
   faqData: [
-  {
-    question: "Is GS IT an authorized Barco partner in Dubai?",
-    answer: "Yes. GS IT is a Barco partner in Dubai and supplies genuine Barco ClickShare products with full manufacturer warranty, along with installation and support.",
-  },
-  {
-    question: "Which ClickShare model is right for my room?",
-    answer: "Rooms that mainly present in person suit ClickShare Present. Rooms that run calls from laptops on Teams, Zoom or Webex suit ClickShare Conference. Rooms standardising on Microsoft Teams can use a ClickShare Hub bundle. We confirm the fit during the on-site demo.",
-  },
-  {
-    question: "Does ClickShare work with Microsoft Teams and Zoom?",
-    answer: "Yes. ClickShare Conference works with any conferencing platform running on the laptop, and ClickShare Present can sit alongside an existing Teams Rooms or Zoom Rooms system.",
-  },
-  {
-    question: "Can we see ClickShare before we buy?",
-    answer: "Yes. We bring a working unit to your office and demo it in your own meeting room with your laptops. We order hardware only after you approve the proposal.",
-  },
-  {
-    question: "Do you support ClickShare after installation?",
-    answer: "Yes. We handle firmware updates, user questions and faults. Clients on a support agreement get a 15-minute response on critical issues.",
-  }, 
-],
+    {
+      question: "Is GS IT an authorized Barco partner in Dubai?",
+      answer:
+        "Yes. GS IT is an authorized Barco partner in Dubai. We supply genuine Barco ClickShare products through the official channel, with full manufacturer warranty, installation and support.",
+    },
+    {
+      question: "Who handles warranty claims and replacements?",
+      answer:
+        "During the manufacturer warranty period, we manage claims and replacement units with Barco on your behalf. Once the warranty ends, support for faulty units can be covered under an optional AMC.",
+    },
+    {
+      question: "Are ClickShare units available in the UAE?",
+      answer: "Yes. We hold ClickShare units in the UAE, which shortens the time between proposal approval and installation.",
+    },
+    {
+      question: "Do you offer pricing for multi-room projects?",
+      answer: "Yes. We quote official Barco channel pricing, with volume rates for projects that cover multiple meeting rooms.",
+    },
+    {
+      question: "Which ClickShare model is right for my room?",
+      answer:
+        "ClickShare Present suits rooms used mainly for in-person presentations. ClickShare Conference suits rooms that run calls from laptops on Teams, Zoom or Webex. ClickShare Bar suits small rooms that need a camera, speakers and microphones in one device. A ClickShare Hub bundle suits rooms standardising on Microsoft Teams. We confirm the right fit during the on-site demo.",
+    },
+    {
+      question: "Can we see ClickShare before we buy?",
+      answer:
+        "Yes. We bring a working unit to your office and demonstrate it in your meeting room using your own laptops. Hardware is supplied only after you approve the proposal.",
+    },
+    {
+      question: "Do you install ClickShare outside Dubai?",
+      answer:
+        "Yes. We supply, install and support Barco ClickShare across the UAE, with the same survey, demo and installation process in every location.",
+    },
+    {
+      question: "Do you support ClickShare after installation?",
+      answer:
+        "Yes, through an optional Annual Maintenance Contract (AMC). It covers firmware updates, user queries and fault resolution, with a 15-minute response on critical issues.",
+    },
+  ],
 };
 
 export const ctaData = {
   tag: "Get started",
-  heading: "Book a ClickShare demo\nin your own meeting room",
+  heading: "Book a ClickShare Demo\nin Your Own Meeting Room",
   highlightLast: 5,
-  image: `${CDN}/conf1.jpg`,
+  image: `${CDN}/conf1.jpeg`,
   steps: [
-    "Tell us how many rooms and how they are used.",
+    "Tell us how many rooms you have and how they are used.",
     "We bring a working unit and demo it on your laptops.",
-    "You get a per-room proposal. Nothing is ordered until you agree.",
+    "You get a per-room proposal before anything is supplied.",
   ],
   button: { text: "Book demo", icon: "ArrowRight", bgButton: "bg-primary", dark: true, href: DEMO_URL },
 };

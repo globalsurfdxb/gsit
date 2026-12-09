@@ -6,6 +6,12 @@ export interface MenuLink {
   href?: string;
 }
 
+// A titled list of links, shown as one column block (square + uppercase title, then the links)
+export interface MenuGroup {
+  label: string;
+  items: MenuLink[];
+}
+
 // ---------- Solutions ----------
 
 export interface SolutionCategory {
@@ -13,7 +19,8 @@ export interface SolutionCategory {
   icon: string; // lucide icon name
   subtitle: string; // line under the title in the right panel
   overview: MenuLink; // e.g. "Managed IT overview", top right of the panel
-  groups: { label: string; items: MenuLink[] }[]; // up to three columns
+  groups: MenuGroup[]; // up to three columns
+  featured?: FeaturedPackage; // optional card at the bottom of the panel; add one to any category
 }
 
 export interface FeaturedPackage {
@@ -27,18 +34,18 @@ export const solutionsMenu = {
   searchPlaceholder: "Search any services",
   noResults: "No services match your search.",
   help: { text: "Not sure which service you need?", link: { label: "Talk to an expert", href: "/contact-it-services-dubai" } },
-  featured: {
-    kicker: "Featured package",
-    title: "Combined AMC - IT + AV + CCTV",
-    text: "One maintenance contract that covers your IT, AV and CCTV systems.",
-    button: { label: "See The Package", href: "/it-amc-dubai" },
-  } as FeaturedPackage,
   categories: [
     {
       label: "Managed IT",
       icon: "Headphones",
       subtitle: "Support, maintenance and IT projects",
       overview: { label: "Managed IT overview", href: "/it-services" },
+      featured: {
+        kicker: "Featured package",
+        title: "Combined AMC - IT + AV + CCTV",
+        text: "One maintenance contract that covers your IT, AV and CCTV systems.",
+        button: { label: "See The Package", href: "/it-amc-dubai" },
+      },
       groups: [
         {
           label: "Support & Maintenance",
@@ -210,6 +217,7 @@ export const solutionsMenu = {
             { label: "AV Consulting & Design", href: "/av-consulting-design" },
             { label: "AV Installation & Integration", href: "/av-installation-integration" },
             { label: "AV Programming", href: "/av-programming" },
+            { label: "AV Control & Room Automation", href: "/av-control-room-automation" },
             { label: "AV AMC", href: "/av-annual-maintenance-contract" },
           ],
         },
@@ -275,6 +283,8 @@ export const productsMenu = {
   title: "Products & licensing",
   subtitle: "Choose a product type to see the brands we supply",
   brandsTitle: "Shop by Brand",
+  // line under the brands on every product type
+  otherBrand: { text: "Looking for another brand?", link: { label: "Ask for a quote", href: "/contact-it-services-dubai" } },
   // groups in two columns, top to bottom
   columns: [
     [
@@ -531,9 +541,97 @@ export const productsMenu = {
 
 // ---------- Company ----------
 
-export const companyMenu: MenuLink[] = [
-  { label: "About us" },
-  { label: "Technology partners" },
-  { label: "Careers" },
-  { label: "Blog" },
-];
+// partners: true opens the Technology partners panel instead of linking to a page
+export interface CompanyLink extends MenuLink {
+  partners?: boolean;
+}
+
+export const companyMenu = {
+  title: "Company",
+  subtitle: "Who we are and who we work with",
+  links: [
+    { label: "About us" },
+    { label: "Technology Partners", partners: true },
+    { label: "Careers" },
+    { label: "Blog" },
+  ] as CompanyLink[],
+};
+
+// ---------- Technology partners (opened from the Company menu) ----------
+
+export const partnersMenu = {
+  title: "Technology partners",
+  subtitle: "Brands we supply, install and support in the UAE",
+  all: { label: "All technology partners" } as MenuLink, // no page yet
+  // four columns; a column can hold more than one group
+  columns: [
+    [
+      {
+        label: "Cybersecurity",
+        items: [
+          { label: "CrowdStrike", href: "/crowdstrike-partner-dubai" },
+          { label: "ESET", href: "/eset-partner-dubai" },
+          { label: "Fortinet", href: "/fortinet-partner-in-dubai" },
+          { label: "Mimecast", href: "/mimecast-partner-dubai" },
+          { label: "Palo Alto Networks", href: "/palo-alto-networks-partner-dubai" },
+          { label: "Safetica", href: "/safetica-partner-dubai" },
+          { label: "SentinelOne", href: "/sentinelone-partner-dubai" },
+          { label: "Sophos", href: "/sophos-partner-dubai" },
+        ],
+      },
+    ],
+    [
+      {
+        label: "Cloud, backup & storage",
+        items: [
+          { label: "Acronis", href: "/acronis-partner-dubai" },
+          { label: "Microsoft", href: "/microsoft-partner-dubai" },
+          { label: "QNAP", href: "/qnap-partner-dubai" },
+          { label: "Synology", href: "/synology-partner-dubai" },
+          { label: "Veeam", href: "/veeam-partner-dubai" },
+        ],
+      },
+      {
+        label: "Networking & phones",
+        items: [
+          { label: "Cisco", href: "/cisco-partner-dubai" },
+          { label: "Huawei", href: "/huawei-partner-dubai" },
+          { label: "Ubiquiti", href: "/ubiquiti-partner-dubai" },
+          { label: "Yeastar", href: "/yeastar-partner-dubai" },
+        ],
+      },
+    ],
+    [
+      {
+        label: "Meeting rooms & displays",
+        items: [
+          { label: "Absen", href: "/absen-partner-dubai" },
+          { label: "AVer", href: "/aver-partner-dubai" },
+          { label: "Barco", href: "/barco-partner-dubai" },
+          { label: "Crestron", href: "/crestron-partner-dubai" },
+          { label: "Extron", href: "/extron-partner-dubai" },
+          { label: "HP Poly", href: "/poly-partner-dubai" },
+          { label: "Jabra", href: "/jabra-partner-dubai" },
+          { label: "Logitech", href: "/logitech-meeting-room-devices" },
+          { label: "MAXHUB", href: "/maxhub-partner-dubai" },
+          { label: "OneScreen" },
+          { label: "Yealink", href: "/yealink-partner-dubai" },
+        ],
+      },
+    ],
+    [
+      {
+        label: "Pro audio",
+        items: [
+          { label: "Biamp", href: "/biamp-partner-dubai" },
+          { label: "Bose Professional", href: "/bose-professional-partner-dubai" },
+          { label: "JBL", href: "/jbl-partner-dubai" },
+          { label: "QSC", href: "/qsc-partner-dubai" },
+          { label: "Sennheiser" },
+          { label: "Shure" },
+          { label: "Yamaha Audio", href: "/yamaha-audio-partner-dubai" },
+        ],
+      },
+    ],
+  ] as MenuGroup[][],
+};
