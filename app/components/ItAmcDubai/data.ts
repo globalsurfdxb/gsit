@@ -1612,7 +1612,7 @@ export const pricingPlansData = {
         },
       ],
       buttonText: "Get Custom Quote",
-      buttonHref: "#get-a-quote",
+      buttonHref: "#enquire",
     },
     {
       id: "business-360",
@@ -1633,7 +1633,7 @@ export const pricingPlansData = {
         },
       ],
       buttonText: "Get Custom Quote",
-      buttonHref: "#get-a-quote",
+      buttonHref: "#enquire",
     },
     {
       id: "enterprise-360",
@@ -1654,7 +1654,7 @@ export const pricingPlansData = {
         },
       ],
       buttonText: "Get Custom Quote",
-      buttonHref: "#get-a-quote",
+      buttonHref: "#enquire",
     },
   ],
   scopedCostSection: {
@@ -1724,7 +1724,7 @@ export const gettingStartedData = {
     title: "Already have an AMC?",
     description:
       "Most of our clients switched from another provider. We plan the move so your business is never without support.",
-    buttonText: "Contact Us",
+    buttonText: "Switching IT AMC Provider",
     buttonHref: "/switching-it-amc-provider-dubai",
     benefits: [
       "The audit is free, before you commit to anything.",
@@ -1764,7 +1764,7 @@ export const latestInsightsData = {
       description:
         "How AI, 4K video, and advanced security features solve common video conferencing problems and boost hybrid team productivity.",
       imageSrc: "/assets/images/itamc/knowledge-1.jpg",
-      linkHref: "https://www.gs-it.ae/blogs/wiper-malware-uae-threat-dubai-businesses-2026",
+      linkHref: "/blogs/wiper-malware-uae-threat-dubai-businesses-2026",
       isHighlighted: true,
     },
     {
@@ -1775,7 +1775,7 @@ export const latestInsightsData = {
       description:
         "Tired of IT downtime? How an IT AMC in Dubai delivers proactive monitoring and costs to keep your systems stable 24/7.",
       imageSrc: "/assets/images/itamc/knowledge-2.jpg",
-      linkHref: "https://www.gs-it.ae/blogs/overcoming-video-conferencing-challenges-with-advanced-tech",
+      linkHref: "/blogs/overcoming-video-conferencing-challenges-with-advanced-tech",
     },
     {
       id: "insight-3",
@@ -1786,7 +1786,7 @@ export const latestInsightsData = {
       description:
         "How AI, 4K video, and advanced security features solve common video conferencing problems and boost hybrid team productivity.",
       imageSrc: "/assets/images/itamc/knowledge-3.jpg",
-      linkHref: "https://www.gs-it.ae/blogs/why-choose-it-amc-in-dubai",
+      linkHref: "/blogs/why-choose-it-amc-in-dubai",
     },
   ] as InsightCardItem[],
 };
