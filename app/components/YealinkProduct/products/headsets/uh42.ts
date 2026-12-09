@@ -10,7 +10,7 @@ export const uh42: YealinkProductData = {
   },
   name: "Yealink UH42",
   image: "/assets/images/yealink/headsets/uh42/gallery-1.webp",
-  phoneListing: { disable: false, order: 30, series: ["mono", "dual"], features: ["usb"], tag: "USB wired", text: "Mono or Dual USB headset with one AI noise-cancelling microphone, 35 mm speakers and inline call control.", pills: ["1 mic", "Mono or Dual"], bestFor: "everyday PC and softphone calls" },
+  phoneListing: { disable: false, order: 30, series: ["mono", "dual"], features: ["usb"], tag: "USB wired", text: "Mono or Dual USB headset with one AI noise-canceling microphone, 35 mm speakers and inline call control.", pills: ["1 mic", "Mono or Dual"], bestFor: "everyday PC and softphone calls" },
   heroData: {
     crumbs: [...headsetCrumbs, { label: "UH42" }],
     gallery: [
@@ -20,13 +20,13 @@ export const uh42: YealinkProductData = {
     ],
     tag: "USB wired headset",
     heading: "Yealink UH42\n USB wired headset, mono or dual",
-    highlightLast: 5,
-    description: "A plug-and-play USB headset in mono or dual, with an AI noise-cancelling microphone, 35 mm speakers and an inline call control unit. A light, low-cost choice for people on the phone all day.",
+    highlightLast: 6,
+    description: "A plug-and-play USB headset in mono or dual, with an AI noise-canceling microphone, 35 mm speakers and an inline call control unit. A light, low-cost choice for people on the phone all day.",
     pills: ["In stock", "USB-C + USB-A", "Mono or Dual"],
     meta: [
       { label: "Brand", value: "Yealink" },
       { label: "Model", value: "UH42 Mono or UH42 Dual" },
-      { label: "Warranty", value: "Yealink manufacturer warranty" },
+      { label: "Warranty", value: "Yealink limited hardware warranty" },
     ],
     aboutTitle: "About this item",
     about: [
@@ -39,34 +39,34 @@ export const uh42: YealinkProductData = {
   },
   featuresData: {
     tag: "Features",
-    heading: "Key features of the\n UH42",
+    heading: "Key Features of the\n UH42",
     highlightLast: 1,
-    subhead: "What the UH42 brings to your desk.",
+    subhead: "People who take calls on a PC through the day get a simple wired headset, with no charging or pairing needed.",
     data: [
-      { icon: "Usb", title: "Plug and play", description: "Connect by USB-C, or USB-A with the adapter, and start working. No pairing or charging." },
-      { icon: "AudioLines", title: "AI noise-cancelling microphone", description: "Reduces outside noise so the listener hears your voice." },
-      { icon: "AudioLines", title: "35 mm speakers with dynamic EQ", description: "Switches automatically between call tuning and music tuning." },
-      { icon: "Mic", title: "Inline call control", description: "Answer, end and reject calls, change volume and mute from the cable." },
-      { icon: "Headphones", title: "Mono or Dual", description: "Mono 116 g for one ear free, Dual 160 g for focus." },
-      { icon: "Ear", title: "Hearing protection", description: "Peak Block, Australian G616 and daily noise exposure protection." },
+      { icon: "Usb", title: "Plug & Play", description: "Connect by USB-C, or USB-A with the adapter, and start working. No pairing or charging." },
+      { icon: "Mic", title: "AI Noise-Canceling Microphone", description: "One AI noise-canceling microphone reduces outside noise so the listener hears your voice clearly." },
+      { icon: "Volume2", title: "35 mm Speakers with Dynamic EQ", description: "The 35 mm speakers switch automatically between call tuning and music tuning." },
+      { icon: "PhoneCall", title: "Inline Call Control", description: "Answer, end and reject calls, change volume and mute from the cable." },
+      { icon: "Headphones", title: "Mono or Dual", description: "Mono (116 g) keeps one ear free for the room; Dual (160 g) blocks out more of the noise around you." },
+      { icon: "Ear", title: "Hearing Protection", description: "Peak Block, Australian G616 and daily noise exposure limits protect hearing on long call shifts." },
     ],
   },
   storyData: {
     tag: "Overview",
-    heading: "Plug in\n and start the call",
+    heading: "Plug-and-Play Calls\n for PC Users",
     highlightLast: 4,
     paragraphs: [
-      "The UH42 is the simplest Yealink headset for a PC: plug it in and take the call. It suits contact centres, receptions and anyone who needs a dependable wired headset without batteries to charge.",
-      "GS IT lets your team try it at your office first, then installs, configures and supports it after go-live.",
+      "The UH42 is the simplest Yealink headset for a PC: plug it in and take the call. It suits contact centers, receptions and anyone who needs a dependable wired headset without batteries to charge.",
+      "GS IT sets the UH42 as the default audio device in your softphone during rollout, so no user setup is needed.",
     ],
     image: "/assets/images/yealink/headsets/uh42/overview.webp",
     alt: "Yealink UH42",
   },
   specsData: {
     tag: "Specifications",
-    heading: "UH42\n technical specifications",
+    heading: "UH42\n Technical Specifications",
     highlightLast: 2,
-    subhead: "Open a group to see the details.",
+    subhead: "Mono and dual UH42 specifications, including weight, audio performance and the length of each cable.",
     columns: [
       [
         {
@@ -94,15 +94,15 @@ export const uh42: YealinkProductData = {
           ],
         },
         {
-          title: "Call control",
+          title: "Call Control",
           rows: [{ value: "Answer, end and reject calls" }, { value: "Volume up and down" }, { value: "Microphone mute and unmute" }],
         },
       ],
       [
         { title: "Management", rows: [{ value: "Yealink USB Connect (PC)" }, { value: "Yealink Management Cloud Service" }] },
-        { title: "Package contents", rows: [{ value: "Headset, quick start guide" }] },
+        { title: "Package Contents", rows: [{ value: "Headset, quick start guide" }] },
         {
-          title: "Weight and size",
+          title: "Weight & Size",
           rows: [
             { label: "UH42 Dual", value: "160 g, 169 × 178 × 63 mm" },
             { label: "UH42 Mono", value: "116 g, 153 × 184 × 63 mm" },
@@ -114,7 +114,7 @@ export const uh42: YealinkProductData = {
   },
   faqHeaderData: {
     tag: "FAQs",
-    heading: "UH42\n questions answered",
+    heading: "UH42\n Questions Answered",
     highlightLast: 2,
     faqData: [
       { question: "How does the UH42 connect?", answer: "By USB. It has a USB-C plug with a USB-A adapter, so it works with older and newer PCs and laptops." },
@@ -133,9 +133,9 @@ export const uh42: YealinkProductData = {
   },
   relatedData: {
     tag: "Related products",
-    heading: "Compare with\n other Yealink headsets",
+    heading: "Compare with\n Other Yealink Headsets",
     highlightLast: 3,
-    subhead: "Other wireless and wired headsets in the Yealink range.",
+    subhead: "Additional Yealink headsets for teams that need more features or the freedom of a wireless connection.",
     linkLabel: "View product",
     items: [
       { title: "YHS36 E2", image: "/assets/images/yealink/headsets/yhs36-e2/gallery-1.webp", href: "/yealink/headset/yhs36-e2" },
@@ -154,6 +154,6 @@ export const uh42: YealinkProductData = {
       { title: "BH71", image: "/assets/images/yealink/headsets/bh71/gallery-1.webp", href: "/yealink/headset/bh71" },
     ],
   },
-  enquiry: { text: "Share your details and a GS IT specialist will contact you about the UH42, availability and a demo at your office." },
+  enquiry: { text: "Request UH42 pricing for the mono or dual version, and we will confirm stock and set it up with your softphone." },
   footNote: "Yealink is a trademark of Yealink Network Technology Co., Ltd.",
 };

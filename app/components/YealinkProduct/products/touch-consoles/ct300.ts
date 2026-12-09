@@ -22,15 +22,15 @@ export const ct300: YealinkProductData = {
       { src: "/assets/images/yealink/products/yealink-ct300/gallery-4.webp", alt: "Yealink CT300, image 4" },
     ],
     tag: "Advanced room device navigator",
-    heading: "Yealink CT300\n advanced room device navigator",
+    heading: "Yealink CT300\n Advanced room device navigator",
     highlightLast: 4,
     description: "A professional room controller for AV-over-IP and Pro AV rooms, with RS232, RS422/485, relay, GPIO and IR control, dual network ports and open APIs for third-party integration.",
-    pills: ["In stock", "Pro AV control", "Rack or flat mount"],
+    pills: ["In stock", "Pro AV control", "Rack, wall or flat mount"],
     meta: [
       { label: "Brand", value: "Yealink" },
       { label: "Model", value: "CT300" },
       { label: "Part number", value: "1303169" },
-      { label: "Warranty", value: "Standard 2-year warranty" },
+      { label: "Warranty", value: "Yealink limited hardware warranty" },
     ],
     aboutTitle: "About this item",
     about: [
@@ -43,50 +43,50 @@ export const ct300: YealinkProductData = {
    },
   featuresData: {
     tag: "Features",
-    heading: "Key features of the\n CT300",
+    heading: "Key Features of the\n CT300",
     highlightLast: 1,
-    subhead: "What the CT300 does in the room.",
+    subhead: "Rooms with older serial and IR equipment can be started and switched with a single command.",
     data: [
       {
         icon: "Cable",
-        title: "Full hardware control",
+        title: "Full Hardware Control",
         description: "RS232, RS422/485, relay, GPIO, IR learning and IR output for displays, projectors, screens, lifts and lighting.",
       },
       {
         icon: "EthernetPort",
-        title: "Dual network ports",
+        title: "Dual Network Ports",
         description: "Separate management and device-control networks for secure traffic and better system performance.",
       },
-      { icon: "Code", title: "Open API integration", description: "Integrate third-party devices with open APIs and custom control logic." },
+      { icon: "Code", title: "Open API Integration", description: "Integrate third-party devices with open APIs and custom control logic." },
       {
         icon: "Workflow",
-        title: "Room automation",
+        title: "Room Automation",
         description: "Link devices so one action sets up the room, from display power to blinds and lighting.",
       },
-      { icon: "Radio", title: "IR learning", description: "Learn IR commands from existing remotes within 4 m of the front panel." },
-      { icon: "Server", title: "Flexible mounting", description: "Rack, wall or flat installation with the mounting kit in the box." },
+      { icon: "Radio", title: "IR Learning", description: "Learn IR commands from existing remotes within 4 m of the front panel." },
+      { icon: "Server", title: "Flexible Mounting", description: "Rack, wall or flat installation with the mounting kit in the box." },
     ],
   },
   storyData: {
     tag: "Overview",
-    heading: "Control for\n professional AV rooms",
+    heading: "Advanced Control\n for Professional AV Rooms",
     highlightLast: 3,
     paragraphs: [
       "The CT300 is the Yealink controller for professional AV rooms: auditoriums, training rooms and boardrooms with serial, relay or IR-controlled equipment. It manages AV-over-IP devices and legacy hardware from one interface, so the room starts, switches sources and shuts down on a single command.",
-      "GS IT demos it in your own room first, then installs, configures and supports it after go-live.",
+      "GS IT maps each serial, relay and IR device in the room to the CT300 and tests every control command before handover.",
     ],
     image: "/assets/images/yealink/products/yealink-ct300/overview.webp",
     alt: "Yealink CT300",
   },
   specsData: {
     tag: "Specifications",
-    heading: "CT300\n technical specifications",
+    heading: "CT300\n Technical Specifications",
     highlightLast: 2,
-    subhead: "Open a group to see the details.",
+    subhead: "CT300 control ports, mounting options and power requirements, as specified by Yealink for this model.",
     columns: [
       [
         {
-          title: "Hardware interface",
+          title: "Hardware Interface",
           rows: [
             { value: "1 × PoE port, 1 × RJ45 port, 1 × MGMT port" },
             { value: "6 × RS232 port" },
@@ -99,7 +99,7 @@ export const ct300: YealinkProductData = {
           ],
         },
         {
-          title: "RS232 and RS422/485",
+          title: "RS232 & RS422/485",
           rows: [
             { label: "RS232", value: "bidirectional, Pin1 Tx, Pin2 Rx, Pin3 Gnd" },
             { label: "RS422", value: "Pin1 Tx+, Pin2 Rx+, Pin3 Gnd, Pin4 Tx−, Pin5 Rx−" },
@@ -107,7 +107,7 @@ export const ct300: YealinkProductData = {
           ],
         },
         {
-          title: "IR, relay and GPIO",
+          title: "IR, Relay & GPIO",
           rows: [
             { label: "IR out", value: "carrier frequency 34 to 42 kHz" },
             { label: "IR learning", value: "carrier below 38 kHz, capture distance below 4 m" },
@@ -130,7 +130,7 @@ export const ct300: YealinkProductData = {
           rows: [{ value: "Rack installation" }, { value: "Flat installation" }, { value: "Wall mount with the included kit" }],
         },
         {
-          title: "Package contents",
+          title: "Package Contents",
           rows: [
             {
               label: "In the box",
@@ -147,7 +147,7 @@ export const ct300: YealinkProductData = {
           ],
         },
         {
-          title: "Dimensions and weight",
+          title: "Dimensions & Weight",
           rows: [
             { value: "Dimensions (W × D × H): 216 × 160 × 36.7 mm" },
             { label: "Weight", value: "1.07 kg" },
@@ -161,12 +161,12 @@ export const ct300: YealinkProductData = {
   },
   faqHeaderData: {
     tag: "FAQs",
-    heading: "CT300\n questions answered",
+    heading: "CT300\n Questions Answered",
     highlightLast: 2,
     faqData: [
       {
         question: "What can the CT300 control?",
-        answer: "Devices on its RS232, RS422/485, relay, GPIO and IR ports, such as displays, projectors, motorised screens, lifts, blinds and lighting, plus AV-over-IP devices on the network.",
+        answer: "Devices on its RS232, RS422/485, relay, GPIO and IR ports, such as displays, projectors, motorized screens, lifts, blinds and lighting, plus AV-over-IP devices on the network.",
       },
       {
         question: "How is the CT300 different from the CT200?",
@@ -176,7 +176,7 @@ export const ct300: YealinkProductData = {
         question: "Can it learn existing IR remotes?",
         answer: "Yes. The IR learning port captures commands from a remote held within 4 m of the front panel.",
       },
-      { question: "Can it integrate third-party systems?", answer: "Yes, through Yealink open APIs and customisable control logic." },
+      { question: "Can it integrate third-party systems?", answer: "Yes, through Yealink open APIs and customizable control logic." },
       { question: "How is it installed?", answer: "In a rack, flat on a surface or on the wall, using the mounting kit in the box." },
       {
         question: "Can I see the CT300 before buying?",
@@ -186,9 +186,9 @@ export const ct300: YealinkProductData = {
   },
   relatedData: {
     tag: "Related products",
-    heading: "Compare with\n other Yealink room devices",
+    heading: "Compare with\n Other Yealink Room Devices",
     highlightLast: 4,
-    subhead: "Other Yealink touch consoles and room controllers.",
+    subhead: "Planning several meeting spaces? Consider these Yealink room control products for the same project.",
     linkLabel: "View product",
     items: [
       {
@@ -218,5 +218,6 @@ export const ct300: YealinkProductData = {
       },
     ],
   },
-  enquiry: { text: "Share your details and a GS IT specialist will contact you about the CT300, availability and an on-site demo." },
+  enquiry: { text: "Send a list of the serial, relay and IR equipment in the room, and we will confirm the CT300 setup and pricing." },
+  footNote: "Yealink is a trademark of Yealink Network Technology Co., Ltd.",
 };

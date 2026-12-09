@@ -11,7 +11,7 @@ export const mtouchPlus: YealinkProductData = {
   name: "Yealink MTouch Plus",
   image: "/assets/images/yealink/products/yealink-mtouch-plus/gallery-1.webp",
   listing: { disable: false, order: 330, tag: "Touch panel", text: "Touch console for Yealink room systems.", platforms: [], rooms: [] },
-  phoneListing: { disable: false, order: 20, series: "console", features: ["mvc"], tag: "Touch console", text: "11.6-inch 1080p touch panel to schedule, join and manage meetings.", pills: ["Teams Rooms", "11.6-inch"], bestFor: "MVC S50, S80, S90, S98" },
+  phoneListing: { disable: false, order: 20, series: "console", features: ["mvc"], tag: "Touch console", text: "11.6-inch 1080p touch panel to schedule, join and manage meetings.", pills: ["Teams Rooms", "11.6-inch"], bestFor: "MVC S50, S60, S80, S90, S98" },
   heroData: {
     crumbs: [...consoleCrumbs, { label: "MTouch Plus" }],
     gallery: [
@@ -25,8 +25,8 @@ export const mtouchPlus: YealinkProductData = {
     heading: "Yealink MTouch Plus\n 11.6-inch 1080p touch panel",
     highlightLast: 4,
     description: "An 11.6-inch 1080p touch panel for Yealink MVC Teams Rooms systems, to schedule, join and manage meetings, with wireless sharing, PC charging and up to four extension screens.",
-    pills: ["In stock", "Microsoft Teams Rooms", "MVC S50, S80, S90, S98"],
-    meta: [{ label: "Brand", value: "Yealink" }, { label: "Model", value: "MTouch Plus" }, { label: "Warranty", value: "Standard 2-year warranty" }],
+    pills: ["In stock", "Microsoft Teams Rooms", "MVC S50, S60, S80, S90, S98"],
+    meta: [{ label: "Brand", value: "Yealink" }, { label: "Model", value: "MTouch Plus" }, { label: "Warranty", value: "Yealink limited hardware warranty" }],
     aboutTitle: "About this item",
     about: [
       { label: "Display", text: "11.6-inch 1920 × 1080 IPS screen, anti-glare and anti-fingerprint." },
@@ -38,58 +38,58 @@ export const mtouchPlus: YealinkProductData = {
    },
   featuresData: {
     tag: "Features",
-    heading: "Key features of the\n MTouch Plus",
+    heading: "Key Features of the\n MTouch Plus",
     highlightLast: 2,
-    subhead: "What the MTouch Plus does in the room.",
+    subhead: "Teams Rooms meetings are started and controlled from one clear panel, which makes the room easy for anyone to use.",
     data: [
       {
         icon: "TabletSmartphone",
-        title: "1080p narrow-frame touch screen",
+        title: "1080p Narrow-Frame Touch Screen",
         description: "An 11.6-inch 1920 × 1080 IPS screen with anti-glare, anti-fingerprint coating and 10-point touch.",
       },
       {
         icon: "Users",
-        title: "Multiple panels to control",
+        title: "Multiple Panels to Control",
         description: "Pair up to four MTouch Plus-EXT screens so people at different seats can control the camera and layouts.",
       },
       {
         icon: "Cast",
-        title: "Wireless content sharing",
-        description: "Share through the Yealink WPP30 pod; AirPlay, Miracast and Google Cast are listed by Yealink for a future firmware release.",
+        title: "Wireless Content Sharing",
+        description: "Share through the Yealink WPP30 pod. Yealink also lists AirPlay, Miracast and Google Cast, and GS IT confirms which work on your firmware version.",
       },
       {
         icon: "BatteryCharging",
-        title: "Power supply for the PC",
+        title: "Power Supply for the PC",
         description: "With a PD power supply, one USB-C cable to the laptop shares content and charges the laptop.",
       },
       {
         icon: "ScanFace",
-        title: "Automatic wake-up",
+        title: "Automatic Wake-Up",
         description: "Paired with a Yealink RoomSensor, the system wakes when people enter the room.",
       },
       {
         icon: "Move",
-        title: "Three deployment methods",
+        title: "Three Deployment Methods",
         description: "Wall mount, flat on the table, or fixed to the desk with the expansion bracket.",
       },
     ],
   },
   storyData: {
     tag: "Overview",
-    heading: "Meeting control\n for larger rooms",
+    heading: "Touch Control\n for MVC Teams Rooms",
     highlightLast: 3,
     paragraphs: [
-      "The MTouch Plus is the third-generation Yealink touch panel for MVC Microsoft Teams Rooms systems such as the MVC S50, S80, S90 and S98. It joins a meeting with one touch and lets several people control it at once when paired with MTouch Plus-EXT screens. Its space-black finish suits executive meeting rooms and boardrooms.",
-      "GS IT demos it in your own room first, then installs, configures and supports it after go-live.",
+      "The MTouch Plus is the third-generation Yealink touch panel for MVC Microsoft Teams Rooms systems such as the MVC S50, S60, S80, S90 and S98. It joins a meeting with one touch and lets several people control it at once when paired with MTouch Plus-EXT screens.",
+      "GS IT installs the MTouch Plus with the MVC kit and adds the optional PD supply where guests need laptop charging.",
     ],
     image: "/assets/images/yealink/products/yealink-mtouch-plus/overview.webp",
     alt: "Yealink MTouch Plus",
   },
   specsData: {
     tag: "Specifications",
-    heading: "MTouch Plus\n technical specifications",
+    heading: "MTouch Plus\n Technical Specifications",
     highlightLast: 2,
-    subhead: "Open a group to see the details.",
+    subhead: "The MTouch Plus display, ports and supported MVC systems, as listed in the Yealink datasheet.",
     columns: [
       [
         {
@@ -128,7 +128,7 @@ export const mtouchPlus: YealinkProductData = {
           ],
         },
         {
-          title: "Package contents",
+          title: "Package Contents",
           rows: [
             {
               label: "In the box",
@@ -151,12 +151,12 @@ export const mtouchPlus: YealinkProductData = {
   },
   faqHeaderData: {
     tag: "FAQs",
-    heading: "MTouch Plus\n questions answered",
+    heading: "MTouch Plus\n Questions Answered",
     highlightLast: 2,
     faqData: [
       {
         question: "Which Yealink systems use the MTouch Plus?",
-        answer: "Yealink MVC series Microsoft Teams Rooms systems, including the MVC S50, S80, S90 and S98.",
+        answer: "Yealink MVC series Microsoft Teams Rooms systems, including the MVC S50, S60, S80, S90 and S98.",
       },
       {
         question: "Can I use more than one touch panel in a room?",
@@ -168,7 +168,7 @@ export const mtouchPlus: YealinkProductData = {
       },
       {
         question: "Does it support AirPlay and Miracast?",
-        answer: "Yealink lists AirPlay, Miracast and Google Cast sharing for an upcoming firmware version. Today, wireless sharing works through the Yealink WPP30 pod.",
+        answer: "Yealink lists AirPlay, Miracast and Google Cast for the MTouch Plus, with Google Cast in a later firmware release. We confirm which work on your firmware version, and the Yealink WPP30 pod works in all cases.",
       },
       {
         question: "How can the MTouch Plus be installed?",
@@ -182,9 +182,9 @@ export const mtouchPlus: YealinkProductData = {
   },
   relatedData: {
     tag: "Related products",
-    heading: "Compare with\n other Yealink room devices",
+    heading: "Compare with\n Other Yealink Room Devices",
     highlightLast: 4,
-    subhead: "Other Yealink touch consoles and room controllers.",
+    subhead: "Look through the rest of the Yealink room control range to find the right fit for each space.",
     linkLabel: "View product",
     items: [
       {
@@ -214,5 +214,6 @@ export const mtouchPlus: YealinkProductData = {
       },
     ],
   },
-  enquiry: { text: "Share your details and a GS IT specialist will contact you about the MTouch Plus, availability and an on-site demo." },
+  enquiry: { text: "Send the MVC model and table size for each room, and we will quote MTouch Plus panels and any EXT additions." },
+  footNote: "Yealink is a trademark of Yealink Network Technology Co., Ltd. Microsoft Teams, AirPlay, Miracast and Google Cast are trademarks of their respective owners.",
 };

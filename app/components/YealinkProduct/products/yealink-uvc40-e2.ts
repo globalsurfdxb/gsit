@@ -6,11 +6,11 @@ export const uvc40E2: YealinkProductData = {
   slug: "yealink-uvc40-e2",
   seo: {
     title: "Yealink UVC40 E2 Dubai | All-in-One USB Video Bar | GS IT",
-    description: "An all-in-one USB video bar with a 4K 120° camera, microphones and speakers, for small and huddle rooms on any platform.",
+    description: "Small and huddle rooms get a 4K 120° camera, 8-mic array and speaker from one USB bar, with AI framing and speaker tracking built in.",
   },
   name: "Yealink UVC40 E2",
   image: "/assets/images/yealink/uvc40-e2.png",
-  listing: {  disable: false, order: 120, tag: "USB camera and BYOD", text: "All-in-one USB video bar for small and huddle rooms.", platforms: ["byod"], rooms: ["huddle", "small"] },
+  listing: {  disable: false, order: 120, tag: "USB camera and BYOD", text: "4K USB video bar with expansion mic support for small rooms.", platforms: ["byod"], rooms: ["huddle", "small"] },
   heroData: {
     crumbs: [...storeCrumbs, { label: "UVC40 E2" }],
     gallery: [
@@ -22,13 +22,13 @@ export const uvc40E2: YealinkProductData = {
     tag: "All-in-one USB video bar",
     heading: "Yealink UVC40 E2\n USB video bar for small rooms",
     highlightLast: 6,
-    description: "An all-in-one USB video bar with a 4K 120° camera, microphones and speakers, for small and huddle rooms on any platform.",
+    description: "Small and huddle rooms get a 4K 120° camera, 8-mic array and speaker from one USB bar, with AI framing and speaker tracking built in.",
     pills: ["In stock", "USB video bar", "Small and huddle rooms"],
-    meta: [{ label: "Brand", value: "Yealink" }, { label: "Model", value: "UVC40 E2" }, { label: "Warranty", value: "Standard 2-year warranty" }],
+    meta: [{ label: "Brand", value: "Yealink" }, { label: "Model", value: "UVC40 E2" }, { label: "Warranty", value: "2-year limited hardware warranty" }],
     aboutTitle: "About this item",
     about: [
       { label: "Camera", text: "Ultra-HD 4K camera with a 120° wide-angle lens." },
-      { label: "Audio", text: "built-in MEMS microphones and speakers." },
+      { label: "Audio", text: "built-in 8-MEMS microphone array and speaker." },
       { label: "AI features", text: "auto framing and speaker tracking." },
       { label: "Platforms", text: "works with Microsoft Teams, Zoom and other platforms over USB." },
     ],
@@ -38,7 +38,7 @@ export const uvc40E2: YealinkProductData = {
     tag: "Package content",
     heading: "What comes\n in the box",
     highlightLast: 3,
-    subhead: "The UVC40 E2 package as supplied by GS IT. Optional items depend on the part number ordered.",
+    subhead: "The bar arrives with a VCR20 remote, power adapter and wall bracket, so it can be mounted and running in one visit.",
     items: [
       { image: "/assets/images/yealink/products/yealink-uvc40-e2/box-1.png", title: "UVC40 E2 all-in-one USB video bar" },
       { image: "/assets/images/yealink/products/yealink-uvc40-e2/box-2.png", title: "VCR20 Remote Control" },
@@ -50,16 +50,16 @@ export const uvc40E2: YealinkProductData = {
     tag: "Features",
     heading: "Key features of the\n UVC40 E2",
     highlightLast: 2,
-    subhead: "What the UVC40 E2 does in the room.",
+    subhead: "Small rooms gain reliable, professional video calls on the meeting platform of choice, with no room PC to maintain.",
     data: [
-      { icon: "Camera", title: "Ultra-HD 4K Camera", description: "Delivers razor-sharp, professional-quality video for every meeting." },
-      { icon: "ScanEye", title: "Wide-Angle Lens (120°)", description: "Captures the entire room, ensuring no participant is left out." },
-      { icon: "Aperture", title: "Electric Privacy Shutter", description: "Automatically protects privacy with a convenient, built-in lens cover." },
-      { icon: "ZoomIn", title: "5 X e-PTZ Camera", description: "Provides smooth digital zoom and pan for flexible framing." },
-      { icon: "Frame", title: "Auto Framing", description: "Intelligently centers participants for a perfectly balanced view." },
-      { icon: "ScanFace", title: "Speaker Tracking", description: "Follows the active speaker to keep focus on conversation." },
-      { icon: "SunMedium", title: "Smart Area Exposure", description: "Adjusts lighting dynamically for clear, well-lit video in any room." },
-      { icon: "Settings", title: "Remote Device Management", description: "Easily monitor, configure, and control devices from anywhere." },
+      { icon: "Camera", title: "Ultra-HD 4K Camera", description: "Sends sharp 4K video to Teams, Zoom or any USB-camera platform." },
+      { icon: "ScanEye", title: "Wide-Angle Lens (120°)", description: "A super-wide 120° view keeps everyone at a small table in frame." },
+      { icon: "Aperture", title: "Electric Privacy Shutter", description: "A built-in electric shutter covers the lens whenever the camera is not in use." },
+      { icon: "ZoomIn", title: "5 X e-PTZ Camera", description: "5× e-PTZ pans and zooms digitally to frame the shot, with no moving parts." },
+      { icon: "Frame", title: "Auto Framing", description: "Reframes the shot automatically as people arrive, leave or move between seats." },
+      { icon: "ScanFace", title: "Speaker Tracking", description: "Follows the active speaker, so remote attendees always see who is talking." },
+      { icon: "SunMedium", title: "Smart Area Exposure", description: "Sets exposure for the area where people sit, keeping faces well lit in any room." },
+      { icon: "Settings", title: "Remote Device Management", description: "Monitor, configure and update the bar remotely from the Yealink Device Management Platform." },
     ],
   },
   storyData: {
@@ -67,8 +67,8 @@ export const uvc40E2: YealinkProductData = {
     heading: "Video meetings\n for compact spaces",
     highlightLast: 3,
     paragraphs: [
-      "The Yealink UVC40 E2 is designed for small meeting spaces and huddle rooms, making it ideal for collaborative work, client presentations, and team brainstorming sessions. Its 4K ultra-HD camera with a super-wide 120° field of view ensures every participant is clearly visible, while AI-powered auto-framing and speaker tracking keep the focus on the active speaker. The integrated microphones and high-fidelity speakers deliver clear audio, eliminating the need for additional equipment. With plug-and-play USB connectivity and support for Microsoft Teams and Zooms Rooms, it quickly converts small rooms into efficient, professional meeting spaces.",
-      "GS IT demos it in your own room first, then installs, configures and supports it after go-live.",
+      "The Yealink UVC40 E2 is designed for small meeting spaces and huddle rooms, making it ideal for collaborative work, client presentations, and team brainstorming sessions. Its 4K ultra-HD camera with a super-wide 120° field of view ensures every participant is clearly visible, while AI-powered auto-framing and speaker tracking keep the focus on the active speaker. The integrated 8-mic array and speaker deliver clear audio, with optional expansion microphones for longer tables. With plug-and-play USB, it works with Microsoft Teams, Zoom and other platforms, turning small rooms into efficient, professional meeting spaces.",
+      "Where a table runs longer than the bar can cover, GS IT can add expansion microphones and tune the audio during installation.",
     ],
     image: "/assets/images/yealink/products/yealink-uvc40-e2/overview.png",
     alt: "Yealink UVC40 E2 in a meeting room",
@@ -77,7 +77,7 @@ export const uvc40E2: YealinkProductData = {
     tag: "Specifications",
     heading: "UVC40 E2\n technical specifications",
     highlightLast: 2,
-    subhead: "Open a group to see the details.",
+    subhead: "From camera and speaker to manageability and power, the UVC40 E2 data is grouped below. Open one to read it.",
     columns: [
       [
         {
@@ -221,23 +221,23 @@ export const uvc40E2: YealinkProductData = {
     faqData: [
       {
         question: "What is the Yealink UVC40 E2?",
-        answer: "The Yealink UVC40 E2 is an all-in-one intelligent USB video bar specifically designed for small and huddle meeting rooms. It integrates a 4K camera, built-in microphones, and speakers into a single compact device, eliminating the need for multiple peripherals. With expert deployment and support from GS IT, businesses can quickly transform compact spaces into fully functional, professional video conferencing environments.",
+        answer: "The Yealink UVC40 E2 is an all-in-one intelligent USB video bar specifically designed for small and huddle meeting rooms. It integrates a 4K camera, built-in microphones and a speaker into a single compact device, eliminating the need for multiple peripherals.",
       },
       {
         question: "What video quality does the UVC40 E2 offer?",
-        answer: "The UVC40 E2 features an Ultra HD 4K camera with a super-wide 120° field of view and AI-powered image enhancement technology. It ensures clear, detailed visuals while covering the entire meeting area. With implementation support from GS IT, organizations can optimize camera positioning and settings to deliver professional-quality video experiences across all virtual meetings.",
+        answer: "The UVC40 E2 features an Ultra HD 4K camera with a super-wide 120° field of view and AI-powered image enhancement technology. It ensures clear, detailed visuals while covering the entire meeting area.",
       },
       {
         question: "What AI features are included in the Yealink UVC40 E2?",
-        answer: "The Yealink UVC40 E2 includes AI-powered Auto Framing, Speaker Tracking, and Smart Area Exposure. These features automatically adjust the camera to frame participants, follow The active speaker optimizes brightness for clearer visuals. With expert setup from GS IT, businesses can fully leverage these intelligent capabilities to enhance engagement and ensure dynamic, focused meeting experiences.",
+        answer: "The Yealink UVC40 E2 includes AI-powered Auto Framing, Speaker Tracking, and Smart Area Exposure. These features automatically adjust the camera to frame participants, follow the active speaker and optimize brightness for clearer visuals.",
       },
       {
         question: "What audio capabilities does the UVC40 E2 provide?",
-        answer: "The UVC40 E2 is equipped with an 8 MEMS microphone array and a built-in high-fidelity speaker supporting full-duplex audio. It uses advanced beamforming, noise suppression, and echo cancellation technologies for natural conversations. GS IT ensures proper room for calibration and placement, helping organizations achieve consistent, clear audio performance during every conference session.",
+        answer: "The UVC40 E2 is equipped with an 8 MEMS microphone array and a built-in high-fidelity speaker supporting full-duplex audio. It uses advanced beamforming, noise suppression, and echo cancellation technologies for natural conversations. GS IT helps with calibration and placement, helping organizations achieve consistent, clear audio performance during every conference session.",
       },
       {
         question: "How does the electric privacy shutter function?",
-        answer: "The electric privacy lens cap automatically opens when a meeting begins and closes when the meeting ends. This ensures visual privacy and builds confidence in shared meeting spaces. With guidance from GS IT, businesses can configure privacy settings appropriately, maintaining security standards while delivering user experience in modern work environments.",
+        answer: "The electric privacy lens cap automatically opens when a meeting begins and closes when the meeting ends. This ensures visual privacy and builds confidence in shared meeting spaces.",
       },
       {
         question: "Does the UVC40 E2 support device management?",
@@ -245,11 +245,11 @@ export const uvc40E2: YealinkProductData = {
       },
       {
         question: "Does the UVC40 E2 support wireless management?",
-        answer: "Yes, the UVC40 E2 supports network-based remote management through the Yealink Device Management Platform, enabling configuration, monitoring, and firmware updates. This centralized control simplifies IT operations and improves device reliability. GS IT helps organizations deploy and manage devices efficiently, ensuring systems remain updated and secure across all conferencing spaces.",
+        answer: "No. The UVC40 E2 is managed over the wired network through the Yealink Device Management Platform, which handles configuration, monitoring and firmware updates.",
       },
       {
         question: "What operating conditions does the UVC40 E2 require?",
-        answer: "The UVC40 E2 operates within a temperature range of 0°C to 40°C, making it suitable for standard indoor office environments. Proper installation and ventilation help maintain optimal performance. GS IT ensures that deployment environments meet recommended specifications to guarantee long-term reliability and consistent conferencing performance.",
+        answer: "The UVC40 E2 operates within a temperature range of 0°C to 40°C, making it suitable for standard indoor office environments. Proper installation and ventilation help maintain optimal performance.",
       },
       {
         question: "Can I see the UVC40 E2 before buying?",
@@ -261,7 +261,7 @@ export const uvc40E2: YealinkProductData = {
     tag: "Related products",
     heading: "Compare with\n other Yealink systems",
     highlightLast: 3,
-    subhead: "Other USB cameras and BYOD kits in the Yealink range.",
+    subhead: "Compare the UVC40 E2 with the compact UVC34, the A25-BYOM and the UVC86 for larger rooms.",
     linkLabel: "View product",
     items: [
       {
@@ -288,5 +288,5 @@ export const uvc40E2: YealinkProductData = {
       { title: "UVC86", image: "/assets/images/yealink/uvc86.png", href: "/store/video-conferencing-devices/yealink/yealink-uvc86" },
     ],
   },
-  enquiry: { text: "Share your details and a GS IT specialist will contact you about the UVC40 E2, availability and an on-site demo." },
+  enquiry: { text: "Equipping huddle rooms with the UVC40 E2? GS IT can advise on pricing, availability and an on-site demo." },
 };

@@ -6,11 +6,11 @@ export const sipT74w: YealinkProductData = {
   slug: "sip-t74w",
   seo: {
     title: "Yealink SIP-T74W IP Phone Dubai | Wi-Fi 6 Business Phone | GS IT",
-    description: "A multifunctional SIP phone with a 4.3-inch colour screen, 10 LED line keys, built-in Wi-Fi 6 and Bluetooth 5.0, for managers and professionals.",
+    description: "A multifunctional SIP phone with a 4.3-inch color screen, 10 LED line keys, built-in Wi-Fi 6 and Bluetooth 5.0, for managers and professionals.",
   },
   name: "Yealink SIP-T74W",
   image: "/assets/images/yealink/ip-phones/sip-t74w/gallery-1.webp",
-  phoneListing: { disable: false, order: 70, series: "t7", features: ["wifi", "bt"], tag: "T7 series", text: "4.3-inch colour SIP phone with built-in Wi-Fi 6 and Bluetooth.", pills: ["4.3-inch colour", "Wi-Fi 6"], bestFor: "managers and professionals" },
+  phoneListing: { disable: false, order: 70, series: "t7", features: ["wifi", "bt"], tag: "T7 series", text: "4.3-inch color SIP phone with built-in Wi-Fi 6 and Bluetooth.", pills: ["4.3-inch color", "Wi-Fi 6"], bestFor: "managers and professionals" },
   heroData: {
     crumbs: [...ipPhoneCrumbs, { label: "SIP-T74W" }],
     gallery: [
@@ -19,14 +19,14 @@ export const sipT74w: YealinkProductData = {
       { src: "/assets/images/yealink/ip-phones/sip-t74w/gallery-3.webp", alt: "Yealink SIP-T74W, image 3" },
     ],
     tag: "T7 series SIP phone",
-    heading: "Yealink SIP-T74W\n multifunctional SIP phone",
+    heading: "Yealink SIP-T74W\n Multifunctional SIP phone",
     highlightLast: 3,
-    description: "A multifunctional SIP phone with a 4.3-inch colour screen, 10 LED line keys, built-in Wi-Fi 6 and Bluetooth 5.0, for managers and professionals.",
+    description: "A multifunctional SIP phone with a 4.3-inch color screen, 10 LED line keys, built-in Wi-Fi 6 and Bluetooth 5.0, for managers and professionals.",
     pills: ["In stock", "T7 series", "Wi-Fi 6 built in"],
-    meta: [{ label: "Brand", value: "Yealink" }, { label: "Model", value: "SIP-T74W" }, { label: "Warranty", value: "Yealink manufacturer warranty" }],
+    meta: [{ label: "Brand", value: "Yealink" }, { label: "Model", value: "SIP-T74W" }, { label: "Warranty", value: "Yealink limited hardware warranty" }],
     aboutTitle: "About this item",
     about: [
-      { label: "Display", text: "4.3-inch 480 × 272 colour screen." },
+      { label: "Display", text: "4.3-inch 480 × 272 color screen." },
       { label: "Keys", text: "10 LED line keys, up to 50 DSS keys." },
       { label: "Wireless", text: "built-in Wi-Fi 6 and Bluetooth 5.0." },
       { label: "Security", text: "TEE hardware encryption, dual firmware images." },
@@ -35,54 +35,54 @@ export const sipT74w: YealinkProductData = {
    },
   featuresData: {
     tag: "Features",
-    heading: "Key features of the\n SIP-T74W",
+    heading: "Key Features of the\n SIP-T74W",
     highlightLast: 1,
-    subhead: "What the SIP-T74W brings to your phone system.",
+    subhead: "Managers get clear, secure calls on a slim phone that can be placed on desks with or without a network point, using a power adapter where there is no PoE.",
     data: [
-      { icon: "Monitor", title: "4.3-inch colour screen", description: "480 × 272 colour display with dark and light themes." },
+      { icon: "Monitor", title: "4.3-Inch Color Screen", description: "A 480 × 272 color display with dark and light themes keeps call information easy to read." },
       {
         icon: "LayoutGrid",
-        title: "10 LED line keys",
-        description: "Up to 50 DSS keys over five pages, expandable with colour expansion modules.",
+        title: "10 LED Line Keys",
+        description: "Up to 50 DSS keys over five pages, expandable with up to three EXP55 color modules.",
       },
       {
         icon: "AudioLines",
-        title: "Ultra-HD voice",
-        description: "HD handset and speaker with Acoustic Shield and AI noise cancellation, plus a hearing aid compatible handset.",
+        title: "Ultra-HD Voice",
+        description: "Acoustic Shield and AI noise cancellation keep calls clear in open offices, with a hearing aid compatible handset.",
       },
       {
         icon: "Wifi",
-        title: "Built-in Wi-Fi 6 and Bluetooth 5.0",
-        description: "Dual-band Wi-Fi 6 and Bluetooth 5.0 built in, for headsets and mobile phone contact sync.",
+        title: "Built-in Wi-Fi 6 & Bluetooth 5.0",
+        description: "Built-in dual-band Wi-Fi 6 and Bluetooth 5.0 remove the need for dongles and headset cables, and connect desks that have no network point.",
       },
       {
         icon: "ShieldCheck",
-        title: "TEE hardware encryption",
-        description: "TEE hardware encryption, dual firmware images and a Security Center for privacy control.",
+        title: "TEE Hardware Encryption",
+        description: "Data is protected in a Trusted Execution Environment, with dual firmware images and a Security Center.",
       },
       {
         icon: "Cable",
-        title: "Gigabit PoE and expansion",
-        description: "Dual-port Gigabit Ethernet with PoE, and up to three EXP55 colour expansion modules.",
+        title: "Gigabit PoE",
+        description: "Two Gigabit ports with PoE let the phone and the PC share one network cable.",
       },
     ],
   },
   storyData: {
     tag: "Overview",
-    heading: "Clear calls\n for managers and professionals",
+    heading: "A Wireless Desk Phone\n for Managers & Professionals",
     highlightLast: 4,
     paragraphs: [
-      "The SIP-T74W is a slim, colour-screen business phone with built-in Wi-Fi 6 and Bluetooth 5.0, so it can sit on desks without a network point and pair with a Bluetooth headset. Its hall-switch handset keeps open offices quieter.",
-      "GS IT demos it at your office first, then installs, configures and supports it after go-live.",
+      "The SIP-T74W is a slim, color-screen business phone with built-in Wi-Fi 6 and Bluetooth 5.0, so it can sit on desks without a network point (with a power adapter) and pair with a Bluetooth headset.",
+      "GS IT checks Wi-Fi coverage at each desk and pairs headsets before the phones go live.",
     ],
     image: "/assets/images/yealink/ip-phones/sip-t74w/overview.webp",
     alt: "Yealink SIP-T74W",
   },
   specsData: {
     tag: "Specifications",
-    heading: "SIP-T74W\n technical specifications",
+    heading: "SIP-T74W\n Technical Specifications",
     highlightLast: 2,
-    subhead: "Open a group to see the details.",
+    subhead: "The official T74W datasheet values, including its Wi-Fi, Bluetooth, audio and power details.",
     columns: [
       [
         {
@@ -162,7 +162,7 @@ export const sipT74w: YealinkProductData = {
           ],
         },
         {
-          title: "Display and Indicator",
+          title: "Display & Indicator",
           rows: [
             { value: "LED for call and message waiting indication" },
             { value: "Account status information red and green dual color indicator light" },
@@ -176,7 +176,7 @@ export const sipT74w: YealinkProductData = {
       ],
       [
         {
-          title: "Feature keys",
+          title: "Feature Keys",
           rows: [
             { value: "10 linekeys with LED keys(up to 50 dsskeys, 5 pages )" },
             { label: "4 touch buttons", value: "message, headset, mute, pagination (mute/headset/pagination button with indicator light)" },
@@ -219,7 +219,7 @@ export const sipT74w: YealinkProductData = {
           ],
         },
         {
-          title: "Network and Security",
+          title: "Network & Security",
           rows: [
             { label: "Built-in Dual-Band Wi-Fi", value: "Network standard: IEEE802.11a/b/g/n/ac/ax; Frequency band: 2.4GHz/5.0GHz" },
             {
@@ -284,10 +284,10 @@ export const sipT74w: YealinkProductData = {
   },
   faqHeaderData: {
     tag: "FAQs",
-    heading: "SIP-T74W\n questions answered",
+    heading: "SIP-T74W\n Questions Answered",
     highlightLast: 2,
     faqData: [
-      { question: "What screen does the Yealink SIP-T74W have?", answer: "A 4.3-inch 480 × 272 colour screen." },
+      { question: "What screen does the Yealink SIP-T74W have?", answer: "A 4.3-inch 480 × 272 color screen." },
       { question: "How many accounts does the SIP-T74W support?", answer: "Up to 16 VoIP accounts, with 10-way conferencing." },
       { question: "Does the SIP-T74W have Wi-Fi and Bluetooth?", answer: "Yes, both are built in: dual-band Wi-Fi 6 and Bluetooth 5.0." },
       {
@@ -306,9 +306,9 @@ export const sipT74w: YealinkProductData = {
   },
   relatedData: {
     tag: "Related products",
-    heading: "Compare with\n other new Yealink phones",
+    heading: "Compare with\n Other New Yealink Phones",
     highlightLast: 4,
-    subhead: "Other new phones in the Yealink IP phone range.",
+    subhead: "If your office has different kinds of desks, these new Yealink models are worth comparing.",
     linkLabel: "View product",
     items: [
       { title: "SIP-T74U", image: "/assets/images/yealink/ip-phones/sip-t74u/gallery-1.webp", href: "/yealink/ip-phone/sip-t74u" },
@@ -319,5 +319,6 @@ export const sipT74w: YealinkProductData = {
       { title: "SIP-T87W", image: "/assets/images/yealink/ip-phones/sip-t87w/gallery-1.webp", href: "/yealink/ip-phone/sip-t87w" },
     ],
   },
-  enquiry: { text: "Share your details and a GS IT specialist will contact you about the SIP-T74W, availability and a demo at your office." },
+  enquiry: { text: "Share where the phones will go, and GS IT will check Wi-Fi coverage, confirm T74W stock and arrange a demo." },
+  footNote: "Yealink is a trademark of Yealink Network Technology Co., Ltd.",
 };

@@ -10,7 +10,7 @@ export const mtouchPlusExt: YealinkProductData = {
   },
   name: "Yealink MTouch Plus-EXT",
   image: "/assets/images/yealink/products/yealink-mtouch-plus-ext/gallery-1.webp",
-  listing: { disable: false, order: 340, tag: "Touch panel", text: "Touch console for Yealink room systems.", platforms: [], rooms: [] },
+  listing: { disable: false, order: 340, tag: "Touch panel", text: "Touch console kit for long cable runs.", platforms: [], rooms: [] },
   phoneListing: { disable: false, order: 30, series: "console", features: ["mvc"], tag: "Extension screen", text: "Extension touch screen for the MTouch Plus, up to four per room.", pills: ["Teams Rooms", "PoE"], bestFor: "MTouch Plus" },
   heroData: {
     crumbs: [...consoleCrumbs, { label: "MTouch Plus-EXT" }],
@@ -21,15 +21,15 @@ export const mtouchPlusExt: YealinkProductData = {
       { src: "/assets/images/yealink/products/yealink-mtouch-plus-ext/gallery-4.webp", alt: "Yealink MTouch Plus-EXT, image 4" },
     ],
     tag: "Extension touch screen",
-    heading: "Yealink MTouch Plus-EXT\n extension screen for MTouch Plus",
+    heading: "Yealink MTouch Plus-EXT\n Extension screen for MTouch Plus",
     highlightLast: 5,
     description: "An 11.6-inch extension touch screen for the MTouch Plus. Add up to four in one room so people at different seats can control the camera and layouts at the same time.",
     pills: ["In stock", "Works with MTouch Plus", "Large rooms and boardrooms"],
-    meta: [{ label: "Brand", value: "Yealink" }, { label: "Model", value: "MTouch Plus-EXT" }, { label: "Warranty", value: "Standard 2-year warranty" }],
+    meta: [{ label: "Brand", value: "Yealink" }, { label: "Model", value: "MTouch Plus-EXT" }, { label: "Warranty", value: "Yealink limited hardware warranty" }],
     aboutTitle: "About this item",
     about: [
       { label: "Display", text: "11.6-inch 1920 × 1080 touch screen with an 80% screen-to-body ratio." },
-      { label: "Multi-panel control", text: "up to four EXT screens per MTouch Plus." },
+      { label: "Multi-Panel Control", text: "up to four EXT screens per MTouch Plus." },
       { label: "One cable", text: "PoE carries power and data over one network cable." },
       { label: "Deployment", text: "on the desk, fixed to the desk, or on the wall." },
     ],
@@ -37,50 +37,50 @@ export const mtouchPlusExt: YealinkProductData = {
    },
   featuresData: {
     tag: "Features",
-    heading: "Key features of the\n MTouch Plus-EXT",
+    heading: "Key Features of the\n MTouch Plus-EXT",
     highlightLast: 2,
-    subhead: "What the MTouch Plus-EXT does in the room.",
+    subhead: "In larger rooms, people can control the meeting from their own seat, without passing a single panel around the table.",
     data: [
       {
         icon: "TabletSmartphone",
-        title: "1080p touch screen",
+        title: "1080p Touch Screen",
         description: "11.6-inch capacitive screen with a narrow bezel and 80% screen-to-body ratio.",
       },
       {
         icon: "Users",
-        title: "Multi-panel control",
+        title: "Multi-Panel Control",
         description: "Works alongside the MTouch Plus so people at different seats control the meeting at the same time.",
       },
       {
         icon: "LayoutGrid",
-        title: "Up to four per room",
+        title: "Up to Four per Room",
         description: "One MTouch Plus supports up to four MTouch Plus-EXT screens, five panels in total.",
       },
       {
         icon: "EthernetPort",
-        title: "One network cable",
+        title: "One Network Cable",
         description: "PoE delivers power and data over a single cable; the PoE30 injector is in the box.",
       },
-      { icon: "Network", title: "No distance limit", description: "On the same network as the MTouch Plus, it can sit anywhere in the room." },
-      { icon: "Palette", title: "Matching design", description: "Same space-black design as the MTouch Plus for a uniform look in the room." },
+      { icon: "Network", title: "Flexible Placement", description: "It can sit anywhere in the room on the same network as the MTouch Plus, with about 8 Mbps per screen." },
+      { icon: "Palette", title: "Consistent Controls", description: "Each EXT shows the same meeting controls as the MTouch Plus, so people do not need to learn a second panel." },
     ],
   },
   storyData: {
     tag: "Overview",
-    heading: "Control from\n every seat",
+    heading: "Control from\n Every Seat",
     highlightLast: 2,
     paragraphs: [
       "The MTouch Plus-EXT extends an MTouch Plus to more seats in large meeting rooms and boardrooms. Each EXT screen controls the same meeting, so participants can move the camera or change layouts without reaching for the main panel. It needs about 8 Mbps of bandwidth per screen.",
-      "GS IT demos it in your own room first, then installs, configures and supports it after go-live.",
+      "GS IT plans EXT positions around the table and checks network bandwidth for each screen before installation.",
     ],
     image: "/assets/images/yealink/products/yealink-mtouch-plus-ext/overview.webp",
     alt: "Yealink MTouch Plus-EXT",
   },
   specsData: {
     tag: "Specifications",
-    heading: "MTouch Plus-EXT\n technical specifications",
+    heading: "MTouch Plus-EXT\n Technical Specifications",
     highlightLast: 2,
-    subhead: "Open a group to see the details.",
+    subhead: "Bandwidth, power and display figures for each MTouch Plus-EXT screen, from Yealink's specifications.",
     columns: [
       [
         {
@@ -103,7 +103,7 @@ export const mtouchPlusExt: YealinkProductData = {
       ],
       [
         {
-          title: "Package contents",
+          title: "Package Contents",
           rows: [
             {
               label: "In the box",
@@ -125,7 +125,7 @@ export const mtouchPlusExt: YealinkProductData = {
   },
   faqHeaderData: {
     tag: "FAQs",
-    heading: "MTouch Plus-EXT\n questions answered",
+    heading: "MTouch Plus-EXT\n Questions Answered",
     highlightLast: 2,
     faqData: [
       {
@@ -146,9 +146,9 @@ export const mtouchPlusExt: YealinkProductData = {
   },
   relatedData: {
     tag: "Related products",
-    heading: "Compare with\n other Yealink room devices",
+    heading: "Compare with\n Other Yealink Room Devices",
     highlightLast: 4,
-    subhead: "Other Yealink touch consoles and room controllers.",
+    subhead: "Further Yealink consoles and controllers that could suit the other meeting rooms in your building.",
     linkLabel: "View product",
     items: [
       {
@@ -178,5 +178,6 @@ export const mtouchPlusExt: YealinkProductData = {
       },
     ],
   },
-  enquiry: { text: "Share your details and a GS IT specialist will contact you about the MTouch Plus-EXT, availability and an on-site demo." },
+  enquiry: { text: "Based on your table layout and seat count, GS IT will recommend how many MTouch Plus-EXT panels each room needs." },
+  footNote: "Yealink is a trademark of Yealink Network Technology Co., Ltd. Microsoft Teams is a trademark of Microsoft Corporation.",
 };

@@ -13,11 +13,11 @@ const CONTACT_URL = "/contact-it-services-dubai";
 export const bannerData = {
   badge: yealinkBadge,
   crumbs: [{ label: "Yealink", href: "/yealink-partner-dubai" }, { label: "Headsets and speakerphones" }],
-  tag: "Yealink Gold Video Conferencing Partner",
-  heading: "Yealink Headsets and\nSpeakerphones in Dubai",
+  tag: "Authorized Yealink partner in the UAE",
+  heading: "Yealink Headsets &\nSpeakerphones in Dubai",
   highlightLast: 3,
   description:
-    "Wireless and wired headsets for every desk, and portable speakerphones for small meetings. GS IT supplies, sets up and supports Yealink personal audio across the UAE.",
+    "Wireless and wired headsets for every desk, and speakerphones for small meetings. GS IT supplies and sets them up across the UAE, with ongoing support after go-live.",
   backgroundImage: "/assets/images/yealink-partner-dubai/banner.webp",
   mobbanner: "/assets/images/yealink-partner-dubai/banner.webp",
   buttons: [
@@ -34,13 +34,13 @@ export const bannerData = {
 
 export const waysData = {
   tag: "Choose by how you work",
-  heading: "Which Yealink device\n fits the job",
+  heading: "Which Yealink Device\n Fits the Job",
   highlightLast: 3,
-  subhead: "Fifteen devices, three ways of working. Start with where the calls happen.",
+  subhead: "Fifteen devices cover three ways of working: on the move, at a fixed desk and in small meeting rooms.",
   data: [
     {
       kicker: "On the move and hybrid",
-      title: "Bluetooth headsets",
+      title: "Bluetooth Headsets",
       text: "BH78, BH74, BH70, ZenOffice32 and BH71 connect to the PC by USB dongle and to the mobile by Bluetooth.",
       points: ["Active noise cancellation on BH78 and BH74", "Up to 38 hours talk (BH78)", "Mono or Dual on BH70 and ZenOffice32"],
       link: { text: "View the BH78 →", href: `${STORE}/bh78` },
@@ -48,8 +48,8 @@ export const waysData = {
     {
       dark: true,
       kicker: "Fixed desks and contact centres",
-      title: "Wired and DECT headsets",
-      text: "UH42, UH44 and UH46 plug into the PC; YHS36 E2 into a Yealink phone; WH64 and WH68 add a touch-screen workstation.",
+      title: "Wired & DECT Headsets",
+      text: "UH42, UH44 and UH46 plug into the PC and the YHS36 E2 into a Yealink phone; the WH64 and WH68 add DECT wireless with a touch-screen workstation.",
       points: ["No charging on wired models", "UH44 certified for Teams and Zoom", "DECT up to 185 m (WH64, WH68)"],
       link: { text: "View the UH44 →", href: `${STORE}/uh44` },
     },
@@ -86,9 +86,9 @@ const products: CataloguePhone[] = [
 
 export const catalogueData = {
   tag: "Yealink personal audio",
-  heading: "Headsets and\n speakerphones",
+  heading: "Headsets &\n Speakerphones",
   highlightLast: 1,
-  subhead: "Everything below is available through GS IT. Not sure which fits? Try them at your office.",
+  subhead: "Every model below can be supplied by GS IT, and demo units are available for teams that want to try before choosing.",
   filters: {
     seriesTitle: "Type",
     series: [
@@ -109,36 +109,36 @@ export const catalogueData = {
 
 export const featuresData = {
   tag: "Key features",
-  heading: "Personal audio\n for every call",
+  heading: "Personal Audio\n for Every Call",
   highlightLast: 3,
-  subhead: "What you get across the Yealink headset and speakerphone range. Model details are on each product page.",
+  subhead: "From the smallest earpiece to the DECT workstations, Yealink personal audio focuses on clear calls, all-day comfort and central management.",
   data: [
-    { icon: "Bluetooth", title: "Bluetooth to the mobile", description: "Every wireless headset and speakerphone pairs with a mobile phone over Bluetooth." },
+    { icon: "Bluetooth", title: "Bluetooth to the Mobile", description: "Every wireless headset and speakerphone pairs with a mobile phone over Bluetooth." },
     { icon: "Usb", title: "USB for the PC", description: "USB dongles, cables or plugs connect every model except the YHS36 E2 (desk phones only) to a laptop or PC." },
-    { icon: "AudioLines", title: "Clear voice pickup", description: "Multi-microphone arrays and noise reduction on headsets and speakerphones keep calls clean." },
+    { icon: "AudioLines", title: "Clear Voice Pickup", description: "Multi-microphone arrays and noise reduction on headsets and speakerphones keep calls clean." },
     { icon: "Headphones", title: "Mono or Dual", description: "BH70, ZenOffice32, WH64 and all four wired headsets come in a one-ear version; BH71 is a one-ear earpiece." },
-    { icon: "MonitorCog", title: "Central management", description: "Most models are managed through Yealink USB Connect and Yealink cloud management." },
-    { icon: "MonitorSmartphone", title: "Desk workstations", description: "WH64, WH68 and BH71 Workstation add a touch-screen station with speakerphone and USB hub." },
+    { icon: "MonitorCog", title: "Central Management", description: "Most models are managed through Yealink USB Connect and Yealink cloud management." },
+    { icon: "MonitorSmartphone", title: "Desk Workstations", description: "WH64, WH68 and BH71 Workstation add a touch-screen station with speakerphone and USB hub." },
   ],
 };
 
 export const procedureData = {
   tag: "Deployment procedure",
-  heading: "Try it at your own desks\n before you buy anything",
+  heading: "Try It at Your Own Desks\n Before You Buy Anything",
   highlightLast: 4,
-  subhead: "Procurement starts only after you have seen the demo and agreed the proposal.",
+  subhead: "Every model is matched to a user type and checked with your phones and softphone before anything is ordered.",
   data: [
     { title: "Requirements", text: "Users, roles, desk phones, softphones and how noisy each area is." },
-    { title: "Demo units", text: "Headsets and speakerphones for your team to try on their own phones and PCs.", highlight: true },
+    { title: "Demo Units", text: "Headsets and speakerphones for your team to try on their own phones and PCs.", highlight: true },
     { title: "Proposal", text: "Model per user type, quantities and timeline. Procurement begins only on your approval." },
     { title: "Installation", text: "Pairing, phone and softphone setup, busylights and firmware, then testing." },
-    { title: "Handover and support", text: "User walkthrough, documentation and ongoing support." },
+    { title: "Handover & Support", text: "User walkthrough, documentation and optional AMC support." },
   ],
 };
 
 export const faqHeaderData = {
   tag: "FAQs",
-  heading: "Yealink headsets and speakerphones\n questions answered",
+  heading: "Yealink Headsets & Speakerphones\n Questions Answered",
   highlightLast: 2,
   faqData: [
     {
@@ -147,7 +147,7 @@ export const faqHeaderData = {
     },
     {
       question: "Wireless or wired: which should we choose?",
-      answer: "Wireless for people who move around or take calls on their mobile. Wired for fixed desks, contact centres and shared workstations: no batteries, no pairing and a lower cost per user.",
+      answer: "Wireless for people who move around or take calls on their mobile. Wired for fixed desks, contact centers and shared workstations: no batteries, no pairing and a lower cost per user.",
     },
     {
       question: "Which headset works with our Yealink desk phones?",
@@ -163,14 +163,14 @@ export const faqHeaderData = {
     },
     {
       question: "Is GS IT an authorized Yealink partner in Dubai?",
-      answer: "Yes. GS IT is a Yealink Gold Video Conferencing Partner for 2026. We supply genuine Yealink products with manufacturer warranty, and support them across the UAE.",
+      answer: "Yes. GS IT is a Yealink Gold Video Conferencing Partner for 2026. We supply genuine Yealink products with a Yealink limited hardware warranty, and offer ongoing support across the UAE under an optional AMC.",
     },
   ],
 };
 
 export const ctaData = {
   tag: "Get started",
-  heading: "Try Yealink headsets\n and speakerphones at your office",
+  heading: "Try Yealink Headsets\n & Speakerphones at Your Office",
   highlightLast: 5,
   image: "/assets/images/yealink/speakerphones/sp96/overview.webp",
   steps: [

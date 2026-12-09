@@ -20,11 +20,11 @@ export const bh78: YealinkProductData = {
       { src: "/assets/images/yealink/headsets/bh78/gallery-4.webp", alt: "Yealink BH78, image 4" },
     ],
     tag: "Bluetooth headset with adaptive ANC",
-    heading: "Yealink BH78\n Bluetooth business headset with adaptive ANC",
+    heading: "Yealink BH78\n Bluetooth headset with ANC",
     highlightLast: 6,
-    description: "A stereo Bluetooth 5.3 headset with adaptive active noise cancellation, AI uplink noise reduction, a hidden boom microphone and a wireless charging stand in the box. Built for the office, the commute and travel.",
+    description: "A stereo Bluetooth 5.3 headset with adaptive active noise cancellation, AI uplink noise reduction, a hidden boom microphone and a wireless charging stand in the box. It suits the office, the commute and travel.",
     pills: ["In stock", "Bluetooth 5.3", "Adaptive ANC"],
-    meta: [{ label: "Brand", value: "Yealink" }, { label: "Model", value: "BH78" }, { label: "Warranty", value: "Yealink manufacturer warranty" }],
+    meta: [{ label: "Brand", value: "Yealink" }, { label: "Model", value: "BH78" }, { label: "Warranty", value: "Yealink limited hardware warranty" }],
     aboutTitle: "About this item",
     about: [
       { label: "Adaptive ANC", text: "senses ambient noise and adjusts cancellation automatically." },
@@ -36,9 +36,9 @@ export const bh78: YealinkProductData = {
     },
   featuresData: {
     tag: "Features",
-    heading: "Key features of the\n BH78",
+    heading: "Key Features of the\n BH78",
     highlightLast: 1,
-    subhead: "What the BH78 brings to your desk.",
+    subhead: "Noise cancellation that adjusts to the surroundings helps people stay focused and sound clear in the office or while traveling.",
     data: [
       {
         icon: "AudioLines",
@@ -46,44 +46,44 @@ export const bh78: YealinkProductData = {
         description: "Senses the noise around you and adjusts cancellation, with ambient sound mode when you need to hear the room.",
       },
       {
-        icon: "AudioLines",
-        title: "AI uplink noise reduction",
+        icon: "AudioWaveform",
+        title: "AI Uplink Noise Reduction",
         description: "Separates your voice from keyboard sounds and wind noise in real time, so callers hear only you.",
       },
       {
-        icon: "AudioLines",
-        title: "Hidden boom microphone",
+        icon: "Mic",
+        title: "Hidden Boom Microphone",
         description: "A discreet boom that mutes when you lift it and unmutes when you lower it.",
       },
       {
-        icon: "Mic",
-        title: "Up to 38 hours talk time",
-        description: "Up to 120 hours of music with ANC off, enough for a full working week on one charge.",
+        icon: "BatteryFull",
+        title: "Up to 38 Hours Talk Time",
+        description: "Up to 38 hours of talk time with ANC and busylight off, plus up to 120 hours of music with ANC off.",
       },
-      { icon: "Mic", title: "Wireless charging stand", description: "The BHC78 stand is in the box, so the headset tops up at the desk." },
+      { icon: "BatteryCharging", title: "Wireless Charging Stand", description: "The BHC78 stand is in the box, so the headset tops up at the desk." },
       {
-        icon: "Wifi",
-        title: "PC, mobile and wired",
+        icon: "MonitorSmartphone",
+        title: "PC, Mobile & Wired",
         description: "BT51C dongle for the PC, Bluetooth for the mobile, plus USB cable and USB-C to 3.5 mm jack.",
       },
     ],
   },
   storyData: {
     tag: "Overview",
-    heading: "Office calls\n and the commute",
+    heading: "Quiet Focus\n for Hybrid Work",
     highlightLast: 3,
     paragraphs: [
-      "The BH78 is the Yealink Bluetooth headset for people who split the week between the office, home and travel. Adaptive ANC quietens the room for you, AI noise reduction quietens it for the caller, and the hidden boom keeps a clean look when you are not on a call.",
-      "GS IT lets your team try it at your office first, then installs, configures and supports it after go-live.",
+      "The BH78 is the Yealink Bluetooth headset for people who split the week between the office, home and travel. Adaptive ANC reduces the noise around you, AI noise reduction reduces it for the caller, and the hidden boom keeps a clean look when you are not on a call.",
+      "GS IT pairs each BH78 with the user's PC and mobile phone, and updates firmware through Yealink USB Connect before handover.",
     ],
     image: "/assets/images/yealink/headsets/bh78/overview.webp",
     alt: "Yealink BH78",
   },
   specsData: {
     tag: "Specifications",
-    heading: "BH78\n technical specifications",
+    heading: "BH78\n Technical Specifications",
     highlightLast: 2,
-    subhead: "Open a group to see the details.",
+    subhead: "Battery, audio and connection details for the BH78, taken from the Yealink product datasheet.",
     columns: [
       [
         {
@@ -119,7 +119,7 @@ export const bh78: YealinkProductData = {
           ],
         },
         {
-          title: "Call control and lights",
+          title: "Call Control & Lights",
           rows: [
             { value: "Answer, end and reject calls" },
             { value: "Volume up and down" },
@@ -137,7 +137,7 @@ export const bh78: YealinkProductData = {
           rows: [{ value: "Yealink USB Connect (PC)" }, { value: "Yealink Connect app (Android, iOS)" }, { value: "Yealink Management Cloud Service" }],
         },
         {
-          title: "Package contents",
+          title: "Package Contents",
           rows: [
             { value: "Headset, carrying case, USB charging cable, quick start guide" },
             { value: "BT51C dongle, USB-C/A adapter, USB-C to 3.5 mm jack" },
@@ -145,7 +145,7 @@ export const bh78: YealinkProductData = {
           ],
         },
         {
-          title: "Weight and size",
+          title: "Weight & Size",
           rows: [
             { label: "BH78 headset", value: "245 g" },
             { label: "BHC78 wireless charging stand", value: "183 g" },
@@ -158,7 +158,7 @@ export const bh78: YealinkProductData = {
   },
   faqHeaderData: {
     tag: "FAQs",
-    heading: "BH78\n questions answered",
+    heading: "BH78\n Questions Answered",
     highlightLast: 2,
     faqData: [
       {
@@ -186,9 +186,9 @@ export const bh78: YealinkProductData = {
   },
   relatedData: {
     tag: "Related products",
-    heading: "Compare with\n other Yealink headsets",
+    heading: "Compare with\n Other Yealink Headsets",
     highlightLast: 3,
-    subhead: "Other wireless and wired headsets in the Yealink range.",
+    subhead: "Some team members may need a lighter, wired or desk-based option, so compare these other Yealink headsets.",
     linkLabel: "View product",
     items: [
       { title: "BH74", image: "/assets/images/yealink/headsets/bh74/gallery-1.webp", href: "/yealink/headset/bh74" },
@@ -207,6 +207,6 @@ export const bh78: YealinkProductData = {
       },
     ],
   },
-  enquiry: { text: "Share your details and a GS IT specialist will contact you about the BH78, availability and a demo at your office." },
+  enquiry: { text: "Share how many users need the BH78, and we will arrange demo units for them to try at their own desks." },
   footNote: "Yealink is a trademark of Yealink Network Technology Co., Ltd. The Bluetooth word mark is owned by Bluetooth SIG, Inc.",
 };

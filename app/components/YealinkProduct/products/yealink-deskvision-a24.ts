@@ -10,7 +10,7 @@ export const deskvisionA24: YealinkProductData = {
   },
   name: "Yealink DeskVision A24",
   image: "/assets/images/yealink/products/yealink-deskvision-a24/gallery-1.png",
-  listing: {  disable: false, order: 200, tag: "All-in-one display", text: "24-inch all-in-one display for focus rooms and desks.", image: "/assets/images/yealink/deskvision-a24.png", platforms: ["teams"], rooms: ["huddle"] },
+  listing: {  disable: false, order: 200, tag: "All-in-one display", text: "23.8-inch all-in-one display for focus rooms and desks.", image: "/assets/images/yealink/deskvision-a24.png", platforms: ["teams"], rooms: ["huddle"] },
   heroData: {
     crumbs: [...storeCrumbs, { label: "DeskVision A24" }],
     gallery: [
@@ -20,15 +20,15 @@ export const deskvisionA24: YealinkProductData = {
       { src: "/assets/images/yealink/products/yealink-deskvision-a24/gallery-4.png", alt: "Yealink DeskVision A24, image 4" },
       { src: "/assets/images/yealink/products/yealink-deskvision-a24/gallery-5.png", alt: "Yealink DeskVision A24, image 5" },
     ],
-    tag: "Microsoft Teams Rooms on Android",
+    tag: "Teams and Zoom desktop display",
     heading: "Yealink DeskVision A24\n all-in-one desktop display",
     highlightLast: 3,
     description: "A 23.8-inch touch display with a built-in 4K camera, microphones and stereo speakers, for personal workspaces and focus rooms. It runs Teams or Zoom, or works as a USB-C monitor for your laptop.",
-    pills: ["In stock", "Teams certified", "Desks and focus rooms"],
+    pills: ["In stock", "Teams and Zoom certified", "Desks and focus rooms"],
     meta: [
       { label: "Brand", value: "Yealink" },
       { label: "Model", value: "DeskVision A24" },
-      { label: "Warranty", value: "2-Year Limited Hardware Warranty" },
+      { label: "Warranty", value: "2-year limited hardware warranty" },
     ],
     aboutTitle: "About this item",
     about: [
@@ -44,20 +44,20 @@ export const deskvisionA24: YealinkProductData = {
     tag: "Platform compatibility",
     heading: "Native Teams or Zoom,\n managed centrally",
     highlightLast: 2,
-    subhead: "How the DeskVision A24 works with each meeting platform.",
+    subhead: "Management depends on the platform chosen: Microsoft Teams devices and Zoom devices each use their own admin center.",
     items: [
       {
         platform: "Microsoft Teams",
         points: [
           "Certified native Microsoft Teams Rooms device with an optimized Teams meeting experience.",
-          "Managed through Teams Admin Center, optimized for deployment in Microsoft-centric organizations.",
+          "Managed through the Teams Admin Center alongside your other Teams Rooms, so IT can update and monitor them in one place.",
         ],
       },
       {
         platform: "Zoom",
         points: [
           "Certified native Zoom Rooms device with an optimized Zoom meeting experience.",
-          "Managed via Zoom Admin Console, optimized for Zoom-centric workspaces and hybrid collaboration.",
+          "Managed from the Zoom admin portal along with your other Zoom Rooms, so IT can update and monitor them in one place.",
         ],
       },
     ],
@@ -66,22 +66,22 @@ export const deskvisionA24: YealinkProductData = {
     tag: "Features",
     heading: "Key features of the\n DeskVision A24",
     highlightLast: 2,
-    subhead: "What the DeskVision A24 does in the room.",
+    subhead: "A personal desk becomes a complete meeting space, working on its own or as the display, camera and audio for a laptop.",
     data: [
       {
         icon: "MonitorPlay",
         title: "23.8-inch Touch Display",
-        description: "Full HD touch screen with 10-point multi touch support delivers clear visuals and responsive interaction.",
+        description: "A Full HD 23.8-inch screen with 10-point multi-touch for clear visuals and easy control.",
       },
       {
         icon: "Video",
         title: "4K Built-In Camera",
-        description: "Integrated 4K camera with 830 field of view provides high quality video with intelligent framing for professional communication.",
+        description: "A 4K camera with an 83° view and intelligent framing keeps you centered on every call.",
       },
       {
         icon: "Mic",
         title: "Dual Microphone Array",
-        description: "Integrated dual microphones with noise cancellation and echo suppression support clear voice pickup during meetings.",
+        description: "Two microphones with noise and echo suppression pick up your voice clearly at the desk.",
       },
       {
         icon: "Speaker",
@@ -91,32 +91,32 @@ export const deskvisionA24: YealinkProductData = {
       {
         icon: "MonitorSmartphone",
         title: "Dual Mode Operation",
-        description: "Supports standalone Android-based video conferencing or PC-connected mode via USB-C, allowing flexible desktop collaboration use.",
+        description: "Runs Teams or Zoom on its own, or connects to a PC over USB-C as its screen and AV.",
       },
       {
         icon: "Usb",
         title: "USB-C Docking",
-        description: "USB-C upstream port supports video, audio, data transfer, and power delivery for connected laptops and peripherals.",
+        description: "One USB-C cable carries video, audio, data and power between the display and a laptop.",
       },
       {
         icon: "BatteryCharging",
         title: "Wireless Charging",
-        description: "Integrated Qi-standard wireless charging pad enables cable-free charging for compatible mobile devices.",
+        description: "A Qi charging pad in the base charges a compatible phone without a cable.",
       },
       {
         icon: "Cable",
         title: "HDMI Input",
-        description: "HDMI input supports connection of external video sources with Full HD resolution for display expansion or BYOD scenarios.",
+        description: "An HDMI input takes Full HD video from another source, such as a second computer.",
       },
     ],
   },
   storyData: {
     tag: "Overview",
-    heading: "Teams meetings\n from your desk",
+    heading: "Teams and Zoom Meetings\n from Your Desk",
     highlightLast: 3,
     paragraphs: [
-      "The Yealink DeskVision A24 is ideal for personal desks and small focus room environments, supporting hybrid collaboration. Native Microsoft Teams or Zoom Rooms support with BYOD and UC Workstation Mode, enabling users to connect to their laptops and utilize the integrated display, camera, microphones, and speakers for professional video meetings.",
-      "GS IT demos it in your own room first, then installs, configures and supports it after go-live.",
+      "The Yealink DeskVision A24 suits personal desks and small focus rooms. It runs Microsoft Teams or Zoom natively, so it can join meetings without a PC. In BYOD or UC Workstation Mode, a laptop connected over USB-C uses its 23.8-inch touch screen, camera, microphones and speakers and charges through the same cable, while a Qi pad in the base charges a phone.",
+      "For multi-desk rollouts, each DeskVision A24 is configured for Teams or Zoom and enrolled in central management by GS IT.",
     ],
     image: "/assets/images/yealink/products/yealink-deskvision-a24/overview.png",
     alt: "Yealink DeskVision A24 in a meeting room",
@@ -125,7 +125,7 @@ export const deskvisionA24: YealinkProductData = {
     tag: "Specifications",
     heading: "DeskVision A24\n technical specifications",
     highlightLast: 2,
-    subhead: "Open a group to see the details.",
+    subhead: "Screen, camera, audio and application modes are listed separately below. Open a group for the full data.",
     columns: [
       [
         {
@@ -244,11 +244,11 @@ export const deskvisionA24: YealinkProductData = {
     faqData: [
       {
         question: "What is the Yealink DeskVision A24?",
-        answer: "The Yealink DeskVision A24 is a premium 23.8-inch all-in-one touch display designed for desktop collaboration and small focus room use. It functions as a dedicated video conferencing device with native Microsoft Teams or Zoom support, featuring a 4K camera, microphones, and built-in speakers for professional meetings. The device also supports PC connectivity via USB-C, allowing it to be used as an external display with integrated audio and video peripherals, while offering Qi wireless charging and USB ports to help simplify desk setups.",
+        answer: "The Yealink DeskVision A24 is a 23.8-inch all-in-one touch display designed for desktop collaboration and small focus room use. It functions as a dedicated video conferencing device with native Microsoft Teams or Zoom support, featuring a 4K camera, microphones, and built-in speakers for professional meetings. The device also supports PC connectivity via USB-C, allowing it to be used as an external display with integrated audio and video peripherals, while offering Qi wireless charging and USB ports to help simplify desk setups.",
       },
       {
         question: "Which platform does DeskVision A24 support?",
-        answer: "The Yealink DeskVision A24 is designed as a native Microsoft Teams or Zoom Rooms appliance. It supports native meeting experiences on the device and offers Bring Your Own Device (BYOD) mode that supports connecting to laptops for video conferencing via USB-C. With these platforms, users can join meetings, share content, collaborate on whiteboards, and synchronize calendars directly from the device, making it a versatile solution for personal desks, home offices, and small focus rooms.",
+        answer: "The Yealink DeskVision A24 is designed as a native Microsoft Teams or Zoom device. It supports native meeting experiences on the device and offers Bring Your Own Device (BYOD) mode that supports connecting to laptops for video conferencing via USB-C. With these platforms, users can join meetings, share content, collaborate on whiteboards, and synchronize calendars directly from the device, making it a versatile solution for personal desks, home offices, and small focus rooms.",
       },
       {
         question: "What room size is suitable for DeskVision A24?",
@@ -268,7 +268,7 @@ export const deskvisionA24: YealinkProductData = {
       },
       {
         question: "Can DeskVision A24 be used in personal workspaces?",
-        answer: "Yes, the Yealink DeskVision A24 is well suited for personal workspaces, including home offices, private desks, and small focus rooms. Its all‑in‑one design with a touch display, built‑in camera, microphones, and speakers provide complete collaboration setup without needing additional accessories. The device’s support for Microsoft Teams, Zoom, BYOD, and UC workstation mode makes it easy to join meetings whether working independently or connecting to a laptop.",
+        answer: "Yes, the Yealink DeskVision A24 is well suited for personal workspaces, including home offices, private desks, and small focus rooms. Its all‑in‑one design with a touch display, built‑in camera, microphones, and speakers provides a complete collaboration setup without needing additional accessories. The device’s support for Microsoft Teams, Zoom, BYOD, and UC workstation mode makes it easy to join meetings whether working independently or connecting to a laptop.",
       },
       {
         question: "Does DeskVision A24 have a touch display?",
@@ -292,7 +292,7 @@ export const deskvisionA24: YealinkProductData = {
     tag: "Related products",
     heading: "Compare with\n other Yealink systems",
     highlightLast: 3,
-    subhead: "Nearby room sizes in the Yealink Teams Rooms range.",
+    subhead: "For shared rooms rather than single desks, compare these Yealink bars and Teams Rooms systems.",
     linkLabel: "View product",
     items: [
       { title: "MeetingBar A10 for Teams", image: "/assets/images/yealink/yealink-meetingbar-a10-teams-1.webp", href: "/store/video-conferencing-devices/yealink/yealink-meetingbar-a10-teams" },
@@ -319,5 +319,5 @@ export const deskvisionA24: YealinkProductData = {
       },
     ],
   },
-  enquiry: { text: "Share your details and a GS IT specialist will contact you about the DeskVision A24, availability and an on-site demo." },
+  enquiry: { text: "Planning personal workspaces? Share your details for DeskVision A24 pricing, availability and a demo." },
 };

@@ -6,11 +6,11 @@ export const sipT73w: YealinkProductData = {
   slug: "sip-t73w",
   seo: {
     title: "Yealink SIP-T73W IP Phone Dubai | Wi-Fi Business Phone | GS IT",
-    description: "An all-in-one business phone with a 2.8-inch colour screen, 8 LED line keys, 12 SIP accounts, and built-in Wi-Fi 6 and Bluetooth 5.0.",
+    description: "An all-in-one business phone with a 2.8-inch color screen, 8 LED line keys, 12 SIP accounts, and built-in Wi-Fi 6 and Bluetooth 5.0.",
   },
   name: "Yealink SIP-T73W",
   image: "/assets/images/yealink/ip-phones/sip-t73w/gallery-1.webp",
-  phoneListing: { disable: false, order: 90, series: "t7", features: ["wifi", "bt"], tag: "T7 series", text: "2.8-inch colour business phone with built-in Wi-Fi 6 and Bluetooth.", pills: ["2.8-inch colour", "Wi-Fi 6"], bestFor: "everyday desks and hot desks" },
+  phoneListing: { disable: false, order: 90, series: "t7", features: ["wifi", "bt"], tag: "T7 series", text: "2.8-inch color business phone with built-in Wi-Fi 6 and Bluetooth.", pills: ["2.8-inch color", "Wi-Fi 6"], bestFor: "everyday desks and hot desks" },
   heroData: {
     crumbs: [...ipPhoneCrumbs, { label: "SIP-T73W" }],
     gallery: [
@@ -19,14 +19,14 @@ export const sipT73w: YealinkProductData = {
       { src: "/assets/images/yealink/ip-phones/sip-t73w/gallery-3.webp", alt: "Yealink SIP-T73W, image 3" },
     ],
     tag: "T7 series SIP phone",
-    heading: "Yealink SIP-T73W\n all-in-one business phone",
+    heading: "Yealink SIP-T73W\n All-in-one business phone",
     highlightLast: 3,
-    description: "An all-in-one business phone with a 2.8-inch colour screen, 8 LED line keys, 12 SIP accounts, and built-in Wi-Fi 6 and Bluetooth 5.0.",
+    description: "An all-in-one business phone with a 2.8-inch color screen, 8 LED line keys, 12 SIP accounts, and built-in Wi-Fi 6 and Bluetooth 5.0.",
     pills: ["In stock", "T7 series", "Wi-Fi 6 built in"],
-    meta: [{ label: "Brand", value: "Yealink" }, { label: "Model", value: "SIP-T73W" }, { label: "Warranty", value: "Yealink manufacturer warranty" }],
+    meta: [{ label: "Brand", value: "Yealink" }, { label: "Model", value: "SIP-T73W" }, { label: "Warranty", value: "Yealink limited hardware warranty" }],
     aboutTitle: "About this item",
     about: [
-      { label: "Display", text: "2.8-inch 320 × 240 colour screen." },
+      { label: "Display", text: "2.8-inch 320 × 240 color screen." },
       { label: "Lines", text: "12 SIP accounts, 8 LED line keys." },
       { label: "Wireless", text: "built-in Wi-Fi 6 and Bluetooth 5.0." },
       { label: "Security", text: "TEE hardware encryption, dual firmware images." },
@@ -35,50 +35,50 @@ export const sipT73w: YealinkProductData = {
    },
   featuresData: {
     tag: "Features",
-    heading: "Key features of the\n SIP-T73W",
+    heading: "Key Features of the\n SIP-T73W",
     highlightLast: 1,
-    subhead: "What the SIP-T73W brings to your phone system.",
+    subhead: "A compact phone that brings reliable calling to desks and hot desks, including areas of the office with no network cabling.",
     data: [
-      { icon: "Monitor", title: "2.8-inch colour screen", description: "320 × 240 backlit colour display." },
-      { icon: "LayoutGrid", title: "8 LED line keys", description: "Up to 40 DSS keys over five pages, expandable with colour expansion modules." },
+      { icon: "Monitor", title: "2.8-Inch Color Screen", description: "A compact 320 × 240 backlit color display shows calls and line status at a glance." },
+      { icon: "LayoutGrid", title: "8 LED Line Keys", description: "Up to 40 DSS keys over five pages, expandable with up to three EXP55 color modules." },
       {
         icon: "AudioLines",
-        title: "Ultra-HD voice",
-        description: "HD handset and speaker with Acoustic Shield and AI noise cancellation, plus a hearing aid compatible handset.",
+        title: "Ultra-HD Voice",
+        description: "Yealink Ultra-HD voice and Acoustic Shield deliver clear calls, with a hearing aid compatible handset as standard.",
       },
       {
         icon: "Wifi",
-        title: "Built-in Wi-Fi 6 and Bluetooth 5.0",
-        description: "Dual-band Wi-Fi 6 and Bluetooth 5.0 built in, for headsets and mobile phone contact sync.",
+        title: "Built-in Wi-Fi 6 & Bluetooth 5.0",
+        description: "Wi-Fi 6 removes the need for a network point, and Bluetooth 5.0 pairs headsets and syncs mobile contacts.",
       },
       {
         icon: "ShieldCheck",
-        title: "TEE hardware encryption",
-        description: "TEE hardware encryption, dual firmware images and a Security Center for privacy control.",
+        title: "TEE Hardware Encryption",
+        description: "A Trusted Execution Environment secures stored data, and a backup firmware image protects against failed upgrades.",
       },
       {
         icon: "Cable",
-        title: "Gigabit PoE and expansion",
-        description: "Dual-port Gigabit Ethernet with PoE, and up to three EXP55 colour expansion modules.",
+        title: "Gigabit PoE",
+        description: "Two Gigabit Ethernet ports with PoE let the phone and PC share a single network cable.",
       },
     ],
   },
   storyData: {
     tag: "Overview",
-    heading: "Everyday calling\n for every desk",
+    heading: "A Compact Phone\n for Wi-Fi Desks",
     highlightLast: 3,
     paragraphs: [
       "The SIP-T73W is the everyday desk phone of the T7 series, with built-in Wi-Fi 6 and Bluetooth 5.0 in a compact body. It suits open-plan desks, hot desks and branch offices where cabling is limited.",
-      "GS IT demos it at your office first, then installs, configures and supports it after go-live.",
+      "GS IT preconfigures each T73W for your phone system and Wi-Fi before delivery.",
     ],
     image: "/assets/images/yealink/ip-phones/sip-t73w/overview.webp",
     alt: "Yealink SIP-T73W",
   },
   specsData: {
     tag: "Specifications",
-    heading: "SIP-T73W\n technical specifications",
+    heading: "SIP-T73W\n Technical Specifications",
     highlightLast: 2,
-    subhead: "Open a group to see the details.",
+    subhead: "A summary of what the T73W supports, from its display and keys to its built-in Wi-Fi and Bluetooth.",
     columns: [
       [
         {
@@ -158,7 +158,7 @@ export const sipT73w: YealinkProductData = {
           ],
         },
         {
-          title: "Display and Indicator",
+          title: "Display & Indicator",
           rows: [
             { value: "LED for call and message waiting indication" },
             { value: "Account status information red and green dual color indicator light" },
@@ -172,7 +172,7 @@ export const sipT73w: YealinkProductData = {
       ],
       [
         {
-          title: "Feature keys",
+          title: "Feature Keys",
           rows: [
             { value: "8 line keys with LED keys (up to 40 DSS keys, 5 pages)" },
             { label: "4 touch buttons", value: "message, headset, mute, pagination(mute/headset/pagination button with indicator light)" },
@@ -215,7 +215,7 @@ export const sipT73w: YealinkProductData = {
           ],
         },
         {
-          title: "Network and Security",
+          title: "Network & Security",
           rows: [
             { label: "Built-in Dual-Band Wi-Fi", value: "Network standard: IEEE802.11a/b/g/n/ac/ax; Frequency band: 2.4GHz/5.0GHz" },
             {
@@ -280,10 +280,10 @@ export const sipT73w: YealinkProductData = {
   },
   faqHeaderData: {
     tag: "FAQs",
-    heading: "SIP-T73W\n questions answered",
+    heading: "SIP-T73W\n Questions Answered",
     highlightLast: 2,
     faqData: [
-      { question: "What screen does the Yealink SIP-T73W have?", answer: "A 2.8-inch 320 × 240 backlit colour screen." },
+      { question: "What screen does the Yealink SIP-T73W have?", answer: "A 2.8-inch 320 × 240 backlit color screen." },
       { question: "How many accounts does the SIP-T73W support?", answer: "Up to 12 VoIP accounts, with 5-way conferencing." },
       { question: "Does the SIP-T73W have Wi-Fi and Bluetooth?", answer: "Yes, both are built in: dual-band Wi-Fi 6 and Bluetooth 5.0." },
       {
@@ -302,9 +302,9 @@ export const sipT73w: YealinkProductData = {
   },
   relatedData: {
     tag: "Related products",
-    heading: "Compare with\n other new Yealink phones",
+    heading: "Compare with\n Other New Yealink Phones",
     highlightLast: 4,
-    subhead: "Other new phones in the Yealink IP phone range.",
+    subhead: "Compare more of the latest Yealink phones to match each model to the people who will use it.",
     linkLabel: "View product",
     items: [
       { title: "SIP-T73U", image: "/assets/images/yealink/ip-phones/sip-t73u/gallery-1.webp", href: "/yealink/ip-phone/sip-t73u" },
@@ -315,5 +315,6 @@ export const sipT73w: YealinkProductData = {
       { title: "SIP-T77U", image: "/assets/images/yealink/ip-phones/sip-t77u/gallery-1.webp", href: "/yealink/ip-phone/sip-t77u" },
     ],
   },
-  enquiry: { text: "Share your details and a GS IT specialist will contact you about the SIP-T73W, availability and a demo at your office." },
+  enquiry: { text: "Fill in the form for T73W pricing, delivery and a demo unit configured on your own phone system." },
+  footNote: "Yealink is a trademark of Yealink Network Technology Co., Ltd.",
 };

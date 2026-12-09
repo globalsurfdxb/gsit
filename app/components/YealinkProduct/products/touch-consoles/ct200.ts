@@ -22,7 +22,7 @@ export const ct200: YealinkProductData = {
       { src: "/assets/images/yealink/products/yealink-ct200/gallery-4.webp", alt: "Yealink CT200, image 4" },
     ],
     tag: "Room device navigator",
-    heading: "Yealink CT200\n room device navigator",
+    heading: "Yealink CT200\n Room device navigator",
     highlightLast: 3,
     description: "A room controller for AV-over-IP rooms: routes AV signals, switches displays and manages Yealink and third-party devices from one interface, with dual network ports and open APIs.",
     pills: ["In stock", "AV-over-IP control", "Rack or flat mount"],
@@ -30,67 +30,67 @@ export const ct200: YealinkProductData = {
       { label: "Brand", value: "Yealink" },
       { label: "Model", value: "CT200" },
       { label: "Part number", value: "1303168" },
-      { label: "Warranty", value: "Standard 2-year warranty" },
+      { label: "Warranty", value: "Yealink limited hardware warranty" },
     ],
     aboutTitle: "About this item",
     about: [
       { label: "Room control", text: "route AV signals, power displays and manage room devices." },
-      { label: "Dual network ports", text: "separate management traffic from device control." },
+      { label: "Dual Network Ports", text: "separate management traffic from device control." },
       { label: "Open API", text: "integrate Yealink and third-party devices." },
-      { label: "No coding", text: "customisable UI and control logic with auto-generated H5 interfaces." },
+      { label: "No coding", text: "customizable UI and control logic with auto-generated HTML5 interfaces." },
     ],
     buttons: heroButtons,
   },
   featuresData: {
     tag: "Features",
-    heading: "Key features of the\n CT200",
+    heading: "Key Features of the\n CT200",
     highlightLast: 1,
-    subhead: "What the CT200 does in the room.",
+    subhead: "The displays and devices in an AV-over-IP room can be run from one controller, so the room is simple to start and use.",
     data: [
       {
         icon: "Network",
-        title: "AV-over-IP management",
+        title: "AV-over-IP Management",
         description: "Manage and monitor room devices including AV-over-IP, cameras and audio from one controller.",
       },
       {
         icon: "Waypoints",
-        title: "Signal routing and display control",
+        title: "Signal Routing & Display Control",
         description: "Route AV signals across devices and manage display power for an automated room.",
       },
       {
         icon: "EthernetPort",
-        title: "Dual network ports",
+        title: "Dual Network Ports",
         description: "Separate management and device-control networks for secure traffic and better system performance.",
       },
-      { icon: "Code", title: "Open API integration", description: "Control Yealink and third-party devices through Yealink open APIs." },
+      { icon: "Code", title: "Open API Integration", description: "Control Yealink and third-party devices through Yealink open APIs." },
       {
         icon: "LayoutDashboard",
-        title: "Customisable interface",
-        description: "Build the room UI and control logic with auto-generated H5 interfaces, without coding.",
+        title: "Customizable Interface",
+        description: "Build the room interface and control logic without coding; Yealink generates the HTML5 pages.",
       },
-      { icon: "Cloud", title: "Local and cloud management", description: "Unified local and cloud management for Yealink devices in the room." },
+      { icon: "Cloud", title: "Local & Cloud Management", description: "Unified local and cloud management for Yealink devices in the room." },
     ],
   },
   storyData: {
     tag: "Overview",
-    heading: "One controller\n for every room device",
+    heading: "One Controller\n for the Whole Room",
     highlightLast: 4,
     paragraphs: [
-      "The CT200 is the control hub for rooms built on Yealink AV-over-IP. It routes signals between sources and displays, powers screens on and off and brings Yealink and third-party devices under one interface, so a room can start with one touch instead of several remotes. GS IT designs the control logic during the room build.",
-      "GS IT demos it in your own room first, then installs, configures and supports it after go-live.",
+      "The CT200 is the control hub for rooms built on Yealink AV-over-IP. It routes signals between sources and displays, powers screens on and off and brings Yealink and third-party devices under one interface, so a room can start with one touch with no stack of remotes.",
+      "GS IT designs the CT200 control logic and interface around the devices in each room during the AV build.",
     ],
     image: "/assets/images/yealink/products/yealink-ct200/overview.webp",
     alt: "Yealink CT200",
   },
   specsData: {
     tag: "Specifications",
-    heading: "CT200\n technical specifications",
+    heading: "CT200\n Technical Specifications",
     highlightLast: 2,
-    subhead: "Open a group to see the details.",
+    subhead: "Interface, power and installation details that AV teams need when planning a room around the CT200.",
     columns: [
       [
         {
-          title: "Hardware interface",
+          title: "Hardware Interface",
           rows: [{ value: "1 × PoE port" }, { value: "1 × RJ45 port" }, { value: "1 × MGMT port" }, { value: "1 × 12 V / 2 A power supply port" }],
         },
         {
@@ -105,7 +105,7 @@ export const ct200: YealinkProductData = {
       ],
       [
         {
-          title: "Package contents",
+          title: "Package Contents",
           rows: [
             {
               label: "In the box",
@@ -122,7 +122,7 @@ export const ct200: YealinkProductData = {
           ],
         },
         {
-          title: "Dimensions and weight",
+          title: "Dimensions & Weight",
           rows: [
             { value: "Dimensions (W × D × H): 216 × 160 × 36 mm" },
             { label: "Weight", value: "1.46 kg" },
@@ -136,7 +136,7 @@ export const ct200: YealinkProductData = {
   },
   faqHeaderData: {
     tag: "FAQs",
-    heading: "CT200\n questions answered",
+    heading: "CT200\n Questions Answered",
     highlightLast: 2,
     faqData: [
       {
@@ -161,9 +161,9 @@ export const ct200: YealinkProductData = {
   },
   relatedData: {
     tag: "Related products",
-    heading: "Compare with\n other Yealink room devices",
+    heading: "Compare with\n Other Yealink Room Devices",
     highlightLast: 4,
-    subhead: "Other Yealink touch consoles and room controllers.",
+    subhead: "The CT200 is part of a wider Yealink room control range that also includes table consoles and panels.",
     linkLabel: "View product",
     items: [
       {
@@ -193,5 +193,6 @@ export const ct200: YealinkProductData = {
       },
     ],
   },
-  enquiry: { text: "Share your details and a GS IT specialist will contact you about the CT200, availability and an on-site demo." },
+  enquiry: { text: "From a list of the devices in the room, a GS IT AV specialist will scope the CT200 control design and quote it." },
+  footNote: "Yealink is a trademark of Yealink Network Technology Co., Ltd.",
 };

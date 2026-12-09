@@ -19,15 +19,15 @@ export const meetingboardPro: YealinkProductData = {
       { src: "/assets/images/yealink/products/yealink-meetingboard-pro/gallery-3.png", alt: "Yealink MeetingBoard Pro, image 3" },
       { src: "/assets/images/yealink/products/yealink-meetingboard-pro/gallery-4.png", alt: "Yealink MeetingBoard Pro, image 4" },
     ],
-    tag: "Interactive display for Teams Rooms",
+    tag: "Interactive display for Teams and Zoom",
     heading: "Yealink MeetingBoard Pro\n all-in-one interactive display",
     highlightLast: 3,
     description: "A 4K touch display with a built-in triple 50 MP camera, 16-mic array and speakers. It runs Microsoft Teams Rooms or Zoom Rooms natively, with USB BYOD mode and an OPS slot for Windows.",
-    pills: ["In stock", "Teams certified", "Medium to large rooms"],
+    pills: ["In stock", "Teams and Zoom certified", "Small to large rooms"],
     meta: [
       { label: "Brand", value: "Yealink" },
       { label: "Model", value: "MeetingBoard Pro" },
-      { label: "Warranty", value: "2-Year Limited Hardware Warranty" },
+      { label: "Warranty", value: "2-year limited hardware warranty" },
     ],
     aboutTitle: "About this item",
     about: [
@@ -43,7 +43,7 @@ export const meetingboardPro: YealinkProductData = {
     tag: "Package content",
     heading: "What comes\n in the box",
     highlightLast: 3,
-    subhead: "The MeetingBoard Pro package as supplied by GS IT. Optional items depend on the part number ordered.",
+    subhead: "Stylus pens for whiteboarding come with the board, and GS IT recommends a wall mount or mobile stand to suit the room.",
     items: [
       { image: "/assets/images/yealink/products/yealink-meetingboard-pro/box-1.png", title: "MeetingBoard Pro" },
       { image: "/assets/images/yealink/products/yealink-meetingboard-c-byod/box-2.png", title: "Stylus Pens" },
@@ -53,7 +53,7 @@ export const meetingboardPro: YealinkProductData = {
     tag: "Platform compatibility",
     heading: "Native Teams or Zoom,\n managed centrally",
     highlightLast: 2,
-    subhead: "How the MeetingBoard Pro works with each meeting platform.",
+    subhead: "IT manages the board from the Teams Admin Center or Zoom, depending on which native platform the room is set up for.",
     items: [
       {
         platform: "Microsoft Teams",
@@ -75,47 +75,47 @@ export const meetingboardPro: YealinkProductData = {
     tag: "Features",
     heading: "Key features of the\n MeetingBoard Pro",
     highlightLast: 2,
-    subhead: "What the MeetingBoard Pro does in the room.",
+    subhead: "Because meetings and whiteboarding share one screen, ideas move from discussion to the board without changing devices.",
     data: [
       {
         icon: "Camera",
         title: "Triple 50MP Camera System",
-        description: "Three high-resolution 50MP cameras work together to deliver ultra-clear video with wide room coverage, capturing every participant in sharp detail.",
+        description: "Three 50 MP cameras cover the whole room and capture every participant in sharp detail.",
       },
       {
         icon: "ZoomIn",
-        title: "12X Pro PTZ Camera",
-        description: "Advanced pan, tilt, and 12X optical zoom enable smooth camera movement and precise focus on active speakers and shared content.",
+        title: "Optional PTZ Camera",
+        description: "An add-on PTZ camera extends optical zoom and tracking to the far seats of larger rooms.",
       },
       {
         icon: "ScanFace",
         title: "Fast and Precise Camera AI",
-        description: "Intelligent AI technology automatically tracks speakers and adjusts framing in real time, creating a more engaging and natural meeting experience.",
+        description: "AI tracks speakers and adjusts the framing in real time, so meetings feel natural.",
       },
       {
         icon: "Aperture",
         title: "Electric Privacy Shutter",
-        description: "A motorized privacy shutter physically covers the camera lens when not in use, providing enhanced security and peace of mind.",
+        description: "A motorized shutter physically covers the camera lens whenever it is not in use.",
       },
       {
         icon: "Mic",
         title: "16 MEMS Mic Array",
-        description: "A high-performance microphone array captures voices accurately from all directions, supporting clear and natural conversations.",
+        description: "Sixteen MEMS microphones capture voices accurately from every direction in the room.",
       },
       {
         icon: "Speaker",
         title: "36W Speakers",
-        description: "Powerful built-in speakers provide rich, room-filling audio with excellent speech clarity for larger meeting spaces.",
+        description: "36 W of built-in speakers fill larger meeting rooms with clear, intelligible speech.",
       },
       {
         icon: "Radar",
         title: "12M Duplex Voice Pick-up",
-        description: "Full-duplex audio supports natural two-way conversations with reliable voice pickup up to 12 meters.",
+        description: "Full-duplex audio picks up voices up to 12 m away, so both sides can talk at once.",
       },
       {
         icon: "AudioLines",
         title: "AI-Enhanced Noise Cancellation",
-        description: "AI-driven audio processing reduces background noise and echo in real time, ensuring clear and distraction-free communication.",
+        description: "AI reduces background noise and echo in real time, keeping conversations distraction-free.",
       },
     ],
   },
@@ -124,8 +124,8 @@ export const meetingboardPro: YealinkProductData = {
     heading: "Interactive collaboration\n for every meeting space",
     highlightLast: 4,
     paragraphs: [
-      "MeetingBoard Pro reimagines the meeting experience by combining premium video conferencing, collaborative whiteboarding, and professional audio into a unified platform. With support for native Teams and Zoom Rooms, USB BYOD and Windows OPS, powerful AI enhancements, and an intuitive touch interface, it drives productivity across small huddle areas to large conference spaces.",
-      "GS IT demos it in your own room first, then installs, configures and supports it after go-live.",
+      "MeetingBoard Pro combines video conferencing, whiteboarding and room audio in one 65, 75 or 86-inch display. It runs Teams Rooms or Zoom Rooms natively, with USB BYOD and Windows OPS for other platforms. A triple 50 MP camera, 16-mic array and 12 m pickup let it serve rooms from huddle spaces to large conference rooms, while multi-touch inking turns the screen into a shared whiteboard.",
+      "Choosing between 65, 75 and 86 inches depends on viewing distance, which GS IT measures during the room survey.",
     ],
     image: "/assets/images/yealink/products/yealink-meetingboard-pro/overview.jpg",
     alt: "Yealink MeetingBoard Pro in a meeting room",
@@ -134,7 +134,7 @@ export const meetingboardPro: YealinkProductData = {
     tag: "Specifications",
     heading: "MeetingBoard Pro\n technical specifications",
     highlightLast: 2,
-    subhead: "Open a group to see the details.",
+    subhead: "Everything from screen and touch to codecs and installation is listed here. Open a group to see the values.",
     columns: [
       [
         {
@@ -410,11 +410,11 @@ export const meetingboardPro: YealinkProductData = {
     faqData: [
       {
         question: "What is the Yealink MeetingBoard Pro?",
-        answer: "The Yealink MeetingBoard Pro is a powerful interactive meeting display that integrates video conferencing, intelligent cameras, professional audio, and digital whiteboarding. It features a large 4K touch screen with built-in microphones, speakers, and AI cameras. This unified design delivers a and engaging hybrid meeting experience for modern workplaces.",
+        answer: "The Yealink MeetingBoard Pro is a powerful interactive meeting display that integrates video conferencing, intelligent cameras, professional audio, and digital whiteboarding. It features a large 4K touch screen with built-in microphones, speakers, and AI cameras. This unified design delivers a clear and engaging hybrid meeting experience for modern workplaces.",
       },
       {
         question: "What room size is Yealink MeetingBoard Pro designed for?",
-        answer: "Yealink MeetingBoard Pro is designed to support small, medium, and large meeting rooms. It is available in multiple screen sizes to suit different room layouts and seating capacities. This flexibility makes it ideal for huddle rooms, conference rooms, and large collaboration spaces.",
+        answer: "Yealink MeetingBoard Pro is designed to support small, medium, and large meeting rooms. It is available in 65, 75 and 86-inch screen sizes to suit different room layouts and seating capacities. This flexibility makes it ideal for huddle rooms, conference rooms, and large collaboration spaces.",
       },
       {
         question: "Which platforms are supported by MeetingBoard Pro?",
@@ -434,7 +434,7 @@ export const meetingboardPro: YealinkProductData = {
     tag: "Related products",
     heading: "Compare with\n other Yealink systems",
     highlightLast: 3,
-    subhead: "Nearby room sizes in the Yealink Teams Rooms range.",
+    subhead: "Alternatives for large rooms, including the MVC S80 and S90 systems and the MeetingBar A50.",
     linkLabel: "View product",
     items: [
       {
@@ -461,5 +461,5 @@ export const meetingboardPro: YealinkProductData = {
       },
     ],
   },
-  enquiry: { text: "Share your details and a GS IT specialist will contact you about the MeetingBoard Pro, availability and an on-site demo." },
+  enquiry: { text: "Share your details for MeetingBoard Pro pricing and availability, or to arrange a demo in your own conference room." },
 };

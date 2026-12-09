@@ -6,11 +6,11 @@ export const meetingboardCByod: YealinkProductData = {
   slug: "yealink-meetingboard-c-byod",
   seo: {
     title: "Yealink MeetingBoard C BYOM Board Dubai | GS IT",
-    description: "A 4K interactive display with a built-in 50 MP camera, 8-mic array and stereo speakers. Connect a laptop and run any meeting platform on the board.",
+    description: "A 4K interactive display with a built-in 50 MP camera, 8-mic array and stereo speakers. Run meeting apps from Google Play, or connect a laptop and bring your own meeting.",
   },
   name: "Yealink MeetingBoard C",
   image: "/assets/images/yealink/meetingboard-c-byod.png",
-  listing: {  disable: false, order: 190, tag: "All-in-one display", title: "Yealink MeetingBoard C BYOD", text: "Interactive collaboration display for laptop-led meetings.", platforms: ["byod"], rooms: [] },
+  listing: {  disable: false, order: 190, tag: "All-in-one display", title: "Yealink MeetingBoard C BYOD", text: "Interactive display for laptop or Google Play app meetings.", platforms: ["byod"], rooms: [] },
   heroData: {
     crumbs: [...storeCrumbs, { label: "MeetingBoard C" }],
     gallery: [
@@ -21,15 +21,15 @@ export const meetingboardCByod: YealinkProductData = {
     tag: "BYOM collaboration display",
     heading: "Yealink MeetingBoard C\n all-in-one BYOM board",
     highlightLast: 3,
-    description: "A 4K interactive display with a built-in 50 MP camera, 8-mic array and stereo speakers. Connect a laptop and run any meeting platform on the board.",
-    pills: ["In stock", "Any platform (BYOM)", "Any workspace"],
-    meta: [{ label: "Brand", value: "Yealink" }, { label: "Model", value: "MeetingBoard C" }, { label: "Warranty", value: "Standard 2-year warranty" }],
+    description: "A 4K interactive display with a built-in 50 MP camera, 8-mic array and stereo speakers. Run meeting apps from Google Play, or connect a laptop and bring your own meeting.",
+    pills: ["In stock", "Any platform (BYOM)", "Small to medium rooms"],
+    meta: [{ label: "Brand", value: "Yealink" }, { label: "Model", value: "MeetingBoard C" }, { label: "Warranty", value: "2-year limited hardware warranty" }],
     aboutTitle: "About this item",
     about: [
       { label: "All-in-one display", text: "meet, share and whiteboard on one 4K zero-gap touch panel." },
       { label: "Camera", text: "4K 50 MP camera with AI auto framing." },
       { label: "Audio", text: "8-mic array with AI noise reduction and stereo speakers." },
-      { label: "Platforms", text: "bring your own meeting on Teams, Zoom or any other platform." },
+      { label: "Platforms", text: "Teams, Zoom and other apps from Google Play, or any platform from a connected laptop." },
     ],
     buttons: heroButtons,
   },
@@ -37,7 +37,7 @@ export const meetingboardCByod: YealinkProductData = {
     tag: "Package content",
     heading: "What comes\n in the box",
     highlightLast: 3,
-    subhead: "The MeetingBoard C package as supplied by GS IT. Optional items depend on the part number ordered.",
+    subhead: "The board ships with a stylus for on-screen writing. Stands and other optional accessories are listed in the specifications.",
     items: [
       { image: "/assets/images/yealink/products/yealink-meetingboard-c-byod/box-1.png", title: "MeetingBoard C" },
       { image: "/assets/images/yealink/products/yealink-meetingboard-c-byod/box-2.png", title: "Stylus pen" },
@@ -47,7 +47,7 @@ export const meetingboardCByod: YealinkProductData = {
     tag: "Features",
     heading: "Key features of the\n MeetingBoard C",
     highlightLast: 2,
-    subhead: "What the MeetingBoard C does in the room.",
+    subhead: "Presentation, whiteboarding and video calls share one board, so small teams can collaborate without additional equipment.",
     data: [
       {
         icon: "Monitor",
@@ -59,16 +59,16 @@ export const meetingboardCByod: YealinkProductData = {
         title: "Built-in Android OS",
         description: "Android 15 supports apps, delivers security updates, and simplifies device management.",
       },
-      { icon: "Camera", title: "4K 50MP Camera", description: "High-resolution camera captures clear, detailed video with AI." },
-      { icon: "ScanFace", title: "AI Powered View", description: "Auto-framing, speaking tracking, multi-focus, picture-in-picture, smart fences." },
-      { icon: "Store", title: "Google Play Support", description: "Access and install apps directly from Google Play." },
-      { icon: "Layers", title: "Dual System", description: "Supports Windows and Android for flexible enterprise usage." },
+      { icon: "Camera", title: "4K 50MP Camera", description: "A 50 MP camera with a 98.2° horizontal view captures clear, detailed 4K video." },
+      { icon: "ScanFace", title: "AI Powered View", description: "Auto framing, speaker tracking, multi-focus and Video Fence keep the right people in shot." },
+      { icon: "Store", title: "Google Play Support", description: "Install Teams, Zoom and other meeting apps directly from Google Play on the board." },
+      { icon: "Layers", title: "Dual System", description: "Adds Windows through an optional OPS module, alongside Android." },
       { icon: "Mic", title: "8-Mic Array", description: "Beamforming microphone array captures clear voices within an 8-meter full-duplex range." },
-      { icon: "AudioLines", title: "AI Noise Cancellation", description: "AI filters background noise, ensuring clear meeting audio." },
-      { icon: "Speaker", title: "Stereo Speakers", description: "Balanced, high-fidelity audio output for meetings." },
-      { icon: "SunDim", title: "Anti-Glare Screen", description: "Reduces reflections for comfortable viewing." },
-      { icon: "Cpu", title: "4-Core AI Audio Chip", description: "Optimizes sound pickup, echo cancellation, and AI enhancements." },
-      { icon: "AudioWaveform", title: "THD <5%", description: "Low total harmonic distortion ensures clean, natural audio." },
+      { icon: "AudioLines", title: "AI Noise Cancellation", description: "AI filters out background noise, so voices stay clear for remote attendees." },
+      { icon: "Speaker", title: "Stereo Speakers", description: "Built-in stereo speakers deliver balanced, natural sound for meetings and video." },
+      { icon: "SunDim", title: "Anti-Glare Screen", description: "An anti-glare finish cuts reflections from windows and lights for comfortable viewing." },
+      { icon: "Cpu", title: "4-Core AI Audio Chip", description: "A dedicated 4-core AI audio chip handles pickup, echo cancellation and noise reduction." },
+      { icon: "AudioWaveform", title: "Low-Distortion Audio", description: "Total harmonic distortion below 5% keeps voices and audio clean and natural." },
     ],
   },
   storyData: {
@@ -76,8 +76,8 @@ export const meetingboardCByod: YealinkProductData = {
     heading: "Collaboration\n for modern workspaces",
     highlightLast: 3,
     paragraphs: [
-      "The Yealink MeetingBoard C is ideally suited for small to medium-sized meeting rooms. It is a perfect fit for huddle rooms, team collaboration spaces, and standard conference rooms. With its wide-angle 4K camera, intelligent auto-framing, and long-range beamforming microphones, everyone in the room is clearly seen and heard without the need for additional peripherals. Whether it is daily team stand-ups, client presentations, brainstorming sessions, or hybrid meetings, MeetingBoard C delivers a, professional collaboration experience in rooms where simplicity, speed, and clarity are essential.",
-      "GS IT demos it in your own room first, then installs, configures and supports it after go-live.",
+      "The Yealink MeetingBoard C suits small to medium meeting rooms, from huddle spaces and team areas to standard conference rooms. With its wide-angle 50 MP camera, intelligent auto-framing and long-range beamforming microphones, everyone in the room is clearly seen and heard without extra peripherals. Meeting apps from Google Play run on the board itself, and a laptop can connect when someone brings their own meeting. For daily stand-ups, client presentations, brainstorming sessions or hybrid meetings, MeetingBoard C gives teams a simple, quick and clear way to collaborate.",
+      "The board can go on a wall mount or a mobile stand; GS IT installs either and sets up the Google Play apps your teams need.",
     ],
     image: "/assets/images/yealink/products/yealink-meetingboard-c-byod/overview.jpg",
     alt: "Yealink MeetingBoard C in a meeting room",
@@ -86,7 +86,7 @@ export const meetingboardCByod: YealinkProductData = {
     tag: "Specifications",
     heading: "MeetingBoard C\n technical specifications",
     highlightLast: 2,
-    subhead: "Open a group to see the details.",
+    subhead: "Display, touch, camera and audio data for the MeetingBoard C, plus optional accessories. Expand any group.",
     columns: [
       [
         {
@@ -330,19 +330,19 @@ export const meetingboardCByod: YealinkProductData = {
       },
       {
         question: "What display technology does the MeetingBoard C use?",
-        answer: "The MeetingBoard C features a 4K zero-gap interactive panel that delivers sharp visuals and precise touch response. The high-resolution screen supports smooth writing, annotation, and multi-party collaboration. With guidance from GS IT, organizations can select the appropriate screen size to ensure optimal visibility, engagement, and performance based on meeting room dimensions.",
+        answer: "The MeetingBoard C features a 4K zero-gap interactive panel that delivers sharp visuals and precise touch response. The high-resolution screen supports smooth writing, annotation, and multi-party collaboration. GS IT checks the room size and seating layout to confirm the board will be clearly visible from every seat.",
       },
       {
         question: "What camera features are included in the Yealink MeetingBoard C?",
-        answer: "The device includes a 50 MP 4K integrated camera enhanced with AI-driven features such as auto-framing, speaker tracking, multi-focus framing, picture-in-picture, and video fence technology. These intelligent capabilities ensure participants remain clearly visible, creating a more engaging and professional hybrid meeting experience in collaborative work environments.",
+        answer: "The device includes a 50 MP 4K integrated camera enhanced with AI-driven features such as auto-framing, speaker tracking, multi-focus framing, picture-in-picture, and Video Fence. These intelligent capabilities ensure participants remain clearly visible, creating a more engaging and professional hybrid meeting experience in collaborative work environments.",
       },
       {
         question: "What processor and performance capabilities does the Yealink MeetingBoard C offer?",
-        answer: "Powered by a high-performance chipset and optimized Android 15 system, the MeetingBoard C ensures smooth application performance, responsive touch interaction, and stable video conferencing. The integrated architecture reduces latency and improves system reliability. GS IT can further optimize configurations to align with enterprise-level collaboration requirements.",
+        answer: "The MeetingBoard C runs Android 15 for apps, touch input and video calls, while a dedicated 4-core AI audio chip handles pickup, echo cancellation and noise reduction. GS IT can tune the configuration to suit enterprise collaboration requirements.",
       },
       {
         question: "Which video conferencing platforms are supported in MeetingBoard C?",
-        answer: "The MeetingBoard C supports native video conferencing applications through its Android 15 and EDLA-certified platform. With access to the Google Play Store, compatible conferencing apps such as Microsoft Teams and Zoom can be installed directly on the device, enabling meeting experiences without requiring additional external computing hardware.",
+        answer: "The MeetingBoard C supports native video conferencing applications through its Android 15 and EDLA-certified platform. With access to the Google Play Store, compatible conferencing apps such as Microsoft Teams and Zoom can be installed directly on the device, enabling meeting experiences without requiring additional external computing hardware. For Windows, add the optional OPS module or connect a laptop in BYOM mode.",
       },
       {
         question: "What is EDLA certification and why does it matter?",
@@ -362,7 +362,7 @@ export const meetingboardCByod: YealinkProductData = {
     tag: "Related products",
     heading: "Compare with\n other Yealink systems",
     highlightLast: 3,
-    subhead: "Other USB cameras and BYOD kits in the Yealink range.",
+    subhead: "Other ways to equip a room for laptop meetings, from the UVC86 PTZ camera to the SmartVision range.",
     linkLabel: "View product",
     items: [
       { title: "UVC86", image: "/assets/images/yealink/uvc86.png", href: "/store/video-conferencing-devices/yealink/yealink-uvc86" },
@@ -389,5 +389,5 @@ export const meetingboardCByod: YealinkProductData = {
       },
     ],
   },
-  enquiry: { text: "Share your details and a GS IT specialist will contact you about the MeetingBoard C, availability and an on-site demo." },
+  enquiry: { text: "Request MeetingBoard C pricing and availability, and a GS IT specialist will arrange a demo in one of your meeting rooms." },
 };

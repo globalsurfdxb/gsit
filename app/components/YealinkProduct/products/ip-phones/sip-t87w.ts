@@ -19,11 +19,11 @@ export const sipT87w: YealinkProductData = {
       { src: "/assets/images/yealink/ip-phones/sip-t87w/gallery-3.webp", alt: "Yealink SIP-T87W, image 3" },
     ],
     tag: "Prime business phone",
-    heading: "Yealink SIP-T87W\n prime business phone",
+    heading: "Yealink SIP-T87W\n Prime business phone",
     highlightLast: 3,
     description: "A prime business phone with a 7-inch adjustable touch screen, AI noise cancellation, built-in Wi-Fi 6 and Bluetooth 5.0, and 84 DSS keys, for busy executives.",
     pills: ["In stock", "T8 series", "7-inch touch"],
-    meta: [{ label: "Brand", value: "Yealink" }, { label: "Model", value: "SIP-T87W" }, { label: "Warranty", value: "Yealink manufacturer warranty" }],
+    meta: [{ label: "Brand", value: "Yealink" }, { label: "Model", value: "SIP-T87W" }, { label: "Warranty", value: "Yealink limited hardware warranty" }],
     aboutTitle: "About this item",
     about: [
       { label: "Display", text: "7-inch 800 × 480 adjustable touch screen." },
@@ -35,54 +35,54 @@ export const sipT87w: YealinkProductData = {
    },
   featuresData: {
     tag: "Features",
-    heading: "Key features of the\n SIP-T87W",
+    heading: "Key Features of the\n SIP-T87W",
     highlightLast: 1,
-    subhead: "What the SIP-T87W brings to your phone system.",
+    subhead: "Executives who handle many calls a day can manage them from one touch screen, with clear audio in busy offices.",
     data: [
       {
         icon: "TabletSmartphone",
-        title: "7-inch adjustable touch screen",
+        title: "7-Inch Adjustable Touch Screen",
         description: "800 × 480 capacitive touch screen with smartphone-style menus and an adjustable viewing angle.",
       },
       {
         icon: "AudioLines",
-        title: "AI noise cancellation",
+        title: "AI Noise Cancellation",
         description: "Yealink AI noise cancellation and Acoustic Shield keep voices clear in open offices.",
       },
       {
         icon: "Wifi",
-        title: "Built-in Wi-Fi 6 and Bluetooth",
+        title: "Built-in Wi-Fi 6 & Bluetooth",
         description: "Dual-band Wi-Fi 6 and Bluetooth 5.0 for headsets and mobile phone contact sync.",
       },
       {
         icon: "LayoutGrid",
-        title: "84 programmable keys",
-        description: "Five pages of keys, expandable to 234 with up to three colour expansion modules.",
+        title: "84 Programmable Keys",
+        description: "Five pages of keys, expanding to 234 programmable keys with up to three color expansion modules.",
       },
-      { icon: "DatabaseBackup", title: "Dual system backup", description: "A backup system image protects the phone if a firmware upgrade fails." },
+      { icon: "DatabaseBackup", title: "Dual System Backup", description: "A backup system image protects the phone if a firmware upgrade fails." },
       {
         icon: "Cpu",
-        title: "Unified T7X/T8X firmware",
+        title: "Unified T7X/T8X Firmware",
         description: "One firmware across the T73U to T77U, T85W and T87W simplifies large deployments.",
       },
     ],
   },
   storyData: {
     tag: "Overview",
-    heading: "Desk productivity\n for busy executives",
+    heading: "Call Handling\n for Busy Executives",
     highlightLast: 3,
     paragraphs: [
-      "The SIP-T87W is a 7-inch touch business phone for executives and professionals who handle many calls a day. Hall-switch handset, AI noise cancellation and built-in wireless keep the desk quiet and uncluttered, and unified firmware with the T7X series keeps deployment simple.",
-      "GS IT demos it at your office first, then installs, configures and supports it after go-live.",
+      "The SIP-T87W is a 7-inch touch business phone for executives and professionals who handle many calls a day. AI noise cancellation and built-in wireless keep calls clear and the desk uncluttered, and unified firmware with the T7X series keeps deployment simple.",
+      "GS IT programs line keys, BLF and directories so each phone is ready for users at handover.",
     ],
     image: "/assets/images/yealink/ip-phones/sip-t87w/overview.webp",
     alt: "Yealink SIP-T87W",
   },
   specsData: {
     tag: "Specifications",
-    heading: "SIP-T87W\n technical specifications",
+    heading: "SIP-T87W\n Technical Specifications",
     highlightLast: 2,
-    subhead: "Open a group to see the details.",
+    subhead: "Full specifications for the T87W, covering its touch screen, programmable keys and network connectivity.",
     columns: [
       [
         {
@@ -103,7 +103,7 @@ export const sipT87w: YealinkProductData = {
           ],
         },
         {
-          title: "Display and Indicator",
+          title: "Display & Indicator",
           rows: [
             { value: "7\" 800 x 480 capacitive adjustable touch screen" },
             { value: "LED for call and message waiting indication" },
@@ -174,7 +174,7 @@ export const sipT87w: YealinkProductData = {
       ],
       [
         {
-          title: "Feature keys",
+          title: "Feature Keys",
           rows: [
             { value: "84 one-touch DSS keys" },
             { label: "7 function keys", value: "Hold, Transfer, Message, Headset, Mute, Redial, Speakerphone" },
@@ -215,7 +215,7 @@ export const sipT87w: YealinkProductData = {
           ],
         },
         {
-          title: "Network and Security",
+          title: "Network & Security",
           rows: [
             { label: "Built-in Dual-Band Wi-Fi", value: "Network standard: IEEE802.11a/b/g/n/ac/ax; Frequency band: 2.4GHz/5.0GHz" },
             {
@@ -282,7 +282,7 @@ export const sipT87w: YealinkProductData = {
   },
   faqHeaderData: {
     tag: "FAQs",
-    heading: "SIP-T87W\n questions answered",
+    heading: "SIP-T87W\n Questions Answered",
     highlightLast: 2,
     faqData: [
       {
@@ -310,9 +310,9 @@ export const sipT87w: YealinkProductData = {
   },
   relatedData: {
     tag: "Related products",
-    heading: "Compare with\n other new Yealink phones",
+    heading: "Compare with\n Other New Yealink Phones",
     highlightLast: 4,
-    subhead: "Other new phones in the Yealink IP phone range.",
+    subhead: "Compare the T87W with other new Yealink models to find the right phone for each role in your team.",
     linkLabel: "View product",
     items: [
       { title: "SIP-T85W", image: "/assets/images/yealink/ip-phones/sip-t85w/gallery-1.webp", href: "/yealink/ip-phone/sip-t85w" },
@@ -323,5 +323,6 @@ export const sipT87w: YealinkProductData = {
       { title: "SIP-T88V Pro", image: "/assets/images/yealink/ip-phones/sip-t88v-pro/gallery-1.webp", href: "/yealink/ip-phone/sip-t88v-pro" },
     ],
   },
-  enquiry: { text: "Share your details and a GS IT specialist will contact you about the SIP-T87W, availability and a demo at your office." },
+  enquiry: { text: "A GS IT specialist will contact you with T87W pricing and stock, and can set up a phone at your office to try first." },
+  footNote: "Yealink is a trademark of Yealink Network Technology Co., Ltd.",
 };

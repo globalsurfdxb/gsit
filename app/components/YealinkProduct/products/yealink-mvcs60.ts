@@ -6,7 +6,7 @@ export const mvcs60: YealinkProductData = {
   slug: "yealink-mvcs60",
   seo: {
     title: "Buy Yealink MVC S60 Microsoft Teams Rooms System in Dubai | GS IT",
-    description: "A Microsoft Teams Rooms system for mid-sized rooms, built around the SmartVision 60 360° camera placed in the centre of the table.",
+    description: "The 10K 360° SmartVision 60 sits at the heart of this Teams Rooms system for small to medium rooms with seating on all sides.",
   },
   name: "Yealink MVC S60",
   sku: "MVC S60-C5-000",
@@ -24,13 +24,13 @@ export const mvcs60: YealinkProductData = {
     tag: "Microsoft Teams Rooms on Windows",
     heading: "Yealink MVC S60\n Teams Rooms system with a 360° camera",
     highlightLast: 7,
-    description: "A Microsoft Teams Rooms system for mid-sized rooms, built around the SmartVision 60 360° camera placed in the centre of the table.",
-    pills: ["In stock", "Teams certified", "Medium rooms"],
+    description: "The 10K 360° SmartVision 60 sits at the heart of this Teams Rooms system for small to medium rooms with seating on all sides.",
+    pills: ["In stock", "Teams certified", "Small to medium rooms"],
     meta: [
       { label: "Brand", value: "Yealink" },
       { label: "Model", value: "MVC S60" },
       { label: "Part number", value: "MVC S60-C5-000" },
-      { label: "Warranty", value: "Standard 2-year warranty" },
+      { label: "Warranty", value: "2-year limited hardware warranty" },
     ],
     aboutTitle: "About this item",
     about: [
@@ -46,44 +46,44 @@ export const mvcs60: YealinkProductData = {
     tag: "Package content",
     heading: "What comes\n in the box",
     highlightLast: 3,
-    subhead: "The MVC S60 package as supplied by GS IT. Optional items depend on the part number ordered.",
+    subhead: "The SmartVision 60 camera is supplied with an MCore Pro mini-PC, MTouch Plus panel and a RoomSensor for the space.",
     items: [
       { image: "/assets/images/yealink/products/yealink-mvcs60/box-1.png", title: "SmartVision 60 360-degree all-in-one intelligent camera" },
       { image: "/assets/images/yealink/products/yealink-mvcs60/box-2.png", title: "MCore Pro mini-PC" },
       { image: "/assets/images/yealink/products/yealink-mvcs60/box-3.png", title: "MTouch Plus touch panel" },
-      { image: "/assets/images/yealink/products/yealink-mvcs60/box-4.png", title: "RoomSensor (includes microphone and speaker system)" },
+      { image: "/assets/images/yealink/products/yealink-mvcs60/box-4.png", title: "RoomSensor for occupancy, temperature and humidity detection" },
     ],
   },
   featuresData: {
     tag: "Features",
     heading: "Key features of the\n MVC S60",
     highlightLast: 2,
-    subhead: "What the MVC S60 does in the room.",
+    subhead: "With the camera at the center of the table, every participant is in view and every voice reaches remote attendees.",
     data: [
       {
         icon: "Camera",
         title: "360-Degree All-in-One Camera",
-        description: "Captures a panoramic view of the room ensuring all participants are visible.",
+        description: "Captures a panoramic view of the room, so every participant stays visible.",
       },
-      { icon: "AudioLines", title: "AI-Powered Audio", description: "Noise reduction and echo cancellation create clear audio." },
-      { icon: "ScanFace", title: "Speaker Tracking", description: "Automatically focuses on the active speaker." },
+      { icon: "AudioLines", title: "AI-Powered Audio", description: "Noise reduction and echo cancellation keep voices clear from every seat around the table." },
+      { icon: "ScanFace", title: "Speaker Tracking", description: "Follows the active speaker automatically, so remote attendees see who is talking." },
       { icon: "Frame", title: "Auto-Framing", description: "Intelligently adjusts the camera to frame all meeting participants." },
-      { icon: "MessageSquare", title: "Cortana Voice Assistant", description: "Control your meeting with simple voice commands." },
-      { icon: "Aperture", title: "Automatic Privacy Cover", description: "Ensures visual privacy with intelligent status detection." },
+      { icon: "MessageSquare", title: "Multi-Stream IntelliFrame", description: "Shows up to four active speakers individually beside the panoramic room view." },
+      { icon: "Aperture", title: "Automatic Privacy Cover", description: "The lens cover closes automatically whenever the camera is turned off." },
       {
         icon: "Users",
         title: "Occupancy Detection",
-        description: "The RoomSensor efficiently manages light and temperature by detecting room occupancy.",
+        description: "RoomSensor reports occupancy, temperature and humidity, and wakes the room.",
       },
       {
         icon: "Cpu",
         title: "Powerful Performance",
-        description: "MCore Pro Mini-PC is equipped with a powerful 11th Gen Intel Core i5 processor for high-performance processing.",
+        description: "The MCore Pro mini-PC runs Teams Rooms on an 11th Gen Intel Core i5 processor.",
       },
       {
         icon: "TabletSmartphone",
         title: "Intuitive Control",
-        description: "The MTouchPlus Touch Console, with its 11.6-inch touchscreen panel offers intuitive meeting control.",
+        description: "The 11.6-inch MTouch Plus console joins meetings and controls the camera.",
       },
     ],
   },
@@ -92,8 +92,8 @@ export const mvcs60: YealinkProductData = {
     heading: "Hybrid meetings\n around a 360° camera",
     highlightLast: 4,
     paragraphs: [
-      "The Yealink MVC S60 is a complete Microsoft Teams Rooms system crafted for small to medium sized meeting rooms, elevating collaboration in the hybrid workplace.",
-      "GS IT demos it in your own room first, then installs, configures and supports it after go-live.",
+      "The Yealink MVC S60 is a complete Microsoft Teams Rooms system for small to medium meeting rooms, with a 360° camera at the center of the table.",
+      "Placement matters with a 360° camera, so GS IT plans the table position and cable route for the SmartVision 60 during the room survey.",
     ],
     image: "/assets/images/yealink/products/yealink-mvcs60/overview.png",
     alt: "Yealink MVC S60 in a meeting room",
@@ -102,7 +102,7 @@ export const mvcs60: YealinkProductData = {
     tag: "Specifications",
     heading: "MVC S60\n technical specifications",
     highlightLast: 2,
-    subhead: "Open a group to see the details.",
+    subhead: "Datasheet figures are split by component, from the 360° camera to the mini-PC. Expand a group to read it.",
     columns: [
       [
         {
@@ -194,11 +194,11 @@ export const mvcs60: YealinkProductData = {
     faqData: [
       {
         question: "How is the Yealink MVC S60 connected?",
-        answer: "A single CAT5e cable for both data and power supply across the conference table and Mini PC. agement Platform.",
+        answer: "The SmartVision 60 connects to the MCore Pro mini-PC with a single CAT5e cable that carries both data and power across the table.",
       },
       {
         question: "What mounting options are available for the Yealink MVC S60?",
-        answer: "The Mcore Pro and MTouch Plus can be simply placed on the desktop, fixed to the desktop, or mounted on the wall. The camera can be placed on or fixed to the table. RoomSensor can be mounted on the ceiling or on the wall.",
+        answer: "The MCore Pro and MTouch Plus can be simply placed on the desktop, fixed to the desktop, or mounted on the wall. The camera can be placed on or fixed to the table. RoomSensor can be mounted on the ceiling or on the wall.",
       },
       {
         question: "What is the role of RoomSensor?",
@@ -206,7 +206,7 @@ export const mvcs60: YealinkProductData = {
       },
       {
         question: "How does the MTouch Plus provide better control over meetings?",
-        answer: "With the MTouch Plus touch console, the user gets intuitive control over various functions, allowing them to manage meetings efficiently, adjust settings and share content easy.",
+        answer: "With the MTouch Plus touch console, the user gets intuitive control over various functions, allowing them to manage meetings efficiently, adjust settings and share content easily.",
       },
       {
         question: "Is it easy to manage the Yealink MVC S60?",
@@ -222,7 +222,7 @@ export const mvcs60: YealinkProductData = {
     tag: "Related products",
     heading: "Compare with\n other Yealink systems",
     highlightLast: 3,
-    subhead: "Nearby room sizes in the Yealink Teams Rooms range.",
+    subhead: "Front-of-room alternatives to a center-table camera, from the A30 and A40 to the MVC S50 and S80.",
     linkLabel: "View product",
     items: [
       {
@@ -257,5 +257,5 @@ export const mvcs60: YealinkProductData = {
       },
     ],
   },
-  enquiry: { text: "Share your details and a GS IT specialist will contact you about the MVC S60, availability and an on-site demo." },
+  enquiry: { text: "Interested in a center-of-table setup? Send your details for MVC S60 pricing, availability and an on-site demo." },
 };

@@ -22,7 +22,7 @@ export const bannerData = {
   heading: "Yealink Video Conferencing\nSolutions in Dubai",
   highlightLast: 3,
   description:
-    "Video bars, Teams Rooms and Zoom Rooms kits, USB cameras and collaboration displays for every room size. GS IT supplies, installs and supports the full Yealink video range, and demos it in your own room before you buy.",
+    "Video bars, Teams Rooms and Zoom Rooms kits, USB cameras and collaboration displays for every room size. GS IT supplies and installs the full Yealink video range across the UAE, with ongoing support after go-live.",
   backgroundImage: `/assets/images/yealink-video-conferencing/banner.jpeg`,
   mobbanner: `/assets/images/yealink-video-conferencing/banner.jpeg`,
   buttons: [
@@ -39,7 +39,7 @@ export const bannerData = {
 
 export const waysData = {
   tag: "How Yealink rooms work",
-  heading: "Three ways to run\n a Yealink meeting room",
+  heading: "Three Ways to Run\n a Yealink Meeting Room",
   highlightLast: 4,
   subhead:
     "The right setup depends on how the room meets: one platform every day, a large room that needs separate cameras and microphones, or guests who bring their own meetings.",
@@ -65,7 +65,7 @@ export const waysData = {
         "Works with Teams, Zoom, Webex and others",
         "Lower cost per room",
         "Huddle rooms and shared spaces",
-        "MeetingBoard C BYOD: an interactive display your laptop drives",
+        "MeetingBoard C: a touch display for laptop-led meetings",
       ],
     },
   ],
@@ -104,7 +104,7 @@ const products: CatalogueProduct[] = listed
 
 export const catalogueData = {
   tag: "Yealink video conferencing range",
-  heading: "Yealink video conferencing\n product range",
+  heading: "Yealink Video Conferencing\n Product Range",
   highlightLast: 2,
   subhead: "Every system below is available through GS IT. Not sure which fits? We confirm it during the room survey and demo.",
   filters: {
@@ -126,12 +126,12 @@ export const catalogueData = {
 
 export const featuresData = {
   tag: "Key features",
-  heading: "Enterprise features,\n at value-for-money pricing",
+  heading: "Enterprise Features\n at Value-for-Money Pricing",
   highlightLast: 3,
   subhead: "What Yealink video systems have in common, from a USB camera in a huddle room to a multi-camera boardroom.",
   data: [
-    { icon: "Video", title: "Sharp video, up to 4K", description: "4K cameras across the range, with wide-angle lenses for small rooms and optical zoom for longer tables." },
-    { icon: "ScanFace", title: "AI framing and speaker tracking", description: "Cameras frame the group automatically and follow whoever is speaking, so remote attendees see faces, not an empty table." },
+    { icon: "Video", title: "Sharp video, up to 4K", description: "4K cameras on most models, with wide-angle lenses for small rooms and optical zoom for longer tables." },
+    { icon: "ScanFace", title: "AI framing and speaker tracking", description: "Most cameras frame the group automatically and follow whoever is speaking, so remote attendees see faces, not an empty table." },
     { icon: "AudioLines", title: "AI noise reduction", description: "Microphone arrays with AI noise suppression cut keyboard, paper and room noise, and full-duplex audio keeps conversation natural." },
     { icon: "MonitorPlay", title: "One-tap join", description: "A touch panel on the table shows the day's meetings. Tap once to join a Teams or Zoom call, share content or control the camera." },
     { icon: "Laptop", title: "Bring your own meeting", description: "BYOD models and editions let a laptop use the room camera and audio for any platform, including a client's Webex or Google Meet." },
@@ -141,7 +141,7 @@ export const featuresData = {
 
 export const procedureData = {
   tag: "Deployment procedure",
-  heading: "See it working in your room\n before you buy anything",
+  heading: "See It Working in Your Room\n Before You Buy Anything",
   highlightLast: 4,
   subhead: "Procurement starts only after you have seen the demo and agreed the proposal.",
   data: [
@@ -149,13 +149,13 @@ export const procedureData = {
     { title: "On-site demo", text: "A working Yealink system in your room, on your Teams or Zoom account.", highlight: true },
     { title: "Proposal", text: "System per room, scope and timeline. Procurement begins only on your approval." },
     { title: "Installation", text: "Mounting, cabling, room accounts, panels and network, then testing." },
-    { title: "Handover and support", text: "User walkthrough, documentation and ongoing support." },
+    { title: "Handover and support", text: "User walkthrough, documentation and optional AMC support." },
   ],
 };
 
 export const faqHeaderData = {
   tag: "FAQs",
-  heading: "Yealink video conferencing\n questions answered",
+  heading: "Yealink Video Conferencing\n Questions Answered",
   highlightLast: 2,
   faqData: [
     {
@@ -164,7 +164,7 @@ export const faqHeaderData = {
     },
     {
       question: "Which Yealink system is right for my room size?",
-      answer: "Huddle rooms usually suit a USB video bar or an MVC340. Small and medium rooms suit a MeetingBar or an MVC S40 to S60. Large rooms and boardrooms suit the MVC S80, S90, S98 or MVC940, or the ZVC S90 for Zoom. Use the filters above, and we confirm the fit during the room survey.",
+      answer: "Huddle rooms usually suit a USB video bar or a MeetingBar A10. Small and medium rooms suit a MeetingBar or an MVC S40 to S60. Large rooms and boardrooms suit the MVC S80 or S90, the MeetingBar A50 or a MeetingBoard Pro. Use the filters above, and we confirm the fit during the room survey.",
     },
     {
       question: "Can Yealink rooms join calls on platforms other than Teams and Zoom?",
@@ -180,14 +180,14 @@ export const faqHeaderData = {
     },
     {
       question: "Is GS IT an authorized Yealink partner in Dubai?",
-      answer: "Yes. GS IT is a Yealink Gold Video Conferencing Partner for 2026. We supply genuine Yealink products with manufacturer warranty, and install and support them across the UAE.",
+      answer: "Yes. GS IT is a Yealink Gold Video Conferencing Partner for 2026. We supply genuine Yealink products with a 2-year limited hardware warranty, install them across the UAE, and offer ongoing support under an optional maintenance contract.",
     },
   ],
 };
 
 export const ctaData = {
   tag: "Get started",
-  heading: "Book a Yealink demo\n in your own meeting room",
+  heading: "Book a Yealink Demo\n in Your Own Meeting Room",
   highlightLast: 4,
   image: `${IMG}/mvc-s90.png`,
   steps: [

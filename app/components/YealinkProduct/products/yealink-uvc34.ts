@@ -6,7 +6,7 @@ export const uvc34: YealinkProductData = {
   slug: "yealink-uvc34",
   seo: {
     title: "Yealink UVC34 USB Video Bar Dubai | GS IT",
-    description: "An all-in-one USB video bar with a 4K 120° camera, 8-mic array and electric lens cap, for small and huddle rooms.",
+    description: "A compact USB video bar for small and huddle rooms, with a 4K 120° camera, an 8-mic array and an electric lens cap for privacy.",
   },
   name: "Yealink UVC34",
   image: "/assets/images/yealink/uvc34.png",
@@ -21,9 +21,9 @@ export const uvc34: YealinkProductData = {
     tag: "All-in-one USB video bar",
     heading: "Yealink UVC34\n USB video bar for huddle rooms",
     highlightLast: 6,
-    description: "An all-in-one USB video bar with a 4K 120° camera, 8-mic array and electric lens cap, for small and huddle rooms.",
+    description: "A compact USB video bar for small and huddle rooms, with a 4K 120° camera, an 8-mic array and an electric lens cap for privacy.",
     pills: ["In stock", "USB video bar", "Small and huddle rooms"],
-    meta: [{ label: "Brand", value: "Yealink" }, { label: "Model", value: "UVC34" }, { label: "Warranty", value: "Standard 2-year warranty" }],
+    meta: [{ label: "Brand", value: "Yealink" }, { label: "Model", value: "UVC34" }, { label: "Warranty", value: "2-year limited hardware warranty" }],
     aboutTitle: "About this item",
     about: [
       { label: "Setup", text: "plug-and-play over USB." },
@@ -38,14 +38,14 @@ export const uvc34: YealinkProductData = {
     tag: "Features",
     heading: "Key features of the\n UVC34",
     highlightLast: 1,
-    subhead: "What the UVC34 does in the room.",
+    subhead: "A single USB connection turns any huddle room into a professional video room, with any laptop and any meeting platform.",
     data: [
-      { icon: "Camera", title: "4K Ultra-HD Camera", description: "Delivers incredible image detail and clarity." },
-      { icon: "ScanEye", title: "120° Super-Wide-Angle Lens", description: "Captures everyone in the room without adjustments." },
-      { icon: "Frame", title: "Auto-Framing", description: "Intelligently puts meeting participants in the perfect frame." },
-      { icon: "AudioLines", title: "Yealink Noise Proof Technology", description: "Minimizes distractions for clear audio." },
-      { icon: "Mic", title: "Built-in 8 MEMS Microphone Array", description: "Provides precise voice pickup." },
-      { icon: "Aperture", title: "Electric Lens Cap", description: "Automatically closes for privacy." },
+      { icon: "Camera", title: "4K Ultra-HD Camera", description: "Captures sharp 4K video, with 5× digital zoom to bring the far side of the table closer." },
+      { icon: "ScanEye", title: "120° Super-Wide-Angle Lens", description: "A 120° super-wide lens takes in everyone at a huddle table without moving the camera." },
+      { icon: "Frame", title: "Auto-Framing", description: "Frames the group automatically as people sit down, move or leave the table." },
+      { icon: "AudioLines", title: "Yealink Noise Proof Technology", description: "Filters out keyboard clicks and room noise, so remote attendees hear only the speaker." },
+      { icon: "Mic", title: "Built-in 8 MEMS Microphone Array", description: "Eight MEMS microphones pick up voices clearly from anywhere within 5 m of the bar." },
+      { icon: "Aperture", title: "Electric Lens Cap", description: "The electric lens cap closes automatically when the camera is not in use." },
     ],
   },
   storyData: {
@@ -53,8 +53,8 @@ export const uvc34: YealinkProductData = {
     heading: "Huddle room meetings\n in a small package",
     highlightLast: 4,
     paragraphs: [
-      "The Yealink UVC34 is designed to bring exceptional video and audio quality to small meeting rooms and huddle spaces. Its all-in-one design delivers a powerful communication hub for clear and focused collaboration.",
-      "GS IT demos it in your own room first, then installs, configures and supports it after go-live.",
+      "The Yealink UVC34 brings 4K video, an 8-mic array and an electric lens cap to small meeting rooms and huddle spaces, in one USB bar that plugs into any laptop and works with any meeting platform.",
+      "Setup takes little time: GS IT mounts the bar, checks it with your meeting platform and enrolls it in Yealink device management.",
     ],
     image: "/assets/images/yealink/products/yealink-uvc34/overview.png",
     alt: "Yealink UVC34 in a meeting room",
@@ -63,7 +63,7 @@ export const uvc34: YealinkProductData = {
     tag: "Specifications",
     heading: "UVC34\n technical specifications",
     highlightLast: 2,
-    subhead: "Open a group to see the details.",
+    subhead: "System requirements, compatibility and AI technologies are covered with the camera data. Expand a group.",
     columns: [
       [
         {
@@ -158,18 +158,18 @@ export const uvc34: YealinkProductData = {
     heading: "UVC34\n questions answered",
     highlightLast: 2,
     faqData: [
-      { question: "What are the mounting options for the UVC34?", answer: "It can be hung on a TV or monitor for a remote working experience." },
+      { question: "What are the mounting options for the UVC34?", answer: "It mounts on top of a TV or monitor, or on a wall, using the included bracket." },
       {
-        question: "What makes the microphone/camera capabilities of Yealink UVC34 USB Video Bar stand out?",
-        answer: "It features AI-powered auto framing, face enhancement and noise proof technologies for clear audio/video output.",
+        question: "What AI features do the UVC34's camera and microphones offer?",
+        answer: "AI auto framing and face enhancement improve the video, while Yealink Noise Proof Technology keeps the audio clear.",
       },
       {
-        question: "Are UVC34 USB Video Bar space-efficient?",
-        answer: "Yes, the all-in-one design and reduced cable clutter with USB plug-and-play, built-in Wi-Fi and Bluetooth project space-efficiency.",
+        question: "Is the UVC34 space-efficient?",
+        answer: "Yes. Its all-in-one design, single USB connection, and built-in Wi-Fi and Bluetooth keep cables and clutter to a minimum.",
       },
       {
         question: "How is the system managed and updated?",
-        answer: "The system is managed, and updates are accessed through Yealink Device Management Platform.",
+        answer: "The system is managed and updated through the Yealink Device Management Platform.",
       },
       {
         question: "What is the significance of the built-in Wi-Fi of UVC34?",
@@ -185,7 +185,7 @@ export const uvc34: YealinkProductData = {
     tag: "Related products",
     heading: "Compare with\n other Yealink systems",
     highlightLast: 3,
-    subhead: "Other USB cameras and BYOD kits in the Yealink range.",
+    subhead: "Step up from the UVC34 with the UVC40 E2, the A25-BYOM or a SmartVision camera for bigger spaces.",
     linkLabel: "View product",
     items: [
       { title: "UVC40 E2", image: "/assets/images/yealink/uvc40-e2.png", href: "/store/video-conferencing-devices/yealink/yealink-uvc40-e2" },
@@ -212,5 +212,5 @@ export const uvc34: YealinkProductData = {
       { title: "UVC86", image: "/assets/images/yealink/uvc86.png", href: "/store/video-conferencing-devices/yealink/yealink-uvc86" },
     ],
   },
-  enquiry: { text: "Share your details and a GS IT specialist will contact you about the UVC34, availability and an on-site demo." },
+  enquiry: { text: "UVC34 pricing, stock and short demos in your huddle rooms are all available on request. Share your details." },
 };

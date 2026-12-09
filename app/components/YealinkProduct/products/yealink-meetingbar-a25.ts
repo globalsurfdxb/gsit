@@ -6,11 +6,11 @@ export const meetingbarA25: YealinkProductData = {
   slug: "yealink-meetingbar-a25",
   seo: {
     title: "Yealink MeetingBar A25 Dubai | Small Room Video Bar | GS IT",
-    description: "An all-in-one Android video bar with a 151° triple-lens 4K camera, 8-mic array and 10 W speaker, running Microsoft Teams Rooms natively.",
+    description: "A triple-lens 4K camera with a 151° view, an 8-mic array and a 10 W speaker, with AI auto-framing and speaker tracking for small and focus rooms.",
   },
   name: "Yealink MeetingBar A25",
   image: "/assets/images/yealink/products/yealink-meetingbar-a25/gallery-1.jpg",
-  listing: {  disable: false, order: 20, tag: "Android video bar", text: "All-in-one Android video bar for small to medium rooms.", image: "/assets/images/yealink/meetingbar-a25.jpg", platforms: ["teams"], rooms: ["small", "medium"] },
+  listing: {  disable: false, order: 20, tag: "Android video bar", text: "Triple-lens Android video bar for small and focus rooms.", image: "/assets/images/yealink/meetingbar-a25.jpg", platforms: ["teams"], rooms: ["small", "medium"] },
   heroData: {
     crumbs: [...storeCrumbs, { label: "MeetingBar A25" }],
     gallery: [
@@ -19,15 +19,15 @@ export const meetingbarA25: YealinkProductData = {
       { src: "/assets/images/yealink/products/yealink-meetingbar-a25/gallery-3.jpg", alt: "Yealink MeetingBar A25, image 3" },
       { src: "/assets/images/yealink/products/yealink-meetingbar-a25/gallery-4.jpg", alt: "Yealink MeetingBar A25, image 4" },
     ],
-    tag: "Microsoft Teams Rooms on Android",
+    tag: "Android video bar for Teams and Zoom",
     heading: "Yealink MeetingBar A25\n video bar for small and focus rooms",
     highlightLast: 7,
-    description: "An all-in-one Android video bar with a 151° triple-lens 4K camera, 8-mic array and 10 W speaker, running Microsoft Teams Rooms natively.",
-    pills: ["In stock", "Teams certified", "Small and focus rooms"],
+    description: "A triple-lens 4K camera with a 151° view, an 8-mic array and a 10 W speaker, with AI auto-framing and speaker tracking for small and focus rooms.",
+    pills: ["In stock", "Teams and Zoom certified", "Small and focus rooms"],
     meta: [
       { label: "Brand", value: "Yealink" },
       { label: "Model", value: "MeetingBar A25" },
-      { label: "Warranty", value: "2-Year Limited Hardware Warranty" },
+      { label: "Warranty", value: "2-year limited hardware warranty" },
     ],
     aboutTitle: "About this item",
     about: [
@@ -35,7 +35,7 @@ export const meetingbarA25: YealinkProductData = {
       { label: "Camera", text: "ultra-wide 4K camera with a 151° field of view." },
       { label: "Video intelligence", text: "IntelliFocus, auto framing, speaker tracking and picture-in-picture." },
       { label: "Audio", text: "8-MEMS microphone array with full-duplex audio and AI noise cancellation." },
-      { label: "Platform", text: "native Microsoft Teams Rooms on Android, managed from the Teams Admin Center." },
+      { label: "Platforms", text: "native Microsoft Teams Rooms or Zoom Rooms, managed from the Teams Admin Center or Zoom." },
     ],
     buttons: heroButtons,
   },
@@ -43,20 +43,20 @@ export const meetingbarA25: YealinkProductData = {
     tag: "Package content",
     heading: "What comes\n in the box",
     highlightLast: 3,
-    subhead: "The MeetingBar A25 package as supplied by GS IT. Optional items depend on the part number ordered.",
+    subhead: "Every A25 box holds the bar, power adapter and wall mount. The part number decides whether a VCR11 remote or a CTP25 panel is added.",
     items: [
       { image: "/assets/images/yealink/products/yealink-meetingbar-a25/box-1.jpg", title: "MeetingBar A25" },
       { image: "/assets/images/yealink/products/yealink-meetingbar-a25/box-2.jpg", title: "Power Adapter" },
       { image: "/assets/images/yealink/products/yealink-meetingbar-a25/box-3.jpg", title: "Wall mount" },
-      { image: "/assets/images/yealink/products/yealink-meetingbar-a25/box-4.jpg", title: "VCR11 Remote + USB (Optional with A25-010)" },
-      { image: "/assets/images/yealink/products/yealink-meetingbar-a25/box-5.png", title: "CTP25 Touch Panel Optional with A25-031)" },
+      { image: "/assets/images/yealink/products/yealink-meetingbar-a25/box-4.jpg", title: "VCR11 Remote + USB (included with A25-010)" },
+      { image: "/assets/images/yealink/products/yealink-meetingbar-a25/box-5.png", title: "CTP25 Touch Panel (included with A25-031)" },
     ],
   },
   platformData: {
     tag: "Platform compatibility",
     heading: "Native Teams or Zoom,\n managed centrally",
     highlightLast: 2,
-    subhead: "How the MeetingBar A25 works with each meeting platform.",
+    subhead: "Admin portals differ by platform, so the table shows where IT manages the A25 for Teams Rooms and for Zoom Rooms.",
     items: [
       {
         platform: "Microsoft Teams",
@@ -75,18 +75,18 @@ export const meetingbarA25: YealinkProductData = {
     tag: "Features",
     heading: "Key features of the\n MeetingBar A25",
     highlightLast: 2,
-    subhead: "What the MeetingBar A25 does in the room.",
+    subhead: "Everything a clear video call requires fits into one compact bar, freeing space in small rooms for the people using them.",
     data: [
       { icon: "ScanEye", title: "151° HFOV", description: "Ultra-wide 151° view captures all participants clearly in compact meeting rooms." },
-      { icon: "Camera", title: "Triple 4K Lenses", description: "Three 4K lenses deliver sharp, distortion-free video with intelligent framing." },
-      { icon: "Aperture", title: "Electric Privacy Shutter", description: "Motorized shutters ensure camera privacy and security when not in use." },
+      { icon: "Camera", title: "Triple 4K Lenses", description: "Three 4K lenses combine wide coverage with close-ups of each speaker." },
+      { icon: "Aperture", title: "Electric Privacy Shutter", description: "A motorized shutter covers the lenses whenever the camera is off." },
       {
         icon: "Mic",
         title: "8 MEMS Mic Array",
         description: "Built-in 8-MEMS microphones capture voices accurately for natural room conversations.",
       },
       { icon: "Speaker", title: "Built-in 10W Speaker", description: "Integrated 10W speaker delivers clear, balanced audio for small spaces." },
-      { icon: "Radar", title: "5M Pickup Range", description: "Far-field voice pickup up to 5 meters ensures every participant is heard clearly." },
+      { icon: "Radar", title: "5M Pickup Range", description: "Picks up voices up to 5 m away, covering the whole table in a focus room." },
       {
         icon: "AudioLines",
         title: "AI Noise Cancellation",
@@ -104,8 +104,8 @@ export const meetingbarA25: YealinkProductData = {
     heading: "Video meetings\n for small and focus rooms",
     highlightLast: 5,
     paragraphs: [
-      "Yealink MeetingBar A25 is an all-in-one video collaboration bar designed for small and focus meeting rooms. It features a 4K ultra-wide AI camera with auto-framing and speaker tracking. An integrated 8-MEMS microphone array with AI noise cancellation ensures clear audio. With built-in speakers, simple single-cable deployment, native Microsoft Teams or Zoom Rooms support, and BYOD USB mode. It delivers a secure, intelligent, and easy-to-manage meeting solution for modern workplaces.",
-      "GS IT demos it in your own room first, then installs, configures and supports it after go-live.",
+      "Yealink MeetingBar A25 is an all-in-one video collaboration bar designed for small and focus meeting rooms. It features a 4K ultra-wide AI camera with auto-framing and speaker tracking. An integrated 8-MEMS microphone array with AI noise cancellation keeps audio clear. It runs Microsoft Teams Rooms or Zoom Rooms natively, switches to BYOD USB mode for other platforms, and is managed centrally from the Teams Admin Center or Zoom.",
+      "In focus rooms where space is tight, GS IT advises on screen height and bar placement so the 151° view covers every seat.",
     ],
     image: "/assets/images/yealink/products/yealink-meetingbar-a25/overview.jpg",
     alt: "Yealink MeetingBar A25 in a meeting room",
@@ -114,7 +114,7 @@ export const meetingbarA25: YealinkProductData = {
     tag: "Specifications",
     heading: "MeetingBar A25\n technical specifications",
     highlightLast: 2,
-    subhead: "Open a group to see the details.",
+    subhead: "Camera, audio, codec, security and installation data for the A25, as Yealink publishes it. Expand any group.",
     columns: [
       [
         { title: "Operating System", rows: [{ value: "Android 13" }, { value: "Based on Microsoft Device Ecosystem Platform (MDEP)" }] },
@@ -310,7 +310,7 @@ export const meetingbarA25: YealinkProductData = {
             { label: "Standard", value: "2-year limited hardware warranty included" },
             { label: "Extended", value: "Additional extended warranties are available at the time of hardware purchase. Contact your reseller." },
             {
-              value: "Yealink MeetingBar A25 is an all-in-one video collaboration bar designed specifically for small and focus meeting rooms. It features a 4K ultra-wide AI camera, intelligent auto framing and speaker tracking, and an integrated 8-MEMS microphone array with AI noise cancellation. With built-in speakers, simplified single-cable deployment, and native Microsoft Teams Rooms on Android, it delivers a secure, intelligent, and easy-to-manage meeting solution for modern workplaces.",
+              value: "Yealink MeetingBar A25 is an all-in-one video collaboration bar designed specifically for small and focus meeting rooms. It features a 4K ultra-wide AI camera, intelligent auto framing and speaker tracking, and an integrated 8-MEMS microphone array with AI noise cancellation. With built-in speakers, simplified single-cable deployment, and native Android video bar for Teams and Zoom, it delivers a secure, intelligent, and easy-to-manage meeting solution for modern workplaces.",
             },
           ],
         },
@@ -324,19 +324,19 @@ export const meetingbarA25: YealinkProductData = {
     faqData: [
       {
         question: "What is the Yealink MeetingBar A25?",
-        answer: "Yealink MeetingBar A25 is an all-in-one video collaboration bar designed for focus rooms. It features a triple-camera system with a 151° ultra-wide field of view, an integrated speaker, and an 8-MEMS microphone array with intelligent noise reduction for clear audio. Built on Android 13, it supports future upgrades and Microsoft MDEP for enhanced security and simplified deployment. Direct CTP25 connectivity enables quick and convenient meeting login.",
+        answer: "Yealink MeetingBar A25 is an all-in-one video collaboration bar designed for small and focus rooms. It features a triple-camera system with a 151° ultra-wide field of view, an integrated speaker, and an 8-MEMS microphone array with intelligent noise reduction for clear audio. Built on Android 13, it supports future upgrades and Microsoft MDEP for enhanced security and simplified deployment. Direct CTP25 connectivity enables quick and convenient meeting login.",
       },
       {
         question: "How many people can the Yealink MeetingBar A25 support?",
-        answer: "The Yealink MeetingBar A25 is ideal for small meeting spaces and can comfortably accommodate up to five participants. Its ultra-wide camera captures the full room, while the wide-range audio system ensures every participant is heard clearly. This makes it well suited for huddle rooms, one-on-one meetings, and small team collaborations. The device is optimized to maintain clarity even when participants are seated close together.",
+        answer: "The Yealink MeetingBar A25 is ideal for small and focus meeting rooms and can comfortably accommodate up to five participants. Its ultra-wide camera captures the full room, while the wide-range audio system ensures every participant is heard clearly. The device is optimized to maintain clarity even when participants are seated close together.",
       },
       {
         question: "Which platform does Yealink MeetingBar A25 support?",
         answer: "Yealink MeetingBar A25 is an Android-based device that natively runs Microsoft Teams Rooms. It also supports Zoom Rooms for dedicated Zoom deployments. In addition, BYOD mode allows the A25 to function as a USB video and audio peripheral for third-party applications such as Webex or Google Meet. This flexibility supports mixed-platform and hybrid work environments.",
       },
       {
-        question: "What camera features does the A25 offer?",
-        answer: "Equipped with a triple-eye camera system featuring three 4K lenses and a 151° ultra-wide field of view, the A25 delivers clear and distortion-free video. AI-powered auto-framing ensures all participants remain visible throughout the meeting. Speaker tracking intelligently focuses on the active speaker to create a more engaging experience. These features reduce the need for manual camera control.",
+        question: "What camera and AI tracking features does the A25 offer?",
+        answer: "Equipped with a triple-eye camera system featuring three 4K lenses and a 151° ultra-wide field of view, the A25 delivers clear video. AI-powered auto-framing ensures all participants remain visible throughout the meeting. Speaker tracking intelligently focuses on the active speaker to create a more engaging experience. These features reduce the need for manual camera control.",
       },
       {
         question: "Can the device be managed remotely?",
@@ -344,19 +344,11 @@ export const meetingbarA25: YealinkProductData = {
       },
       {
         question: "What room size is Yealink MeetingBar A25 designed for?",
-        answer: "The A25 is designed specifically for small and focus meeting rooms, huddle spaces, and compact collaboration areas. Its camera field of view and audio pickup range are optimized for close-range seating layouts. This ensures consistent performance without adding unnecessary complexity to space.",
+        answer: "The A25 is designed specifically for small and focus meeting rooms, huddle spaces, and compact collaboration areas. Its camera field of view and audio pickup range are optimized for close-range seating layouts. This ensures consistent performance without adding unnecessary complexity to the room.",
       },
       {
         question: "What is the audio range for Yealink MeetingBar A25?",
         answer: "With an integrated 8-microphone array, the MeetingBar A25 captures voices clearly across a range of up to 5 meters. Advanced AI noise cancellation filters out background sounds, ensuring that every participant’s voice is crisp and intelligible, even in rooms with reflective surfaces or moderate ambient noise. This ensures natural and clear conversations for all participants. The audio system is optimized for small rooms without external microphones.",
-      },
-      {
-        question: "Does Yealink MeetingBar A25 have AI tracking?",
-        answer: "Yes, the MeetingBar A25 uses AI-driven video intelligence to enhance meeting interactions. Auto-framing keeps all participants in view, while speaker tracking dynamically focuses on the person speaking. These features create a smooth, professional experience without requiring manual camera adjustments.",
-      },
-      {
-        question: "How is Yealink MeetingBar A25 managed?",
-        answer: "Device management is handled through Microsoft Teams Admin Center or Yealink’s cloud management service. IT administrators can monitor device health, push updates, troubleshoot remotely, and enforce policies, streamlining management, and reduce downtime across multiple devices.",
       },
       {
         question: "Can I see the MeetingBar A25 before buying?",
@@ -368,7 +360,7 @@ export const meetingbarA25: YealinkProductData = {
     tag: "Related products",
     heading: "Compare with\n other Yealink systems",
     highlightLast: 3,
-    subhead: "Nearby room sizes in the Yealink Teams Rooms range.",
+    subhead: "Smaller and larger alternatives to the A25, including the MVC S40 and S50 Teams Rooms systems.",
     linkLabel: "View product",
     items: [
       { title: "MVC S40", image: "/assets/images/yealink/mvc-s40.jpg", href: "/store/video-conferencing-devices/yealink/yealink-mvcs40" },
@@ -399,5 +391,5 @@ export const meetingbarA25: YealinkProductData = {
       },
     ],
   },
-  enquiry: { text: "Share your details and a GS IT specialist will contact you about the MeetingBar A25, availability and an on-site demo." },
+  enquiry: { text: "For a quote or an on-site demo of the MeetingBar A25 in one of your focus rooms, send your details and GS IT will contact you." },
 };

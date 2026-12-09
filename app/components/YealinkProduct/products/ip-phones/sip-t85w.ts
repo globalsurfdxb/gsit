@@ -6,11 +6,11 @@ export const sipT85w: YealinkProductData = {
   slug: "sip-t85w",
   seo: {
     title: "Yealink SIP-T85W IP Phone Dubai | Prime Business Phone | GS IT",
-    description: "A prime business phone with an adjustable 5.5-inch colour screen, 12 LED line keys, AI noise cancellation, and built-in Wi-Fi 6 and Bluetooth 5.0.",
+    description: "A prime business phone with an adjustable 5.5-inch color screen, 12 LED line keys, AI noise cancellation, and built-in Wi-Fi 6 and Bluetooth 5.0.",
   },
   name: "Yealink SIP-T85W",
   image: "/assets/images/yealink/ip-phones/sip-t85w/gallery-1.webp",
-  phoneListing: { disable: false, order: 50, series: "t8", features: ["wifi", "bt"], tag: "T8 series", text: "Prime business phone with 5.5-inch colour screen and 12 line keys.", pills: ["5.5-inch colour", "Wi-Fi 6"], bestFor: "assistants and receptionists" },
+  phoneListing: { disable: false, order: 50, series: "t8", features: ["wifi", "bt"], tag: "T8 series", text: "Prime business phone with 5.5-inch color screen and 12 line keys.", pills: ["5.5-inch color", "Wi-Fi 6"], bestFor: "assistants and receptionists" },
   heroData: {
     crumbs: [...ipPhoneCrumbs, { label: "SIP-T85W" }],
     gallery: [
@@ -19,14 +19,14 @@ export const sipT85w: YealinkProductData = {
       { src: "/assets/images/yealink/ip-phones/sip-t85w/gallery-3.webp", alt: "Yealink SIP-T85W, image 3" },
     ],
     tag: "Prime business phone",
-    heading: "Yealink SIP-T85W\n prime business phone",
+    heading: "Yealink SIP-T85W\n Prime business phone",
     highlightLast: 3,
-    description: "A prime business phone with an adjustable 5.5-inch colour screen, 12 LED line keys, AI noise cancellation, and built-in Wi-Fi 6 and Bluetooth 5.0.",
-    pills: ["In stock", "T8 series", "5.5-inch colour"],
-    meta: [{ label: "Brand", value: "Yealink" }, { label: "Model", value: "SIP-T85W" }, { label: "Warranty", value: "Yealink manufacturer warranty" }],
+    description: "A prime business phone with an adjustable 5.5-inch color screen, 12 LED line keys, AI noise cancellation, and built-in Wi-Fi 6 and Bluetooth 5.0.",
+    pills: ["In stock", "T8 series", "5.5-inch color"],
+    meta: [{ label: "Brand", value: "Yealink" }, { label: "Model", value: "SIP-T85W" }, { label: "Warranty", value: "Yealink limited hardware warranty" }],
     aboutTitle: "About this item",
     about: [
-      { label: "Display", text: "5.5-inch 960 × 480 adjustable colour screen." },
+      { label: "Display", text: "5.5-inch 960 × 480 adjustable color screen." },
       { label: "Keys", text: "12 LED line keys, up to 60 DSS keys over 5 pages." },
       { label: "Connectivity", text: "Wi-Fi 6, Bluetooth 5.0, dual Gigabit Ethernet, two USB ports." },
       { label: "Audio", text: "HD voice with AI noise cancellation." },
@@ -35,46 +35,46 @@ export const sipT85w: YealinkProductData = {
    },
   featuresData: {
     tag: "Features",
-    heading: "Key features of the\n SIP-T85W",
+    heading: "Key Features of the\n SIP-T85W",
     highlightLast: 1,
-    subhead: "What the SIP-T85W brings to your phone system.",
+    subhead: "Receptionists and assistants can see the status of many lines at once and answer calls quickly at a busy front desk.",
     data: [
       {
         icon: "Monitor",
-        title: "5.5-inch adjustable colour screen",
-        description: "960 × 480 colour display that tilts to a comfortable viewing angle.",
+        title: "5.5-Inch Adjustable Color Screen",
+        description: "960 × 480 color display that tilts to a comfortable viewing angle.",
       },
       {
         icon: "LayoutGrid",
-        title: "12 LED line keys",
-        description: "Up to 60 DSS keys over five pages, expandable to 234 with colour expansion modules.",
+        title: "12 LED Line Keys",
+        description: "Up to 60 DSS keys over five pages, expandable to 234 with color expansion modules.",
       },
       {
         icon: "AudioLines",
-        title: "AI noise cancellation",
+        title: "AI Noise Cancellation",
         description: "Yealink AI noise cancellation and Acoustic Shield cut background noise on calls.",
       },
-      { icon: "Wifi", title: "Built-in Wi-Fi 6 and Bluetooth", description: "Dual-band Wi-Fi 6 and Bluetooth 5.0 built in." },
-      { icon: "DatabaseBackup", title: "Dual system backup", description: "A backup system image protects the phone if a firmware upgrade fails." },
-      { icon: "Cable", title: "Gigabit PoE and dual USB", description: "Dual-port Gigabit Ethernet with PoE, plus USB-A and USB-C ports." },
+      { icon: "Wifi", title: "Built-in Wi-Fi 6 & Bluetooth", description: "Dual-band Wi-Fi 6 and Bluetooth 5.0 connect headsets and mobile phones without extra dongles." },
+      { icon: "DatabaseBackup", title: "Dual System Backup", description: "A backup system image protects the phone if a firmware upgrade fails." },
+      { icon: "Cable", title: "Gigabit PoE & Dual USB", description: "Dual-port Gigabit Ethernet with PoE, plus USB-A and USB-C ports." },
     ],
   },
   storyData: {
     tag: "Overview",
-    heading: "Prime features\n without a touch screen",
+    heading: "Line Keys\n for Busy Front Desks",
     highlightLast: 4,
     paragraphs: [
-      "The SIP-T85W gives executives the T8X series audio, wireless and security in a key-driven phone with a large 5.5-inch colour screen. It suits users who prefer physical line keys and a busy receptionist or assistant role.",
-      "GS IT demos it at your office first, then installs, configures and supports it after go-live.",
+      "The SIP-T85W brings the T8X series audio, wireless and security to a key-driven phone with a large 5.5-inch color screen. It suits receptionists and assistants who prefer physical line keys for busy call handling.",
+      "GS IT maps line keys and expansion modules to the extensions that reception monitors.",
     ],
     image: "/assets/images/yealink/ip-phones/sip-t85w/overview.webp",
     alt: "Yealink SIP-T85W",
   },
   specsData: {
     tag: "Specifications",
-    heading: "SIP-T85W\n technical specifications",
+    heading: "SIP-T85W\n Technical Specifications",
     highlightLast: 2,
-    subhead: "Open a group to see the details.",
+    subhead: "How the T85W is specified, from its line keys and display to its audio and built-in wireless features.",
     columns: [
       [
         {
@@ -95,7 +95,7 @@ export const sipT85w: YealinkProductData = {
           ],
         },
         {
-          title: "Display and Indicator",
+          title: "Display & Indicator",
           rows: [
             { value: "5.5\" 960 x 480 resolution screen" },
             { value: "16-bit depth color" },
@@ -166,7 +166,7 @@ export const sipT85w: YealinkProductData = {
       ],
       [
         {
-          title: "Feature keys",
+          title: "Feature Keys",
           rows: [
             { value: "12 line keys with LED buttons (up to 60 DSS keys, 5 pages )" },
             { label: "4 touch buttons", value: "message, headset, mute, pagination ( mute/headset/pagination button with indicator light)" },
@@ -209,7 +209,7 @@ export const sipT85w: YealinkProductData = {
           ],
         },
         {
-          title: "Network and Security",
+          title: "Network & Security",
           rows: [
             { label: "Built-in Dual-Band Wi-Fi", value: "Network standard: IEEE802.11a/b/g/n/ac/ax; Frequency band: 2.4GHz/5.0GHz" },
             {
@@ -276,12 +276,12 @@ export const sipT85w: YealinkProductData = {
   },
   faqHeaderData: {
     tag: "FAQs",
-    heading: "SIP-T85W\n questions answered",
+    heading: "SIP-T85W\n Questions Answered",
     highlightLast: 2,
     faqData: [
       {
         question: "What screen does the Yealink SIP-T85W have?",
-        answer: "A 5.5-inch 960 × 480 colour screen with an adjustable viewing angle. It is not a touch screen.",
+        answer: "A 5.5-inch 960 × 480 color screen with an adjustable viewing angle. It is not a touch screen.",
       },
       {
         question: "How many lines and keys does the SIP-T85W support?",
@@ -304,9 +304,9 @@ export const sipT85w: YealinkProductData = {
   },
   relatedData: {
     tag: "Related products",
-    heading: "Compare with\n other new Yealink phones",
+    heading: "Compare with\n Other New Yealink Phones",
     highlightLast: 4,
-    subhead: "Other new phones in the Yealink IP phone range.",
+    subhead: "Before you make a final choice for your office, consider these new Yealink desk and wireless phones.",
     linkLabel: "View product",
     items: [
       { title: "SIP-T77U", image: "/assets/images/yealink/ip-phones/sip-t77u/gallery-1.webp", href: "/yealink/ip-phone/sip-t77u" },
@@ -317,5 +317,6 @@ export const sipT85w: YealinkProductData = {
       { title: "SIP-T88W Pro", image: "/assets/images/yealink/ip-phones/sip-t88w-pro/gallery-1.webp", href: "/yealink/ip-phone/sip-t88w-pro" },
     ],
   },
-  enquiry: { text: "Share your details and a GS IT specialist will contact you about the SIP-T85W, availability and a demo at your office." },
+  enquiry: { text: "For reception desks, share the number of lines you handle and we will recommend a T85W setup with expansion modules." },
+  footNote: "Yealink is a trademark of Yealink Network Technology Co., Ltd.",
 };
