@@ -475,7 +475,7 @@ export const data: EnvPageData = {
             "width": 88,
             "height": 68
           },
-          "title": "13+ years of experience",
+          "title": "{years}+ years of experience",
           "text": {
             "text": "Security camera projects across the UAE since 2013."
           }

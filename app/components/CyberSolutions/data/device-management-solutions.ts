@@ -1,7 +1,7 @@
 // Generated word for word from the design handoff (pages/device-management-solutions.html).
 import type { CyberSolutionPage } from "../types";
 import { SITE } from "@/app/components/common/site";
-import { contactData } from "@/app/components/common/data";
+import { contactData, portfolioData } from "@/app/components/common/data";
 
 export const deviceManagement: CyberSolutionPage = {
   slug: "device-management-solutions",
@@ -52,7 +52,7 @@ export const deviceManagement: CyberSolutionPage = {
     ],
     points: [
       {
-        value: "13+ Years",
+        value: `${portfolioData.years}+ Years`,
         desc: "Supporting Business IT Across the UAE",
       },
       {
@@ -556,8 +556,8 @@ export const deviceManagement: CyberSolutionPage = {
         subhead: "Device management should fit how your organization works, not force every team into the same deployment model.",
       },
       lead: {
-        value: "13+",
-        title: "13+ Years Delivering IT Projects in the UAE",
+        value: `${portfolioData.years}+`,
+        title: `${portfolioData.years}+ Years Delivering IT Projects in the UAE`,
         text: "Based in Dubai since 2013, GS IT delivers MDM solutions in Dubai and device management projects for businesses across the UAE.",
       },
       items: [

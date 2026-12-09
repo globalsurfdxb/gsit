@@ -6,7 +6,7 @@ const CDN = "/assets/images/barco";
 const DEMO_URL = "/barco-product-demo";
 
 export const hubCoreData: BarcoProductData = {
-  productShot: true,
+  productShot: false,
   bannerData: {
     badge: barcoBadge,
     crumbs: [
@@ -19,8 +19,8 @@ export const hubCoreData: BarcoProductData = {
     highlightLast: 6,
     description:
       "Hub Core gives a small meeting room the essentials of a Microsoft Teams Room: one-tap meetings from the Control Panel and wireless 4K sharing with the 5th-gen ClickShare Button.",
-    backgroundImage: `${CDN}/hubcore_hero.webp`,
-    mobbanner: `${CDN}/hubcore_hero.webp`,
+    backgroundImage: `${CDN}/barco_hub_core.jpeg`,
+    mobbanner: `${CDN}/barco_hub_core.jpeg`,
     buttons: [
       { text: "Book demo", icon: "ArrowRight", bgButton: "bg-primary", dark: true, href: DEMO_URL },
       { text: "Contact us", icon: "", bgButton: "bg-white", dark: false, href: "/contact-it-services-dubai" },
