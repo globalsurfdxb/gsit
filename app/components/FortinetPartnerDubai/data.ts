@@ -353,7 +353,7 @@ export const enquiryData: EnquiryTabsData = {
     "You get a proposal with the design, bill of materials, timeline and quote.",
   ],
   note: "Clicked a button elsewhere on this page? The form is already filled in with what you picked.",
-  glance: { strong: "Fortinet Authorized Partner", text: "· 1,500+ UAE clients · 13+ years. Supply, design, deployment and support from one accountable team." },
+  glance: { strong: "Fortinet Authorized Partner", text: `· ${Number(portfolioData.clients).toLocaleString("en-US")}+ UAE clients · ${portfolioData.years}+ years. Supply, design, deployment and support from one accountable team.` },
   legend: "What do you need?",
   tabs: [
     { value: "quote", label: "New products", title: "Request a Fortinet quote", pickName: "New products", doneName: "Fortinet quote", modelField: "model" },

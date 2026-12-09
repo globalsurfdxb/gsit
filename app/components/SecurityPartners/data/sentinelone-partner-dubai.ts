@@ -298,7 +298,7 @@ export const sentinelonePartnerDubai: SecurityPartnerData = {
     note: "Clicked a button elsewhere on this page? The form is already filled in with what you picked.",
     glance: {
       strong: "SentinelOne partner in Dubai",
-      text: "· 1,500+ UAE clients · 13+ years. Licensing, deployment and support from one accountable team.",
+      text: `· ${Number(portfolioData.clients).toLocaleString("en-US")}+ UAE clients · ${portfolioData.years}+ years. Licensing, deployment and support from one accountable team.`,
     },
     legend: "What do you need?",
     tabs: [

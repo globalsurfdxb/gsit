@@ -1,7 +1,7 @@
 // Generated word for word from the design handoff (pages/endpoint-security.html).
 import type { CyberSolutionPage } from "../types";
 import { SITE } from "@/app/components/common/site";
-import { contactData } from "@/app/components/common/data";
+import { contactData, portfolioData } from "@/app/components/common/data";
 
 export const endpointSecurity: CyberSolutionPage = {
   slug: "endpoint-security",
@@ -52,7 +52,7 @@ export const endpointSecurity: CyberSolutionPage = {
     ],
     points: [
       {
-        value: "13+ Years",
+        value: `${portfolioData.years}+ Years`,
         desc: "Strengthening IT Security of Businesses",
       },
       {
