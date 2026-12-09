@@ -1,4 +1,4 @@
-import BannerWithForm from "../common/Banner/BannerWithForm";
+import BannerMain from "../common/Banner/BannerMain";
 import TrustedBy from "@/app/components/common/TrustedBy";
 import UnderstandingAmc from "./Sections/UnderstandingAmc";
 import TheRightFit from "./Sections/TheRightFit";
@@ -40,7 +40,7 @@ import {
   onePartnerData,
   pricingPlansData,
   latestInsightsData,
-  itAmcCtaForm,
+  itAmcFooterForm,
   comparisonData,
   teamAccreditationData,
   coverageModelsData,
@@ -70,7 +70,7 @@ const Index = () => {
   return (
     <>
       {/* section 1 */}
-      <BannerWithForm bannerData={BannerFormItem} formKey="it_amc_hero_callback" descstyle="max-w-[56ch]" />
+      <BannerMain bannerData={BannerFormItem} descstyle="max-w-[56ch]" />
       {/* section 2 */}
       <TrustedBy TrustedbyData={TrustedbyData} />
 
@@ -155,12 +155,15 @@ const Index = () => {
       />
 
       {/* section 21 */}
-      <ExpertRecommendations
-        data={recomData}
-        formKey="it_amc_footer_callback"
-        descclass="max-w-full"
-        sectionspace="pt-[393px] pb-4 md:py-82 2xl:py-[100px]  3xl:py-[199.5px]"
-      />
+      <div id="get-a-quote" className="scroll-mt-8">
+        <ExpertRecommendations
+          data={recomData}
+          form={itAmcFooterForm}
+          formKey="it_amc_footer_callback"
+          descclass="max-w-full"
+          sectionspace="pt-[393px] pb-4 md:py-82 2xl:py-[100px]  3xl:py-[199.5px]"
+        />
+      </div>
 
       {/* <GsitDifference
         data={sectionFiveData}

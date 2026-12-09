@@ -1,4 +1,5 @@
 import { portfolioData, contactData } from "../common/data";
+import type { CallbackFormData } from "../common/Banner/FooterCtaWithForm";
 
 export interface ComparisonRow {
   id: string;
@@ -31,14 +32,15 @@ export const BannerFormItem = {
       icon: "ArrowRight",
       bgButton: "bg-primary",
       dark: true,
-      href: "#solutions",
+      href: "#get-a-quote",
     },
     {
-      text: "30 Minutes IT consultation",
+      // text: "30 Minutes IT consultation",
+      text: "Explore our 360° IT AMC infrastructure",
       icon: "ArrowRight",
       bgButton: "bg-transparent",
       dark: false,
-      href: "#how-we-work",
+      href: "#amc-scope",
       hoverScroll: true,
     },
   ],
@@ -804,6 +806,7 @@ export const costScopeData = {
     description:
       "Tell us your team size and we'll scope an exact monthly cost — free, no commitment, reply within 30 minutes.",
     button: "Get a Free Consultation",
+    href: "#get-a-quote",
     background: "bg-[#F5F9FC]",
   },
 };
@@ -1163,12 +1166,27 @@ export const recomData = {
   cta: "Get a free <uppercase>IT AMC</uppercase> quote",
   description:
     "Free infrastructure audit · Custom proposal in 24hrs · No lock-in commitment",
-  form: {
-    title: "Request a Call Back",
-    subtitle: "Lets discuss your IT support needs",
-    submitText: "Request Call Back",
-    userOptions: ["1 - 10", "11 - 25", "26 - 50", "51 - 100", "100+"],
-  },
+};
+
+// Footer callback form: Name | Company, Phone | Email, then Number of users.
+export const itAmcFooterForm: CallbackFormData = {
+  title: "Request a Call Back",
+  subtitle: "Lets discuss your IT support needs",
+  submitText: "Request Call Back",
+  fields: [
+    { name: "name", label: "Name", type: "text", required: true, autoComplete: "name", half: true },
+    { name: "company", label: "Company", type: "text", autoComplete: "organization", half: true },
+    { name: "phone", label: "Phone number", type: "tel", required: true, autoComplete: "tel", half: true },
+    { name: "email", label: "Work email", type: "email", required: true, autoComplete: "email", half: true },
+    {
+      name: "users",
+      label: "Number of users",
+      type: "select",
+      required: true,
+      placeholder: "Select number of users",
+      options: ["1 - 10", "11 - 25", "26 - 50", "51 - 100", "100+"],
+    },
+  ],
 };
 export const parnerpoints = [
   {
@@ -1594,7 +1612,7 @@ export const pricingPlansData = {
         },
       ],
       buttonText: "Get Custom Quote",
-      buttonHref: "#quote",
+      buttonHref: "#get-a-quote",
     },
     {
       id: "business-360",
@@ -1615,7 +1633,7 @@ export const pricingPlansData = {
         },
       ],
       buttonText: "Get Custom Quote",
-      buttonHref: "#quote",
+      buttonHref: "#get-a-quote",
     },
     {
       id: "enterprise-360",
@@ -1636,7 +1654,7 @@ export const pricingPlansData = {
         },
       ],
       buttonText: "Get Custom Quote",
-      buttonHref: "#quote",
+      buttonHref: "#get-a-quote",
     },
   ],
   scopedCostSection: {
@@ -1658,7 +1676,7 @@ export const pricingPlansData = {
     description:
       "Tell us your team size and we'll scope an exact monthly cost — free, no commitment, reply within 30 minutes.",
     buttonText: "Get A Free consultation",
-    buttonHref: "#consultation",
+    buttonHref: "#get-a-quote",
   },
 };
 
@@ -1707,7 +1725,7 @@ export const gettingStartedData = {
     description:
       "Most of our clients switched from another provider. We plan the move so your business is never without support.",
     buttonText: "Contact Us",
-    buttonHref: "#contact",
+    buttonHref: "/switching-it-amc-provider-dubai",
     benefits: [
       "The audit is free, before you commit to anything.",
       "Go-live aligned to your existing contract's end date.",
@@ -1746,7 +1764,7 @@ export const latestInsightsData = {
       description:
         "How AI, 4K video, and advanced security features solve common video conferencing problems and boost hybrid team productivity.",
       imageSrc: "/assets/images/itamc/knowledge-1.jpg",
-      linkHref: "#insight-1",
+      linkHref: "https://www.gs-it.ae/blogs/wiper-malware-uae-threat-dubai-businesses-2026",
       isHighlighted: true,
     },
     {
@@ -1757,7 +1775,7 @@ export const latestInsightsData = {
       description:
         "Tired of IT downtime? How an IT AMC in Dubai delivers proactive monitoring and costs to keep your systems stable 24/7.",
       imageSrc: "/assets/images/itamc/knowledge-2.jpg",
-      linkHref: "#insight-2",
+      linkHref: "https://www.gs-it.ae/blogs/overcoming-video-conferencing-challenges-with-advanced-tech",
     },
     {
       id: "insight-3",
@@ -1768,7 +1786,7 @@ export const latestInsightsData = {
       description:
         "How AI, 4K video, and advanced security features solve common video conferencing problems and boost hybrid team productivity.",
       imageSrc: "/assets/images/itamc/knowledge-3.jpg",
-      linkHref: "#insight-3",
+      linkHref: "https://www.gs-it.ae/blogs/why-choose-it-amc-in-dubai",
     },
   ] as InsightCardItem[],
 };
