@@ -165,7 +165,7 @@ export const AmcScopeSection: React.FC<AmcScopeSectionProps> = ({
   };
 
   return (
-    <section className="w-full py-[42px]  bg-white">
+    <section className="w-full py-[42px]  bg-white " id="amc-scope">
       {/* Section Header */}
 
       <SectionHeader
