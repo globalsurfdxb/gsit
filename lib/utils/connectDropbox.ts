@@ -118,32 +118,6 @@ export async function uploadToDropbox(file: File, filePath: string): Promise<str
   }
 }
 
-/**
- * Uploads a file WITHOUT creating a shared link and returns its Dropbox path.
- * Use for visitor uploads (floor plans etc.) that must not be publicly reachable;
- * admins open them through getDropboxTemporaryLink().
- */
-export async function uploadPrivateToDropbox(file: File, filePath: string): Promise<string> {
-  const dropbox = await getDropboxInstance();
-  const response = await dropbox.filesUpload({
-    path: filePath,
-    contents: await file.arrayBuffer(),
-    mode: { ".tag": "add" },
-    autorename: true,
-  });
-  if (!response.result.path_display) {
-    throw new Error("Failed to retrieve uploaded file path");
-  }
-  return response.result.path_display;
-}
-
-/** Short-lived (about 4 hours) direct link to a private Dropbox file. */
-export async function getDropboxTemporaryLink(path: string): Promise<string> {
-  const dropbox = await getDropboxInstance();
-  const response = await dropbox.filesGetTemporaryLink({ path });
-  return response.result.link;
-}
-
 export async function deleteDropboxFile(path: string) {
   try {
     const dropbox = await getDropboxInstance();
