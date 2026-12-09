@@ -1,7 +1,7 @@
 // Generated word for word from the design handoff (pages/email-security.html).
 import type { CyberSolutionPage } from "../types";
 import { SITE } from "@/app/components/common/site";
-import { contactData } from "@/app/components/common/data";
+import { contactData, portfolioData } from "@/app/components/common/data";
 
 export const emailSecurity: CyberSolutionPage = {
   slug: "email-security",
@@ -52,7 +52,7 @@ export const emailSecurity: CyberSolutionPage = {
     ],
     points: [
       {
-        value: "13+",
+        value: `${portfolioData.years}+`,
         desc: "Years of UAE IT Experience",
       },
       {
@@ -447,8 +447,8 @@ export const emailSecurity: CyberSolutionPage = {
         subhead: "Deploying email security software is straightforward. What separates email security providers is configuring it correctly for your environment, keeping it updated and managing it ongoing. That is where GS IT focuses, so there is never a gap in protection.",
       },
       lead: {
-        value: "13+",
-        title: "13+ Years of UAE IT Expertise",
+        value: `${portfolioData.years}+`,
+        title: `${portfolioData.years}+ Years of UAE IT Expertise`,
         text: "Thirteen years of enterprise deployments across Dubai give us deep insight into regional cyber threat patterns.",
       },
       items: [
