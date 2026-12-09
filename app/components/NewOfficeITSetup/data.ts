@@ -33,12 +33,6 @@ export const BannerFormItem = {
     { value: "SIRA-approved", desc: "CCTV & ELV engineers" },
     { value: "IT · AV · ELV", desc: "One project team" },
   ],
-  form: {
-    title: "Request a Call Back",
-    subtitle: "Lets discuss your IT support needs",
-    submitText: "Request Call Back",
-    userOptions: ["1 - 10", "11 - 25", "26 - 50", "51 - 100", "100+"],
-  },
 };
  
  export const officeSetupData = {
@@ -308,8 +302,15 @@ export const recomData = {
   cta: "Plan My office IT setup",
   ctaHref:"#",
   secondaryCta:"See how we Deliver",
-  secondaryCtaHref:"#"
- }; 
+  secondaryCtaHref:"#",
+  // Callback form shown on the right of this section (moved from the banner)
+  form: {
+    title: "Request a Call Back",
+    subtitle: "Lets discuss your IT support needs",
+    submitText: "Request Call Back",
+    userOptions: ["1 - 10", "11 - 25", "26 - 50", "51 - 100", "100+"],
+  },
+ };
  
 export const faqHeaderData = {
   tag: "FAQs",

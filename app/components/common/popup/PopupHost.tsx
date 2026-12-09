@@ -31,7 +31,7 @@ function Field({ f, preset, errors, onChange }: {
   const errorField = mappedField && mappedField !== "company" ? mappedField : null;
   const errorId = `${id}-error`;
   return (
-    <div className={f.half ? "" : "sm:col-span-2"}>
+    <div className={`relative ${f.half ? "" : "sm:col-span-2"}`}>
       <label htmlFor={id} className={labelCls}>
         {mappedField === "company" ? f.label.replace(/\s*\*\s*$/, "") : f.label}
         {required && "*"}
@@ -47,7 +47,7 @@ function Field({ f, preset, errors, onChange }: {
       ) : (
         <input id={id} name={f.name} type={f.type} defaultValue={preset} required={required} placeholder={f.placeholder} aria-invalid={Boolean(errorField && errors[errorField])} aria-describedby={errorField ? errorId : undefined} onChange={() => errorField && onChange(errorField)} className={`${fieldCls} h-[50px]`} />
       )}
-      {errorField && <FieldError id={errorId} message={errors[errorField]} />}
+      {errorField && <FieldError id={errorId} message={errors[errorField]} floating />}
     </div>
   );
 }
