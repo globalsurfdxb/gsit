@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Index from "../../components/StructuredHandoverItamc/Index";
+import Index from "../../components/SwichingHandover/Index";
 
 export const metadata: Metadata = {
     title: "How to Switch IT AMC Providers in Dubai | GS IT",

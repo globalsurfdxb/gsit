@@ -321,9 +321,6 @@ export default function Header() {
                         className="flex items-center justify-between px-3 py-3 text-16 border-b border-[#F0F0F0] hover:text-primary transition-colors duration-200"
                       >
                         {item.label}
-                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
-                          <path d="M9 18l6-6-6-6" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
-                        </svg>
                       </Link>
                     ),
                   )}
