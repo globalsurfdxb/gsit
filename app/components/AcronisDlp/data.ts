@@ -1,153 +1,155 @@
-// Content copied unchanged from the approved HTML page (Acronis Advanced Disaster Recovery).
+// Content from the Acronis pages rework handoff (9 Dec 2026): acronis-dlp.html
 
- import { portfolioData } from "@/app/components/common/data";
-export const bannerData = {
-  breadcrumb: { label: "Acronis Partner in Dubai", href: "/", current: "Disaster Recovery" },
-  badge: {
-    image: "/assets/images/acronis-advanced/acronics.png",
-    alt: "Acronis Gold Service Provider",
-    list: [
-      { value: "20+", desc: "Acronis-certified engineers" },
-      { value: "Quarterly", desc: "Failover tests, documented" },
-      { value: "Dubai", desc: "In-country cloud option" },
-    ],
-  },
-  tag: "Acronis Advanced Disaster Recovery · Dubai, UAE",
-  heading: "Keep Working While It's Fixed.\nAcronis Disaster Recovery in Dubai",
-  highlightLast: 5,
+import type { FeatureItem } from "@/app/components/common/Banner/BannerMain";
+import type { ProblemsDataType } from "@/app/components/common/Sections/ProblemSolution";
+import type { ServicesDataType } from "@/app/components/common/Sections/ServicesGrid";
+import type { CtaBandData } from "@/app/components/common/Sections/CtaBand";
+import type { TechMediumTableData } from "@/app/components/common/TableComparison/CompareTable";
+import type { RelatedCardsData } from "@/app/components/common/Sections/RelatedCards";
+import {
+  ACRONIS_IMG,
+  acronisBadge,
+  acronisCrumbs,
+  acronisEnq,
+  acronisEnquiry,
+  acronisPoints,
+  mobileBanner,
+  outlineButton,
+  primaryButton,
+} from "@/app/components/common/acronics/shared";
+
+const BANNER = `${ACRONIS_IMG}/acronis-advanced-dlp-banner.webp`;
+export const PRODUCT = "Advanced DLP";
+
+export const bannerData: FeatureItem = {
+  crumbs: acronisCrumbs("Advanced DLP"),
+  badge: acronisBadge,
+  tag: "Acronis Advanced DLP · Dubai, UAE",
+  heading: "Know Where Your Data Goes.\nAcronis DLP in Dubai",
+  highlightLast: 4,
   description:
-    "A backup gets your data back. Disaster recovery gets your business running again. Acronis Advanced Disaster Recovery restarts your critical servers in the Acronis Cloud when your office or server room goes down, then moves them back when the problem is fixed. GS IT builds the plan and tests it every quarter.",
+    "Most data leaks are a spreadsheet sent to the wrong person or a file copied to a USB drive, not a hack. Acronis Advanced DLP blocks the transfers that should not happen. GS IT builds the policies around how your team works.",
+  backgroundImage: BANNER,
+  mobbanner: mobileBanner(BANNER),
   buttons: [
-    { text: "Get a disaster recovery plan", icon: "ArrowRight", bgButton: "bg-primary", dark: true, href: "#enquire" },
-    { text: "Request an Acronis licence quote", icon: "ArrowRight", bgButton: "bg-white", dark: false, href: "#enquire" },
-  ], 
-     points: [
-            { value: `${portfolioData.years}+ years`, desc: "Years in UAE IT" },
-            { value: `${portfolioData.clients}+`, desc: "UAE clients" },
-            { value: `10 min`, desc: "Critical response SLA" },
-            { value: `${portfolioData.google_score}`, desc: "Google rating" },
-      ],
+    primaryButton("Get a DLP proposal", acronisEnq.managed("Acronis Advanced DLP", PRODUCT)),
+    outlineButton("Request an Acronis licence quote", acronisEnq.licence("Acronis licensing / co-managed")),
+  ],
+  points: acronisPoints,
 };
 
-export const problemData = {
-  tag: "Why recovery takes days",
-  heading: "Backups Exist. \nDowntime Still Wins",
-  highlightLast: 3,
+export const problemData: ProblemsDataType = {
+  tag: "Why DLP projects stall",
+  heading: "Too Strict to Use, \nToo Loose to Help",
+  highlightLast: 4,
   subhead:
-    "Restoring servers to new hardware can take days. Most businesses only find out how long when they are already offline.",
+    "Traditional DLP needs months of hand-written rules. Set it too strict and work stops. Set it too loose and data still leaves.",
+  problemLabel: "The problem",
+  solutionLabel: "How Advanced DLP fixes it",
   data: [
     {
-      problem: "No hardware to restore onto",
-      problemText:
-        "A fire, flood or ransomware attack can take out the servers and the backups next to them. New hardware takes time to arrive.",
-      solution:
-        "Critical systems fail over to the Acronis Cloud, so they run there while your own hardware is replaced or rebuilt.",
+      problem: { title: "Rules nobody can write", text: "Writing DLP rules by hand means guessing how every team shares data." },
+      solution: { text: "Observation mode learns your real data flows first, then Acronis builds a baseline policy automatically for you to review." },
     },
     {
-      problem: "A recovery plan nobody has tried",
-      problemText:
-        "A plan written once and never tested fails in the details: wrong order, missing network settings, forgotten dependencies.",
-      solution:
-        "Runbooks set the order and steps for failing over several machines, and test failovers prove the plan works without touching production.",
+      problem: { title: "Blocking that stops real work", text: "A rule blocks a legitimate transfer and staff find a workaround, which is worse than no rule." },
+      solution: { text: "Adaptive mode lets users justify a new transfer, and on-screen notices explain blocks, so policies improve instead of being bypassed." },
     },
     {
-      problem: "Branches that can't reach the recovered systems",
-      problemText: "Servers come back in the cloud, but staff in other offices cannot connect to them.",
-      solution:
-        "Point-to-site access or IPsec multi-site VPN connects your offices and remote staff to the recovered systems.",
+      problem: { title: "Leaks through channels nobody watches", text: "Data leaves through USB drives, printers, webmail, messaging apps and personal cloud storage." },
+      solution: { text: "Advanced DLP controls more than 70 channels, from removable storage and printers to webmail, messengers and file-sharing services." },
     },
   ],
 };
 
-export const capabilitiesData = {
+
+export const capabilitiesData: ServicesDataType = {
   tag: "Capabilities & outcomes",
-  heading: "Failover in Minutes. \nFailback When Ready",
+  heading: "Policies Built From \nHow You Work",
   highlightLast: 3,
   subhead:
-    "Advanced Disaster Recovery is an add-on pack for Acronis Cyber Protect Cloud. It turns backups into a working recovery site you do not have to build or maintain.",
+    "Advanced DLP is an add-on pack for Acronis Cyber Protect Cloud. It runs on the same agent as your backup and security, with no extra software to deploy.",
   data: [
-    { icon: "Cloud", title: "Failover to the cloud", description: "Production failover to the Acronis Cloud, with hybrid and Microsoft Azure recovery options. Acronis targets recovery within 15 minutes.", outcome: "Critical systems run again in minutes, not days." },
-    { icon: "ListChecks", title: "Runbooks", description: "Pre-set recovery steps start several machines in the right order with one action.", outcome: "No one has to remember the sequence under pressure." },
-    { icon: "CircleCheck", title: "Test failover", description: "Run a failover in an isolated network to prove it works, with no effect on production.", outcome: "You know the plan works before you need it." },
-    { icon: "Network", title: "Flexible connectivity", description: "VPN-less setup, point-to-site access, IPsec multi-site VPN and custom DNS.", outcome: "Every office can reach the recovered systems." },
-    { icon: "Undo2", title: "Failback", description: "Move workloads back to your own infrastructure once the incident is over.", outcome: "You return to normal without a second outage." },
+    { icon: "WandSparkles", title: "Automatic policy creation", description: "Observation mode maps real data flows and generates a baseline policy you validate.", cost: { label: "", text: "Policies match the business, not a guess." } },
+    { icon: "Usb", title: "70+ controlled channels", description: "Removable storage, printers, clipboard, email, webmail, messengers, file sharing and social networks.", cost: { label: "", text: "Every common exit route is covered." } },
+    { icon: "ScanSearch", title: "Pre-built classifiers", description: "Detect personal data, health data, payment card data and confidential documents.", cost: { label: "", text: "Regulated data is recognised from day one." } },
+    { icon: "SlidersHorizontal", title: "Strict or adaptive enforcement", description: "Block anything not approved, or let users justify new transfers for review.", cost: { label: "", text: "Security without stopping work." } },
+    { icon: "BellRing", title: "Alerts, logs and reports", description: "Real-time alerts, policy-based logging and compliance reports.", cost: { label: "", text: "Investigations and audits have the evidence." } },
   ],
-  cta: {
-    title: "Not sure you need Disaster Recovery?",
-    description:
-      "Tell us what you run today. We check whether this pack fits, or whether another Acronis pack covers the gap better.",
-    // Label copied unchanged from the source page; it still says "backup review".
-    button: { text: "Book a backup review", icon: "ArrowRight", bgButton: "bg-white", dark: false, href: "#enquire" },
-  },
-  platformsLabel: "Works with",
-  platforms: ["Windows and Linux servers", "Physical machines", "VMware and Hyper-V", "Acronis Cloud", "Microsoft Azure"],
+  platforms: { strong: "Works with", text: "", chips: ["Windows endpoints", "Removable media and printers", "Email and webmail", "Messengers and file sharing"] },
+};
+// Under the capability cards
+export const capabilitiesCta: CtaBandData = {
+  title: "Not sure you need Advanced DLP?",
+  text: "Tell us what you run today. We check whether this pack fits, or whether another Acronis pack covers the gap better.",
+  button: { text: "Book a backup review", href: acronisEnq.review("Backup health review") },
 };
 
-export const modelsData = {
+
+
+export const modelsData: TechMediumTableData = {
   tag: "Engagement models",
   heading: "Licence It, \nor Have Us Run It",
   highlightLast: 5,
   subhead:
-    "Same Acronis Disaster Recovery either way. The difference is who watches it every day and who acts when something goes wrong.",
+    "Same Acronis Advanced DLP either way. The difference is who watches it every day and who acts when something goes wrong.",
   columns: [
-    { title: "What's included", sub: "" },
-    { title: "Licensing & co-managed", sub: "For in-house IT teams" },
-    { title: "GS IT fully managed", sub: "Acronis MSP model" },
+    { key: "feature", label: "What's included" },
+    { key: "co", label: "Licensing & co-managed (for in-house IT teams)" },
+    { key: "managed", label: "GS IT fully managed (Acronis MSP model)" },
   ],
-  // [feature, co-managed, managed, co-managed ticked?, managed ticked?]
   rows: [
-    ["Recovery plan and runbook design", "GS IT", "GS IT", true, true],
-    ["Daily backup review", "Your IT team", "GS IT, every working day", false, true],
-    ["Test failover", "On request", "Quarterly, documented", false, true],
-    ["Failover during an incident", "Your IT team, with escalation", "GS IT, within SLA", false, true],
-    ["24/7 monitoring", "Not included", "Available as an option", false, true],
-    ["Escalation to a GS IT engineer", "Available", "Included, 10-minute critical response", true, true],
-    ["Billing", "Licence subscription", "One predictable monthly fee", false, false],
-  ] as [string, string, string, boolean, boolean][],
-  button: { text: "Compare both options for my setup", icon: "ArrowRight", bgButton: "bg-primary", dark: true, href: "#enquire" },
+    { feature: "Observation period and baseline policy", co: "GS IT", managed: "GS IT" },
+    { feature: "Policy review with your team", co: "GS IT", managed: "GS IT" },
+    { feature: "Alert and violation review", co: "Your IT team", managed: "GS IT, every working day" },
+    { feature: "Policy changes and exceptions", co: "Your IT team", managed: "GS IT, within SLA" },
+    { feature: "Monthly plain-language report", co: "Console access", managed: "Included" },
+    { feature: "Escalation to a GS IT engineer", co: "Available", managed: "Included, 10-minute critical response" },
+    { feature: "Billing", co: "Licence subscription", managed: "One predictable monthly fee" },
+  ],
+  cta: { button: "Compare both options for my setup", href: acronisEnq.managed("Fully managed Acronis"), background: "!p-0" },
 };
 
-export const relatedData = {
+export const relatedData: RelatedCardsData = {
   tag: "Acronis Cyber Protect Cloud",
   heading: "One Platform. \nEvery Acronis Pack",
   highlightLast: 3,
   subhead:
-    "Disaster Recovery runs on the same agent and console as the rest of Acronis Cyber Protect Cloud. Add packs as your needs grow.",
-  data: [
-    { title: "Acronis partner hub", sub: "Managed or licence-only Acronis from GS IT", href: "/acronis-partner-dubai", hub: true },
-    { title: "Cyber Protect Cloud", sub: "The base platform: backup and security in one agent", href: "/acronis-cyber-protect-cloud" },
-    { title: "Advanced Backup", sub: "Continuous protection and database backup", href: "/acronis-advanced-backup" },
-    { title: "Advanced Security + EDR", sub: "Detect, investigate and roll back attacks", href: "/acronis-disaster-recovery" },
-    { title: "Advanced Email Security", sub: "Phishing, impersonation and zero-day protection", href: "/acronis-security-edr" },
-    { title: "Advanced DLP", sub: "Control how sensitive data leaves the business", href: "/acronis-advanced-email-security" },
+    "Advanced DLP runs on the same agent and console as the rest of Acronis Cyber Protect Cloud. Add packs as your needs grow.",
+  linkLabel: "Learn more",
+  items: [
+    { title: "Acronis partner hub", text: "Managed or licence-only Acronis from GS IT", href: "/acronis-partner-dubai" },
+    { title: "Cyber Protect Cloud", text: "The base platform: backup and security in one agent", href: "/acronis-cyber-protect-cloud" },
+    { title: "Advanced Backup", text: "Continuous protection and database backup", href: "/acronis-advanced-backup" },
+    { title: "Disaster Recovery", text: "Fail over to the cloud and keep working", href: "/acronis-disaster-recovery" },
+    { title: "Advanced Security + EDR", text: "Detect, investigate and roll back attacks", href: "/acronis-security-edr" },
+    { title: "Advanced Email Security", text: "Phishing, impersonation and zero-day protection", href: "/acronis-advanced-email-security" },
   ],
 };
 
 export const faqHeaderData = {
   tag: "FAQs",
-  heading: "Acronis Disaster Recovery: Common Questions",
+  heading: "Acronis Advanced DLP: Common Questions",
   highlightLast: 5,
   subhead: "",
   faqData: [
-    { question: "What is the difference between backup and disaster recovery?", answer: "Backup keeps copies of your data. Disaster recovery keeps your systems running: if your servers go down, they start again in the Acronis Cloud and your team keeps working while the original hardware is fixed." },
-    { question: "How fast can systems be recovered?", answer: "Acronis targets recovery within 15 minutes for systems failed over to its cloud. Actual time depends on the number and size of machines, so we measure it during your quarterly test failovers." },
-    { question: "Can recovered systems run in the UAE?", answer: "Acronis operates a cloud data centre in Dubai. We confirm the right recovery location for your compliance requirements during discovery." },
-    { question: "How do you test the plan?", answer: "We run a test failover every quarter in an isolated network, so production is not affected, and send you a written report of what was tested and how long it took." },
+    { question: "How long does it take to set up?", answer: "Acronis recommends an observation period of about one to two months to learn your data flows. Reviewing and approving the generated policy then takes a few hours." },
+    { question: "Will DLP block my team from working?", answer: "Not if it is set up well. The policy is built from how your team already shares data, and adaptive mode lets staff justify new transfers instead of being blocked outright." },
+    { question: "Which data does it recognise?", answer: "Pre-built classifiers detect personal data, health data, payment card data and documents marked confidential. Custom rules can be added for your own sensitive data." },
+    { question: "Does it need separate software?", answer: "No. Advanced DLP runs on the same Acronis agent as backup and security, managed from the same console." },
   ],
 };
 
-export const getStartedData = {
-  tag: "Get started",
+
+export const enquiryData = acronisEnquiry({
+  page: "acronis-dlp",
+  product: PRODUCT,
   heading: "Find the Gaps \nBefore an Attacker Does",
   highlightLast: 4,
-  subhead: "Three steps, and you leave with a clear answer whichever model you choose.",
-  data: [
-    { title: "Discovery call", description: "Tell us what you run, what you need to protect, and where your data must live." },
-    { title: "Health review", description: "We check your current backup and security setup and show you the gaps." },
-    { title: "Your proposal", description: "Managed or licence-only, scoped to your environment, with the SLA in writing." },
+  intro: "Three steps, and you leave with a clear answer whichever model you choose.",
+  steps: [
+    { title: "Discovery call", text: "Tell us what you run, what you need to protect, and where your data must live." },
+    { title: "Health review", text: "We check your current backup and security setup and show you the gaps." },
+    { title: "Your proposal", text: "Managed or licence-only, scoped to your environment, with the SLA in writing." },
   ],
-  buttons: [
-    { text: "Get a disaster recovery plan", icon: "ArrowRight", bgButton: "bg-primary", dark: true, href: "#enquire" },
-    { text: "Request an Acronis licence quote", icon: "ArrowRight", bgButton: "bg-white", dark: false, href: "#enquire" },
-  ],
-};
+});

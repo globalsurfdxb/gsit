@@ -68,7 +68,7 @@ export const qualsData = [
 
 export const enquiryDefaults = {
   tag: "Enquiry",
-  heading: "Let's get\n connected",
+  heading: "Let's Get\n Connected",
   highlightLast: 1,
   endpoint: "/api/lets-talk", // same handler as the "Let's talk" popup
   submitText: "Submit enquiry",

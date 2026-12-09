@@ -5,12 +5,12 @@ import { ipPhoneCrumbs, heroButtons } from "../../shared";
 export const sipT74u: YealinkProductData = {
   slug: "sip-t74u",
   seo: {
-    title: "Yealink SIP-T74U IP Phone Dubai | Colour Screen SIP Phone | GS IT",
-    description: "A multifunctional SIP phone with a 4.3-inch colour screen, 10 LED line keys and a USB port for a headset, recording, Wi-Fi or Bluetooth dongles.",
+    title: "Yealink SIP-T74U IP Phone Dubai | Color Screen SIP Phone | GS IT",
+    description: "A multifunctional SIP phone with a 4.3-inch color screen, 10 LED line keys and a USB port for a headset, recording, Wi-Fi or Bluetooth dongles.",
   },
   name: "Yealink SIP-T74U",
   image: "/assets/images/yealink/ip-phones/sip-t74u/gallery-1.webp",
-  phoneListing: { disable: false, order: 80, series: "t7", features: [], tag: "T7 series", text: "4.3-inch colour SIP phone with USB for headsets and dongles.", pills: ["4.3-inch colour", "USB"], bestFor: "managers and professionals" },
+  phoneListing: { disable: false, order: 80, series: "t7", features: [], tag: "T7 series", text: "4.3-inch color SIP phone with USB for headsets and dongles.", pills: ["4.3-inch color", "USB"], bestFor: "managers and professionals" },
   heroData: {
     crumbs: [...ipPhoneCrumbs, { label: "SIP-T74U" }],
     gallery: [
@@ -18,14 +18,14 @@ export const sipT74u: YealinkProductData = {
       { src: "/assets/images/yealink/ip-phones/sip-t74u/gallery-2.webp", alt: "Yealink SIP-T74U, image 2" },
     ],
     tag: "T7 series SIP phone",
-    heading: "Yealink SIP-T74U\n multifunctional SIP phone",
+    heading: "Yealink SIP-T74U\n Multifunctional SIP phone",
     highlightLast: 3,
-    description: "A multifunctional SIP phone with a 4.3-inch colour screen, 10 LED line keys and a USB port for a headset, recording, Wi-Fi or Bluetooth dongles.",
-    pills: ["In stock", "T7 series", "4.3-inch colour"],
-    meta: [{ label: "Brand", value: "Yealink" }, { label: "Model", value: "SIP-T74U" }, { label: "Warranty", value: "Yealink manufacturer warranty" }],
+    description: "A multifunctional SIP phone with a 4.3-inch color screen, 10 LED line keys and a USB port for a headset, recording, Wi-Fi or Bluetooth dongles.",
+    pills: ["In stock", "T7 series", "4.3-inch color"],
+    meta: [{ label: "Brand", value: "Yealink" }, { label: "Model", value: "SIP-T74U" }, { label: "Warranty", value: "Yealink limited hardware warranty" }],
     aboutTitle: "About this item",
     about: [
-      { label: "Display", text: "4.3-inch 480 × 272 colour screen." },
+      { label: "Display", text: "4.3-inch 480 × 272 color screen." },
       { label: "Keys", text: "10 LED line keys, up to 50 DSS keys." },
       { label: "Ports", text: "dual Gigabit Ethernet and USB 2.0." },
       { label: "Security", text: "TEE hardware encryption, dual firmware images." },
@@ -34,54 +34,54 @@ export const sipT74u: YealinkProductData = {
     },
   featuresData: {
     tag: "Features",
-    heading: "Key features of the\n SIP-T74U",
+    heading: "Key Features of the\n SIP-T74U",
     highlightLast: 1,
-    subhead: "What the SIP-T74U brings to your phone system.",
+    subhead: "For managers at wired desks, this phone delivers clear audio and has a USB port that adds more features when needed.",
     data: [
-      { icon: "Monitor", title: "4.3-inch colour screen", description: "480 × 272 colour display with dark and light themes." },
+      { icon: "Monitor", title: "4.3-Inch Color Screen", description: "The 480 × 272 color screen shows calls, contacts and line status, with dark and light themes." },
       {
         icon: "LayoutGrid",
-        title: "10 LED line keys",
-        description: "Up to 50 DSS keys over five pages, expandable with colour expansion modules.",
+        title: "10 LED Line Keys",
+        description: "Ten LED line keys give up to 50 DSS keys across five pages, with EXP55 modules for more.",
       },
       {
         icon: "AudioLines",
-        title: "Ultra-HD voice",
-        description: "HD handset and speaker with Acoustic Shield and AI noise cancellation, plus a hearing aid compatible handset.",
+        title: "Ultra-HD Voice",
+        description: "Acoustic Shield cuts background noise on the HD handset and speaker, and the handset is hearing aid compatible.",
       },
       {
         icon: "Usb",
-        title: "Wi-Fi and Bluetooth via USB dongles",
-        description: "Add Wi-Fi with the WF50 dongle and Bluetooth with the BT51 dongle over USB.",
+        title: "Wi-Fi & Bluetooth via USB Dongles",
+        description: "The WF50 USB dongle adds Wi-Fi and the BT51 dongle adds Bluetooth when a desk needs them.",
       },
       {
         icon: "ShieldCheck",
-        title: "TEE hardware encryption",
-        description: "TEE hardware encryption, dual firmware images and a Security Center for privacy control.",
+        title: "TEE Hardware Encryption",
+        description: "TEE hardware encryption and dual firmware images protect the phone, and a Security Center controls privacy.",
       },
       {
         icon: "Cable",
-        title: "Gigabit PoE and expansion",
-        description: "Dual-port Gigabit Ethernet with PoE, and up to three EXP55 colour expansion modules.",
+        title: "Gigabit PoE",
+        description: "Gigabit PoE runs the phone and the PC over one network cable to the desk.",
       },
     ],
   },
   storyData: {
     tag: "Overview",
-    heading: "Clear calls\n for executives and professionals",
+    heading: "A Wired Desk Phone\n for Managers & Professionals",
     highlightLast: 4,
     paragraphs: [
-      "The SIP-T74U is the wired version of the T74, for desks with a network point. A USB port adds a USB headset, call recording, or Wi-Fi and Bluetooth through Yealink dongles when needed.",
-      "GS IT demos it at your office first, then installs, configures and supports it after go-live.",
+      "The SIP-T74U is the T74 without built-in wireless, for desks with a network point. A USB port adds a USB headset, call recording, or Wi-Fi and Bluetooth through Yealink dongles when needed.",
+      "GS IT sets up USB headsets or call recording on the T74U during provisioning.",
     ],
     image: "/assets/images/yealink/ip-phones/sip-t74u/overview.webp",
     alt: "Yealink SIP-T74U",
   },
   specsData: {
     tag: "Specifications",
-    heading: "SIP-T74U\n technical specifications",
+    heading: "SIP-T74U\n Technical Specifications",
     highlightLast: 2,
-    subhead: "Open a group to see the details.",
+    subhead: "For checking ports, power and compatible accessories, these are the T74U values that Yealink publishes.",
     columns: [
       [
         {
@@ -161,7 +161,7 @@ export const sipT74u: YealinkProductData = {
           ],
         },
         {
-          title: "Display and Indicator",
+          title: "Display & Indicator",
           rows: [
             { value: "LED for call and message waiting indication" },
             { value: "Account status information red and green dual color indicator light" },
@@ -174,7 +174,7 @@ export const sipT74u: YealinkProductData = {
       ],
       [
         {
-          title: "Feature keys",
+          title: "Feature Keys",
           rows: [
             { value: "10 linekeys with LED keys(up to 50 dsskeys, 5 pages )" },
             { label: "4 touch buttons", value: "message, headset, mute, pagination (mute/headset/pagination button with indicator light)" },
@@ -217,7 +217,7 @@ export const sipT74u: YealinkProductData = {
           ],
         },
         {
-          title: "Network and Security",
+          title: "Network & Security",
           rows: [
             { value: "IPv4/IPv6" },
             { value: "SIP v1 (RFC2543), v2 (RFC3261)" },
@@ -277,10 +277,10 @@ export const sipT74u: YealinkProductData = {
   },
   faqHeaderData: {
     tag: "FAQs",
-    heading: "SIP-T74U\n questions answered",
+    heading: "SIP-T74U\n Questions Answered",
     highlightLast: 2,
     faqData: [
-      { question: "What screen does the Yealink SIP-T74U have?", answer: "A 4.3-inch 480 × 272 colour screen." },
+      { question: "What screen does the Yealink SIP-T74U have?", answer: "A 4.3-inch 480 × 272 color screen." },
       { question: "How many accounts does the SIP-T74U support?", answer: "Up to 16 VoIP accounts, with 10-way conferencing." },
       {
         question: "Does the SIP-T74U have Wi-Fi and Bluetooth?",
@@ -302,9 +302,9 @@ export const sipT74u: YealinkProductData = {
   },
   relatedData: {
     tag: "Related products",
-    heading: "Compare with\n other new Yealink phones",
+    heading: "Compare with\n Other New Yealink Phones",
     highlightLast: 4,
-    subhead: "Other new phones in the Yealink IP phone range.",
+    subhead: "Further options from the new Yealink phone range, for teams with different calling needs.",
     linkLabel: "View product",
     items: [
       { title: "SIP-T73W", image: "/assets/images/yealink/ip-phones/sip-t73w/gallery-1.webp", href: "/yealink/ip-phone/sip-t73w" },
@@ -315,5 +315,6 @@ export const sipT74u: YealinkProductData = {
       { title: "SIP-T85W", image: "/assets/images/yealink/ip-phones/sip-t85w/gallery-1.webp", href: "/yealink/ip-phone/sip-t85w" },
     ],
   },
-  enquiry: { text: "Share your details and a GS IT specialist will contact you about the SIP-T74U, availability and a demo at your office." },
+  enquiry: { text: "Quotes for the T74U can include USB headsets or call recording, and a specialist will contact you to confirm details." },
+  footNote: "Yealink is a trademark of Yealink Network Technology Co., Ltd.",
 };

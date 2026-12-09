@@ -6,13 +6,13 @@ export const mtouchPlusMb: YealinkProductData = {
   slug: "yealink-mtouch-plus-mb",
   seo: {
     title: "Yealink MTouch Plus-MB Touch Console Dubai | MeetingBoard MTRoW | GS IT",
-    description: "An 11.6-inch 1080p touch console for MeetingBoard and MeetingBoard Pro running Microsoft Teams Rooms on Windows, with AirPlay and Miracast sharing and PC char",
+    description: "An 11.6-inch 1080p touch console for MeetingBoard and MeetingBoard Pro running Microsoft Teams Rooms on Windows, with AirPlay & Miracast sharing and PC char",
   },
   name: "Yealink MTouch Plus-MB",
   sku: "1306072",
   image: "/assets/images/yealink/products/yealink-mtouch-plus-mb/gallery-1.webp",
-  listing: { disable: false, order: 350, tag: "Touch panel", text: "Touch console for MeetingBar rooms.", platforms: [], rooms: [] },
-  phoneListing: { disable: false, order: 40, series: "console", features: ["meetingboard"], tag: "Touch console", text: "Universal touch console for MTRoW MeetingBoards, with AirPlay and Miracast.", pills: ["Teams Rooms on Windows", "11.6-inch"], bestFor: "MeetingBoard, MeetingBoard Pro" },
+  listing: { disable: false, order: 350, tag: "Touch panel", text: "Touch console for MeetingBoard rooms.", platforms: [], rooms: [] },
+  phoneListing: { disable: false, order: 40, series: "console", features: ["meetingboard"], tag: "Touch console", text: "Universal touch console for Teams Rooms on Windows MeetingBoards, with AirPlay and Miracast.", pills: ["Teams Rooms on Windows", "11.6-inch"], bestFor: "MeetingBoard, MeetingBoard Pro" },
   heroData: {
     crumbs: [...consoleCrumbs, { label: "MTouch Plus-MB" }],
     gallery: [
@@ -22,67 +22,67 @@ export const mtouchPlusMb: YealinkProductData = {
       { src: "/assets/images/yealink/products/yealink-mtouch-plus-mb/gallery-4.webp", alt: "Yealink MTouch Plus-MB, image 4" },
     ],
     tag: "Touch console for MeetingBoard",
-    heading: "Yealink MTouch Plus-MB\n touch console for MTRoW boards",
+    heading: "Yealink MTouch Plus-MB\n Touch console for MeetingBoard",
     highlightLast: 5,
-    description: "An 11.6-inch 1080p touch console for MeetingBoard and MeetingBoard Pro running Microsoft Teams Rooms on Windows, with AirPlay and Miracast sharing and PC charging.",
+    description: "An 11.6-inch 1080p touch console for MeetingBoard and MeetingBoard Pro running Microsoft Teams Rooms on Windows, with AirPlay & Miracast sharing and PC charging.",
     pills: ["In stock", "Teams Rooms on Windows", "MeetingBoard, MeetingBoard Pro"],
     meta: [
       { label: "Brand", value: "Yealink" },
       { label: "Model", value: "MTouch Plus-MB" },
       { label: "Part number", value: "1306072" },
-      { label: "Warranty", value: "Standard 2-year warranty" },
+      { label: "Warranty", value: "Yealink limited hardware warranty" },
     ],
     aboutTitle: "About this item",
     about: [
-      { label: "Compatibility", text: "all Yealink MTRoW boards with MCore-OPS-T or MCore-OPS-G2T." },
+      { label: "Compatibility", text: "all Yealink MeetingBoards running Teams Rooms on Windows, with MCore-OPS-T or MCore-OPS-G2T." },
       { label: "Display", text: "11.6-inch 1920 × 1080 IPS screen, 10-point touch." },
-      { label: "Sharing", text: "AirPlay and Miracast, plus USB-C wired sharing." },
+      { label: "Sharing", text: "AirPlay & Miracast, plus USB-C wired sharing." },
       { label: "Deployment", text: "wall, desk or flat placement." },
     ],
     buttons: heroButtons,
    },
   featuresData: {
     tag: "Features",
-    heading: "Key features of the\n MTouch Plus-MB",
+    heading: "Key Features of the\n MTouch Plus-MB",
     highlightLast: 2,
-    subhead: "What the MTouch Plus-MB does in the room.",
+    subhead: "MeetingBoard rooms get a console that visitors can use right away to join meetings or share from their own devices.",
     data: [
       {
         icon: "Presentation",
-        title: "Made for MTRoW boards",
+        title: "Made for MeetingBoard",
         description: "The touch console for MeetingBoard and MeetingBoard Pro running Teams Rooms on Windows.",
       },
       {
         icon: "TabletSmartphone",
-        title: "1080p touch screen",
+        title: "1080p Touch Screen",
         description: "11.6-inch 1920 × 1080 IPS screen with anti-glare, anti-fingerprint coating and 10-point touch.",
       },
-      { icon: "Cast", title: "AirPlay and Miracast", description: "Share a screen from a phone or laptop to the board through the console." },
+      { icon: "Cast", title: "AirPlay & Miracast", description: "Share a screen from a phone or laptop to the board through the console." },
       {
         icon: "Usb",
-        title: "USB-C charging and sharing",
-        description: "One USB-C cable keeps the laptop powered during the meeting and shares its screen.",
+        title: "USB-C Charging & Sharing",
+        description: "One USB-C cable shares the laptop screen, and with a PD power supply (sold separately) it also charges the laptop.",
       },
-      { icon: "ScanFace", title: "Automatic wake-up", description: "Works with the Yealink RoomSensor to wake the room when people enter." },
-      { icon: "Move", title: "Three deployment methods", description: "Wall mount, flat on the table, or fixed to the desk." },
+      { icon: "ScanFace", title: "Automatic Wake-Up", description: "Works with the Yealink RoomSensor to wake the room when people enter." },
+      { icon: "Move", title: "Three Deployment Methods", description: "Mount it on the wall, lay it flat on the table, or fix it to the desk with the bracket in the box." },
     ],
   },
   storyData: {
     tag: "Overview",
-    heading: "Board meetings\n controlled from the table",
+    heading: "MeetingBoard Control\n from the Table",
     highlightLast: 4,
     paragraphs: [
       "The MTouch Plus-MB puts meeting control on the table for Yealink MeetingBoard and MeetingBoard Pro rooms running Microsoft Teams Rooms on Windows through the MCore-OPS-T or MCore-OPS-G2T module. Participants join with one touch and share from a laptop or phone without walking to the board.",
-      "GS IT demos it in your own room first, then installs, configures and supports it after go-live.",
+      "GS IT pairs the console with your MeetingBoard and confirms AirPlay and Miracast sharing on your network.",
     ],
     image: "/assets/images/yealink/products/yealink-mtouch-plus-mb/overview.webp",
     alt: "Yealink MTouch Plus-MB",
   },
   specsData: {
     tag: "Specifications",
-    heading: "MTouch Plus-MB\n technical specifications",
+    heading: "MTouch Plus-MB\n Technical Specifications",
     highlightLast: 2,
-    subhead: "Open a group to see the details.",
+    subhead: "What the MTouch Plus-MB supports for its display, wireless sharing and pairing with MeetingBoards.",
     columns: [
       [
         {
@@ -110,7 +110,7 @@ export const mtouchPlusMb: YealinkProductData = {
           rows: [
             { label: "Wi-Fi", value: "IEEE 802.11 a/b/g/n/ac/ax" },
             { label: "Bluetooth", value: "5.2" },
-            { label: "Sharing", value: "AirPlay and Miracast" },
+            { label: "Sharing", value: "AirPlay & Miracast" },
           ],
         },
       ],
@@ -123,7 +123,7 @@ export const mtouchPlusMb: YealinkProductData = {
           ],
         },
         {
-          title: "Package contents",
+          title: "Package Contents",
           rows: [{ label: "In the box", value: "MTouch Plus-MB, mounting bracket, USB Type-C cable (with HDMI adapter), 7.5 m Ethernet cable" }],
         },
         { title: "Logistics", rows: [{ label: "Gift box", value: "327 × 105 × 220 mm" }, { label: "Carton", value: "N.W. 5.7 kg, G.W. 6.2 kg" }] },
@@ -133,7 +133,7 @@ export const mtouchPlusMb: YealinkProductData = {
   },
   faqHeaderData: {
     tag: "FAQs",
-    heading: "MTouch Plus-MB\n questions answered",
+    heading: "MTouch Plus-MB\n Questions Answered",
     highlightLast: 2,
     faqData: [
       {
@@ -142,9 +142,9 @@ export const mtouchPlusMb: YealinkProductData = {
       },
       {
         question: "How is it different from the MTouch Plus?",
-        answer: "The MTouch Plus is for MVC Teams Rooms systems. The MTouch Plus-MB is the version for MeetingBoard MTRoW setups, and adds AirPlay and Miracast sharing.",
+        answer: "The MTouch Plus is for MVC Teams Rooms systems. The MTouch Plus-MB is the version for MeetingBoards running Teams Rooms on Windows, and adds AirPlay and Miracast sharing.",
       },
-      { question: "Can it charge a laptop?", answer: "Yes. The USB-C cable charges the laptop through PD and shares its screen at the same time." },
+      { question: "Can it charge a laptop?", answer: "Yes, with a PD power supply (sold separately). The USB-C cable then charges the laptop and shares its screen at the same time." },
       { question: "How can it be installed?", answer: "On the wall, flat on the table, or fixed to the desk with the bracket in the box." },
       {
         question: "Can I see the MTouch Plus-MB before buying?",
@@ -154,9 +154,9 @@ export const mtouchPlusMb: YealinkProductData = {
   },
   relatedData: {
     tag: "Related products",
-    heading: "Compare with\n other Yealink room devices",
+    heading: "Compare with\n Other Yealink Room Devices",
     highlightLast: 4,
-    subhead: "Other Yealink touch consoles and room controllers.",
+    subhead: "Compare other Yealink room devices to plan meeting control for each type of room in your office.",
     linkLabel: "View product",
     items: [
       {
@@ -186,5 +186,6 @@ export const mtouchPlusMb: YealinkProductData = {
       },
     ],
   },
-  enquiry: { text: "Share your details and a GS IT specialist will contact you about the MTouch Plus-MB, availability and an on-site demo." },
+  enquiry: { text: "Let us know your MeetingBoard model and Teams Rooms setup, and we will confirm the MTouch Plus-MB kit and lead time." },
+  footNote: "Yealink is a trademark of Yealink Network Technology Co., Ltd. Microsoft Teams, AirPlay and Miracast are trademarks of their respective owners.",
 };

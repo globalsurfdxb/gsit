@@ -27,7 +27,7 @@ export const bh74: YealinkProductData = {
     meta: [
       { label: "Brand", value: "Yealink" },
       { label: "Model", value: "BH74 (available with or without charging stand)" },
-      { label: "Warranty", value: "Yealink manufacturer warranty" },
+      { label: "Warranty", value: "Yealink limited hardware warranty" },
     ],
     aboutTitle: "About this item",
     about: [
@@ -40,9 +40,9 @@ export const bh74: YealinkProductData = {
     },
   featuresData: {
     tag: "Features",
-    heading: "Key features of the\n BH74",
+    heading: "Key Features of the\n BH74",
     highlightLast: 1,
-    subhead: "What the BH74 brings to your desk.",
+    subhead: "Hybrid noise cancellation helps people concentrate in open offices and at home, while callers hear them clearly.",
     data: [
       {
         icon: "AudioLines",
@@ -50,44 +50,44 @@ export const bh74: YealinkProductData = {
         description: "Feedforward and feedback microphones cancel noise, and the closed ear cups add passive isolation.",
       },
       {
-        icon: "AudioLines",
+        icon: "ShieldCheck",
         title: "Acoustic Shield 3.0",
         description: "Microphones monitor sound inside and outside the ear cup and filter out background noise so callers hear your voice.",
       },
       {
-        icon: "Mic",
-        title: "Up to 32 hours talk time",
-        description: "Up to 65 hours of music with ANC off, so the battery lasts the working day and beyond.",
+        icon: "BatteryFull",
+        title: "Up to 32 Hours Talk Time",
+        description: "Up to 32 hours of talk time with ANC and busylight off, and 65 hours of music with ANC off.",
       },
       {
-        icon: "Mic",
-        title: "All-day comfort",
-        description: "A 152 g headset shaped through hundreds of head-form evaluations and thousands of comfort tests.",
+        icon: "Headphones",
+        title: "All-Day Comfort",
+        description: "A 152 g headset with soft ear cushions, designed and comfort-tested for all-day wear.",
       },
       {
-        icon: "Wifi",
-        title: "Two devices at once",
+        icon: "Bluetooth",
+        title: "Two Devices at Once",
         description: "Stay connected to PC and mobile at the same time, with up to eight devices remembered.",
       },
-      { icon: "MonitorPlay", title: "Busylights and mute boom", description: "Dual busylights show you are on a call; lift the boom to mute." },
+      { icon: "Lightbulb", title: "Busylights & Mute Boom", description: "Dual busylights show you are on a call; lift the boom to mute." },
     ],
   },
   storyData: {
     tag: "Overview",
-    heading: "Focus at work\n and on the move",
+    heading: "Focus at Work\n & on the Move",
     highlightLast: 4,
     paragraphs: [
-      "The BH74 is the Yealink stereo Bluetooth headset for people who want active noise cancellation at a step below the BH78. Hybrid ANC blocks the room for the wearer, Acoustic Shield cleans up your voice for the caller, and the optional BHC74 stand keeps it charged at the desk.",
-      "GS IT lets your team try it at your office first, then installs, configures and supports it after go-live.",
+      "The BH74 is the Yealink stereo Bluetooth headset with hybrid ANC, for people who want noise cancellation in a simpler package than the BH78. Hybrid ANC reduces the noise you hear, Acoustic Shield reduces the noise the caller hears, and the optional BHC74 stand keeps it charged at the desk.",
+      "Demo units let your team compare the BH74 with the BH78 at their own desks before choosing between hybrid and adaptive ANC.",
     ],
     image: "/assets/images/yealink/headsets/bh74/overview.webp",
     alt: "Yealink BH74",
   },
   specsData: {
     tag: "Specifications",
-    heading: "BH74\n technical specifications",
+    heading: "BH74\n Technical Specifications",
     highlightLast: 2,
-    subhead: "Open a group to see the details.",
+    subhead: "Noise cancellation, battery life and wireless range are among the BH74 values listed in this section.",
     columns: [
       [
         {
@@ -123,7 +123,7 @@ export const bh74: YealinkProductData = {
           ],
         },
         {
-          title: "Call control and lights",
+          title: "Call Control & Lights",
           rows: [
             { value: "Answer, end and reject calls" },
             { value: "Volume up and down" },
@@ -141,7 +141,7 @@ export const bh74: YealinkProductData = {
           rows: [{ value: "Yealink USB Connect (PC)" }, { value: "Yealink Connect app (Android, iOS)" }, { value: "Yealink Management Cloud Service" }],
         },
         {
-          title: "Package contents",
+          title: "Package Contents",
           rows: [
             { value: "Headset, carrying case, USB charging cable, quick start guide" },
             { value: "BT51C dongle, USB-C/A adapter" },
@@ -149,7 +149,7 @@ export const bh74: YealinkProductData = {
           ],
         },
         {
-          title: "Weight and size",
+          title: "Weight & Size",
           rows: [
             { label: "BH74 headset", value: "152 g" },
             { label: "BHC74 charging stand", value: "196 g" },
@@ -163,12 +163,12 @@ export const bh74: YealinkProductData = {
   },
   faqHeaderData: {
     tag: "FAQs",
-    heading: "BH74\n questions answered",
+    heading: "BH74\n Questions Answered",
     highlightLast: 2,
     faqData: [
       {
         question: "Does the BH74 have active noise cancellation?",
-        answer: "Yes. It uses hybrid ANC, combining feedforward and feedback microphones, with ambient sound and engaging modes.",
+        answer: "Yes. It uses hybrid ANC, combining feedforward and feedback microphones, with an ambient sound mode for hearing the room.",
       },
       {
         question: "What is the battery life of the BH74?",
@@ -194,9 +194,9 @@ export const bh74: YealinkProductData = {
   },
   relatedData: {
     tag: "Related products",
-    heading: "Compare with\n other Yealink headsets",
+    heading: "Compare with\n Other Yealink Headsets",
     highlightLast: 3,
-    subhead: "Other wireless and wired headsets in the Yealink range.",
+    subhead: "Browse the wider Yealink headset range to find the right match for each person on your team.",
     linkLabel: "View product",
     items: [
       { title: "BH70", image: "/assets/images/yealink/headsets/bh70/gallery-1.webp", href: "/yealink/headset/bh70" },
@@ -215,6 +215,6 @@ export const bh74: YealinkProductData = {
       },
     ],
   },
-  enquiry: { text: "Share your details and a GS IT specialist will contact you about the BH74, availability and a demo at your office." },
+  enquiry: { text: "Request BH74 pricing and a trial unit, so your team can compare it with the BH78 before deciding." },
   footNote: "Yealink is a trademark of Yealink Network Technology Co., Ltd. The Bluetooth word mark is owned by Bluetooth SIG, Inc.",
 };

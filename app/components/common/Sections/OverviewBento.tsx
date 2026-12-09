@@ -133,11 +133,13 @@ export default function OverviewBento({ data, variant, subtitleClass }: Props) {
                     {tile.title}
                     <span className={`block ${isDark ? "opacity-70" : "opacity-50"}`}>{tile.dim}</span>
                   </h3>
-                  {tile.text.map((t, j) => (
+                  <div className={`flex flex-col gap-3 `}>
+                    {tile.text.map((t, j) => (
                     <p key={j} className={`text-16 ${isDark ? "text-white/80" : "text-paragraphlte"}`}>
                       {t}
                     </p>
                   ))}
+                  </div>
                   {tile.list && (
                     <ul className="mt-2.5 flex list-none flex-col gap-2.5 p-0">
                       {tile.list.map((l) => (

@@ -10,7 +10,7 @@ export const w79pPro: YealinkProductData = {
   },
   name: "Yealink W79P Pro",
   image: "/assets/images/yealink/ip-phones/w79p-pro/gallery-1.webp",
-  phoneListing: { disable: false, order: 120, series: "dect", features: ["bt", "cordless"], tag: "DECT", text: "DECT IP phone system: W70B base and IP67 W59R Pro handset.", pills: ["IP67", "Up to 10 handsets"], bestFor: "warehouses, factories, hospitals" },
+  phoneListing: { disable: false, order: 120, series: "dect", features: ["bt", "cordless"], tag: "DECT", text: "DECT IP phone system: W70B base and IP67 W59R Pro handset.", pills: ["IP67", "Up to 10 handsets"], bestFor: "warehouses, factories and hospitals" },
   heroData: {
     crumbs: [...ipPhoneCrumbs, { label: "W79P Pro" }],
     gallery: [
@@ -20,11 +20,11 @@ export const w79pPro: YealinkProductData = {
       { src: "/assets/images/yealink/ip-phones/w79p-pro/gallery-4.webp", alt: "Yealink W79P Pro, image 4" },
     ],
     tag: "Ruggedized DECT IP phone system",
-    heading: "Yealink W79P Pro\n ruggedized DECT IP phone system",
+    heading: "Yealink W79P Pro\n Ruggedized DECT IP phone system",
     highlightLast: 5,
     description: "A DECT IP phone system: the W70B base station with the IP67 ruggedized W59R Pro handset. Up to 10 handsets, 10 SIP accounts and 20 simultaneous calls, with safety alarms for harsh sites.",
     pills: ["In stock", "DECT", "IP67 handset"],
-    meta: [{ label: "Brand", value: "Yealink" }, { label: "Model", value: "W79P Pro" }, { label: "Warranty", value: "Yealink manufacturer warranty" }],
+    meta: [{ label: "Brand", value: "Yealink" }, { label: "Model", value: "W79P Pro" }, { label: "Warranty", value: "Yealink limited hardware warranty" }],
     aboutTitle: "About this item",
     about: [
       { label: "System", text: "W70B base station plus W59R Pro handset." },
@@ -36,50 +36,50 @@ export const w79pPro: YealinkProductData = {
    },
   featuresData: {
     tag: "Features",
-    heading: "Key features of the\n W79P Pro",
+    heading: "Key Features of the\n W79P Pro",
     highlightLast: 2,
-    subhead: "What the W79P Pro brings to your phone system.",
+    subhead: "Staff who move around large sites stay reachable on calls, and can raise an alarm quickly if they need help.",
     data: [
       {
         icon: "ShieldCheck",
-        title: "IP67 ruggedized handset",
+        title: "IP67 Ruggedized Handset",
         description: "The W59R Pro handset resists dust and water immersion up to 1 m for 30 minutes, and drops of up to 2 m.",
       },
       {
         icon: "Users",
-        title: "Up to 10 handsets",
+        title: "Up to 10 Handsets",
         description: "Register up to 10 handsets and 10 SIP accounts, with up to 20 simultaneous calls.",
       },
       {
         icon: "Siren",
-        title: "Safety alarms",
+        title: "Safety Alarms",
         description: "Push-button, no-movement, man-down and running alarms send an emergency call automatically.",
       },
-      { icon: "BatteryFull", title: "Long battery life", description: "Up to 28 hours of talk time and 320 hours of standby (in ideal conditions)." },
-      { icon: "Bluetooth", title: "Bluetooth and vibration", description: "Bluetooth headset support and a vibration alert for noisy sites." },
+      { icon: "BatteryFull", title: "Long Battery Life", description: "Up to 28 hours of talk time and 320 hours of standby (in ideal conditions)." },
+      { icon: "Bluetooth", title: "Bluetooth & Vibration", description: "Bluetooth headset support and a vibration alert for noisy sites." },
       {
         icon: "RadioTower",
-        title: "Range and repeaters",
+        title: "Range & Repeaters",
         description: "Up to 50 m indoors and 300 m outdoors, extendable with up to six RT30 repeaters.",
       },
     ],
   },
   storyData: {
     tag: "Overview",
-    heading: "Mobile calling\n for harsh and busy sites",
+    heading: "Mobile Calling\n for Harsh & Busy Sites",
     highlightLast: 5,
     paragraphs: [
       "The W79P Pro pairs the W70B DECT base station with the ruggedized W59R Pro handset for warehouses, factories, hospitals and construction sites. Staff stay reachable anywhere on site, and safety alarms raise an emergency call if someone falls or stops moving.",
-      "GS IT demos it at your office first, then installs, configures and supports it after go-live.",
+      "GS IT surveys DECT coverage on site and adds RT30 repeaters where needed.",
     ],
     image: "/assets/images/yealink/ip-phones/w79p-pro/overview.webp",
     alt: "Yealink W79P Pro",
   },
   specsData: {
     tag: "Specifications",
-    heading: "W79P Pro\n technical specifications",
+    heading: "W79P Pro\n Technical Specifications",
     highlightLast: 2,
-    subhead: "Open a group to see the details.",
+    subhead: "Useful for site planning, these W79P Pro figures cover base capacity, handset durability and battery life.",
     columns: [
       [
         {
@@ -224,7 +224,7 @@ export const w79pPro: YealinkProductData = {
   },
   faqHeaderData: {
     tag: "FAQs",
-    heading: "W79P Pro\n questions answered",
+    heading: "W79P Pro\n Questions Answered",
     highlightLast: 2,
     faqData: [
       {
@@ -255,9 +255,9 @@ export const w79pPro: YealinkProductData = {
   },
   relatedData: {
     tag: "Related products",
-    heading: "Compare with\n other new Yealink phones",
+    heading: "Compare with\n Other New Yealink Phones",
     highlightLast: 4,
-    subhead: "Other new phones in the Yealink IP phone range.",
+    subhead: "Desk and DECT phones from the new Yealink range that can complete a W79P Pro deployment.",
     linkLabel: "View product",
     items: [
       { title: "W59R Pro", image: "/assets/images/yealink/ip-phones/w59r-pro/gallery-1.webp", href: "/yealink/ip-phone/w59r-pro" },
@@ -268,5 +268,6 @@ export const w79pPro: YealinkProductData = {
       { title: "SIP-T74W", image: "/assets/images/yealink/ip-phones/sip-t74w/gallery-1.webp", href: "/yealink/ip-phone/sip-t74w" },
     ],
   },
-  enquiry: { text: "Share your details and a GS IT specialist will contact you about the W79P Pro, availability and a demo at your office." },
+  enquiry: { text: "Describe the site and the number of staff on the move, and GS IT will plan a DECT survey and a W79P Pro demo." },
+  footNote: "Yealink is a trademark of Yealink Network Technology Co., Ltd.",
 };

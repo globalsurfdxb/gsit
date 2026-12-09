@@ -6,10 +6,10 @@ export const mvcS80MicrosoftTeamsSystem: YealinkProductData = {
   slug: "yealink-mvc-s80-microsoft-teams-system",
   seo: {
     title: "Yealink MVC S80 Microsoft Teams Rooms System Dubai | GS IT",
-    description: "A Microsoft Teams Rooms system for large conference rooms, with the quad-lens SmartVision 80 camera, MCore 4 mini-PC, MTouch Plus panel and RoomSensor.",
+    description: "Large conference rooms get full Teams Rooms coverage from the quad-lens SmartVision 80, with 20× optical zoom and AI presenter tracking.",
   },
   name: "Yealink MVC S80",
-  sku: "S80-C5U",
+  sku: "MVC S80-C5U",
   image: "/assets/images/yealink/mvc-s80.png",
   listing: {  disable: false, order: 90, tag: "Teams Rooms on Windows", text: "Teams Rooms system for large meeting spaces.", platforms: ["teams"], rooms: ["large"] },
   heroData: {
@@ -24,17 +24,17 @@ export const mvcS80MicrosoftTeamsSystem: YealinkProductData = {
     tag: "Microsoft Teams Rooms on Windows",
     heading: "Yealink MVC S80\n Teams Rooms system for large rooms",
     highlightLast: 6,
-    description: "A Microsoft Teams Rooms system for large conference rooms, with the quad-lens SmartVision 80 camera, MCore 4 mini-PC, MTouch Plus panel and RoomSensor.",
+    description: "Large conference rooms get full Teams Rooms coverage from the quad-lens SmartVision 80, with 20× optical zoom and AI presenter tracking.",
     pills: ["In stock", "Teams certified", "Large rooms"],
     meta: [
       { label: "Brand", value: "Yealink" },
       { label: "Model", value: "MVC S80" },
-      { label: "Part number", value: "S80-C5U" },
-      { label: "Warranty", value: "Standard 2-year warranty" },
+      { label: "Part number", value: "MVC S80-C5U" },
+      { label: "Warranty", value: "2-year limited hardware warranty" },
     ],
     aboutTitle: "About this item",
     about: [
-      { label: "Room coverage", text: "large conference rooms, keeping every participant seen and heard." },
+      { label: "Room coverage", text: "large rooms; mics and speakers are added per room." },
       { label: "Camera", text: "SmartVision 80 with four lenses and 20× optical zoom." },
       { label: "Video intelligence", text: "AI speaker tracking adjusts the shot automatically." },
       { label: "Performance", text: "MCore 4 with Intel Core Ultra 5 125H, 16 GB RAM and 256 GB storage." },
@@ -46,10 +46,10 @@ export const mvcS80MicrosoftTeamsSystem: YealinkProductData = {
     tag: "Package content",
     heading: "What comes\n in the box",
     highlightLast: 3,
-    subhead: "The MVC S80 package as supplied by GS IT. Optional items depend on the part number ordered.",
+    subhead: "The kit pairs the SmartVision 80 with an MCore 4 mini-PC, an MTouch Plus panel and a RoomSensor.",
     items: [
       { image: "/assets/images/yealink/products/yealink-mvc-s80-microsoft-teams-system/box-1.jpg", title: "MCore 4" },
-      { image: "/assets/images/yealink/products/yealink-mvc-s80-microsoft-teams-system/box-2.png", title: "MTouch plus" },
+      { image: "/assets/images/yealink/products/yealink-mvc-s80-microsoft-teams-system/box-2.png", title: "MTouch Plus" },
       { image: "/assets/images/yealink/products/yealink-mvc-s50-microsoft-teams-system/box-3.png", title: "RoomSensor" },
       { image: "/assets/images/yealink/products/yealink-mvc-s80-microsoft-teams-system/box-4.png", title: "SmartVision 80" },
     ],
@@ -58,35 +58,35 @@ export const mvcS80MicrosoftTeamsSystem: YealinkProductData = {
     tag: "Features",
     heading: "Key features of the\n MVC S80",
     highlightLast: 2,
-    subhead: "What the MVC S80 does in the room.",
+    subhead: "The MVC S80 keeps hybrid discussions in large meeting rooms inclusive for every participant, from front row to back.",
     data: [
       { icon: "ScanFace", title: "AI Intelligence", description: "Uses AI for speaker tracking, auto-framing, and intelligent video composition." },
       { icon: "Camera", title: "Quad-lens Camera", description: "Four-lens system with 20X optical zoom and multiple perspectives." },
       {
         icon: "Cpu",
         title: "AI Ready Performance",
-        description: "Designed to support evolving AI capabilities and next-generation collaboration features.",
+        description: "The Core Ultra 5 MCore 4, with a built-in NPU, runs Teams Rooms AI features.",
       },
       {
         icon: "Cable",
         title: "ProAV Integration",
-        description: "Supports AV equipment and collaboration tools for a professional, connected conference experience.",
+        description: "Line in and line out on the SmartVision 80 connect Yealink or third-party room audio.",
       },
       {
         icon: "TabletSmartphone",
         title: "MTouch Plus Control Panel",
-        description: "11.6-inch FHD touchscreen enables simple one touch meeting control.",
+        description: "The 11.6-inch Full HD touchscreen starts and controls meetings with one touch.",
       },
-      { icon: "Maximize", title: "Large Room Coverage", description: "Designed for large rooms delivering audio and video for everyone." },
+      { icon: "Maximize", title: "Large Room Coverage", description: "Covers rooms of 12 to 20 people, with audio sized to each room." },
       {
         icon: "Thermometer",
         title: "RoomSensor Monitoring",
-        description: "Detects occupancy temperature humidity and light levels for room management.",
+        description: "Detects occupancy, temperature, humidity and light levels for room management.",
       },
       {
         icon: "Network",
         title: "Advanced Connectivity Options",
-        description: "Multiple HDMI, USB, Ethernet, Wi-Fi, and Bluetooth support connectivity.",
+        description: "HDMI, USB, Ethernet, Wi-Fi and Bluetooth on the MCore 4 connect displays and peripherals.",
       },
     ],
   },
@@ -95,8 +95,8 @@ export const mvcS80MicrosoftTeamsSystem: YealinkProductData = {
     heading: "Intelligent meetings\n for large rooms",
     highlightLast: 3,
     paragraphs: [
-      "The Yealink MVC S80 enables hybrid collaboration in large meeting rooms. With AI-powered camera tracking, high-quality audio, and easy-to-use controls, it allows every participant whether in the room or remote to stay fully connected. Teams can focus on productive discussions, brainstorming, and decision-making without technical interruptions, making meetings more efficient, inclusive, and impactful.",
-      "GS IT demos it in your own room first, then installs, configures and supports it after go-live.",
+      "The Yealink MVC S80 enables hybrid collaboration in large meeting rooms. With AI camera tracking, room audio sized to the space and one-touch controls, it keeps every participant, in the room or remote, part of the conversation. Teams can focus on productive discussions, brainstorming and decision-making without technical interruptions, making meetings more efficient and inclusive.",
+      "Because microphones and speakers are chosen per room, GS IT designs the audio layout alongside the SmartVision 80 before anything is ordered.",
     ],
     image: "/assets/images/yealink/products/yealink-mvc-s80-microsoft-teams-system/overview.png",
     alt: "Yealink MVC S80 in a meeting room",
@@ -105,12 +105,12 @@ export const mvcS80MicrosoftTeamsSystem: YealinkProductData = {
     tag: "Specifications",
     heading: "MVC S80\n technical specifications",
     highlightLast: 2,
-    subhead: "Open a group to see the details.",
+    subhead: "Camera, compute, control and sensor data are each listed in their own group. Expand one to see the figures.",
     columns: [
       [
         {
           title: "Package Content",
-          rows: [{ value: "MCore 4" }, { value: "MTouch plus" }, { value: "RoomSensor" }, { value: "SmartVision 80" }],
+          rows: [{ value: "MCore 4" }, { value: "MTouch Plus" }, { value: "RoomSensor" }, { value: "SmartVision 80" }],
         },
         {
           title: "Preload",
@@ -210,11 +210,11 @@ export const mvcS80MicrosoftTeamsSystem: YealinkProductData = {
     faqData: [
       {
         question: "What is the Yealink MVC S80?",
-        answer: "The Yealink MVC S80 is a Microsoft Teams Rooms system designed for large meeting rooms, combining advanced hardware and AI features for collaborative meetings. It includes the SmartVision 80 intelligent four-lens camera, MCore 4 mini-PC with powerful AI processing, MTouch Plus touch controller, and RoomSensor for environmental and occupancy detection. GS IT provides this complete solution, delivering clear audio and video, Microsoft Teams experiences, flexible AV integration, and simplified deployment, ensuring your large meeting rooms are fully optimized for professional collaboration.",
+        answer: "The Yealink MVC S80 is a Microsoft Teams Rooms system designed for large meeting rooms, combining advanced hardware and AI features for collaborative meetings. It is built around the SmartVision 80 four-lens camera, with Yealink microphones and speakers sized to each room.",
       },
       {
         question: "What components are included in the MVC S80 bundle?",
-        answer: "The MVC S80 bundle includes all the core hardware required to run a Microsoft Teams Room. It comes with the SmartVision 80 intelligent camera, MCore 4 mini-PC, MTouch Plus 11.6″ touch control panel, and the RoomSensor for occupancy and environmental monitoring. These components are packaged as a complete, ready-to-deploy system for large meeting rooms.",
+        answer: "The MVC S80 bundle includes all the core hardware required to run a Microsoft Teams Room. It comes with the SmartVision 80 intelligent camera, MCore 4 mini-PC, MTouch Plus 11.6″ touch control panel, and the RoomSensor for occupancy and environmental monitoring. Microphones and speakers are not included; they are chosen for each room.",
       },
       {
         question: "Does the MVC S80 support wireless screen sharing?",
@@ -222,7 +222,7 @@ export const mvcS80MicrosoftTeamsSystem: YealinkProductData = {
       },
       {
         question: "Can MVC S80 be used for Zoom or other platforms?",
-        answer: "The MVC S80 is optimized for Microsoft Teams Rooms and does not natively run Zoom Rooms or other meeting platforms. However, using a BYOD (Bring Your Own Device) laptop or tablet, participants can join Zoom or other platforms by sharing their screen through the system. GS IT provides guidance on hybrid setups to ensure compatibility with multiple collaboration tools.",
+        answer: "The MVC S80 is optimized for Microsoft Teams Rooms and does not natively run Zoom Rooms or other meeting platforms. With an optional BYOD Extender, a laptop can run Zoom or another platform on the room camera and audio.",
       },
       {
         question: "Is the MVC S80 suitable for large meeting rooms?",
@@ -233,16 +233,16 @@ export const mvcS80MicrosoftTeamsSystem: YealinkProductData = {
         answer: "The Yealink MVC S80 is recommended for large meeting rooms and boardrooms. It is well suited for spacious conference rooms, training rooms, and executive meeting spaces that require wide coverage, clear video, and reliable audio across the entire room.",
       },
       {
-        question: "What is the difference between MVC 80 and 98?",
-        answer: "The Yealink MVC S80 is built for large meeting rooms with a single SmartVision‑80 camera, MCore mini-PC, MTouch Plus panel, and RoomSensor, offering AI tracking and Teams-native controls. The MVC S98 is for extra-large spaces, adding three cameras, an AVHub processor, and a BYOD-Extender, enabling multi-camera layouts, enhanced tracking, and flexible room configurations.",
+        question: "What is the difference between MVC S80 and MVC S98?",
+        answer: "The Yealink MVC S80 is built for large meeting rooms with a single SmartVision 80 camera, MCore mini-PC, MTouch Plus panel, and RoomSensor, offering AI tracking and Teams-native controls. The MVC S98 is for extra-large spaces, adding three cameras, an AVHub processor, and a BYOD-Extender, enabling multi-camera layouts, enhanced tracking, and flexible room configurations.",
       },
       {
         question: "What are the key features of the SmartVision 80 camera?",
-        answer: "SmartVision 80 is a quad-lens 4K camera with an industry- 20X optical zoom composed of panoramic, telephoto, and PTZ lenses. It uses advanced AI features like IntelliFocus, Speaker Tracking, Presenter Tracking, IntelliFrame, Video Fence, and Auto Framing to keep participants properly framed and enhance viewer engagement across large spaces.",
+        answer: "SmartVision 80 is a quad-lens 4K camera with a 20× optical zoom composed of panoramic, telephoto, and PTZ lenses. It uses advanced AI features like IntelliFocus, Speaker Tracking, Presenter Tracking, IntelliFrame, Video Fence, and Auto Framing to keep participants properly framed and enhance viewer engagement across large spaces.",
       },
       {
         question: "How does the MVC S80 improve meeting efficiency and collaboration?",
-        answer: "The Yealink MVC S80 enhances meeting efficiency with its AI-powered SmartVision 80 camera, intuitive MTouch Plus controls, and high-quality audio/video. Features like Speaker Tracking, Presenter Tracking, and Auto Framing keep participants clearly visible, while wired and wireless content sharing allows collaboration. Teams-native integration, full-room audio, and RoomSensor monitoring reduce setup time and interruptions, keeping large-room meetings smooth and productive.",
+        answer: "The Yealink MVC S80 enhances meeting efficiency with its AI-powered SmartVision 80 cameraand intuitive MTouch Plus controls. Features like Speaker Tracking, Presenter Tracking, and Auto Framing keep participants clearly visible, while wired and wireless content sharing allows collaboration. Teams-native integration, room audio sized to the space and RoomSensor monitoring reduce setup time and interruptions, keeping large-room meetings smooth and productive.",
       },
       {
         question: "Can I see the MVC S80 before buying?",
@@ -254,7 +254,7 @@ export const mvcS80MicrosoftTeamsSystem: YealinkProductData = {
     tag: "Related products",
     heading: "Compare with\n other Yealink systems",
     highlightLast: 3,
-    subhead: "Nearby room sizes in the Yealink Teams Rooms range.",
+    subhead: "For the largest rooms, compare the S80 with the MVC S90, or see the MeetingBoard Pro and MeetingBar A50.",
     linkLabel: "View product",
     items: [
       { title: "MVC S90", image: "/assets/images/yealink/mvc-s90.png", href: "/store/video-conferencing-devices/yealink/yealink-mvcs90" },
@@ -281,5 +281,5 @@ export const mvcS80MicrosoftTeamsSystem: YealinkProductData = {
       },
     ],
   },
-  enquiry: { text: "Share your details and a GS IT specialist will contact you about the MVC S80, availability and an on-site demo." },
+  enquiry: { text: "For large rooms, GS IT can survey the space and arrange an MVC S80 demo. Send your details to start the conversation." },
 };

@@ -10,7 +10,7 @@ export const yhs36E2: YealinkProductData = {
   },
   name: "Yealink YHS36 E2",
   image: "/assets/images/yealink/headsets/yhs36-e2/gallery-1.webp",
-  phoneListing: { disable: false, order: 40, series: ["mono", "dual"], features: ["phone"], tag: "QD to RJ9", text: "Mono or Dual analog headset for Yealink IP phones, with wideband audio and a noise-cancelling microphone.", pills: ["Wideband", "Mono or Dual"], bestFor: "receptions and desk phone users" },
+  phoneListing: { disable: false, order: 40, series: ["mono", "dual"], features: ["phone"], tag: "QD to RJ9", text: "Mono or Dual analog headset for Yealink IP phones, with wideband audio and a noise-canceling microphone.", pills: ["Wideband", "Mono or Dual"], bestFor: "receptions and desk phone users" },
   heroData: {
     crumbs: [...headsetCrumbs, { label: "YHS36 E2" }],
     gallery: [
@@ -21,60 +21,60 @@ export const yhs36E2: YealinkProductData = {
     tag: "Wired headset for desk phones",
     heading: "Yealink YHS36 E2\n Wired headset for Yealink IP phones",
     highlightLast: 6,
-    description: "An analog wired headset in mono or dual that plugs straight into Yealink IP phones through a QD to RJ9 cable. Wideband audio, a noise-cancelling microphone and a 300° bendable boom.",
+    description: "An analog wired headset in mono or dual that plugs straight into Yealink IP phones through a QD to RJ9 cable. It has wideband audio, a noise-canceling microphone and a 300° bendable boom.",
     pills: ["In stock", "QD to RJ9", "Mono or Dual"],
     meta: [
       { label: "Brand", value: "Yealink" },
       { label: "Model", value: "YHS36 E2 Mono or YHS36 E2 Dual" },
-      { label: "Warranty", value: "Yealink manufacturer warranty" },
+      { label: "Warranty", value: "Yealink limited hardware warranty" },
     ],
     aboutTitle: "About this item",
     about: [
       { label: "Plug and play", text: "QD to RJ9 cable for Yealink IP phones." },
       { label: "Wideband", text: "HD voice speakers and microphone." },
-      { label: "Clear calls", text: "noise-cancelling microphone and passive noise cancellation." },
+      { label: "Clear calls", text: "noise-canceling microphone and passive noise cancellation." },
       { label: "Light", text: "Dual 129 g, Mono 81 g." },
     ],
     buttons: heroButtons,
    },
   featuresData: {
     tag: "Features",
-    heading: "Key features of the\n YHS36 E2",
+    heading: "Key Features of the\n YHS36 E2",
     highlightLast: 2,
-    subhead: "What the YHS36 E2 brings to your desk.",
+    subhead: "Desk phone users can talk hands-free as soon as the headset is plugged into their Yealink phone, with no setup on their part.",
     data: [
       {
         icon: "Phone",
-        title: "Made for Yealink phones",
+        title: "Made for Yealink Phones",
         description: "QD to RJ9 plug-and-play, and Yealink phones tune their audio settings for the headset automatically.",
       },
-      { icon: "Mic", title: "Noise-cancelling microphone", description: "Reduces outside noise so the caller hears your voice." },
-      { icon: "AudioLines", title: "Wideband HD voice", description: "Wideband speakers and microphone, with passive noise cancellation from the ear cushions." },
-      { icon: "Spline", title: "300° bendable boom", description: "Bends to fit without breaking." },
+      { icon: "Mic", title: "Noise-Canceling Microphone", description: "The noise-canceling microphone reduces background sound so the caller hears your voice clearly." },
+      { icon: "AudioLines", title: "Wideband HD Voice", description: "Wideband speakers and microphone, with passive noise cancellation from the ear cushions." },
+      { icon: "Spline", title: "300° Bendable Boom", description: "The boom bends through 300° to sit at the right distance from your mouth." },
       { icon: "Unplug", title: "Quick Disconnect", description: "Unplug the headset at the QD and leave the cable in the phone." },
-      { icon: "Ear", title: "Acoustic protection", description: "ActiveProtection technology guards against sudden loud sounds." },
+      { icon: "Ear", title: "Acoustic Protection", description: "ActiveProtection technology guards against sudden loud sounds." },
     ],
   },
   storyData: {
     tag: "Overview",
-    heading: "Hands-free\n on your desk phone",
+    heading: "Hands-Free\n on Your Desk Phone",
     highlightLast: 4,
     paragraphs: [
-      "The YHS36 E2 turns a Yealink desk phone into a hands-free phone. It suits receptions, SOHO users and call centre staff on desk phones, with a QD connector that lets them step away without unplugging the cable.",
-      "GS IT lets your team try it at your office first, then installs, configures and supports it after go-live.",
+      "The YHS36 E2 turns a Yealink desk phone into a hands-free phone. It suits receptions, small offices and call center staff on desk phones, with a QD connector that lets them step away without unplugging the cable.",
+      "GS IT checks that each Yealink phone model in your office supports the YHS36 E2 and sets the headset mode during provisioning.",
     ],
     image: "/assets/images/yealink/headsets/yhs36-e2/overview.webp",
     alt: "Yealink YHS36 E2",
   },
   specsData: {
     tag: "Specifications",
-    heading: "YHS36 E2\n technical specifications",
+    heading: "YHS36 E2\n Technical Specifications",
     highlightLast: 2,
-    subhead: "Open a group to see the details.",
+    subhead: "Technical details for the YHS36 E2, including the Yealink phone models it is compatible with.",
     columns: [
       [
         {
-          title: "Compatible Yealink phones",
+          title: "Compatible Yealink Phones",
           rows: [
             { value: "SIP-T88V Pro, SIP-T88W Pro, SIP-T88W, SIP-T87W, SIP-T85W" },
             { value: "SIP-T77U, SIP-T74W, SIP-T74U, SIP-T73W, SIP-T73U, SIP-T74LTE" },
@@ -119,7 +119,7 @@ export const yhs36E2: YealinkProductData = {
             { label: "Maximum output power", value: "30 mW" },
           ],
         },
-        { title: "Package contents", rows: [{ value: "YHS36 E2 Mono or Dual headset, QD to RJ9 cable, quick start guide" }] },
+        { title: "Package Contents", rows: [{ value: "YHS36 E2 Mono or Dual headset, QD to RJ9 cable, quick start guide" }] },
         {
           title: "Weight",
           rows: [
@@ -133,7 +133,7 @@ export const yhs36E2: YealinkProductData = {
   },
   faqHeaderData: {
     tag: "FAQs",
-    heading: "YHS36 E2\n questions answered",
+    heading: "YHS36 E2\n Questions Answered",
     highlightLast: 2,
     faqData: [
       {
@@ -158,9 +158,9 @@ export const yhs36E2: YealinkProductData = {
   },
   relatedData: {
     tag: "Related products",
-    heading: "Compare with\n other Yealink headsets",
+    heading: "Compare with\n Other Yealink Headsets",
     highlightLast: 3,
-    subhead: "Other wireless and wired headsets in the Yealink range.",
+    subhead: "Working from a PC or need a wireless headset? These Yealink models are made for those setups.",
     linkLabel: "View product",
     items: [
       { title: "UH42", image: "/assets/images/yealink/headsets/uh42/gallery-1.webp", href: "/yealink/headset/uh42" },
@@ -176,8 +176,9 @@ export const yhs36E2: YealinkProductData = {
         image: "/assets/images/yealink/headsets/wh64-workstation/gallery-1.webp",
         href: "/yealink/headset/wh64-workstation",
       },
+      { title: "BH71", image: "/assets/images/yealink/headsets/bh71/gallery-1.webp", href: "/yealink/headset/bh71" },
     ],
   },
-  enquiry: { text: "Share your details and a GS IT specialist will contact you about the YHS36 E2, availability and a demo at your office." },
+  enquiry: { text: "List the Yealink phone models in your office, and we will confirm YHS36 E2 compatibility, pricing and stock." },
   footNote: "Yealink is a trademark of Yealink Network Technology Co., Ltd. Microsoft Teams and Zoom are trademarks of their respective owners.",
 };

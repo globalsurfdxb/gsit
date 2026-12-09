@@ -7,11 +7,11 @@ const CONTACT_URL = "/contact-it-services-dubai";
 
 export const bannerData = {
   badge: yealinkBadge,
-  tag: "Authorized Yealink Reseller in Dubai",
-  heading: "Yealink Partner Dubai\n for video conferencing",
+  tag: "Authorized Yealink reseller in Dubai",
+  heading: "Yealink Partner in Dubai\nfor Video Conferencing",
   highlightLast: 3,
   description:
-    "GS IT is a Yealink Gold Video Conferencing Partner. We supply, install and support Yealink meeting room systems, room devices, headsets and IP phones. We demo the kit in your own room first, size each room to the right system, and order only once you agree.",
+    "One partner. Every Yealink space. GS IT is a Yealink Gold Video Conferencing Partner bringing video rooms and desk calling together for organizations across the UAE, with one team that owns the result long after go-live.",
   backgroundImage: `${IMG}/banner.jpeg`,
   mobbanner: `${IMG}/banner.webp`,
   buttons: [
@@ -31,29 +31,29 @@ export const overviewData = {
   heading: "One Brand from the Desk\nto the Boardroom",
   highlightLast: 3,
   subhead:
-    "Yealink devices are used in more than 140 countries. Choosing one brand for rooms and desks gives your IT team a single support path for most devices.",
+    "Yealink is used in more than 140 countries and regions. One brand for rooms and desks gives your IT team a single support path for most devices.",
   data: [
     {
       variant: "photo",
       image: `${IMG}/overview.jpg`,
-      alt: "Colleagues on a video call from a Yealink desk phone",
+      alt: "Colleagues on a video call with Yealink devices",
       title: "Same Experience in Every Room",
       dim: "Huddle spaces and boardrooms",
-      text: ["One Yealink system per room size means people join meetings the same way."],
+      text: ["Every room runs the same Teams or Zoom Rooms interface, so joining feels familiar."],
     },
     {
       variant: "dark",
       big: "No.1",
       title: "In SIP Phone Shipments",
       dim: "Worldwide market share",
-      text: ["Yealink ranks first in global SIP phone shipments, according to the Frost & Sullivan report Yealink cites (2023)."],
+      text: ["Yealink ranks first in global market share of SIP phone shipments, according to Frost & Sullivan (2023)."],
     },
     {
       variant: "light",
       title: "Used in 140+ Countries",
       dim: "Voice, video and collaboration",
       text: [
-        "Yealink devices work with Microsoft Teams, Zoom and most SIP phone platforms, so businesses in many countries can use the same hardware on their systems.",
+        "Yealink devices work with Microsoft Teams, Zoom and most SIP phone platforms, so UAE offices can add the hardware without changing the systems they use.",
         "Yealink says one in every 500 people on earth owns or uses one of its products.",
       ],
     },
@@ -61,20 +61,20 @@ export const overviewData = {
 };
 
 export const rangeData = {
-  tag: "The Yealink Range We Supply",
-  heading: "Four Yealink families,\n matched to each space",
+  tag: "The Yealink range we supply",
+  heading: "Four Yealink Families,\nMatched to Each Space",
   highlightLast: 4,
-  subhead: "Meeting rooms come first, but most offices need all four: video in the rooms, panels and casting around them, and headsets and phones at the desks.",
+  subhead: "Most offices use all four: video in the rooms, control and sharing around them, and headsets and phones at the desks.",
   data: [
     {
       media: "photo",
       image: `${IMG}/room-systems1.jpg`,
       alt: "Boardroom with dual displays, touch panel and table microphones",
       tag: "Video conferencing",
-      title: "MeetingBar and MVC room systems",
+      title: "MeetingBar and MVC Room Systems",
       points: [
         "MeetingBar: camera, microphones, speakers and compute in one Android bar, from huddle to medium rooms",
-"MVC (Teams) and ZVC (Zoom) kits on Windows for medium rooms, boardrooms and training rooms",
+"MVC (Teams) and ZVC (Zoom) Windows kits for small to large rooms, boardrooms and training",
 "Expansion microphones and touch panels for larger tables",
       ],
       fitLabel: "Best for",
@@ -86,15 +86,15 @@ export const rangeData = {
       image: `${IMG}/room-panel1.jpg`,
       alt: "Yealink room scheduling panel showing a booked meeting",
       tag: "Room devices",
-      title: "Room control, sharing and booking",
+      title: "Room Control, Sharing and Booking",
       points: [
-        "Touch consoles: CTP25, MTouch Plus and MTouch Plus-MB for one-tap join and meeting control",
-"CT200 and CT300 navigators to run displays, signal routing and AV equipment",
-"RoomCast E2, WPP30 and PA20: share up to four screens in 4K, no software needed",
+        "Touch consoles: CTP25, MTouch Plus and MTouch Plus-MB (MeetingBoard) for one-tap join",
+"CT200 and CT300 navigators to control AV-over-IP devices and room equipment",
+"RoomCast E2 shares four screens in 4K; WPP30 and PA20 for one-tap casting",
 "RoomPanel booking panels at the door, with LED room status",
       ],
       fitLabel: "Best for",
-      fit: "offices where rooms are hard to find, slow to start or hard to share in.",
+      fit: "offices where rooms are hard to book, slow to start or hard to present in.",
       links: [
         { text: "Touch consoles", href: "/yealink-touch-consoles" },
         { text: "Wireless presentation", href: "/yealink-wireless-presentation-system" },
@@ -124,10 +124,10 @@ export const rangeData = {
       points: [
         "SIP desk phones cover reception, executive and general staff needs.",
 "Teams phones and DECT cordless phones are also available.",
-"The phones work with most IP PBX and cloud phone systems.",
+"SIP phones work with most IP PBX and cloud phone systems.",
       ],
       fitLabel: "Best for",
-      fit: "receptions, front desks and roles that live on the phone.",
+      fit: "receptions, front desks and call-heavy roles.",
       links: [
         { text: "IP phones", href: "/yealink-ip-phones" },
         { text: "Accessories", href: "/yealink-accessories" },
@@ -142,49 +142,49 @@ export const rangeData = {
 };
 
 export const servicesData = {
-  tag: "What GS IT Delivers",
+  tag: "What GS IT delivers",
   heading: "Yealink Integration\nwith Your Current Systems",
   highlightLast: 4,
-  subhead: "GS IT bridges Yealink technologies with your existing workplace platforms for smooth scheduling and calls.",
+  subhead: "We connect Yealink devices to Teams, Zoom, Microsoft 365, Google Calendar and your phone system.",
   data: [
-    { icon: "Monitor", title: "Teams & Zoom Room Setup", description: "Each room runs on its own Teams or Zoom room account." },
-    { icon: "CalendarDays", title: "Room Booking & Calendars", description: "We sync panels with Microsoft 365, Exchange or Google." },
-    { icon: "Phone", title: "Phone System Integration", description: "Desk phones connect to Teams or your current IP PBX." },
-    { icon: "MonitorCheck", title: "Device Management Setup", description: "Device status is tracked in Yealink, Teams or Zoom tools." },
+    { icon: "Monitor", title: "Teams & Zoom Room Setup", description: "Every room joins calls from its own Teams or Zoom Rooms account." },
+    { icon: "CalendarDays", title: "Room Booking & Calendars", description: "Panels pull live bookings from Microsoft 365, Exchange or Google." },
+    { icon: "Phone", title: "Phone System Integration", description: "Desk phones register to Teams or to the IP PBX you already run." },
+    { icon: "MonitorCheck", title: "Device Management Setup", description: "Monitoring is configured so IT can spot offline devices before users do." },
   ],
 };
 
 export const traitsData = {
-  tag: "Yealink Product Characteristics",
+  tag: "Yealink product characteristics",
   heading: "Enterprise Features\nat Value-for-Money Pricing",
   highlightLast: 3,
-  subhead: "Yealink offers cost-effective unified communications features that support your dynamic office environments.",
+  subhead: "Yealink pairs enterprise-grade video, audio and device management with pricing that scales across an office.",
   data: [
     {
       icon: "CircleDollarSign",
       title: "Built to Fit the Budget",
-      description: "Certified room systems feature reasonable prices to equip most rooms in an office.",
+      description: "Certified room systems priced to equip every room, not just the boardroom.",
       highlight: true,
     },
-    { icon: "Webcam", title: "All-in-One Design", description: "Each MeetingBar holds the camera, microphones, speakers and compute in one unit." },
-    { icon: "ShieldCheck", title: "Certified for Teams & Zoom", description: "Many room systems, headsets and phones come in Teams or Zoom certified versions." },
-    { icon: "ScanFace", title: "AI Video & Audio", description: "On supported models, auto-framing keeps speakers in shot and AI cuts room noise." },
-    { icon: "SlidersHorizontal", title: "Open SIP & Easy Setup", description: "Yealink SIP phones work with most IP PBX and cloud platforms and set up in bulk." },
-    { icon: "MonitorCheck", title: "Central Device Management", description: "Admins track firmware, status and faults in Yealink cloud, Teams admin or Zoom." },
+    { icon: "Webcam", title: "All-in-One Design", description: "No separate PC or camera to wire: the MeetingBar packs everything into one unit." },
+    { icon: "ShieldCheck", title: "Certified for Teams & Zoom", description: "Most product lines include Teams or Zoom certified versions, so calls work out of the box." },
+    { icon: "ScanFace", title: "AI Video & Audio", description: "On supported models, the camera follows whoever is talking and AI filters out background noise." },
+    { icon: "SlidersHorizontal", title: "Open SIP & Easy Setup", description: "SIP phones register to most IP PBX and cloud platforms, and can be provisioned in bulk." },
+    { icon: "MonitorCheck", title: "Central Device Management", description: "Admins can push firmware and spot faults remotely, without visiting each room." },
   ],
 };
 
 export const procedureData = {
-  tag: "Deployment Procedure",
+  tag: "Deployment procedure",
   heading: "Our Deployment Process\nfor Yealink Rooms & Devices",
   highlightLast: 5,
-  subhead: "Clear, methodical execution brings Yealink solutions into your rooms while ensuring operational readiness.",
+  subhead: "Five steps from room survey to handover, with your sign-off before any hardware is ordered.",
   data: [
     { title: "Room Survey", text: "We record each room's size, displays, acoustics and network." },
-    { title: "On-Site Demo", text: "Experience a live system working inside your preferred platform space.", highlight: true },
+    { title: "On-Site Demo", text: "See a working system on your own Teams or Zoom account, in your room.", highlight: true },
     { title: "Proposal & Approval", text: "You sign off on the detailed scope and timeline before hardware is supplied." },
-    { title: "Installation & Testing", text: "Technicians mount gear, route cabling, and complete call quality checks." },
-    { title: "Handover", text: "Receive complete system documentation, user training, and support options." },
+    { title: "Installation & Testing", text: "Our technicians mount the hardware, run cabling and test call quality." },
+    { title: "Handover", text: "Your team is trained on the system, with full documentation to keep." },
   ],
 };
 
@@ -196,8 +196,8 @@ export const whyData = {
     "A Yealink room relies on the display, network, calendar and meeting platform. We cover all four, so you work with one partner for the whole setup.",
   data: [
     { icon: "Layers", title: "One Partner for All Room Technology", text: "In-house teams cover IT, AV, ELV, cyber security and physical security." },
-    { icon: "ShieldCheck", title: "Official Supply & Warranty Claims", text: "While units are under warranty, we raise claims and arrange replacements." },
-    { icon: "ClipboardList", title: "Licensing & Renewals", text: "We track licence dates, send reminders before expiry and handle renewals." },
+    { icon: "ShieldCheck", title: "Warranty Claims & Replacements", text: "While units are under warranty, we raise claims and arrange replacements." },
+    { icon: "ClipboardList", title: "Licensing & Renewals", text: "License expiry dates are tracked for AMC clients, with renewals handled before they lapse." },
   ],
   stats: [
     { value: "98%", text: "of clients return after their first project" },
@@ -228,7 +228,7 @@ export const faqHeaderData = {
     },
     {
       question: "Do you offer pricing for multi-site projects?",
-      answer: "Yes. We supply Yealink at official channel pricing and prepare volume quotes for projects that cover several offices or sites.",
+      answer: "Yes. We supply Yealink at competitive pricing and prepare volume quotes for projects that cover several offices or sites.",
     },
     {
       question: "Should we choose a MeetingBar or an MVC room kit?",
@@ -257,13 +257,13 @@ export const faqHeaderData = {
     {
       question: "Is ongoing support included?",
       answer:
-        "Ongoing support is available under an optional Annual Maintenance Contract (AMC). The AMC covers firmware updates, user queries and fault resolution, with a 15-minute response on critical issues. We also track licence and warranty dates and handle renewals for you.",
+        "Not by default. Ongoing support is available under an optional Annual Maintenance Contract (AMC). It covers firmware updates, user queries and fault resolution, with a 15-minute response on critical issues. AMC clients also get license and warranty tracking, with renewals handled for them.",
     },
   ],
 };
 
 export const ctaData = {
-  tag: "Get Started",
+  tag: "Get started",
   heading: "Find the Right Yealink\nSolution for Your Space",
   highlightLast: 4,
   image: `${IMG}/cta.jpg`,

@@ -19,14 +19,14 @@ export const bh71: YealinkProductData = {
       { src: "/assets/images/yealink/headsets/bh71/gallery-3.webp", alt: "Yealink BH71, image 3" },
     ],
     tag: "Mono Bluetooth earpiece",
-    heading: "Yealink BH71\n Mono Bluetooth earpiece with optional workstation",
+    heading: "Yealink BH71\n Bluetooth earpiece and workstation",
     highlightLast: 6,
     description: "An 18 g single-ear Bluetooth 5.3 headset with 4-mic beamforming noise cancellation and 10 hours of talk time. Available as BH71, BH71 Lite, BH71 Pro with charging case, and Workstation models with a 3-inch touch-screen station.",
     pills: ["In stock", "Bluetooth 5.3", "18 g earpiece"],
     meta: [
       { label: "Brand", value: "Yealink" },
       { label: "Model", value: "BH71, BH71 Lite, BH71 Pro, BH71 Workstation, BH71 Workstation Pro" },
-      { label: "Warranty", value: "Yealink manufacturer warranty" },
+      { label: "Warranty", value: "Yealink limited hardware warranty" },
     ],
     aboutTitle: "About this item",
     about: [
@@ -39,46 +39,46 @@ export const bh71: YealinkProductData = {
    },
   featuresData: {
     tag: "Features",
-    heading: "Key features of the\n BH71",
+    heading: "Key Features of the\n BH71",
     highlightLast: 1,
-    subhead: "What the BH71 brings to your desk.",
+    subhead: "A light earpiece handles calls on the move and connects to a desk station in the office.",
     data: [
-      { icon: "AudioLines", title: "4-mic beamforming", description: "Four microphones keep your voice clear on busy streets and in open offices." },
-      { icon: "Mic", title: "18 g with adjustable ear hook", description: "Pull out the ear hook to fit your ear for all-day wear." },
+      { icon: "Mic", title: "4-Mic Beamforming", description: "Four microphones keep your voice clear on busy streets and in open offices." },
+      { icon: "Feather", title: "18 G with Adjustable Ear Hook", description: "The 18 g earpiece has an adjustable ear hook that keeps it secure and comfortable all day." },
       {
-        icon: "Mic",
-        title: "10 hours talk time",
-        description: "Pro models add a charging case with an extra 20 hours, enough for a week on the move.",
+        icon: "BatteryFull",
+        title: "10 Hours Talk Time",
+        description: "10 hours of talk time on the earpiece; the Pro charging case adds about 20 hours more.",
       },
       {
-        icon: "Mic",
-        title: "All-in-one workstation",
+        icon: "MonitorSmartphone",
+        title: "All-in-One Workstation",
         description: "Workstation models connect to a desk phone, PC and smartphone at the same time.",
       },
       {
-        icon: "MonitorPlay",
-        title: "3-inch touch screen and speakerphone",
+        icon: "TabletSmartphone",
+        title: "3-Inch Touch Screen & Speakerphone",
         description: "Manage calls on the station, or switch to its built-in speakerphone.",
       },
-      { icon: "Wifi", title: "USB hub and Qi charging", description: "Three USB 3.0 ports and a Qi wireless charger for your phone, up to 15 W." },
+      { icon: "Usb", title: "USB Hub & Qi Charging", description: "Three USB 3.0 ports and a Qi wireless charger for your phone, up to 15 W." },
     ],
   },
   storyData: {
     tag: "Overview",
-    heading: "In the car,\n on the train, at the desk",
+    heading: "Calls on the\n Move & at the Desk",
     highlightLast: 6,
     paragraphs: [
       "The BH71 is a single-ear Bluetooth headset for people who take calls in the car, on the train and at the desk. Choose BH71 or BH71 Lite for the earpiece on its own, BH71 Pro for a charging case, or a Workstation model for a desk station that brings desk phone, PC and mobile calls together.",
-      "GS IT lets your team try it at your office first, then installs, configures and supports it after go-live.",
+      "GS IT connects each BH71 Workstation to the user's desk phone, PC and mobile, then tests switching between all three.",
     ],
     image: "/assets/images/yealink/headsets/bh71/overview.webp",
     alt: "Yealink BH71",
   },
   specsData: {
     tag: "Specifications",
-    heading: "BH71\n technical specifications",
+    heading: "BH71\n Technical Specifications",
     highlightLast: 2,
-    subhead: "Open a group to see the details.",
+    subhead: "Earpiece and workstation specifications for the BH71 models, taken from Yealink's published data.",
     columns: [
       [
         {
@@ -92,7 +92,7 @@ export const bh71: YealinkProductData = {
           ],
         },
         {
-          title: "Bluetooth, headset",
+          title: "Bluetooth, Headset",
           rows: [
             { label: "Bluetooth version", value: "Bluetooth 5.3" },
             { label: "Bluetooth profiles", value: "HFP 1.7, A2DP 1.3, AVRCP 1.6" },
@@ -102,7 +102,7 @@ export const bh71: YealinkProductData = {
           ],
         },
         {
-          title: "Bluetooth, station",
+          title: "Bluetooth, Station",
           rows: [
             { label: "Bluetooth version", value: "Bluetooth 5.0" },
             { label: "Bluetooth profiles", value: "HFP 1.7, A2DP 1.3, AVRCP 1.3" },
@@ -136,7 +136,7 @@ export const bh71: YealinkProductData = {
       ],
       [
         {
-          title: "Audio, headset",
+          title: "Audio, Headset",
           rows: [
             { label: "Speaker sensitivity", value: "110 dB ±3 at 1 kHz" },
             { label: "Speaker impedance", value: "32 Ω at 1 kHz" },
@@ -147,7 +147,7 @@ export const bh71: YealinkProductData = {
           ],
         },
         {
-          title: "Audio, station",
+          title: "Audio, Station",
           rows: [
             { label: "Speaker sensitivity", value: "98 dB at 1 W/0.1 m" },
             { label: "Speaker impedance", value: "4 Ω at 1 kHz" },
@@ -178,7 +178,7 @@ export const bh71: YealinkProductData = {
   },
   faqHeaderData: {
     tag: "FAQs",
-    heading: "BH71\n questions answered",
+    heading: "BH71\n Questions Answered",
     highlightLast: 2,
     faqData: [
       {
@@ -196,7 +196,7 @@ export const bh71: YealinkProductData = {
       { question: "How much does the BH71 weigh?", answer: "The headset weighs 18 g, with an adjustable ear hook for a secure fit." },
       {
         question: "What is the wireless range?",
-        answer: "Up to 40 m (130 ft) from the headset, and up to 250 ft from the Workstation station, in ideal conditions.",
+        answer: "Up to 40 m (130 ft) from the headset, and up to 76 m (250 ft) from the Workstation station, in ideal conditions.",
       },
       {
         question: "Can I see the BH71 before buying?",
@@ -206,9 +206,9 @@ export const bh71: YealinkProductData = {
   },
   relatedData: {
     tag: "Related products",
-    heading: "Compare with\n other Yealink headsets",
+    heading: "Compare with\n Other Yealink Headsets",
     highlightLast: 3,
-    subhead: "Other wireless and wired headsets in the Yealink range.",
+    subhead: "Prefer two ear cups or a longer wireless range? Compare the other headsets in the Yealink range.",
     linkLabel: "View product",
     items: [
       {
@@ -227,6 +227,6 @@ export const bh71: YealinkProductData = {
       { title: "BH74", image: "/assets/images/yealink/headsets/bh74/gallery-1.webp", href: "/yealink/headset/bh74" },
     ],
   },
-  enquiry: { text: "Share your details and a GS IT specialist will contact you about the BH71, availability and a demo at your office." },
+  enquiry: { text: "Whether users need the earpiece alone or the full workstation, we will confirm BH71 pricing and availability." },
   footNote: "Yealink is a trademark of Yealink Network Technology Co., Ltd. The Bluetooth word mark is owned by Bluetooth SIG, Inc.",
 };

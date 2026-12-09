@@ -26,7 +26,7 @@ export const pa20: YealinkProductData = {
     highlightLast: 6,
     description: "A one-press 4K presentation assistant with IP-BYOD. Plug it into a laptop and share, or run the meeting from the laptop using the room camera and microphones, with no software or driver.",
     pills: ["In stock", "4K/30 sharing", "IP-BYOD"],
-    meta: [{ label: "Brand", value: "Yealink" }, { label: "Model", value: "PA20" }, { label: "Warranty", value: "Standard 2-year warranty" }],
+    meta: [{ label: "Brand", value: "Yealink" }, { label: "Model", value: "PA20" }, { label: "Warranty", value: "Yealink limited hardware warranty" }],
     aboutTitle: "About this item",
     about: [
       { label: "One press", text: "plug in, press and present." },
@@ -38,9 +38,9 @@ export const pa20: YealinkProductData = {
     },
   featuresData: {
     tag: "Features",
-    heading: "Key features of the\n PA20",
+    heading: "Key Features of the\n PA20",
     highlightLast: 1,
-    subhead: "What the PA20 does in the room.",
+    subhead: "A meeting started on a laptop can run through the room's own audio and video equipment, whatever platform the guest uses.",
     data: [
       {
         icon: "Laptop",
@@ -49,39 +49,39 @@ export const pa20: YealinkProductData = {
       },
       {
         icon: "Cpu",
-        title: "4K/30 hardware encoding",
+        title: "4K/30 Hardware Encoding",
         description: "Built-in encoding chip shares at up to 4K/30 with no load on the laptop CPU.",
       },
       { icon: "Wifi", title: "Wi-Fi 6, 2×2 MIMO", description: "Dual-band 2.4 GHz and 5 GHz for fast response and low latency." },
-      { icon: "Plug", title: "Plug and play", description: "Embedded meeting assistant: no software or driver to install." },
+      { icon: "Plug", title: "Plug & Play", description: "Embedded meeting assistant: no software or driver to install." },
       {
         icon: "LayoutGrid",
-        title: "Four streams at once",
-        description: "Up to four presenters on screen at the same time on MeetingBoard and RoomCast.",
+        title: "Four Streams at Once",
+        description: "Up to four presenters on screen at the same time on the RoomCast E2.",
       },
       {
         icon: "PenLine",
-        title: "Annotation and reverse control",
+        title: "Annotation & Reverse Control",
         description: "Annotate shared content and control the laptop from the touch screen.",
       },
     ],
   },
   storyData: {
     tag: "Overview",
-    heading: "Bring your own device,\n use the room",
+    heading: "Laptop Meetings\n with Room Audio & Video",
     highlightLast: 3,
     paragraphs: [
       "The PA20 is the Yealink presentation assistant for hybrid meeting rooms. Besides one-press 4K sharing, it supports IP-BYOD: a meeting started on the laptop in any app uses the room camera and microphones, without a USB cable to the table. It connects through a full-featured USB-C port with a USB-A adapter.",
-      "GS IT demos it in your own room first, then installs, configures and supports it after go-live.",
+      "GS IT pairs each PA20 with the MeetingBar and tests IP-BYOD with the meeting apps your staff use most.",
     ],
     image: "/assets/images/yealink/products/yealink-pa20/overview.webp",
     alt: "Yealink PA20",
   },
   specsData: {
     tag: "Specifications",
-    heading: "PA20\n technical specifications",
+    heading: "PA20\n Technical Specifications",
     highlightLast: 2,
-    subhead: "Open a group to see the details.",
+    subhead: "Specifications for the PA20, including the Yealink MeetingBars that support IP-BYOD with this pod.",
     columns: [
       [
         {
@@ -104,11 +104,11 @@ export const pa20: YealinkProductData = {
           ],
         },
         {
-          title: "Device compatibility",
+          title: "Device Compatibility",
           rows: [{ value: "Windows 7/8/10/11 (firmware 270.357.0.5 and later does not support Windows 7 and 8)" }, { value: "MacOS 10.10 or later" }],
         },
         {
-          title: "Advanced features",
+          title: "Advanced Features",
           rows: [
             { value: "IP-BYOD" },
             { label: "Desktop sharing", value: "duplicated and extended desktop" },
@@ -118,7 +118,7 @@ export const pa20: YealinkProductData = {
       ],
       [
         {
-          title: "MeetingBar compatibility",
+          title: "MeetingBar Compatibility",
           rows: [
             { label: "A10", value: "content sharing and IP-BYOD (firmware 278.320.0.77 or later)" },
             { label: "A20, A30", value: "content sharing only (firmware 133.320.0.135 or later)" },
@@ -127,7 +127,7 @@ export const pa20: YealinkProductData = {
           ],
         },
         {
-          title: "Environment and size",
+          title: "Environment & Size",
           rows: [
             { label: "Operating temperature", value: "−10 to 40°C" },
             { label: "Humidity", value: "0 to 90%, non-condensing" },
@@ -142,7 +142,7 @@ export const pa20: YealinkProductData = {
   },
   faqHeaderData: {
     tag: "FAQs",
-    heading: "PA20\n questions answered",
+    heading: "PA20\n Questions Answered",
     highlightLast: 2,
     faqData: [
       {
@@ -156,7 +156,7 @@ export const pa20: YealinkProductData = {
       { question: "Do I need to install software?", answer: "No. The meeting assistant is built in. Plug it in and press the button." },
       {
         question: "How is the PA20 different from the WPP30?",
-        answer: "Both share 4K over Wi-Fi 6 with the same size pod. The PA20 adds IP-BYOD on supported systems; the WPP30 adds the whiteboard feature.",
+        answer: "Both share 4K over Wi-Fi 6 . The PA20 uses IP-BYOD on supported MeetingBars, while the WPP30 uses wireless BYOD and adds the whiteboard feature.",
       },
       {
         question: "Can I see the PA20 before buying?",
@@ -166,9 +166,9 @@ export const pa20: YealinkProductData = {
   },
   relatedData: {
     tag: "Related products",
-    heading: "Compare with\n other Yealink room devices",
+    heading: "Compare with\n Other Yealink Room Devices",
     highlightLast: 4,
-    subhead: "Other Yealink wireless presentation products.",
+    subhead: "Explore the rest of the Yealink presentation range before choosing the right setup for each room.",
     linkLabel: "View product",
     items: [
       {
@@ -188,5 +188,5 @@ export const pa20: YealinkProductData = {
       },
     ],
   },
-  enquiry: { text: "Share your details and a GS IT specialist will contact you about the PA20, availability and an on-site demo." },
+  enquiry: { text: "Request a PA20 demo with your MeetingBar, so your team can try IP-BYOD with the apps they already use." },
 };

@@ -16,6 +16,7 @@ export interface ButtonItem {
   bgButton: string;
   dark: boolean;
   href: string;
+  hoverBg?: string; // hover fill in place of the default, e.g. "bg-white/10" for an outline button on a dark photo
 }
 export interface PointsItem {
   value?: string;
@@ -66,6 +67,9 @@ interface BannerProps {
   contentWidth3xl?: string;
   contentMaxWidth?: number;
   darkMode?: boolean;
+  // With darkMode: a hex colour (e.g. "#22242c") for the fades and the phone background, in place of the default navy.
+  // For photos that are already dark (AV control & room automation page).
+  darkTone?: string;
   // Full-width overlay on every desktop size (md and up, including 3xl),
   // replacing the default overlay that is hidden from 3xl.
   desktopOverlay?: boolean;
@@ -167,6 +171,7 @@ export default function BannerMain({
   contentWidth3xl = "57",
   contentMaxWidth,
   darkMode = false,
+  darkTone,
   desktopOverlay = false,
   bannerCtaBeforeDescription = false,
   bannerCtaClassName = "",
@@ -234,6 +239,9 @@ export default function BannerMain({
     ) : null;
 
   const sourceRef = useRef<HTMLDivElement>(null);
+  // darkTone fades: phone image into the copy, then the desktop photo from the copy side
+  const tone = darkMode ? darkTone : undefined;
+  const toneFade = tone && `linear-gradient(90deg, ${tone} 0%, ${tone}f0 28%, ${tone}8c 44%, ${tone}00 60%)`;
 
   return (
     <section className={`rounded-2xl ${productShot ? "bg-white" : ""}`}>
@@ -252,7 +260,9 @@ export default function BannerMain({
             aria-hidden="true"
             className="pointer-events-none absolute inset-0 bottom-[-1px]"
             style={{
-              backgroundImage: darkMode
+              backgroundImage: tone
+                ? `linear-gradient(0deg, ${tone} 0%, ${tone}99 14%, ${tone}00 38%)`
+                : darkMode
                 ? "linear-gradient(0deg, #0f4aa0 0%, #0f4aa0a6 25%, #0f4aa000 60%)"
                 : "linear-gradient(0deg, rgb(255, 255, 255) 0%, rgb(255 255 255 / 78%) 16%, rgb(255 255 255 / 0%) 44%)",
             }}
@@ -300,7 +310,9 @@ export default function BannerMain({
           <div
             className="hidden md:block absolute inset-0 rounded-2xl"
             style={{
-              backgroundImage: darkMode
+              backgroundImage: toneFade
+                ? toneFade
+                : darkMode
                 ? "linear-gradient(90deg, #0d418ea1 0%, #0d418ea1 46%, #082c646b 62%, #1253b400 82%)"
                 : "linear-gradient(90deg, #fff 0%, #fff 46%, rgb(255 255 255 / 70%) 62%, rgb(255 255 255 / 0) 82%)",
             }}
@@ -309,7 +321,9 @@ export default function BannerMain({
           <div
             className="hidden rounded-2xl md:block 3xl:hidden -left-13 md:left-0 absolute inset-0 md:max-w-[100%] 2xl:max-w-[90%]"
             style={{
-              backgroundImage: darkMode
+              backgroundImage: toneFade
+                ? toneFade
+                : darkMode
                 ? "linear-gradient(270.05deg, #1253b400 .04%, #082c646b 28.62%, #0d418ea1 55.84% 93.96%)"
                 : "linear-gradient(270.05deg, #e3e2e400 .04%, #ffffffad 28.62%, #fff 55.84% 93.96%)",
             }}
@@ -331,7 +345,8 @@ export default function BannerMain({
         <div
           className={`container relative z-[1] rounded-b-2xl lg:rounded-b-2xl md:!bg-none md:!bg-transparent ${productShot ? "" : darkMode ? "bg-[#0f4aa0]" : "bg-white"}`}
           style={{
-            backgroundImage: productShot
+            ...(tone && !productShot ? { backgroundColor: tone } : {}),
+            backgroundImage: productShot || tone
               ? "none"
               : darkMode
                 ? "linear-gradient(0deg, #0f4aa0 0%, #0f4aa029 45.14%, rgb(26 43 147 / 64%) 76.96%)"
@@ -374,7 +389,10 @@ export default function BannerMain({
                             {c.label}
                           </Link>
                         ) : (
-                          <span aria-current="page">{c.label}</span>
+                          // Only the last crumb is the current page; an earlier one without a link is plain text
+                          <span aria-current={i === bannerData.crumbs!.length - 1 ? "page" : undefined}>
+                            {c.label}
+                          </span>
                         )}
                       </Fragment>
                     ))}
@@ -437,6 +455,7 @@ export default function BannerMain({
                         dark={btn.dark}
                         href={btn.href}
                         hoverScroll={btn.hoverScroll}
+                        hoverBg={btn.hoverBg}
                       />
                     ))}
                   </div>

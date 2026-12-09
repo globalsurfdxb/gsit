@@ -23,13 +23,13 @@ export const meetingbarA30Zoom: YealinkProductData = {
     tag: "Zoom Rooms appliance",
     heading: "Yealink MeetingBar A30\n for Zoom Rooms",
     highlightLast: 3,
-    description: "An all-in-one Android video bar with a dual-camera system for medium rooms, running Zoom Rooms natively, supplied with the CTP18 touch console and WPP30 sharing pod.",
+    description: "For medium rooms on Zoom, this Android bar runs Zoom Rooms natively, with wide and 10× telephoto cameras and 6 m voice pickup.",
     pills: ["In stock", "Zoom certified", "Medium rooms"],
     meta: [
       { label: "Brand", value: "Yealink" },
       { label: "Model", value: "MeetingBar A30" },
       { label: "Part number", value: "A30-025" },
-      { label: "Warranty", value: "Standard 2-year warranty" },
+      { label: "Warranty", value: "2-year limited hardware warranty" },
     ],
     aboutTitle: "About this item",
     about: [
@@ -45,7 +45,7 @@ export const meetingbarA30Zoom: YealinkProductData = {
     tag: "Package content",
     heading: "What comes\n in the box",
     highlightLast: 3,
-    subhead: "The MeetingBar A30 package as supplied by GS IT. Optional items depend on the part number ordered.",
+    subhead: "The Zoom kit brings together the A30 bar, a CTP18 console to start meetings and a WPP30 pod for presenting from a laptop.",
     items: [
       { image: "/assets/images/yealink/products/yealink-meetingbar-a30-teams/gallery-2.png", title: "MeetingBar A30" },
       { image: "/assets/images/yealink/products/yealink-meetingbar-a10-teams/box-2.png", title: "CTP18 touch console" },
@@ -56,29 +56,29 @@ export const meetingbarA30Zoom: YealinkProductData = {
     tag: "Features",
     heading: "Key features of the\n MeetingBar A30",
     highlightLast: 2,
-    subhead: "What the MeetingBar A30 does in the room.",
+    subhead: "Zoom meetings in medium rooms start with a single tap, and remote participants see everyone in the room clearly.",
     data: [
       {
         icon: "Camera",
-        title: "8 MP Digital PTZ Camera/120° FOV",
-        description: "Capture high-quality footage of the entire room without manual camera adjustments.",
+        title: "Dual-Camera System",
+        description: "A 120° wide camera covers the room and a 10× hybrid zoom lens reaches the far end.",
       },
       {
         icon: "Mic",
         title: "Beamforming Microphone Array",
-        description: "8 MEMS microphone array for complete audio pickup focused on the participants' voices.",
+        description: "An 8-MEMS beamforming array focuses on participants' voices and picks them up from up to 6 m.",
       },
-      { icon: "TabletSmartphone", title: "Intuitive Operations", description: "Manage operations easy through the intuitive interfaces of the CTP18." },
+      { icon: "TabletSmartphone", title: "Intuitive Operations", description: "Join, mute and share content from the 8-inch CTP18 touch console on the table." },
       {
         icon: "AudioLines",
         title: "Echo Cancellation",
-        description: "Restricts echo from being heard during meetings by identifying and eliminating it.",
+        description: "Removes echo so remote participants don't hear their own voices back.",
       },
       { icon: "ScanFace", title: "Speaker Tracking", description: "Provides a real-time close-up view of the presenter by following their voice." },
       {
         icon: "Wifi",
         title: "Built-in Dual Band Wi-Fi",
-        description: "It offers smooth network connectivity without the need for additional cords.",
+        description: "Connects over 2.4 GHz or 5 GHz Wi-Fi where a network cable isn't practical.",
       },
     ],
   },
@@ -87,8 +87,8 @@ export const meetingbarA30Zoom: YealinkProductData = {
     heading: "Zoom meetings\n for medium rooms",
     highlightLast: 3,
     paragraphs: [
-      "Yealink MeetingBar A30 is the ideal choice for enhanced collaboration in medium-sized conference rooms. This comprehensive solution, with its all-encompassing design eliminates cable clutter and the need for complex setup.",
-      "GS IT demos it in your own room first, then installs, configures and supports it after go-live.",
+      "The Yealink MeetingBar A30 brings dual-camera video and 6 m voice pickup to medium-sized rooms. Its all-in-one design keeps cabling to a minimum, and Zoom Rooms runs on the bar itself, so there is no PC to set up.",
+      "Deployment includes the Zoom Rooms account, CTP18 setup and a test call from the far end of the table to confirm the telephoto framing.",
     ],
     image: "/assets/images/yealink/products/yealink-meetingbar-a30-zoom/overview.png",
     alt: "Yealink MeetingBar A30 in a meeting room",
@@ -97,7 +97,7 @@ export const meetingbarA30Zoom: YealinkProductData = {
     tag: "Specifications",
     heading: "MeetingBar A30\n technical specifications",
     highlightLast: 2,
-    subhead: "Open a group to see the details.",
+    subhead: "Zoom edition details from Yealink, from the dual cameras to the A30-025 package. Expand a group to read more.",
     columns: [
       [
         {
@@ -212,7 +212,7 @@ export const meetingbarA30Zoom: YealinkProductData = {
           ],
         },
         {
-          title: "MeetingBar A30 + CTP18 Package",
+          title: "MeetingBar A30 + CTP18 + WPP30 Package (A30-025)",
           rows: [
             { label: "Carton Meas", value: "796 mm x 434 mm x 212 mm" },
             {
@@ -231,7 +231,7 @@ export const meetingbarA30Zoom: YealinkProductData = {
     faqData: [
       {
         question: "What are the connectivity options available in Yealink A30 Zoom?",
-        answer: "The flexible connectivity options range across HDMI, USB, Ethernet, Wi-Fi, and Bluetooth.",
+        answer: "The MeetingBar A30 connects over HDMI, USB, Ethernet, dual-band Wi-Fi and Bluetooth.",
       },
       {
         question: "Does the kit come with mounting accessories?",
@@ -239,15 +239,15 @@ export const meetingbarA30Zoom: YealinkProductData = {
       },
       {
         question: "How can a user update the Yealink MeetingBar A30 Zoom?",
-        answer: "The updates available in the Yealink Device Management Platform or the Zoom admin portal can be downloaded and installed easily.",
+        answer: "Updates can be downloaded and installed from the Yealink Device Management Platform or the Zoom admin portal.",
       },
       {
         question: "How can the user claim a warranty when the Yealink A30 Zoom fails to function within the warranty period?",
-        answer: "Users can connect with GS IT's team to discuss the procedures.",
+        answer: "Contact GS IT's team. During the 2-year limited hardware warranty, GS IT raises the claim with Yealink and arranges the replacement.",
       },
       {
-        question: "How is the interactive display connected to the Yealink MeetingBar A30 Zoom?",
-        answer: "The interactive display can be connected wirelessly via the WPP30 plug-and-play method.",
+        question: "How do people share content to the room display?",
+        answer: "Plug the WPP30 into a laptop to share its screen wirelessly to the room display, or use a wired HDMI connection.",
       },
       {
         question: "Can I see the MeetingBar A30 before buying?",
@@ -259,7 +259,7 @@ export const meetingbarA30Zoom: YealinkProductData = {
     tag: "Related products",
     heading: "Compare with\n other Yealink systems",
     highlightLast: 3,
-    subhead: "Nearby room sizes in the Yealink Zoom Rooms range.",
+    subhead: "Other Zoom Rooms devices, from the A10 and A25 for small rooms to the A50 and MeetingBoard Pro.",
     linkLabel: "View product",
     items: [
       {
@@ -294,5 +294,5 @@ export const meetingbarA30Zoom: YealinkProductData = {
       },
     ],
   },
-  enquiry: { text: "Share your details and a GS IT specialist will contact you about the MeetingBar A30, availability and an on-site demo." },
+  enquiry: { text: "Enquire about the MeetingBar A30 for Zoom, and a GS IT specialist will reply with pricing and demo dates." },
 };

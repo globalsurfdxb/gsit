@@ -22,9 +22,9 @@ export const meetingbarA102: YealinkProductData = {
     tag: "Android video bar for small rooms",
     heading: "Yealink MeetingBar A10\n video bar for small rooms",
     highlightLast: 5,
-    description: "An all-in-one video bar for huddle rooms, small rooms and home offices. It runs Microsoft Teams Rooms or Zoom Rooms natively, with BYOD over USB-C for other platforms.",
+    description: "Built for huddle rooms, small rooms and home offices, this video bar runs Microsoft Teams Rooms or Zoom Rooms natively, with BYOD for other platforms.",
     pills: ["In stock", "Teams and Zoom", "1 to 5 people"],
-    meta: [{ label: "Brand", value: "Yealink" }, { label: "Model", value: "MeetingBar A10" }, { label: "Warranty", value: "Standard 2-year warranty" }],
+    meta: [{ label: "Brand", value: "Yealink" }, { label: "Model", value: "MeetingBar A10" }, { label: "Warranty", value: "2-year limited hardware warranty" }],
     aboutTitle: "About this item",
     about: [
       { label: "Camera", text: "4K wide-angle camera with auto framing and speaker tracking." },
@@ -82,7 +82,7 @@ export const meetingbarA102: YealinkProductData = {
     tag: "Features",
     heading: "Everything a small room needs,\n in one bar",
     highlightLast: 3,
-    subhead: "What the MeetingBar A10 does in the room, and why it suits huddle spaces and home offices.",
+    subhead: "A single compact bar makes any small room a reliable meeting space, on the platform your organization already uses.",
     data: [
       {
         icon: "Webcam",
@@ -94,7 +94,7 @@ export const meetingbarA102: YealinkProductData = {
       {
         icon: "ScanFace",
         title: "AI framing and tracking",
-        description: "Auto framing, speaker tracking and multi-focus framing keep the right people in shot without anyone touching the camera.",
+        description: "Auto framing, speaker tracking and multi-focus keep the right people in shot automatically.",
       },
       {
         icon: "Mic",
@@ -110,7 +110,7 @@ export const meetingbarA102: YealinkProductData = {
     highlightLast: 3,
     paragraphs: [
       "The MeetingBar A10 is built for home offices, huddle rooms and small meeting spaces. Mount it on the display, connect power, HDMI and the network, and the room joins Teams or Zoom meetings with one tap.",
-      "GS IT demos it in your own room first, then installs, configures and supports it after go-live.",
+      "Whether the room runs Teams or Zoom, GS IT configures the A10 for that platform and confirms one-tap join works before handover.",
     ],
     image: "/assets/images/yealink/products/yealink-meetingbar-a10-2/yealink-meetingbar-a10-overview.webp",
     alt: "Small meeting room with a Yealink MeetingBar A10 on the wall display and a touch console on the table",
@@ -119,7 +119,7 @@ export const meetingbarA102: YealinkProductData = {
     tag: "Specifications",
     heading: "MeetingBar A10\n technical specifications",
     highlightLast: 2,
-    subhead: "Open a group to see the details.",
+    subhead: "Full A10 figures from Yealink, covering camera, audio, ports, network and power. Open any group for details.",
     columns: [
       [
         {
@@ -250,7 +250,7 @@ export const meetingbarA102: YealinkProductData = {
     tag: "Related products",
     heading: "Compare with\n other Yealink systems",
     highlightLast: 3,
-    subhead: "Other editions and room sizes in the Yealink range.",
+    subhead: "Compare the other A10 editions with larger MeetingBars and the MVC S40, for rooms that need more coverage.",
     linkLabel: "View product",
     items: [
       {
@@ -285,5 +285,5 @@ export const meetingbarA102: YealinkProductData = {
       },
     ],
   },
-  enquiry: { text: "Share your details and a GS IT specialist will contact you about the MeetingBar A10, availability and an on-site demo." },
+  enquiry: { text: "Tell us how many small rooms you are equipping, and a GS IT specialist will arrange a MeetingBar A10 demo on site." },
 };

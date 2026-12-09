@@ -1,4 +1,5 @@
 /* eslint-disable @next/next/no-img-element */
+import Link from "next/link";
 import SectionHeader from "@/app/components/common/Heading/SectionHeader";
 import CustomButton from "@/app/components/common/CustomButton";
 
@@ -8,7 +9,8 @@ export interface FactorGroupsData {
   highlightLast: number;
   subhead: string;
   groups: { label: string; items: { title: string; text: string }[] }[];
-  logos?: { text: string; brands: { name: string; logo: string }[] }; // platform logo strip under the columns (AV programming page)
+  logos?: { strong?: string; text: string; brands: { name: string; logo: string }[] }; // platform logo strip under the columns (AV programming page); strong: bold words before the text
+  related?: { label: string; links: { text: string; href: string }[] }; // row of pill links to related services, last in the section
   note?: { title?: string; text: string; button?: { text: string; href: string } }; // tinted band under the columns (AV installation page)
 }
 
@@ -42,8 +44,11 @@ export default function FactorGroups({ id, data, variant, subtitleClass }: Props
 
         {data.logos && (
           <div className="mt-52 grid items-center gap-6 rounded-2xl bg-linear-to-r from-[#eef4fd] to-[#eaf1fc] p-6 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.4fr)] lg:gap-10">
-            <p className="max-w-[60ch] text-18 text-paragraph">{data.logos.text}</p>
-            <div className="grid grid-cols-2 items-center gap-x-6 gap-y-4 sm:grid-cols-4">
+            <p className="max-w-[60ch] text-18 text-paragraph">
+              {data.logos.strong && <b className="font-medium text-[#111]">{data.logos.strong} </b>}
+              {data.logos.text}
+            </p>
+            <div className="grid grid-cols-2 items-center gap-x-6 gap-y-4 sm:auto-cols-fr sm:grid-flow-col sm:grid-cols-none">
               {data.logos.brands.map((b) => (
                 <div key={b.name} className="grid h-14 place-items-center">
                   <img src={b.logo} alt={b.name} loading="lazy" className="h-auto max-h-10 w-auto max-w-full" />
@@ -63,6 +68,21 @@ export default function FactorGroups({ id, data, variant, subtitleClass }: Props
               <CustomButton text={data.note.button.text} icon="ArrowRight" bgButton="bg-primary" dark href={data.note.button.href} className="shrink-0" />
             )}
           </div>
+        )}
+
+        {data.related && (
+          <nav aria-label={data.related.label} className="mt-6 flex flex-wrap items-center gap-x-3 gap-y-2.5">
+            <span className="mr-1 text-[14px] font-medium text-[#111]">{data.related.label}</span>
+            {data.related.links.map((l) => (
+              <Link
+                key={l.href}
+                href={l.href}
+                className="rounded-full border border-[#c7d9fb] px-3.5 py-[7px] text-[14px] text-primary transition-colors hover:bg-[#f3f6ff]"
+              >
+                {l.text}
+              </Link>
+            ))}
+          </nav>
         )}
       </div>
     </section>

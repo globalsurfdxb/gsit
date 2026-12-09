@@ -10,7 +10,7 @@ export const uh46: YealinkProductData = {
   },
   name: "Yealink UH46",
   image: "/assets/images/yealink/headsets/uh46/gallery-1.webp",
-  phoneListing: { disable: false, order: 10, series: ["mono", "dual"], features: ["usb", "busylight"], tag: "USB wired", text: "Mono or Dual USB headset with three AI noise-cancelling microphones, lift-to-mute boom and dual busylight.", pills: ["3 mics", "Dual busylight"], bestFor: "contact centres and open-plan offices" },
+  phoneListing: { disable: false, order: 10, series: ["mono", "dual"], features: ["usb", "busylight"], tag: "USB wired", text: "Mono or Dual USB headset with three AI noise-canceling microphones, lift-to-mute boom and dual busylight.", pills: ["3 mics", "Dual busylight"], bestFor: "contact centers and open-plan offices" },
   heroData: {
     crumbs: [...headsetCrumbs, { label: "UH46" }],
     gallery: [
@@ -19,14 +19,14 @@ export const uh46: YealinkProductData = {
       { src: "/assets/images/yealink/headsets/uh46/gallery-3.webp", alt: "Yealink UH46, image 3" },
     ],
     tag: "USB wired headset",
-    heading: "Yealink UH46\n USB wired headset with 3-mic noise cancellation",
+    heading: "Yealink UH46\n Three-mic wired USB headset",
     highlightLast: 7,
-    description: "The top Yealink USB wired headset, in mono or dual, with three AI noise-cancelling microphones, lift-to-mute boom and dual busylights for busy open offices and contact centres.",
+    description: "Yealink's three-microphone USB wired headset, in mono or dual, with AI noise cancellation, lift-to-mute boom and dual busylights for busy open offices and contact centers.",
     pills: ["In stock", "3 microphones", "Mono or Dual"],
     meta: [
       { label: "Brand", value: "Yealink" },
       { label: "Model", value: "UH46 Mono or UH46 Dual" },
-      { label: "Warranty", value: "Yealink manufacturer warranty" },
+      { label: "Warranty", value: "Yealink limited hardware warranty" },
     ],
     aboutTitle: "About this item",
     about: [
@@ -39,34 +39,34 @@ export const uh46: YealinkProductData = {
     },
   featuresData: {
     tag: "Features",
-    heading: "Key features of the\n UH46",
+    heading: "Key Features of the\n UH46",
     highlightLast: 1,
-    subhead: "What the UH46 brings to your desk.",
+    subhead: "Teams with high call volumes get a wired headset that keeps the user's voice clear in busy contact centers and open offices.",
     data: [
-      { icon: "AudioLines", title: "3-mic AI noise cancellation", description: "Three microphones and Acoustic Shield pick up your voice and shield the noise around you." },
-      { icon: "Lightbulb", title: "Dual busylight", description: "Lights on both sides show colleagues you are on a call." },
-      { icon: "MicOff", title: "Lift-to-mute boom", description: "Lift the boom to mute and lower it to unmute." },
-      { icon: "AudioLines", title: "35 mm speakers with dynamic EQ", description: "Switches automatically between call tuning and music tuning." },
-      { icon: "Usb", title: "Plug and play", description: "USB-C cord with a USB-A adapter. No pairing or charging." },
-      { icon: "Mic", title: "Inline call control", description: "Answer, end and reject calls, change volume and mute from the cable." },
+      { icon: "Mic", title: "3-Mic AI Noise Cancellation", description: "Three microphones and Acoustic Shield pick up your voice and filter out the noise around you." },
+      { icon: "Lightbulb", title: "Dual Busylight", description: "Lights on both sides show colleagues you are on a call." },
+      { icon: "MicOff", title: "Lift-to-Mute Boom", description: "Lifting the boom mutes the microphone instantly, and lowering it brings you back into the call." },
+      { icon: "Volume2", title: "35 mm Speakers with Dynamic EQ", description: "35 mm speakers switch to call tuning or music tuning automatically, depending on what you hear." },
+      { icon: "Usb", title: "Plug & Play", description: "Connects by USB-C, or USB-A with the adapter in the box, with nothing to pair or charge." },
+      { icon: "PhoneCall", title: "Inline Call Control", description: "Answer, reject and end calls, adjust volume and mute from the control unit on the cable." },
     ],
   },
   storyData: {
     tag: "Overview",
-    heading: "Clear calls\n in the busiest room",
-    highlightLast: 4,
+    heading: "Clear Calls\n in Contact Centers",
+    highlightLast: 3,
     paragraphs: [
-      "The UH46 is the Yealink wired headset for the noisiest rooms: contact centres, trading floors and open-plan offices. Three microphones keep your voice clean for the caller, and busylights on both sides keep colleagues from interrupting.",
-      "GS IT lets your team try it at your office first, then installs, configures and supports it after go-live.",
+      "The UH46 is the Yealink wired headset for the noisiest rooms: contact centers, trading floors and open-plan offices. Three microphones keep your voice clean for the caller, and busylights on both sides keep colleagues from interrupting.",
+      "For contact centers, GS IT tests the UH46 with your softphone or contact center client before rolling it out.",
     ],
     image: "/assets/images/yealink/headsets/uh46/overview.webp",
     alt: "Yealink UH46",
   },
   specsData: {
     tag: "Specifications",
-    heading: "UH46\n technical specifications",
+    heading: "UH46\n Technical Specifications",
     highlightLast: 2,
-    subhead: "Open a group to see the details.",
+    subhead: "For teams choosing a contact center headset, these are the UH46 microphone, speaker and connection details.",
     columns: [
       [
         {
@@ -94,7 +94,7 @@ export const uh46: YealinkProductData = {
           ],
         },
         {
-          title: "Call control and lights",
+          title: "Call Control & Lights",
           rows: [
             { value: "Answer, end and reject calls" },
             { value: "Volume up and down" },
@@ -105,9 +105,9 @@ export const uh46: YealinkProductData = {
       ],
       [
         { title: "Management", rows: [{ value: "Yealink USB Connect (PC)" }, { value: "Yealink Management Cloud Service" }] },
-        { title: "Package contents", rows: [{ value: "Headset, carrying bag, quick start guide" }] },
+        { title: "Package Contents", rows: [{ value: "Headset, carrying bag, quick start guide" }] },
         {
-          title: "Weight and size",
+          title: "Weight & Size",
           rows: [
             { label: "UH46 Dual", value: "166 g, 196 × 180 × 69 mm" },
             { label: "UH46 Mono", value: "127 g, 153 × 184 × 69 mm" },
@@ -119,7 +119,7 @@ export const uh46: YealinkProductData = {
   },
   faqHeaderData: {
     tag: "FAQs",
-    heading: "UH46\n questions answered",
+    heading: "UH46\n Questions Answered",
     highlightLast: 2,
     faqData: [
       {
@@ -138,9 +138,9 @@ export const uh46: YealinkProductData = {
   },
   relatedData: {
     tag: "Related products",
-    heading: "Compare with\n other Yealink headsets",
+    heading: "Compare with\n Other Yealink Headsets",
     highlightLast: 3,
-    subhead: "Other wireless and wired headsets in the Yealink range.",
+    subhead: "For quieter desks or for people who move around during calls, these Yealink headsets are worth a look.",
     linkLabel: "View product",
     items: [
       { title: "UH44", image: "/assets/images/yealink/headsets/uh44/gallery-1.webp", href: "/yealink/headset/uh44" },
@@ -159,6 +159,6 @@ export const uh46: YealinkProductData = {
       { title: "BH71", image: "/assets/images/yealink/headsets/bh71/gallery-1.webp", href: "/yealink/headset/bh71" },
     ],
   },
-  enquiry: { text: "Share your details and a GS IT specialist will contact you about the UH46, availability and a demo at your office." },
+  enquiry: { text: "For contact centers, share the seat count and client software, and we will arrange UH46 samples for testing." },
   footNote: "Yealink is a trademark of Yealink Network Technology Co., Ltd.",
 };

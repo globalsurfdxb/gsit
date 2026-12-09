@@ -14,7 +14,7 @@ export const bannerData = {
   heading: "Yealink Wireless Presentation\nSystems in Dubai",
   highlightLast: 3,
   description:
-    "Share a laptop or phone screen to the room display in one press, with up to four presenters on screen in 4K. GS IT supplies, installs and supports Yealink wireless presentation for meeting rooms and classrooms.",
+    "Share a laptop or phone screen to the room display in one press, with up to four presenters on screen in 4K. GS IT supplies and installs Yealink wireless presentation for meeting rooms and classrooms, with ongoing support after go-live.",
   backgroundImage: "/assets/images/yealink-partner-dubai/banner.webp",
   mobbanner: "/assets/images/yealink-partner-dubai/banner.webp",
   buttons: [
@@ -31,13 +31,13 @@ export const bannerData = {
 
 export const waysData = {
   tag: "Choose by room",
-  heading: "Three ways to share\n wirelessly in a Yealink room",
+  heading: "Three Ways to Share\n Wirelessly in a Yealink Room",
   highlightLast: 5,
   subhead: "The right setup depends on what is already in the room: just a display, a Yealink video system, or a MeetingBoard.",
   data: [
     {
       kicker: "Rooms with just a display",
-      title: "RoomCast E2 receiver",
+      title: "RoomCast E2 Receiver",
       text: "A compact receiver behind the display. People share from the Yealink pod, YeaCast, Miracast or AirPlay, up to four at once.",
       points: ["No video system needed", "4K/60 HDMI output", "PoE, one cable"],
       link: { text: "View the RoomCast E2 →", href: `${PRESENTATION_STORE}/yealink-roomcast-e2` },
@@ -45,15 +45,15 @@ export const waysData = {
     {
       dark: true,
       kicker: "Rooms with a Yealink video system",
-      title: "WPP30 or PA20 pod",
-      text: "Plug the pod into a laptop and press to share to a MeetingBar, MVC, MeetingBoard or RoomCast. No software or driver.",
-      points: ["4K/30 hardware encoding", "PA20 adds IP-BYOD", "USB-C with USB-A adapter"],
+      title: "WPP30 or PA20 Pod",
+      text: "Plug the pod into a laptop and press to share to a MeetingBar, MeetingBoard or RoomCast, or to an MVC system with the WPP30. No software or driver.",
+      points: ["4K/30 hardware encoding", "Wireless BYOD on WPP30, IP-BYOD on PA20", "USB-C with USB-A adapter"],
       link: { text: "View the WPP30 →", href: `${PRESENTATION_STORE}/yealink-wpp30` },
     },
     {
       kicker: "MeetingBoard rooms",
-      title: "MB-Remote presenter",
-      text: "A pre-paired presenter remote for MeetingBoard and MeetingBoard Pro, alongside a pod for laptop sharing.",
+      title: "MB-Remote Presenter",
+      text: "A pre-paired presenter remote for MeetingBoard and MeetingBoard Pro, paired with a pod for laptop sharing.",
       points: ["Page turning and air mouse", "Digital laser pointer", "Mute, camera and volume keys"],
       link: { text: "View the MB-Remote →", href: `${PRESENTATION_STORE}/yealink-mb-remote` },
     },
@@ -72,9 +72,9 @@ const devices: CataloguePhone[] = Object.values(presentationProducts)
 
 export const catalogueData = {
   tag: "Yealink wireless presentation range",
-  heading: "Wireless presentation\n products",
+  heading: "Wireless Presentation\n Products",
   highlightLast: 1,
-  subhead: "Every product below is available through GS IT. Not sure which fits? We confirm it during the room survey and demo.",
+  subhead: "Receivers, pods and a presenter remote make up the range. GS IT confirms which pieces each room needs during the site survey.",
   filters: {
     seriesTitle: "Type",
     featuresTitle: "Works with",
@@ -99,45 +99,45 @@ export const catalogueData = {
 
 export const featuresData = {
   tag: "Key features",
-  heading: "Share in one press,\n up to four screens at once",
+  heading: "Share in One Press,\n Up to Four Screens at Once",
   highlightLast: 6,
-  subhead: "What the Yealink wireless presentation range brings to a meeting room or classroom.",
+  subhead: "Sharing in the Yealink range is quick to start, encrypted, and needs no software on the laptop.",
   data: [
-    { icon: "Cast", title: "Up to four presenters", description: "RoomCast E2 and MeetingBoard show up to four shared screens side by side." },
-    { icon: "Monitor", title: "4K content", description: "Pods encode at up to 4K/30 in hardware; RoomCast E2 outputs 4K/60 to the display." },
-    { icon: "Plug", title: "No software or driver", description: "The pod carries its own meeting assistant. Plug it in and press the button." },
-    { icon: "Lock", title: "Secure sharing", description: "Self-built Wi-Fi between pod and receiver, AES and WPA encryption, and a PIN code on RoomCast." },
-    { icon: "Usb", title: "Works with most laptops", description: "Full-featured USB-C with a USB-A adapter, for Windows and macOS." },
-    { icon: "MonitorCog", title: "Central management", description: "RoomCast E2 is managed through Yealink Management Cloud Service and the Device Management Platform." },
+    { icon: "Cast", title: "Up to Four Presenters", description: "RoomCast E2 and 3rd-generation MVC systems show up to four shared screens side by side." },
+    { icon: "Monitor", title: "4K Content", description: "Pods encode at up to 4K/30 in hardware; RoomCast E2 outputs 4K/60 to the display." },
+    { icon: "Plug", title: "No Software or Driver", description: "The pod carries its own meeting assistant. Plug it in and press the button." },
+    { icon: "Lock", title: "Secure Sharing", description: "A dedicated Wi-Fi link between pod and receiver, AES and WPA encryption, and a PIN code on RoomCast." },
+    { icon: "Usb", title: "Works with Most Laptops", description: "Full-featured USB-C with a USB-A adapter, for Windows and macOS." },
+    { icon: "MonitorCog", title: "Central Management", description: "RoomCast E2 is managed through Yealink Management Cloud Service and the Device Management Platform." },
   ],
 };
 
 export const procedureData = {
   tag: "Deployment procedure",
-  heading: "See it working in your room\n before you buy anything",
+  heading: "Share from Your Own Laptops\n Before You Buy Anything",
   highlightLast: 4,
-  subhead: "Procurement starts only after you have seen the demo and agreed the proposal.",
+  subhead: "Sharing is tested with your own laptops in the room before any order, and procurement begins only on your approval.",
   data: [
-    { title: "Room survey", text: "Room size, displays, acoustics, network and how each space is used." },
-    { title: "On-site demo", text: "Wireless sharing working in your room, with your own laptops and phones.", highlight: true },
-    { title: "Proposal", text: "System per room, scope and timeline. Procurement begins only on your approval." },
-    { title: "Installation", text: "Mounting, cabling, room accounts, panels and network, then testing." },
-    { title: "Handover and support", text: "User walkthrough, documentation and ongoing support." },
+    { title: "Room Survey", text: "Room size, displays, laptops in use, network and how each space presents." },
+    { title: "On-Site Demo", text: "Wireless sharing working in your room, with your own laptops and phones.", highlight: true },
+    { title: "Proposal", text: "Receiver and pods per room, scope and timeline. Procurement begins only on your approval." },
+    { title: "Installation", text: "Receiver mounting, pod pairing, network security and testing." },
+    { title: "Handover & Support", text: "User walkthrough, documentation and optional AMC support." },
   ],
 };
 
 export const faqHeaderData = {
   tag: "FAQs",
-  heading: "Yealink wireless presentation\n questions answered",
+  heading: "Yealink Wireless Presentation\n Questions Answered",
   highlightLast: 2,
   faqData: [
     {
       question: "Do I need a RoomCast E2 or just a pod?",
-      answer: "If the room has a Yealink MeetingBar, MVC system or MeetingBoard, a WPP30 or PA20 pod shares to it directly. If the room has only a display, the RoomCast E2 is the receiver that connects to it.",
+      answer: "If the room has a Yealink MeetingBar, MVC system or MeetingBoard, a WPP30 shares to it directly. The PA20 works with MeetingBars, MeetingBoards and RoomCast. If the room has only a display, the RoomCast E2 is the receiver that connects to it.",
     },
     {
       question: "What is the difference between the WPP30 and the PA20?",
-      answer: "Both share 4K over Wi-Fi 6 from the same size pod. The PA20 adds IP-BYOD, so a meeting on the laptop can use the room camera and microphones. The WPP30 adds the whiteboard feature.",
+      answer: "Both share 4K over Wi-Fi 6 from a compact pod. Both also let a laptop meeting use the room camera and microphones: the WPP30 through wireless BYOD, and the PA20 through IP-BYOD on supported MeetingBars. The WPP30 adds the whiteboard feature.",
     },
     {
       question: "Do presenters need to install an app?",
@@ -145,7 +145,7 @@ export const faqHeaderData = {
     },
     {
       question: "Can several people share at the same time?",
-      answer: "Yes. RoomCast E2 and MeetingBoard show up to four screens at once. A MeetingBar pairs up to four pods, with one sharing at a time.",
+      answer: "Yes. RoomCast E2 and 3rd-generation MVC systems show up to four screens at once. A MeetingBar pairs up to four pods, with one sharing at a time.",
     },
     {
       question: "Can we see it working before we buy?",
@@ -153,15 +153,15 @@ export const faqHeaderData = {
     },
     {
       question: "Is GS IT an authorized Yealink partner in Dubai?",
-      answer: "Yes. GS IT is a Yealink Gold Video Conferencing Partner for 2026. We supply genuine Yealink products with manufacturer warranty, and install and support them across the UAE.",
+      answer: "Yes. GS IT is a Yealink Gold Video Conferencing Partner for 2026. We supply genuine Yealink products with a Yealink limited hardware warranty, install them across the UAE, and offer ongoing support under an optional AMC.",
     },
   ],
 };
 
 export const ctaData = {
   tag: "Get started",
-  heading: "Book a Yealink demo\n in your own meeting room",
-  highlightLast: 5,
+  heading: "Try Wireless Sharing\n with Your Own Laptops",
+  highlightLast: 4,
   image: "/assets/images/yealink/products/yealink-roomcast-e2/overview.webp",
   steps: [
     "Tell us what is in each room today: a display, a video system or a MeetingBoard.",

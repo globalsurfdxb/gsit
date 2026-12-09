@@ -11,11 +11,11 @@ const CONTACT_URL = "/contact-it-services-dubai";
 export const bannerData = {
   badge: yealinkBadge,
   crumbs: [{ label: "Yealink", href: "/yealink-partner-dubai" }, { label: "IP phones" }],
-  tag: "Yealink Gold Video Conferencing Partner",
+  tag: "Authorized Yealink partner in the UAE",
   heading: "Yealink IP Phones\nin Dubai",
   highlightLast: 2,
   description:
-    "The new Yealink T8 and T7 series desk phones, the Wi-Fi SIP-T31W and ruggedized DECT, for executives, everyday desks and busy sites. GS IT supplies, configures and supports them on your phone system.",
+    "The new Yealink T8 and T7 series desk phones, the Wi-Fi SIP-T31W and ruggedized DECT, for executives, everyday desks and busy sites. GS IT supplies and configures them on your phone system, with ongoing support after go-live.",
   backgroundImage: "/assets/images/yealink-partner-dubai/banner.webp",
   mobbanner: "/assets/images/yealink-partner-dubai/banner.webp",
   buttons: [
@@ -32,30 +32,30 @@ export const bannerData = {
 
 export const waysData = {
   tag: "Choose by user",
-  heading: "Which Yealink phone\n fits each desk",
+  heading: "Which Yealink Phone\n Fits Each Desk",
   highlightLast: 3,
   subhead:
     "Most offices mix two or three models: a premium phone for executives, a standard phone for every desk, and cordless handsets for people who move.",
   data: [
     {
       kicker: "Executives and assistants",
-      title: "T88 and T87W",
-      text: "Android 13 or 7-inch touch phones with Wi-Fi 6 and Bluetooth. The SIP-T88V Pro adds a 5 MP camera; the T88W Pro adds a Bluetooth handset.",
+      title: "T88 & T87W",
+      text: "7-inch touch phones with Wi-Fi 6 and Bluetooth; the T88 models run Android 13. The T88V Pro adds a 5 MP camera; both Pro models include a BTH88 handset.",
       points: ["7-inch adjustable touch screens", "Up to 16 VoIP accounts", "Up to three expansion modules"],
       link: { text: "View the SIP-T88V Pro →", href: `${STORE}/sip-t88v-pro` },
     },
     {
       dark: true,
       kicker: "Every desk",
-      title: "T7 series and T85W",
-      text: "Slim colour-screen SIP phones with Ultra-HD voice and TEE encryption. W models have Wi-Fi 6 and Bluetooth built in; U models add them by USB dongle.",
+      title: "T7 Series & T85W",
+      text: "Slim color-screen SIP phones with Ultra-HD voice and TEE encryption. W models have Wi-Fi 6 and Bluetooth built in; U models add them by USB dongle.",
       points: ["2.8 to 7-inch screens", "Unified firmware across T7X and T8X", "Gigabit PoE"],
       link: { text: "View the SIP-T74W →", href: `${STORE}/sip-t74w` },
     },
     {
       kicker: "Mobile and harsh sites",
-      title: "DECT and Wi-Fi",
-      text: "The W79P Pro DECT system and W59R Pro handset are IP67 rugged, with safety alarms. The SIP-T31W adds a phone anywhere there is Wi-Fi.",
+      title: "DECT & Wi-Fi",
+      text: "The W79P Pro DECT system and W59R Pro handset give staff on the move an IP67 rugged handset with safety alarms. The SIP-T31W adds a desk phone anywhere with Wi-Fi coverage.",
       points: ["IP67 handsets, 2 m drop", "Up to 10 handsets per base", "Man-down and no-movement alarms"],
       link: { text: "View the W79P Pro →", href: `${STORE}/w79p-pro` },
     },
@@ -73,9 +73,9 @@ const phones: CataloguePhone[] = Object.values(ipPhoneProducts)
 
 export const catalogueData = {
   tag: "New in the Yealink range",
-  heading: "New Yealink\n IP phones",
+  heading: "New Yealink\n IP Phones",
   highlightLast: 2,
-  subhead: "Phones Yealink has launched most recently. Not sure which fits? We help you choose per user type.",
+  subhead: "Yealink's latest desk, Wi-Fi and DECT phones, filtered by series and features. GS IT can recommend a model for each user type.",
   filters: {
     series: [
       { key: "t8", label: "T8 series" },
@@ -98,9 +98,9 @@ export const catalogueData = {
 const R = `${IMG}/range`;
 export const rangeData = {
   tag: "Current range",
-  heading: "More Yealink IP phones\n supplied by GS IT",
+  heading: "More Yealink IP Phones\n Supplied by GS IT",
   highlightLast: 4,
-  subhead: "The established T5, T4, T3 and T2 series and the VP59 video phone, for adding to existing deployments.",
+  subhead: "Earlier T5, T4, T3 and T2 series models and the VP59 video phone, for matching existing deployments. Availability varies by model.",
   linkLabel: "View product",
   askLabel: "Ask for availability",
   data: [
@@ -118,11 +118,11 @@ export const rangeData = {
     { title: "Yealink SIP-T43U", text: "Feature-rich SIP office phone", image: `${R}/t43u.png`, href: `${STORE}/sip-t43u` },
     { title: "Yealink SIP-T42U", text: "SIP office phone", image: `${R}/t42u.png` },
     { title: "Yealink SIP-T48S", text: "Touch screen SIP phone", image: `${R}/t48s.png`, href: `${STORE}/sip-t48s` },
-    { title: "Yealink SIP-T46S", text: "Colour screen SIP phone", image: `${R}/t46s.png`, href: `${STORE}/sip-t46s` },
+    { title: "Yealink SIP-T46S", text: "Color screen SIP phone", image: `${R}/t46s.png`, href: `${STORE}/sip-t46s` },
     { title: "Yealink SIP-T42S", text: "SIP office phone", image: `${R}/t42s.png` },
     { title: "Yealink SIP-T41S", text: "SIP office phone", image: `${R}/t41s.png` },
-    { title: "Yealink SIP-T33G", text: "Colour screen entry phone", image: `${R}/t33g.png`, href: `${STORE}/sip-t33g` },
-    { title: "Yealink SIP-T33P", text: "Colour screen entry phone", image: `${R}/t33p.png` },
+    { title: "Yealink SIP-T33G", text: "Color screen entry phone", image: `${R}/t33g.png`, href: `${STORE}/sip-t33g` },
+    { title: "Yealink SIP-T33P", text: "Color screen entry phone", image: `${R}/t33p.png` },
     { title: "Yealink SIP-T31G", text: "Dual-line entry phone", image: `${R}/t31g.png`, href: `${STORE}/sip-t31g` },
     { title: "Yealink SIP-T31P", text: "Dual-line entry phone", image: `${R}/t31p.png`, href: `${STORE}/sip-t31p` },
     { title: "Yealink SIP-T31", text: "Dual-line entry phone", image: `${R}/t31.png` },
@@ -134,36 +134,36 @@ export const rangeData = {
 
 export const featuresData = {
   tag: "Key features",
-  heading: "Clear calls,\n secure by design",
+  heading: "Clear Calls,\n Secure by Design",
   highlightLast: 3,
-  subhead: "What the new Yealink phones have in common, from the SIP-T31W to the SIP-T88V Pro.",
+  subhead: "From the entry-level T31W to the T88V Pro, the new Yealink phones give clear calls and secure, remote management.",
   data: [
-    { icon: "AudioLines", title: "HD and Ultra-HD voice", description: "Yealink Optimal HD Voice with Acoustic Shield, and AI noise cancellation on the T7X and T8X phones." },
-    { icon: "Lock", title: "TEE hardware encryption", description: "T7 and T8 phones store data in a Trusted Execution Environment, with dual firmware images against failed upgrades." },
-    { icon: "Wifi", title: "Wi-Fi 6 and Bluetooth", description: "W models have dual-band Wi-Fi 6 and Bluetooth 5.0 built in, for headsets and desks without cabling." },
-    { icon: "Monitor", title: "Large, adjustable screens", description: "From a 2.8-inch colour display to 7-inch adjustable touch screens." },
+    { icon: "AudioLines", title: "HD & Ultra-HD Voice", description: "Yealink Optimal HD Voice with Acoustic Shield, and AI noise cancellation on the T7X and T8X phones." },
+    { icon: "Lock", title: "TEE Hardware Encryption", description: "T7 and T8 phones store data in a Trusted Execution Environment, with dual firmware images against failed upgrades." },
+    { icon: "Wifi", title: "Wi-Fi 6 & Bluetooth", description: "W models in the T7 and T8 series have Wi-Fi 6 and Bluetooth 5.0; the T31W has Wi-Fi only." },
+    { icon: "Monitor", title: "Color Screens from 2.8 to 7 Inches", description: "T7 and T8 models range from a 2.8-inch color display to 7-inch adjustable touch screens." },
     { icon: "Cable", title: "Gigabit PoE", description: "Dual-port Gigabit Ethernet with PoE on the T7 and T8 series: one cable to the desk." },
-    { icon: "MonitorCog", title: "Zero-touch deployment", description: "Yealink RPS zero-touch provisioning and unified firmware across the T7X and T8X range." },
+    { icon: "MonitorCog", title: "Zero-Touch Deployment", description: "Yealink RPS zero-touch provisioning and unified firmware across the T7X and T8X range." },
   ],
 };
 
 export const procedureData = {
   tag: "Deployment procedure",
-  heading: "Try it on your phone system\n before you buy anything",
+  heading: "Try It on Your Phone System\n Before You Buy Anything",
   highlightLast: 4,
-  subhead: "Procurement starts only after you have seen the demo and agreed the proposal.",
+  subhead: "Each phone is configured on your own phone system before purchase, and nothing is ordered until you approve the proposal.",
   data: [
     { title: "Requirements", text: "Users, roles, phone system, network, PoE and cabling at each desk." },
-    { title: "On-site demo", text: "Sample phones registered to your own phone system.", highlight: true },
-    { title: "Proposal", text: "Phone model per user type, scope and timeline. Procurement begins only on your approval." },
+    { title: "On-Site Demo", text: "Sample phones registered to your own phone system.", highlight: true },
+    { title: "Proposal", text: "Phone model per user type, scope and timeline, with procurement only on your approval." },
     { title: "Installation", text: "Provisioning, line keys, directories and network, then testing." },
-    { title: "Handover and support", text: "User walkthrough, documentation and ongoing support." },
+    { title: "Handover & Support", text: "User walkthrough, documentation and optional AMC support." },
   ],
 };
 
 export const faqHeaderData = {
   tag: "FAQs",
-  heading: "Yealink IP phones\n questions answered",
+  heading: "Yealink IP Phones\n Questions Answered",
   highlightLast: 2,
   faqData: [
     {
@@ -184,18 +184,18 @@ export const faqHeaderData = {
     },
     {
       question: "Do you configure the phones?",
-      answer: "Yes. We provision the phones on your phone system, set up line keys and directories, and support them after go-live.",
+      answer: "Yes. We provision the phones on your phone system and set up line keys and directories. Ongoing support after go-live is available under an optional AMC.",
     },
     {
       question: "Is GS IT an authorized Yealink partner in Dubai?",
-      answer: "Yes. GS IT is a Yealink Gold Video Conferencing Partner for 2026. We supply genuine Yealink products with manufacturer warranty, and install and support them across the UAE.",
+      answer: "Yes. GS IT is a Yealink Gold Video Conferencing Partner for 2026. We supply genuine Yealink products with a Yealink limited hardware warranty, install them across the UAE, and offer ongoing support under an optional AMC.",
     },
   ],
 };
 
 export const ctaData = {
   tag: "Get started",
-  heading: "Try Yealink phones\n on your own phone system",
+  heading: "Try Yealink Phones\n on Your Own Phone System",
   highlightLast: 5,
   image: `${IMG}/sip-t88v-pro/overview.webp`,
   steps: [
