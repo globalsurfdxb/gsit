@@ -4,9 +4,14 @@ import fetch, { RequestInfo, RequestInit, Response } from "node-fetch";
 // Server-only — no NEXT_PUBLIC_ prefix, so these are never inlined into the
 // client bundle. This module must only be imported from server code (API
 // routes), never from a "use client" component.
-const APP_KEY = process.env.DROPBOX_APP_KEY;
-const APP_SECRET = process.env.DROPBOX_APP_SECRET;
-const REFRESH_TOKEN = process.env.DROPBOX_REFRESH_TOKEN;
+// Trim and strip surrounding quotes: values pasted into a hosting dashboard
+// (or piped into `vercel env add`) often carry a trailing newline or quotes,
+// which Dropbox rejects as invalid_client / invalid_grant.
+const cleanEnv = (v?: string) => v?.trim().replace(/^["']|["']$/g, "") || undefined;
+
+const APP_KEY = cleanEnv(process.env.DROPBOX_APP_KEY);
+const APP_SECRET = cleanEnv(process.env.DROPBOX_APP_SECRET);
+const REFRESH_TOKEN = cleanEnv(process.env.DROPBOX_REFRESH_TOKEN);
 
 // NOTE: do NOT throw here. This runs at module import, and `next build`
 // imports every route to collect page data — a missing env var at the top
@@ -19,8 +24,10 @@ interface TokenInfo {
 }
 
 interface TokenResponse {
-  access_token: string;
-  expires_in: number;
+  access_token?: string;
+  expires_in?: number;
+  error?: string;
+  error_description?: string;
 }
 
 
@@ -51,10 +58,21 @@ async function getAccessToken(): Promise<string> {
     });
     const responseText = await response.text();
 
-    const data = JSON.parse(responseText) as TokenResponse;
+    let data: TokenResponse;
+    try {
+      data = JSON.parse(responseText) as TokenResponse;
+    } catch {
+      throw new Error(`Dropbox token endpoint returned non-JSON (HTTP ${response.status}): ${responseText.slice(0, 200)}`);
+    }
 
-    if (!data.access_token) {
-      throw new Error("Access token not found in response");
+    if (!response.ok || !data.access_token) {
+      // Surface Dropbox's own reason (e.g. invalid_grant, invalid_client).
+      // Never log the token or secrets themselves.
+      throw new Error(
+        `Dropbox token refresh failed (HTTP ${response.status}): ${data.error ?? "unknown_error"}` +
+          (data.error_description ? ` - ${data.error_description}` : "") +
+          ` [app key length ${APP_KEY.length}, refresh token length ${REFRESH_TOKEN.length}]`
+      );
     }
 
     tokenInfo = {
