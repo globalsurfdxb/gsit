@@ -95,6 +95,8 @@ const nextConfig: NextConfig = {
         ["/microsoft-365-apps-and-services", "/microsoft-365"],
         ["/microsoft-modern-workplace-solutions", "/microsoft-365"],
         ["/microsoft-edge-for-business", "/microsoft-365"],
+        ["/acronis-data-backup", "/acronis-advanced-backup"],
+         
       ].map(([source, destination]) => ({
         source,
         destination,

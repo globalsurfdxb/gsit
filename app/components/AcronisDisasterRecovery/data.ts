@@ -1,126 +1,127 @@
-// Content copied unchanged from the approved HTML page (Acronis Advanced Disaster Recovery).
+// Content from the Acronis pages rework handoff (9 Dec 2026): acronis-disaster-recovery.html
 
- import { portfolioData } from "@/app/components/common/data";
-export const bannerData = {
-  breadcrumb: { label: "Acronis Partner in Dubai", href: "/", current: "Disaster Recovery" },
-  badge: {
-    image: "/assets/images/acronis-advanced/acronics.png",
-    alt: "Acronis Gold Service Provider",
-    list: [
-      { value: "20+", desc: "Acronis-certified engineers" },
-      { value: "Quarterly", desc: "Failover tests, documented" },
-      { value: "Dubai", desc: "In-country cloud option" },
-    ],
-  },
+import type { FeatureItem } from "@/app/components/common/Banner/BannerMain";
+import type { ProblemsDataType } from "@/app/components/common/Sections/ProblemSolution";
+import type { ServicesDataType } from "@/app/components/common/Sections/ServicesGrid";
+import type { CtaBandData } from "@/app/components/common/Sections/CtaBand";
+import type { TechMediumTableData } from "@/app/components/common/TableComparison/CompareTable";
+import type { RelatedCardsData } from "@/app/components/common/Sections/RelatedCards";
+import {
+  ACRONIS_IMG,
+  acronisBadge,
+  acronisCrumbs,
+  acronisEnq,
+  acronisEnquiry,
+  acronisPoints,
+  mobileBanner,
+  outlineButton,
+  primaryButton,
+} from "@/app/components/common/acronics/shared";
+
+const BANNER = `${ACRONIS_IMG}/acronis-disaster-recovery-banner.webp`;
+export const PRODUCT = "Disaster Recovery";
+
+export const bannerData: FeatureItem = {
+  crumbs: acronisCrumbs("Disaster Recovery"),
+  badge: acronisBadge,
   tag: "Acronis Advanced Disaster Recovery · Dubai, UAE",
   heading: "Keep Working While It's Fixed.\nAcronis Disaster Recovery in Dubai",
   highlightLast: 5,
   description:
-    "A backup gets your data back. Disaster recovery gets your business running again. Acronis Advanced Disaster Recovery restarts your critical servers in the Acronis Cloud when your office or server room goes down, then moves them back when the problem is fixed. GS IT builds the plan and tests it every quarter.",
+    "A backup gets your data back. Acronis Advanced Disaster Recovery gets your business running again, restarting critical servers in the Acronis Cloud when your own go down. GS IT builds the plan and tests it every quarter.",
+  backgroundImage: BANNER,
+  mobbanner: mobileBanner(BANNER),
   buttons: [
-    { text: "Get a disaster recovery plan", icon: "ArrowRight", bgButton: "bg-primary", dark: true, href: "#enquire" },
-    { text: "Request an Acronis licence quote", icon: "ArrowRight", bgButton: "bg-white", dark: false, href: "#enquire" },
-  ], 
-
-     points: [
-              { value: `${portfolioData.years}+ years`, desc: "Years in UAE IT" },
-              { value: `${portfolioData.clients}+`, desc: "UAE clients" },
-              { value: `10 min`, desc: "Critical response SLA" },
-              { value: `${portfolioData.google_score}`, desc: "Google rating" },
-        ],
+    primaryButton("Get a disaster recovery plan", acronisEnq.managed("Acronis Disaster Recovery", PRODUCT)),
+    outlineButton("Request an Acronis licence quote", acronisEnq.licence("Acronis licensing / co-managed")),
+  ],
+  points: acronisPoints,
 };
 
-export const problemData = {
+export const problemData: ProblemsDataType = {
   tag: "Why recovery takes days",
   heading: "Backups Exist. \nDowntime Still Wins",
   highlightLast: 3,
   subhead:
     "Restoring servers to new hardware can take days. Most businesses only find out how long when they are already offline.",
+  problemLabel: "The problem",
+  solutionLabel: "How Disaster Recovery fixes it",
   data: [
     {
-      problem: "No hardware to restore onto",
-      problemText:
-        "A fire, flood or ransomware attack can take out the servers and the backups next to them. New hardware takes time to arrive.",
-      solution:
-        "Critical systems fail over to the Acronis Cloud, so they run there while your own hardware is replaced or rebuilt.",
+      problem: { title: "No hardware to restore onto", text: "A fire, flood or ransomware attack can take out the servers and the backups next to them. New hardware takes time to arrive." },
+      solution: { text: "Critical systems fail over to the Acronis Cloud, so they run there while your own hardware is replaced or rebuilt." },
     },
     {
-      problem: "A recovery plan nobody has tried",
-      problemText:
-        "A plan written once and never tested fails in the details: wrong order, missing network settings, forgotten dependencies.",
-      solution:
-        "Runbooks set the order and steps for failing over several machines, and test failovers prove the plan works without touching production.",
+      problem: { title: "A recovery plan nobody has tried", text: "A plan written once and never tested fails in the details: wrong order, missing network settings, forgotten dependencies." },
+      solution: { text: "Runbooks set the order and steps for failing over several machines, and test failovers prove the plan works without touching production." },
     },
     {
-      problem: "Branches that can't reach the recovered systems",
-      problemText: "Servers come back in the cloud, but staff in other offices cannot connect to them.",
-      solution:
-        "Point-to-site access or IPsec multi-site VPN connects your offices and remote staff to the recovered systems.",
+      problem: { title: "Branches that can't reach the recovered systems", text: "Servers come back in the cloud, but staff in other offices cannot connect to them." },
+      solution: { text: "Point-to-site access or IPsec multi-site VPN connects your offices and remote staff to the recovered systems." },
     },
   ],
 };
 
-export const capabilitiesData = {
+export const capabilitiesData: ServicesDataType = {
   tag: "Capabilities & outcomes",
   heading: "Failover in Minutes. \nFailback When Ready",
   highlightLast: 3,
   subhead:
     "Advanced Disaster Recovery is an add-on pack for Acronis Cyber Protect Cloud. It turns backups into a working recovery site you do not have to build or maintain.",
   data: [
-    { icon: "Cloud", title: "Failover to the cloud", description: "Production failover to the Acronis Cloud, with hybrid and Microsoft Azure recovery options. Acronis targets recovery within 15 minutes.", outcome: "Critical systems run again in minutes, not days." },
-    { icon: "ListChecks", title: "Runbooks", description: "Pre-set recovery steps start several machines in the right order with one action.", outcome: "No one has to remember the sequence under pressure." },
-    { icon: "CircleCheck", title: "Test failover", description: "Run a failover in an isolated network to prove it works, with no effect on production.", outcome: "You know the plan works before you need it." },
-    { icon: "Network", title: "Flexible connectivity", description: "VPN-less setup, point-to-site access, IPsec multi-site VPN and custom DNS.", outcome: "Every office can reach the recovered systems." },
-    { icon: "Undo2", title: "Failback", description: "Move workloads back to your own infrastructure once the incident is over.", outcome: "You return to normal without a second outage." },
+    { icon: "Cloud", title: "Failover to the cloud", description: "Production failover to the Acronis Cloud, with hybrid and Microsoft Azure recovery options. Acronis targets recovery within 15 minutes.", cost: { label: "", text: "Critical systems run again in minutes, not days." } },
+    { icon: "ListChecks", title: "Runbooks", description: "Pre-set recovery steps start several machines in the right order with one action.", cost: { label: "", text: "No one has to remember the sequence under pressure." } },
+    { icon: "CircleCheck", title: "Test failover", description: "Run a failover in an isolated network to prove it works, with no effect on production.", cost: { label: "", text: "You know the plan works before you need it." } },
+    { icon: "Network", title: "Flexible connectivity", description: "VPN-less setup, point-to-site access, IPsec multi-site VPN and custom DNS.", cost: { label: "", text: "Every office can reach the recovered systems." } },
+    { icon: "Undo2", title: "Failback", description: "Move workloads back to your own infrastructure once the incident is over.", cost: { label: "", text: "You return to normal without a second outage." } },
   ],
-  cta: {
-    title: "Not sure you need Disaster Recovery?",
-    description:
-      "Tell us what you run today. We check whether this pack fits, or whether another Acronis pack covers the gap better.",
-    // Label copied unchanged from the source page; it still says "backup review".
-    button: { text: "Book a backup review", icon: "ArrowRight", bgButton: "bg-white", dark: false, href: "#enquire" },
-  },
-  platformsLabel: "Works with",
-  platforms: ["Windows and Linux servers", "Physical machines", "VMware and Hyper-V", "Acronis Cloud", "Microsoft Azure"],
+  platforms: { strong: "Works with", text: "", chips: ["Windows and Linux servers", "Physical machines", "VMware and Hyper-V", "Acronis Cloud", "Microsoft Azure"] },
+};
+// Under the capability cards
+export const capabilitiesCta: CtaBandData = {
+  title: "Not sure you need Disaster Recovery?",
+  text: "Tell us what you run today. We check whether this pack fits, or whether another Acronis pack covers the gap better.",
+  button: { text: "Book a backup review", href: acronisEnq.review("Backup health review") },
 };
 
-export const modelsData = {
+
+export const modelsData: TechMediumTableData = {
   tag: "Engagement models",
   heading: "Licence It, \nor Have Us Run It",
   highlightLast: 5,
   subhead:
     "Same Acronis Disaster Recovery either way. The difference is who watches it every day and who acts when something goes wrong.",
   columns: [
-    { title: "What's included", sub: "" },
-    { title: "Licensing & co-managed", sub: "For in-house IT teams" },
-    { title: "GS IT fully managed", sub: "Acronis MSP model" },
+    { key: "feature", label: "What's included" },
+    { key: "co", label: "Licensing & co-managed (for in-house IT teams)" },
+    { key: "managed", label: "GS IT fully managed (Acronis MSP model)" },
   ],
-  // [feature, co-managed, managed, co-managed ticked?, managed ticked?]
   rows: [
-    ["Recovery plan and runbook design", "GS IT", "GS IT", true, true],
-    ["Daily backup review", "Your IT team", "GS IT, every working day", false, true],
-    ["Test failover", "On request", "Quarterly, documented", false, true],
-    ["Failover during an incident", "Your IT team, with escalation", "GS IT, within SLA", false, true],
-    ["24/7 monitoring", "Not included", "Available as an option", false, true],
-    ["Escalation to a GS IT engineer", "Available", "Included, 10-minute critical response", true, true],
-    ["Billing", "Licence subscription", "One predictable monthly fee", false, false],
-  ] as [string, string, string, boolean, boolean][],
-  button: { text: "Compare both options for my setup", icon: "ArrowRight", bgButton: "bg-primary", dark: true, href: "#enquire" },
+    { feature: "Recovery plan and runbook design", co: "GS IT", managed: "GS IT" },
+    { feature: "Daily backup review", co: "Your IT team", managed: "GS IT, every working day" },
+    { feature: "Test failover", co: "On request", managed: "Quarterly, documented" },
+    { feature: "Failover during an incident", co: "Your IT team, with escalation", managed: "GS IT, within SLA" },
+    { feature: "24/7 monitoring", co: "Not included", managed: "Available as an option" },
+    { feature: "Escalation to a GS IT engineer", co: "Available", managed: "Included, 10-minute critical response" },
+    { feature: "Billing", co: "Licence subscription", managed: "One predictable monthly fee" },
+  ],
+  cta: { button: "Compare both options for my setup", href: acronisEnq.managed("Fully managed Acronis"), background: "!p-0" },
 };
 
-export const relatedData = {
+export const relatedData: RelatedCardsData = {
   tag: "Acronis Cyber Protect Cloud",
   heading: "One Platform. \nEvery Acronis Pack",
   highlightLast: 3,
   subhead:
     "Disaster Recovery runs on the same agent and console as the rest of Acronis Cyber Protect Cloud. Add packs as your needs grow.",
-  data: [
-    { title: "Acronis partner hub", sub: "Managed or licence-only Acronis from GS IT", href: "/acronis-partner-dubai", hub: true },
-    { title: "Cyber Protect Cloud", sub: "The base platform: backup and security in one agent", href: "/acronis-cyber-protect-cloud" },
-    { title: "Advanced Backup", sub: "Continuous protection and database backup", href: "/acronis-advanced-backup" },
-    { title: "Advanced Security + EDR", sub: "Detect, investigate and roll back attacks", href: "/acronis-security-edr" },
-    { title: "Advanced Email Security", sub: "Phishing, impersonation and zero-day protection", href: "/acronis-advanced-email-security" },
-    { title: "Advanced DLP", sub: "Control how sensitive data leaves the business", href: "/acronis-dlp" },
+  linkLabel: "Learn more",
+  items: [
+    { title: "Acronis partner hub", text: "Managed or licence-only Acronis from GS IT", href: "/acronis-partner-dubai" },
+    { title: "Cyber Protect Cloud", text: "The base platform: backup and security in one agent", href: "/acronis-cyber-protect-cloud" },
+    { title: "Advanced Backup", text: "Continuous protection and database backup", href: "/acronis-advanced-backup" },
+    { title: "Advanced Security + EDR", text: "Detect, investigate and roll back attacks", href: "/acronis-security-edr" },
+    { title: "Advanced Email Security", text: "Phishing, impersonation and zero-day protection", href: "/acronis-advanced-email-security" },
+    { title: "Advanced DLP", text: "Control how sensitive data leaves the business", href: "/acronis-dlp" },
   ],
 };
 
@@ -137,18 +138,15 @@ export const faqHeaderData = {
   ],
 };
 
-export const getStartedData = {
-  tag: "Get started",
+export const enquiryData = acronisEnquiry({
+  page: "acronis-disaster-recovery",
+  product: PRODUCT,
   heading: "Find the Gaps \nBefore an Attacker Does",
   highlightLast: 4,
-  subhead: "Three steps, and you leave with a clear answer whichever model you choose.",
-  data: [
-    { title: "Discovery call", description: "Tell us what you run, what you need to protect, and where your data must live." },
-    { title: "Health review", description: "We check your current backup and security setup and show you the gaps." },
-    { title: "Your proposal", description: "Managed or licence-only, scoped to your environment, with the SLA in writing." },
+  intro: "Three steps, and you leave with a clear answer whichever model you choose.",
+  steps: [
+    { title: "Discovery call", text: "Tell us what you run, what you need to protect, and where your data must live." },
+    { title: "Health review", text: "We check your current backup and security setup and show you the gaps." },
+    { title: "Your proposal", text: "Managed or licence-only, scoped to your environment, with the SLA in writing." },
   ],
-  buttons: [
-    { text: "Get a disaster recovery plan", icon: "ArrowRight", bgButton: "bg-primary", dark: true, href: "#enquire" },
-    { text: "Request an Acronis licence quote", icon: "ArrowRight", bgButton: "bg-white", dark: false, href: "#enquire" },
-  ],
-};
+});
