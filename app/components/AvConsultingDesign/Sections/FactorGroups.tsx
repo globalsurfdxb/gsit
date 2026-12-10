@@ -9,7 +9,7 @@ export interface FactorGroupsData {
   highlightLast: number;
   subhead: string;
   groups: { label: string; items: { title: string; text: string }[] }[];
-  logos?: { strong?: string; text: string; brands: { name: string; logo: string }[] }; // platform logo strip under the columns (AV programming page); strong: bold words before the text
+  logos?: { strong?: string; text: string; brands: { name: string; logo: string; href?: string }[] }; // platform logo strip under the columns (AV programming page); strong: bold words before the text; href links a logo to its partner page
   related?: { label: string; links: { text: string; href: string }[] }; // row of pill links to related services, last in the section
   note?: { title?: string; text: string; button?: { text: string; href: string } }; // tinted band under the columns (AV installation page)
 }
@@ -49,11 +49,22 @@ export default function FactorGroups({ id, data, variant, subtitleClass }: Props
               {data.logos.text}
             </p>
             <div className="grid grid-cols-2 items-center gap-x-6 gap-y-4 sm:auto-cols-fr sm:grid-flow-col sm:grid-cols-none">
-              {data.logos.brands.map((b) => (
-                <div key={b.name} className="grid h-14 place-items-center">
-                  <img src={b.logo} alt={b.name} loading="lazy" className="h-auto max-h-10 w-auto max-w-full" />
-                </div>
-              ))}
+              {data.logos.brands.map((b) => {
+                const logo = <img src={b.logo} alt={b.name} loading="lazy" className="h-auto max-h-10 w-auto max-w-full" />;
+                return b.href ? (
+                  <Link
+                    key={b.name}
+                    href={b.href}
+                    className="grid h-14 place-items-center rounded-lg transition-opacity hover:opacity-70"
+                  >
+                    {logo}
+                  </Link>
+                ) : (
+                  <div key={b.name} className="grid h-14 place-items-center">
+                    {logo}
+                  </div>
+                );
+              })}
             </div>
           </div>
         )}

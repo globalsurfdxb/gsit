@@ -2,6 +2,7 @@
 
 import { useMemo, useState, type ReactNode } from "react";
 import Link from "next/link";
+import { AnimatePresence, motion } from "framer-motion";
 import { ArrowRight, ChevronDown, ChevronRight, Search } from "lucide-react";
 import LucideIcon from "@/app/components/common/LucideIcon";
 import {
@@ -419,6 +420,28 @@ function MobileOverviewLink({ link, onNavigate }: { link: MenuLink; onNavigate: 
   );
 }
 
+// Height + fade expand/collapse for the mobile menu and its accordions.
+// Padding belongs on the children, not here, so the closed state is truly 0px tall.
+export function Collapse({ open, children }: { open: boolean; children: ReactNode }) {
+  return (
+    <AnimatePresence initial={false}>
+      {open && (
+        <motion.div
+          key="collapse"
+          className="overflow-hidden"
+          initial={{ height: 0, opacity: 0 }}
+          animate={{ height: "auto", opacity: 1 }}
+          exit={{ height: 0, opacity: 0 }}
+          // Height carries the motion; the fade is short so content isn't washed out twice
+          transition={{ height: { duration: 0.3, ease: [0.4, 0, 0.2, 1] }, opacity: { duration: 0.15 } }}
+        >
+          {children}
+        </motion.div>
+      )}
+    </AnimatePresence>
+  );
+}
+
 // Accordion version of the three menus for phones and tablets
 export function MobileMenuSection({ menu, onNavigate }: { menu: MenuKey; onNavigate: () => void }) {
   const [open, setOpen] = useState<string | null>(null);
@@ -453,12 +476,12 @@ export function MobileMenuSection({ menu, onNavigate }: { menu: MenuKey; onNavig
                   {l.label}
                   <ChevronDown aria-hidden="true" strokeWidth={1} className={`size-4 transition-transform duration-300 ${open === l.label ? "rotate-180" : ""}`} />
                 </button>
-                {open === l.label && (
+                <Collapse open={open === l.label}>
                   <div className="pl-2 pb-2">
                     <MobileOverviewLink link={partnersMenu.all} onNavigate={onNavigate} />
                     {groupList(partnersMenu.columns.flat())}
                   </div>
-                )}
+                </Collapse>
               </>
             ) : (
               <Item link={l} onNavigate={onNavigate} className="block py-2 text-[15px] text-primary" />
@@ -500,7 +523,9 @@ export function MobileMenuSection({ menu, onNavigate }: { menu: MenuKey; onNavig
             <span className="flex-1">{s.key}</span>
             <ChevronDown aria-hidden="true" strokeWidth={1} className={`size-4 transition-transform duration-300 ${open === s.key ? "rotate-180" : ""}`} />
           </button>
-          {open === s.key && <div className=" pb-2">{s.body}</div>}
+          <Collapse open={open === s.key}>
+            <div className="pb-2">{s.body}</div>
+          </Collapse>
         </li>
       ))}
     </ul>
