@@ -65,14 +65,14 @@ export default function CallbackForm({ data }: { data: CallbackFormData }) {
   return (
     <form
       onSubmit={onSubmit}
-      className="rounded-2xl bg-white p-5 shadow-[0px_8px_24px_0px_#114A9F1A] sm:p-6">
-      <h2 className="text-24 font-medium text-primary">{data.title}</h2>
+      className="rounded-2xl bg-white p-5 shadow-[0px_8px_12px_0px_#114A9F1A] sm:p-6">
+      <h2 className="text-24 font-semibold leading-[1.458] tracking-[-0.03em] text-primary">{data.title}</h2>
       <p className="  mb-6 text-16 text-pharagraph !leading-[1.4]">{data.subtitle}</p>
 
-      <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
+      <div className="grid grid-cols-1 gap-x-4 gap-y-5 sm:grid-cols-2">
         <Field label={labels.name} htmlFor="cb-name">
           <input id="cb-name" name="Name" type="text" required aria-invalid={Boolean(fieldErrors.name)} aria-describedby="cb-name-error" onChange={() => { setFieldErrors((current) => ({ ...current, name: undefined })); setStatus("idle"); setErrorMessage(""); }} className={inputClass} />
-          <FieldError id="cb-name-error" message={fieldErrors.name} />
+          <FieldError id="cb-name-error" message={fieldErrors.name} floating />
         </Field>
 
         <Field label={labels.company} htmlFor="cb-company">
@@ -81,12 +81,12 @@ export default function CallbackForm({ data }: { data: CallbackFormData }) {
 
         <Field label={labels.email} htmlFor="cb-email">
           <input id="cb-email" name="EmailId" type="email" required aria-invalid={Boolean(fieldErrors.email)} aria-describedby="cb-email-error" onChange={() => { setFieldErrors((current) => ({ ...current, email: undefined })); setStatus("idle"); setErrorMessage(""); }} className={inputClass} />
-          <FieldError id="cb-email-error" message={fieldErrors.email} />
+          <FieldError id="cb-email-error" message={fieldErrors.email} floating />
         </Field>
 
         <Field label={labels.phone} htmlFor="cb-phone">
           <input id="cb-phone" name="Phone" type="tel" required aria-invalid={Boolean(fieldErrors.phone)} aria-describedby="cb-phone-error" onChange={() => { setFieldErrors((current) => ({ ...current, phone: undefined })); setStatus("idle"); setErrorMessage(""); }} className={inputClass} />
-          <FieldError id="cb-phone-error" message={fieldErrors.phone} />
+          <FieldError id="cb-phone-error" message={fieldErrors.phone} floating />
         </Field>
 
         <Field label={labels.contract} htmlFor="cb-contract">
@@ -108,7 +108,7 @@ export default function CallbackForm({ data }: { data: CallbackFormData }) {
                 </option>
               ))}
             </select>
-            <ChevronDown className="pointer-events-none absolute top-1/2 right-3 size-4 -translate-y-1/2 text-black" />
+            <ChevronDown className="pointer-events-none absolute top-1/2 right-2.5 size-6 -translate-y-1/2 text-black" strokeWidth={1} />
           </div>
         </Field>
 
@@ -126,11 +126,11 @@ export default function CallbackForm({ data }: { data: CallbackFormData }) {
         </div>
       </div>
 
-      <RecaptchaCheckbox />
+      <RecaptchaCheckbox className="mt-5" />
       <button
         type="submit"
         disabled={status === "sending"}
-        className="mt-6 w-full rounded-[12px] bg-gradient-to-r from-blue-800 to-blue-950 px-8 py-[10.5px] text-base text-white transition-opacity hover:opacity-90 disabled:opacity-60"
+        className="mt-6 w-full rounded-[15px] bg-gradient-to-r from-[#114A9F] to-[#032C69] px-[30px] py-3 text-base capitalize text-white transition-opacity hover:opacity-90 disabled:opacity-60"
       >
         {status === "sending" ? data.sendingText : data.submitText}
       </button>
@@ -153,7 +153,7 @@ function Field({
   children: React.ReactNode;
 }) {
   return (
-    <div className="flex flex-col gap-2">
+    <div className="relative flex flex-col gap-2">
       <label htmlFor={htmlFor} className="text-sm text-paragraph">
         {label}
       </label>

@@ -1,11 +1,46 @@
   import { portfolioData } from "@/app/components/common/data";
-   export const switchingHeroData = {
-  tag: "Switching IT AMC Providers",
-  heading: "Unhappy with\nYour Current IT AMC?\nSwitching Is\nEasier Than You Think.",
-  highlightLast: 6, // last 6 words: "Switching Is Easier Than You Think."
-  desc: "If your current contract is not working, you do not have to wait it out or start from zero. GS IT runs the entire handover, from assessment to first day of support, so your team keeps working the whole way through.",
 
-  points: [
+// Callback form, used by the Free Assessment section at the bottom of the page
+export const callbackFormData = {
+  title: "Request a Call Back",
+  subtitle: "Let’s discuss your IT support needs.",
+  endpoint: "/api/callback",
+  submitText: "Request Call Back",
+  sendingText: "Sending...",
+  successText: "Thanks, we will call you back shortly.",
+  errorText: "Something went wrong. Please try again.",
+  labels: {
+    name: "Full name",
+    company: "Company",
+    email: "Work email",
+    phone: "Phone",
+    contract: "Current contract ends (optional)",
+    users: "Number of users",
+    usersPlaceholder: "Select Range",
+    comment: "What Isn’t Working Today? (optional)",
+    commentPlaceholder: "eg: Slow response times, repeat network issues...",
+  },
+  userRanges: [
+    { value: "0-9", label: "0-10" },
+    { value: "10-24", label: "10-15" },
+    { value: "25-49", label: "15-40" },
+    { value: "50-100", label: "40-100" },
+    { value: "100-250", label: "100-250" },
+    { value: "250 or more", label: "250 or more" },
+    { value: "Multi-site / enterprise", label: "Multi-site / enterprise" },
+  ],
+};
+
+// Top banner, rendered with the common BannerMain component
+export const bannerData = {
+  tag: "Switching IT AMC Providers",
+  heading:
+    "Unhappy with\nYour Current IT AMC?\nSwitching Is\nEasier Than You Think.",
+  highlightLast: 6, // last 6 words: "Switching Is Easier Than You Think."
+  description:
+    "If your current contract is not working, you do not have to wait it out or start from zero. GS IT runs the entire handover, from assessment to first day of support, so your team keeps working the whole way through.",
+
+  bullets: [
     "No obligation to switch",
     "No gap in support",
     "One engineer owns the switch",
@@ -28,40 +63,15 @@
     },
   ],
 
-  form: {
-    title: "Request a Call Back",
-    subtitle: "Let’s discuss your IT support needs.",
-    endpoint: "/api/callback",
-    submitText: "Request Call Back",
-    sendingText: "Sending...",
-    successText: "Thanks, we will call you back shortly.",
-    errorText: "Something went wrong. Please try again.",
-    labels: {
-      name: "Full name",
-      company: "Company",
-      email: "Work email",
-      phone: "Phone",
-      contract: "Current contract ends (optional)",
-      users: "Number of users",
-      usersPlaceholder: "Select Range",
-      comment: "What Isn’t Working Today? (optional)",
-      commentPlaceholder: "eg: Slow response times, repeat network issues...",
-    },
-    userRanges: [
-      { value: "0-9", label: "0-10" },
-      { value: "10-24", label: "10-15" },
-      { value: "25-49", label: "15-40" },
-      { value: "50-100", label: "40-100" },
-      { value: "100-250", label: "100-250" },
-      { value: "250 or more", label: "250 or more" },
-      { value: "Multi-site / enterprise", label: "Multi-site / enterprise" },
-    ],
-  },
-}; 
+  // Tablet/desktop background image
+  backgroundImage: "/assets/images/structured-handover/banner.jpg",
+  // Phone background image: add the path here when it is ready
+  mobbanner: "/assets/images/structured-handover/mobile-banner.jpg",
+};
 
 export const freeAssessmentData = {
   tag: "Free Assessment",
-  heading: "Start With a Clear\nPicture of Your IT.",
+  heading: "Start With a\nClear Picture of Your IT.",
   highlightLast: 4, // "Picture of Your IT."
   desc: "Tell us when your current contract renews. We will plan backwards from that date.",
   points: [
@@ -69,9 +79,10 @@ export const freeAssessmentData = {
     "No obligation to switch",
     "A dated handover plan if you do",
   ],
-  form: switchingHeroData.form,
+  form: callbackFormData,
+  darkBackground: "/assets/images/structured-handover/cta-bg.jpg",
 };
- 
+
 export const SectionHeaderData = {
   tag: "Signs It's Time",
   heading: "A Weak AMC Costs More \n Than the Contract Fee.",
@@ -135,20 +146,20 @@ export const SectionHeaderData = {
     featured: false,
   },
 ],
-cta: { 
+cta: {
   title: "Seeing these signs in your current AMC?",
   description:"Talk to our engineers about the faults your team faces most.",
   button:'Book an assessment',
-  background:"bg-[#F5F9FC]", 
+  background:"bg-[#F5F9FC]",
 }
 };
- 
+
 export const handoverData = {
   tag: "The Handover",
   heading: "Four Steps.\nZero Days Without Support.",
-  highlightLast: 4, 
+  highlightLast: 4,
   subhead: "Every switch follows the same plan. At each stage you know what happens, who owns it, and what you receive.",
-   
+
   whatWeDoLabel: "What We Do",
   youReceiveLabel: "You Receive",
   steps: [
@@ -255,15 +266,15 @@ export const timelineData = {
       description: "What was fixed, what is next, and how service is tracking.",
     },
   ],
-  
- cta: { 
+
+ cta: {
   title: "Unsure what your old provider holds?",
   description:"Our engineers can list what to request before you serve notice.",
   button:'Book an assessment',
-  background:"bg-[#F5F9FC]", 
+  background:"bg-[#F5F9FC]",
   },
 };
- 
+
  export const assetsData = {
   tag: "Learning Environments",
   heading: "We Design Around Learning\nOutcomes, Not Equipment Lists.",
@@ -311,7 +322,7 @@ export const timelineData = {
       description: "Antivirus controls, system patch rules, user access parameters.",
     },
   ],
-}; 
+};
 
 export const clientSuccessData = {
   bgImage: `/assets/images/structured-handover/slider-banner.jpeg`,
@@ -462,5 +473,4 @@ export const faqHeaderData = {
   },
 ]
 };
- 
- 
+

@@ -30,7 +30,7 @@ export const bannerData = {
     },
   ],
 };
- 
+
 export const servicesData = {
   tag: "What We Fix",
   heading: "Major Wi-Fi \n Challenges We Solve",
@@ -93,7 +93,7 @@ export const partnerslogoData = [
   { src: "/assets/images/wi-fi-solutions/partner2.svg", alt: "" },
   { src: "/assets/images/wi-fi-solutions/partner3.svg", alt: "" },
   { src: "/assets/images/wi-fi-solutions/partner4.svg", alt: "" },
-  { src: "/assets/images/wi-fi-solutions/partner5.svg", alt: "" }, 
+  { src: "/assets/images/wi-fi-solutions/partner5.svg", alt: "" },
 ];
 
 
@@ -107,7 +107,7 @@ export const recomData = {
   heading: "Ready to switch to professional Wi-Fi \n solutions for network stability? ",
   highlightLast: 11,
   description: "Connect with GS IT for expert Wi-Fi installation in Dubai. We handle everything from design and deployment to ongoing support, backed by SLA commitments.",
- 
+
   cta: "Book your free consultation ",
 };
 
@@ -119,56 +119,56 @@ export const industriesData = {
   highlightLast: 4,
   subhead:
     "GS IT deploys the best Wi-Fi solutions across the UAE's major sectors to meet high client density and cloud-based workflow requirements.",
-data: [
-  {
-    icon: "Handshake",
-    title: "Hospitality",
-    description: "Wi-Fi for hotel guests, digital check-in & IoT locks.",
-    href: "",
-  },
-  {
-    icon: "Building",
-    title: "Commercial",
-    description: "Stable network for business apps & busy office floors.",
-    href: "",
-  },
-  {
-    icon: "GraduationCap",
-    title: "Education",
-    description: "Scalable networks for e-learning platforms & devices.",
-    href: "",
-  },
-  {
-    icon: "Hospital",
-    title: "Healthcare",
-    description: "Secure Wi-Fi protects patient records & communication.",
-    href: "",
-  },
-  {
-    icon: "Landmark",
-    title: "Government",
-    description: "Secure, high-availability Wi-Fi for CCTVs and IoT.",
-    href: "",
-  },
-  {
-    icon: "MapPinHouse",
-    title: "Residential",
-    description: "Wi-Fi for multiple residents, IoT, & shared amenities.",
-    href: "",
-  },
-  {
-    icon: "ShoppingCart",
-    title: "Retail",
-    description: "Unified network for POS systems, kiosks, & displays.",
-    href: "",
-  },
-],
+  data: [
+    {
+      icon: "Handshake",
+      title: "Hospitality",
+      description: "Wi-Fi for hotel guests, digital check-in & IoT locks.",
+      href: "",
+    },
+    {
+      icon: "Building",
+      title: "Commercial",
+      description: "Stable network for business apps & busy office floors.",
+      href: "",
+    },
+    {
+      icon: "GraduationCap",
+      title: "Education",
+      description: "Scalable networks for e-learning platforms & devices.",
+      href: "",
+    },
+    {
+      icon: "Hospital",
+      title: "Healthcare",
+      description: "Secure Wi-Fi protects patient records & communication.",
+      href: "",
+    },
+    {
+      icon: "Landmark",
+      title: "Government",
+      description: "Secure, high-availability Wi-Fi for CCTVs and IoT.",
+      href: "",
+    },
+    {
+      icon: "MapPinHouse",
+      title: "Residential",
+      description: "Wi-Fi for multiple residents, IoT, & shared amenities.",
+      href: "",
+    },
+    {
+      icon: "ShoppingCart",
+      title: "Retail",
+      description: "Unified network for POS systems, kiosks, & displays.",
+      href: "",
+    },
+  ],
 
-industryCTA: {
-  title: "Your Industry",
-  description: "1,500+ clients across all sectors—we've got you covered.",
-  href: "/",
-},
+  industryCTA: {
+    title: "Your Industry",
+    description: "1,500+ clients across all sectors—we've got you covered.",
+    href: "/contact-it-services-dubai",
+  },
 };
  export const overviewData = {
   tag: "Overview",
@@ -265,7 +265,7 @@ export const usecaseData = {
   subhead:
     "From lightweight SMB setups to enterprise-grade wireless networks, our Wi-Fi packages in Dubai are designed to match any environment and scale with your business.",
 
- cardsitem: [  
+ cardsitem: [
   {
     id: "retail-store-security",
     titleLine1: "Managed Wi-Fi Solutions",
@@ -301,7 +301,7 @@ export const usecaseData = {
     image: "/assets/images/wi-fi-solutions/solution4.jpeg",
     highlighted: false,
     url: "",
-  }, 
+  },
 ],
 };
 export const faqHeaderData = {
@@ -363,7 +363,7 @@ export const faqHeaderData = {
 export const BridgingData = {
   tag: "Specification Guide",
   heading: "Matching AV Equipment to \n Boardroom Dimensions & Seating",
-  highlightLast: 4, 
+  highlightLast: 4,
   subhead: "Seat count, height, and table length decide most of a boardroom AV set up long before any product decision is made.",
  headers: {
   scenario: "What You Own",
@@ -399,16 +399,16 @@ cta:{
   title: "Prefer to leave network maintenance to the experts?",
   description:"Maintain a fast and secure Wi-Fi network with GS IT's proactive monitoring and guaranteed SLAs.",
   button:'Get in touch',
-  background:"bg-[#F5F9FC]", 
+  background:"bg-[#F5F9FC]",
 }
 };
  export const  longtermValueData = {
   tag: "Core Features ",
   heading: "What Comes \n Standard in Each Installation",
-  highlightLast: 4, 
-  image: "/assets/images/server-and-storage/main.jpeg", 
+  highlightLast: 4,
+  image: "/assets/images/server-and-storage/main.jpeg",
   subhead: "The technologies that define every installation of Wi-Fi solution in Dubai.",
-  
+
  cards: [
   {
     id: "high-density-support",
@@ -457,29 +457,29 @@ export const whyChooseUsData = {
     {
       title: "UAE Market Expertise",
       description: "Deploying Wi-Fi solutions in Dubai means our designs fit regional layouts and compliance rules.",
-    }, 
+    },
     {
       title: "End-to-End Support",
       description: "From site surveys to final reporting, our internal team covers your complete Wi-Fi services workflow.",
-    }, 
+    },
     {
       title: "Certified Wi-Fi Technicians",
       description: "Holding top vendor credentials, our Wi-Fi technicians in Dubai manage specialized network setups.",
-    }, 
+    },
     {
       title: "Business & IT Aligned",
       description: "We analyze user density and workflow demands with your IT staff before building the network.",
-    }, 
+    },
     {
       title: "All-in-One Wi-Fi Partner",
       description: "Routing, switching, security, and cabling are handled by one Wi-Fi company to ease vendor tracking.",
-    }, 
+    },
     {
       title: "SLA-Backed Support",
       description: "Managed packages feature fixed response windows and resolution commitments for steady uptime.",
-    },  
+    },
   ],
-}  
+}
 export const postdevelopmentData = {
   tag: "How We Deploy ",
   heading: "The Professional \n Wi-Fi Implementation Process in Dubai",
@@ -542,10 +542,10 @@ data: [
     number: "03",
     title: "RF Layout Preparation",
     description: "The survey readings help determine accurate access point counts, channels, and AP placement locations.",
-  }, 
+  },
 ],
 servicesData: [
-   
+
   {
     icon: "Wifi",
     title: "Signal & Obstacles",
@@ -578,8 +578,8 @@ cta:{
   title: "Get your site surveyed with certified Wi-Fi engineers.",
   description:"At GS IT, we measure exact RF conditions and deliver customized AP layouts before you buy hardware.",
   button:'Book your site survey',
-  background:"bg-[#F5F9FC]", 
-   
+  background:"bg-[#F5F9FC]",
+
 }
 };
 

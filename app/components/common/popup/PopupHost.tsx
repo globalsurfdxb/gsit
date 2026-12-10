@@ -31,7 +31,7 @@ function Field({ f, preset, errors, onChange }: {
   const errorField = mappedField && mappedField !== "company" ? mappedField : null;
   const errorId = `${id}-error`;
   return (
-    <div className={f.half ? "" : "sm:col-span-2"}>
+    <div className={`relative ${f.half ? "" : "sm:col-span-2"}`}>
       <label htmlFor={id} className={labelCls}>
         {mappedField === "company" ? f.label.replace(/\s*\*\s*$/, "") : f.label}
         {required && "*"}
@@ -47,7 +47,7 @@ function Field({ f, preset, errors, onChange }: {
       ) : (
         <input id={id} name={f.name} type={f.type} defaultValue={preset} required={required} placeholder={f.placeholder} aria-invalid={Boolean(errorField && errors[errorField])} aria-describedby={errorField ? errorId : undefined} onChange={() => errorField && onChange(errorField)} className={`${fieldCls} h-[50px]`} />
       )}
-      {errorField && <FieldError id={errorId} message={errors[errorField]} />}
+      {errorField && <FieldError id={errorId} message={errors[errorField]} floating />}
     </div>
   );
 }
@@ -104,16 +104,46 @@ export default function PopupHost() {
     };
   }, []);
 
+  // Opened with show(), not showModal(): showModal() puts the dialog in the browser's
+  // top layer, and reCAPTCHA's image challenge (appended to <body>) can never sit above it.
+  // The modal behaviour (backdrop, Esc, locked page, focus) is handled here instead.
+  const [isOpen, setIsOpen] = useState(false);
+  const openerRef = useRef<HTMLElement | null>(null);
+
   // show the dialog after the new content has rendered
   useEffect(() => {
     const d = dialogRef.current;
     if (active && d && !d.open) {
-      d.showModal();
+      openerRef.current = document.activeElement as HTMLElement | null;
+      d.show();
+      setIsOpen(true);
       document.documentElement.style.overflow = "hidden";
+      d.querySelector<HTMLElement>("input, select, textarea")?.focus();
     }
   }, [active]);
 
-  const close = () => dialogRef.current?.close();
+  const close = () => {
+    dialogRef.current?.close();
+    setIsOpen(false);
+    document.documentElement.style.overflow = "";
+    openerRef.current?.focus?.();
+  };
+
+  // While open: Esc closes, and the site content is locked (inert). The reCAPTCHA
+  // challenge lives outside #site-content, so it stays clickable.
+  useEffect(() => {
+    if (!isOpen) return;
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === "Escape") close();
+    };
+    document.addEventListener("keydown", onKey);
+    const site = document.getElementById("site-content");
+    site?.setAttribute("inert", "");
+    return () => {
+      document.removeEventListener("keydown", onKey);
+      site?.removeAttribute("inert");
+    };
+  }, [isOpen]);
 
   async function onSubmit(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
@@ -136,13 +166,21 @@ export default function PopupHost() {
   }
 
   return (
+    <>
+    {/* Our own backdrop (::backdrop only exists with showModal()) */}
+    <div
+      aria-hidden="true"
+      onClick={close}
+      className={`fixed inset-0 z-[999] bg-[rgb(10_31_68/0.6)] transition-opacity duration-300 ${
+        isOpen ? "opacity-100" : "pointer-events-none opacity-0"
+      }`}
+    />
     <dialog
       ref={dialogRef}
       data-lenis-prevent
+      aria-modal="true"
       aria-labelledby="popup-title"
-      onClick={(e) => e.target === dialogRef.current && close()}
-      onClose={() => (document.documentElement.style.overflow = "")}
-      className="enquiry-dialog fixed inset-0 m-auto w-[calc(100%-32px)] max-w-[520px] max-h-[calc(100dvh-32px)] overflow-y-auto rounded-2xl bg-white p-6 md:p-9"
+      className="enquiry-dialog fixed inset-0 z-[1000] m-auto w-[calc(100%-32px)] max-w-[520px] max-h-[calc(100dvh-32px)] overflow-y-auto rounded-2xl bg-white p-6 md:p-9"
     >
       {config && active && (
         <>
@@ -206,5 +244,6 @@ export default function PopupHost() {
         </>
       )}
     </dialog>
+    </>
   );
 }
