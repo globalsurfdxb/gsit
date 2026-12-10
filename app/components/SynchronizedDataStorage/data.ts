@@ -32,11 +32,11 @@ export const seo = {
 };
 
 export const bannerData: FeatureItem = {
-  crumbs: [
-    { label: "Home", href: "/" },
-    { label: "IT Infrastructure", href: "/network-infrastructure" },
-    { label: "Synchronized Data Storage" },
-  ],
+  // crumbs: [
+  //   { label: "Home", href: "/" },
+  //   { label: "IT Infrastructure", href: "/network-infrastructure" },
+  //   { label: "Synchronized Data Storage" },
+  // ],
   tag: "Synchronized Storage Solutions · Dubai & UAE",
   heading: "Same Files, Every Office\nSynchronized Data Storage",
   highlightLast: 3,
