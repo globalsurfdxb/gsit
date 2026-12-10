@@ -143,7 +143,7 @@ export default function CablingContactForm({ data }: { data: ContactSectionData 
           <span id={`${id}-file-error`} role="alert" className={errorCls}>{errors[FILE_FIELD]}</span>
         )}
       </div>
-      <RecaptchaCheckbox />
+      <RecaptchaCheckbox className="mt-4" />
       <button
         type="submit"
         disabled={sending}

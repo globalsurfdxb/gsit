@@ -32,7 +32,7 @@ export async function GET(req: NextRequest) {
         .sort({ createdAt: -1 })
         .skip((page - 1) * limit)
         .limit(limit)
-        .select("name slug createdAt"),
+        .select("name slug published createdAt"),
       Service.countDocuments(filter),
     ]);
 

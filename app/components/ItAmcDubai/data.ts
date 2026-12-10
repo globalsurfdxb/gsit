@@ -1476,7 +1476,7 @@ export const coverageModelsData = {
       title: "Structured Handover",
       description:
         "Already under AMC elsewhere? Upgrade to GS IT in 3 days with no service gaps. Learn more.",
-        href: "/structured-handover-it-amc", // Optional: Add a link if needed
+        href: "/switching-it-amc-provider-dubai", // Optional: Add a link if needed
       isDarkTag: true, // Matches the dark blue tag badge style in the design
     },
   ],

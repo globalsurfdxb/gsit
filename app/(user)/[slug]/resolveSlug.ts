@@ -19,7 +19,8 @@ export interface ResolvedService {
 // branch here instead of changing every caller.
 export async function resolveSlug(slug: string): Promise<ResolvedService | null> {
   await connectDB();
-  const doc = await Service.findOne({ slug }).lean();
+  // `$ne: false` (not `true`) so older documents without the field stay live.
+  const doc = await Service.findOne({ slug, published: { $ne: false } }).lean();
   if (!doc) return null;
   // Site-wide [[variable]] tokens are swapped for their current values here,
   // so both the page sections and the SEO metadata pick them up.

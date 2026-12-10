@@ -39,15 +39,15 @@ function stringValue(value: unknown) {
 
 function phoneError(value: string) {
   if (!/^\+?[\d\s().-]+$/.test(value)) {
-    return "Use digits and standard phone formatting only (+, spaces, parentheses, or hyphens).";
+    return "Use digits, spaces, +, ( ) or - only.";
   }
 
   const digits = value.replace(/\D/g, "");
   if (digits.length < 7 || digits.length > 15) {
-    return "Enter a phone number with 7 to 15 digits.";
+    return "Phone number must be 7–15 digits.";
   }
   if (/^([\d])\1+$/.test(digits)) {
-    return "The phone number cannot use the same digit repeatedly, such as all zeros or all ones.";
+    return "Phone number can't be all one digit.";
   }
 
   return "";
@@ -65,7 +65,7 @@ export function validateContact(
   if (!name) {
     errors.name = "Enter your name.";
   } else if (!/^[\p{L}\p{M} .\u2019'-]+$/u.test(name) || (name.match(/\p{L}/gu)?.length ?? 0) < 2) {
-    errors.name = "Enter a valid name using at least two letters.";
+    errors.name = "Name needs at least two letters.";
   }
 
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {

@@ -1,5 +1,5 @@
  
-import BannerWithForm from '../common/Banner/BannerWithForm';
+import BannerMain from '../common/Banner/BannerMain';
 import OfficeSetupSection from './Sections/OfficeSetupSection';
 import ServicesGridSection from './Sections/ServicesGridSection';
 import ClientSuccessSlider from '../common/Slider/ClientSuccessSlider';  
@@ -8,7 +8,7 @@ import BusinessEnvironmentsSection from './Sections/BusinessEnvironmentsSection'
 import DeliveryProcessSection from './Sections/DeliveryProcessSection';
 import TrustedBy from "@/app/components/common/TrustedBy";  
 import Testimonials from "../common/Testimonials";
-import ExpertRecommendations from "../common/Banner/FooterCta";
+import FooterCtaWithForm from "../common/Banner/FooterCtaWithForm";
 import FaqSection from '@/app/components/common/Faq/FaqSection';
 import ComparisonPartnerSection from"./Sections/ComparisonPartnerSection";
 import HandoverCardsSection from"./Sections/HandoverCardsSection";
@@ -18,7 +18,7 @@ import { BannerFormItem,clientSuccessData,handoverCardsData,comparisonPartnerDat
 const Index = () => {
   return (
     <>
-     <BannerWithForm bannerData={BannerFormItem} formKey="new_office_hero_callback" descstyle="max-w-[56ch]" />
+      <BannerMain bannerData={BannerFormItem} descstyle="max-w-[56ch]" desktopOverlay />
       <TrustedBy TrustedbyData={TrustedbyData} />
       <OfficeSetupSection data={officeSetupData} variant={'subtitle'} />
       <ServicesGridSection data={servicesGridData} variant={'default'} subtitleClass="lg:max-w-[38ch] xl:max-w-[53ch]"/>
@@ -50,7 +50,14 @@ const Index = () => {
         variant={'default'}
         subtitleClass="max-w-[40ch]"
       />
-      <ExpertRecommendations data={recomData} descclass="max-w-[63ch]"    />
+      {/* Callback form (moved here from the banner); keeps the same form key so submissions stay grouped in admin */}
+      <FooterCtaWithForm
+        data={recomData}
+        form={recomData.form}
+        formKey="new_office_hero_callback"
+        descclass="max-w-[63ch]"
+        sectionspace="pt-[393px] pb-4 md:py-82 2xl:py-[100px] 3xl:py-[135.5px]"
+      />
       <FaqSection faqHeaderData={faqHeaderData} faqData={faqHeaderData.faqData} variant={'default'} />
 
     </>

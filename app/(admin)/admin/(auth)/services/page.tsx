@@ -4,7 +4,7 @@ import { Suspense, useEffect, useState } from "react";
 import { useRouter, usePathname, useSearchParams } from "next/navigation";
 import Link from "next/link";
 import { toast } from "sonner";
-import { Pencil, ArrowUpRight, Trash2, Plus, RefreshCw } from "lucide-react";
+import { Pencil, ArrowUpRight, Trash2, Plus, RefreshCw, Eye, EyeOff } from "lucide-react";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import {
@@ -35,8 +35,12 @@ type ServiceListItem = {
   _id: string;
   name: string;
   slug: string;
+  // Missing on pages created before the field existed: treat as published.
+  published?: boolean;
   createdAt?: string;
 };
+
+const isPublished = (service: ServiceListItem) => service.published !== false;
 
 const slugify = (value: string) =>
   value
@@ -141,6 +145,34 @@ const AdminServiceListInner = () => {
     } catch (error) {
       console.log(error);
       toast.error("Failed to delete services");
+    }
+  };
+
+  const [visibilityPending, setVisibilityPending] = useState<string[]>([]);
+
+  const handleSetVisibility = async (ids: string[], published: boolean) => {
+    if (ids.length === 0) return;
+    setVisibilityPending((prev) => [...prev, ...ids]);
+    try {
+      const response = await fetch("/api/service/visibility", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ ids, published }),
+      });
+      const data = await response.json();
+      if (response.ok) {
+        toast.success(data.message ?? (published ? "Published" : "Hidden"));
+        setServices((prev) =>
+          prev.map((item) => (ids.includes(item._id) ? { ...item, published } : item)),
+        );
+      } else {
+        toast.error(data.message ?? "Failed to update visibility");
+      }
+    } catch (error) {
+      console.log(error);
+      toast.error("Failed to update visibility");
+    } finally {
+      setVisibilityPending((prev) => prev.filter((id) => !ids.includes(id)));
     }
   };
 
@@ -291,6 +323,27 @@ const AdminServiceListInner = () => {
           />
 
           {selectedIds.length > 0 && (
+            <>
+              <button
+                type="button"
+                onClick={() => handleSetVisibility(selectedIds, false)}
+                className="flex items-center gap-1.5 rounded-lg bg-gray-100 px-3 py-2 text-sm font-medium text-gray-700 transition-colors hover:bg-gray-200"
+              >
+                <EyeOff className="h-4 w-4" />
+                Hide ({selectedIds.length})
+              </button>
+              <button
+                type="button"
+                onClick={() => handleSetVisibility(selectedIds, true)}
+                className="flex items-center gap-1.5 rounded-lg bg-green-50 px-3 py-2 text-sm font-medium text-green-700 transition-colors hover:bg-green-100"
+              >
+                <Eye className="h-4 w-4" />
+                Publish ({selectedIds.length})
+              </button>
+            </>
+          )}
+
+          {selectedIds.length > 0 && (
             <AlertDialog>
               <AlertDialogTrigger asChild>
                 <button
@@ -354,6 +407,7 @@ const AdminServiceListInner = () => {
                 </th>
                 <th scope="col" className="px-4 py-3">Name</th>
                 <th scope="col" className="px-4 py-3">Slug</th>
+                <th scope="col" className="px-4 py-3">Status</th>
                 <th scope="col" className="px-4 py-3 text-right">Actions</th>
               </tr>
             </thead>
@@ -370,6 +424,37 @@ const AdminServiceListInner = () => {
                   </td>
                   <td className="px-4 py-3 font-medium text-gray-900">{service.name}</td>
                   <td className="px-4 py-3 font-mono text-xs text-gray-500">{service.slug}</td>
+                  <td className="px-4 py-3">
+                    {(() => {
+                      const live = isPublished(service);
+                      const pending = visibilityPending.includes(service._id);
+                      return (
+                        <div className="flex items-center gap-2">
+                          <button
+                            type="button"
+                            role="switch"
+                            aria-checked={live}
+                            aria-label={live ? `Hide ${service.name}` : `Publish ${service.name}`}
+                            title={live ? "Live: click to hide this page" : "Hidden: click to publish this page"}
+                            disabled={pending}
+                            onClick={() => handleSetVisibility([service._id], !live)}
+                            className={`relative inline-flex h-5 w-9 shrink-0 items-center rounded-full transition-colors disabled:opacity-50 ${
+                              live ? "bg-[#114A9F]" : "bg-gray-300"
+                            }`}
+                          >
+                            <span
+                              className={`inline-block h-4 w-4 rounded-full bg-white shadow transition-transform ${
+                                live ? "translate-x-4" : "translate-x-0.5"
+                              }`}
+                            />
+                          </button>
+                          <span className={`text-xs font-medium ${live ? "text-green-700" : "text-gray-500"}`}>
+                            {live ? "Live" : "Hidden"}
+                          </span>
+                        </div>
+                      );
+                    })()}
+                  </td>
                   <td className="px-4 py-3">
                     <div className="flex items-center justify-end gap-1">
                       <button
