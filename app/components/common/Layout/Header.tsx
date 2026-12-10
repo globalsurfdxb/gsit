@@ -3,14 +3,14 @@
 import { useState, useEffect, useLayoutEffect, useRef } from "react";
 import Link from "next/link";
 import Image from "next/image";
-import { AnimatePresence, motion } from "framer-motion";
+import { AnimatePresence, motion, type Variants } from "framer-motion";
 import { headerData } from "@/public/data/data";
 import CustomButton from "@/app/components/common/CustomButton";
 import { ChevronDown, Search } from 'lucide-react';
 import { useLenis } from "@/app/components/common/Layout/LenisProvider";
 import { usePathname } from "next/navigation";
 import Breadcrumb, { type Crumb } from "@/app/components/common/Breadcrumb";
-import { CompanyDropdown, MobileMenuSection, PartnersPanel, ProductsPanel, SolutionsPanel, type MenuKey, type OpenMenu } from "@/app/components/common/Layout/menu/MenuPanels";
+import { CompanyDropdown, Collapse, MobileMenuSection, PartnersPanel, ProductsPanel, SolutionsPanel, type MenuKey, type OpenMenu } from "@/app/components/common/Layout/menu/MenuPanels";
 
 // Breadcrumb from the URL: Home, then one crumb per path segment ("-" shown as a space).
 // Each crumb links to the path up to that segment; the last one is the current page (no link). None on the home page.
@@ -29,6 +29,17 @@ function crumbsFor(pathname: string): Crumb[] | null {
 const SPACING = {
   top: { mobile: { mt: 24, mx: 16 }, desktop: { mt: 32, mx: 32 } },   // "mt-6 mx-4" / "lg:mt-8 lg:mx-8"
   scrolled: { mobile: { mt: 16, mx: 24 }, desktop: { mt: 16, mx: 48 } }, // "mt-4 mx-6" / "lg:mx-12"
+};
+
+// Mobile menu items slide down from above, one after another
+const mobileList: Variants = {
+  hidden: {},
+  // Start once the panel is mostly open, so the first rows aren't clipped while it grows
+  show: { transition: { staggerChildren: 0.05, delayChildren: 0.18 } },
+};
+const mobileItem: Variants = {
+  hidden: { opacity: 0, y: -8 },
+  show: { opacity: 1, y: 0, transition: { duration: 0.3, ease: [0.4, 0, 0.2, 1] } },
 };
 
 export default function Header() {
@@ -288,54 +299,61 @@ export default function Header() {
                   )}  
               </AnimatePresence>
 
-              {/* Mobile menu */}
-              <div
-                className={`lg:hidden bg-white  overflow-hidden transition-all duration-300 ${
-                  mobileOpen ? "max-h-screen py-4" : "max-h-0"
-                }`}
-              >
-                <div data-lenis-prevent className="container flex max-h-[calc(100dvh-120px)] flex-col gap-1 overflow-y-auto">
-                  {headerData.nav.map((item) =>
-                    item.menu ? (
-                      <div key={item.label} className="border-b border-[#F0F0F0]">
-                        <button
-                          type="button"
-                          aria-expanded={mobileSection === item.menu}
-                          onClick={() => setMobileSection(mobileSection === item.menu ? null : item.menu!)}
-                          className="flex w-full items-center justify-between px-3 py-3 text-left text-16 transition-colors duration-200 hover:text-primary"
-                        >
-                          {item.label}
-                          <ChevronDown
-                            aria-hidden="true"
-                            strokeWidth={1.5}
-                            className={`size-4 transition-transform duration-300 ${mobileSection === item.menu ? "rotate-180" : ""}`}
-                          />
-                        </button>
-                        {mobileSection === item.menu && <MobileMenuSection menu={item.menu} onNavigate={closeAll} />}
-                      </div>
-                    ) : (
-                      <Link
-                        key={item.label}
-                        href={item.href}
-                        onClick={() => setMobileOpen(false)}
-                        className="flex items-center justify-between px-3 py-3 text-16 border-b border-[#F0F0F0] hover:text-primary transition-colors duration-200"
-                      >
-                        {item.label}
-                      </Link>
-                    ),
-                  )}
-                  {showCta && (
-                    <div className="pt-4 pb-2">
-                      <CustomButton
-                        text={headerData.cta.label}
-                        href={headerData.cta.href}
-                        icon="/assets/images/icons/fullarrow.svg"
-                        bgButton="bg-primary"
-                        dark={true}
-                      />
-                    </div>
-                  )}
-                </div>
+              {/* Mobile menu: the panel expands, then the items drop in one after another */}
+              <div className="lg:hidden bg-white rounded-2xl">
+                <Collapse open={mobileOpen}>
+                  <motion.div
+                    data-lenis-prevent
+                    variants={mobileList}
+                    initial="hidden"
+                    animate="show"
+                    className="container border-t border-[#f8f8f8] flex max-h-[calc(100dvh-120px)] flex-col gap-1 overflow-y-auto pb-4"
+                  >
+                    {headerData.nav.map((item) => (
+                      <motion.div key={item.label} variants={mobileItem} className="border-b border-[#F0F0F0]">
+                        {item.menu ? (
+                          <>
+                            <button
+                              type="button"
+                              aria-expanded={mobileSection === item.menu}
+                              onClick={() => setMobileSection(mobileSection === item.menu ? null : item.menu!)}
+                              className="flex w-full items-center justify-between px-3 py-3 text-left text-16 transition-colors duration-200 hover:text-primary"
+                            >
+                              {item.label}
+                              <ChevronDown
+                                aria-hidden="true"
+                                strokeWidth={1.5}
+                                className={`size-4 transition-transform duration-300 ${mobileSection === item.menu ? "rotate-180" : ""}`}
+                              />
+                            </button>
+                            <Collapse open={mobileSection === item.menu}>
+                              <MobileMenuSection menu={item.menu} onNavigate={closeAll} />
+                            </Collapse>
+                          </>
+                        ) : (
+                          <Link
+                            href={item.href}
+                            onClick={() => setMobileOpen(false)}
+                            className="flex items-center justify-between px-3 py-3 text-16 hover:text-primary transition-colors duration-200"
+                          >
+                            {item.label}
+                          </Link>
+                        )}
+                      </motion.div>
+                    ))}
+                    {showCta && (
+                      <motion.div variants={mobileItem} className="pt-4 pb-2">
+                        <CustomButton
+                          text={headerData.cta.label}
+                          href={headerData.cta.href}
+                          icon="/assets/images/icons/fullarrow.svg"
+                          bgButton="bg-primary"
+                          dark={true}
+                        />
+                      </motion.div>
+                    )}
+                  </motion.div>
+                </Collapse>
               </div>
 
               {/* {crumbs && <Breadcrumb crumbs={crumbs} />} */}
