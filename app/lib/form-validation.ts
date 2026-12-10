@@ -2,12 +2,9 @@ export type ContactField = "name" | "email" | "phone";
 export type ContactInputField = ContactField | "company";
 export type FormFieldErrors = Partial<Record<string, string>>;
 
-export const OPTIONAL_PHONE_FORM_KEYS = new Set([
-  "general_enquiry_popup",
-  "acronis_callback",
-  "cctv_amc_enquiry",
-  "cctv_consultation",
-]);
+// Form keys whose phone field may be left empty. Phone is required on every
+// form today; add a key here only if a form should accept no phone number.
+export const OPTIONAL_PHONE_FORM_KEYS = new Set<string>([]);
 
 const CONTACT_FIELD_ALIASES: Record<string, ContactInputField> = {
   name: "name",
@@ -37,9 +34,12 @@ function stringValue(value: unknown) {
   return typeof value === "string" ? value.trim() : "";
 }
 
+// Keep every message here to one short line (about 32 characters or less):
+// floating field errors (pop-up, callback form) have room for one line only.
 function phoneError(value: string) {
-  if (!/^\+?[\d\s().-]+$/.test(value)) {
-    return "Use digits, spaces, +, ( ) or - only.";
+  // `*` (not `+`) so a lone "+" falls through to the digit-count message below.
+  if (!/^\+?[\d\s().-]*$/.test(value)) {
+    return "Phone can only contain digits.";
   }
 
   const digits = value.replace(/\D/g, "");
@@ -47,7 +47,7 @@ function phoneError(value: string) {
     return "Phone number must be 7–15 digits.";
   }
   if (/^([\d])\1+$/.test(digits)) {
-    return "Phone number can't be all one digit.";
+    return "Enter a valid phone number.";
   }
 
   return "";
@@ -64,7 +64,10 @@ export function validateContact(
 
   if (!name) {
     errors.name = "Enter your name.";
-  } else if (!/^[\p{L}\p{M} .\u2019'-]+$/u.test(name) || (name.match(/\p{L}/gu)?.length ?? 0) < 2) {
+  } else if (!/^[\p{L}\p{M} .\u2019'-]+$/u.test(name)) {
+    // e.g. "hp3456" or "John_1": has letters, but numbers/symbols aren't allowed
+    errors.name = "Name can only contain letters.";
+  } else if ((name.match(/\p{L}/gu)?.length ?? 0) < 2) {
     errors.name = "Name needs at least two letters.";
   }
 

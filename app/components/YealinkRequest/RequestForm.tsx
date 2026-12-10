@@ -6,7 +6,7 @@ import { ArrowRight, ChevronDown } from "lucide-react";
 import { submitFormElement } from "@/app/lib/form-submissions";
 import RecaptchaCheckbox from "@/app/components/common/forms/RecaptchaCheckbox";
 import FieldError from "@/app/components/common/forms/FieldError";
-import { fieldErrorsFrom, type FormFieldErrors } from "@/app/lib/form-validation";
+import { fieldErrorsFrom, validateNumberControls, type FormFieldErrors } from "@/app/lib/form-validation";
 import type { RequestFormData } from "./data";
 
 type Status = "idle" | "sending" | "error";
@@ -47,6 +47,19 @@ function matchProduct(categories: Record<string, string[]>, product: string) {
     }
   }
   return best;
+}
+
+// Messages for number inputs that fail the browser check: the shared min/max/step rules,
+// plus input the browser could not read as a number at all (e.g. just "-" or "e").
+function numberFieldErrors(form: HTMLFormElement): FormFieldErrors {
+  const errors = validateNumberControls(form);
+  for (const el of Array.from(form.querySelectorAll<HTMLInputElement>("input[type=number]"))) {
+    if (el.validity.badInput && !errors[el.name]) {
+      const label = el.labels?.[0]?.textContent?.trim() || el.name;
+      errors[el.name] = `Enter a valid number for ${label.toLowerCase()}.`;
+    }
+  }
+  return errors;
 }
 
 // Yealink quote or demo request: category, products, a choice chip group, then contact details.
@@ -97,7 +110,14 @@ export default function RequestForm({ data }: { data: RequestFormData }) {
     setProductsErr(Boolean(category) && !productsOk);
     setDateErr(!dateOk);
     if (!ok || !productsOk) {
-      setMessage(data.invalidText);
+      // Number fields (quantities, rooms) get their own message, e.g. "Number of rooms
+      // must be at least 1.", instead of the generic "fill in the highlighted fields".
+      const numberErrors = numberFieldErrors(form);
+      setFieldErrors(numberErrors);
+      const invalidControls = Array.from(form.querySelectorAll<HTMLElement>("input:invalid, select:invalid, textarea:invalid"));
+      const onlyNumbers =
+        productsOk && invalidControls.length > 0 && invalidControls.every((el) => el instanceof HTMLInputElement && el.type === "number");
+      setMessage(onlyNumbers ? Object.values(numberErrors).join(" ") : data.invalidText);
       const invalid = form.querySelector<HTMLElement>(":invalid") ?? form.querySelector<HTMLElement>("input[name=products]");
       invalid?.focus();
       return;
@@ -118,7 +138,7 @@ export default function RequestForm({ data }: { data: RequestFormData }) {
   }
 
   return (
-    <form noValidate onSubmit={onSubmit} className={`grid gap-8 rounded-2xl border border-[#e3e8f0] bg-white p-[clamp(20px,3vw,36px)] ${tried ? invalidCls : ""}`}>
+    <form noValidate onSubmit={onSubmit} className={`grid grid-cols-1 gap-8 rounded-2xl border border-[#e3e8f0] bg-white p-[clamp(20px,3vw,36px)] ${tried ? invalidCls : ""}`}>
       <fieldset className="m-0 grid min-w-0 gap-4 border-0 p-0">
         <Legend n={1} text={data.needsLegend} />
         <p className=" text-16 text-paragraph">{data.needsHint}</p>
@@ -157,7 +177,7 @@ export default function RequestForm({ data }: { data: RequestFormData }) {
               {data.productsRequired && <Req />}
             </p>
             <p className="text-[14px] text-paragraph">{data.productsHint}</p>
-            <div className="grid gap-2 sm:grid-cols-2">
+            <div className="grid grid-cols-1 gap-2 sm:grid-cols-2">
               {models.map((model, i) => {
                 const on = picked.includes(model);
                 const name = `Yealink ${model}`;
@@ -191,6 +211,7 @@ export default function RequestForm({ data }: { data: RequestFormData }) {
                           step={1}
                           defaultValue={1}
                           inputMode="numeric"
+                          onChange={() => clearError(`Quantity: ${name}`)}
                           className="w-[72px] flex-none rounded-lg border border-[#d3dbe6] bg-white px-2 py-1.5 text-center text-[15px] text-[#111] outline-none focus:border-primary"
                         />
                       </>
@@ -200,6 +221,11 @@ export default function RequestForm({ data }: { data: RequestFormData }) {
               })}
             </div>
             {productsErr && <p className={errCls}>{data.productsError}</p>}
+            {Object.entries(fieldErrors)
+              .filter(([key, value]) => key.startsWith("Quantity: ") && value)
+              .map(([key, value]) => (
+                <p key={key} role="alert" className={errCls}>{value}</p>
+              ))}
           </div>
         )}
 
@@ -218,7 +244,7 @@ export default function RequestForm({ data }: { data: RequestFormData }) {
         </div>
 
         {data.rooms && (
-          <div className="grid gap-1.5 sm:max-w-[calc(50%-7px)]">
+          <div className="relative grid gap-1.5 sm:max-w-[calc(50%-7px)]">
             <label htmlFor="r-rooms" className={labelCls}>
               {data.rooms.label}
             </label>
@@ -235,14 +261,15 @@ export default function RequestForm({ data }: { data: RequestFormData }) {
               onChange={() => clearError("rooms")}
               className={fieldCls}
             />
-            <FieldError id="r-rooms-error" message={fieldErrors.rooms} />
+            <FieldError id="r-rooms-error" message={fieldErrors.rooms} floating />
           </div>
         )}
       </fieldset>
 
       <fieldset className="m-0 grid min-w-0 gap-4 border-0 p-0">
         <Legend n={2} text={data.detailsLegend} />
-        <div className="grid gap-3.5 sm:grid-cols-2">
+        {/* gap-y-5 (20px): room for the floating error under each field, nothing reserved */}
+        <div className="grid grid-cols-1 gap-x-3.5 gap-y-5 sm:grid-cols-2">
           {(
             [
               { name: "name", label: "Name", type: "text", auto: "name" },
@@ -251,7 +278,7 @@ export default function RequestForm({ data }: { data: RequestFormData }) {
               { name: "phone", label: "Contact number", type: "tel", auto: "tel", placeholder: "+971" },
             ] as const
           ).map((f) => (
-            <div key={f.name} className="grid min-w-0 content-start gap-1.5">
+            <div key={f.name} className="relative grid min-w-0 content-start gap-1.5">
               <label htmlFor={`r-${f.name}`} className={labelCls}>
                 {f.label}
                 <Req />
@@ -268,11 +295,11 @@ export default function RequestForm({ data }: { data: RequestFormData }) {
                 onChange={() => clearError(f.name)}
                 className={fieldCls}
               />
-              <FieldError id={`r-${f.name}-error`} message={fieldErrors[f.name]} />
+              <FieldError id={`r-${f.name}-error`} message={fieldErrors[f.name]} floating />
             </div>
           ))}
           {data.date && (
-            <div className="grid min-w-0 content-start gap-1.5">
+            <div className="relative grid min-w-0 content-start gap-1.5">
               <label htmlFor="r-date" className={labelCls}>
                 {data.date.label}
                 <Req />
@@ -286,7 +313,7 @@ export default function RequestForm({ data }: { data: RequestFormData }) {
                 onChange={() => setDateErr(false)}
                 className={`${fieldCls} cursor-pointer`}
               />
-              {dateErr && <p className={errCls}>{data.date.error}</p>}
+              <FieldError id="r-date-error" message={dateErr ? data.date.error : undefined} floating />
             </div>
           )}
           <div className="grid gap-1.5 sm:col-span-2">

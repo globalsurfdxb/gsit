@@ -6,8 +6,10 @@ import { demoData, footNote } from "./data";
 const Index = () => (
   <>
     <section className="rounded-2xl bg-white xl:mt-[11px]">
-      <div className="container grid gap-7 py-[26px] lg:grid-cols-[minmax(0,1fr)_minmax(0,1.2fr)] lg:items-start lg:gap-16 lg:py-[50px] 3xl:py-[82px]">
-        <div className="flex flex-col gap-4 lg:sticky lg:top-8">
+      {/* grid-cols-1 (minmax(0,1fr)) + min-w-0: the 304px reCAPTCHA must not stretch the
+          column past the screen on mobile. */}
+      <div className="container grid grid-cols-1 gap-7 py-[26px] lg:grid-cols-[minmax(0,1fr)_minmax(0,1.2fr)] lg:items-start lg:gap-16 lg:py-[50px] 3xl:py-[82px]">
+        <div className="flex min-w-0 flex-col gap-4 lg:sticky lg:top-8">
           <img
             src={demoData.logo}
             alt="Barco"

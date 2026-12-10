@@ -10,7 +10,8 @@ export default function RequestPage({ data }: { data: RequestPageData }) {
   const { contact } = data;
   return (
     <section className="rounded-2xl bg-white">
-      <div className="container grid max-w-[980px] gap-5 py-[26px] lg:py-[50px] 3xl:py-[82px]">
+      {/* grid-cols-1 (minmax(0,1fr)): wide form content must not stretch the column past the screen */}
+      <div className="container grid max-w-[980px] grid-cols-1 gap-5 py-[26px] lg:py-[50px] 3xl:py-[82px]">
         <nav aria-label="Breadcrumb" className="flex items-center gap-2 text-[14px] text-paragraph">
           {data.crumbs.map((c, i) => (
             <span key={c.label} className="flex items-center gap-2">

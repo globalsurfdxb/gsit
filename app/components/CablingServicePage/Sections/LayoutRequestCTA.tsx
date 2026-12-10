@@ -30,7 +30,7 @@ export default function LayoutRequestCTA({ data }: { data: LayoutRequestCTAData 
       {/* Mobile: photo as a banner above the copy */}
       <div className="relative h-[220px] sm:h-[280px] md:hidden">
         <Image src={data.image} alt={data.imageAlt} fill sizes="100vw" className="object-cover object-[85%_center]" />
-        <div className="absolute inset-0 bg-gradient-to-b from-transparent via-white/10 to-white" />
+        <div className="absolute inset-x-0 top-0 -bottom-2 bg-[linear-gradient(180deg,rgba(255,255,255,0)_35%,rgba(255,255,255,0.5)_62%,rgba(255,255,255,0.88)_82%,#fff_94%)]" />
       </div>
 
       <div className="container relative pb-10 pt-2 md:py-82">
