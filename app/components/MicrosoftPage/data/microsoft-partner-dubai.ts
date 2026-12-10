@@ -1,3 +1,4 @@
+import { portfolioData, portfolioFormatted } from "@/app/components/common/data";
 // Generated from the Microsoft pages handoff (a131-gsit-microsoft-pages), word for word.
 import type { MicrosoftPageData } from "../types";
 
@@ -5,9 +6,9 @@ export const page: MicrosoftPageData = {
   slug: "microsoft-partner-dubai",
   seo: {
     title: "Microsoft Partner in Dubai | Microsoft 365 and Azure | GS IT",
-    description: "GS IT is a Microsoft partner in Dubai for Microsoft 365, security and Azure. Licensing, migration and support from one team, trusted by 1,500+ UAE clients.",
+    description: `GS IT is a Microsoft partner in Dubai for Microsoft 365, security and Azure. Licensing, migration and support from one team, trusted by ${portfolioFormatted.clients}+ UAE clients.`,
     ogTitle: "Microsoft Partner in Dubai | GS IT",
-    ogDescription: "GS IT is a Microsoft partner in Dubai for Microsoft 365, security and Azure. Licensing, migration and support from one team, trusted by 1,500+ UAE clients.",
+    ogDescription: `GS IT is a Microsoft partner in Dubai for Microsoft 365, security and Azure. Licensing, migration and support from one team, trusted by ${portfolioFormatted.clients}+ UAE clients.`,
     image: "/assets/images/microsoft/microsoft-teams-meeting-room.webp"
   },
   jsonLd: [
@@ -134,11 +135,11 @@ export const page: MicrosoftPageData = {
     ],
     points: [
       {
-        value: "14+ years",
+        value: `${portfolioData.years}+ years`,
         desc: "delivering IT in the UAE"
       },
       {
-        value: "1,500+",
+        value: `${portfolioFormatted.clients}+`,
         desc: "clients served"
       },
       {
@@ -617,7 +618,7 @@ export const page: MicrosoftPageData = {
     note: "Clicked a button elsewhere on this page? The form is already filled in with what you picked.",
     glance: {
       strong: "Microsoft partner in Dubai",
-      text: "· 1,500+ UAE clients · 14+ years. Licensing, migration, security and support from one accountable team."
+      text: `· ${portfolioFormatted.clients}+ UAE clients · ${portfolioData.years}+ years. Licensing, migration, security and support from one accountable team.`
     },
     legend: "What do you need?",
     tabs: [

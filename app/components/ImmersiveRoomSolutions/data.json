@@ -533,7 +533,7 @@
 },
   "reviewsHeader": {
     "tag": "Client Reviews",
-    "heading": "Trusted by \n 1,500+ Dubai Businesses",
+    "heading": "Trusted by \n {clients_formatted}+ Dubai Businesses",
     "highlightLast": 3
   },
 "whyData": {

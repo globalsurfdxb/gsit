@@ -1,3 +1,4 @@
+import { portfolioData, portfolioFormatted } from "@/app/components/common/data";
 // Generated from the Microsoft pages handoff (a131-gsit-microsoft-pages), word for word.
 import type { MicrosoftPageData } from "../types";
 
@@ -5,9 +6,9 @@ export const page: MicrosoftPageData = {
   slug: "microsoft-copilot",
   seo: {
     title: "Microsoft 365 Copilot in Dubai | Setup and Rollout | GS IT",
-    description: "Microsoft 365 Copilot in Dubai: licences, data readiness and rollout for your team. GS IT checks permissions first, then trains users. 1,500+ UAE clients.",
+    description: `Microsoft 365 Copilot in Dubai: licences, data readiness and rollout for your team. GS IT checks permissions first, then trains users. ${portfolioFormatted.clients}+ UAE clients.`,
     ogTitle: "Microsoft 365 Copilot in Dubai | GS IT",
-    ogDescription: "Microsoft 365 Copilot in Dubai: licences, data readiness and rollout for your team. GS IT checks permissions first, then trains users. 1,500+ UAE clients.",
+    ogDescription: `Microsoft 365 Copilot in Dubai: licences, data readiness and rollout for your team. GS IT checks permissions first, then trains users. ${portfolioFormatted.clients}+ UAE clients.`,
     image: "/assets/images/microsoft/microsoft-365-copilot-excel.webp"
   },
   jsonLd: [
@@ -20,7 +21,7 @@ export const page: MicrosoftPageData = {
         name: "Microsoft"
       },
       category: "Productivity software",
-      description: "Microsoft 365 Copilot in Dubai: licences, data readiness and rollout for your team. GS IT checks permissions first, then trains users. 1,500+ UAE clients.",
+      description: `Microsoft 365 Copilot in Dubai: licences, data readiness and rollout for your team. GS IT checks permissions first, then trains users. ${portfolioFormatted.clients}+ UAE clients.`,
       url: "https://www.gs-it.ae/microsoft-copilot",
       image: "https://www.gs-it.ae/images/microsoft/microsoft-365-copilot-excel.webp"
     },
@@ -536,7 +537,7 @@ export const page: MicrosoftPageData = {
     note: "Clicked Ask about it on an option? The form is already filled in with what you picked.",
     glance: {
       strong: "Microsoft partner in Dubai",
-      text: "· 1,500+ UAE clients · 14+ years. See every plan on our Microsoft 365 page.",
+      text: `· ${portfolioFormatted.clients}+ UAE clients · ${portfolioData.years}+ years. See every plan on our Microsoft 365 page.`,
       links: [
         {
           text: "Microsoft 365 page",

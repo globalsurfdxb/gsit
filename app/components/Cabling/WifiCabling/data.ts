@@ -1,3 +1,4 @@
+import { portfolioFormatted } from "@/app/components/common/data";
 import {
   Building2,
   Cable,
@@ -453,7 +454,7 @@ const relatedServices = {
 const reviews = {
   header: {
     tag: "Client Reviews",
-    heading: "Trusted by\n 1,500+ Dubai Businesses",
+    heading: `Trusted by\n ${portfolioFormatted.clients}+ Dubai Businesses`,
     highlightLast: 3,
     subhead:
       "Here is how UAE businesses reflect on their experience working with GS IT to equip their corporate boardroom spaces.",

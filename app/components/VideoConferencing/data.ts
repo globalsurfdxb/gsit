@@ -606,7 +606,7 @@ export const platformCompatibilityData = {
   heading: "Built for the Platforms {{You}} \n  {{Use Everyday}}",
   highlightLast: 4,
   paragraphs: [
-    "GS IT has been delivering interactive display solutions across Dubai and the UAE for 13 Years. Businesses searching for interactive screens in Dubai trust GS IT to transform their meeting rooms, training centers, boardrooms, and classrooms into environments built for real collaboration.",
+    `GS IT has been delivering interactive display solutions across Dubai and the UAE for ${portfolioData.years} Years. Businesses searching for interactive screens in Dubai trust GS IT to transform their meeting rooms, training centers, boardrooms, and classrooms into environments built for real collaboration.`,
     "Every interactive panel GS IT supply is a purpose-built professional tool. Unlike a consumer TV, an interactive flat panel display combines a high-resolution touch surface with built-in processing, integrated AV, and collaboration software all in a single device.",
   ],
   platforms: [

@@ -1,9 +1,22 @@
+// GS IT has delivered in the UAE since 2013. Years in business counts 2013 as year one
+// (14 in 2026) and goes up by one each January.
+export const FOUNDED_YEAR = 2013;
+
 export const portfolioData = {
-  years: "14",
+  years: String(new Date().getFullYear() - FOUNDED_YEAR + 1),
   clients: "1500",
   employees: "150",
   projects: "4500",
   google_score: "4.8",
+};
+
+// The same counts with thousands separators, for use in text: `${portfolioFormatted.clients}+ clients` → "1,500+ clients".
+// JSON data files use the {clients_formatted}, {employees_formatted} and {projects_formatted} tokens instead.
+const withCommas = (n: string) => Number(n).toLocaleString("en-US");
+export const portfolioFormatted = {
+  clients: withCommas(portfolioData.clients),
+  employees: withCommas(portfolioData.employees),
+  projects: withCommas(portfolioData.projects),
 };
 
 // GS IT contact details used across pages. Change the number here and every page follows.

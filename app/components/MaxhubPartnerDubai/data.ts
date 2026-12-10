@@ -1,4 +1,4 @@
-import { portfolioData } from "@/app/components/common/data";
+import { portfolioData, portfolioFormatted } from "@/app/components/common/data";
 import type { FeatureItem } from "@/app/components/common/Banner/BannerMain";
 import type { BentoData } from "@/app/components/common/Sections/OverviewBento";
 import type { FeatureGridData } from "@/app/components/CiscoProduct/Sections/FeatureGrid";
@@ -33,7 +33,7 @@ export const bannerData: FeatureItem = {
   ],
   points: [
     { value: `${portfolioData.years}+`, desc: "years serving UAE organisations" },
-    { value: "1,500+", desc: "clients across the UAE" },
+    { value: `${portfolioFormatted.clients}+`, desc: "clients across the UAE" },
     { value: `${portfolioData.employees}+`, desc: "specialists on our own staff" },
     { value: `${portfolioData.google_score}/5`, desc: "average Google review score" },
   ],

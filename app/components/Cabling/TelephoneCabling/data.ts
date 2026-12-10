@@ -1,3 +1,4 @@
+import { portfolioFormatted } from "@/app/components/common/data";
 import type { FeatureItem } from "@/app/components/common/Banner/BannerMain";
 import type { SectionHeaderData } from "@/app/components/common/Heading/SectionHeader";
 import type { PricingSectionData } from "@/app/components/CablingServicePage/types";
@@ -482,7 +483,7 @@ const relatedServices = {
 const reviews = {
   header: {
     tag: "Client Reviews",
-    heading: "Trusted by\n 1,500+ Dubai Businesses",
+    heading: `Trusted by\n ${portfolioFormatted.clients}+ Dubai Businesses`,
     highlightLast: 3,
     subhead:
       "Here is how UAE businesses describe working with GS IT on their IT, cabling and communications projects.",

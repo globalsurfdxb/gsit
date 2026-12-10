@@ -1,3 +1,4 @@
+import { portfolioData, portfolioFormatted } from "@/app/components/common/data";
 // Generated from the Microsoft pages handoff (a131-gsit-microsoft-pages), word for word.
 import type { MicrosoftPageData } from "../types";
 
@@ -5,9 +6,9 @@ export const page: MicrosoftPageData = {
   slug: "microsoft-365-security",
   seo: {
     title: "Microsoft Security Solutions Dubai | Defender, Entra | GS IT",
-    description: "Microsoft security solutions in Dubai: Defender, Entra, Intune, Purview and Sentinel, set up and supported by GS IT for 1,500+ UAE businesses.",
+    description: `Microsoft security solutions in Dubai: Defender, Entra, Intune, Purview and Sentinel, set up and supported by GS IT for ${portfolioFormatted.clients}+ UAE businesses.`,
     ogTitle: "Microsoft Security Solutions in Dubai | GS IT",
-    ogDescription: "Microsoft security solutions in Dubai: Defender, Entra, Intune, Purview and Sentinel, set up and supported by GS IT for 1,500+ UAE businesses.",
+    ogDescription: `Microsoft security solutions in Dubai: Defender, Entra, Intune, Purview and Sentinel, set up and supported by GS IT for ${portfolioFormatted.clients}+ UAE businesses.`,
     image: "/assets/images/microsoft/microsoft-365-security-devices.webp"
   },
   jsonLd: [
@@ -628,7 +629,7 @@ export const page: MicrosoftPageData = {
     note: "Clicked Ask about it on a product? The form is already filled in with what you picked.",
     glance: {
       strong: "Microsoft partner in Dubai",
-      text: "· 1,500+ UAE clients · 14+ years. See our wider cyber security services or every Microsoft product on our Microsoft partner page.",
+      text: `· ${portfolioFormatted.clients}+ UAE clients · ${portfolioData.years}+ years. See our wider cyber security services or every Microsoft product on our Microsoft partner page.`,
       links: [
         {
           text: "cyber security services",

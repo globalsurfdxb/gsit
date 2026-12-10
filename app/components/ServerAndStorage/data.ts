@@ -264,7 +264,7 @@ export const grayboxData = {
   heading: "One Partner for Servers, \n Storage & Support ",
   highlightLast: 3,
   subhead:
-    "Over thirteen years of on-ground technology delivery with specialized expertise. Here is what separates GS IT from the rest of server storage companies in the UAE.",
+    `Over ${portfolioData.years} years of on-ground technology delivery with specialized expertise. Here is what separates GS IT from the rest of server storage companies in the UAE.`,
  items: [
   {
     type: "01",

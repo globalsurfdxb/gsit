@@ -29,7 +29,7 @@
         "desc": "Delivering AV & IT in the UAE"
       },
       {
-        "value": "1,500+",
+        "value": "{clients_formatted}+",
         "desc": "UAE businesses supported"
       },
       {
@@ -574,7 +574,7 @@
   },
   "reviewsHeader": {
     "tag": "Client Reviews",
-    "heading": "Trusted by \n 1,500+ UAE Businesses",
+    "heading": "Trusted by \n {clients_formatted}+ UAE Businesses",
     "highlightLast": 3
   },
   "whyData": {

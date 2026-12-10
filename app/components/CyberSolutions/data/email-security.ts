@@ -449,7 +449,7 @@ export const emailSecurity: CyberSolutionPage = {
       lead: {
         value: `${portfolioData.years}+`,
         title: `${portfolioData.years}+ Years of UAE IT Expertise`,
-        text: "Thirteen years of enterprise deployments across Dubai give us deep insight into regional cyber threat patterns.",
+        text: `${portfolioData.years} years of enterprise deployments across Dubai give us deep insight into regional cyber threat patterns.`,
       },
       items: [
         {

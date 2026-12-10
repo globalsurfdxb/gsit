@@ -45,7 +45,7 @@
         "desc": "CCTV company for regulated sites"
       },
       {
-        "value": "1,500+",
+        "value": "{clients_formatted}+",
         "desc": "UAE businesses served"
       },
       {
@@ -933,7 +933,7 @@
       {
         "icon": "GraduationCap",
         "title": "{years}+ years in the UAE",
-        "description": "Security and IT systems delivered for 1,500+ businesses."
+        "description": "Security and IT systems delivered for {clients_formatted}+ businesses."
       },
       {
         "icon": "Cable",
@@ -954,7 +954,7 @@
   },
   "reviewsHeader": {
     "tag": "Client reviews",
-    "heading": "Trusted by\n 1,500+ UAE businesses.",
+    "heading": "Trusted by\n {clients_formatted}+ UAE businesses.",
     "highlightLast": 3
   },
   "faqHeaderData": {
