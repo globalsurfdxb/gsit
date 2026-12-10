@@ -206,6 +206,7 @@ export const solutionsMenu = {
             { label: "Auditorium Solutions", href: "/auditorium-solutions" },
             { label: "Ballroom AV", href: "/ballroom-av-solutions" },
             { label: "Townhall Solutions", href: "/townhall-solutions" },
+            { label: "Professional Audio & PA", href: "/professional-audio-pa-systems" },
             { label: "Command & Control Centres", href: "/command-and-control-center-solutions" },
             { label: "Video Walls", href: "/videowall-solutions" },
             { label: "Immersive Rooms", href: "/immersive-room-solutions" },
