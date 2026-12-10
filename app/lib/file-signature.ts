@@ -2,8 +2,8 @@
 // reading its first bytes ("magic bytes"). A renamed program, archive or web page
 // is caught here; the file's content is never opened or run.
 //
-// To accept a new type later (for example "docx" on a careers form), add a check
-// to SIGNATURES below and the extension to that form's allowed list.
+// To accept a new type on a form, add a check to SIGNATURES below and the
+// extension to that form's list in FORM_UPLOAD_EXTENSIONS_BY_KEY (app/types/formSubmission.ts).
 
 const HEAD_BYTES = 1024;
 
@@ -30,7 +30,15 @@ const SIGNATURES: Record<string, (bytes: Uint8Array) => boolean> = {
   // DXF is either a text file of "group code / value" lines, or a binary variant.
   dxf: (bytes) =>
     ascii(bytes, 0, 18) === "AutoCAD Binary DXF" || /^\s*(0|999)\s*\r?\n/.test(ascii(bytes, 0, 64)),
+  // Word 97-2003 (.doc) is an OLE2 compound file.
+  doc: (bytes) => startsWith(bytes, [0xd0, 0xcf, 0x11, 0xe0, 0xa1, 0xb1, 0x1a, 0xe1]),
+  // Word .docx is a zip whose first entries are Office package parts.
+  docx: (bytes) =>
+    startsWith(bytes, [0x50, 0x4b, 0x03, 0x04]) && /\[Content_Types\]\.xml|_rels\/|word\//.test(ascii(bytes)),
 };
+
+// Zip-based types: the zip block below does not apply to them, their own check does.
+const ZIP_BASED = new Set(["docx"]);
 
 // Never accepted, whatever the extension says: Windows and Linux programs,
 // archives (zip, rar, 7z), scripts and web pages.
@@ -54,5 +62,5 @@ export async function fileMatchesExtension(file: File, extension: string) {
   const check = SIGNATURES[extension];
   if (!check) return false;
   const bytes = new Uint8Array(await file.slice(0, HEAD_BYTES).arrayBuffer());
-  return !isBlocked(bytes) && check(bytes);
+  return (ZIP_BASED.has(extension) || !isBlocked(bytes)) && check(bytes);
 }

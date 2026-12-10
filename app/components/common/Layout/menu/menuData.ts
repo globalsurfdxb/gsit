@@ -172,6 +172,7 @@ export const solutionsMenu = {
             { label: "Structured Cabling", href: "/structured-cabling" },
             { label: "Server & Storage", href: "/server-and-storage" },
             { label: "NAS Storage", href: "/nas-storage" },
+            { label: "Synchronized Data Storage", href: "/synchronized-data-storage" },
           ],
         },
         {

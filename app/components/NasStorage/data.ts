@@ -1,3 +1,4 @@
+import { portfolioFormatted } from "@/app/components/common/data";
  import { portfolioData } from "../common/data";
 
 export const bannerData = {
@@ -9,7 +10,7 @@ export const bannerData = {
   mobbanner: "/assets/images/nas-storage/17.jpg", 
   points:[
    { value: `${portfolioData.years}+`, desc:"Years deploying tech in the UAE"},
-   { value:"1,500+", desc:"Clients from SMEs to enterprises"},
+   { value:`${portfolioFormatted.clients}+`, desc:"Clients from SMEs to enterprises"},
    { value:'24/7', desc:"Proactive NAS health monitoring"},
    { value:"Multi-Brand ", desc:"Certified NAS storage experts "}
   ],

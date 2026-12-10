@@ -30,7 +30,7 @@
     "height": 41
    },
    "image": "https://www.gs-it.ae/images/logo.png",
-   "telephone": "+971 4 578 6518",
+   "telephone": "{phone}",
    "email": "hello@gs-it.ae",
    "address": {
     "@type": "PostalAddress",
@@ -372,11 +372,11 @@
     "href": "#xd-quote"
    },
    {
-    "text": "Call +971 4 578 6518",
+    "text": "Call {phone}",
     "icon": "ArrowRight",
     "bgButton": "bg-white",
     "dark": false,
-    "href": "tel:+97145786518"
+    "href": "{phone_href}"
    }
   ],
   "points": []
@@ -505,8 +505,8 @@
       "outline": false
      },
      {
-      "text": "Call +971 4 578 6518",
-      "href": "tel:+97145786518",
+      "text": "Call {phone}",
+      "href": "{phone_href}",
       "outline": true
      }
     ],
@@ -771,7 +771,7 @@
     "tag": "FAQs",
     "heading": "XDR Solutions\nQuestions",
     "highlightLast": 1,
-    "subhead": "Can’t find your question? Call +971 4 578 6518 or email hello@gs-it.ae."
+    "subhead": "Can’t find your question? Call {phone} or email hello@gs-it.ae."
    },
    "type": "faq",
    "items": [
@@ -841,8 +841,8 @@
   ],
   "contacts": [
    {
-    "href": "tel:+97145786518",
-    "text": "+971 4 578 6518"
+    "href": "{phone_href}",
+    "text": "{phone}"
    },
    {
     "href": "mailto:hello@gs-it.ae",

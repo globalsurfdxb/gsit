@@ -1,3 +1,4 @@
+import { portfolioFormatted } from "@/app/components/common/data";
   import { portfolioData } from "../common/data";
 export const bannerData = {
   tag: "PHYSICAL SECURITY & ELV SOLUTIONS DUBAI, UAE · SINCE 2013  ",
@@ -267,7 +268,7 @@ export const businessData = {
 ],
 cta:{
   title: "Don’t see your industry? ",
-  description:"Trusted by 1,500+ clients, our frameworks adapt to any industry requirement.",
+  description:`Trusted by ${portfolioFormatted.clients}+ clients, our frameworks adapt to any industry requirement.`,
   button:"Let's Connect",
   background:"bg-[#F5F9FC]",
   
@@ -300,7 +301,7 @@ export const partnersHeaderData = {
   },
   {
     "title": `${portfolioData.years}+ Years of UAE Experience`,
-    "description": "Over 13 years of delivering ELV and security solutions across UAE means we know local authority needs, common site challenges, and what works",
+    "description": `Over ${portfolioData.years} years of delivering ELV and security solutions across UAE means we know local authority needs, common site challenges, and what works`,
    "url":""
   },
   {

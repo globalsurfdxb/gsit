@@ -1,4 +1,4 @@
-import { portfolioData } from "@/app/components/common/data";
+import { portfolioData, portfolioFormatted } from "@/app/components/common/data";
 import type { FeatureItem } from "@/app/components/common/Banner/BannerMain";
 import type { BentoData } from "@/app/components/common/Sections/OverviewBento";
 import type { RangeData } from "@/app/components/common/Sections/ProductFamilies";
@@ -35,7 +35,7 @@ export const bannerData: FeatureItem = {
   ],
   points: [
     { value: `${portfolioData.years}+ years`, desc: "delivering IT and AV in the UAE" },
-    { value: "1,500+", desc: "clients served" },
+    { value: `${portfolioFormatted.clients}+`, desc: "clients served" },
     { value: `${portfolioData.employees}+`, desc: "in-house specialists" },
     { value: `${portfolioData.google_score}/5`, desc: "Google rating" },
   ],

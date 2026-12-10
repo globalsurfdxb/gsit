@@ -49,6 +49,7 @@ const SHARED_FIELDS: Record<string, FieldDefinition> = {
 /** Pages using the shared tabbed enquiry form (fortinet_tabbed_enquiry key). */
 function tabbedEnquiryTitle(path: string) {
   if (path.includes("fortinet") || path.startsWith("/fortigate")) return "Fortinet enquiry";
+  if (path.includes("synchronized-data-storage")) return "Storage assessment request";
   if (path.includes("huawei")) return "Huawei enquiry";
   if (path.includes("ubiquiti")) return "Ubiquiti enquiry";
   if (path.includes("commercial-tvs")) return "Commercial TV quote";
@@ -190,6 +191,11 @@ export const FORM_REGISTRY: Record<FormKey, FormDefinition> = {
   },
   cctv_quote_request: { title: "CCTV quote request" },
   cabling_enquiry: { title: "Structured cabling enquiry" },
+  career_application: {
+    title: "Job application",
+    summary: ["role"],
+    fields: { role: { label: "Role" } },
+  },
 };
 
 export function formDefinition(formKey: string): FormDefinition {

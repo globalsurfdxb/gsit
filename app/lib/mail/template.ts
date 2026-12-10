@@ -25,6 +25,7 @@ const CATEGORY_LABELS: Record<FormCategory, string> = {
   callback_request: "Callback request",
   demo_request: "Demo request",
   consultation_request: "Consultation request",
+  job_application: "Job application",
 };
 
 const escapeHtml = (value: string) =>

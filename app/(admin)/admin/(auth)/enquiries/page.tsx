@@ -55,6 +55,7 @@ const categoryLabels: Record<FormCategory, string> = {
   callback_request: "Callback request",
   demo_request: "Demo request",
   consultation_request: "Consultation request",
+  job_application: "Job application",
 };
 
 const statusLabels: Record<FormSubmissionStatus, string> = {
@@ -80,6 +81,7 @@ const categoryColors: Record<FormCategory, string> = {
   consultation_request: "#00b894",
   demo_request: "#f2a600",
   general_enquiry: "#ee7fac",
+  job_application: "#8a6fdf",
 };
 
 // Status pills reuse the submissions page's styling, so both screens match.

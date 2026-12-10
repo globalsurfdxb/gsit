@@ -26,8 +26,8 @@ interface Props {
   subtitleClass?: string;
 }
 
-const cell = "grid min-w-0 gap-2 rounded-2xl border border-[#efefef] px-6 py-[22px]";
-const label = "text-[12px] font-medium uppercase tracking-[0.08em]";
+const cell = "grid min-w-0 gap-2 rounded-2xl border border-[#efefef] p-4 lg:px-6 lg:py-[22px]";
+const label = "text-[16px] font-medium uppercase tracking-[0.08em]";
 
 export default function ProblemSolution({ data, variant, subtitleClass }: Props) {
   return (
@@ -43,7 +43,7 @@ export default function ProblemSolution({ data, variant, subtitleClass }: Props)
                 <h3 className="text-[19px] font-medium leading-[1.4] tracking-[-0.03em] text-[#111]">
                   {row.problem.title}
                 </h3>
-                <p className="text-16 text-paragraph">{row.problem.text}</p>
+                <p className="text-18 text-paragraph">{row.problem.text}</p>
               </div>
 
               <div className={`${cell} bg-[#fcfdf8]`}>
@@ -53,7 +53,7 @@ export default function ProblemSolution({ data, variant, subtitleClass }: Props)
                     {row.solution.title}
                   </h3>
                 )}
-                <p className="text-16 text-paragraph">{row.solution.text}</p>
+                <p className="text-18 text-paragraph">{row.solution.text}</p>
               </div>
             </div>
           ))}

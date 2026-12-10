@@ -1,3 +1,4 @@
+import { portfolioData, portfolioFormatted } from "@/app/components/common/data";
 // Generated from the Microsoft pages handoff (a131-gsit-microsoft-pages), word for word.
 import type { MicrosoftPageData } from "../types";
 
@@ -5,9 +6,9 @@ export const page: MicrosoftPageData = {
   slug: "microsoft-intune",
   seo: {
     title: "Microsoft Intune in Dubai | Device Management | GS IT",
-    description: "Microsoft Intune in Dubai: cloud device management for Windows, Mac, iOS and Android, set up and managed by GS IT for 1,500+ UAE businesses.",
+    description: `Microsoft Intune in Dubai: cloud device management for Windows, Mac, iOS and Android, set up and managed by GS IT for ${portfolioFormatted.clients}+ UAE businesses.`,
     ogTitle: "Microsoft Intune in Dubai | GS IT",
-    ogDescription: "Microsoft Intune in Dubai: cloud device management for Windows, Mac, iOS and Android, set up and managed by GS IT for 1,500+ UAE businesses.",
+    ogDescription: `Microsoft Intune in Dubai: cloud device management for Windows, Mac, iOS and Android, set up and managed by GS IT for ${portfolioFormatted.clients}+ UAE businesses.`,
     image: "/assets/images/microsoft/microsoft-intune-endpoint-admin.webp"
   },
   jsonLd: [
@@ -20,7 +21,7 @@ export const page: MicrosoftPageData = {
         name: "Microsoft"
       },
       category: "Security software",
-      description: "Microsoft Intune in Dubai: cloud device management for Windows, Mac, iOS and Android, set up and managed by GS IT for 1,500+ UAE businesses.",
+      description: `Microsoft Intune in Dubai: cloud device management for Windows, Mac, iOS and Android, set up and managed by GS IT for ${portfolioFormatted.clients}+ UAE businesses.`,
       url: "https://www.gs-it.ae/microsoft-intune",
       image: "https://www.gs-it.ae/images/microsoft/microsoft-intune-endpoint-admin.webp"
     },
@@ -525,7 +526,7 @@ export const page: MicrosoftPageData = {
     note: "Clicked Ask about it on a product? The form is already filled in with what you picked.",
     glance: {
       strong: "Microsoft partner in Dubai",
-      text: "· 1,500+ UAE clients · 14+ years. See every product on our Microsoft security page.",
+      text: `· ${portfolioFormatted.clients}+ UAE clients · ${portfolioData.years}+ years. See every product on our Microsoft security page.`,
       links: [
         {
           text: "Microsoft security page",

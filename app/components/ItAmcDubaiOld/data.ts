@@ -1,3 +1,4 @@
+import { portfolioFormatted } from "@/app/components/common/data";
 import { portfolioData } from "../common/data";
 
 export const bannerData = {
@@ -607,7 +608,7 @@ export const gettingStartedHeaderData = {
 };
 export const amcTestimonialsHeader = {
   tag: "Client Reviews",
-  heading: "Trusted by \n 1,500+ Dubai Businesses",
+  heading: `Trusted by \n ${portfolioFormatted.clients}+ Dubai Businesses`,
   highlightLast: 3,
 };
 

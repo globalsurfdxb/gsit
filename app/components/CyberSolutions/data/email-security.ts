@@ -45,8 +45,8 @@ export const emailSecurity: CyberSolutionPage = {
         outline: false,
       },
       {
-        text: "Call +971 4 578 6518",
-        href: "tel:+97145786518",
+        text: `Call ${contactData.phone}`,
+        href: contactData.phoneHref,
         outline: true,
       },
     ],
@@ -449,7 +449,7 @@ export const emailSecurity: CyberSolutionPage = {
       lead: {
         value: `${portfolioData.years}+`,
         title: `${portfolioData.years}+ Years of UAE IT Expertise`,
-        text: "Thirteen years of enterprise deployments across Dubai give us deep insight into regional cyber threat patterns.",
+        text: `${portfolioData.years} years of enterprise deployments across Dubai give us deep insight into regional cyber threat patterns.`,
       },
       items: [
         {
@@ -588,7 +588,7 @@ export const emailSecurity: CyberSolutionPage = {
         height: 41,
       },
       image: `${SITE}/assets/images/logo.svg`,
-      telephone: "+971 4 578 6518",
+      telephone: contactData.phone,
       email: "hello@gs-it.ae",
       address: {
         "@type": "PostalAddress",

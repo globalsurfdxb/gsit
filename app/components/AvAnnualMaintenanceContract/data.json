@@ -28,7 +28,7 @@
         "desc": "delivering AV in the UAE"
       },
       {
-        "value": "1,500+",
+        "value": "{clients_formatted}+",
         "desc": "clients served"
       },
       {
@@ -768,7 +768,7 @@
     "note": "Clicked a button elsewhere on this page? The form is already filled in with what you picked.",
     "glance": {
       "strong": "AV AMC in Dubai",
-      "text": "· 1,500+ UAE clients · {years}+ years. Maintenance, support and upgrades from one accountable partner."
+      "text": "· {clients_formatted}+ UAE clients · {years}+ years. Maintenance, support and upgrades from one accountable partner."
     },
     "legend": "What do you need?",
     "tabs": [

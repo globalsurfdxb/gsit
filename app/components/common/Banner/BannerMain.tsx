@@ -270,7 +270,7 @@ export default function BannerMain({
         </div>
       )}
       <div
-        className="xl:min-h-[79.44dvh] flex items-center w-full rounded-2xl relative xl:mt-[11px] md:bg-cover md:bg-right md:bg-no-repeat md:bg-[image:var(--banner-bg)]"
+        className="xl:min-h-[79.44dvh]  3xl:min-h-[765px] flex items-center w-full rounded-2xl relative xl:mt-[11px] md:bg-cover md:bg-right md:bg-no-repeat md:bg-[image:var(--banner-bg)]"
         style={
           productShot
             ? undefined

@@ -1,3 +1,4 @@
+import { portfolioFormatted, contactData, portfolioData } from "@/app/components/common/data";
 import type { FeatureItem } from "@/app/components/common/Banner/BannerMain";
 import type { SectionHeaderData } from "@/app/components/common/Heading/SectionHeader";
 import type { PricingSectionData } from "@/app/components/CablingServicePage/types";
@@ -504,13 +505,13 @@ const relatedServices = {
 const reviews = {
   header: {
     tag: "Client Reviews",
-    heading: "Trusted by\n 1,500+ Dubai Businesses",
+    heading: `Trusted by\n ${portfolioFormatted.clients}+ Dubai Businesses`,
     highlightLast: 3,
     subhead:
       "Here is how UAE businesses describe working with GS IT on their IT, cabling and security projects.",
   } satisfies SectionHeaderData,
   metrics: [
-    { value: "4.8/5", label: "Google rating" },
+    { value: `${portfolioData.google_score}/5`, label: "Google rating" },
     { value: "98%", label: "Client Retention" },
     { value: "15-minute", label: "critical response under AMC" },
   ],
@@ -641,8 +642,8 @@ const contact = {
     text: "Send your layout",
     href: "mailto:hello@gs-it.ae?subject=CCTV%20cabling%20-%20camera%20layout",
   },
-  phone: "+971 4 578 6518",
-  phoneHref: "tel:+97145786518",
+  phone: contactData.phone,
+  phoneHref: contactData.phoneHref,
 };
 
 export const cctvCablingData = {

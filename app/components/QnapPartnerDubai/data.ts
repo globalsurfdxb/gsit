@@ -1,4 +1,4 @@
-import { contactData, portfolioData } from "@/app/components/common/data";
+import { contactData, portfolioData, portfolioFormatted } from "@/app/components/common/data";
 import type { FeatureItem } from "@/app/components/common/Banner/BannerMain";
 import type { FamilyGroupsData } from "@/app/components/common/Sections/FamilyGroups";
 import type { WhyDataType } from "@/app/components/common/Sections/WhyMetrics";
@@ -16,7 +16,7 @@ export const seo = {
   // has authorized GS IT; otherwise use "QNAP Partner in Dubai | QNAP NAS Dealer | GS IT".
   title: "QNAP Partner in Dubai | Authorized QNAP Dealer | GS IT",
   description:
-    "QNAP partner in Dubai for NAS and cloud storage. GS IT supplies, installs and supports QNAP for 1,500+ UAE clients. Talk to a storage specialist today.",
+    `QNAP partner in Dubai for NAS and cloud storage. GS IT supplies, installs and supports QNAP for ${portfolioFormatted.clients}+ UAE clients. Talk to a storage specialist today.`,
   image: `${IMG}/qnap-nas-hero-banner.webp`,
   imageAlt: "QNAP NAS units for business storage in Dubai",
 };
@@ -161,7 +161,7 @@ export const whyGsitData: WhyDataType = {
     "Your NAS depends on the network, backup and security around it. GS IT covers all of it, so one partner answers for the result.",
   data: [
     { value: `${portfolioData.years}+ years`, title: "Delivering IT for UAE businesses" },
-    { value: "1,500+", title: "Clients served across the UAE" },
+    { value: `${portfolioFormatted.clients}+`, title: "Clients served across the UAE" },
     { value: `${portfolioData.employees}+`, title: "In-house specialists" },
     { value: "98%", title: "Client retention" },
     { value: `${portfolioData.google_score}/5`, title: "Google rating" },

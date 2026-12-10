@@ -1,3 +1,4 @@
+import { portfolioFormatted } from "@/app/components/common/data";
 import { portfolioData } from "../common/data";
 
 export const bannerData = {
@@ -145,7 +146,7 @@ data: [
 
 industryCTA: {
   title: "Your Environment",
-  description: "1,500+ clients across diverse sectors, we've got you covered.",
+  description: `${portfolioFormatted.clients}+ clients across diverse sectors, we've got you covered.`,
   href: "/",
 },
 };
