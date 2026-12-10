@@ -95,6 +95,8 @@ const nextConfig: NextConfig = {
         ["/microsoft-365-apps-and-services", "/microsoft-365"],
         ["/microsoft-modern-workplace-solutions", "/microsoft-365"],
         ["/microsoft-edge-for-business", "/microsoft-365"],
+        // Old IT AMC handover page: same content now lives at the switching provider page
+        ["/structured-handover-it-amc", "/switching-it-amc-provider-dubai"],
       ].map(([source, destination]) => ({
         source,
         destination,
