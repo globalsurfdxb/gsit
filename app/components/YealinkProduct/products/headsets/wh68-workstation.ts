@@ -10,7 +10,7 @@ export const wh68Workstation: YealinkProductData = {
   },
   name: "Yealink WH68 Workstation",
   image: "/assets/images/yealink/headsets/wh68-workstation/gallery-1.webp",
-  phoneListing: { disable: false, order: 70, series: ["dual"], features: ["anc", "hub"], tag: "DECT + Bluetooth", text: "Stereo dual-mode headset with hybrid ANC, six microphones and the same touch-screen workstation.", pills: ["Hybrid ANC", "DECT 185 m"], bestFor: "noisy open offices and contact centres" },
+  phoneListing: { disable: false, order: 70, series: ["dual"], features: ["anc", "hub"], tag: "DECT + Bluetooth", text: "Stereo dual-mode headset with hybrid ANC, four-mic Acoustic Shield 3.0 and the same touch-screen workstation.", pills: ["Hybrid ANC", "DECT 185 m"], bestFor: "noisy open offices and contact centers" },
   heroData: {
     crumbs: [...headsetCrumbs, { label: "WH68 Workstation" }],
     gallery: [
@@ -19,26 +19,26 @@ export const wh68Workstation: YealinkProductData = {
       { src: "/assets/images/yealink/headsets/wh68-workstation/gallery-3.webp", alt: "Yealink WH68 Workstation, image 3" },
       { src: "/assets/images/yealink/headsets/wh68-workstation/gallery-4.webp", alt: "Yealink WH68 Workstation, image 4" },
     ],
-    tag: "ANC DECT and Bluetooth headset",
+    tag: "ANC DECT & Bluetooth headset",
     heading: "Yealink WH68 Workstation\n ANC headset with UC workstation",
     highlightLast: 5,
-    description: "A dual-mode DECT and Bluetooth stereo headset with hybrid active noise cancellation, six microphones and a 4-inch touch-screen workstation that acts as a USB hub, speakerphone and call console.",
+    description: "A dual-mode DECT and Bluetooth stereo headset with hybrid active noise cancellation, four-mic Acoustic Shield 3.0 and a 4-inch touch-screen workstation that acts as a USB hub, speakerphone and call console.",
     pills: ["In stock", "DECT + Bluetooth", "Hybrid ANC"],
-    meta: [{ label: "Brand", value: "Yealink" }, { label: "Model", value: "WH68 Workstation" }, { label: "Warranty", value: "2-year limited warranty" }],
+    meta: [{ label: "Brand", value: "Yealink" }, { label: "Model", value: "WH68 Workstation" }, { label: "Warranty", value: "Yealink limited hardware warranty" }],
     aboutTitle: "About this item",
     about: [
       { label: "Hybrid ANC", text: "feedforward and feedback noise cancellation." },
       { label: "Dual mode", text: "DECT up to 185 m and Bluetooth 5.3 up to 50 m." },
-      { label: "Clear voice", text: "6 MEMS microphones with Acoustic Shield 3.0." },
+      { label: "Clear voice", text: "four-mic Acoustic Shield 3.0." },
       { label: "Battery", text: "up to 16 hours talk in DECT mode, 32 hours in Bluetooth mode." },
     ],
     buttons: heroButtons,
    },
   featuresData: {
     tag: "Features",
-    heading: "Key features of the\n WH68 Workstation",
+    heading: "Key Features of the\n WH68 Workstation",
     highlightLast: 2,
-    subhead: "What the WH68 Workstation brings to your desk.",
+    subhead: "Long hours on calls are easier in noisy offices, as the wearer stays focused and callers hear them clearly.",
     data: [
       {
         icon: "AudioLines",
@@ -46,44 +46,44 @@ export const wh68Workstation: YealinkProductData = {
         description: "Feedforward and feedback microphones cancel background noise, with ambient sound mode when you need to hear the room.",
       },
       {
-        icon: "AudioLines",
+        icon: "ShieldCheck",
         title: "Acoustic Shield 3.0",
         description: "Four built-in microphones block background noise so callers hear only you.",
       },
       {
-        icon: "Wifi",
-        title: "DECT and Bluetooth dual mode",
-        description: "DECT for range and call stability at the desk, Bluetooth 5.3 for the mobile phone.",
+        icon: "Bluetooth",
+        title: "DECT & Bluetooth Dual Mode",
+        description: "DECT keeps desk calls stable across the office, while Bluetooth 5.3 links the mobile phone.",
       },
       {
-        icon: "MonitorPlay",
-        title: "4-inch touch-screen workstation",
-        description: "480 × 800 capacitive touch screen for call management across PC, desk phone and mobile.",
+        icon: "TabletSmartphone",
+        title: "4-Inch Touch-Screen Workstation",
+        description: "A 4-inch 480 × 800 touch screen shows and controls calls from the PC, desk phone and mobile.",
       },
       {
-        icon: "AudioLines",
-        title: "HD hands-free speakerphone",
+        icon: "Speaker",
+        title: "HD Hands-Free Speakerphone",
         description: "A 53 mm, 4 W speaker in the workstation for sharing a call at the desk.",
       },
-      { icon: "Wifi", title: "Built-in USB hub", description: "Dual USB-A and one USB-C port on the workstation extend the PC and tidy the desk." },
+      { icon: "Usb", title: "Built-in USB Hub", description: "Two USB-A ports and one USB-C port on the workstation add connections to the PC." },
     ],
   },
   storyData: {
     tag: "Overview",
-    heading: "Focus in\n the busiest office",
+    heading: "Focused Calls in\n Noisy Offices",
     highlightLast: 3,
     paragraphs: [
-      "The WH68 Workstation is the Yealink headset for people who spend the day on calls in noisy offices. Hybrid ANC blocks the room for the wearer, Acoustic Shield 3.0 blocks it for the caller, and the touch-screen workstation keeps PC, desk phone and mobile calls in one place.",
-      "GS IT lets your team try it at your office first, then installs, configures and supports it after go-live.",
+      "The WH68 Workstation is the Yealink headset for people who spend the day on calls in noisy offices. Hybrid ANC reduces the noise you hear, Acoustic Shield 3.0 reduces the noise the caller hears, and the touch-screen workstation keeps PC, desk phone and mobile calls in one place.",
+      "In open offices and contact centers, GS IT checks DECT density and range across the floor before the WH68 rollout.",
     ],
     image: "/assets/images/yealink/headsets/wh68-workstation/overview.webp",
     alt: "Yealink WH68 Workstation",
   },
   specsData: {
     tag: "Specifications",
-    heading: "WH68 Workstation\n technical specifications",
+    heading: "WH68 Workstation\n Technical Specifications",
     highlightLast: 2,
-    subhead: "Open a group to see the details.",
+    subhead: "The WH68 headset and workstation specifications, covering noise cancellation, wireless range and connectivity.",
     columns: [
       [
         {
@@ -96,7 +96,7 @@ export const wh68Workstation: YealinkProductData = {
           ],
         },
         {
-          title: "DECT and connectivity",
+          title: "DECT & Connectivity",
           rows: [
             { label: "Connection type", value: "Bluetooth® 5.3; DECT™" },
             { label: "Wireless range", value: "up to 185 m/606 feet" },
@@ -119,7 +119,7 @@ export const wh68Workstation: YealinkProductData = {
           ],
         },
         {
-          title: "Audio (headset)",
+          title: "Audio (Headset)",
           rows: [
             { label: "Speaker size", value: "Ø 30 mm" },
             { label: "Speaker frequency range", value: "20 Hz-20 kHz" },
@@ -137,7 +137,7 @@ export const wh68Workstation: YealinkProductData = {
       ],
       [
         {
-          title: "Audio (workstation)",
+          title: "Audio (Workstation)",
           rows: [
             { label: "Microphone type", value: "ECM Omnidirectional microphone" },
             { label: "Microphone frequency range", value: "70 Hz-20 kHz" },
@@ -188,7 +188,7 @@ export const wh68Workstation: YealinkProductData = {
   },
   faqHeaderData: {
     tag: "FAQs",
-    heading: "WH68 Workstation\n questions answered",
+    heading: "WH68 Workstation\n Questions Answered",
     highlightLast: 2,
     faqData: [
       {
@@ -220,9 +220,9 @@ export const wh68Workstation: YealinkProductData = {
   },
   relatedData: {
     tag: "Related products",
-    heading: "Compare with\n other Yealink headsets",
+    heading: "Compare with\n Other Yealink Headsets",
     highlightLast: 3,
-    subhead: "Other wireless and wired headsets in the Yealink range.",
+    subhead: "Before choosing a headset for your busiest teams, compare the WH68 with these other Yealink models.",
     linkLabel: "View product",
     items: [
       { title: "UH46", image: "/assets/images/yealink/headsets/uh46/gallery-1.webp", href: "/yealink/headset/uh46" },
@@ -237,6 +237,6 @@ export const wh68Workstation: YealinkProductData = {
       { title: "ZenOffice32", image: "/assets/images/yealink/headsets/zenoffice32/gallery-1.webp", href: "/yealink/headset/zenoffice32" },
     ],
   },
-  enquiry: { text: "Share your details and a GS IT specialist will contact you about the WH68 Workstation, availability and a demo at your office." },
+  enquiry: { text: "With the floor plan and user count, GS IT can plan a WH68 trial that includes a DECT range check." },
   footNote: "Yealink is a trademark of Yealink Network Technology Co., Ltd. The Bluetooth word mark and DECT are trademarks of their respective owners.",
 };

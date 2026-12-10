@@ -56,6 +56,7 @@ function tabbedEnquiryTitle(path: string) {
   if (path.includes("av-consulting-design")) return "AV consulting and design enquiry";
   if (path.includes("av-installation-integration")) return "AV installation enquiry";
   if (path.includes("av-programming")) return "AV programming enquiry";
+  if (path.includes("acronis")) return "Acronis quote request";
   return undefined;
 }
 
@@ -83,6 +84,7 @@ export const FORM_REGISTRY: Record<FormKey, FormDefinition> = {
     summary: [
       "product_page", "model", "current_model", "product_area", "platform", "space_type",
       "property_type", "units", "quantity", "users", "rooms", "devices", "seats",
+      "product", "servers", "workstations", "m365_users",
     ],
   },
   security_partner_enquiry: {

@@ -6,7 +6,7 @@ export const meetingbarA30: YealinkProductData = {
   slug: "yealink-meetingbar-a30",
   seo: {
     title: "Yealink MeetingBar A30 BYOD Dubai | Dual-Camera Video Bar | GS IT",
-    description: "An all-in-one video bar with wide and 10× telephoto cameras, an 8-mic array and dual HDMI outputs, supplied with the WPP30 pod for laptop-led meetings.",
+    description: "Wide and 10× telephoto cameras, an 8-mic array and dual HDMI outputs equip medium rooms for BYOD meetings on any platform.",
   },
   name: "Yealink MeetingBar A30 BYOD",
   image: "/assets/images/yealink/meetingbar-a30.png",
@@ -23,12 +23,12 @@ export const meetingbarA30: YealinkProductData = {
     tag: "BYOD video bar",
     heading: "Yealink MeetingBar A30\n BYOD video bar for medium rooms",
     highlightLast: 6,
-    description: "An all-in-one video bar with wide and 10× telephoto cameras, an 8-mic array and dual HDMI outputs, supplied with the WPP30 pod for laptop-led meetings.",
+    description: "Wide and 10× telephoto cameras, an 8-mic array and dual HDMI outputs equip medium rooms for BYOD meetings on any platform.",
     pills: ["In stock", "BYOD with WPP30", "Medium rooms"],
     meta: [
       { label: "Brand", value: "Yealink" },
       { label: "Model", value: "MeetingBar A30 BYOD" },
-      { label: "Warranty", value: "Standard 2-year warranty" },
+      { label: "Warranty", value: "2-year limited hardware warranty" },
     ],
     aboutTitle: "About this item",
     about: [
@@ -44,7 +44,7 @@ export const meetingbarA30: YealinkProductData = {
     tag: "Package content",
     heading: "What comes\n in the box",
     highlightLast: 3,
-    subhead: "The MeetingBar A30 BYOD package as supplied by GS IT. Optional items depend on the part number ordered.",
+    subhead: "This edition is packed with the MeetingBar A30 and one WPP30 presentation pod, which GS IT pairs during installation.",
     items: [
       { image: "/assets/images/yealink/products/yealink-meetingbar-a30/gallery-3.png", title: "MeetingBar A30" },
       { image: "/assets/images/yealink/products/yealink-meetingbar-a10/box-2.png", title: "WPP30 presentation pod" },
@@ -54,9 +54,9 @@ export const meetingbarA30: YealinkProductData = {
     tag: "Features",
     heading: "Key features of the\n MeetingBar A30 BYOD",
     highlightLast: 3,
-    subhead: "What the MeetingBar A30 BYOD does in the room.",
+    subhead: "Staff and visitors can run any platform from their own laptops, with the video and audio of a fully equipped room.",
     data: [
-      { icon: "Camera", title: "4× e-PTZ camera", description: "Pans, tilts and zooms automatically, with no manual camera adjustment." },
+      { icon: "Camera", title: "Dual-camera system", description: "A 120° wide camera covers the room; a telephoto adds 10× hybrid zoom." },
       { icon: "Mic", title: "8 MEMS beamforming mic array", description: "Picks up voices from every direction and filters background noise." },
       { icon: "Aperture", title: "Electric privacy shutter", description: "An electric cap covers the lens when the camera is not in use." },
       { icon: "Cast", title: "Content sharing", description: "Real-time sharing through the WPP30 pod, with Wi-Fi 6 and 2×2 MIMO." },
@@ -68,7 +68,7 @@ export const meetingbarA30: YealinkProductData = {
       {
         icon: "ScanFace",
         title: "AI-powered tracking",
-        description: "Auto framing finds and frames everyone, and speaker tracking gives a close-up of the person talking.",
+        description: "Auto framing fits everyone in the shot, and speaker tracking closes in on the person talking.",
       },
     ],
   },
@@ -78,7 +78,7 @@ export const meetingbarA30: YealinkProductData = {
     highlightLast: 3,
     paragraphs: [
       "The MeetingBar A30 BYOD brings a dual-camera system, beamforming audio and AI framing to medium meeting rooms. Users connect their own laptop through the WPP30 pod and meet on their preferred platform, with no special configuration. Two HDMI outputs drive dual displays, and the all-in-one design keeps setup simple and cables to a minimum.",
-      "GS IT demos it in your own room first, then installs, configures and supports it after go-live.",
+      "Each installation includes connecting both displays and testing the WPP30 with the laptops your staff use day to day.",
     ],
     image: "/assets/images/yealink/products/yealink-meetingbar-a30/overview.png",
     alt: "Yealink MeetingBar A30 BYOD in a meeting room",
@@ -87,7 +87,7 @@ export const meetingbarA30: YealinkProductData = {
     tag: "Specifications",
     heading: "MeetingBar A30 BYOD\n technical specifications",
     highlightLast: 2,
-    subhead: "Open a group to see the details.",
+    subhead: "The dual-camera system leads this list, followed by audio, sharing and ports. Open each group for the values.",
     columns: [
       [
         {
@@ -204,7 +204,7 @@ export const meetingbarA30: YealinkProductData = {
       { question: "Does it support two displays?", answer: "Yes. It has two HDMI outputs, one for participants and one for shared content." },
       {
         question: "How is this different from the Teams and Zoom editions?",
-        answer: "The Teams and Zoom editions run the room platform natively and come with the CTP18 touch console. The BYOD edition is supplied with the WPP30 pod for laptop-led meetings.",
+        answer: "The Teams and Zoom editions run the room platform natively and come with the CTP18 touch console and the WPP30 pod (part number A30-025). The BYOD edition is supplied with the WPP30 pod for laptop-led meetings.",
       },
       {
         question: "Can I see the MeetingBar A30 BYOD before buying?",
@@ -216,7 +216,7 @@ export const meetingbarA30: YealinkProductData = {
     tag: "Related products",
     heading: "Compare with\n other Yealink systems",
     highlightLast: 3,
-    subhead: "Other USB cameras and BYOD kits in the Yealink range.",
+    subhead: "Further BYOD and USB options, including smaller bars, SmartVision cameras and the MeetingBoard C display.",
     linkLabel: "View product",
     items: [
       {
@@ -247,5 +247,5 @@ export const meetingbarA30: YealinkProductData = {
       { title: "UVC40 E2", image: "/assets/images/yealink/uvc40-e2.png", href: "/store/video-conferencing-devices/yealink/yealink-uvc40-e2" },
     ],
   },
-  enquiry: { text: "Share your details and a GS IT specialist will contact you about the MeetingBar A30 BYOD, availability and an on-site demo." },
+  enquiry: { text: "Send your details to discuss the A30 BYOD for your medium rooms, including stock and a live demo." },
 };

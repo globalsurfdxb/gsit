@@ -17,11 +17,11 @@ export const sipT88wPro: YealinkProductData = {
       { src: "/assets/images/yealink/ip-phones/sip-t88w-pro/gallery-1.webp", alt: "Yealink SIP-T88W Pro, image 1" }
     ],
     tag: "Smart business phone",
-    heading: "Yealink SIP-T88W Pro\n smart business phone with Bluetooth handset",
+    heading: "Yealink SIP-T88W Pro\n Android phone with BTH88 handset",
     highlightLast: 6,
     description: "An Android 13 business phone with a 7-inch adjustable touch screen, BTH88 Bluetooth handset, Wi-Fi 6 and Bluetooth 5.0, for professionals who move around the office on calls.",
     pills: ["In stock", "T8 series", "BTH88 included"],
-    meta: [{ label: "Brand", value: "Yealink" }, { label: "Model", value: "SIP-T88W Pro" }, { label: "Warranty", value: "Yealink manufacturer warranty" }],
+    meta: [{ label: "Brand", value: "Yealink" }, { label: "Model", value: "SIP-T88W Pro" }, { label: "Warranty", value: "Yealink limited hardware warranty" }],
     aboutTitle: "About this item",
     about: [
       { label: "Display", text: "7-inch 1024 × 600 adjustable touch screen." },
@@ -33,54 +33,54 @@ export const sipT88wPro: YealinkProductData = {
     },
   featuresData: {
     tag: "Features",
-    heading: "Key features of the\n SIP-T88W Pro",
+    heading: "Key Features of the\n SIP-T88W Pro",
     highlightLast: 2,
-    subhead: "What the SIP-T88W Pro brings to your phone system.",
+    subhead: "Professionals who move around the office can keep a call going on the cordless handset when they leave their desk.",
     data: [
       {
         icon: "TabletSmartphone",
-        title: "7-inch adjustable touch screen",
-        description: "1024 × 600 capacitive touch screen that tilts up to 30° for a comfortable viewing angle.",
+        title: "7-Inch Adjustable Touch Screen",
+        description: "A 1024 × 600 touch screen tilts up to 30°, so the display stays readable from a standing or seated position.",
       },
       {
         icon: "Bluetooth",
-        title: "BTH88 Bluetooth handset",
-        description: "Walk away from the desk mid-call, up to 10 m, with up to 17 hours of talk time and 46 hours of standby.",
+        title: "BTH88 Bluetooth Handset",
+        description: "The included BTH88 keeps a call going up to 10 m from the desk, with up to 17 hours of talk time.",
       },
       {
         icon: "Smartphone",
         title: "Android 13",
-        description: "Install Android apps alongside the phone, with Yealink's SDK for custom applications.",
+        description: "Android 13 runs business apps next to the phone, and Yealink's SDK supports custom applications.",
       },
       {
         icon: "ShieldCheck",
-        title: "TEE hardware encryption",
-        description: "Trusted Execution Environment protects stored data, with secure boot and firmware signing.",
+        title: "TEE Hardware Encryption",
+        description: "TEE hardware encryption, secure boot and signed firmware protect calls and stored data.",
       },
-      { icon: "Wifi", title: "Wi-Fi 6 and Bluetooth 5.0", description: "Dual-band 2.4/5 GHz Wi-Fi and Bluetooth for headsets and mobile phones." },
+      { icon: "Wifi", title: "Wi-Fi 6 & Bluetooth 5.0", description: "Wi-Fi 6 works where cabling is limited, and Bluetooth 5.0 pairs headsets and mobile phones." },
       {
         icon: "LayoutGrid",
-        title: "84 DSS keys, 3 expansion modules",
-        description: "16 VoIP accounts, 84 one-touch DSS keys and up to three EXP55 colour expansion modules.",
+        title: "84 DSS Keys, 3 Expansion Modules",
+        description: "84 one-touch DSS keys and 16 VoIP accounts, with up to three EXP55 modules for more keys.",
       },
     ],
   },
   storyData: {
     tag: "Overview",
-    heading: "Freedom to move\n without missing a call",
+    heading: "Cordless Calling\n Around the Office",
     highlightLast: 4,
     paragraphs: [
       "The SIP-T88W Pro is the T88 model for people who rarely stay at their desk. It ships with the BTH88 Bluetooth handset, so calls continue up to 10 m from the phone, and runs Android 13 on a 7-inch adjustable touch screen.",
-      "GS IT demos it at your office first, then installs, configures and supports it after go-live.",
+      "During setup, GS IT pairs each BTH88 handset and tests it at the user's desk.",
     ],
     image: "/assets/images/yealink/ip-phones/sip-t88w-pro/gallery-1.webp",
     alt: "Yealink SIP-T88W Pro",
   },
   specsData: {
     tag: "Specifications",
-    heading: "SIP-T88W Pro\n technical specifications",
+    heading: "SIP-T88W Pro\n Technical Specifications",
     highlightLast: 2,
-    subhead: "Open a group to see the details.",
+    subhead: "IT teams planning a T88W Pro rollout can check handset range, battery life and network requirements here.",
     columns: [
       [
         {
@@ -101,7 +101,7 @@ export const sipT88wPro: YealinkProductData = {
           ],
         },
         {
-          title: "Display and Indicator",
+          title: "Display & Indicator",
           rows: [
             { label: "LCD screen", value: "7\" 1024 x 600 capacitive adjustable touch screen; Vertical tilt angle adjustable: 30°" },
             { value: "5 points multi-touch surface" },
@@ -148,7 +148,7 @@ export const sipT88wPro: YealinkProductData = {
           ],
         },
         {
-          title: "Android-bundled Applications",
+          title: "Android-Bundled Applications",
           rows: [
             { value: "FileManager/Email/Calendar/Camera/Gallery/Recorder/Calculator/Browser/Message" },
             { value: "Third-party Android application support" },
@@ -225,7 +225,7 @@ export const sipT88wPro: YealinkProductData = {
           ],
         },
         {
-          title: "Network and Security",
+          title: "Network & Security",
           rows: [
             { value: "IPv4/IPv6" },
             { value: "SIP v1 (RFC2543), v2 (RFC3261)" },
@@ -269,7 +269,7 @@ export const sipT88wPro: YealinkProductData = {
   },
   faqHeaderData: {
     tag: "FAQs",
-    heading: "SIP-T88W Pro\n questions answered",
+    heading: "SIP-T88W Pro\n Questions Answered",
     highlightLast: 2,
     faqData: [
       { question: "Does the Yealink SIP-T88W Pro come with the Bluetooth handset?", answer: "Yes. The BTH88 Bluetooth handset is in the box." },
@@ -297,9 +297,9 @@ export const sipT88wPro: YealinkProductData = {
   },
   relatedData: {
     tag: "Related products",
-    heading: "Compare with\n other new Yealink phones",
+    heading: "Compare with\n Other New Yealink Phones",
     highlightLast: 4,
-    subhead: "Other new phones in the Yealink IP phone range.",
+    subhead: "Before deciding on the T88W Pro, compare it with the other new phones in the Yealink range.",
     linkLabel: "View product",
     items: [
       { title: "SIP-T88W", image: "/assets/images/yealink/ip-phones/sip-t88w/gallery-1.webp", href: "/yealink/ip-phone/sip-t88w" },
@@ -310,5 +310,6 @@ export const sipT88wPro: YealinkProductData = {
       { title: "SIP-T74W", image: "/assets/images/yealink/ip-phones/sip-t74w/gallery-1.webp", href: "/yealink/ip-phone/sip-t74w" },
     ],
   },
-  enquiry: { text: "Share your details and a GS IT specialist will contact you about the SIP-T88W Pro, availability and a demo at your office." },
+  enquiry: { text: "Send your requirements and a GS IT specialist will arrange a T88W Pro trial, including the BTH88 handset, at your office." },
+  footNote: "Yealink is a trademark of Yealink Network Technology Co., Ltd. Android is a trademark of Google LLC.",
 };

@@ -6,7 +6,7 @@ export const mvcs40: YealinkProductData = {
   slug: "yealink-mvcs40",
   seo: {
     title: "Buy Yealink MVC S40 Microsoft Teams Rooms System in Dubai | GS IT",
-    description: "A Microsoft Teams Rooms system built around the SmartVision 40 camera bar, with an MCore Pro mini-PC and MTouch touch console.",
+    description: "This Microsoft Teams Rooms system centers on the SmartVision 40 camera bar, with dual 48 MP cameras and 6 m voice pickup.",
   },
   name: "Yealink MVC S40",
   sku: "MVC S40-C4-000",
@@ -24,13 +24,13 @@ export const mvcs40: YealinkProductData = {
     tag: "Microsoft Teams Rooms on Windows",
     heading: "Yealink MVC S40\n Teams Rooms system for small to medium rooms",
     highlightLast: 8,
-    description: "A Microsoft Teams Rooms system built around the SmartVision 40 camera bar, with an MCore Pro mini-PC and MTouch touch console.",
+    description: "This Microsoft Teams Rooms system centers on the SmartVision 40 camera bar, with dual 48 MP cameras and 6 m voice pickup.",
     pills: ["In stock", "Teams certified", "Small to medium rooms"],
     meta: [
       { label: "Brand", value: "Yealink" },
       { label: "Model", value: "MVC S40" },
       { label: "Part number", value: "MVC S40-C4-000" },
-      { label: "Warranty", value: "Standard 2-year warranty" },
+      { label: "Warranty", value: "2-year limited hardware warranty" },
     ],
     aboutTitle: "About this item",
     about: [
@@ -46,11 +46,10 @@ export const mvcs40: YealinkProductData = {
     tag: "Package content",
     heading: "What comes\n in the box",
     highlightLast: 3,
-    subhead: "The MVC S40 package as supplied by GS IT. Optional items depend on the part number ordered.",
+    subhead: "One kit covers the room: the camera bar, MCore Pro mini-PC, touch console, cables and mounting parts.",
     items: [
       { image: "/assets/images/yealink/products/yealink-mvcs40/box-1.png", title: "MCore Pro Mini-PC" },
       { image: "/assets/images/yealink/products/yealink-mvcs40/box-2.png", title: "MTouch E2 Touch Console" },
-      { image: "/assets/images/yealink/products/yealink-mvcs40/box-3.png", title: "MTouch Plus Touch Console" },
       {
         image: "/assets/images/yealink/products/yealink-mvcs40/box-4.png",
         title: "SmartVision 40 All-in-One Camera (Dual 48MP lenses, microphone array, speaker)",
@@ -62,18 +61,18 @@ export const mvcs40: YealinkProductData = {
     tag: "Features",
     heading: "Key features of the\n MVC S40",
     highlightLast: 2,
-    subhead: "What the MVC S40 does in the room.",
+    subhead: "A complete Teams Rooms system for small and medium rooms, so meetings start promptly and every participant is seen and heard.",
     data: [
-      { icon: "Camera", title: "Dual 48MP Cameras", description: "Deliver clear visuals with an ultra-wide 120° field of view." },
-      { icon: "ScanFace", title: "Auto Focus", description: "Automatically frames active speakers for dynamic engagement." },
-      { icon: "Mic", title: "8-MEMS Microphone Array", description: "Ensures excellent voice pickup from a distance." },
+      { icon: "Camera", title: "Dual 48MP Cameras", description: "Two 48 MP cameras with a 120° field of view capture the whole room in sharp detail." },
+      { icon: "ScanFace", title: "Auto Framing", description: "Frames the group automatically as people arrive, so everyone at the table stays in view." },
+      { icon: "Mic", title: "8-MEMS Microphone Array", description: "The SmartVision 40's eight microphones pick up voices up to 6 m from the bar." },
       {
         icon: "Cpu",
         title: "Powerful Performance",
-        description: "MCore Pro Mini-PC is equipped with a powerful 11th Gen Intel® Core i5 processor for high-performance processing.",
+        description: "An 11th Gen Intel Core i5 in the MCore Pro mini-PC keeps Teams Rooms running smoothly.",
       },
-      { icon: "TabletSmartphone", title: "Intuitive Control", description: "Manage conferences easy with the MTouch E2 and MTouch Plus touch consoles." },
-      { icon: "LayoutGrid", title: "Multi Control Surfaces", description: "Deploy multiple touch panels, customized for different meeting rooms." },
+      { icon: "TabletSmartphone", title: "Intuitive Control", description: "The 8-inch MTouch E2 console joins meetings and controls the camera." },
+      { icon: "LayoutGrid", title: "Multi Control Surfaces", description: "Add extra touch panels so people can run the meeting from any seat." },
     ],
   },
   storyData: {
@@ -81,8 +80,8 @@ export const mvcs40: YealinkProductData = {
     heading: "Teams Rooms on Windows\n for small and medium rooms",
     highlightLast: 5,
     paragraphs: [
-      "The Yealink MVC S40 is a premium Microsoft Teams Rooms system that brings stunning visuals and engaging audio to small and medium meeting spaces.",
-      "GS IT demos it in your own room first, then installs, configures and supports it after go-live.",
+      "The Yealink MVC S40 is a Microsoft Teams Rooms system that brings dual 48 MP video and 6 m voice pickup to small and medium meeting spaces.",
+      "Before handover, GS IT sets up the Teams Rooms resource account, mounts the SmartVision 40 and trains your team on the MTouch E2.",
     ],
     image: "/assets/images/yealink/products/yealink-mvcs40/overview.jpg",
     alt: "Yealink MVC S40 in a meeting room",
@@ -91,7 +90,7 @@ export const mvcs40: YealinkProductData = {
     tag: "Specifications",
     heading: "MVC S40\n technical specifications",
     highlightLast: 2,
-    subhead: "Open a group to see the details.",
+    subhead: "Each part of the kit has its own group, from the MCore Pro to the SmartVision 40. Open one for its details.",
     columns: [
       [
         {
@@ -106,7 +105,7 @@ export const mvcs40: YealinkProductData = {
             { value: "EDID" },
             { label: "Wi-Fi", value: "IEEE 802.11 a/b/g/n/ac/ax" },
             { label: "Bluetooth", value: "BT 5.2" },
-            { value: "1 x Yealink MTouch port (RJ45), connect to MTouch Plus / MTouch E2" },
+            { value: "1 x Yealink MTouch port (RJ45), connect to MTouch E2" },
             { value: "4 x USB 3.0 Type-A" },
             { value: "1 x 10/100/1000M Ethernet port" },
             { value: "1 x Power port" },
@@ -148,7 +147,7 @@ export const mvcs40: YealinkProductData = {
             { value: "1x HDMI-out" },
             { value: "Built-in Wi-Fi" },
             { value: "Support IntelliFocus" },
-            { value: "Support Multi-Stream IntelliFrame (Only for Microsoft Teams Room)" },
+            { value: "Support Multi-Stream IntelliFrame (Only for Microsoft Teams Rooms)" },
             { value: "Support Video Fence" },
             { value: "Support 2x expansion microphone" },
           ],
@@ -160,7 +159,7 @@ export const mvcs40: YealinkProductData = {
           rows: [
             { value: "Windows 11 IoT Enterprise X64" },
             { value: "Windows 11 IoT Enterprise License" },
-            { value: "Microsoft Teams Rooms App, support Skype for Business on-premise/online and Teams meetings" },
+            { value: "Microsoft Teams Rooms App" },
             { value: "Yealink RoomConnect" },
           ],
         },
@@ -178,7 +177,7 @@ export const mvcs40: YealinkProductData = {
             { value: "Operating humidity：10~95%" },
             { value: "Operating temperature：0~40°C" },
             {
-              value: "The Yealink MVC S40 delivers exceptional video quality with its dual 48MP cameras. AI features like automatic framing and speaker tracking create a natural, engaging meeting experience. Background noise and echoes are eliminated, ensuring everyone can hear and be heard without distractions. Easy installation, content sharing, and remote management make the MVC S40 a compelling choice for modern meeting rooms that want the very best in video conferencing technology.",
+              value: "The Yealink MVC S40 delivers sharp video with its dual 48 MP cameras. AI framing and speaker tracking keep the right people in shot, while noise and echo reduction keep voices clear. Simple installation, content sharing and remote management make it a strong choice for small and medium meeting rooms.",
             },
           ],
         },
@@ -193,11 +192,11 @@ export const mvcs40: YealinkProductData = {
     faqData: [
       {
         question: "What distinguishes the Yealink MVC S40 camera tracking system from others?",
-        answer: ". It provides IntelliFocus, Multi-stream IntelliFrame, and Video Fence features for an engaging and smooth video conference experience, in addition to standard automatic framing and speaker tracking capabilities.",
+        answer: "It provides IntelliFocus, Multi-stream IntelliFrame, and Video Fence features for an engaging and smooth video conference experience, in addition to standard automatic framing and speaker tracking capabilities.",
       },
       {
         question: "Does the Yealink MVC S40 support BYOD functionality?",
-        answer: "Yes, the user can switch to wireless BYOD with good stability by simply plugging in WPP30 to their peripherals.",
+        answer: "The MVC S40 runs Teams Rooms natively. Laptop content can be shared to the room display over HDMI, or wirelessly with an optional WPP30 pod. Running another platform on the room's camera and audio requires an optional BYOD extender.",
       },
       {
         question: "Is setup faster with Yealink MVC S40?",
@@ -221,7 +220,7 @@ export const mvcs40: YealinkProductData = {
     tag: "Related products",
     heading: "Compare with\n other Yealink systems",
     highlightLast: 3,
-    subhead: "Nearby room sizes in the Yealink Teams Rooms range.",
+    subhead: "Compare the MVC S40 with standalone MeetingBars, the MVC S50 and the DeskVision A24 for personal desks.",
     linkLabel: "View product",
     items: [
       {
@@ -256,5 +255,5 @@ export const mvcs40: YealinkProductData = {
       },
     ],
   },
-  enquiry: { text: "Share your details and a GS IT specialist will contact you about the MVC S40, availability and an on-site demo." },
+  enquiry: { text: "Planning an MVC S40 room? Send your details for a quote on the complete kit or a demo in your own space." },
 };

@@ -20,11 +20,11 @@ export const w59rPro: YealinkProductData = {
       { src: "/assets/images/yealink/ip-phones/w59r-pro/gallery-4.webp", alt: "Yealink W59R Pro, image 4" },
     ],
     tag: "Ruggedized DECT handset",
-    heading: "Yealink W59R Pro\n ruggedized DECT handset",
+    heading: "Yealink W59R Pro\n Ruggedized DECT handset",
     highlightLast: 3,
     description: "An IP67 ruggedized DECT handset with Bluetooth 5.2, vibration and safety alarms, for the W70B base and W75, W80 and W90 multi-cell systems.",
     pills: ["In stock", "DECT", "IP67"],
-    meta: [{ label: "Brand", value: "Yealink" }, { label: "Model", value: "W59R Pro" }, { label: "Warranty", value: "Yealink manufacturer warranty" }],
+    meta: [{ label: "Brand", value: "Yealink" }, { label: "Model", value: "W59R Pro" }, { label: "Warranty", value: "Yealink limited hardware warranty" }],
     aboutTitle: "About this item",
     about: [
       { label: "Rugged", text: "IP67, 2 m drop protection, antibacterial and disinfectant-resistant." },
@@ -36,46 +36,46 @@ export const w59rPro: YealinkProductData = {
     },
   featuresData: {
     tag: "Features",
-    heading: "Key features of the\n W59R Pro",
+    heading: "Key Features of the\n W59R Pro",
     highlightLast: 2,
-    subhead: "What the W59R Pro brings to your phone system.",
+    subhead: "A rugged handset that keeps staff connected in demanding workplaces and lets them call for help when they need it.",
     data: [
       {
         icon: "ShieldCheck",
-        title: "IP67 ruggedized",
+        title: "IP67 Ruggedized",
         description: "Dust-tight and water-resistant to 1 m for 30 minutes, with protection against drops of up to 2 m.",
       },
       {
         icon: "ShieldPlus",
-        title: "Antibacterial design",
+        title: "Antibacterial Design",
         description: "Scratch-resistant, antibacterial and disinfectant-resistant housing for healthcare and food sites.",
       },
       {
         icon: "Siren",
-        title: "Safety alarms",
+        title: "Safety Alarms",
         description: "Push-button, no-movement, man-down and running alarms, with an integrated G-sensor.",
       },
-      { icon: "Bluetooth", title: "Bluetooth 5.2", description: "Use a Bluetooth headset when hands need to stay free." },
-      { icon: "RadioTower", title: "Roaming and handover", description: "Moves calls between bases in W75, W80 and W90 multi-cell systems." },
-      { icon: "Monitor", title: "2.4-inch colour screen", description: "240 × 320 TFT colour screen with a backlit keypad and side keys." },
+      { icon: "Bluetooth", title: "Bluetooth 5.2", description: "Pair a Bluetooth 5.2 headset so staff can keep both hands free while working on calls." },
+      { icon: "RadioTower", title: "Roaming & Handover", description: "Moves calls between bases in W75, W80 and W90 multi-cell systems." },
+      { icon: "Monitor", title: "2.4-Inch Color Screen", description: "240 × 320 TFT color screen with a backlit keypad and side keys." },
     ],
   },
   storyData: {
     tag: "Overview",
-    heading: "A handset that\n keeps up with the job",
+    heading: "A Rugged Handset for\n Industrial Workplaces",
     highlightLast: 5,
     paragraphs: [
       "The W59R Pro is the Yealink handset for harsh workplaces. It adds to an existing W70B single-cell or W75, W80 or W90 multi-cell DECT system, so staff in warehouses, factories and hospitals get a rugged handset with safety alarms and Bluetooth.",
-      "GS IT demos it at your office first, then installs, configures and supports it after go-live.",
+      "GS IT registers new handsets to your base and tests every alarm before handover.",
     ],
     image: "/assets/images/yealink/ip-phones/w59r-pro/overview.webp",
     alt: "Yealink W59R Pro",
   },
   specsData: {
     tag: "Specifications",
-    heading: "W59R Pro\n technical specifications",
+    heading: "W59R Pro\n Technical Specifications",
     highlightLast: 2,
-    subhead: "Open a group to see the details.",
+    subhead: "The W59R Pro handset's durability ratings, battery life and Bluetooth details, from the Yealink datasheet.",
     columns: [
       [
         {
@@ -184,7 +184,7 @@ export const w59rPro: YealinkProductData = {
   },
   faqHeaderData: {
     tag: "FAQs",
-    heading: "W59R Pro\n questions answered",
+    heading: "W59R Pro\n Questions Answered",
     highlightLast: 2,
     faqData: [
       {
@@ -211,9 +211,9 @@ export const w59rPro: YealinkProductData = {
   },
   relatedData: {
     tag: "Related products",
-    heading: "Compare with\n other new Yealink phones",
+    heading: "Compare with\n Other New Yealink Phones",
     highlightLast: 4,
-    subhead: "Other new phones in the Yealink IP phone range.",
+    subhead: "More new Yealink phones for sites that need both mobile handsets and fixed desk positions.",
     linkLabel: "View product",
     items: [
       { title: "W79P Pro", image: "/assets/images/yealink/ip-phones/w79p-pro/gallery-1.webp", href: "/yealink/ip-phone/w79p-pro" },
@@ -221,7 +221,9 @@ export const w59rPro: YealinkProductData = {
       { title: "SIP-T73U", image: "/assets/images/yealink/ip-phones/sip-t73u/gallery-1.webp", href: "/yealink/ip-phone/sip-t73u" },
       { title: "SIP-T73W", image: "/assets/images/yealink/ip-phones/sip-t73w/gallery-1.webp", href: "/yealink/ip-phone/sip-t73w" },
       { title: "SIP-T74U", image: "/assets/images/yealink/ip-phones/sip-t74u/gallery-1.webp", href: "/yealink/ip-phone/sip-t74u" },
+      { title: "SIP-T74W", image: "/assets/images/yealink/ip-phones/sip-t74w/gallery-1.webp", href: "/yealink/ip-phone/sip-t74w" },
     ],
   },
-  enquiry: { text: "Share your details and a GS IT specialist will contact you about the W59R Pro, availability and a demo at your office." },
+  enquiry: { text: "Adding handsets to an existing base? Share your base model and quantity, and we will confirm W59R Pro compatibility." },
+  footNote: "Yealink is a trademark of Yealink Network Technology Co., Ltd.",
 };

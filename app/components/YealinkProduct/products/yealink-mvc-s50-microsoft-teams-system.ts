@@ -6,12 +6,12 @@ export const mvcS50MicrosoftTeamsSystem: YealinkProductData = {
   slug: "yealink-mvc-s50-microsoft-teams-system",
   seo: {
     title: "Yealink MVC S50 Microsoft Teams Rooms System Dubai | GS IT",
-    description: "A Microsoft Teams Rooms system pairing the MeetingBar A50 with an MCore 4 mini-PC, MTouch Plus panel and RoomSensor, for small to medium rooms.",
+    description: "Built on the MeetingBar A50, with its triple 50 MP camera and 16-mic array, this Teams Rooms system covers medium to large rooms.",
   },
   name: "Yealink MVC S50",
-  sku: "S50-C5U",
+  sku: "MVC S50-C5U",
   image: "/assets/images/yealink/mvc-s50.png",
-  listing: {  disable: false, order: 70, tag: "Teams Rooms on Windows", text: "AI-driven Teams Rooms system for small and medium rooms.", platforms: ["teams"], rooms: ["small", "medium"] },
+  listing: {  disable: false, order: 70, tag: "Teams Rooms on Windows", text: "Teams Rooms kit with the A50 bar for medium to large rooms.", platforms: ["teams"], rooms: ["medium","large"] },
   heroData: {
     crumbs: [...storeCrumbs, { label: "MVC S50" }],
     gallery: [
@@ -22,19 +22,19 @@ export const mvcS50MicrosoftTeamsSystem: YealinkProductData = {
       { src: "/assets/images/yealink/products/yealink-mvc-s50-microsoft-teams-system/gallery-5.png", alt: "Yealink MVC S50, image 5" },
     ],
     tag: "Microsoft Teams Rooms on Windows",
-    heading: "Yealink MVC S50\n Teams Rooms system for small to medium rooms",
+    heading: "Yealink MVC S50\n Teams Rooms system for medium to large rooms",
     highlightLast: 8,
-    description: "A Microsoft Teams Rooms system pairing the MeetingBar A50 with an MCore 4 mini-PC, MTouch Plus panel and RoomSensor, for small to medium rooms.",
-    pills: ["In stock", "Teams certified", "Small to medium rooms"],
+    description: "Built on the MeetingBar A50, with its triple 50 MP camera and 16-mic array, this Teams Rooms system covers medium to large rooms.",
+    pills: ["In stock", "Teams certified", "Medium to large rooms"],
     meta: [
       { label: "Brand", value: "Yealink" },
       { label: "Model", value: "MVC S50" },
-      { label: "Part number", value: "S50-C5U" },
-      { label: "Warranty", value: "Standard 2-year warranty" },
+      { label: "Part number", value: "MVC S50-C5U" },
+      { label: "Warranty", value: "2-year limited hardware warranty" },
     ],
     aboutTitle: "About this item",
     about: [
-      { label: "Room coverage", text: "small to medium meeting spaces." },
+      { label: "Room coverage", text: "medium to large meeting spaces of 10 to 20 people." },
       { label: "Camera", text: "triple 50 MP array with wide and telephoto lenses and AI auto framing." },
       { label: "Video intelligence", text: "IntelliFocus and multi-stream auto framing." },
       { label: "Performance", text: "Intel Core Ultra 5 processor in the MCore 4 mini-PC." },
@@ -46,10 +46,10 @@ export const mvcS50MicrosoftTeamsSystem: YealinkProductData = {
     tag: "Package content",
     heading: "What comes\n in the box",
     highlightLast: 3,
-    subhead: "The MVC S50 package as supplied by GS IT. Optional items depend on the part number ordered.",
+    subhead: "Four components arrive together: the MeetingBar A50, an MCore 4 mini-PC, the MTouch Plus panel and a RoomSensor.",
     items: [
       { image: "/assets/images/yealink/products/yealink-mvc-s50-microsoft-teams-system/box-1.png", title: "MCore 4" },
-      { image: "/assets/images/yealink/products/yealink-mvc-s50-microsoft-teams-system/box-2.png", title: "MTouch plus" },
+      { image: "/assets/images/yealink/products/yealink-mvc-s50-microsoft-teams-system/box-2.png", title: "MTouch Plus" },
       { image: "/assets/images/yealink/products/yealink-mvc-s50-microsoft-teams-system/box-3.png", title: "RoomSensor" },
       { image: "/assets/images/yealink/products/yealink-mvc-s50-microsoft-teams-system/box-4.png", title: "MeetingBar A50" },
     ],
@@ -58,7 +58,7 @@ export const mvcS50MicrosoftTeamsSystem: YealinkProductData = {
     tag: "Features",
     heading: "Key features of the\n MVC S50",
     highlightLast: 2,
-    subhead: "What the MVC S50 does in the room.",
+    subhead: "In larger rooms, participants at the far end of the table are seen and heard as clearly as those nearest the screen.",
     data: [
       {
         icon: "Camera",
@@ -68,7 +68,7 @@ export const mvcS50MicrosoftTeamsSystem: YealinkProductData = {
       {
         icon: "ScanFace",
         title: "Advanced AI Video Intelligence",
-        description: "IntelliFocus, speaker framing, multi-stream output for smarter video conferencing.",
+        description: "IntelliFocus, speaker tracking and multi-stream framing keep the person talking in view.",
       },
       { icon: "Mic", title: "16-Mic MEMS Audio Array", description: "AI-enhanced array delivers clear pickup and noise suppression across rooms." },
       {
@@ -81,18 +81,18 @@ export const mvcS50MicrosoftTeamsSystem: YealinkProductData = {
         title: "MTouch Plus Touch Console",
         description: "11.6-inch touchscreen with intuitive controls and one-touch meeting start.",
       },
-      { icon: "Cast", title: "Flexible Content Sharing", description: "Supports wired HDMI/USB-C and optional wireless content sharing." },
+      { icon: "Cast", title: "Flexible Content Sharing", description: "Share over wired HDMI or USB-C, or add an optional wireless pod for cable-free sharing." },
       { icon: "Users", title: "Native Microsoft Teams Rooms Support", description: "Preloaded Teams Rooms software for meeting control and joining." },
       { icon: "Settings", title: "Easy Deployment and Management", description: "Simple cabling and remote device management for efficient setup." },
     ],
   },
   storyData: {
     tag: "Overview",
-    heading: "AI-powered Teams Rooms\n for small and medium rooms",
+    heading: "AI-Powered Teams Rooms\n for Medium and Large Rooms",
     highlightLast: 5,
     paragraphs: [
-      "The Yealink MVC S50 is designed for small to medium meeting rooms. It is ideal for boardrooms, strategy discussions, training sessions, and hybrid collaboration environments where professional communication is critical. Its purpose is to deliver a native Microsoft Teams Rooms experience with intelligent triple-camera tracking, premium audio clarity, and content sharing. The system ensures that every participant is clearly seen and heard, enhancing engagement, productivity, and overall meeting efficiency.",
-      "GS IT demos it in your own room first, then installs, configures and supports it after go-live.",
+      "The Yealink MVC S50 is designed for medium to large meeting rooms. It is ideal for boardrooms, strategy discussions, training sessions, and hybrid collaboration environments where professional communication is critical. It delivers a native Microsoft Teams Rooms experience with intelligent triple-camera tracking, 16-mic audio pickup, and content sharing, so remote participants can see and hear everyone in the room. Wired HDMI and USB-C sharing, optional wireless sharing and remote management through Yealink's platform keep day-to-day running simple.",
+      "For rooms of 10 to 20 people, GS IT surveys seating and acoustics first, then positions the A50 and MTouch Plus to suit the table.",
     ],
     image: "/assets/images/yealink/products/yealink-mvc-s50-microsoft-teams-system/overview.jpg",
     alt: "Yealink MVC S50 in a meeting room",
@@ -101,7 +101,7 @@ export const mvcS50MicrosoftTeamsSystem: YealinkProductData = {
     tag: "Specifications",
     heading: "MVC S50\n technical specifications",
     highlightLast: 2,
-    subhead: "Open a group to see the details.",
+    subhead: "The MeetingBar A50, mini-PC, panel and sensor figures sit in separate groups. Open one to read its data.",
     columns: [
       [
         {
@@ -208,7 +208,7 @@ export const mvcS50MicrosoftTeamsSystem: YealinkProductData = {
             { label: "Operating temperature", value: "0°C-40°C" },
             { label: "Operating humidity", value: "10%-95%" },
             {
-              value: "Yealink MVC S50 is an all-in-one Microsoft Teams Rooms solution designed for small to medium meeting spaces, delivering powerful performance and truly engaging collaboration. Its AI-powered triple-camera system with IntelliFocus and speaker tracking ensures every participant is clearly seen and perfectly framed. Professional-grade, full-duplex audio captures voices with exceptional clarity. Powered by the MCore computing unit and controlled through the intuitive MTouch panel.",
+              value: "Yealink MVC S50 is an all-in-one Microsoft Teams Rooms solution designed for medium to large meeting spaces, delivering powerful performance and truly engaging collaboration. Its AI-powered triple-camera system with IntelliFocus and speaker tracking ensures every participant is clearly seen and perfectly framed. Professional-grade, full-duplex audio captures voices with exceptional clarity. Powered by the MCore computing unit and controlled through the intuitive MTouch panel.",
             },
           ],
         },
@@ -222,11 +222,11 @@ export const mvcS50MicrosoftTeamsSystem: YealinkProductData = {
     faqData: [
       {
         question: "What is the Yealink MVC S50?",
-        answer: "The Yealink MVC S50 is a native Microsoft Teams Rooms solution designed for small to medium meeting spaces. It combines the MeetingBar A50, MCore 4 mini-PC, and MTouch Plus panel to deliver AI-powered video, premium audio, and intuitive room control. The system creates a hybrid collaboration experience for organizations seeking intelligent, enterprise-grade conferencing performance.",
+        answer: "The Yealink MVC S50 is a native Microsoft Teams Rooms solution designed for medium to large meeting spaces. It combines the MeetingBar A50, MCore 4 mini-PC, and MTouch Plus panel to deliver AI-powered video, premium audio, and intuitive room control. The system creates a hybrid collaboration experience for organizations seeking intelligent, enterprise-grade conferencing performance.",
       },
       {
         question: "What are the camera capabilities of the system?",
-        answer: "The system features the Yealink MVC S50 with a triple-camera architecture. It includes a 50MP wide-angle lens with 98° horizontal field of view and dual telephoto lenses. This setup enables intelligent auto-framing and precise speaker tracking, ensuring every participant remains clearly visible during meetings, even in larger boardroom environments.",
+        answer: "The MVC S50 uses a triple-camera system. It includes a 50MP wide-angle lens with 98° horizontal field of view and dual telephoto lenses. This setup enables intelligent auto-framing and precise speaker tracking, ensuring every participant remains clearly visible during meetings, even in larger boardroom environments.",
       },
       {
         question: "Does the MVC S50 support AI-driven video features?",
@@ -246,7 +246,7 @@ export const mvcS50MicrosoftTeamsSystem: YealinkProductData = {
       },
       {
         question: "What room size is ideal for the MVC S50?",
-        answer: "The MVC S50 is ideal for small to medium meeting rooms. Its triple-camera system and expandable audio coverage ensure clear visibility and voice capture across wider seating layouts, making it suitable for boardrooms, executive spaces, and collaborative training environments.",
+        answer: "The MVC S50 is ideal for medium to large meeting rooms of 10 to 20 people. Its triple-camera system and expandable audio coverage ensure clear visibility and voice capture across wider seating layouts, making it suitable for boardrooms, executive spaces, and collaborative training environments.",
       },
       {
         question: "How does the Yealink MVC S50 simplify meeting room installation?",
@@ -254,7 +254,7 @@ export const mvcS50MicrosoftTeamsSystem: YealinkProductData = {
       },
       {
         question: "Does the Yealink MVC S50 support dual display functionality?",
-        answer: "Yes, the MVC S50 supports dual-screen output, enabling one display for shared content and another for participant video feeds. This improves meeting clarity and engagement by separating visual elements. GS IT assists organizations in configuring optimal display setups, ensuring enhanced collaboration and professional conferencing experience in small and medium meeting environments.",
+        answer: "Yes, the MVC S50 supports dual-screen output, enabling one display for shared content and another for participant video feeds. This improves meeting clarity and engagement by separating visual elements. GS IT assists organizations in configuring optimal display setups, ensuring enhanced collaboration and professional conferencing experience in medium and large meeting environments.",
       },
       {
         question: "Can I see the MVC S50 before buying?",
@@ -266,7 +266,7 @@ export const mvcS50MicrosoftTeamsSystem: YealinkProductData = {
     tag: "Related products",
     heading: "Compare with\n other Yealink systems",
     highlightLast: 3,
-    subhead: "Nearby room sizes in the Yealink Teams Rooms range.",
+    subhead: "Other Teams Rooms options, from the A25 and MVC S40 for smaller rooms to the MVC S60 center-of-table system.",
     linkLabel: "View product",
     items: [
       {
@@ -293,5 +293,5 @@ export const mvcS50MicrosoftTeamsSystem: YealinkProductData = {
       },
     ],
   },
-  enquiry: { text: "Share your details and a GS IT specialist will contact you about the MVC S50, availability and an on-site demo." },
+  enquiry: { text: "Contact GS IT about the MVC S50 for your boardroom or training room, from current pricing to an on-site demo." },
 };

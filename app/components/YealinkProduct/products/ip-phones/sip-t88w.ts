@@ -18,11 +18,11 @@ export const sipT88w: YealinkProductData = {
       { src: "/assets/images/yealink/ip-phones/sip-t88w/gallery-2.webp", alt: "Yealink SIP-T88W, image 2" },
     ],
     tag: "Smart business phone",
-    heading: "Yealink SIP-T88W\n smart business phone",
+    heading: "Yealink SIP-T88W\n Smart business phone",
     highlightLast: 3,
     description: "An Android 13 business phone with a 7-inch adjustable touch screen, corded HD handset, Wi-Fi 6 and Bluetooth 5.0, with the BTH88 Bluetooth handset available as an option.",
     pills: ["In stock", "T8 series", "7-inch touch"],
-    meta: [{ label: "Brand", value: "Yealink" }, { label: "Model", value: "SIP-T88W" }, { label: "Warranty", value: "Yealink manufacturer warranty" }],
+    meta: [{ label: "Brand", value: "Yealink" }, { label: "Model", value: "SIP-T88W" }, { label: "Warranty", value: "Yealink limited hardware warranty" }],
     aboutTitle: "About this item",
     about: [
       { label: "Display", text: "7-inch 1024 × 600 adjustable touch screen." },
@@ -34,54 +34,54 @@ export const sipT88w: YealinkProductData = {
     },
   featuresData: {
     tag: "Features",
-    heading: "Key features of the\n SIP-T88W",
+    heading: "Key Features of the\n SIP-T88W",
     highlightLast: 1,
-    subhead: "What the SIP-T88W brings to your phone system.",
+    subhead: "Users at the desk get a phone that works like a smartphone, with business apps on the same screen as their calls.",
     data: [
       {
         icon: "TabletSmartphone",
-        title: "7-inch adjustable touch screen",
-        description: "1024 × 600 capacitive touch screen that tilts up to 30° for a comfortable viewing angle.",
+        title: "7-Inch Adjustable Touch Screen",
+        description: "The adjustable 7-inch touch screen runs the Android 13 interface at 1024 × 600, tilting up to 30°.",
       },
       {
         icon: "Bluetooth",
-        title: "BTH88 Bluetooth handset (optional)",
-        description: "Walk away from the desk mid-call, up to 10 m, with up to 17 hours of talk time and 46 hours of standby.",
+        title: "BTH88 Bluetooth Handset (Optional)",
+        description: "Add the BTH88 later to take calls up to 10 m from the desk, with 17 hours of talk time and 46 hours of standby.",
       },
       {
         icon: "Smartphone",
         title: "Android 13",
-        description: "Install Android apps alongside the phone, with Yealink's SDK for custom applications.",
+        description: "Install Android apps on the phone itself, or build custom applications with Yealink's SDK.",
       },
       {
         icon: "ShieldCheck",
-        title: "TEE hardware encryption",
-        description: "Trusted Execution Environment protects stored data, with secure boot and firmware signing.",
+        title: "TEE Hardware Encryption",
+        description: "A Trusted Execution Environment, secure boot and firmware signing keep the phone and its data secure.",
       },
-      { icon: "Wifi", title: "Wi-Fi 6 and Bluetooth 5.0", description: "Dual-band 2.4/5 GHz Wi-Fi and Bluetooth for headsets and mobile phones." },
+      { icon: "Wifi", title: "Wi-Fi 6 & Bluetooth 5.0", description: "Dual-band Wi-Fi 6 connects desks without a network point (with a power adapter), and Bluetooth 5.0 pairs headsets." },
       {
         icon: "LayoutGrid",
-        title: "84 DSS keys, 3 expansion modules",
-        description: "16 VoIP accounts, 84 one-touch DSS keys and up to three EXP55 colour expansion modules.",
+        title: "84 DSS Keys, 3 Expansion Modules",
+        description: "Manage up to 16 VoIP accounts and 84 DSS keys, expandable with up to three EXP55 color modules.",
       },
     ],
   },
   storyData: {
     tag: "Overview",
-    heading: "A smart desk phone\n for business professionals",
+    heading: "A Smart Desk Phone\n for Business Professionals",
     highlightLast: 3,
     paragraphs: [
       "The SIP-T88W brings the T88 series Android 13 platform and 7-inch touch screen to a corded desk phone. Add the optional BTH88 Bluetooth handset later if a user needs to move around on calls.",
-      "GS IT demos it at your office first, then installs, configures and supports it after go-live.",
+      "GS IT registers each T88W on your phone system and sets up its Android apps before handover.",
     ],
     image: "/assets/images/yealink/ip-phones/sip-t88w/gallery-2.webp",
     alt: "Yealink SIP-T88W",
   },
   specsData: {
     tag: "Specifications",
-    heading: "SIP-T88W\n technical specifications",
+    heading: "SIP-T88W\n Technical Specifications",
     highlightLast: 2,
-    subhead: "Open a group to see the details.",
+    subhead: "Yealink's published values for the T88W, covering its display, handset, network and power.",
     columns: [
       [
         {
@@ -102,7 +102,7 @@ export const sipT88w: YealinkProductData = {
           ],
         },
         {
-          title: "Display and Indicator",
+          title: "Display & Indicator",
           rows: [
             { label: "LCD screen", value: "7\" 1024 x 600 capacitive adjustable touch screen; Vertical tilt angle adjustable: 30°" },
             { value: "5 points multi-touch surface" },
@@ -149,7 +149,7 @@ export const sipT88w: YealinkProductData = {
           ],
         },
         {
-          title: "Android-bundled Applications",
+          title: "Android-Bundled Applications",
           rows: [
             { value: "FileManager/Email/Calendar/Camera/Gallery/Recorder/Calculator/Browser/Message" },
             { value: "Third-party Android application support" },
@@ -226,7 +226,7 @@ export const sipT88w: YealinkProductData = {
           ],
         },
         {
-          title: "Network and Security",
+          title: "Network & Security",
           rows: [
             { value: "IPv4/IPv6" },
             { value: "SIP v1 (RFC2543), v2 (RFC3261)" },
@@ -270,7 +270,7 @@ export const sipT88w: YealinkProductData = {
   },
   faqHeaderData: {
     tag: "FAQs",
-    heading: "SIP-T88W\n questions answered",
+    heading: "SIP-T88W\n Questions Answered",
     highlightLast: 2,
     faqData: [
       {
@@ -301,9 +301,9 @@ export const sipT88w: YealinkProductData = {
   },
   relatedData: {
     tag: "Related products",
-    heading: "Compare with\n other new Yealink phones",
+    heading: "Compare with\n Other New Yealink Phones",
     highlightLast: 4,
-    subhead: "Other new phones in the Yealink IP phone range.",
+    subhead: "The new Yealink phone range includes models for different users and working styles, shown below.",
     linkLabel: "View product",
     items: [
       { title: "SIP-T87W", image: "/assets/images/yealink/ip-phones/sip-t87w/gallery-1.webp", href: "/yealink/ip-phone/sip-t87w" },
@@ -314,5 +314,6 @@ export const sipT88w: YealinkProductData = {
       { title: "SIP-T74W", image: "/assets/images/yealink/ip-phones/sip-t74w/gallery-1.webp", href: "/yealink/ip-phone/sip-t74w" },
     ],
   },
-  enquiry: { text: "Share your details and a GS IT specialist will contact you about the SIP-T88W, availability and a demo at your office." },
+  enquiry: { text: "Planning a flagship desk rollout? Share the user count and phone system, and we will quote the T88W with delivery times." },
+  footNote: "Yealink is a trademark of Yealink Network Technology Co., Ltd. Android is a trademark of Google LLC.",
 };

@@ -9,6 +9,7 @@ export interface ctatype {
   title?: string;
   description?: string;
   button: string;
+  href?: string; // where the button goes
   background?: string; 
 }
 export interface roomreadingtype {

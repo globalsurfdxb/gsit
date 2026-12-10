@@ -6,11 +6,11 @@ export const sipT73u: YealinkProductData = {
   slug: "sip-t73u",
   seo: {
     title: "Yealink SIP-T73U IP Phone Dubai | Business SIP Phone | GS IT",
-    description: "An all-in-one business phone with a 2.8-inch colour screen, 8 LED line keys, 12 SIP accounts and a USB port for headsets, recording or Wi-Fi.",
+    description: "An all-in-one business phone with a 2.8-inch color screen, 8 LED line keys, 12 SIP accounts and a USB port for headsets, recording or Wi-Fi.",
   },
   name: "Yealink SIP-T73U",
   image: "/assets/images/yealink/ip-phones/sip-t73u/gallery-1.webp",
-  phoneListing: { disable: false, order: 100, series: "t7", features: [], tag: "T7 series", text: "2.8-inch colour business phone with 12 SIP accounts.", pills: ["2.8-inch colour", "USB"], bestFor: "everyday desks" },
+  phoneListing: { disable: false, order: 100, series: "t7", features: [], tag: "T7 series", text: "2.8-inch color business phone with a USB port for Wi-Fi or Bluetooth dongles.", pills: ["2.8-inch color", "USB"], bestFor: "everyday desks" },
   heroData: {
     crumbs: [...ipPhoneCrumbs, { label: "SIP-T73U" }],
     gallery: [
@@ -18,14 +18,14 @@ export const sipT73u: YealinkProductData = {
       { src: "/assets/images/yealink/ip-phones/sip-t73u/gallery-2.webp", alt: "Yealink SIP-T73U, image 2" },
     ],
     tag: "T7 series SIP phone",
-    heading: "Yealink SIP-T73U\n all-in-one business phone",
+    heading: "Yealink SIP-T73U\n All-in-one business phone",
     highlightLast: 3,
-    description: "An all-in-one business phone with a 2.8-inch colour screen, 8 LED line keys, 12 SIP accounts and a USB port for headsets, recording or Wi-Fi.",
-    pills: ["In stock", "T7 series", "2.8-inch colour"],
-    meta: [{ label: "Brand", value: "Yealink" }, { label: "Model", value: "SIP-T73U" }, { label: "Warranty", value: "Yealink manufacturer warranty" }],
+    description: "An all-in-one business phone with a 2.8-inch color screen, 8 LED line keys, 12 SIP accounts and a USB port for headsets, recording or Wi-Fi.",
+    pills: ["In stock", "T7 series", "2.8-inch color"],
+    meta: [{ label: "Brand", value: "Yealink" }, { label: "Model", value: "SIP-T73U" }, { label: "Warranty", value: "Yealink limited hardware warranty" }],
     aboutTitle: "About this item",
     about: [
-      { label: "Display", text: "2.8-inch 320 × 240 colour screen." },
+      { label: "Display", text: "2.8-inch 320 × 240 color screen." },
       { label: "Lines", text: "12 SIP accounts, 8 LED line keys." },
       { label: "Ports", text: "dual Gigabit Ethernet and USB 2.0." },
       { label: "Security", text: "TEE hardware encryption, dual firmware images." },
@@ -34,50 +34,50 @@ export const sipT73u: YealinkProductData = {
   },
   featuresData: {
     tag: "Features",
-    heading: "Key features of the\n SIP-T73U",
+    heading: "Key Features of the\n SIP-T73U",
     highlightLast: 1,
-    subhead: "What the SIP-T73U brings to your phone system.",
+    subhead: "A straightforward wired phone for everyday desks that is simple to deploy in large numbers and easy to keep secure.",
     data: [
-      { icon: "Monitor", title: "2.8-inch colour screen", description: "320 × 240 backlit colour display." },
-      { icon: "LayoutGrid", title: "8 LED line keys", description: "Up to 40 DSS keys over five pages, expandable with colour expansion modules." },
+      { icon: "Monitor", title: "2.8-Inch Color Screen", description: "Backlit 320 × 240 color screen that keeps call details readable on any desk." },
+      { icon: "LayoutGrid", title: "8 LED Line Keys", description: "Eight LED line keys cover up to 40 DSS keys over five pages, with EXP55 modules for more." },
       {
         icon: "AudioLines",
-        title: "Ultra-HD voice",
-        description: "HD handset and speaker with Acoustic Shield and AI noise cancellation, plus a hearing aid compatible handset.",
+        title: "Ultra-HD Voice",
+        description: "Clear HD audio on handset and speakerphone, with Acoustic Shield and a hearing aid compatible handset.",
       },
       {
         icon: "Usb",
-        title: "Wi-Fi and Bluetooth via USB dongles",
-        description: "Add Wi-Fi with the WF50 dongle and Bluetooth with the BT51 dongle over USB.",
+        title: "Wi-Fi & Bluetooth via USB Dongles",
+        description: "Plug in a WF50 for Wi-Fi or a BT51 for Bluetooth headsets, only on the desks that need them.",
       },
       {
         icon: "ShieldCheck",
-        title: "TEE hardware encryption",
-        description: "TEE hardware encryption, dual firmware images and a Security Center for privacy control.",
+        title: "TEE Hardware Encryption",
+        description: "Hardware encryption, dual firmware images and a Security Center for privacy settings keep each phone secure.",
       },
       {
         icon: "Cable",
-        title: "Gigabit PoE and expansion",
-        description: "Dual-port Gigabit Ethernet with PoE, and up to three EXP55 colour expansion modules.",
+        title: "Gigabit PoE",
+        description: "One PoE cable powers the phone and connects the PC through its second Gigabit port.",
       },
     ],
   },
   storyData: {
     tag: "Overview",
-    heading: "Everyday calling\n for every desk",
+    heading: "A Compact Phone\n for Wired Desks",
     highlightLast: 3,
     paragraphs: [
-      "The SIP-T73U is the wired version of the T73, for desks with a network point. Its USB port adds a USB headset, call recording, or Wi-Fi through the WF50 dongle.",
-      "GS IT demos it at your office first, then installs, configures and supports it after go-live.",
+      "The SIP-T73U is the T73 without built-in wireless, for desks with a network point. Its USB port adds a USB headset, call recording, or Wi-Fi and Bluetooth through Yealink dongles.",
+      "Large T73U rollouts are provisioned through Yealink RPS with minimal desk setup.",
     ],
     image: "/assets/images/yealink/ip-phones/sip-t73u/overview.webp",
     alt: "Yealink SIP-T73U",
   },
   specsData: {
     tag: "Specifications",
-    heading: "SIP-T73U\n technical specifications",
+    heading: "SIP-T73U\n Technical Specifications",
     highlightLast: 2,
-    subhead: "Open a group to see the details.",
+    subhead: "T73U specifications for comparing T7 series models or confirming requirements before a larger order.",
     columns: [
       [
         {
@@ -157,7 +157,7 @@ export const sipT73u: YealinkProductData = {
           ],
         },
         {
-          title: "Display and Indicator",
+          title: "Display & Indicator",
           rows: [
             { value: "LED for call and message waiting indication" },
             { value: "Account status information red and green dual color indicator light" },
@@ -171,7 +171,7 @@ export const sipT73u: YealinkProductData = {
       ],
       [
         {
-          title: "Feature keys",
+          title: "Feature Keys",
           rows: [
             { value: "8 line keys with LED keys (up to 40 DSS keys, 5 pages )" },
             { label: "4 touch buttons", value: "message, headset, mute, pagination(mute/headset/pagination button with indicator light)" },
@@ -214,7 +214,7 @@ export const sipT73u: YealinkProductData = {
           ],
         },
         {
-          title: "Network and Security",
+          title: "Network & Security",
           rows: [
             { value: "IPv4/IPv6" },
             { value: "SIP v1 (RFC2543), v2 (RFC3261)" },
@@ -274,10 +274,10 @@ export const sipT73u: YealinkProductData = {
   },
   faqHeaderData: {
     tag: "FAQs",
-    heading: "SIP-T73U\n questions answered",
+    heading: "SIP-T73U\n Questions Answered",
     highlightLast: 2,
     faqData: [
-      { question: "What screen does the Yealink SIP-T73U have?", answer: "A 2.8-inch 320 × 240 backlit colour screen." },
+      { question: "What screen does the Yealink SIP-T73U have?", answer: "A 2.8-inch 320 × 240 backlit color screen." },
       { question: "How many accounts does the SIP-T73U support?", answer: "Up to 12 VoIP accounts, with 5-way conferencing." },
       {
         question: "Does the SIP-T73U have Wi-Fi and Bluetooth?",
@@ -299,9 +299,9 @@ export const sipT73u: YealinkProductData = {
   },
   relatedData: {
     tag: "Related products",
-    heading: "Compare with\n other new Yealink phones",
+    heading: "Compare with\n Other New Yealink Phones",
     highlightLast: 4,
-    subhead: "Other new phones in the Yealink IP phone range.",
+    subhead: "Other recent Yealink phones that may suit the different desks and users in your office.",
     linkLabel: "View product",
     items: [
       { title: "SIP-T31W", image: "/assets/images/yealink/ip-phones/sip-t31w/gallery-1.webp", href: "/yealink/ip-phone/sip-t31w" },
@@ -312,5 +312,6 @@ export const sipT73u: YealinkProductData = {
       { title: "SIP-T74W", image: "/assets/images/yealink/ip-phones/sip-t74w/gallery-1.webp", href: "/yealink/ip-phone/sip-t74w" },
     ],
   },
-  enquiry: { text: "Share your details and a GS IT specialist will contact you about the SIP-T73U, availability and a demo at your office." },
+  enquiry: { text: "Ordering T73U phones in volume? Send us the quantity and we will reply with pricing, availability and a rollout plan." },
+  footNote: "Yealink is a trademark of Yealink Network Technology Co., Ltd.",
 };

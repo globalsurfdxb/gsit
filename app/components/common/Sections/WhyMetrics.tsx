@@ -1,4 +1,6 @@
 import SectionHeader from "@/app/components/common/Heading/SectionHeader";
+import { ServiceCard, type ServiceItem, type TextLink } from "./ServicesGrid";
+import { Linked } from "@/app/components/common/TextLinks";
 
 export interface WhyItem {
   value?: string; // optional: a point without a figure shows just its title and text
@@ -11,13 +13,16 @@ export interface WhyDataType {
   heading: string;
   highlightLast: number;
   subhead: string;
+  reasons?: ServiceItem[]; // optional icon cards above the figures (Barco partner page)
   data: WhyItem[];
+  columns?: 3 | 4; // figures per row on desktop (default 3)
+  related?: { text: string; links: TextLink[] }; // optional line of links under the figures
 }
 
 // Figures in a row, each with a blue rule on its left; also used under other sections
-export function WhyFigures({ items }: { items: WhyItem[] }) {
+export function WhyFigures({ items, columns = 3 }: { items: WhyItem[]; columns?: 3 | 4 }) {
   return (
-    <div className="mt-52 grid gap-3 lg:grid-cols-3">
+    <div className={`mt-52 grid gap-3 ${columns === 4 ? "md:grid-cols-2 lg:grid-cols-4" : "lg:grid-cols-3"}`}>
       {items.map((item, i) => (
         <div key={i} className="grid min-w-0 gap-1.5 border-l-2 border-primary py-1.5 pl-[18px]">
           {item.value && (
@@ -45,7 +50,19 @@ export default function WhyMetrics({ data, variant, subtitleClass }: Props) {
       <div className="container">
         <SectionHeader data={data} variant={variant} subtitleClass={subtitleClass} />
 
-        <WhyFigures items={data.data} />
+        {data.reasons && (
+          <div className="mt-52 grid gap-3 lg:grid-cols-3">
+            {data.reasons.map((r) => (
+              <ServiceCard key={r.title} item={r} />
+            ))}
+          </div>
+        )}
+        <WhyFigures items={data.data} columns={data.columns} />
+        {data.related && (
+          <p className="mt-5 text-[15px] text-paragraph">
+            <Linked value={data.related} />
+          </p>
+        )}
       </div>
     </section>
   );

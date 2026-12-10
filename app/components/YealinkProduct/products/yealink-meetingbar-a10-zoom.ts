@@ -6,7 +6,7 @@ export const meetingbarA10Zoom: YealinkProductData = {
   slug: "yealink-meetingbar-a10-zoom",
   seo: {
     title: "Buy Yealink MeetingBar A10 for Zoom Rooms in Dubai | GS IT",
-    description: "An all-in-one Android video bar for huddle and small rooms, running Zoom Rooms natively, supplied with the CTP18 touch console and WPP30 sharing pod.",
+    description: "Zoom Rooms runs directly on this Android video bar, with a 4K camera, 8-mic array and speaker sized for huddle and small rooms.",
   },
   name: "Yealink MeetingBar A10",
   image: "/assets/images/yealink/products/yealink-meetingbar-a10-zoom/gallery-1.png",
@@ -22,9 +22,9 @@ export const meetingbarA10Zoom: YealinkProductData = {
     tag: "Zoom Rooms appliance",
     heading: "Yealink MeetingBar A10\n for Zoom Rooms",
     highlightLast: 3,
-    description: "An all-in-one Android video bar for huddle and small rooms, running Zoom Rooms natively, supplied with the CTP18 touch console and WPP30 sharing pod.",
+    description: "Zoom Rooms runs directly on this Android video bar, with a 4K camera, 8-mic array and speaker sized for huddle and small rooms.",
     pills: ["In stock", "Zoom certified", "Huddle and small rooms"],
-    meta: [{ label: "Brand", value: "Yealink" }, { label: "Model", value: "MeetingBar A10" }, { label: "Warranty", value: "Standard 2-year warranty" }],
+    meta: [{ label: "Brand", value: "Yealink" }, { label: "Model", value: "MeetingBar A10" }, { label: "Warranty", value: "2-year limited hardware warranty" }],
     aboutTitle: "About this item",
     about: [
       { label: "All-in-one", text: "camera, microphones, speaker and compute in one compact bar." },
@@ -39,7 +39,7 @@ export const meetingbarA10Zoom: YealinkProductData = {
     tag: "Package content",
     heading: "What comes\n in the box",
     highlightLast: 3,
-    subhead: "The MeetingBar A10 package as supplied by GS IT. Optional items depend on the part number ordered.",
+    subhead: "Ordered as the Zoom edition, the A10 arrives with a CTP18 console for joining calls and a WPP30 pod for sharing content.",
     items: [
       { image: "/assets/images/yealink/products/yealink-meetingbar-a10-zoom/box-1.png", title: "MeetingBar A10" },
       { image: "/assets/images/yealink/products/yealink-meetingbar-a10-zoom/box-2.png", title: "CTP18 touch console" },
@@ -50,37 +50,37 @@ export const meetingbarA10Zoom: YealinkProductData = {
     tag: "Features",
     heading: "Key features of the\n MeetingBar A10",
     highlightLast: 2,
-    subhead: "What the MeetingBar A10 does in the room.",
+    subhead: "Turns a small room into a dedicated Zoom Room that needs no setup before meetings and minimal attention from IT.",
     data: [
       {
         icon: "Video",
         title: "4K 8MP Camera",
-        description: "It features an 8MP camera that delivers video output in 4K ultra-HD resolution with a 120° wide field of view.",
+        description: "An 8 MP 4K camera with a 120° field of view keeps everyone at a small table in frame.",
       },
       {
         icon: "Mic",
         title: "8-Element Microphone Array",
-        description: "8 MEMS microphone arrays capture sound from different directions, to ensure that every speaker is heard clearly.",
+        description: "Eight MEMS microphones pick up voices from every direction, up to 4.5 m from the bar.",
       },
       {
         icon: "AudioLines",
         title: "Noise Cancellation",
-        description: "Yealink Noise Proof Technology suppresses unwanted noise and echo for delivering audio focused on spoken words.",
+        description: "Yealink Noise Proof Technology suppresses noise and echo, so speech comes through clearly.",
       },
       {
         icon: "LayoutGrid",
         title: "Zoom Smart Gallery",
-        description: "Remote participants can see the panoramic view of the room as well as the current and last active participant individually.",
+        description: "Remote attendees see the whole room plus separate views of the current and last speaker.",
       },
       {
         icon: "Cast",
         title: "Content Sharing",
-        description: "WPP30's plug-and-play connectivity simplifies setting up presentations, aids in instant content sharing for better interactions.",
+        description: "Plug the WPP30 into a laptop to share its screen wirelessly, with no software to install.",
       },
       {
         icon: "TabletSmartphone",
         title: "Intuitive Touch Panel",
-        description: "CTP18 makes navigation through meeting controls easier via intuitive interfaces and provides reverse control over the interactive display.",
+        description: "The 8-inch CTP18 lists the day's meetings, joins with one tap and controls the camera.",
       },
     ],
   },
@@ -89,8 +89,8 @@ export const meetingbarA10Zoom: YealinkProductData = {
     heading: "Zoom meetings\n for small rooms",
     highlightLast: 3,
     paragraphs: [
-      "The Yealink MeetingBar provides a sophisticated outlook by blending into small spaces and home offices. Upgrade to frustration-free meeting rooms with Yealink MeetingBar A10, which offers easy setup and control.",
-      "GS IT demos it in your own room first, then installs, configures and supports it after go-live.",
+      "The MeetingBar A10 suits huddle rooms, small meeting rooms and home offices. It runs Zoom Rooms natively, so there is no PC to manage, and the room joins meetings with one tap from the CTP18 console.",
+      "GS IT registers the room in your Zoom account, pairs the CTP18 and WPP30, and shows your team how to join with one tap.",
     ],
     image: "/assets/images/yealink/products/yealink-meetingbar-a10-zoom/overview.png",
     alt: "Yealink MeetingBar A10 in a meeting room",
@@ -99,7 +99,7 @@ export const meetingbarA10Zoom: YealinkProductData = {
     tag: "Specifications",
     heading: "MeetingBar A10\n technical specifications",
     highlightLast: 2,
-    subhead: "Open a group to see the details.",
+    subhead: "Datasheet values for the A10 running Zoom Rooms, from operating system to package contents. Select a group to read it.",
     columns: [
       [
         {
@@ -232,7 +232,7 @@ export const meetingbarA10Zoom: YealinkProductData = {
       },
       {
         question: "What type of connectivity options does Yealink MeetingBar A10 offer?",
-        answer: "MeetingBar A10 offers Bluetooth, USB, and HDMI connectivity.",
+        answer: "MeetingBar A10 offers HDMI, USB, Gigabit Ethernet, dual-band Wi-Fi and Bluetooth connectivity.",
       },
       {
         question: "Is it possible to integrate external microphones or speakers with the system?",
@@ -244,7 +244,7 @@ export const meetingbarA10Zoom: YealinkProductData = {
       },
       {
         question: "How can we get access to technical support after installation?",
-        answer: "Clients can connect with GS IT's technical team through our official website and access the service they want .",
+        answer: "Contact GS IT's technical team by phone or email. Ongoing support is available under an optional Annual Maintenance Contract (AMC).",
       },
       {
         question: "Can I see the MeetingBar A10 before buying?",
@@ -256,7 +256,7 @@ export const meetingbarA10Zoom: YealinkProductData = {
     tag: "Related products",
     heading: "Compare with\n other Yealink systems",
     highlightLast: 3,
-    subhead: "Nearby room sizes in the Yealink Zoom Rooms range.",
+    subhead: "Other Zoom-ready choices, from the DeskVision A24 for one person to the MeetingBoard Pro for large rooms.",
     linkLabel: "View product",
     items: [
       {
@@ -291,5 +291,5 @@ export const meetingbarA10Zoom: YealinkProductData = {
       },
     ],
   },
-  enquiry: { text: "Share your details and a GS IT specialist will contact you about the MeetingBar A10, availability and an on-site demo." },
+  enquiry: { text: "Share your Zoom room plans and a GS IT specialist will confirm A10 availability and book a demo in one of your rooms." },
 };

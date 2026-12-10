@@ -6,6 +6,7 @@ import SectionHeader from "@/app/components/common/Heading/SectionHeader";
 interface FaqItem {
   question: string;
   answer: string;
+  links?: { text: string; href?: string }[]; // phrases in the answer that link to another page
 }
 
 interface FaqHeaderProps {
@@ -67,6 +68,7 @@ export default function FaqSection({
                 number={String(i + 1).padStart(2, "0")}
                 question={item.question}
                 answer={item.answer}
+                links={item.links}
                 isOpen={openIndex === i}
                 onToggle={() => toggle(i)}
               />
@@ -102,6 +104,7 @@ export default function FaqSection({
                           number={String(globalIndex + 1).padStart(2, "0")}
                           question={item.question}
                           answer={item.answer}
+                links={item.links}
                           isOpen={openIndex === globalIndex}
                           onToggle={() => toggle(globalIndex)}
                         />
@@ -147,6 +150,7 @@ export default function FaqSection({
                   number={String(i + 1).padStart(2, "0")}
                   question={item.question}
                   answer={item.answer}
+                links={item.links}
                   isOpen={openIndex === i}
                   onToggle={() => toggle(i)}
                 />
@@ -161,6 +165,7 @@ export default function FaqSection({
                     number={String(globalIndex + 1).padStart(2, "0")}
                     question={item.question}
                     answer={item.answer}
+                links={item.links}
                     isOpen={openIndex === globalIndex}
                     onToggle={() => toggle(globalIndex)}
                   />

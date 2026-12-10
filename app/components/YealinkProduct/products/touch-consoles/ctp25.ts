@@ -24,9 +24,9 @@ export const ctp25: YealinkProductData = {
     tag: "Touch console for MeetingBar",
     heading: "Yealink CTP25\n 10.1-inch touch console",
     highlightLast: 3,
-    description: "A 10.1-inch Android 13 touch console for the MeetingBar A25, A40 and A50. One-touch join, meeting control, and 4K content sharing and laptop charging over one USB-C cable.",
+    description: "A 10.1-inch Android 13 touch console for the MeetingBar A25, A40 and A50. It offers one-touch join and meeting control, and one USB-C cable shares a laptop screen in 4K and charges the laptop.",
     pills: ["In stock", "Teams and Zoom", "MeetingBar A25, A40, A50"],
-    meta: [{ label: "Brand", value: "Yealink" }, { label: "Model", value: "CTP25" }, { label: "Warranty", value: "Standard 2-year warranty" }],
+    meta: [{ label: "Brand", value: "Yealink" }, { label: "Model", value: "CTP25" }, { label: "Warranty", value: "Yealink limited hardware warranty" }],
     aboutTitle: "About this item",
     about: [
       { label: "Display", text: "10.1-inch IPS touch screen with anti-glare, anti-fingerprint coating." },
@@ -38,58 +38,58 @@ export const ctp25: YealinkProductData = {
    },
   featuresData: {
     tag: "Features",
-    heading: "Key features of the\n CTP25",
+    heading: "Key Features of the\n CTP25",
     highlightLast: 1,
-    subhead: "What the CTP25 does in the room.",
+    subhead: "MeetingBar rooms get a simple console on the table, so anyone can start a meeting or share a laptop screen.",
     data: [
       {
         icon: "TabletSmartphone",
-        title: "10.1-inch touch display",
+        title: "10.1-Inch Touch Display",
         description: "IPS screen with a high screen-to-body ratio, anti-glare and anti-fingerprint coating.",
       },
       {
         icon: "Pointer",
-        title: "One-touch meeting control",
+        title: "One-Touch Meeting Control",
         description: "Start or join a meeting, adjust the camera, change layouts and record from the console.",
       },
       {
         icon: "EthernetPort",
-        title: "Single cable to the bar",
-        description: "One Ethernet cable from the MeetingBar A40 carries power and network, and signing in once on either device signs in the whole system.",
+        title: "Single Cable to the Bar",
+        description: "One Ethernet cable from the MeetingBar carries power and network, and one sign-in covers both devices.",
       },
       {
         icon: "Usb",
-        title: "USB-C content sharing",
+        title: "USB-C Content Sharing",
         description: "One USB-C cable to the laptop gives 4K content sharing, wired BYOD and up to 45 W PD charging.",
       },
       {
         icon: "Cpu",
-        title: "Android 13 and MDEP",
+        title: "Android 13 & MDEP",
         description: "Runs Android 13 with continuous updates and supports the Microsoft Device Ecosystem Platform.",
       },
-      { icon: "Move", title: "Flexible deployment", description: "Place it on the table, fix it to the table, or mount it on the wall." },
+      { icon: "Move", title: "Flexible Deployment", description: "Place it on the table, fix it to the table, or mount it on the wall." },
     ],
   },
   storyData: {
     tag: "Overview",
-    heading: "Meeting control\n at the table",
+    heading: "Meeting Control\n at the Table",
     highlightLast: 3,
     paragraphs: [
       "The CTP25 is the touch console for the Yealink MeetingBar A25, A40 and A50. It joins and controls Teams and Zoom meetings from the table, and its USB-C port lets a guest share a laptop screen in 4K and charge the laptop over the same cable. It can sit on the table, be fixed to the table, or be mounted on the wall.",
-      "GS IT demos it in your own room first, then installs, configures and supports it after go-live.",
+      "GS IT connects the CTP25 to the MeetingBar over one network cable and signs in both devices to your Teams or Zoom account.",
     ],
     image: "/assets/images/yealink/products/yealink-ctp25/overview.webp",
     alt: "Yealink CTP25",
   },
   specsData: {
     tag: "Specifications",
-    heading: "CTP25\n technical specifications",
+    heading: "CTP25\n Technical Specifications",
     highlightLast: 2,
-    subhead: "Open a group to see the details.",
+    subhead: "CTP25 specifications covering power, cabling and compatibility with the Yealink MeetingBar range.",
     columns: [
       [
         {
-          title: "Operating system",
+          title: "Operating System",
           rows: [{ value: "Android 13.0" }, { value: "Microsoft Device Ecosystem Platform (MDEP) supported" }],
         },
         {
@@ -104,7 +104,7 @@ export const ctp25: YealinkProductData = {
           ],
         },
         {
-          title: "Audio and wireless",
+          title: "Audio & Wireless",
           rows: [
             { label: "Audio", value: "built-in ultrasound unit" },
             { label: "Wi-Fi", value: "Wi-Fi 6, 802.11a/b/g/n/ac/ax" },
@@ -120,7 +120,7 @@ export const ctp25: YealinkProductData = {
           ],
         },
         {
-          title: "Network and management",
+          title: "Network & Management",
           rows: [
             { label: "Network", value: "VLAN, 802.1P/Q, DiffServ, 802.1X, LLDP-MED, HTTPS" },
             { label: "Management", value: "Yealink Web Portal, Yealink Device Management Platform, Teams Admin Center, Zoom Device Management" },
@@ -153,7 +153,7 @@ export const ctp25: YealinkProductData = {
           ],
         },
         {
-          title: "Package contents",
+          title: "Package Contents",
           rows: [
             {
               label: "In the box",
@@ -176,7 +176,7 @@ export const ctp25: YealinkProductData = {
   },
   faqHeaderData: {
     tag: "FAQs",
-    heading: "CTP25\n questions answered",
+    heading: "CTP25\n Questions Answered",
     highlightLast: 2,
     faqData: [
       {
@@ -207,9 +207,9 @@ export const ctp25: YealinkProductData = {
   },
   relatedData: {
     tag: "Related products",
-    heading: "Compare with\n other Yealink room devices",
+    heading: "Compare with\n Other Yealink Room Devices",
     highlightLast: 4,
-    subhead: "Other Yealink touch consoles and room controllers.",
+    subhead: "Each Yealink console and controller below is designed for a particular type of meeting room.",
     linkLabel: "View product",
     items: [
       {
@@ -239,5 +239,5 @@ export const ctp25: YealinkProductData = {
       },
     ],
   },
-  enquiry: { text: "Share your details and a GS IT specialist will contact you about the CTP25, availability and an on-site demo." },
+  enquiry: { text: "Name the MeetingBar in each room, and we will confirm the right CTP25 kit and arrange a demonstration." },
 };

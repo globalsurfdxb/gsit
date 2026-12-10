@@ -1,14 +1,17 @@
 "use client";
 
+import { Linked } from "@/app/components/common/TextLinks";
+
 interface FaqAccordionItemProps {
   number: string;
   question: string;
   answer: string;
+  links?: { text: string; href?: string }[]; // phrases in the answer that link to another page
   isOpen: boolean;
   onToggle: () => void;
 }
 
-export default function FaqAccordionItem({ number, question, answer, isOpen, onToggle }: FaqAccordionItemProps) {
+export default function FaqAccordionItem({ number, question, answer, links, isOpen, onToggle }: FaqAccordionItemProps) {
   return (
     <div className="border-b border-[#D3D3D3] ptfst">
       <button
@@ -35,7 +38,7 @@ export default function FaqAccordionItem({ number, question, answer, isOpen, onT
       >
         <div className="overflow-hidden">
           <p className="text-paragraph text-[14px] md:text-[16px]  leading-[1.86] md:leading-[1.625] pb-4 pl-7  3xl:pl-8 max-w-[66ch]">
-            {answer}
+            <Linked value={{ text: answer, links }} />
           </p>
         </div>
       </div>

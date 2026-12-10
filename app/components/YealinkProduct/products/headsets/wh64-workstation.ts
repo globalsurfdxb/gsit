@@ -19,15 +19,15 @@ export const wh64Workstation: YealinkProductData = {
       { src: "/assets/images/yealink/headsets/wh64-workstation/gallery-3.webp", alt: "Yealink WH64 Workstation, image 3" },
       { src: "/assets/images/yealink/headsets/wh64-workstation/gallery-4.webp", alt: "Yealink WH64 Workstation, image 4" },
     ],
-    tag: "DECT and Bluetooth headset",
-    heading: "Yealink WH64 Workstation\n DECT and Bluetooth headset with UC workstation",
+    tag: "DECT & Bluetooth headset",
+    heading: "Yealink WH64 Workstation\n DECT headset with UC workstation",
     highlightLast: 7,
-    description: "A dual-mode DECT and Bluetooth headset, in mono or dual-ear, with a 4-inch touch-screen workstation that acts as a USB hub, speakerphone and call console for PC and desk phone.",
+    description: "A dual-mode DECT and Bluetooth headset, in mono or dual, with a 4-inch touch-screen workstation that acts as a USB hub, speakerphone and call console for PC and desk phone.",
     pills: ["In stock", "DECT + Bluetooth", "Mono or Dual"],
     meta: [
       { label: "Brand", value: "Yealink" },
       { label: "Model", value: "WH64 Workstation (Mono or Dual)" },
-      { label: "Warranty", value: "2-year limited warranty" },
+      { label: "Warranty", value: "Yealink limited hardware warranty" },
     ],
     aboutTitle: "About this item",
     about: [
@@ -40,46 +40,46 @@ export const wh64Workstation: YealinkProductData = {
    },
   featuresData: {
     tag: "Features",
-    heading: "Key features of the\n WH64 Workstation",
+    heading: "Key Features of the\n WH64 Workstation",
     highlightLast: 2,
-    subhead: "What the WH64 Workstation brings to your desk.",
+    subhead: "Users can take calls from any of their devices on one headset, and keep talking as they move around the office.",
     data: [
       {
-        icon: "Wifi",
-        title: "DECT and Bluetooth dual mode",
+        icon: "Bluetooth",
+        title: "DECT & Bluetooth Dual Mode",
         description: "DECT for range and call stability at the desk, Bluetooth 5.3 for the mobile phone, in one headset.",
       },
       {
-        icon: "MonitorPlay",
-        title: "4-inch touch-screen workstation",
+        icon: "TabletSmartphone",
+        title: "4-Inch Touch-Screen Workstation",
         description: "480 × 800 capacitive touch screen for call management across PC, desk phone and mobile.",
       },
       {
-        icon: "AudioLines",
-        title: "HD hands-free speakerphone",
+        icon: "Speaker",
+        title: "HD Hands-Free Speakerphone",
         description: "The workstation's 53 mm speaker turns a call into a quick desk meeting.",
       },
-      { icon: "Wifi", title: "Built-in USB hub", description: "Dual USB-A and one USB-C port on the workstation extend the PC and tidy the desk." },
-      { icon: "AudioLines", title: "Acoustic Shield 2.0", description: "Three MEMS microphones block background noise in open offices." },
-      { icon: "MonitorPlay", title: "Visual busylight", description: "Dual-sided busylight on the headset, with an optional external BLT60." },
+      { icon: "Usb", title: "Built-in USB Hub", description: "Dual USB-A and one USB-C port on the workstation extend the PC and tidy the desk." },
+      { icon: "ShieldCheck", title: "Acoustic Shield 2.0", description: "Three MEMS microphones block background noise in open offices." },
+      { icon: "Lightbulb", title: "Visual Busylight", description: "Dual-sided busylight on the headset, with an optional external BLT60." },
     ],
   },
   storyData: {
     tag: "Overview",
-    heading: "One headset\n for PC, desk phone and mobile",
+    heading: "One Headset\n for PC, Desk Phone & Mobile",
     highlightLast: 6,
     paragraphs: [
       "The WH64 Workstation is a DECT headset with a desk console. The headset stays connected to the PC and desk phone through the workstation, and pairs with a mobile phone over Bluetooth, so one headset handles every call. Choose Mono for one ear free, or Dual for focus in busy offices.",
-      "GS IT lets your team try it at your office first, then installs, configures and supports it after go-live.",
+      "GS IT connects each workstation to the desk phone and PC, checks DECT range across the floor and confirms call control works.",
     ],
     image: "/assets/images/yealink/headsets/wh64-workstation/overview.webp",
     alt: "Yealink WH64 Workstation",
   },
   specsData: {
     tag: "Specifications",
-    heading: "WH64 Workstation\n technical specifications",
+    heading: "WH64 Workstation\n Technical Specifications",
     highlightLast: 2,
-    subhead: "Open a group to see the details.",
+    subhead: "WH64 specifications covering DECT range, battery life and the ports available on the workstation.",
     columns: [
       [
         {
@@ -98,7 +98,7 @@ export const wh64Workstation: YealinkProductData = {
           ],
         },
         {
-          title: "DECT and connectivity",
+          title: "DECT & Connectivity",
           rows: [
             { label: "Connection type", value: "Bluetooth® 5.3; DECT™" },
             { label: "Wireless range", value: "up to 185 m/606 feet" },
@@ -121,7 +121,7 @@ export const wh64Workstation: YealinkProductData = {
           ],
         },
         {
-          title: "Audio (headset)",
+          title: "Audio (Headset)",
           rows: [
             { label: "Speaker size", value: "Ф 30" },
             { label: "Speaker frequency range", value: "20 Hz-20 kHz" },
@@ -136,7 +136,7 @@ export const wh64Workstation: YealinkProductData = {
       ],
       [
         {
-          title: "Audio (workstation)",
+          title: "Audio (Workstation)",
           rows: [
             { label: "Microphone type", value: "ECM Omnidirectional microphone" },
             { label: "Microphone frequency range", value: "70 Hz-20 kHz" },
@@ -180,7 +180,7 @@ export const wh64Workstation: YealinkProductData = {
   },
   faqHeaderData: {
     tag: "FAQs",
-    heading: "WH64 Workstation\n questions answered",
+    heading: "WH64 Workstation\n Questions Answered",
     highlightLast: 2,
     faqData: [
       {
@@ -198,7 +198,7 @@ export const wh64Workstation: YealinkProductData = {
       },
       {
         question: "Does the WH64 have active noise cancellation?",
-        answer: "No. The WH64 uses Acoustic Shield 2.0 microphones to cut background noise for the caller. For active noise cancellation on the speaker side, choose the WH68 Workstation.",
+        answer: "No. The WH64 uses Acoustic Shield 2.0 microphones to cut background noise for the caller. For active noise cancellation in your ears, choose the WH68 Workstation.",
       },
       {
         question: "What is the battery life of the WH64?",
@@ -212,9 +212,9 @@ export const wh64Workstation: YealinkProductData = {
   },
   relatedData: {
     tag: "Related products",
-    heading: "Compare with\n other Yealink headsets",
+    heading: "Compare with\n Other Yealink Headsets",
     highlightLast: 3,
-    subhead: "Other wireless and wired headsets in the Yealink range.",
+    subhead: "Depending on the desk, a different Yealink headset may be a better fit, from wired to wireless models.",
     linkLabel: "View product",
     items: [
       {
@@ -229,6 +229,6 @@ export const wh64Workstation: YealinkProductData = {
       { title: "BH70", image: "/assets/images/yealink/headsets/bh70/gallery-1.webp", href: "/yealink/headset/bh70" },
     ],
   },
-  enquiry: { text: "Share your details and a GS IT specialist will contact you about the WH64 Workstation, availability and a demo at your office." },
+  enquiry: { text: "Share your desk phone and PC setup, and a specialist will confirm WH64 compatibility and book a trial at your office." },
   footNote: "Yealink is a trademark of Yealink Network Technology Co., Ltd. The Bluetooth word mark and DECT are trademarks of their respective owners.",
 };

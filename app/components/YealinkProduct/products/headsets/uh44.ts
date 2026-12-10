@@ -19,14 +19,14 @@ export const uh44: YealinkProductData = {
       { src: "/assets/images/yealink/headsets/uh44/gallery-3.webp", alt: "Yealink UH44, image 3" },
     ],
     tag: "USB wired headset",
-    heading: "Yealink UH44\n Teams and Zoom certified USB headset",
+    heading: "Yealink UH44\n USB headset for Teams and Zoom",
     highlightLast: 6,
-    description: "A USB wired headset in mono or dual, certified for Microsoft Teams and Zoom, with two AI noise-cancelling microphones, a 280° boom with lift-to-mute and a busylight.",
+    description: "A USB wired headset in mono or dual, certified for Microsoft Teams and Zoom, with two AI noise-canceling microphones, a 280° boom with lift-to-mute and a busylight.",
     pills: ["In stock", "Teams and Zoom certified", "Mono or Dual"],
     meta: [
       { label: "Brand", value: "Yealink" },
       { label: "Model", value: "UH44 Mono or UH44 Dual" },
-      { label: "Warranty", value: "Yealink manufacturer warranty" },
+      { label: "Warranty", value: "Yealink limited hardware warranty" },
     ],
     aboutTitle: "About this item",
     about: [
@@ -39,34 +39,34 @@ export const uh44: YealinkProductData = {
    },
   featuresData: {
     tag: "Features",
-    heading: "Key features of the\n UH44",
+    heading: "Key Features of the\n UH44",
     highlightLast: 1,
-    subhead: "What the UH44 brings to your desk.",
+    subhead: "A wired headset certified for Teams and Zoom, so users can join, mute and end calls with dependable controls.",
     data: [
-      { icon: "BadgeCheck", title: "Teams and Zoom certified", description: "Certified for Microsoft Teams and Zoom, and compatible with NICE CXone and major softphones." },
-      { icon: "AudioLines", title: "2-mic AI noise cancellation", description: "Two microphones and Acoustic Shield pick up your voice and shield the noise around you." },
-      { icon: "MicOff", title: "Lift-to-mute boom", description: "The boom rotates 280° and mutes when you lift it." },
-      { icon: "Lightbulb", title: "Busylight", description: "Shows colleagues you are on a call." },
-      { icon: "AudioLines", title: "35 mm speakers with dynamic EQ", description: "Switches automatically between call tuning and music tuning." },
-      { icon: "Headphones", title: "Replaceable ear cushions", description: "Leatherette cushions you can swap; a spare pair is optional." },
+      { icon: "BadgeCheck", title: "Teams & Zoom Certified", description: "Certified for Microsoft Teams and Zoom, and compatible with NICE CXone and major softphones." },
+      { icon: "Mic", title: "2-Mic AI Noise Cancellation", description: "Two microphones and Acoustic Shield pick up your voice and filter out the noise around you." },
+      { icon: "MicOff", title: "Lift-to-Mute Boom", description: "The boom rotates 280° to suit either side, and lifting it mutes the microphone." },
+      { icon: "Lightbulb", title: "Busylight", description: "A busylight on the ear cup turns on during calls, so colleagues can see when you are busy." },
+      { icon: "Volume2", title: "35 mm Speakers with Dynamic EQ", description: "Call and music tuning switch automatically through dynamic EQ on the 35 mm speakers." },
+      { icon: "Headphones", title: "Replaceable Ear Cushions", description: "Leatherette cushions you can swap; a spare pair is optional." },
     ],
   },
   storyData: {
     tag: "Overview",
-    heading: "Teams and Zoom\n calls without the noise",
+    heading: "Certified Audio for Teams & Zoom",
     highlightLast: 3,
     paragraphs: [
-      "The UH44 is the Yealink wired headset for offices standardised on Microsoft Teams or Zoom. Two microphones keep calls clean in open-plan spaces, the busylight keeps interruptions down, and it plugs straight into any PC.",
-      "GS IT lets your team try it at your office first, then installs, configures and supports it after go-live.",
+      "The UH44 is the Yealink wired headset for offices standardized on Microsoft Teams or Zoom. Two microphones keep calls clean in open-plan spaces, the busylight keeps interruptions down, and it plugs straight into any PC.",
+      "GS IT confirms UH44 call controls and busylight work with your Teams or Zoom setup before the headsets go to users.",
     ],
     image: "/assets/images/yealink/headsets/uh44/overview.webp",
     alt: "Yealink UH44",
   },
   specsData: {
     tag: "Specifications",
-    heading: "UH44\n technical specifications",
+    heading: "UH44\n Technical Specifications",
     highlightLast: 2,
-    subhead: "Open a group to see the details.",
+    subhead: "Certification, audio and busylight details for the UH44, as confirmed in the Yealink datasheet.",
     columns: [
       [
         {
@@ -99,7 +99,7 @@ export const uh44: YealinkProductData = {
           ],
         },
         {
-          title: "Call control and lights",
+          title: "Call Control & Lights",
           rows: [
             { value: "Answer, end and reject calls" },
             { value: "Volume up and down" },
@@ -111,11 +111,11 @@ export const uh44: YealinkProductData = {
       [
         { title: "Management", rows: [{ value: "Yealink USB Connect (PC)" }, { value: "Yealink Management Cloud Service" }] },
         {
-          title: "Package contents",
+          title: "Package Contents",
           rows: [{ value: "Headset, carrying bag, quick start guide" }, { label: "Optional", value: "one pair of ear cushions" }],
         },
         {
-          title: "Weight and size",
+          title: "Weight & Size",
           rows: [
             { label: "UH44 Dual", value: "162 g, 199 × 178 × 63 mm" },
             { label: "UH44 Mono", value: "127 g, 153 × 184 × 63 mm" },
@@ -127,12 +127,12 @@ export const uh44: YealinkProductData = {
   },
   faqHeaderData: {
     tag: "FAQs",
-    heading: "UH44\n questions answered",
+    heading: "UH44\n Questions Answered",
     highlightLast: 2,
     faqData: [
       {
         question: "Is the UH44 certified for Microsoft Teams and Zoom?",
-        answer: "Yes. The UH44 datasheet lists Microsoft Teams and Zoom certification, and compatibility with NICE CXone and major softphones.",
+        answer: "Yes. Yealink lists Microsoft Teams and Zoom certification for the UH44, and compatibility with NICE CXone and major softphones.",
       },
       { question: "How do I mute the UH44?", answer: "Lift the boom arm to mute and lower it to unmute, or use the mute button on the inline control." },
       { question: "Is the UH44 available in mono?", answer: "Yes. UH44 Mono weighs 127 g and UH44 Dual weighs 162 g." },
@@ -149,9 +149,9 @@ export const uh44: YealinkProductData = {
   },
   relatedData: {
     tag: "Related products",
-    heading: "Compare with\n other Yealink headsets",
+    heading: "Compare with\n Other Yealink Headsets",
     highlightLast: 3,
-    subhead: "Other wireless and wired headsets in the Yealink range.",
+    subhead: "For users on other calling platforms or in different workspaces, these Yealink headsets are also available.",
     linkLabel: "View product",
     items: [
       { title: "UH42", image: "/assets/images/yealink/headsets/uh42/gallery-1.webp", href: "/yealink/headset/uh42" },
@@ -170,6 +170,6 @@ export const uh44: YealinkProductData = {
       { title: "BH71", image: "/assets/images/yealink/headsets/bh71/gallery-1.webp", href: "/yealink/headset/bh71" },
     ],
   },
-  enquiry: { text: "Share your details and a GS IT specialist will contact you about the UH44, availability and a demo at your office." },
+  enquiry: { text: "Using Teams or Zoom? Send your platform and quantity, and we will quote the UH44 and arrange sample headsets." },
   footNote: "Yealink is a trademark of Yealink Network Technology Co., Ltd. Microsoft Teams and Zoom are trademarks of their respective owners.",
 };

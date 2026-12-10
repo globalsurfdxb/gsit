@@ -19,11 +19,11 @@ export const sipT88vPro: YealinkProductData = {
       { src: "/assets/images/yealink/ip-phones/sip-t88v-pro/gallery-3.webp", alt: "Yealink SIP-T88V Pro, image 3" },
     ],
     tag: "Smart video business phone",
-    heading: "Yealink SIP-T88V Pro\n smart video business phone",
+    heading: "Yealink SIP-T88V Pro\n Smart video business phone",
     highlightLast: 4,
     description: "An Android 13 video phone with a 7-inch adjustable touch screen, 5 MP camera with privacy shutter, BTH88 Bluetooth handset and Wi-Fi 6, for executives who take video calls at the desk.",
     pills: ["In stock", "T8 series", "5 MP camera"],
-    meta: [{ label: "Brand", value: "Yealink" }, { label: "Model", value: "SIP-T88V Pro" }, { label: "Warranty", value: "Yealink manufacturer warranty" }],
+    meta: [{ label: "Brand", value: "Yealink" }, { label: "Model", value: "SIP-T88V Pro" }, { label: "Warranty", value: "Yealink limited hardware warranty" }],
     aboutTitle: "About this item",
     about: [
       { label: "Display", text: "7-inch 1024 × 600 adjustable touch screen." },
@@ -35,59 +35,59 @@ export const sipT88vPro: YealinkProductData = {
     },
   featuresData: {
     tag: "Features",
-    heading: "Key features of the\n SIP-T88V Pro",
+    heading: "Key Features of the\n SIP-T88V Pro",
     highlightLast: 2,
-    subhead: "What the SIP-T88V Pro brings to your phone system.",
+    subhead: "Executives can switch from a voice call to a video call at their desk, with no extra equipment to set up.",
     data: [
       {
         icon: "Video",
-        title: "5 MP camera with privacy shutter",
+        title: "5 MP Camera with Privacy Shutter",
         description: "Built-in adjustable 5-megapixel camera for 720p/30 video calls, with a privacy shutter and LED indicator.",
       },
       {
         icon: "TabletSmartphone",
-        title: "7-inch adjustable touch screen",
+        title: "7-Inch Adjustable Touch Screen",
         description: "1024 × 600 capacitive touch screen that tilts up to 30° for a comfortable viewing angle.",
       },
       {
         icon: "Bluetooth",
-        title: "BTH88 Bluetooth handset",
+        title: "BTH88 Bluetooth Handset",
         description: "Walk away from the desk mid-call, up to 10 m, with up to 17 hours of talk time and 46 hours of standby.",
       },
       {
         icon: "Smartphone",
         title: "Android 13",
-        description: "Install Android apps alongside the phone, with Yealink's SDK for custom applications.",
+        description: "Install Android apps on the phone, and build custom apps with Yealink's SDK.",
       },
       {
         icon: "ShieldCheck",
-        title: "TEE hardware encryption",
+        title: "TEE Hardware Encryption",
         description: "Trusted Execution Environment protects stored data, with secure boot and firmware signing.",
       },
-      { icon: "Wifi", title: "Wi-Fi 6 and Bluetooth 5.0", description: "Dual-band 2.4/5 GHz Wi-Fi and Bluetooth for headsets and mobile phones." },
+      { icon: "Wifi", title: "Wi-Fi 6 & Bluetooth 5.0", description: "Dual-band 2.4/5 GHz Wi-Fi and Bluetooth for headsets and mobile phones." },
       {
         icon: "LayoutGrid",
-        title: "84 DSS keys, 3 expansion modules",
-        description: "16 VoIP accounts, 84 one-touch DSS keys and up to three EXP55 colour expansion modules.",
+        title: "84 DSS Keys, 3 Expansion Modules",
+        description: "16 VoIP accounts, 84 one-touch DSS keys and up to three EXP55 color expansion modules.",
       },
     ],
   },
   storyData: {
     tag: "Overview",
-    heading: "Video calls\n from the executive desk",
+    heading: "Video Calls\n from the Executive Desk",
     highlightLast: 4,
     paragraphs: [
-      "The SIP-T88V Pro is the video model of the Yealink T88 series. It combines a 7-inch Android 13 touch screen and a 5 MP camera with the BTH88 Bluetooth handset, so users can join a video call from the desk or walk away on the handset. It suits executive offices, boardroom assistants and reception desks.",
-      "GS IT demos it at your office first, then installs, configures and supports it after go-live.",
+      "The SIP-T88V Pro is the video model of the Yealink T88 series. It combines a 7-inch Android 13 touch screen and a 5 MP camera with the BTH88 Bluetooth handset, so users can join a video call from the desk or walk away on the handset. It suits executive officesand reception desks that take video calls.",
+      "GS IT tests video calling on your phone system before the T88V Pro rolls out.",
     ],
     image: "/assets/images/yealink/ip-phones/sip-t88v-pro/overview.webp",
     alt: "Yealink SIP-T88V Pro",
   },
   specsData: {
     tag: "Specifications",
-    heading: "SIP-T88V Pro\n technical specifications",
+    heading: "SIP-T88V Pro\n Technical Specifications",
     highlightLast: 2,
-    subhead: "Open a group to see the details.",
+    subhead: "The T88V Pro in technical detail, from its camera and display to its network and power requirements.",
     columns: [
       [
         {
@@ -108,7 +108,7 @@ export const sipT88vPro: YealinkProductData = {
           ],
         },
         {
-          title: "Display and Indicator",
+          title: "Display & Indicator",
           rows: [
             { label: "LCD screen", value: "7\" 1024 x 600 capacitive adjustable touch screen; Vertical tilt angle adjustable: 30°" },
             { value: "5 points multi-touch surface" },
@@ -155,7 +155,7 @@ export const sipT88vPro: YealinkProductData = {
           ],
         },
         {
-          title: "Android-bundled Applications",
+          title: "Android-Bundled Applications",
           rows: [
             { value: "FileManager/Email/Calendar/Camera/Gallery/Recorder/Calculator/Browser/Message" },
             { value: "Third-party Android application support" },
@@ -242,7 +242,7 @@ export const sipT88vPro: YealinkProductData = {
           ],
         },
         {
-          title: "Network and Security",
+          title: "Network & Security",
           rows: [
             { value: "IPv4/IPv6" },
             { value: "SIP v1 (RFC2543), v2 (RFC3261)" },
@@ -286,7 +286,7 @@ export const sipT88vPro: YealinkProductData = {
   },
   faqHeaderData: {
     tag: "FAQs",
-    heading: "SIP-T88V Pro\n questions answered",
+    heading: "SIP-T88V Pro\n Questions Answered",
     highlightLast: 2,
     faqData: [
       { question: "Does the Yealink SIP-T88V Pro come with the Bluetooth handset?", answer: "Yes. The BTH88 Bluetooth handset is in the box." },
@@ -314,9 +314,9 @@ export const sipT88vPro: YealinkProductData = {
   },
   relatedData: {
     tag: "Related products",
-    heading: "Compare with\n other new Yealink phones",
+    heading: "Compare with\n Other New Yealink Phones",
     highlightLast: 4,
-    subhead: "Other new phones in the Yealink IP phone range.",
+    subhead: "Other new Yealink phones to compare when choosing models for different roles in your office.",
     linkLabel: "View product",
     items: [
       { title: "SIP-T88W Pro", image: "/assets/images/yealink/ip-phones/sip-t88w-pro/gallery-1.webp", href: "/yealink/ip-phone/sip-t88w-pro" },
@@ -327,5 +327,6 @@ export const sipT88vPro: YealinkProductData = {
       { title: "SIP-T74W", image: "/assets/images/yealink/ip-phones/sip-t74w/gallery-1.webp", href: "/yealink/ip-phone/sip-t74w" },
     ],
   },
-  enquiry: { text: "Share your details and a GS IT specialist will contact you about the SIP-T88V Pro, availability and a demo at your office." },
+  enquiry: { text: "Tell us how many executive desks need video, and we will confirm pricing, availability and a demo of the T88V Pro." },
+  footNote: "Yealink is a trademark of Yealink Network Technology Co., Ltd. Android is a trademark of Google LLC.",
 };

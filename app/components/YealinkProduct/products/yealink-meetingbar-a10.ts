@@ -6,7 +6,7 @@ export const meetingbarA10: YealinkProductData = {
   slug: "yealink-meetingbar-a10",
   seo: {
     title: "Yealink MeetingBar A10 BYOD Dubai | Small Room Video Bar | GS IT",
-    description: "An all-in-one video bar with a 4K 120° camera, 8-mic array and 5 W speaker, supplied with the WPP30 pod so any laptop can run the meeting on its own platform.",
+    description: "A 4K 120° camera, 8-mic array and 5 W speaker in one bar for small rooms and home offices, compatible with any meeting platform through BYOD.",
   },
   name: "Yealink MeetingBar A10 BYOD",
   image: "/assets/images/yealink/products/yealink-meetingbar-a10/gallery-1.png",
@@ -23,12 +23,12 @@ export const meetingbarA10: YealinkProductData = {
     tag: "BYOD video bar",
     heading: "Yealink MeetingBar A10\n BYOD video bar for small rooms",
     highlightLast: 6,
-    description: "An all-in-one video bar with a 4K 120° camera, 8-mic array and 5 W speaker, supplied with the WPP30 pod so any laptop can run the meeting on its own platform.",
+    description: "A 4K 120° camera, 8-mic array and 5 W speaker in one bar for small rooms and home offices, compatible with any meeting platform through BYOD.",
     pills: ["In stock", "BYOD with WPP30", "Huddle and small rooms"],
     meta: [
       { label: "Brand", value: "Yealink" },
       { label: "Model", value: "MeetingBar A10 BYOD" },
-      { label: "Warranty", value: "Standard 2-year warranty" },
+      { label: "Warranty", value: "2-year limited hardware warranty" },
     ],
     aboutTitle: "About this item",
     about: [
@@ -44,7 +44,7 @@ export const meetingbarA10: YealinkProductData = {
     tag: "Package content",
     heading: "What comes\n in the box",
     highlightLast: 3,
-    subhead: "The MeetingBar A10 BYOD package as supplied by GS IT. Optional items depend on the part number ordered.",
+    subhead: "Besides the MeetingBar A10 itself, the BYOD kit includes a WPP30 presentation pod, paired by GS IT during setup.",
     items: [
       { image: "/assets/images/yealink/products/yealink-meetingbar-a10/box-1.png", title: "MeetingBar A10" },
       { image: "/assets/images/yealink/products/yealink-meetingbar-a10/box-2.png", title: "WPP30 presentation pod" },
@@ -54,7 +54,7 @@ export const meetingbarA10: YealinkProductData = {
     tag: "Features",
     heading: "Key features of the\n MeetingBar A10 BYOD",
     highlightLast: 3,
-    subhead: "What the MeetingBar A10 BYOD does in the room.",
+    subhead: "Meetings run from the presenter's laptop, while the room provides professional-quality video and audio for every participant.",
     data: [
       {
         icon: "Video",
@@ -86,7 +86,7 @@ export const meetingbarA10: YealinkProductData = {
     highlightLast: 3,
     paragraphs: [
       "The MeetingBar A10 BYOD turns small rooms and home offices into video meeting spaces. Connect a laptop through the included WPP30 pod and the meeting runs on the bar's camera, microphones and speaker, on whatever platform the laptop uses. At 380 × 57 × 57 mm it mounts on a TV or sits on a table, and Yealink Management Cloud Service lets IT monitor and update it remotely.",
-      "GS IT demos it in your own room first, then installs, configures and supports it after go-live.",
+      "After mounting the bar and pairing the WPP30, GS IT walks users through starting a laptop meeting in the room.",
     ],
     image: "/assets/images/yealink/products/yealink-meetingbar-a10/overview.png",
     alt: "Yealink MeetingBar A10 BYOD in a meeting room",
@@ -95,7 +95,7 @@ export const meetingbarA10: YealinkProductData = {
     tag: "Specifications",
     heading: "MeetingBar A10 BYOD\n technical specifications",
     highlightLast: 2,
-    subhead: "Open a group to see the details.",
+    subhead: "BYOD sharing, ports and package contents are listed with the camera and audio data. Open a group to expand it.",
     columns: [
       [
         {
@@ -211,7 +211,7 @@ export const meetingbarA10: YealinkProductData = {
       },
       {
         question: "How is this different from the Teams and Zoom editions?",
-        answer: "The Teams and Zoom editions run the room platform natively and come with the CTP18 touch console. The BYOD edition is supplied with the WPP30 pod for laptop-led meetings.",
+        answer: "The Teams and Zoom editions run the room platform natively and come with the CTP18 touch console and the WPP30 pod (part number A10-025). The BYOD edition is supplied with the WPP30 pod for laptop-led meetings.",
       },
       {
         question: "Can I see the MeetingBar A10 BYOD before buying?",
@@ -223,7 +223,7 @@ export const meetingbarA10: YealinkProductData = {
     tag: "Related products",
     heading: "Compare with\n other Yealink systems",
     highlightLast: 3,
-    subhead: "Other USB cameras and BYOD kits in the Yealink range.",
+    subhead: "More options for laptop-led meetings, from USB bars like the UVC40 E2 to the A30 BYOD for bigger rooms.",
     linkLabel: "View product",
     items: [
       {
@@ -250,5 +250,5 @@ export const meetingbarA10: YealinkProductData = {
       },
     ],
   },
-  enquiry: { text: "Share your details and a GS IT specialist will contact you about the MeetingBar A10 BYOD, availability and an on-site demo." },
+  enquiry: { text: "Leave your details for pricing and availability on the A10 BYOD, and a GS IT specialist will be in touch." },
 };

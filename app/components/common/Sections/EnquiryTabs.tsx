@@ -205,6 +205,37 @@ export default function EnquiryTabs({ data, id = "start" }: { data: EnquiryTabsD
   const renderField = (f: EnquiryField) => {
     const fid = `${id}-${f.name}`;
     const value = values[f.name] ?? "";
+    // Pill checkboxes: the picks are kept and sent as one comma-separated value
+    if (f.type === "checks") {
+      const picked = value ? value.split(", ") : [];
+      const toggle = (v: string) => {
+        const next = picked.includes(v) ? picked.filter((p) => p !== v) : [...picked, v];
+        // keep the options' order
+        set(f.name, allOptions(f).map(val).filter((o) => next.includes(o)).join(", "));
+      };
+      return (
+        <fieldset key={f.name} className={`grid content-start gap-2.5 ${f.full ? "sm:col-span-2" : ""}`}>
+          <legend className={`${labelCls} mb-2.5`}>{f.label}</legend>
+          <input type="hidden" name={f.name} value={value} />
+          <div className="flex flex-wrap gap-2">
+            {allOptions(f).filter((o) => visible(o, tab)).map((o) => {
+              const on = picked.includes(val(o));
+              return (
+                <label
+                  key={o.label}
+                  className={`flex min-h-10 cursor-pointer items-center whitespace-nowrap rounded-full border px-4 text-16 transition-colors has-[:focus-visible]:outline-2 has-[:focus-visible]:outline-offset-2 has-[:focus-visible]:outline-primary ${
+                    on ? "border-primary bg-primary font-medium text-white" : "border-[#d9e2f0] bg-white text-paragraph hover:border-primary hover:text-primary"
+                  }`}
+                >
+                  <input type="checkbox" checked={on} onChange={() => toggle(val(o))} className="sr-only" />
+                  {o.label}
+                </label>
+              );
+            })}
+          </div>
+        </fieldset>
+      );
+    }
     return (
       <div key={f.name} className={`grid content-start gap-1.5 ${f.full ? "sm:col-span-2" : ""}`}>
         <label htmlFor={fid} className={labelCls}>
@@ -305,7 +336,7 @@ export default function EnquiryTabs({ data, id = "start" }: { data: EnquiryTabsD
                 </li>
               ))}
             </ol>
-            {data.note && <p className="text-[14.5px] text-[#d3dcf0]">{data.note}</p>}
+            {data.note && <p className="text-16 text-[#d3dcf0]">{data.note}</p>}
             {dark.links && (
               <p className="mt-1 text-[14px] leading-[21px] text-white/70">
                 {dark.links.map((l, i) =>
@@ -387,7 +418,7 @@ export default function EnquiryTabs({ data, id = "start" }: { data: EnquiryTabsD
             </>
           ) : (
             <>
-              {data.ticks && (
+              {data.ticks && !data.ticksAfterSteps && (
                 <ul className="mt-1.5 grid list-none gap-2.5 p-0">
                   {data.ticks.map((t) => (
                     <li key={t} className="grid grid-cols-[22px_1fr] items-start gap-3 text-[15.5px] text-[#111]">
@@ -414,9 +445,21 @@ export default function EnquiryTabs({ data, id = "start" }: { data: EnquiryTabsD
                   </li>
                 ))}
               </ol>
-              <p className="mt-1 border-t border-[#e3e8f0] pt-4 text-[14.5px] text-paragraph">{data.note}</p>
+              {data.ticks && data.ticksAfterSteps && (
+                <ul className="mt-1.5 flex list-none flex-wrap gap-x-6 gap-y-2.5 border-t border-[#e3e8f0] p-0 pt-4">
+                  {data.ticks.map((t) => (
+                    <li key={t} className="flex items-center gap-2 text-[15px] text-[#111]">
+                      <span className="grid size-[18px] shrink-0 place-items-center rounded-full bg-[#eef5ff] text-primary">
+                        <Check aria-hidden="true" strokeWidth={2.6} className="size-3" />
+                      </span>
+                      {t}
+                    </li>
+                  ))}
+                </ul>
+              )}
+              <p className="mt-1 border-t border-[#e3e8f0] pt-4 text-16 text-paragraph">{data.note}</p>
               {data.glance && (
-                <p className="rounded-xl bg-bgF5F9FC px-4 py-3 text-[14.5px] text-paragraph">
+                <p className="rounded-xl bg-bgF5F9FC px-4 py-3 text-16 text-paragraph">
                   <b className="font-medium text-[#111]">{data.glance.strong}</b> {glanceText(data.glance)}
                 </p>
               )}
@@ -484,7 +527,7 @@ export default function EnquiryTabs({ data, id = "start" }: { data: EnquiryTabsD
                   {data.tabs.map((t) => (
                     <label
                       key={t.value}
-                      className={`flex min-h-10 cursor-pointer items-center whitespace-nowrap rounded-full border px-4 text-[14.5px] transition-colors has-[:focus-visible]:outline-2 has-[:focus-visible]:outline-offset-2 has-[:focus-visible]:outline-primary ${
+                      className={`flex min-h-10 cursor-pointer items-center whitespace-nowrap rounded-full border px-4 text-16 transition-colors has-[:focus-visible]:outline-2 has-[:focus-visible]:outline-offset-2 has-[:focus-visible]:outline-primary ${
                         tab === t.value
                           ? "border-primary bg-primary font-medium text-white"
                           : "border-[#d9e2f0] bg-white text-paragraph hover:border-primary hover:text-primary"
@@ -571,7 +614,7 @@ export default function EnquiryTabs({ data, id = "start" }: { data: EnquiryTabsD
               </div>
 
               {status === "error" && !Object.keys(errors).length && (
-                <p role="alert" className="rounded-[10px] border border-[#f3c9c9] bg-[#fdf3f3] px-4 py-3 text-[14.5px] text-[#c41a1a]">
+                <p role="alert" className="rounded-[10px] border border-[#f3c9c9] bg-[#fdf3f3] px-4 py-3 text-16 text-[#c41a1a]">
                   {submitError || data.errorText}
                 </p>
               )}

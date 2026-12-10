@@ -20,11 +20,11 @@ export const sipT31w: YealinkProductData = {
       { src: "/assets/images/yealink/ip-phones/sip-t31w/gallery-4.webp", alt: "Yealink SIP-T31W, image 4" },
     ],
     tag: "Entry-level Wi-Fi IP phone",
-    heading: "Yealink SIP-T31W\n entry-level Wi-Fi IP phone",
+    heading: "Yealink SIP-T31W\n Entry-level Wi-Fi IP phone",
     highlightLast: 4,
     description: "An entry-level dual-line IP phone with built-in dual-band Wi-Fi, HD voice and PoE, for desks where running a network cable is not practical.",
     pills: ["In stock", "T3 series", "Built-in Wi-Fi"],
-    meta: [{ label: "Brand", value: "Yealink" }, { label: "Model", value: "SIP-T31W" }, { label: "Warranty", value: "Yealink manufacturer warranty" }],
+    meta: [{ label: "Brand", value: "Yealink" }, { label: "Model", value: "SIP-T31W" }, { label: "Warranty", value: "Yealink limited hardware warranty" }],
     aboutTitle: "About this item",
     about: [
       { label: "Wi-Fi", text: "built-in dual-band 2.4/5 GHz Wi-Fi." },
@@ -36,38 +36,38 @@ export const sipT31w: YealinkProductData = {
   },
   featuresData: {
     tag: "Features",
-    heading: "Key features of the\n SIP-T31W",
+    heading: "Key Features of the\n SIP-T31W",
     highlightLast: 1,
-    subhead: "What the SIP-T31W brings to your phone system.",
+    subhead: "A simple two-line phone that connects over Wi-Fi, so desks and counters can have a phone without new cabling.",
     data: [
       {
         icon: "Wifi",
-        title: "Built-in dual-band Wi-Fi",
+        title: "Built-in Dual-Band Wi-Fi",
         description: "IEEE 802.11a/b/g/n/ac at 2.4 and 5 GHz, so the phone works without a network cable.",
       },
-      { icon: "AudioLines", title: "HD voice", description: "HD handset and speaker with Smart Noise Filtering and a G.722 wideband codec." },
-      { icon: "PhoneCall", title: "Two lines", description: "2 VoIP accounts and 2 LED line keys, with local 5-way conferencing." },
-      { icon: "Monitor", title: "Backlit display", description: "2.3-inch 132 × 64 graphical LCD with backlight." },
+      { icon: "AudioLines", title: "HD Voice", description: "HD handset and speaker with Smart Noise Filtering and a G.722 wideband codec." },
+      { icon: "PhoneCall", title: "Two Lines", description: "2 VoIP accounts and 2 LED line keys, with local 5-way conferencing." },
+      { icon: "Monitor", title: "Backlit Display", description: "A 2.3-inch 132 × 64 backlit graphical LCD shows calls and line status clearly." },
       { icon: "Cable", title: "PoE", description: "Two 10/100 Ethernet ports with Power over Ethernet, class 2." },
-      { icon: "Frame", title: "Wall mountable", description: "Desk stand in the box, and wall mountable." },
+      { icon: "Frame", title: "Wall Mountable", description: "Ships with a desk stand, and an optional wall-mount bracket lets it hang on a wall." },
     ],
   },
   storyData: {
     tag: "Overview",
-    heading: "Entry-level calling\n without the cabling",
-    highlightLast: 3,
+    heading: "Entry-Level Calling\n over Wi-Fi",
+    highlightLast: 2,
     paragraphs: [
-      "The SIP-T31W is the simplest new Yealink phone: two lines, HD voice and built-in dual-band Wi-Fi. It suits reception counters, meeting rooms, warehouses and home offices where a wired network point is missing or hard to add.",
-      "GS IT demos it at your office first, then installs, configures and supports it after go-live.",
+      "The SIP-T31W is the simplest phone in the current Yealink range: two lines, HD voice and built-in dual-band Wi-Fi. It suits reception counters, meeting rooms, warehouses and home offices where a wired network point is missing or hard to add.",
+      "GS IT checks the Wi-Fi signal at each counter or room before installing the T31W.",
     ],
     image: "/assets/images/yealink/ip-phones/sip-t31w/overview.webp",
     alt: "Yealink SIP-T31W",
   },
   specsData: {
     tag: "Specifications",
-    heading: "SIP-T31W\n technical specifications",
+    heading: "SIP-T31W\n Technical Specifications",
     highlightLast: 2,
-    subhead: "Open a group to see the details.",
+    subhead: "Line, display and Wi-Fi details for the T31W, based on the specifications that Yealink publishes for it.",
     columns: [
       [
         {
@@ -132,7 +132,7 @@ export const sipT31w: YealinkProductData = {
           ],
         },
         {
-          title: "Display and Indicator",
+          title: "Display & Indicator",
           rows: [
             { value: "2.3” 132x64-pixel graphical LCD with backlight" },
             { value: "LED for call and message waiting for indication" },
@@ -145,7 +145,7 @@ export const sipT31w: YealinkProductData = {
           ],
         },
         {
-          title: "Feature keys",
+          title: "Feature Keys",
           rows: [
             { value: "2 line keys with LED" },
             { label: "6 features keys", value: "transfer, message, headset, redial, mute, hands-free speakerphone" },
@@ -191,7 +191,7 @@ export const sipT31w: YealinkProductData = {
           ],
         },
         {
-          title: "Network and Security",
+          title: "Network & Security",
           rows: [
             { value: "SIP v1 (RFC2543), v2 (RFC3261)" },
             { value: "Call server redundancy supported" },
@@ -236,7 +236,7 @@ export const sipT31w: YealinkProductData = {
   },
   faqHeaderData: {
     tag: "FAQs",
-    heading: "SIP-T31W\n questions answered",
+    heading: "SIP-T31W\n Questions Answered",
     highlightLast: 2,
     faqData: [
       {
@@ -244,7 +244,7 @@ export const sipT31w: YealinkProductData = {
         answer: "No. It has built-in dual-band Wi-Fi. It also has two Ethernet ports if you prefer a wired connection.",
       },
       { question: "How many lines does the SIP-T31W support?", answer: "Two VoIP accounts, with two line keys." },
-      { question: "Is the SIP-T31W screen in colour?", answer: "No. It has a 2.3-inch 132 × 64 backlit graphical LCD." },
+      { question: "Is the SIP-T31W screen in color?", answer: "No. It has a 2.3-inch 132 × 64 backlit graphical LCD." },
       { question: "How is the SIP-T31W powered?", answer: "Over PoE (IEEE 802.3af, class 2) or with the external 5 V adapter." },
       {
         question: "Can I see the SIP-T31W before buying?",
@@ -254,9 +254,9 @@ export const sipT31w: YealinkProductData = {
   },
   relatedData: {
     tag: "Related products",
-    heading: "Compare with\n other new Yealink phones",
+    heading: "Compare with\n Other New Yealink Phones",
     highlightLast: 4,
-    subhead: "Other new phones in the Yealink IP phone range.",
+    subhead: "Need more features or a larger screen than the T31W offers? These new Yealink phones are worth a look.",
     linkLabel: "View product",
     items: [
       { title: "W79P Pro", image: "/assets/images/yealink/ip-phones/w79p-pro/gallery-1.webp", href: "/yealink/ip-phone/w79p-pro" },
@@ -267,5 +267,6 @@ export const sipT31w: YealinkProductData = {
       { title: "SIP-T74W", image: "/assets/images/yealink/ip-phones/sip-t74w/gallery-1.webp", href: "/yealink/ip-phone/sip-t74w" },
     ],
   },
-  enquiry: { text: "Share your details and a GS IT specialist will contact you about the SIP-T31W, availability and a demo at your office." },
+  enquiry: { text: "Once we know how many counters or rooms need a phone, we will confirm T31W pricing and test Wi-Fi coverage on site." },
+  footNote: "Yealink is a trademark of Yealink Network Technology Co., Ltd.",
 };

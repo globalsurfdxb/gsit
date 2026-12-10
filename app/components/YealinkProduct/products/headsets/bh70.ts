@@ -19,14 +19,14 @@ export const bh70: YealinkProductData = {
       { src: "/assets/images/yealink/headsets/bh70/gallery-3.webp", alt: "Yealink BH70, image 3" },
     ],
     tag: "Bluetooth headset",
-    heading: "Yealink BH70\n Essential Bluetooth headset, mono or dual",
+    heading: "Yealink BH70\n Bluetooth headset, mono or dual",
     highlightLast: 6,
     description: "A light Bluetooth 5.3 headset in mono or dual, with three AI-powered microphones, up to 35 hours of talk time and a busylight, for everyday office and home calls.",
     pills: ["In stock", "Bluetooth 5.3", "Mono or Dual"],
     meta: [
       { label: "Brand", value: "Yealink" },
       { label: "Model", value: "BH70 Mono or BH70 Dual (available with or without charging stand)" },
-      { label: "Warranty", value: "Yealink manufacturer warranty" },
+      { label: "Warranty", value: "Yealink limited hardware warranty" },
     ],
     aboutTitle: "About this item",
     about: [
@@ -39,45 +39,45 @@ export const bh70: YealinkProductData = {
      },
   featuresData: {
     tag: "Features",
-    heading: "Key features of the\n BH70",
+    heading: "Key Features of the\n BH70",
     highlightLast: 1,
-    subhead: "What the BH70 brings to your desk.",
+    subhead: "A light headset for daily office calls that stays comfortable through the day and shows colleagues when you are busy.",
     data: [
       {
-        icon: "AudioLines",
-        title: "3-mic beamforming",
+        icon: "Mic",
+        title: "3-Mic Beamforming",
         description: "Acoustic Shield and three microphones block background noise so participants hear your voice.",
       },
-      { icon: "Mic", title: "Up to 35 hours talk time", description: "Up to 43 hours of music and 22 days standby, with busylight off." },
-      { icon: "Mic", title: "Mono or Dual", description: "One ear free for front desks and receptions, or two ears for focus." },
+      { icon: "BatteryFull", title: "Up to 35 Hours Talk Time", description: "Up to 35 hours of talk time and 43 hours of music with busylight off, plus 22 days of standby." },
+      { icon: "Headphones", title: "Mono or Dual", description: "One ear free for front desks and receptions, or two ears for focus." },
       {
-        icon: "MonitorPlay",
-        title: "Visible busylight",
-        description: "Glows red automatically during calls and meetings to keep interruptions away.",
+        icon: "Lightbulb",
+        title: "Visible Busylight",
+        description: "Glows red automatically during calls and meetings, so colleagues know not to interrupt.",
       },
-      { icon: "Wifi", title: "Two devices at once", description: "PC and mobile connected at the same time, with up to eight devices remembered." },
-      { icon: "AudioLines", title: "Dynamic EQ", description: "Separate tuning for calls and for music." },
+      { icon: "Bluetooth", title: "Two Devices at Once", description: "PC and mobile connected at the same time, with up to eight devices remembered." },
+      { icon: "AudioLines", title: "Dynamic EQ", description: "Separate sound profiles for calls and music, so voices stay clear and music sounds full." },
     ],
   },
   storyData: {
     tag: "Overview",
-    heading: "Everyday calls\n all day long",
+    heading: "All-Day Comfort\n for Office Calls",
     highlightLast: 3,
     paragraphs: [
-      "The BH70 is the Yealink entry point for Bluetooth office headsets. It does the basics well: three microphones for clear calls, a light build for all-day wear, a busylight that keeps people from interrupting, and enough battery for a week of calls.",
-      "GS IT lets your team try it at your office first, then installs, configures and supports it after go-live.",
+      "The BH70 is the Yealink entry point for Bluetooth office headsets. It does the basics well: three microphones for clear calls, a light build for all-day wear, a busylight that shows colleagues you are on a call, and up to 35 hours of talk time on a charge.",
+      "For larger rollouts, GS IT enrolls BH70 headsets in Yealink device management so firmware and settings stay consistent.",
     ],
     image: "/assets/images/yealink/headsets/bh70/overview.webp",
     alt: "Yealink BH70",
   },
   specsData: {
     tag: "Specifications",
-    heading: "BH70\n technical specifications",
+    heading: "BH70\n Technical Specifications",
     highlightLast: 2,
-    subhead: "Open a group to see the details.",
+    subhead: "Datasheet values for the BH70 Mono and Dual, from battery and range to weight.",
     columns: [
       [
-        { title: "Wearing style", rows: [{ value: "Available in Dual and Mono" }] },
+        { title: "Wearing Style", rows: [{ value: "Available in Dual and Mono" }] },
         {
           title: "Connectivity",
           rows: [
@@ -113,7 +113,7 @@ export const bh70: YealinkProductData = {
       ],
       [
         {
-          title: "Call control and lights",
+          title: "Call Control & Lights",
           rows: [
             { value: "Answer, end and reject calls" },
             { value: "Volume up and down" },
@@ -128,7 +128,7 @@ export const bh70: YealinkProductData = {
           rows: [{ value: "Yealink USB Connect (PC)" }, { value: "Yealink Connect app (Android, iOS)" }, { value: "Yealink Device Management Platform" }],
         },
         {
-          title: "Package contents",
+          title: "Package Contents",
           rows: [
             { value: "Headset, drawstring bag, USB charging cable, quick start guide" },
             { value: "BT51C dongle, USB-C/A adapter" },
@@ -136,7 +136,7 @@ export const bh70: YealinkProductData = {
           ],
         },
         {
-          title: "Weight and size",
+          title: "Weight & Size",
           rows: [
             { label: "BH70 Dual", value: "147 g" },
             { label: "BH70 Mono", value: "91 g" },
@@ -150,7 +150,7 @@ export const bh70: YealinkProductData = {
   },
   faqHeaderData: {
     tag: "FAQs",
-    heading: "BH70\n questions answered",
+    heading: "BH70\n Questions Answered",
     highlightLast: 2,
     faqData: [
       {
@@ -172,9 +172,9 @@ export const bh70: YealinkProductData = {
   },
   relatedData: {
     tag: "Related products",
-    heading: "Compare with\n other Yealink headsets",
+    heading: "Compare with\n Other Yealink Headsets",
     highlightLast: 3,
-    subhead: "Other wireless and wired headsets in the Yealink range.",
+    subhead: "More Yealink headsets for people who need different levels of comfort, range or noise control.",
     linkLabel: "View product",
     items: [
       { title: "ZenOffice32", image: "/assets/images/yealink/headsets/zenoffice32/gallery-1.webp", href: "/yealink/headset/zenoffice32" },
@@ -193,6 +193,6 @@ export const bh70: YealinkProductData = {
       },
     ],
   },
-  enquiry: { text: "Share your details and a GS IT specialist will contact you about the BH70, availability and a demo at your office." },
+  enquiry: { text: "For an office-wide BH70 rollout, send the user count and we will confirm pricing, stock and device management options." },
   footNote: "Yealink is a trademark of Yealink Network Technology Co., Ltd. The Bluetooth word mark is owned by Bluetooth SIG, Inc.",
 };

@@ -7,7 +7,7 @@ interface Cell {
 
 export interface ProblemRow {
   problem: Cell;
-  solution: Cell;
+  solution: Omit<Cell, "title"> & { title?: string }; // a solution can be text only
 }
 
 export interface ProblemsDataType {
@@ -48,9 +48,11 @@ export default function ProblemSolution({ data, variant, subtitleClass }: Props)
 
               <div className={`${cell} bg-[#fcfdf8]`}>
                 <span className={`${label} text-[#0a7a1e]`}>{data.solutionLabel}</span>
-                <h3 className="text-[19px] font-medium leading-[1.4] tracking-[-0.03em] text-[#111]">
-                  {row.solution.title}
-                </h3>
+                {row.solution.title && (
+                  <h3 className="text-[19px] font-medium leading-[1.4] tracking-[-0.03em] text-[#111]">
+                    {row.solution.title}
+                  </h3>
+                )}
                 <p className="text-16 text-paragraph">{row.solution.text}</p>
               </div>
             </div>

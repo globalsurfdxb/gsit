@@ -4,9 +4,20 @@ import { useMemo, useState, type ReactNode } from "react";
 import Link from "next/link";
 import { ArrowRight, ChevronDown, ChevronRight, Search } from "lucide-react";
 import LucideIcon from "@/app/components/common/LucideIcon";
-import { companyMenu, productsMenu, solutionsMenu, type MenuLink, type ProductGroup, type ProductType } from "./menuData";
+import {
+  companyMenu,
+  partnersMenu,
+  productsMenu,
+  solutionsMenu,
+  type MenuGroup,
+  type MenuLink,
+  type ProductGroup,
+  type ProductType,
+} from "./menuData";
 
 export type MenuKey = "solutions" | "products" | "company";
+// What the desktop header can have open: a nav menu, or the Technology partners panel opened from Company
+export type OpenMenu = MenuKey | "partners";
 
 // A menu entry: a link when its page exists, otherwise plain text in the same style
 function Item({ link, className, onNavigate, children }: { link: MenuLink; className: string; onNavigate?: () => void; children?: ReactNode }) {
@@ -35,6 +46,45 @@ function PanelShell({ left, right, cols, onNavigate }: { left: ReactNode; right:
         <div className="flex min-w-0 flex-col bg-white pb-8 pr-6 pt-10.5">{left}</div>
         <div className="flex min-w-0 flex-col bg-[#f4f7fc] pb-8 pl-6 pt-10.5">{right}</div>
       </div>
+    </div>
+  );
+}
+
+// Right-panel heading: title and subtitle, with a link at the top right
+function PanelHeading({ title, subtitle, link, onNavigate }: { title: string; subtitle: string; link: MenuLink; onNavigate: () => void }) {
+  return (
+    <div className={`flex flex-wrap items-end justify-between gap-4 border-b ${rule} pb-6`}>
+      <div>
+        <p className="text-24-medium xl:!leading-[1.2] text-primary">{title}</p>
+        <p className="mt-4 text-18 xl:!leading-[1.2] text-primary">{subtitle}</p>
+      </div>
+      <Item link={link} onNavigate={onNavigate} className="group/ov inline-flex items-center gap-2 text-18  font-[600] text-primary">
+        {link.label}
+        <ChevronRight aria-hidden="true" strokeWidth={1} className="size-8 transition-transform duration-300 group-hover/ov:translate-x-1" />
+      </Item>
+    </div>
+  );
+}
+
+// One column block: square + uppercase title over a rule, then its links
+function LinkGroup({ group, onNavigate }: { group: MenuGroup; onNavigate: () => void }) {
+  return (
+    <div className="min-w-0">
+      <p className={`flex items-center gap-2.5 border-b ${rule} pb-3 text-[14px] leading-[1.2] font-[700] uppercase tracking-[0.01em] text-primary`}>
+        <span aria-hidden="true" className="size-2.5 shrink-0 bg-primary" />
+        {group.label}
+      </p>
+      <ul className="mt-2 grid list-none p-0">
+        {group.items.map((it) => (
+          <li key={it.label}>
+            <Item
+              link={it}
+              onNavigate={onNavigate}
+              className={`block p-1 2xl:p-2   text-[14px] 2xl:text-[15px] font-medium leading-[1.734] text-paragraph ${it.href ? "transition-colors hover:text-primary" : ""}`}
+            />
+          </li>
+        ))}
+      </ul>
     </div>
   );
 }
@@ -75,15 +125,13 @@ export function SolutionsPanel({ onNavigate }: { onNavigate: () => void }) {
           <li key={c.label}>
             <button
               type="button"
-              onMouseEnter={() => !results && setActive(i)}
-              onFocus={() => setActive(i)}
               onClick={() => {
                 setActive(i);
                 setQuery("");
               }}
               aria-current={i === active && !results ? "true" : undefined}
-              className={`flex h-[44px] w-full cursor-pointer items-center gap-2.5 px-2 text-left text-[17px] transition-colors duration-200 ${
-                i === active && !results ? selectedRow : "border-l-2 border-transparent text-primary hover:bg-[#f4f7fc]"
+              className={`flex h-[44px] w-full cursor-pointer items-center gap-2.5 px-2 text-left text-16 font-[600] transition-colors duration-200 ${
+                i === active && !results ? selectedRow : "border-l-2 border-transparent text-primary hover:bg-[#f4f7fc] !font-medium"
               }`}
             >
               <LucideIcon name={c.icon} className="size-5 shrink-0" strokeWidth={1} />
@@ -106,7 +154,8 @@ export function SolutionsPanel({ onNavigate }: { onNavigate: () => void }) {
     </>
   );
 
-  const f = solutionsMenu.featured;
+  // The active category's featured package, if it has one (not shown with search results)
+  const f = results ? undefined : cat.featured;
   const right = (
     <>
       {results ? (
@@ -118,7 +167,7 @@ export function SolutionsPanel({ onNavigate }: { onNavigate: () => void }) {
             <ul className="mt-6 grid list-none grid-cols-2 gap-x-6 p-0 xl:grid-cols-3">
               {results.map((r, i) => (
                 <li key={`${r.label}-${i}`}>
-                  <Item link={r} onNavigate={onNavigate} className="block rounded px-2 py-2.5 text-16 text-[#333] transition-colors hover:text-primary">
+                  <Item link={r} onNavigate={onNavigate} className="block rounded px-2 py-2.5 text-16 text-primary transition-colors hover:text-primary">
                     {r.label}
                     <span className="mt-0.5 block text-[13px] text-paragraph">{r.category}</span>
                   </Item>
@@ -131,62 +180,35 @@ export function SolutionsPanel({ onNavigate }: { onNavigate: () => void }) {
         </>
       ) : (
         <>
-          <div className={`flex flex-wrap items-end justify-between gap-4 border-b ${rule} pb-6`}>
-            <div>
-              <p className="text-24-medium xl:!leading-[1.2] text-primary">{cat.label}</p>
-              <p className="mt-4 text-18 xl:!leading-[1.2] text-primary">{cat.subtitle}</p>
-            </div>
-            <Item
-              link={cat.overview}
-              onNavigate={onNavigate}
-              className="group/ov inline-flex items-center gap-2 text-18  font-[600] text-primary"
-            >
-              {cat.overview.label}
-              <ChevronRight aria-hidden="true" strokeWidth={1} className="size-8 transition-transform duration-300 group-hover/ov:translate-x-1" />
-            </Item>
-          </div>
+          <PanelHeading title={cat.label} subtitle={cat.subtitle} link={cat.overview} onNavigate={onNavigate} />
 
-          <div className="mt-7.5 grid grid-cols-3 gap-6">
+          <div className="mt-7.5 grid grid-cols-2 xl:grid-cols-3 gap-6">
             {cat.groups.map((g) => (
-              <div key={g.label} className="min-w-0">
-                <p className={`flex items-center gap-2.5 border-b ${rule} pb-3 text-[14px] leading-[1.2] font-[700] uppercase tracking-[0.01em] text-primary`}>
-                  <span aria-hidden="true" className="size-2.5 shrink-0 bg-primary" />
-                  {g.label}
-                </p>
-                <ul className="mt-2 grid list-none p-0">
-                  {g.items.map((it) => (
-                    <li key={it.label}>
-                      <Item
-                        link={it}
-                        onNavigate={onNavigate}
-                        className={`block p-2   text-[15px] font-medium leading-[1.734] text-paragraph ${it.href ? "transition-colors hover:text-primary" : ""}`}
-                      />
-                    </li>
-                  ))}
-                </ul>
-              </div>
+              <LinkGroup key={g.label} group={g} onNavigate={onNavigate} />
             ))}
           </div>
         </>
       )}
 
-      <div className="mt-auto pt-10 3xl:pt-[70px]">
-        <div className="flex flex-wrap items-center justify-between gap-5 rounded-[16px] bg-white p-4">
-          <div>
-            <p className="text-16 font-medium !leading-[1.2] text-primary">{f.kicker}</p>
-            <p className="mt-4 text-18-medium !leading-[1.2] text-paragraph">{f.title}</p>
-            <p className="mt-2 text-16 !leading-[1.2] text-paragraph">{f.text}</p>
+      {f && (
+        <div className="mt-auto pt-10 3xl:pt-[70px]">
+          <div className="flex flex-wrap items-center justify-between gap-5 rounded-[16px] bg-white p-4">
+            <div>
+              <p className="text-16 font-medium !leading-[1.2] text-primary">{f.kicker}</p>
+              <p className="mt-4 text-18-medium !leading-[1.2] text-paragraph">{f.title}</p>
+              <p className="mt-2 text-16 !leading-[1.2] text-paragraph">{f.text}</p>
+            </div>
+            <Item
+              link={f.button}
+              onNavigate={onNavigate}
+              className="group/pk inline-flex items-center gap-2 rounded-full bg-primary px-5 py-2.5 text-16 text-white transition-colors hover:bg-[#152d7a]"
+            >
+              {f.button.label}
+              <ArrowRight aria-hidden="true" strokeWidth={1} className="size-5 transition-transform duration-300 group-hover/pk:translate-x-1" />
+            </Item>
           </div>
-          <Item
-            link={f.button}
-            onNavigate={onNavigate}
-            className="group/pk inline-flex items-center gap-2 rounded-full bg-primary px-5 py-2.5 text-16 text-white transition-colors hover:bg-[#152d7a]"
-          >
-            {f.button.label}
-            <ArrowRight aria-hidden="true" strokeWidth={1} className="size-5 transition-transform duration-300 group-hover/pk:translate-x-1" />
-          </Item>
         </div>
-      </div>
+      )}
     </>
   );
 
@@ -203,7 +225,7 @@ const findType = (label: string) => {
   }
   return null;
 };
-const DEFAULT_TYPE = "Video Conferencing Systems";
+const DEFAULT_TYPE = "Next Gen Firewall"; // shown when the menu opens
 
 export function ProductsPanel({ onNavigate }: { onNavigate: () => void }) {
   const [selected, setSelected] = useState(DEFAULT_TYPE);
@@ -219,7 +241,7 @@ export function ProductsPanel({ onNavigate }: { onNavigate: () => void }) {
         {productsMenu.columns.map((col, ci) => (
           <div key={ci} className="min-w-0">
             {col.map((g) => (
-              <ProductGroupList key={g.label} group={g} selected={selected} onSelect={setSelected} onNavigate={onNavigate} />
+              <ProductGroupList key={g.label} group={g} selected={selected} onSelect={setSelected} />
             ))}
           </div>
         ))}
@@ -241,12 +263,10 @@ function ProductGroupList({
   group,
   selected,
   onSelect,
-  onNavigate,
 }: {
   group: ProductGroup;
   selected: string;
   onSelect: (label: string) => void;
-  onNavigate: () => void;
 }) {
   return (
     <div className="mb-4">
@@ -258,12 +278,16 @@ function ProductGroupList({
         {group.types.map((t) => {
           const on = t.label === selected;
           return (
-            <li key={t.label} onMouseEnter={() => onSelect(t.label)} onFocus={() => onSelect(t.label)}>
-              <Item
-                link={t}
-                onNavigate={onNavigate}
-                className={`ml-6 block px-2 py-[12px] text-16 font-medium transition-colors duration-200 ${on ? selectedRow : "border-l-2 border-transparent text-[#333] hover:text-primary"}`}
-              />
+            <li key={t.label}>
+              {/* Click shows the type's brands on the right; its page is linked from there */}
+              <button
+                type="button"
+                onClick={() => onSelect(t.label)}
+                aria-pressed={on}
+                className={`ml-6 block w-[calc(100%-1.5rem)] cursor-pointer px-2 py-[12px] text-left text-16 font-medium transition-colors duration-200 ${on ? selectedRow : "border-l-2 border-transparent text-primary hover:text-primary hover:bg-[#f4f7fc] hover:border-primary/50"}`}
+              >
+                {t.label}
+              </button>
             </li>
           );
         })}
@@ -303,20 +327,33 @@ function ProductDetail({ group, type, onNavigate }: { group: ProductGroup; type:
         </>
       )}
 
-      <Item link={{ label: type.description, href: type.href }} onNavigate={onNavigate} className="mt-7.5 block  py-4 text-16 text-primary hover:underline" />
+      <p className="mt-7.5   text-16 !leading-[1.2] font-light text-primary">
+        {productsMenu.otherBrand.text}{" "}
+        <Link href={productsMenu.otherBrand.link.href} onClick={onNavigate} className="font-medium hover:underline">
+          {productsMenu.otherBrand.link.label}
+        </Link>
+      </p>
     </div>
   );
 }
 
 // ---------- Company ----------
 
-export function CompanyDropdown({ onNavigate }: { onNavigate: () => void }) {
+// "Technology Partners" opens the partners panel; the other entries link to their pages
+export function CompanyDropdown({ onNavigate, onOpenPartners }: { onNavigate: () => void; onOpenPartners: () => void }) {
+  const cls = "text-16 py-3 px-2 font-medium text-primary";
   return (
     <div className="absolute left-0 top-full z-10 pt-[34px]">
       <ul className="grid w-[270px] list-none gap-[22px] rounded-b-2xl bg-white p-4  shadow-[0px_4px_12px_0px_#00000014]">
-        {companyMenu.map((l) => (
+        {companyMenu.links.map((l) => (
           <li key={l.label}>
-            <Item link={l} onNavigate={onNavigate} className={`text-16 py-3 px-2 font-medium text-primary ${l.href ? "hover:underline" : ""}`} />
+            {l.partners ? (
+              <button type="button" onClick={onOpenPartners} className={`${cls} cursor-pointer hover:underline`}>
+                {l.label}
+              </button>
+            ) : (
+              <Item link={l} onNavigate={onNavigate} className={`${cls} ${l.href ? "hover:underline" : ""}`} />
+            )}
           </li>
         ))}
       </ul>
@@ -324,20 +361,108 @@ export function CompanyDropdown({ onNavigate }: { onNavigate: () => void }) {
   );
 }
 
+// Company list on the left (Technology Partners selected), partner brands by category on the right
+export function PartnersPanel({ onNavigate }: { onNavigate: () => void }) {
+  const row = "flex h-[44px] w-full items-center border-l-2 px-2 text-16";
+  const left = (
+    <>
+      <div className={`border-b ${rule} pb-4`}>
+        <p className="text-24-medium xl:!leading-[1.2] text-primary">{companyMenu.title}</p>
+        <p className="mt-4 text-18 xl:!leading-[1.2] text-paragraph">{companyMenu.subtitle}</p>
+      </div>
+      <ul className="mt-6 grid list-none gap-0.5 p-0">
+        {companyMenu.links.map((l) => (
+          <li key={l.label}>
+            {l.partners ? (
+              <p aria-current="true" className={`${row} font-[600] ${selectedRow}`}>
+                {l.label}
+              </p>
+            ) : (
+              <Item
+                link={l}
+                onNavigate={onNavigate}
+                className={`${row} border-transparent font-medium text-primary ${l.href ? "transition-colors duration-200 hover:bg-[#f4f7fc]" : ""}`}
+              />
+            )}
+          </li>
+        ))}
+      </ul>
+    </>
+  );
+
+  const right = (
+    <>
+      <PanelHeading title={partnersMenu.title} subtitle={partnersMenu.subtitle} link={partnersMenu.all} onNavigate={onNavigate} />
+      <div className="mt-7.5 grid grid-cols-2 xl:grid-cols-3 2xl:grid-cols-4 gap-6">
+        {partnersMenu.columns.map((col, ci) => (
+          <div key={ci} className="grid min-w-0 content-start gap-6">
+            {col.map((g) => (
+              <LinkGroup key={g.label} group={g} onNavigate={onNavigate} />
+            ))}
+          </div>
+        ))}
+      </div>
+    </>
+  );
+
+  return <PanelShell left={left} right={right} cols="grid-cols-[minmax(0,314px)_minmax(0,1fr)]" onNavigate={onNavigate} />;
+}
+
 // ---------- Mobile ----------
+
+// Mobile version of the panel heading link ("… overview", "All technology partners")
+function MobileOverviewLink({ link, onNavigate }: { link: MenuLink; onNavigate: () => void }) {
+  return (
+    <Item link={link} onNavigate={onNavigate} className="group/ov inline-flex items-center gap-1 pt-2 text-[14px]   text-paragraph">
+      {link.label}
+      </Item>
+  );
+}
 
 // Accordion version of the three menus for phones and tablets
 export function MobileMenuSection({ menu, onNavigate }: { menu: MenuKey; onNavigate: () => void }) {
   const [open, setOpen] = useState<string | null>(null);
   const toggle = (k: string) => setOpen(open === k ? null : k);
-  const sub = "block py-2 pl-4 text-[15px] text-[#333]";
+  const sub = "block py-1 pl-4 text-[14px] text-paragraph";
+  const groupList = (groups: MenuGroup[]) =>
+    groups.map((g) => (
+      <div key={g.label} className="mt-2">
+        <div className="flex items-center gap-2">
+          <span aria-hidden="true" className="size-2.5 shrink-0 bg-primary"></span>
+          <p className="  text-[12px] font-semibold uppercase tracking-[0.04em] text-primary">{g.label}</p>
+        </div>
+        {g.items.map((it) => (
+          <Item key={it.label} link={it} onNavigate={onNavigate} className={sub} />
+        ))}
+      </div>
+    ));
 
   if (menu === "company")
     return (
-      <ul className="grid list-none gap-1 p-0 pb-2 pl-3">
-        {companyMenu.map((l) => (
+      <ul className="grid list-none gap-1 p-0 pb-2 px-3">
+        {companyMenu.links.map((l) => (
           <li key={l.label}>
-            <Item link={l} onNavigate={onNavigate} className="block py-2 text-[15px] text-primary" />
+            {l.partners ? (
+              <>
+                <button
+                  type="button"
+                  onClick={() => toggle(l.label)}
+                  aria-expanded={open === l.label}
+                  className="flex w-full items-center justify-between py-2 text-left text-[15px] text-primary"
+                >
+                  {l.label}
+                  <ChevronDown aria-hidden="true" strokeWidth={1} className={`size-4 transition-transform duration-300 ${open === l.label ? "rotate-180" : ""}`} />
+                </button>
+                {open === l.label && (
+                  <div className="pl-2 pb-2">
+                    <MobileOverviewLink link={partnersMenu.all} onNavigate={onNavigate} />
+                    {groupList(partnersMenu.columns.flat())}
+                  </div>
+                )}
+              </>
+            ) : (
+              <Item link={l} onNavigate={onNavigate} className="block py-2 text-[15px] text-primary" />
+            )}
           </li>
         ))}
       </ul>
@@ -349,17 +474,10 @@ export function MobileMenuSection({ menu, onNavigate }: { menu: MenuKey; onNavig
           key: c.label,
           icon: c.icon,
           body: (
-            <>
-              <Item link={c.overview} onNavigate={onNavigate} className="block py-2 pl-4 text-[15px] font-medium text-primary" />
-              {c.groups.map((g) => (
-                <div key={g.label} className="mt-2">
-                  <p className="pl-4 text-[12px] font-semibold uppercase tracking-[0.04em] text-primary">{g.label}</p>
-                  {g.items.map((it) => (
-                    <Item key={it.label} link={it} onNavigate={onNavigate} className={sub} />
-                  ))}
-                </div>
-              ))}
-            </>
+            <div className="pl-4">
+              <MobileOverviewLink link={c.overview} onNavigate={onNavigate} />
+              {groupList(c.groups)}
+            </div>
           ),
         }))
       : allGroups.map((g) => ({
@@ -369,20 +487,20 @@ export function MobileMenuSection({ menu, onNavigate }: { menu: MenuKey; onNavig
         }));
 
   return (
-    <ul className="grid list-none p-0 pb-2 pl-3">
+    <ul className="grid list-none p-0 pb-2 px-3">
       {sections.map((s) => (
         <li key={s.key}>
           <button
             type="button"
             onClick={() => toggle(s.key)}
             aria-expanded={open === s.key}
-            className="flex w-full items-center gap-3 py-2.5 text-left text-[15px] text-primary"
+            className="flex w-full items-center gap-3 py-2 text-left text-[15px] text-primary"
           >
             <LucideIcon name={s.icon} className="size-[18px] shrink-0" strokeWidth={1} />
             <span className="flex-1">{s.key}</span>
             <ChevronDown aria-hidden="true" strokeWidth={1} className={`size-4 transition-transform duration-300 ${open === s.key ? "rotate-180" : ""}`} />
           </button>
-          {open === s.key && <div className="pb-2">{s.body}</div>}
+          {open === s.key && <div className=" pb-2">{s.body}</div>}
         </li>
       ))}
     </ul>

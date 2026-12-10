@@ -25,7 +25,7 @@ export const uvc86: YealinkProductData = {
     highlightLast: 4,
     description: "A 4K PTZ camera with a second panoramic lens for AI tracking, 12× optical zoom and a 90° field of view, for medium and large rooms.",
     pills: ["In stock", "USB camera", "Medium and large rooms"],
-    meta: [{ label: "Brand", value: "Yealink" }, { label: "Model", value: "UVC86" }, { label: "Warranty", value: "Standard 2-year warranty" }],
+    meta: [{ label: "Brand", value: "Yealink" }, { label: "Model", value: "UVC86" }, { label: "Warranty", value: "2-year limited hardware warranty" }],
     aboutTitle: "About this item",
     about: [
       { label: "Auto framing", text: "detects every participant and frames the group." },
@@ -40,14 +40,14 @@ export const uvc86: YealinkProductData = {
     tag: "Features",
     heading: "Key features of the\n UVC86",
     highlightLast: 1,
-    subhead: "What the UVC86 does in the room.",
+    subhead: "Presentations and discussions in larger rooms remain easy to follow, as the camera automatically tracks the active speaker.",
     data: [
-      { icon: "Camera", title: "Dual 4K Sensors", description: "Capture every participant with exceptional clarity." },
-      { icon: "ZoomIn", title: "12x Optical Zoom", description: "Maintain image quality when zeroing in on details." },
-      { icon: "ScanFace", title: "Intelligent Tracking", description: "Ensure smooth, distraction-free focus on active speakers or presenters." },
-      { icon: "ScanEye", title: "Wide 90° Field of View", description: "Accommodates varying room sizes and layouts." },
-      { icon: "Aperture", title: "Privacy Lens Cover", description: "Provides security and peace of mind." },
-      { icon: "Move", title: "Multiple Installation Options", description: "Adapts to your room's configuration easily." },
+      { icon: "Camera", title: "Dual 4K Sensors", description: "Two 4K sensors pair a PTZ lens for close-ups with a 120° panoramic lens for tracking." },
+      { icon: "ZoomIn", title: "12x Optical Zoom", description: "12× optical zoom keeps faces sharp at the far end of a large room, with no loss of detail." },
+      { icon: "ScanFace", title: "Intelligent Tracking", description: "Speaker and presenter tracking follow whoever is talking, with smooth, steady camera moves." },
+      { icon: "ScanEye", title: "90° PTZ View", description: "The PTZ lens has a 90° field of view and pans to cover medium and large meeting rooms." },
+      { icon: "Aperture", title: "Privacy Lens Cover", description: "The lens cap closes and the PTZ camera flips down when no meeting is in progress." },
+      { icon: "Move", title: "Multiple Installation Options", description: "Mounts on a table, TV, wall, ceiling or tripod to suit the room's layout." },
     ],
   },
   storyData: {
@@ -55,8 +55,8 @@ export const uvc86: YealinkProductData = {
     heading: "Video conferencing\n for medium and large rooms",
     highlightLast: 5,
     paragraphs: [
-      "The Yealink UVC86 Camera is designed to transform video conferencing experience in medium to large spaces. Its smart dual-lens system and automatic tracking ensure every participant is seen and heard clearly, fostering truly engaging collaboration.",
-      "GS IT demos it in your own room first, then installs, configures and supports it after go-live.",
+      "The Yealink UVC86 brings PTZ tracking to medium and large rooms. Its dual-lens system follows speakers and presenters automatically, with 12× optical zoom for the far end of the table.",
+      "Table, wall or ceiling: GS IT chooses the mounting position that gives the PTZ camera a clear line to every presenter.",
     ],
     image: "/assets/images/yealink/products/yealink-uvc86/overview.jpg",
     alt: "Yealink UVC86 in a meeting room",
@@ -65,7 +65,7 @@ export const uvc86: YealinkProductData = {
     tag: "Specifications",
     heading: "UVC86\n technical specifications",
     highlightLast: 2,
-    subhead: "Open a group to see the details.",
+    subhead: "Specifications for the PTZ and panoramic cameras, AI tracking and connections. Select a group for details.",
     columns: [
       [
         {
@@ -137,15 +137,15 @@ export const uvc86: YealinkProductData = {
       },
       {
         question: "Is UVC86 space efficient?",
-        answer: "The compact design and the CAT5e cable, which reduces cable clutter by providing both power and data through a single cable, help save space.",
+        answer: "Yes. The camera is compact, and when it is connected through a Yealink VCH hub, a single CAT5e cable carries both power and data, reducing cable clutter.",
       },
       {
-        question: "Is the technology of the UVC86 futureproof?",
-        answer: "The constantly released firmware upgrades ensure that the camera is compatible with evolving technologies.",
+        question: "How is the UVC86 kept up to date?",
+        answer: "Firmware updates are delivered through the Yealink Device Management Platform.",
       },
       {
         question: "What is the significance of the automatic flip feature of the PTZ camera?",
-        answer: "When video conferencing is not happening, the PTZ camera of the Yealink UVC86 Camera automatically flips down to protect privacy.",
+        answer: "When no meeting is in progress, the UVC86 PTZ camera automatically flips down to protect privacy.",
       },
       {
         question: "How are the PTZ functions controlled?",
@@ -161,7 +161,7 @@ export const uvc86: YealinkProductData = {
     tag: "Related products",
     heading: "Compare with\n other Yealink systems",
     highlightLast: 3,
-    subhead: "Other USB cameras and BYOD kits in the Yealink range.",
+    subhead: "Other PTZ and multi-lens cameras to compare, from the UVC85-BYOD to the SmartVision 80.",
     linkLabel: "View product",
     items: [
       { title: "UVC85-BYOD", image: "/assets/images/yealink/uvc85-byod.png", href: "/store/video-conferencing-devices/yealink/uvc85-byod" },
@@ -192,5 +192,5 @@ export const uvc86: YealinkProductData = {
       },
     ],
   },
-  enquiry: { text: "Share your details and a GS IT specialist will contact you about the UVC86, availability and an on-site demo." },
+  enquiry: { text: "For UVC86 pricing, availability or a PTZ tracking demo in one of your larger rooms, share your details with GS IT." },
 };

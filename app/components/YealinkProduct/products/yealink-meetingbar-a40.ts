@@ -21,19 +21,19 @@ export const meetingbarA40: YealinkProductData = {
       { src: "/assets/images/yealink/products/yealink-meetingbar-a40/gallery-5.png", alt: "Yealink MeetingBar A40, image 5" },
       { src: "/assets/images/yealink/products/yealink-meetingbar-a40/gallery-6.png", alt: "Yealink MeetingBar A40, image 6" },
     ],
-    tag: "Microsoft Teams Rooms on Android",
+    tag: "Android video bar for Teams and Zoom",
     heading: "Yealink MeetingBar A40\n video bar for small to medium rooms",
     highlightLast: 7,
-    description: "An all-in-one Android video bar with dual 48 MP cameras, an 8-mic array and dual 10 W stereo speakers. It runs Microsoft Teams Rooms or Zoom Rooms natively, with BYOD over USB.",
-    pills: ["In stock", "Teams certified", "Small to medium rooms"],
+    description: "Dual 48 MP cameras, an 8-mic array and two 10 W stereo speakers in an Android bar. It runs Microsoft Teams Rooms or Zoom Rooms natively, with BYOD over USB.",
+    pills: ["In stock", "Teams and Zoom certified", "Small to medium rooms"],
     meta: [
       { label: "Brand", value: "Yealink" },
       { label: "Model", value: "MeetingBar A40" },
-      { label: "Warranty", value: "2-Year Limited Hardware Warranty" },
+      { label: "Warranty", value: "2-year limited hardware warranty" },
     ],
     aboutTitle: "About this item",
     about: [
-      { label: "Room coverage", text: "premium small to medium meeting rooms." },
+      { label: "Room coverage", text: "small to medium meeting rooms of up to 12 people." },
       { label: "Camera", text: "dual 48 MP camera system with a 120° field of view." },
       { label: "Video intelligence", text: "IntelliFocus, Video Fence, auto framing, speaker tracking, people counting and picture-in-picture." },
       { label: "Audio", text: "8-MEMS microphone array with 6 m pickup and dual 10 W stereo speakers." },
@@ -45,25 +45,25 @@ export const meetingbarA40: YealinkProductData = {
     tag: "Package content",
     heading: "What comes\n in the box",
     highlightLast: 3,
-    subhead: "The MeetingBar A40 package as supplied by GS IT. Optional items depend on the part number ordered.",
+    subhead: "Wall and table mounts ship with every A40. The A40-010 adds a VCR11 remote, while the A40-031 adds a CTP25 touch panel.",
     items: [
       { image: "/assets/images/yealink/products/yealink-meetingbar-a40/box-1.png", title: "MeetingBar A40" },
       { image: "/assets/images/yealink/products/yealink-meetingbar-a40/box-2.png", title: "Power Adapter" },
       { image: "/assets/images/yealink/products/yealink-meetingbar-a40/box-3.png", title: "Wall Mount and Table Mount" },
-      { image: "/assets/images/yealink/products/yealink-meetingbar-a40/box-4.png", title: "VCR11 Remote (Optional with A40-010)" },
-      { image: "/assets/images/yealink/products/yealink-meetingbar-a40/box-5.png", title: "CTP25 Touch Panel (Optional with A40-031)" },
+      { image: "/assets/images/yealink/products/yealink-meetingbar-a40/box-4.png", title: "VCR11 Remote (included with A40-010)" },
+      { image: "/assets/images/yealink/products/yealink-meetingbar-a40/box-5.png", title: "CTP25 Touch Panel (included with A40-031)" },
     ],
   },
   featuresData: {
     tag: "Features",
     heading: "Key features of the\n MeetingBar A40",
     highlightLast: 2,
-    subhead: "What the MeetingBar A40 does in the room.",
+    subhead: "Delivers sharp video and natural audio from every seat in small to medium rooms, on whichever platform the organization uses.",
     data: [
       {
         icon: "Camera",
         title: "Dual 48MP Camera",
-        description: "Dual high-resolution cameras deliver sharp, 120° field of view detailed video with wide coverage for small to medium meeting rooms.",
+        description: "Two 48 MP lenses combine into one detailed 120° view that covers every seat in the room.",
       },
       {
         icon: "Aperture",
@@ -97,8 +97,8 @@ export const meetingbarA40: YealinkProductData = {
     heading: "Video conferencing\n for small and medium rooms",
     highlightLast: 5,
     paragraphs: [
-      "Designed to elevate collaboration in small and medium meeting spaces, this video conferencing solution combines intelligent video, engaging audio, and easy usability to support modern hybrid work environments.",
-      "GS IT demos it in your own room first, then installs, configures and supports it after go-live.",
+      "The MeetingBar A40 brings dual 48 MP cameras, 6 m voice pickup and IntelliFocus framing to small and medium meeting rooms, with native Teams or Zoom and BYOD over USB.",
+      "If the room needs a touch panel, GS IT can supply the A40-031 kit with the CTP25 and configure it for Teams or Zoom.",
     ],
     image: "/assets/images/yealink/products/yealink-meetingbar-a40/overview.png",
     alt: "Yealink MeetingBar A40 in a meeting room",
@@ -107,7 +107,7 @@ export const meetingbarA40: YealinkProductData = {
     tag: "Specifications",
     heading: "MeetingBar A40\n technical specifications",
     highlightLast: 2,
-    subhead: "Open a group to see the details.",
+    subhead: "Detailed A40 data on cameras, codecs, network protocols and mounting. Select a group to view its specifications.",
     columns: [
       [
         { title: "Operating System", rows: [{ value: "Android 13" }, { value: "Based on Microsoft Device Ecosystem Platform (MDEP)" }] },
@@ -345,7 +345,7 @@ export const meetingbarA40: YealinkProductData = {
         answer: "MeetingBar A40 comfortably supports meetings with up to 12 participants in small to medium meeting rooms. Its optimized camera framing and advanced audio pickup ensure that all participants remain clearly visible and audible, delivering a consistent and engaging meeting experience.",
       },
       {
-        question: "Why is a Yealink meeting easy to use?",
+        question: "Is the MeetingBar A40 easy to use?",
         answer: "Yealink MeetingBar A40 offers an intuitive, user-friendly interface with one-touch meetings and intelligent automation. Its all-in-one design reduces the need for complex cabling and external equipment. This makes it easy for end users while simplifying setup and management for IT teams.",
       },
       {
@@ -374,7 +374,7 @@ export const meetingbarA40: YealinkProductData = {
     tag: "Related products",
     heading: "Compare with\n other Yealink systems",
     highlightLast: 3,
-    subhead: "Nearby room sizes in the Yealink Teams Rooms range.",
+    subhead: "Compare the A40 with the A25 and A30, or with the MVC S40, S50 and S60 for a full Teams Rooms setup.",
     linkLabel: "View product",
     items: [
       {
@@ -397,5 +397,5 @@ export const meetingbarA40: YealinkProductData = {
       { title: "MeetingBar A10 for Teams", image: "/assets/images/yealink/products/yealink-meetingbar-a10-teams/yealink-meetingbar-a10-teams-1.webp", href: "/store/video-conferencing-devices/yealink/yealink-meetingbar-a10-teams" },
     ],
   },
-  enquiry: { text: "Share your details and a GS IT specialist will contact you about the MeetingBar A40, availability and an on-site demo." },
+  enquiry: { text: "A GS IT specialist can advise on the A40 kits and arrange an on-site demo. Share your details below." },
 };

@@ -20,70 +20,70 @@ export const roomcastE2: YealinkProductData = {
       { src: "/assets/images/yealink/products/yealink-roomcast-e2/gallery-3.webp", alt: "Yealink RoomCast E2, image 3" },
     ],
     tag: "Wireless presentation system",
-    heading: "Yealink RoomCast E2\n multi-user wireless presentation",
+    heading: "Yealink RoomCast E2\n Multi-user wireless presentation",
     highlightLast: 3,
     description: "A compact receiver that puts up to four screens on the room display at 4K, from the Yealink pod, YeaCast, Miracast or AirPlay, powered by PoE and managed from the cloud.",
     pills: ["In stock", "4-screen casting", "Meeting rooms and classrooms"],
-    meta: [{ label: "Brand", value: "Yealink" }, { label: "Model", value: "RoomCast E2" }, { label: "Warranty", value: "Standard 2-year warranty" }],
+    meta: [{ label: "Brand", value: "Yealink" }, { label: "Model", value: "RoomCast E2" }, { label: "Warranty", value: "Yealink limited hardware warranty" }],
     aboutTitle: "About this item",
     about: [
       { label: "Sharing", text: "Yealink pod, YeaCast, Miracast and AirPlay." },
-      { label: "Four screens", text: "show up to four sources at once, or switch to preemptive casting." },
-      { label: "4K output", text: "HDMI out at 4K/60." },
+      { label: "Four screens", text: "show up to four sources at once, or let the latest presenter take over the screen." },
+      { label: "4K Output", text: "HDMI out at 4K/60." },
       { label: "One cable", text: "PoE or 12 V DC; mounts behind the display or sits on the desk." },
     ],
     buttons: heroButtons,
     },
   featuresData: {
     tag: "Features",
-    heading: "Key features of the\n RoomCast E2",
+    heading: "Key Features of the\n RoomCast E2",
     highlightLast: 2,
-    subhead: "What the RoomCast E2 does in the room.",
+    subhead: "Any room display can become a shared screen, so people can present from their own devices without using cables.",
     data: [
       {
         icon: "LayoutGrid",
-        title: "Four-way split screen",
+        title: "Four-Way Split Screen",
         description: "Show up to four devices on one display at the same time, or let the latest presenter take over.",
       },
       {
         icon: "Cast",
-        title: "Universal casting",
+        title: "Universal Casting",
         description: "Share from the Yealink Wireless Presentation Pod, YeaCast, Miracast or AirPlay, from Windows, macOS and mobile devices.",
       },
-      { icon: "Monitor", title: "4K output", description: "HDMI output at 4K/60 for sharp content on the room display." },
+      { icon: "Monitor", title: "4K Output", description: "HDMI output at 4K/60 for sharp content on the room display." },
       {
         icon: "Presentation",
-        title: "Digital signage",
+        title: "Digital Signage",
         description: "Push images and video to the room display as digital signage through Yealink Management Cloud Service.",
       },
       {
         icon: "EthernetPort",
-        title: "PoE, one cable",
+        title: "PoE, One Cable",
         description: "Power over Ethernet (802.3af) or a 12 V adapter; mounts behind the display or sits on the desk.",
       },
       {
         icon: "ShieldCheck",
-        title: "Secure sharing",
+        title: "Secure Sharing",
         description: "Casting stays on the local network, with WPA/WPA2-PSK and WPA3 Wi-Fi security and a PIN code to block unwanted streams.",
       },
     ],
   },
   storyData: {
     tag: "Overview",
-    heading: "Wireless sharing\n for every meeting room",
+    heading: "Wireless Sharing\n Without a Video System",
     highlightLast: 4,
     paragraphs: [
       "The RoomCast E2 adds wireless sharing to meeting rooms and classrooms that do not need a full video conferencing system. Participants cast from their laptop or phone with the Yealink pod or the casting protocol built into their device, and up to four screens appear side by side. It runs Android 14 with dual Wi-Fi and is managed remotely through Yealink cloud and device management platforms.",
-      "GS IT demos it in your own room first, then installs, configures and supports it after go-live.",
+      "GS IT mounts the RoomCast E2 behind the display, pairs the pods and sets the PIN and network security for each room.",
     ],
     image: "/assets/images/yealink/products/yealink-roomcast-e2/overview.webp",
     alt: "Yealink RoomCast E2",
   },
   specsData: {
     tag: "Specifications",
-    heading: "RoomCast E2\n technical specifications",
+    heading: "RoomCast E2\n Technical Specifications",
     highlightLast: 2,
-    subhead: "Open a group to see the details.",
+    subhead: "The RoomCast E2 receiver's video output, connectivity, security and remote management features.",
     columns: [
       [
         {
@@ -139,12 +139,12 @@ export const roomcastE2: YealinkProductData = {
   },
   faqHeaderData: {
     tag: "FAQs",
-    heading: "RoomCast E2\n questions answered",
+    heading: "RoomCast E2\n Questions Answered",
     highlightLast: 2,
     faqData: [
       {
         question: "How many people can share at once on the RoomCast E2?",
-        answer: "Up to four sources on the screen at the same time. It can also run in preemptive mode, where the latest presenter takes over.",
+        answer: "Up to four sources on the screen at the same time. It can also run in a mode where the latest presenter takes over.",
       },
       {
         question: "Which devices can share to it?",
@@ -170,9 +170,9 @@ export const roomcastE2: YealinkProductData = {
   },
   relatedData: {
     tag: "Related products",
-    heading: "Compare with\n other Yealink room devices",
+    heading: "Compare with\n Other Yealink Room Devices",
     highlightLast: 4,
-    subhead: "Other Yealink wireless presentation products.",
+    subhead: "Some rooms need more than a receiver, and these Yealink presentation products work with the RoomCast E2.",
     linkLabel: "View product",
     items: [
       {
@@ -192,5 +192,6 @@ export const roomcastE2: YealinkProductData = {
       },
     ],
   },
-  enquiry: { text: "Share your details and a GS IT specialist will contact you about the RoomCast E2, availability and an on-site demo." },
+  enquiry: { text: "Share the number of rooms and displays, and we will quote RoomCast E2 kits with pods and book an on-site demo." },
+  footNote: "Yealink is a trademark of Yealink Network Technology Co., Ltd. Miracast and AirPlay are trademarks of their respective owners.",
 };

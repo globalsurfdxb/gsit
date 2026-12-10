@@ -33,19 +33,19 @@ export const meetingbarA10Teams: YealinkProductData = {
     tag: "Microsoft Teams Rooms on Android",
     heading: "Yealink MeetingBar A10\n for Microsoft Teams",
     highlightLast: 3,
-    description: "An all-in-one video bar for huddle rooms, small rooms and home offices, with the CTP18 touch console and WPP30 sharing pod in the box.",
+    description: "Microsoft Teams Rooms on Android runs on this A10 edition, with a 4K 120° camera, 8-mic array and speaker in one compact bar.",
     pills: ["In stock", "Teams certified", "1 to 5 people"],
     meta: [
       { label: "Brand", value: "Yealink" },
       { label: "Model", value: "MeetingBar A10" },
       { label: "Part number", value: "A10-025" },
-      { label: "Warranty", value: "Standard 2-year warranty" },
+      { label: "Warranty", value: "2-year limited hardware warranty" },
     ],
     aboutTitle: "About this item",
     about: [
       { label: "4K camera", text: "120° diagonal field of view with auto framing and speaker tracking, so everyone at a small table is in shot." },
       { label: "Compact bar", text: "380 × 57 × 57 mm, with camera, microphones, speaker and compute in one device." },
-      { label: "Plug-and-share", text: "plug the WPP30 pod into a laptop to share content wirelessly, or use it for wired BYOD over USB-C." },
+      { label: "Plug-and-share", text: "the WPP30 pod shares a laptop screen wirelessly, and the bar's USB-C port handles wired BYOD." },
       { label: "One-touch control", text: "the CTP18 touch console joins meetings, shares content and controls the camera." },
     ],
     buttons: heroButtons,
@@ -78,32 +78,32 @@ export const meetingbarA10Teams: YealinkProductData = {
     tag: "Features",
     heading: "Built for small rooms,\n ready for Teams",
     highlightLast: 3,
-    subhead: "What the MeetingBar A10 does in the room, and why it suits huddle spaces and home offices.",
+    subhead: "Brings the full Teams Rooms experience to huddle spaces and home offices, without the cost or footprint of a larger system.",
     data: [
       {
         icon: "Eye",
         title: "120° DFoV and 105° HFoV",
-        description: "A wide field of view keeps everyone at a small table in frame, even when they sit close to the screen.",
+        description: "A 120° diagonal view keeps everyone at a small table in frame, even close to the screen.",
       },
       {
         icon: "Mic",
         title: "Beamforming microphones",
-        description: "An 8-MEMS microphone array with beamforming focuses on the person speaking, with pickup up to 4.5 m.",
+        description: "Eight beamforming MEMS microphones focus on the person speaking, up to 4.5 m away.",
       },
       {
         icon: "AudioLines",
         title: "AI noise and echo cancellation",
-        description: "AI noise cancellation, echo cancellation and full-duplex audio keep the conversation clear on both ends.",
+        description: "AI noise and echo cancellation with full-duplex audio keep both ends of the call clear.",
       },
       {
         icon: "Wifi",
         title: "Built-in Wi-Fi and USB ports",
-        description: "Dual-band Wi-Fi and Bluetooth are built in, with USB 2.0 and USB-C ports for peripherals and content sharing.",
+        description: "Dual-band Wi-Fi, Bluetooth, USB 2.0 and USB-C ports handle networking, peripherals and sharing.",
       },
       {
         icon: "TabletSmartphone",
         title: "CTP18 touch console",
-        description: "One tap to join from the calendar, then mute, add participants, share content or end the call from the table.",
+        description: "One tap joins from the calendar; mute, add people, share or end the call from the table.",
       },
       {
         icon: "Aperture",
@@ -118,7 +118,7 @@ export const meetingbarA10Teams: YealinkProductData = {
     highlightLast: 3,
     paragraphs: [
       "The MeetingBar A10 runs Microsoft Teams Rooms on Android, so there is no separate PC to buy or maintain. Connect it to a display with HDMI, put it on the network, and the room joins Teams meetings from the CTP18 with one tap.",
-      "GS IT demos it in your own room first, then installs, configures and supports it after go-live.",
+      "Installation covers mounting, the Teams Rooms account and CTP18 pairing, with a short walkthrough for the people who use the room.",
     ],
     image: "/assets/images/yealink/products/yealink-meetingbar-a10-teams/yealink-meetingbar-a10-overview.webp",
     alt: "Small meeting room with a Yealink MeetingBar A10 on the wall display and a CTP18 touch console on the table",
@@ -127,7 +127,7 @@ export const meetingbarA10Teams: YealinkProductData = {
     tag: "Specifications",
     heading: "MeetingBar A10\n technical specifications",
     highlightLast: 2,
-    subhead: "From the Yealink datasheet for the Microsoft Teams edition. Open a group to see the details.",
+    subhead: "From the Yealink datasheet for the Teams edition, part A10-025 with CTP18 and WPP30. Open a group for details.",
     columns: [
       [
         {
@@ -247,7 +247,7 @@ export const meetingbarA10Teams: YealinkProductData = {
       },
       {
         question: "What do I need to use the MeetingBar A10?",
-        answer: "A display with an HDMI input and a network connection over Ethernet or Wi-Fi, plus a Microsoft Teams Rooms licence for the room account.",
+        answer: "A display with an HDMI input and a network connection over Ethernet or Wi-Fi, plus a Microsoft Teams Rooms license for the room account.",
       },
       {
         question: "How do users control the MeetingBar A10?",
@@ -263,7 +263,7 @@ export const meetingbarA10Teams: YealinkProductData = {
     tag: "Related products",
     heading: "Compare with\n other Yealink systems",
     highlightLast: 3,
-    subhead: "Other editions and room sizes in the Yealink range.",
+    subhead: "Other editions of the A10 sit alongside the A25, A30, A50 and the MVC S40 system for larger rooms.",
     linkLabel: "View product",
     items: [
       {
@@ -299,7 +299,7 @@ export const meetingbarA10Teams: YealinkProductData = {
     ],
   },
   enquiry: {
-    text: "Share your details and a GS IT specialist will contact you about the MeetingBar A10, availability and an on-site demo.",
+    text: "Planning Teams in small rooms? Send your details and GS IT will advise on the A10 and arrange a demo.",
     product: "Yealink MeetingBar A10 Microsoft Teams (A10-025)",
   },
 };

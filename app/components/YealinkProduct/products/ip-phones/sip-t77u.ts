@@ -10,7 +10,7 @@ export const sipT77u: YealinkProductData = {
   },
   name: "Yealink SIP-T77U",
   image: "/assets/images/yealink/ip-phones/sip-t77u/gallery-1.webp",
-  phoneListing: { disable: false, order: 60, series: "t7", features: ["touch"], tag: "T7 series", text: "7-inch touch SIP phone with dual USB ports.", pills: ["7-inch touch", "Dual USB"], bestFor: "executives and professionals" },
+  phoneListing: { disable: false, order: 60, series: "t7", features: ["touch"], tag: "T7 series", text: "7-inch touch SIP phone with dual USB ports for headsets, recording and dongles.", pills: ["7-inch touch", "Dual USB"], bestFor: "executives and professionals" },
   heroData: {
     crumbs: [...ipPhoneCrumbs, { label: "SIP-T77U" }],
     gallery: [
@@ -20,12 +20,12 @@ export const sipT77u: YealinkProductData = {
     tag: "T7 series SIP phone",
     heading: "Yealink SIP-T77U\n 7-inch touch SIP phone",
     highlightLast: 4,
-    description: "A 7-inch touch SIP phone with dual USB ports, Ultra-HD voice and AI noise cancellation, for executives and professionals. Wi-Fi and Bluetooth through USB dongles.",
+    description: "A 7-inch touch SIP phone with dual USB ports, Ultra-HD voice and AI noise cancellation, for executives and professionals. Wi-Fi and Bluetooth are added through USB dongles.",
     pills: ["In stock", "T7 series", "7-inch touch"],
-    meta: [{ label: "Brand", value: "Yealink" }, { label: "Model", value: "SIP-T77U" }, { label: "Warranty", value: "Yealink manufacturer warranty" }],
+    meta: [{ label: "Brand", value: "Yealink" }, { label: "Model", value: "SIP-T77U" }, { label: "Warranty", value: "Yealink limited hardware warranty" }],
     aboutTitle: "About this item",
     about: [
-      { label: "Display", text: "7-inch 800 × 480 colour touch screen." },
+      { label: "Display", text: "7-inch 800 × 480 color touch screen." },
       { label: "Ports", text: "dual USB (Type-A and Type-C) and dual Gigabit Ethernet." },
       { label: "Audio", text: "Ultra-HD voice with AI noise cancellation." },
       { label: "Wireless", text: "Wi-Fi via WF50 and Bluetooth via BT51." },
@@ -34,54 +34,54 @@ export const sipT77u: YealinkProductData = {
     },
   featuresData: {
     tag: "Features",
-    heading: "Key features of the\n SIP-T77U",
+    heading: "Key Features of the\n SIP-T77U",
     highlightLast: 1,
-    subhead: "What the SIP-T77U brings to your phone system.",
+    subhead: "Executives get a large touch screen phone at their desk that can take on new accessories as their needs change.",
     data: [
-      { icon: "TabletSmartphone", title: "7-inch touch screen", description: "800 × 480 backlit colour touch screen on a stand with two angles." },
+      { icon: "TabletSmartphone", title: "7-Inch Touch Screen", description: "800 × 480 backlit color touch screen on a stand with two angles." },
       {
         icon: "LayoutGrid",
-        title: "84 one-touch DSS keys",
-        description: "Program 84 DSS keys on screen, expandable by 234 keys with up to three EXP55 modules.",
+        title: "84 One-Touch DSS Keys",
+        description: "Program 84 DSS keys on screen, expanding to 234 programmable keys with up to three EXP55 modules.",
       },
       {
         icon: "AudioLines",
-        title: "Ultra-HD voice",
-        description: "HD handset and speaker with Acoustic Shield and AI noise cancellation, plus a hearing aid compatible handset.",
+        title: "Ultra-HD Voice",
+        description: "Ultra-HD voice, Acoustic Shield and AI noise cancellation keep calls clear, and the handset is hearing aid compatible.",
       },
       {
         icon: "Usb",
-        title: "Wi-Fi and Bluetooth via USB dongles",
+        title: "Wi-Fi & Bluetooth via USB Dongles",
         description: "Add Wi-Fi with the WF50 dongle and Bluetooth with the BT51 dongle over USB.",
       },
       {
         icon: "ShieldCheck",
-        title: "TEE hardware encryption",
-        description: "TEE hardware encryption, dual firmware images and a Security Center for privacy control.",
+        title: "TEE Hardware Encryption",
+        description: "Stored data stays in a Trusted Execution Environment, and a second firmware image takes over if an upgrade fails.",
       },
       {
         icon: "Cable",
-        title: "Gigabit PoE and expansion",
-        description: "Dual-port Gigabit Ethernet with PoE, and up to three EXP55 colour expansion modules.",
+        title: "Gigabit PoE",
+        description: "Dual-port Gigabit Ethernet with PoE, so one network cable powers the phone and connects the PC.",
       },
     ],
   },
   storyData: {
     tag: "Overview",
-    heading: "A touch screen phone\n for executives",
+    heading: "A Touch Screen Phone\n for Executives",
     highlightLast: 2,
     paragraphs: [
       "The SIP-T77U puts a 7-inch touch screen on the T7 series platform. Two USB ports let users add any two of Wi-Fi, Bluetooth, a USB headset or USB call recording, and unified firmware with the T73 to T87 range keeps mass deployment simple through Yealink RPS zero-touch provisioning.",
-      "GS IT demos it at your office first, then installs, configures and supports it after go-live.",
+      "Before rollout, GS IT matches each user's T77U to the headset, dongles and line keys they need.",
     ],
     image: "/assets/images/yealink/ip-phones/sip-t77u/overview.webp",
     alt: "Yealink SIP-T77U",
   },
   specsData: {
     tag: "Specifications",
-    heading: "SIP-T77U\n technical specifications",
+    heading: "SIP-T77U\n Technical Specifications",
     highlightLast: 2,
-    subhead: "Open a group to see the details.",
+    subhead: "Supported accessories, network standards and power options for the T77U are covered in these specifications.",
     columns: [
       [
         {
@@ -147,7 +147,7 @@ export const sipT77u: YealinkProductData = {
           ],
         },
         {
-          title: "Display and Indicator",
+          title: "Display & Indicator",
           rows: [
             { value: "7\" 800 x 480 capacitive adjustable touch screen" },
             { value: "LED for call and message waiting indication" },
@@ -161,7 +161,7 @@ export const sipT77u: YealinkProductData = {
           ],
         },
         {
-          title: "Feature keys",
+          title: "Feature Keys",
           rows: [
             { value: "84 one-touch DSS keys" },
             { label: "7 feature keys", value: "hold, transfer, message, headset, mute, redial, speakerphone" },
@@ -195,7 +195,7 @@ export const sipT77u: YealinkProductData = {
           ],
         },
         {
-          title: "Network and Security",
+          title: "Network & Security",
           rows: [
             { value: "SIP v1 (RFC2543), v2 (RFC3261)" },
             { value: "Call server redundancy supported" },
@@ -255,10 +255,10 @@ export const sipT77u: YealinkProductData = {
   },
   faqHeaderData: {
     tag: "FAQs",
-    heading: "SIP-T77U\n questions answered",
+    heading: "SIP-T77U\n Questions Answered",
     highlightLast: 2,
     faqData: [
-      { question: "What screen does the Yealink SIP-T77U have?", answer: "A 7-inch 800 × 480 backlit colour touch screen." },
+      { question: "What screen does the Yealink SIP-T77U have?", answer: "A 7-inch 800 × 480 backlit color touch screen." },
       { question: "How many accounts does the SIP-T77U support?", answer: "Up to 16 VoIP accounts, with 10-way conferencing." },
       {
         question: "Does the SIP-T77U have Wi-Fi and Bluetooth?",
@@ -280,9 +280,9 @@ export const sipT77u: YealinkProductData = {
   },
   relatedData: {
     tag: "Related products",
-    heading: "Compare with\n other new Yealink phones",
+    heading: "Compare with\n Other New Yealink Phones",
     highlightLast: 4,
-    subhead: "Other new phones in the Yealink IP phone range.",
+    subhead: "See where the T77U fits in the latest Yealink phone range before you settle on a model for your desks.",
     linkLabel: "View product",
     items: [
       { title: "SIP-T74W", image: "/assets/images/yealink/ip-phones/sip-t74w/gallery-1.webp", href: "/yealink/ip-phone/sip-t74w" },
@@ -293,5 +293,6 @@ export const sipT77u: YealinkProductData = {
       { title: "SIP-T88W", image: "/assets/images/yealink/ip-phones/sip-t88w/gallery-1.webp", href: "/yealink/ip-phone/sip-t88w" },
     ],
   },
-  enquiry: { text: "Share your details and a GS IT specialist will contact you about the SIP-T77U, availability and a demo at your office." },
+  enquiry: { text: "T77U availability, pricing and a demonstration can be confirmed once we know your phone system and desk count." },
+  footNote: "Yealink is a trademark of Yealink Network Technology Co., Ltd.",
 };

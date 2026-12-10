@@ -22,12 +22,12 @@ export const zenoffice32: YealinkProductData = {
     tag: "Bluetooth headset",
     heading: "Yealink ZenOffice32\n Bluetooth headset for large rollouts",
     highlightLast: 5,
-    description: "A Bluetooth 6.1 headset in mono or dual, with two AI noise-cancelling microphones, up to 35 hours of talk time and memory foam cushions. Built for cost-efficient, company-wide deployment.",
+    description: "A Bluetooth 6.1 headset in mono or dual, with two AI noise-canceling microphones, up to 35 hours of talk time and memory foam cushions. It is designed for cost-efficient, company-wide deployment.",
     pills: ["In stock", "Bluetooth 6.1", "Mono or Dual"],
     meta: [
       { label: "Brand", value: "Yealink" },
       { label: "Model", value: "ZenOffice32 Mono or ZenOffice32 Dual" },
-      { label: "Warranty", value: "Yealink manufacturer warranty" },
+      { label: "Warranty", value: "Yealink limited hardware warranty" },
     ],
     aboutTitle: "About this item",
     about: [
@@ -40,49 +40,49 @@ export const zenoffice32: YealinkProductData = {
    },
   featuresData: {
     tag: "Features",
-    heading: "Key features of the\n ZenOffice32",
+    heading: "Key Features of the\n ZenOffice32",
     highlightLast: 1,
-    subhead: "What the ZenOffice32 brings to your desk.",
+    subhead: "A dependable headset at a cost that suits large rollouts, so a company can equip all its staff with the same model.",
     data: [
       {
-        icon: "Wifi",
+        icon: "Bluetooth",
         title: "Bluetooth 6.1",
         description: "A stable link up to 50 m, so people can move between desks, meeting rooms and open areas.",
       },
       {
-        icon: "AudioLines",
-        title: "2-mic AI noise cancellation",
+        icon: "Mic",
+        title: "2-Mic AI Noise Cancellation",
         description: "Acoustic Shield and two microphones reduce office noise so your voice comes through clearly.",
       },
-      { icon: "Mic", title: "Up to 35 hours talk time", description: "Up to 43 hours of music, with busylight off, for fewer charging breaks." },
+      { icon: "BatteryFull", title: "Up to 35 Hours Talk Time", description: "35 hours of talk time on a charge, and up to 43 hours of music, with the busylight off." },
       {
-        icon: "Mic",
-        title: "Built for all-day wear",
+        icon: "Headphones",
+        title: "Built for All-Day Wear",
         description: "Ergonomic headband, memory foam cushions and a mono version you can wear on either ear.",
       },
-      { icon: "Mic", title: "Replaceable ear cushions", description: "Swap worn cushions instead of replacing the headset." },
-      { icon: "Mic", title: "Works with 100+ platforms", description: "Yealink lists Zoom, Google Meet and more than 100 UC platforms." },
+      { icon: "Ear", title: "Replaceable Ear Cushions", description: "Worn cushions can be swapped for new ones, extending the life of each headset in a large rollout." },
+      { icon: "Layers", title: "Works with 100+ Platforms", description: "Yealink lists Zoom, Google Meet and more than 100 UC platforms." },
     ],
   },
   storyData: {
     tag: "Overview",
-    heading: "One headset\n for the whole company",
+    heading: "One Model\n for Company-Wide Rollouts",
     highlightLast: 4,
     paragraphs: [
-      "The ZenOffice32 is the Yealink headset for companies equipping a whole floor or the whole business. It keeps the cost per user down without giving up the things people notice: clear calls, a long battery, a busylight and comfort for back-to-back meetings.",
-      "GS IT lets your team try it at your office first, then installs, configures and supports it after go-live.",
+      "The ZenOffice32 is the Yealink headset for companies equipping a whole floor or the whole business. It keeps the cost per user low while keeping the essentials: clear calls, long battery life, a busylight and comfort for back-to-back meetings.",
+      "GS IT plans company-wide ZenOffice32 rollouts in batches, with central firmware and settings through Yealink's management tools.",
     ],
     image: "/assets/images/yealink/headsets/zenoffice32/overview.webp",
     alt: "Yealink ZenOffice32",
   },
   specsData: {
     tag: "Specifications",
-    heading: "ZenOffice32\n technical specifications",
+    heading: "ZenOffice32\n Technical Specifications",
     highlightLast: 2,
-    subhead: "Open a group to see the details.",
+    subhead: "Figures that help when planning a ZenOffice32 rollout for a large team, as published by Yealink.",
     columns: [
       [
-        { title: "Wearing style", rows: [{ value: "Available in Dual and Mono" }] },
+        { title: "Wearing Style", rows: [{ value: "Available in Dual and Mono" }] },
         {
           title: "Connectivity",
           rows: [
@@ -124,7 +124,7 @@ export const zenoffice32: YealinkProductData = {
       ],
       [
         {
-          title: "Call control and lights",
+          title: "Call Control & Lights",
           rows: [
             { value: "Answer, end and reject calls" },
             { value: "Volume up and down" },
@@ -139,11 +139,11 @@ export const zenoffice32: YealinkProductData = {
           rows: [{ value: "Yealink USB Connect (PC)" }, { value: "Yealink Connect app (Android, iOS)" }, { value: "Yealink Device Management Platform" }],
         },
         {
-          title: "Package contents",
+          title: "Package Contents",
           rows: [{ value: "Headset, drawstring bag, 1.2 m USB charging cable, quick start guide" }, { value: "BT51C dongle, USB-C/A adapter" }],
         },
         {
-          title: "Weight and size",
+          title: "Weight & Size",
           rows: [
             { label: "ZenOffice32 Dual", value: "160 g" },
             { label: "ZenOffice32 Mono", value: "105 g" },
@@ -156,7 +156,7 @@ export const zenoffice32: YealinkProductData = {
   },
   faqHeaderData: {
     tag: "FAQs",
-    heading: "ZenOffice32\n questions answered",
+    heading: "ZenOffice32\n Questions Answered",
     highlightLast: 2,
     faqData: [
       {
@@ -187,9 +187,9 @@ export const zenoffice32: YealinkProductData = {
   },
   relatedData: {
     tag: "Related products",
-    heading: "Compare with\n other Yealink headsets",
+    heading: "Compare with\n Other Yealink Headsets",
     highlightLast: 3,
-    subhead: "Other wireless and wired headsets in the Yealink range.",
+    subhead: "Comparing options for a large rollout? These Yealink headsets suit other budgets and working styles.",
     linkLabel: "View product",
     items: [
       { title: "BH71", image: "/assets/images/yealink/headsets/bh71/gallery-1.webp", href: "/yealink/headset/bh71" },
@@ -208,6 +208,6 @@ export const zenoffice32: YealinkProductData = {
       { title: "BH78", image: "/assets/images/yealink/headsets/bh78/gallery-1.webp", href: "/yealink/headset/bh78" },
     ],
   },
-  enquiry: { text: "Share your details and a GS IT specialist will contact you about the ZenOffice32, availability and a demo at your office." },
+  enquiry: { text: "Equipping a large team? Send your headcount and GS IT will quote ZenOffice32 headsets in batches with delivery dates." },
   footNote: "Yealink is a trademark of Yealink Network Technology Co., Ltd. The Bluetooth word mark is owned by Bluetooth SIG, Inc.",
 };

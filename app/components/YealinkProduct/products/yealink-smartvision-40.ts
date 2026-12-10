@@ -6,7 +6,7 @@ export const smartvision40: YealinkProductData = {
   slug: "yealink-smartvision-40",
   seo: {
     title: "Yealink SmartVision 40 Dubai | AI Conference Camera | GS IT",
-    description: "An all-in-one camera bar with dual 48 MP cameras, an 8-mic array and stereo speakers, for small to medium Microsoft Teams Rooms.",
+    description: "A camera bar for small to medium Microsoft Teams Rooms, with dual 48 MP cameras, an 8-mic array and stereo speakers.",
   },
   name: "Yealink SmartVision 40",
   image: "/assets/images/yealink/smartvision-40.png",
@@ -21,12 +21,12 @@ export const smartvision40: YealinkProductData = {
     tag: "Intelligent all-in-one camera",
     heading: "Yealink SmartVision 40\n all-in-one AI camera bar",
     highlightLast: 4,
-    description: "An all-in-one camera bar with dual 48 MP cameras, an 8-mic array and stereo speakers, for small to medium Microsoft Teams Rooms.",
+    description: "A camera bar for small to medium Microsoft Teams Rooms, with dual 48 MP cameras, an 8-mic array and stereo speakers.",
     pills: ["In stock", "Teams Rooms camera", "Small to medium rooms"],
     meta: [
       { label: "Brand", value: "Yealink" },
       { label: "Model", value: "SmartVision 40" },
-      { label: "Warranty", value: "2-Year Limited Hardware Warranty" },
+      { label: "Warranty", value: "2-year limited hardware warranty" },
     ],
     aboutTitle: "About this item",
     about: [
@@ -41,7 +41,7 @@ export const smartvision40: YealinkProductData = {
     tag: "Package content",
     heading: "What comes\n in the box",
     highlightLast: 3,
-    subhead: "The SmartVision 40 package as supplied by GS IT. Optional items depend on the part number ordered.",
+    subhead: "An ADA-compliant wall mount is included with the camera; the room PC and touch console are not part of this box.",
     items: [
       { image: "/assets/images/yealink/products/yealink-smartvision-40/box-1.png", title: "SmartVision 40" },
       { image: "/assets/images/yealink/products/yealink-smartvision-40/box-2.png", title: "Wall mount (ADA standard)" },
@@ -51,7 +51,7 @@ export const smartvision40: YealinkProductData = {
     tag: "Features",
     heading: "Key features of the\n SmartVision 40",
     highlightLast: 2,
-    subhead: "What the SmartVision 40 does in the room.",
+    subhead: "Remote participants see and hear the room clearly, with framing handled automatically rather than by manual camera control.",
     data: [
       {
         icon: "Boxes",
@@ -92,8 +92,8 @@ export const smartvision40: YealinkProductData = {
     heading: "AI-powered meetings\n for small and medium rooms",
     highlightLast: 5,
     paragraphs: [
-      "The Yealink SmartVision 40 is designed for small to medium meeting rooms, huddle spaces, and collaborative work areas. Its dual 48MP cameras and 6-meter voice pickup range, making it ideal for hybrid meetings that demand intelligent framing, reliable sound, and interaction. It supports flexible room layouts and keeps all participants clearly visible and heard throughout the meeting. This makes SmartVision 40 a reliable choice for modern workplaces seeking simple deployment with advanced AI-driven collaboration performance.",
-      "GS IT demos it in your own room first, then installs, configures and supports it after go-live.",
+      "The Yealink SmartVision 40 is designed for small to medium meeting rooms, huddle spaces and collaborative work areas. Its dual 48 MP cameras and 6-meter voice pickup make it a good fit for hybrid meetings that need intelligent framing and reliable sound. It supports flexible room layouts, takes up to two expansion microphones for longer tables, and keeps all participants clearly visible and heard throughout the meeting. This makes SmartVision 40 a reliable choice for workplaces that want simple deployment with IntelliFocus close-ups, Video Fence and other AI framing features.",
+      "Ordered as part of the MVC S40 or on its own, the SmartVision 40 is mounted, cabled and tested by GS IT engineers.",
     ],
     image: "/assets/images/yealink/products/yealink-smartvision-40/overview.png",
     alt: "Yealink SmartVision 40 in a meeting room",
@@ -102,7 +102,7 @@ export const smartvision40: YealinkProductData = {
     tag: "Specifications",
     heading: "SmartVision 40\n technical specifications",
     highlightLast: 2,
-    subhead: "Open a group to see the details.",
+    subhead: "Camera, audio, AI framing and connection details for the SmartVision 40. Select a group to see the values.",
     columns: [
       [
         {
@@ -189,23 +189,23 @@ export const smartvision40: YealinkProductData = {
       },
       {
         question: "What room size is the Yealink SmartVision 40 designed for?",
-        answer: "SmartVision 40 is designed for small to medium-sized meeting rooms, delivering wide 120° field of view coverage and clear audio throughout. Its intelligent AI features automatically frame participants, track speakers, and reduce background distractions. This makes hybrid collaboration, allowing all attendees to be visible and audible, ensuring highly productive meetings and professional experience for teams in diverse office spaces.",
+        answer: "SmartVision 40 is designed for small to medium-sized meeting rooms, delivering wide 120° field of view coverage and clear audio throughout. Its intelligent AI features automatically frame participants, track speakers, and reduce background distractions. This keeps every attendee visible and audible in hybrid meetings.",
       },
       {
         question: "What type of camera system does SmartVision 40 use?",
-        answer: "SmartVision 40 features a dual-lens camera system with two 48 MP sensors, a 120° diagonal field of view, and up to 6× digital zoom. This setup captures ultra-clear images while enabling AI-driven auto framing, speaker tracking, and intelligent multi-person detection. Meetings become dynamic and visually engaging. GS IT emphasizes this dual-camera system for professional hybrid collaboration, ensuring participants and content are always in focus.",
+        answer: "SmartVision 40 features a dual-lens camera system with two 48 MP sensors, a 120° diagonal field of view, and up to 6× digital zoom. This setup captures ultra-clear images while enabling AI-driven auto framing, speaker tracking, and intelligent multi-person detection. Meetings become dynamic and visually engaging.",
       },
       {
         question: "Does SmartVision 40 support 4K video resolution?",
-        answer: "Yes, SmartVision 40 supports ultra-high definition 4K video at 60 fps, delivering clear visuals for meetings, presentations, and content sharing. The 4K resolution ensures participant faces, gestures, and shared materials are sharp and readable, improving engagement. GS IT notes that this makes SmartVision 40 ideal for professional settings, enabling highly effective hybrid meetings with lifelike video clarity and engaging collaboration experiences.",
+        answer: "Yes, SmartVision 40 supports ultra-high definition 4K video at 60 fps, delivering clear visuals for meetings, presentations, and content sharing. The 4K resolution ensures participant faces, gestures, and shared materials are sharp and readable, improving engagement.",
       },
       {
         question: "What AI features are built into SmartVision 40?",
-        answer: "SmartVision 40 includes AI features like IntelliFocus, auto framing, speaker tracking, video fence, and multi-stream IntelliFrame. These functions detect active participants, dynamically frame them, and ensure all attendees are visible and audible. GS IT appreciates how these AI capabilities simplify hybrid meetings, reduce distractions, and improve engagement. AI-driven features create professional meeting layouts, enhancing collaboration efficiency in modern workspaces.",
+        answer: "SmartVision 40 includes AI features like IntelliFocus, auto framing, speaker tracking, video fence, and multi-stream IntelliFrame. These functions detect active participants, dynamically frame them, and ensure all attendees are visible and audible. AI-driven features create professional meeting layouts, enhancing collaboration efficiency in modern workspaces.",
       },
       {
         question: "What is IntelliFocus and how does it work?",
-        answer: "IntelliFocus is an AI-driven technology that automatically detects and centers active speakers within the camera frame. Using facial recognition and motion detection, it keeps presenters in focus while adjusting dynamically as participants move. This ensures meetings remain engaging and clear. IntelliFocus allows every attendee to be clearly visible, enhancing interaction and productivity. GS IT highlights its impact on creating, professional hybrid video experiences.",
+        answer: "IntelliFocus is an AI-driven technology that automatically detects and centers active speakers within the camera frame. Using face detection and sound localization, it keeps presenters in focus while adjusting dynamically as participants move. This ensures meetings remain engaging and clear. IntelliFocus allows every attendee to be clearly visible, enhancing interaction and productivity.",
       },
       {
         question: "How far can microphones pick up voices?",
@@ -213,15 +213,15 @@ export const smartvision40: YealinkProductData = {
       },
       {
         question: "What type of microphone array does SmartVision 40 include?",
-        answer: "It features an 8-element MEMS microphone array with full-duplex support and advanced echo cancellation. The array captures sound from multiple directions and integrates intelligent noise reduction to maintain clarity. GS IT emphasizes this microphone system for natural, high-quality audio in hybrid meetings, ensuring that every participant’s voice is captured clearly, even in larger meeting spaces, creating a communication experience for remote and in-room attendees.",
+        answer: "It features an 8-element MEMS microphone array with full-duplex support and advanced echo cancellation. The array captures sound from multiple directions and integrates intelligent noise reduction to maintain clarity. Up to two expansion microphones extend pickup for longer tables.",
       },
       {
         question: "Does SmartVision 40 support intelligent noise reduction?",
-        answer: "Yes, SmartVision 40 supports intelligent noise reduction and echo cancellation, filtering out unwanted background sounds for professional audio clarity. This ensures participants can focus on conversations without distractions. GS IT notes that these features are essential for hybrid meetings in busy office environments, enabling clear communication. Noise suppression improves the overall meeting experience, making collaboration more effective and professional, whether in-office or remote.",
+        answer: "Yes, SmartVision 40 supports intelligent noise reduction and echo cancellation, filtering out unwanted background sounds for professional audio clarity. This ensures participants can focus on conversations without distractions. Noise suppression improves the overall meeting experience, making collaboration more effective and professional, whether in-office or remote.",
       },
       {
         question: "Which platform does SmartVision 40 support?",
-        answer: "Yealink SmartVision 40 is primarily designed for Microsoft Teams Rooms and is certified for Microsoft Teams on Android. It is also compatible with Zoom Rooms and supports a General or BYOD mode, allowing it to work with other major video conferencing platforms.",
+        answer: "Yealink SmartVision 40 is the camera in the MVC S40, certified for Microsoft Teams Rooms on Windows. It also works with Zoom Rooms and supports a General or BYOD mode for other major video conferencing platforms.",
       },
       {
         question: "Can I see the SmartVision 40 before buying?",
@@ -233,7 +233,7 @@ export const smartvision40: YealinkProductData = {
     tag: "Related products",
     heading: "Compare with\n other Yealink systems",
     highlightLast: 3,
-    subhead: "Other USB cameras and BYOD kits in the Yealink range.",
+    subhead: "Other cameras and bars to consider, from the 360° SmartVision 60 to the UVC86 PTZ camera.",
     linkLabel: "View product",
     items: [
       {
@@ -256,5 +256,5 @@ export const smartvision40: YealinkProductData = {
       { title: "UVC34", image: "/assets/images/yealink/uvc34.png", href: "/store/video-conferencing-devices/yealink/yealink-uvc34" },
     ],
   },
-  enquiry: { text: "Share your details and a GS IT specialist will contact you about the SmartVision 40, availability and an on-site demo." },
+  enquiry: { text: "Want to see the SmartVision 40 with your Teams Rooms setup? Share your details for pricing, availability and a demo." },
 };

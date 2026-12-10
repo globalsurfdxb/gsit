@@ -76,7 +76,7 @@ export default function IconCardGrid({
           variant={variant}
           subtitleClass={subtitleClass}
           highlightColorClass={
-            titleColor || (redtheme ? "text-[#E5484D]" : "text-primary")
+            titleColor || (redtheme ? "text-primary" : "text-primary")
           }
         />
         <BoxwithArrow

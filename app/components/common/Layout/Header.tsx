@@ -10,7 +10,7 @@ import { ChevronDown, Search } from 'lucide-react';
 import { useLenis } from "@/app/components/common/Layout/LenisProvider";
 import { usePathname } from "next/navigation";
 import Breadcrumb, { type Crumb } from "@/app/components/common/Breadcrumb";
-import { CompanyDropdown, MobileMenuSection, ProductsPanel, SolutionsPanel, type MenuKey } from "@/app/components/common/Layout/menu/MenuPanels";
+import { CompanyDropdown, MobileMenuSection, PartnersPanel, ProductsPanel, SolutionsPanel, type MenuKey, type OpenMenu } from "@/app/components/common/Layout/menu/MenuPanels";
 
 // Breadcrumb from the URL: Home, then one crumb per path segment ("-" shown as a space).
 // Each crumb links to the path up to that segment; the last one is the current page (no link). None on the home page.
@@ -46,25 +46,14 @@ export default function Header() {
   const headerRef = useRef<HTMLDivElement | null>(null);
   const [headerHeight, setHeaderHeight] = useState(0);
 
-  // Open desktop menu (Solutions / Product & licensing mega menus, Company dropdown) and open mobile section
-  const [menu, setMenu] = useState<MenuKey | null>(null);
+  // Open desktop menu (Solutions / Product & licensing mega menus, Company dropdown), opened by a click
+  // on its nav item; "partners" is the Technology partners mega menu opened from the Company dropdown.
+  // Also the open mobile section.
+  const [menu, setMenu] = useState<OpenMenu | null>(null);
+  const mega = menu === "solutions" || menu === "products" || menu === "partners";
   const [mobileSection, setMobileSection] = useState<MenuKey | null>(null);
   const capsuleRef = useRef<HTMLDivElement | null>(null);
-  const closeTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
-  const cancelClose = () => {
-    if (closeTimer.current) clearTimeout(closeTimer.current);
-  };
-  const openMenu = (key: MenuKey | null) => {
-    cancelClose();
-    setMenu(key);
-  };
-  // Short delay, so the pointer can cross the gap between the nav and the panel
-  const closeSoon = () => {
-    cancelClose();
-    closeTimer.current = setTimeout(() => setMenu(null), 180);
-  };
   const closeAll = () => {
-    cancelClose();
     setMenu(null);
     setMobileOpen(false);
     setMobileSection(null);
@@ -91,7 +80,6 @@ export default function Header() {
       document.removeEventListener("mousedown", onDown);
     };
   }, [menu]);
-  useEffect(() => () => cancelClose(), []);
 
   // track lg breakpoint (1024px) to pick the right spacing set
   useEffect(() => {
@@ -183,12 +171,10 @@ export default function Header() {
           >
             <motion.div
               ref={capsuleRef}
-              onMouseLeave={closeSoon}
-              onMouseEnter={cancelClose}
               animate={{ marginTop: mt }}
               transition={{ duration: 0.5, ease: [0.4, 0, 0.2, 1] }}
               className={`rounded-lg lg:rounded-2xl w-full transition-[background-color,box-shadow] duration-300 ${
-                menu === "solutions" || menu === "products"
+                mega
                   ? "bg-[#FFFFFD] shadow-[0_24px_48px_rgb(17_24_39_/_0.10)]"
                   : scrolled ? "bg-[#FFFFFD] shadow-sm" : "bg-[#FFFFFD]"
               }`}
@@ -209,7 +195,7 @@ export default function Header() {
                       />
                     </Link>
 
-                    {/* Desktop nav: menu items open their menu on hover or click; the rest are links */}
+                    {/* Desktop nav: menu items open their menu on click (click again, Escape or outside to close); the rest are links */}
                     <nav className="hidden lg:flex items-center gap-5 xl:gap-7.5">
                       {headerData.nav.map((item) => {
                         const key = item.menu;
@@ -220,14 +206,14 @@ export default function Header() {
                               {item.label}
                             </Link>
                           );
-                        const open = menu === key;
+                        const open = menu === key || (key === "company" && menu === "partners");
                         return (
-                          <div key={item.label} className="relative" onMouseEnter={() => openMenu(key)}>
+                          <div key={item.label} className="relative">
                             <button
                               type="button"
                               aria-expanded={open}
                               aria-haspopup="true"
-                              onClick={() => openMenu(open ? null : key)}
+                              onClick={() => setMenu(open ? null : key)}
                               className={`${label} flex cursor-pointer items-center gap-[7px] ${open ? "text-primary" : "text-paragraph hover:text-primary"}`}
                             >
                               {item.label}
@@ -237,7 +223,9 @@ export default function Header() {
                                 className={`size-4 xl:size-5 transition-transform duration-300 ${open ? "rotate-180" : ""}`}
                               />
                             </button>
-                            {open && key === "company" && <CompanyDropdown onNavigate={closeAll} />}
+                            {menu === "company" && key === "company" && (
+                              <CompanyDropdown onNavigate={closeAll} onOpenPartners={() => setMenu("partners")} />
+                            )}
                           </div>
                         );
                       })}
@@ -280,7 +268,7 @@ export default function Header() {
 
               {/* Desktop mega menus, under the bar inside the same card */}
               <AnimatePresence initial={false}>
-                {(menu === "solutions" || menu === "products") && (
+                {mega && (
                   <motion.div
                     key={menu}
                     className="hidden lg:block"
@@ -289,9 +277,15 @@ export default function Header() {
                     exit={{ opacity: 0, y: -6, transition: { duration: 0.12 } }}
                     transition={{ duration: 0.22, ease: [0.4, 0, 0.2, 1] }}
                   >
-                    {menu === "solutions" ? <SolutionsPanel onNavigate={closeAll} /> : <ProductsPanel onNavigate={closeAll} />}
+                    {menu === "solutions" ? (
+                      <SolutionsPanel onNavigate={closeAll} />
+                    ) : menu === "products" ? (
+                      <ProductsPanel onNavigate={closeAll} />
+                    ) : (
+                      <PartnersPanel onNavigate={closeAll} />
+                    )}
                   </motion.div>
-                )}
+                  )}  
               </AnimatePresence>
 
               {/* Mobile menu */}
@@ -327,9 +321,6 @@ export default function Header() {
                         className="flex items-center justify-between px-3 py-3 text-16 border-b border-[#F0F0F0] hover:text-primary transition-colors duration-200"
                       >
                         {item.label}
-                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
-                          <path d="M9 18l6-6-6-6" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
-                        </svg>
                       </Link>
                     ),
                   )}
