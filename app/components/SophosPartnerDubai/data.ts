@@ -28,7 +28,7 @@ export const heroData: PartnerHeroData = {
     { value: `${portfolioData.years}+ years`, label: "in the UAE" },
     { value: `${portfolioFormatted.clients}+`, label: "clients" },
     { value: "150+", label: "specialists" },
-    { value: "4.8/5", label: "Google rating" },
+    { value: `${portfolioData.google_score}/5`, label: "Google rating" },
   ],
 };
 
@@ -211,7 +211,7 @@ export const whyGsitData: OverviewData = {
   highlightLast: 5,
   paragraphs: [
     "Sophos is one part of what we run for clients. GS IT also covers core IT, cabling, AV and cloud, so the team securing your network understands everything connected to it.",
-    "Our 150+ specialists support organizations including Dubai Municipality, Emaar and Nakheel, and clients rate us 4.8/5 on Google.",
+    `Our 150+ specialists support organizations including Dubai Municipality, Emaar and Nakheel, and clients rate us ${portfolioData.google_score}/5 on Google.`,
   ],
   facts: [
     { value: `${portfolioData.years}+ years`, label: "delivering IT in the UAE" },

@@ -1,3 +1,4 @@
+import { contactData, portfolioData } from "@/app/components/common/data";
 import type { Metadata } from "next";
 import Index from "@/app/components/ImmersiveRoomSolutions/Index";
 import immersiveRoomData from "@/app/components/ImmersiveRoomSolutions/data.json";
@@ -54,7 +55,7 @@ const jsonLd = [
             "We are a leading professional IT solutions company in Dubai, offering a wide range of IT services and solutions.",
         image: `${SITE}/images/logo.png`,
         url: `${SITE}/`,
-        telephone: "+971 4 578 6518",
+        telephone: contactData.phone,
         email: "hello@gs-it.ae",
         address: {
             "@type": "PostalAddress",
@@ -92,7 +93,7 @@ const jsonLd = [
         ],
         aggregateRating: {
             "@type": "AggregateRating",
-            ratingValue: 4.8,
+            ratingValue: Number(portfolioData.google_score),
             ratingCount: 82,
             reviewCount: 82,
         },

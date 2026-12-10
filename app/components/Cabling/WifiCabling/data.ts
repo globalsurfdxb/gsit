@@ -1,4 +1,4 @@
-import { portfolioFormatted } from "@/app/components/common/data";
+import { portfolioFormatted, contactData, portfolioData } from "@/app/components/common/data";
 import {
   Building2,
   Cable,
@@ -460,7 +460,7 @@ const reviews = {
       "Here is how UAE businesses reflect on their experience working with GS IT to equip their corporate boardroom spaces.",
   } satisfies SectionHeaderData,
   metrics: [
-    { value: "4.8/5", label: "Google rating" },
+    { value: `${portfolioData.google_score}/5`, label: "Google rating" },
     { value: "98%", label: "Client Retention" },
     { value: "15-minute", label: "critical response under AMC" },
   ],
@@ -593,8 +593,8 @@ const contact = {
     "Ceiling access and project timeline",
   ],
   button: { text: "Explore Wi-Fi solutions", href: links.wifiSolutions },
-  phone: "+ 971 4 578 6518",
-  phoneHref: "tel:+97145786518",
+  phone: contactData.phone,
+  phoneHref: contactData.phoneHref,
 };
 
 export const wifiCablingData = {

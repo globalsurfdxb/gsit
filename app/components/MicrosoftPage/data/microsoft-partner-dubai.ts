@@ -1,4 +1,4 @@
-import { portfolioData, portfolioFormatted } from "@/app/components/common/data";
+import { portfolioData, portfolioFormatted, contactData } from "@/app/components/common/data";
 // Generated from the Microsoft pages handoff (a131-gsit-microsoft-pages), word for word.
 import type { MicrosoftPageData } from "../types";
 
@@ -18,7 +18,7 @@ export const page: MicrosoftPageData = {
       name: "GS IT",
       legalName: "Global Surf IT Infrastructure",
       url: "https://www.gs-it.ae/",
-      telephone: "+971 4 578 6518",
+      telephone: contactData.phone,
       email: "hello@gs-it.ae",
       address: {
         "@type": "PostalAddress",
@@ -147,7 +147,7 @@ export const page: MicrosoftPageData = {
         desc: "in-house specialists"
       },
       {
-        value: "4.8/5",
+        value: `${portfolioData.google_score}/5`,
         desc: "Google rating"
       }
     ]

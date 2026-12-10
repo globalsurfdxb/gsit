@@ -61,7 +61,7 @@ function linkify(text: string, links?: TextLink[]): ReactNode {
 export function ServiceCard({ item, tint }: { item: ServiceItem; tint?: boolean }) {
   return (
     <article
-      className={`flex min-w-0 flex-col gap-3.5 rounded-2xl border border-[#efefef] p-6 transition-colors duration-300 ${
+      className={`flex min-w-0 flex-col gap-3.5 rounded-2xl border border-[#efefef] p-4 lg:p-6 transition-colors duration-300 ${
         tint ? "bg-[#fafafd]" : "bg-[#fcfcfc]"
       }`}
     >
@@ -79,16 +79,16 @@ export function ServiceCard({ item, tint }: { item: ServiceItem; tint?: boolean 
           item.title
         )}
       </h3>
-      <p className="text-16 text-paragraph">{linkify(item.description, item.links)}</p>
+      <p className="text-18 text-paragraph">{linkify(item.description, item.links)}</p>
       {item.cost && (
-        <p className="mt-auto border-t border-[#e3e8f0] pt-3 text-[14.5px] text-paragraph">
+        <p className="mt-auto border-t border-[#e3e8f0] pt-3 text-16 text-paragraph">
           <b className="font-medium text-[#111]">{item.cost.label}</b> {item.cost.text}
         </p>
       )}
       {item.link && (
         <Link
           href={item.link.href}
-          className="group/more mt-auto inline-flex items-center gap-1.5 self-start pt-1 text-16 font-medium text-primary hover:underline"
+          className="group/more mt-auto inline-flex items-center gap-1.5 self-start pt-1 text-18 font-medium text-primary hover:underline"
         >
           {item.link.text}
           <ArrowRight aria-hidden="true" strokeWidth={1} className="size-4 transition-transform duration-300 group-hover/more:translate-x-1" />
@@ -139,21 +139,21 @@ export default function ServicesGrid({ data, variant, subtitleClass, columns = 4
 
         {data.platforms && (
           <div className="mt-5 grid gap-4 rounded-2xl bg-linear-to-r from-[#eef4fd] to-[#eaf1fc] p-5 lg:grid-cols-[260px_1fr] lg:items-center lg:px-7 lg:py-6">
-            <p className="text-16 text-paragraph">
+            <p className="text-18 text-paragraph">
               {data.platforms.strong && <strong className="font-medium text-[#111]">{data.platforms.strong} </strong>}
               {linkify(data.platforms.text, data.platforms.links)}
             </p>
             <div className="flex flex-wrap gap-2.5">
               {data.platforms.chips.map((c) =>
                 typeof c === "string" ? (
-                  <span key={c} className="rounded-lg bg-white px-4 py-2.5 text-16 font-medium tracking-[-0.01em] text-[#111]">
+                  <span key={c} className="rounded-lg bg-white px-4 py-2.5 text-18 font-medium tracking-[-0.01em] text-[#111]">
                     {c}
                   </span>
                 ) : (
                   <Link
                     key={c.href}
                     href={c.href}
-                    className="rounded-lg border border-transparent bg-white px-4 py-2.5 text-16 font-medium tracking-[-0.01em] text-primary transition-colors duration-300 hover:border-primary"
+                    className="rounded-lg border border-transparent bg-white px-4 py-2.5 text-18 font-medium tracking-[-0.01em] text-primary transition-colors duration-300 hover:border-primary"
                   >
                     {c.text}
                   </Link>

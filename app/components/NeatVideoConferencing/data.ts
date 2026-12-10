@@ -1,4 +1,4 @@
-import { portfolioData, portfolioFormatted } from "@/app/components/common/data";
+import { portfolioData, portfolioFormatted, contactData } from "@/app/components/common/data";
 import type { FeatureItem } from "@/app/components/common/Banner/BannerMain";
 import type { WaysDataType } from "@/app/components/common/Sections/WaysCards";
 import type { FilterCatalogueData, FilterProduct } from "@/app/components/common/Sections/FilterCatalogue";
@@ -276,7 +276,7 @@ export const enquiryData: EnquiryTabsData = {
   submitText: "Submit enquiry",
   sendingText: "Sending…",
   smallText: "A GS IT AV specialist will review your request and reply with next steps.",
-  errorText: "Sorry, your request did not send. Please try again, or call us on +971 4 578 6518.",
+  errorText: `Sorry, your request did not send. Please try again, or call us on ${contactData.phone}.`,
   doneTitle: "Thank you. Your request is in.",
   engineer: "AV specialist",
   againText: "Send another request",

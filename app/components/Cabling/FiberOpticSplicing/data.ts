@@ -1,3 +1,5 @@
+// Shared GS IT phone number; this file has its own local contactData section
+import { contactData as siteContact } from "@/app/components/common/data";
 import type { FeatureItem as HeroData } from "@/app/components/common/Banner/BannerMain";
 import type { SectionHeaderData } from "@/app/components/common/Heading/SectionHeader";
 import { testimonials } from "../CableRearrangement/data";
@@ -176,7 +178,7 @@ export const splicePoints = {
   } satisfies SectionHeaderData,
   buttons: [
     { text: "Request splicing", href: "#request", primary: true },
-    { text: "+971 4 578 6518", href: "tel:+97145786518" },
+    { text: siteContact.phone, href: siteContact.phoneHref },
   ],
   listTitle: "Three places we splice",
   points: [
@@ -337,8 +339,8 @@ export const contactData = {
     ["Quotation and schedule", "You receive an itemized quote and a time to do the work."],
   ],
   callLabel: "Prefer to call?",
-  phone: "+971 4 578 6518",
-  phoneHref: "tel:+97145786518",
+  phone: siteContact.phone,
+  phoneHref: siteContact.phoneHref,
   formTitle: "What do you need?",
   formSubtitle: "Lets discuss your IT support needs",
   messageLabel: "Tell us more",

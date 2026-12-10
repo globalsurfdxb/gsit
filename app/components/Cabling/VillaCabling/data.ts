@@ -1,3 +1,4 @@
+import { contactData, portfolioData } from "@/app/components/common/data";
 import type { FeatureItem } from "@/app/components/common/Banner/BannerMain";
 import type { SectionHeaderData } from "@/app/components/common/Heading/SectionHeader";
 import type {
@@ -339,7 +340,7 @@ const whyChoose = {
     },
   ],
   metrics: [
-    { value: "4.8/5", label: "Google rating" },
+    { value: `${portfolioData.google_score}/5`, label: "Google rating" },
     { value: "98%", label: "Client Retention" },
     { value: "15-minute", label: "critical response under AMC" },
   ],
@@ -465,8 +466,8 @@ const contact: ContactSectionData = {
       "You receive a room-by-room plan and an itemized quotation.",
     ],
   ],
-  phone: "+971 4 578 6518",
-  phoneHref: "tel:+97145786518",
+  phone: contactData.phone,
+  phoneHref: contactData.phoneHref,
   formTitle: "What do you need?",
   formSubtitle: "Lets discuss your IT support needs",
   messageLabel: "Tell us more",

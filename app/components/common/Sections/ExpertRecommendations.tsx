@@ -1,4 +1,5 @@
 "use client";
+import { contactData } from "@/app/components/common/data";
 
 import { useState } from "react";
 import Image from "next/image";
@@ -303,8 +304,8 @@ export const consultationData: ConsultationData = {
   ],
   contact: {
     prefix: "Prefer to talk now?",
-    phone: "+971 4 578 6518",
-    phoneHref: "tel:+97145786518",
+    phone: contactData.phone,
+    phoneHref: contactData.phoneHref,
     email: "hello@gs-it.ae",
   },
   form: {

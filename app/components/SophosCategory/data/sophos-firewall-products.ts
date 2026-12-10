@@ -1,3 +1,4 @@
+import { contactData } from "@/app/components/common/data";
 import { sophosEnquiry } from "@/app/components/SophosProduct/products/sophos-shared";
 import type { SophosCategoryData } from "../Index";
 
@@ -15,7 +16,7 @@ const data: Omit<SophosCategoryData, "enquiry"> = {
       "@type": "Organization",
       "name": "GS IT",
       "url": "https://www.gs-it.ae",
-      "telephone": "+971 4 578 6518",
+      "telephone": contactData.phone,
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "Dubai",

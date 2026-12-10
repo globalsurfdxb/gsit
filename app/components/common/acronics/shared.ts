@@ -1,6 +1,6 @@
 // Shared by the Acronis partner page and its six product pages: hero badge, breadcrumbs, stats and buttons,
 // and the quote form at the bottom of every page (id "get-started").
-import { portfolioData } from "@/app/components/common/data";
+import { portfolioData, contactData } from "@/app/components/common/data";
 import type { BadgeItem, ButtonItem, CrumbItem, PointsItem } from "@/app/components/common/Banner/BannerMain";
 import { enquiryHref, type EnquiryTabsData } from "@/app/components/common/Sections/enquiry";
 import { SITE } from "@/app/components/common/site";
@@ -117,7 +117,7 @@ export const acronisEnquiry = (opts: {
   submitText: "Send request",
   sendingText: "Sending…",
   smallText: "An Acronis-certified GS IT engineer will review your request and reply with next steps.",
-  errorText: "Sorry, your request did not send. Please try again, or call +971 4 578 6518.",
+  errorText: `Sorry, your request did not send. Please try again, or call ${contactData.phone}.`,
   doneTitle: "Thank you. Your request is in.",
   engineer: "Acronis-certified engineer",
   againText: "Send another request",

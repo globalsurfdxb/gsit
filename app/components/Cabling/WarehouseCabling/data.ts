@@ -1,3 +1,5 @@
+// Shared GS IT phone number; this file has its own local contactData section
+import { contactData as siteContact, portfolioData } from "@/app/components/common/data";
 import type { ComponentProps } from "react";
 import type { FeatureItem } from "@/app/components/common/Banner/BannerMain";
 import type { SectionHeaderData } from "@/app/components/common/Heading/SectionHeader";
@@ -134,7 +136,7 @@ const whyChooseData: WhyChooseSectionData = {
     { icon: "Headphones", title: "Support after handover", description: "New racking, docks and devices added, with records kept up to date." },
   ],
   metrics: [
-    { value: "4.8/5", label: "Google rating" },
+    { value: `${portfolioData.google_score}/5`, label: "Google rating" },
     { value: "98%", label: "Client Retention" },
     { value: "15-minute", label: "critical response under AMC" },
   ],
@@ -187,8 +189,8 @@ const contactData: ContactSectionData = {
     ["Site walk", "We check racking, roof height, docks, cold rooms and the yard."],
     ["Itemized quotation", "You receive a quote by zone and a proposed program."],
   ],
-  phone: "+971 4 578 6518",
-  phoneHref: "tel:+97145786518",
+  phone: siteContact.phone,
+  phoneHref: siteContact.phoneHref,
   formTitle: "What do you need?",
   formSubtitle: "Lets discuss your IT support needs",
   messageLabel: "Tell us more",

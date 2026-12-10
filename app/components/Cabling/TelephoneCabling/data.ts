@@ -1,4 +1,4 @@
-import { portfolioFormatted } from "@/app/components/common/data";
+import { portfolioFormatted, contactData, portfolioData } from "@/app/components/common/data";
 import type { FeatureItem } from "@/app/components/common/Banner/BannerMain";
 import type { SectionHeaderData } from "@/app/components/common/Heading/SectionHeader";
 import type { PricingSectionData } from "@/app/components/CablingServicePage/types";
@@ -489,7 +489,7 @@ const reviews = {
       "Here is how UAE businesses describe working with GS IT on their IT, cabling and communications projects.",
   } satisfies SectionHeaderData,
   metrics: [
-    { value: "4.8/5", label: "Google rating" },
+    { value: `${portfolioData.google_score}/5`, label: "Google rating" },
     { value: "98%", label: "Client Retention" },
     { value: "15-minute", label: "critical response under AMC" },
   ],
@@ -601,8 +601,8 @@ const contact = {
     text: "Send your phone list",
     href: "mailto:hello@gs-it.ae?subject=Telephone%20cabling%20-%20floor%20plan%20and%20phone%20list",
   },
-  phone: "+971 4 578 6518",
-  phoneHref: "tel:+97145786518",
+  phone: contactData.phone,
+  phoneHref: contactData.phoneHref,
 };
 
 export const telephoneCablingData = {

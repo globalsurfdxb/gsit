@@ -1,3 +1,4 @@
+import { contactData, portfolioData } from "@/app/components/common/data";
 import { SITE } from "../common/site";
 
 export const seo = {
@@ -27,7 +28,7 @@ export const seo = {
         "We are a leading professional IT solutions company in Dubai, offering a wide range of IT services and solutions.",
       image: `${SITE}/images/logo.png`,
       url: `${SITE}/`,
-      telephone: "+971 4 578 6518",
+      telephone: contactData.phone,
       email: "hello@gs-it.ae",
       address: {
         "@type": "PostalAddress",
@@ -60,7 +61,7 @@ export const seo = {
       ],
       aggregateRating: {
         "@type": "AggregateRating",
-        ratingValue: 4.8,
+        ratingValue: Number(portfolioData.google_score),
         ratingCount: 82,
         reviewCount: 82,
       },
@@ -125,7 +126,7 @@ export const seo = {
         contactPoint: {
           "@type": "ContactPoint",
           availableLanguage: "English",
-          telephone: "+971 04 578 6518",
+          telephone: contactData.phone,
           email: "support@gs-it.ae",
           name: "GS IT Support Contact Point",
           "@id": `${SITE}/contact-it-services-dubai#ContactPoint`,
@@ -136,7 +137,7 @@ export const seo = {
           "https://www.facebook.com/gsituae/",
           "https://www.linkedin.com/company/gsituae/",
         ],
-        telephone: "+971 4 578 6518",
+        telephone: contactData.phone,
         description:
           "GS IT is one of the outstanding IT Company in Dubai. We offer full-fledged IT support in Dubai",
         address: "SIT Tower, Dubai Silicon Oasis P.O. Box 13653, Dubai, UAE",
