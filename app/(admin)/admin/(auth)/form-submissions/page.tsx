@@ -28,6 +28,7 @@ const categoryLabels: Record<FormCategory, string> = {
   callback_request: "Callback request",
   demo_request: "Demo request",
   consultation_request: "Consultation request",
+  job_application: "Job application",
 };
 
 const statusLabels: Record<FormSubmissionStatus, string> = {
@@ -50,6 +51,7 @@ const categoryBadgeStyles: Record<FormCategory, string> = {
   callback_request: "bg-amber-50 text-amber-800 ring-amber-200",
   demo_request: "bg-violet-50 text-violet-700 ring-violet-200",
   consultation_request: "bg-teal-50 text-teal-800 ring-teal-200",
+  job_application: "bg-rose-50 text-rose-700 ring-rose-200",
 };
 
 const RANGE_PRESETS = [

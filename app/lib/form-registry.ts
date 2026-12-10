@@ -190,6 +190,11 @@ export const FORM_REGISTRY: Record<FormKey, FormDefinition> = {
   },
   cctv_quote_request: { title: "CCTV quote request" },
   cabling_enquiry: { title: "Structured cabling enquiry" },
+  career_application: {
+    title: "Job application",
+    summary: ["role"],
+    fields: { role: { label: "Role" } },
+  },
 };
 
 export function formDefinition(formKey: string): FormDefinition {
