@@ -169,10 +169,10 @@ export const partnersData = [
 ];
 export const IndustriesHeaderData = {
   tag: "Industries we serve",
-  heading: "IT AMC for \nEvery Sector in Dubai",
+  heading: "IT That Understands {{Your Sector}}",
   highlightLast: 4,
   subhead:
-    "As an active presence on the ground, we know the IT realities of Dubai's key industries including compliance pressures, operational demands, and the things that cannot go wrong.",
+    "As an active presence on the ground, we know the IT realities of Dubai's key industries including compliance pressures, operational demands, and the things that can't go wrong.",
   data: [
     {
       icon: "Landmark",
@@ -219,7 +219,7 @@ export const IndustriesHeaderData = {
   ],
   industryCTA: {
     title: "Your Industry",
-    description: `Do not see yours? ${portfolioData.clients}+ clients across all sectors, we have got you covered.`,
+    description: `Don't you see yours ? ${portfolioData.clients}+ clients across every sector. Let's talk`,
     href: "/contact-it-services-dubai",
   },
 };

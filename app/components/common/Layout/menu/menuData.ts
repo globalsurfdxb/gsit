@@ -129,6 +129,15 @@ export const solutionsMenu = {
           ],
         },
         {
+          label: "Network & Application Security",
+          items: [
+            { label: "Next-Generation Firewall", href: "/next-generation-firewall" },
+            { label: "Cloud Firewall", href: "/cloud-firewall" },
+            { label: "Web Application Firewall", href: "/web-application-firewall-dubai" },
+            { label: "AI Application Security", href: "/ai-application-security-dubai" },
+          ],
+        },
+        {
           label: "Protection",
           items: [
             { label: "Endpoint Security", href: "/endpoint-security" },

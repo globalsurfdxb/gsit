@@ -14,7 +14,7 @@ export interface PartnerItem {
 
 interface LogoSliderProps {
   partnersData: PartnerItem[];
-  gridgap?:string;
+  gridgap?: string;
 }
 
 function getVisibleCount(width: number, slidecount: number) {
@@ -23,68 +23,56 @@ function getVisibleCount(width: number, slidecount: number) {
   return slidecount;
 }
 
-function getSequentialStartIndices(total: number, count: number): number[] {
+// First `count` logos are shown; the rest wait in a queue, in order.
+function initialState(total: number, count: number) {
   const n = Math.min(count, total);
-  return Array.from({ length: n }, (_, i) => i);
+  return {
+    shown: Array.from({ length: n }, (_, i) => i),
+    queue: Array.from({ length: total - n }, (_, i) => n + i),
+  };
 }
 
-function getUniqueStartIndices(total: number, count: number): number[] {
-  const indices: number[] = [];
-  const pool = Array.from({ length: total }, (_, i) => i);
-  for (let i = pool.length - 1; i > 0; i--) {
-    const j = Math.floor(Math.random() * (i + 1));
-    [pool[i], pool[j]] = [pool[j], pool[i]];
-  }
-  for (let i = 0; i < Math.min(count, total); i++) {
-    indices.push(pool[i]);
-  }
-  return indices;
-}
-
+// Shows a few logos at a time. Every few seconds one slot fades out and comes back with the next hidden logo;
+// the logo it replaced goes to the back of the queue, so every logo gets shown in turn.
 export default function LogoSlider({
   partnersData,
   slidecount = 5,
-  imgheight = 'h-[42px] lg:h-[50px] 2xl:h-[73px]',
-  gridgap ="gap-6 md:gap-10",
-}: LogoSliderProps & { slidecount?: number, imgheight?: string }) {
-  // Deterministic, SSR-safe initial value — matches server render exactly.
-  // This will be corrected to the real viewport-based count right after
-  // mount, in the effect below.
-  const [slotCount, setSlotCount] = useState(
-    Math.min(slidecount, partnersData.length)
-  );
+  imgheight = "h-[42px] lg:h-[50px] 2xl:h-[73px]",
+  gridgap = "gap-6 md:gap-10",
+}: LogoSliderProps & { slidecount?: number; imgheight?: string }) {
+  // SSR-safe start (no window); corrected to the viewport's count right after mount.
+  const [slotCount, setSlotCount] = useState(Math.min(slidecount, partnersData.length));
+  const [shown, setShown] = useState(() => initialState(partnersData.length, slotCount).shown);
 
-  const shownRef = useRef<number[]>(
-    getSequentialStartIndices(partnersData.length, slotCount)
-  );
-
-  const [, forceRender] = useState(0);
-
+  const shownRef = useRef<number[]>(shown);
+  const queueRef = useRef<number[]>(initialState(partnersData.length, slotCount).queue);
   const itemRefs = useRef<(HTMLDivElement | null)[]>([]);
   const lastSwappedSlotRef = useRef<number | null>(null);
   const isAnimatingRef = useRef(false);
   const isVisibleRef = useRef(true);
-  const intervalRef = useRef<ReturnType<typeof setInterval> | null>(null);
 
-  // ─── Responsive slot count — now ALSO runs once immediately on mount ─────
+  // ─── Responsive slot count ────────────────────────────────────────────────
   useEffect(() => {
+    let lastCount = -1;
     const update = () => {
-      const rawCount = getVisibleCount(window.innerWidth, slidecount);
-      const count = Math.min(rawCount, partnersData.length);
-      setSlotCount(count);
-      shownRef.current = getUniqueStartIndices(partnersData.length, count);
+      const count = Math.min(getVisibleCount(window.innerWidth, slidecount), partnersData.length);
+      if (count === lastCount) return; // resize within the same breakpoint: keep the rotation going
+      lastCount = count;
+      const next = initialState(partnersData.length, count);
+      queueRef.current = next.queue;
+      shownRef.current = next.shown;
+      lastSwappedSlotRef.current = null;
+      isAnimatingRef.current = false;
       itemRefs.current.forEach((el) => {
-        if (el) gsap.set(el, { opacity: 1 });
+        if (el) {
+          gsap.killTweensOf(el);
+          gsap.set(el, { opacity: 1 });
+        }
       });
-      forceRender((n) => n + 1);
+      setSlotCount(count);
+      setShown(next.shown);
     };
-
-    // Run once immediately — corrects slotCount to match the ACTUAL
-    // viewport width right after mount, instead of waiting for a resize
-    // event that may never come (e.g. mobile visitors who never resize
-    // their browser window).
     update();
-
     window.addEventListener("resize", update);
     return () => window.removeEventListener("resize", update);
   }, [partnersData.length, slidecount]);
@@ -98,113 +86,65 @@ export default function LogoSlider({
     return () => document.removeEventListener("visibilitychange", onVisibility);
   }, []);
 
-  // ─── Warm browser image cache ─────────────────────────────────────────────
-  useEffect(() => {
-    let cancelled = false;
-    const warm = () => {
-      if (cancelled) return;
-      partnersData.forEach((p) => {
-        const img = new window.Image();
-        img.src = p.src;
-      });
-    };
-    if ("requestIdleCallback" in window) {
-      const id = (window as any).requestIdleCallback(warm, { timeout: 2000 });
-      return () => {
-        cancelled = true;
-        (window as any).cancelIdleCallback?.(id);
-      };
-    } else {
-      const id = setTimeout(warm, 200);
-      return () => {
-        cancelled = true;
-        clearTimeout(id);
-      };
-    }
-  }, [partnersData]);
-
-  // ─── Core swap logic ──────────────────────────────────────────────────────
+  // ─── Core swap ────────────────────────────────────────────────────────────
   const runSwap = useCallback(() => {
     if (isAnimatingRef.current || !isVisibleRef.current) return;
+    if (queueRef.current.length === 0) return;
 
-    const shown = shownRef.current;
-
-    if (partnersData.length <= shown.length) return;
-
-    const pool = partnersData
-      .map((_, i) => i)
-      .filter((i) => !shown.includes(i));
-    if (pool.length === 0) return;
-
-    const availableSlots = shown
-      .map((_, i) => i)
-      .filter((i) => i !== lastSwappedSlotRef.current);
-    if (availableSlots.length === 0) return;
-
-    const slotIndex =
-      availableSlots[Math.floor(Math.random() * availableSlots.length)];
-    const newDataIndex = pool[Math.floor(Math.random() * pool.length)];
+    const slots = Array.from({ length: slotCount }, (_, i) => i).filter((i) => i !== lastSwappedSlotRef.current);
+    if (slots.length === 0) return;
+    const slotIndex = slots[Math.floor(Math.random() * slots.length)];
 
     const el = itemRefs.current[slotIndex];
     if (!el) return;
 
-    const img = el.querySelector("img");
-    if (!img) return;
-
     isAnimatingRef.current = true;
     lastSwappedSlotRef.current = slotIndex;
 
-    gsap
-      .timeline({
-        onComplete: () => {
-          isAnimatingRef.current = false;
-        },
-      })
-      .to(el, {
-        opacity: 0,
-        duration: FADE_DURATION,
-        ease: "power1.inOut",
-        onComplete: () => {
-          shownRef.current = shown.map((v, i) =>
-            i === slotIndex ? newDataIndex : v
-          );
-          img.src = partnersData[newDataIndex].src;
-          img.alt = partnersData[newDataIndex].alt;
-        },
-      })
-      .to(el, {
-        opacity: 1,
-        duration: FADE_DURATION,
-        ease: "power1.inOut",
-        delay: 0.05,
-      });
-  }, [partnersData]);
+    gsap.to(el, {
+      opacity: 0,
+      duration: FADE_DURATION,
+      ease: "power1.inOut",
+      onComplete: () => {
+        // Swap through React state (not img.src): next/image sets srcset, which would keep showing the old logo.
+        const nextIndex = queueRef.current.shift()!;
+        queueRef.current.push(shownRef.current[slotIndex]);
+        shownRef.current = shownRef.current.map((v, i) => (i === slotIndex ? nextIndex : v));
+        setShown(shownRef.current);
+        gsap.to(el, {
+          opacity: 1,
+          duration: FADE_DURATION,
+          ease: "power1.inOut",
+          delay: 0.1,
+          onComplete: () => {
+            isAnimatingRef.current = false;
+          },
+        });
+      },
+    });
+  }, [slotCount]);
 
   // ─── Interval ─────────────────────────────────────────────────────────────
   useEffect(() => {
-  // No point running the swap loop if every item is already visible —
-  // there's no hidden pool to rotate in from.
-  if (partnersData.length <= slotCount) return;
-
-  intervalRef.current = setInterval(runSwap, SWAP_INTERVAL);
-  return () => {
-    if (intervalRef.current) clearInterval(intervalRef.current);
-    itemRefs.current.forEach((el) => {
-      if (el) gsap.killTweensOf(el);
-    });
-  };
-}, [runSwap, partnersData.length, slotCount]);
+    // Nothing to rotate in when every logo is already visible.
+    if (partnersData.length <= slotCount) return;
+    const items = itemRefs.current;
+    const id = setInterval(runSwap, SWAP_INTERVAL);
+    return () => {
+      clearInterval(id);
+      items.forEach((el) => {
+        if (el) gsap.killTweensOf(el);
+      });
+      isAnimatingRef.current = false;
+    };
+  }, [runSwap, partnersData.length, slotCount]);
 
   // ─── Render ───────────────────────────────────────────────────────────────
   return (
-    <div
-      className={` ${gridgap} grid  items-center`}
-      style={{ gridTemplateColumns: `repeat(${slotCount}, minmax(0, 1fr))` }}
-    >
-      {Array.from({ length: slotCount }, (_, slotIndex) => {
-        const dataIndex = shownRef.current[slotIndex];
-        if (dataIndex === undefined) return null;
+    <div className={`${gridgap} grid items-center`} style={{ gridTemplateColumns: `repeat(${slotCount}, minmax(0, 1fr))` }}>
+      {shown.slice(0, slotCount).map((dataIndex, slotIndex) => {
         const partner = partnersData[dataIndex];
+        if (!partner) return null;
         return (
           <div
             key={slotIndex}

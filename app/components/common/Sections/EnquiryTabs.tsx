@@ -402,13 +402,21 @@ export default function EnquiryTabs({ data, id = "start" }: { data: EnquiryTabsD
               </ol>
               {data.note && <p className="mt-2 border-b border-[#d3d3d3] pb-4 text-18 text-primary">{data.note}</p>}
               {data.contacts && (
-                <p className="mt-2 flex flex-wrap gap-x-6 gap-y-2 text-18">
-                  {data.contacts.map((c) => (
-                    <a key={c.href} href={c.href} className="text-primary underline underline-offset-4 hover:no-underline">
-                      {c.text}
-                    </a>
+                // Call / email buttons: the first filled, the rest outlined; icon from the link type
+                <div className="mt-2 flex flex-col gap-3 md:flex-row md:flex-wrap">
+                  {data.contacts.map((c, i) => (
+                    <CustomButton
+                      key={c.href}
+                      text={c.text}
+                      href={c.href}
+                      leadingIcon={c.href.startsWith("tel:") ? "Phone" : c.href.startsWith("mailto:") ? "Mail" : undefined}
+                      icon={c.href.startsWith("tel:") || c.href.startsWith("mailto:") ? "" : "/assets/images/icons/fullarrow.svg"}
+                      keepCase
+                      dark={i === 0}
+                      bgButton={i === 0 ? "bg-primary" : "bg-white"}
+                    />
                   ))}
-                </p>
+                </div>
               )}
               {data.glance && (
                 <p className="text-18 text-paragraph">

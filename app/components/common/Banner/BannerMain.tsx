@@ -17,6 +17,7 @@ export interface ButtonItem {
   dark: boolean;
   href: string;
   hoverBg?: string; // hover fill in place of the default, e.g. "bg-white/10" for an outline button on a dark photo
+  leadingIcon?: string; // lucide icon name shown before the text, e.g. "Phone" on a call button
 }
 export interface PointsItem {
   value?: string;
@@ -79,7 +80,7 @@ interface BannerProps {
   bannerCtaClassName?: string;
   keypointsAfterButtons?: boolean;
   keypointsStyle?: "check" | "bullet";
-  keypointsColumns?: 2 | 4;
+  keypointsColumns?: 1 | 2 | 4; // 1: a short stacked list, e.g. three ticks under a service hero
   keypointTextClassName?: string;
   descriptionClassName?: string;
   // Show backgroundImage whole, in a framed box (right side on desktop, top on
@@ -190,10 +191,12 @@ export default function BannerMain({
   const keypointList =
     keypoints.length > 0 ? (
       <ul
-        className={`mt-5 xl:mt-52 grid w-fit gap-2 md:gap-x-6 md:gap-y-[42px] ${
-          keypointsColumns === 4
-            ? "grid-cols-2 lg:grid-cols-4"
-            : "grid-cols-1 md:grid-cols-2"
+        className={`mt-5 grid w-fit gap-2 ${
+          keypointsColumns === 1
+            ? "grid-cols-1 xl:mt-6.5 md:gap-y-3"
+            : keypointsColumns === 4
+              ? "grid-cols-2 xl:mt-52 md:gap-x-6 md:gap-y-[42px] lg:grid-cols-4"
+              : "grid-cols-1 xl:mt-52 md:gap-x-6 md:gap-y-[42px] md:grid-cols-2"
         }`}
       >
         {keypoints.map((point, i) => (
@@ -456,6 +459,7 @@ export default function BannerMain({
                         href={btn.href}
                         hoverScroll={btn.hoverScroll}
                         hoverBg={btn.hoverBg}
+                        leadingIcon={btn.leadingIcon}
                       />
                     ))}
                   </div>
