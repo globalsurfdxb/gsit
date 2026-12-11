@@ -1,20 +1,41 @@
 import CustomButton from "@/app/components/common/CustomButton";
 
-export interface CtaBandData {
-  title: string; // a short question, e.g. "Worried about downtime on a core system?"
+export interface CtaBandButton {
   text: string;
-  button: { text: string; href: string };
+  href: string;
+  outline?: boolean; // white button with a blue outline
+  icon?: string; // lucide icon before the text (e.g. "Phone"), in place of the arrow after it
 }
 
-// Light blue band with a question, a line under it and one button, at the end of a section
-export default function CtaBand({ data }: { data: CtaBandData }) {
+export interface CtaBandData {
+  title: string; // a short question, e.g. "Worried about downtime on a core system?"
+  text?: string;
+  button?: { text: string; href: string };
+  buttons?: CtaBandButton[]; // more than one action, e.g. a consultation and a call button
+}
+
+// Light blue band with a question, a line under it and one or more buttons, at the end of a section
+export default function CtaBand({ data, className = "mt-52" }: { data: CtaBandData; className?: string }) {
+  const buttons: CtaBandButton[] = data.buttons ?? (data.button ? [data.button] : []);
   return (
-    <div className="mt-52 grid items-center gap-4 rounded-2xl bg-linear-to-r from-[#eef4fd] to-[#eaf1fc] px-6 py-[22px] lg:grid-cols-[1fr_auto] lg:gap-8 lg:px-8 lg:py-[26px]">
+    <div className={`grid items-center gap-4 rounded-2xl bg-linear-to-r from-[#eef4fd] to-[#eaf1fc] px-6 py-[22px] lg:grid-cols-[1fr_auto] lg:gap-8 lg:px-8 lg:py-[26px] ${className}`}>
       <div>
-        <p className="text-[19px] font-medium leading-[1.35] tracking-[-0.02em] text-[#111]">{data.title}</p>
-        <p className="mt-1 text-[15px] text-paragraph">{data.text}</p>
+        <p className={`text-[19px] font-medium leading-[1.35] tracking-[-0.02em] ${data.text ? "text-[#111]" : "text-primary"}`}>{data.title}</p>
+        {data.text && <p className="mt-1 max-w-[70ch] text-18 text-paragraph">{data.text}</p>}
       </div>
-      <CustomButton text={data.button.text} href={data.button.href} icon="ArrowRight" bgButton="bg-primary" dark />
+      <div className="flex flex-col gap-3 md:flex-row md:flex-wrap">
+        {buttons.map((b) => (
+          <CustomButton
+            key={b.text}
+            text={b.text}
+            href={b.href}
+            leadingIcon={b.icon}
+            icon={b.icon ? "" : "ArrowRight"}
+            bgButton={b.outline ? "bg-white" : "bg-primary"}
+            dark={!b.outline}
+          />
+        ))}
+      </div>
     </div>
   );
 }

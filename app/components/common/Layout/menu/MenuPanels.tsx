@@ -132,7 +132,7 @@ export function SolutionsPanel({ onNavigate }: { onNavigate: () => void }) {
               }}
               aria-current={i === active && !results ? "true" : undefined}
               className={`flex h-[44px] w-full cursor-pointer items-center gap-2.5 px-2 text-left text-16 font-[600] transition-colors duration-200 ${
-                i === active && !results ? selectedRow : "border-l-2 border-transparent text-primary hover:bg-[#f4f7fc] !font-medium"
+                i === active && !results ? selectedRow : "border-l-2 border-transparent hover:border-primary/50 text-primary hover:bg-[#f4f7fc] !font-medium"
               }`}
             >
               <LucideIcon name={c.icon} className="size-5 shrink-0" strokeWidth={1} />
@@ -143,7 +143,7 @@ export function SolutionsPanel({ onNavigate }: { onNavigate: () => void }) {
       </ul>
 
       <div className="mt-auto pt-16">
-        <p className="text-16  text-primary">{solutionsMenu.help.text}</p>
+        <p className="text-16 tracking-[-3%] text-primary">{solutionsMenu.help.text}</p>
         <Link
           href={solutionsMenu.help.link.href}
           onClick={onNavigate}
@@ -342,18 +342,18 @@ function ProductDetail({ group, type, onNavigate }: { group: ProductGroup; type:
 
 // "Technology Partners" opens the partners panel; the other entries link to their pages
 export function CompanyDropdown({ onNavigate, onOpenPartners }: { onNavigate: () => void; onOpenPartners: () => void }) {
-  const cls = "text-16 py-3 px-2 font-medium text-primary";
+  const cls = "text-16 py-3 px-2 font-medium !leading-[1] text-primary";
   return (
     <div className="absolute left-0 top-full z-10 pt-[34px]">
-      <ul className="grid w-[270px] list-none gap-[22px] rounded-b-2xl bg-white p-4  shadow-[0px_4px_12px_0px_#00000014]">
+      <ul className="grid w-[270px] list-none   rounded-b-2xl bg-white p-4  shadow-[0px_4px_12px_0px_#00000014]">
         {companyMenu.links.map((l) => (
-          <li key={l.label}>
+          <li key={l.label} className="transition-colors duration-200 border-l-2 cursor-pointer flex border-transparent hover:border-primary hover:bg-[#f4f7fc]">
             {l.partners ? (
-              <button type="button" onClick={onOpenPartners} className={`${cls} cursor-pointer hover:underline`}>
+              <button type="button" onClick={onOpenPartners} className={`${cls} cursor-pointer `}>
                 {l.label}
               </button>
             ) : (
-              <Item link={l} onNavigate={onNavigate} className={`${cls} ${l.href ? "hover:underline" : ""}`} />
+              <Item link={l} onNavigate={onNavigate} className={`${cls} ${l.href ? "" : ""}`} />
             )}
           </li>
         ))}
@@ -373,16 +373,17 @@ export function PartnersPanel({ onNavigate }: { onNavigate: () => void }) {
       </div>
       <ul className="mt-6 grid list-none gap-0.5 p-0">
         {companyMenu.links.map((l) => (
-          <li key={l.label}>
+          <li key={l.label} className="cursor-pointer">
             {l.partners ? (
               <p aria-current="true" className={`${row} font-[600] ${selectedRow}`}>
                 {l.label}
               </p>
+               
             ) : (
               <Item
                 link={l}
                 onNavigate={onNavigate}
-                className={`${row} border-transparent font-medium text-primary ${l.href ? "transition-colors duration-200 hover:bg-[#f4f7fc]" : ""}`}
+                className={`${row} border-transparent font-medium text-primary transition-colors duration-200 border-l-2 cursor-pointer flex border-transparent hover:border-primary/50 hover:bg-[#f4f7fc]`}
               />
             )}
           </li>

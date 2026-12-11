@@ -17,6 +17,7 @@ interface ButtonProps {
   className?:string
   boxShadow?: string;
   leadingIcon?: string; // lucide icon name shown before the text, e.g. "Phone"
+  keepCase?: boolean; // keep the text exactly as given (no capital first letter), e.g. an email address
 }
 
 function parseUppercaseTags(text: string) {
@@ -40,6 +41,7 @@ export default function CustomButton({
   href = "#",
   icon = "",
   leadingIcon,
+  keepCase = false,
   hoverScroll = false,
   bgButton = "bg-primary",
   dark = false,
@@ -100,7 +102,7 @@ export default function CustomButton({
       />
 
       {leadingIcon && <LucideIcon name={leadingIcon} className="relative z-10 size-5 shrink-0" strokeWidth={1} />}
-      <span className="first-letter:uppercase relative z-10 transition-colors duration-300 btntext text-18 !leading-[1] lg:!leading-[1.445] font-[500] lg:font-light">
+      <span className={`${keepCase ? "" : "first-letter:uppercase"} relative z-10 transition-colors duration-300 btntext text-18 !leading-[1] lg:!leading-[1.445] font-[500] lg:font-light`}>
         {parseUppercaseTags(text)}
       </span>
 

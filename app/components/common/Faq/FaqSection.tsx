@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import FaqAccordionItem from "./FaqAccordionItem";
+import Link from "next/link";
 import SectionHeader from "@/app/components/common/Heading/SectionHeader";
 interface FaqItem {
   question: string;
@@ -13,6 +14,7 @@ interface FaqHeaderProps {
   tag: string;
   heading: string;
   highlightLast: number;
+  subhead?: string; // short line beside the heading, e.g. "Can't find your question? Call …"
 }
 interface FaqProps {
   faqData: FaqItem[];
@@ -21,6 +23,7 @@ interface FaqProps {
   rundborder?: boolean;
   containertopline?: boolean;
   numberOfListLeft?: number;
+  related?: { label: string; links: { text: string; href: string }[] }; // row of link chips under the questions
 }
 export default function FaqSection({
   faqHeaderData,
@@ -29,6 +32,7 @@ export default function FaqSection({
   rundborder,
   containertopline,
   numberOfListLeft,
+  related,
 }: FaqProps) {
   const [openIndex, setOpenIndex] = useState<number | null>(0);
   const [showAll, setShowAll] = useState(false);
@@ -173,6 +177,20 @@ export default function FaqSection({
               })}
             </div>
           </div>
+          {related && (
+            <nav aria-label={related.label} className="mt-8 flex flex-wrap items-center gap-2.5 lg:mt-10">
+              <span className="mr-2 text-[15px] font-medium text-[#111]">{related.label}</span>
+              {related.links.map((l) => (
+                <Link
+                  key={l.href}
+                  href={l.href}
+                  className="rounded-full border border-[#dce5f5] px-4 py-1.5 text-[14px] text-primary transition-colors duration-300 hover:border-primary"
+                >
+                  {l.text}
+                </Link>
+              ))}
+            </nav>
+          )}
         </div>
       </div>
     </section>

@@ -117,7 +117,7 @@ export default function GridFour({
         <div
           key={i}
           ref={setCardRef(i)}
-          className={`${heightclass} flex justify-between flex-col gap-3  group relative flex flex-col p-4 lg:p-6 overflow-hidden transition-colors duration-300 ${
+          className={`${heightclass} flex justify-between  gap-3 lg:gap-4 group relative   p-4 lg:p-6 overflow-hidden transition-colors duration-300 ${
             gap ? "border border-[#FBFBFB] rounded-2xl" : ""
           } `}
         >
@@ -128,7 +128,7 @@ export default function GridFour({
                 <LucideIcon
                   name={item.icon}
                   strokeWidth={1}
-                  className="w-[24px] h-[24px] 2xl:w-[32px] 2xl:h-[32px] text-primary"
+                  className="w-[24px] h-[24px]  text-primary"
                 />
               }
               bgClass="bg-[#E8EDF6] rounded-[8px] lg:rounded-[12px]"
@@ -147,7 +147,7 @@ export default function GridFour({
               ref={setDescRef(i)}
               className={`${
                 gap ? "" : "tracking-[-3%]"
-              } relative z-10   text-paragraph text-18   transition-all duration-300 group-hover:text-paragraph group-active:text-paragraph`}
+              } relative z-10   text-paragraphlte text-18   transition-all duration-300 group-hover:text-paragraph group-active:text-paragraph`}
             >
               {item.description}
             </p>
@@ -165,9 +165,18 @@ export default function GridFour({
           <span
             className={`absolute inset-0 opacity-0 group-hover:opacity-100 group-active:opacity-100 transition-opacity duration-500 `}
           />
-
+          <div className="flex">
+            {/* content lifts up on hover/touch */}
+          <div className="relative z-10 transition-transform duration-300 group-hover:-translate-y-1 group-active:-translate-y-1">
+            <h3 className="text-[#E0E8F3]   mb-[12px] text-24 tracking-[-3%] font-medium ">
+              {industryCTA.title}
+            </h3>
+            <p className="text-[#DEDEDE] text-18 max-w-[20ch]">
+              {industryCTA.description}
+            </p>
+          </div>
           {/* icon box */}
-          <div className="ms-auto lg:absolute top-5 right-5 flex-shrink-0 transition-transform duration-300 group-hover:scale-110 group-active:scale-110">
+          <div className="ms-auto  top-5 right-5 flex-shrink-0 transition-transform duration-300 group-hover:scale-110 group-active:scale-110">
             <IconBox
               icon={
                 <ArrowUpRight
@@ -179,16 +188,9 @@ export default function GridFour({
               bgClass="bg-white rounded-[8px] lg:rounded-[12px]"
             />
           </div>
-
-          {/* content lifts up on hover/touch */}
-          <div className="relative z-10 transition-transform duration-300 group-hover:-translate-y-1 group-active:-translate-y-1">
-            <h3 className="text-[#E0E8F3] mt-[23px] mb-[12px] text-24 tracking-[-3%] font-medium ">
-              {industryCTA.title}
-            </h3>
-            <p className="text-[#DEDEDE] text-18">
-              {industryCTA.description}
-            </p>
           </div>
+
+          
 
           {/* bottom accent line */}
           <span className="absolute bottom-0 left-0 h-[3px] w-0 group-hover:w-full group-active:w-full bg-white/30 transition-all duration-500 ease-in-out" />

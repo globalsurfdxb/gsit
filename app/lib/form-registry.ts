@@ -68,6 +68,7 @@ export const FORM_REGISTRY: Record<FormKey, FormDefinition> = {
     fields: { interest: { label: "Interested in" } },
   },
   contact_page: { title: "Contact us page" },
+  home_enquiry: { title: "Home page enquiry", summary: ["Service"] },
   acronis_callback: {
     title: "Acronis callback",
     summary: ["interest"],

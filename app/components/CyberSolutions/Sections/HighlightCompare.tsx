@@ -4,13 +4,19 @@ import SectionHeader from "@/app/components/common/Heading/SectionHeader";
 import type { CompareCell, Head } from "../types";
 import { CheckCircle, Checklist, TINT } from "./ui";
 
-interface Props {
-  id?: string;
-  head: Head;
+export interface CompareGridProps {
   caption: string; // label over the row names, e.g. "Comparison"
   label: string; // accessible name of the table
-  columns: { label: string; short?: string; badge?: string; href?: string }[]; // the first is highlighted; short: name above each value on phones
+  // short: name above each value on phones; sub: small line under the column name
+  columns: { label: string; short?: string; badge?: string; href?: string; sub?: string }[];
   rows: { label: string; values: CompareCell[] }[];
+  highlight?: number; // value column on the raised navy panel (default: the first)
+  className?: string;
+}
+
+interface Props extends Omit<CompareGridProps, "className"> {
+  id?: string;
+  head: Head;
   overlap?: { title: string; items: string[] }; // "Where EPP & EDR Overlap" panel under the table
 }
 
@@ -18,17 +24,16 @@ interface Props {
 // Below lg each row is its own card with the column names above the values.
 const COL = ["lg:col-start-2", "lg:col-start-3", "lg:col-start-4"];
 
-export default function HighlightCompare({ id, head, caption, label, columns, rows, overlap }: Props) {
+// The comparison grid on its own, e.g. under a definition in another section
+export function CompareGrid({ caption, label, columns, rows, highlight = 0, className = "mt-52 lg:mt-[calc(clamp(32px,2vw+17px,52px)+24px)]" }: CompareGridProps) {
   const four = columns.length === 3;
+  const hi = highlight;
   return (
-    <section id={id} className="scroll-mt-8 rounded-2xl bg-white py-82">
-      <div className="container">
-        <SectionHeader data={head} variant="defaultBorder" subtitleClass="max-w-[52ch]" />
         <div
           role="group"
           aria-label={label}
           style={{ "--rows": rows.length + 2 } as CSSProperties}
-          className={`mt-52 flex flex-col gap-3 lg:relative lg:mt-[calc(clamp(32px,2vw+17px,52px)+24px)] lg:grid lg:gap-0 lg:rounded-2xl lg:border lg:border-[#e8e8e8] lg:bg-[#f8f9fd] lg:px-6 ${
+          className={`${className} flex flex-col gap-3 lg:relative lg:grid lg:gap-0 lg:rounded-2xl lg:border lg:border-[#e8e8e8] lg:bg-[#f8f9fd] lg:px-6 ${
             four
               ? "lg:grid-cols-[minmax(150px,.55fr)_repeat(3,minmax(0,1fr))]"
               : "lg:grid-cols-[minmax(180px,.7fr)_minmax(0,1.15fr)_minmax(0,1.15fr)]"
@@ -37,7 +42,7 @@ export default function HighlightCompare({ id, head, caption, label, columns, ro
           {/* raised navy panel behind the first value column */}
           <div
             aria-hidden="true"
-            className="mx-3 -mt-6 hidden rounded-2xl bg-[linear-gradient(126.83deg,#1a2e6e_3.29%,#4578ff_140%)] shadow-[0_24px_40px_-16px_rgba(17,74,159,.45)] lg:col-start-2 lg:row-start-1 lg:block lg:[grid-row-end:var(--rows)]"
+            className={`mx-3 -mt-6 hidden rounded-2xl bg-[linear-gradient(126.83deg,#1a2e6e_3.29%,#4578ff_140%)] shadow-[0_24px_40px_-16px_rgba(17,74,159,.45)] lg:row-start-1 lg:block lg:[grid-row-end:var(--rows)] ${COL[hi]}`}
           />
           <div className="hidden pb-6 pt-8 text-[16px] uppercase text-[#6d6d6d] lg:col-start-1 lg:row-start-1 lg:flex lg:items-end">{caption}</div>
           {columns.map((c, i) => (
@@ -45,7 +50,7 @@ export default function HighlightCompare({ id, head, caption, label, columns, ro
               key={c.label}
               className={`hidden flex-col justify-end gap-2.5 px-6 pb-6 pt-8 font-medium tracking-[-0.03em] lg:row-start-1 lg:flex ${COL[i]} ${
                 four ? "text-18" : "text-[20px] leading-[1.4]"
-              } ${i === 0 ? "relative z-1 mx-3 pt-2 text-white" : "text-[#242e37]"}`}
+              } ${i === hi ? "relative z-1 mx-3 pt-2 text-white" : "text-[#242e37]"}`}
             >
               {c.badge && (
                 <span className="-mt-1.5 self-start whitespace-nowrap rounded-full bg-linear-to-b from-[#fee5b4] to-[#e9cf55] px-4 py-1 text-[16px] font-normal leading-[1.445] tracking-normal text-[#6b4505] shadow-[0_8px_8px_0_#f9d47733]">
@@ -59,6 +64,7 @@ export default function HighlightCompare({ id, head, caption, label, columns, ro
               ) : (
                 c.label
               )}
+              {c.sub && <small className={`block text-[14px] font-normal tracking-normal ${i === hi ? "text-white/75" : "text-[#6d6d6d]"}`}>{c.sub}</small>}
             </div>
           ))}
 
@@ -77,13 +83,13 @@ export default function HighlightCompare({ id, head, caption, label, columns, ro
                   className={`rounded-xl p-4 text-[16px] leading-[1.55] lg:flex lg:items-start lg:rounded-none lg:border-t lg:[grid-row:var(--r)] ${COL[i]} ${
                     four ? "lg:p-5" : "lg:p-6 lg:text-[17px] 3xl:text-[18px] 3xl:leading-[1.445]"
                   } ${
-                    i === 0
+                    i === hi
                       ? "bg-[linear-gradient(126.83deg,#1a2e6e_3.29%,#1a3fa0_94.24%)] text-white lg:relative lg:z-1 lg:mx-3 lg:border-white/16 lg:bg-none"
                       : "border border-[#e8e8e8] bg-white text-paragraph lg:border-x-0 lg:border-b-0 lg:bg-transparent"
                   } ${ri === rows.length - 1 ? "lg:pb-8" : ""}`}
                 >
                   <div>
-                    <small className={`mb-1.5 block text-[13px] uppercase leading-[1.4] tracking-[0.02em] lg:hidden ${i === 0 ? "text-white/80" : "text-[#6d6d6d]"}`}>
+                    <small className={`mb-1.5 block text-[13px] uppercase leading-[1.4] tracking-[0.02em] lg:hidden ${i === hi ? "text-white/80" : "text-[#6d6d6d]"}`}>
                       {columns[i].short ?? columns[i].label}
                     </small>
                     {v.check && <CheckCircle className="mr-1.5 inline-block size-[18px] align-[-4px]" />}
@@ -94,6 +100,15 @@ export default function HighlightCompare({ id, head, caption, label, columns, ro
             </div>
           ))}
         </div>
+  );
+}
+
+export default function HighlightCompare({ id, head, overlap, ...grid }: Props) {
+  return (
+    <section id={id} className="scroll-mt-8 rounded-2xl bg-white py-82">
+      <div className="container">
+        <SectionHeader data={head} variant="defaultBorder" subtitleClass="max-w-[52ch]" />
+        <CompareGrid {...grid} />
 
         {overlap && (
           <div className={`mt-6 flex flex-col gap-6 rounded-2xl border border-[#efefef] p-6 lg:flex-row lg:items-center lg:gap-12 lg:px-10 lg:py-8 ${TINT}`}>
