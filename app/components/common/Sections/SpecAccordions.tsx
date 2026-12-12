@@ -8,7 +8,7 @@ export interface SpecGroup {
   rows: { label?: string; value: string }[];
 }
 
-const cell = "border-t border-[#e3e8f0] py-[9px] text-[14.5px] leading-[1.5]";
+const cell = "border-t border-[#e3e8f0] py-[9px] text-16 leading-[1.5]";
 
 // Two columns of collapsible spec groups
 export default function SpecAccordions({ columns, className = "" }: { columns: SpecGroup[][]; className?: string }) {

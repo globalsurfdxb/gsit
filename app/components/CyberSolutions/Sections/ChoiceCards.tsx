@@ -21,10 +21,20 @@ function ChoiceCard({ c, className = "" }: { c: Choice; className?: string }) {
   const d = !!c.dark;
   return (
     <article
-      className={`flex min-w-0 flex-col gap-3.5 rounded-2xl border p-5 lg:p-6 ${
+      className={`flex min-w-0 flex-col gap-3.5 overflow-hidden rounded-2xl border p-5 lg:p-6 ${
         d ? `border-transparent ${DARK} shadow-[0_24px_40px_-20px_rgba(17,74,159,.5)]` : "border-[#e8ecf4] bg-[#f8f9fd]"
       } ${className}`}
     >
+      {c.image && (
+        <img
+          src={c.image.src}
+          alt={c.image.alt}
+          width={c.image.width}
+          height={c.image.height}
+          loading="lazy"
+          className="-mx-5 -mt-5 mb-1 aspect-[3/2] w-[calc(100%+2.5rem)] max-w-none object-cover lg:-mx-6 lg:-mt-6 lg:w-[calc(100%+3rem)]"
+        />
+      )}
       {c.logo && (
         <div className="flex h-[58px] items-center rounded-xl bg-white px-4">
           <img src={c.logo.src} alt={c.logo.alt} loading="lazy" className="h-7 w-auto max-w-[150px] object-contain object-left" />
