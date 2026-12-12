@@ -20,7 +20,8 @@ export default function ContactCta({ data, id = "start" }: { data: ContactCtaDat
     <section
       id={id}
       aria-label="Talk to us"
-      className="relative scroll-mt-8 bg-[#02023a] px-5 py-9 md:px-[50px] md:py-[70px] rounded-2xl"
+      // overflow-hidden: the corner glow below sits 120px outside the band and would otherwise widen the page
+      className="relative scroll-mt-8 overflow-hidden bg-[#02023a] px-5 py-9 md:px-[50px] md:py-[70px] rounded-2xl"
     >
       <span
         aria-hidden="true"

@@ -20,7 +20,8 @@ type Props = {
 export default function RecaptchaCheckbox({ theme = "light", className = "" }: Props) {
   const hostRef = useRef<HTMLDivElement>(null);
   const frameRef = useRef<HTMLDivElement>(null);
-  const [enabled, setEnabled] = useState(false);
+  const [siteKey, setSiteKey] = useState("");
+  const enabled = Boolean(siteKey);
   const [loadError, setLoadError] = useState("");
   const [scale, setScale] = useState(1);
 
@@ -36,22 +37,34 @@ export default function RecaptchaCheckbox({ theme = "light", className = "" }: P
     return () => observer.disconnect();
   }, [enabled]);
 
+  // Step 1: ask whether reCAPTCHA is on. The wrapper stays display:none until it is.
+  useEffect(() => {
+    let active = true;
+    getRecaptchaSiteKey().then((key) => {
+      if (active) setSiteKey(key);
+    });
+    return () => {
+      active = false;
+    };
+  }, []);
+
+  // Step 2: render the widget only once the wrapper is visible. Rendering into a display:none
+  // container (which happened when Google's script was already loaded, e.g. by another form on
+  // the page) makes Google measure a 0×0 box and draw the frame and logo without the checkbox.
   useEffect(() => {
     const host = hostRef.current;
-    if (!host) return;
+    if (!host || !siteKey) return;
     // A fresh element per mount: Google cannot render twice into the same one.
     const slot = document.createElement("div");
     host.appendChild(slot);
     let active = true;
 
-    getRecaptchaSiteKey()
-      .then(async (siteKey) => {
-        if (!active || !siteKey) return;
-        setEnabled(true);
-        const grecaptcha = await loadRecaptcha();
-        if (!active) return;
+    loadRecaptcha()
+      .then((grecaptcha) => {
+        if (!active || !slot.isConnected) return;
         const widgetId = grecaptcha.render(slot, { sitekey: siteKey, theme });
         host.setAttribute(RECAPTCHA_WIDGET_ATTR, String(widgetId));
+        setLoadError("");
       })
       .catch((error: Error) => {
         if (active) setLoadError(error.message);
@@ -62,7 +75,7 @@ export default function RecaptchaCheckbox({ theme = "light", className = "" }: P
       host.removeAttribute(RECAPTCHA_WIDGET_ATTR);
       slot.remove();
     };
-  }, [theme]);
+  }, [siteKey, theme]);
 
   return (
     <div className={enabled ? className : "hidden"}>

@@ -237,7 +237,7 @@ export default function EnquiryTabs({ data, id = "start" }: { data: EnquiryTabsD
       );
     }
     return (
-      <div key={f.name} className={`relative grid content-start gap-1.5 ${f.full ? "sm:col-span-2" : ""}`}>
+      <div key={f.name} className={`relative grid min-w-0 grid-cols-1 content-start gap-1.5 ${f.full ? "sm:col-span-2" : ""}`}>
         <label htmlFor={fid} className={labelCls}>
           {f.label}
         </label>
@@ -248,7 +248,7 @@ export default function EnquiryTabs({ data, id = "start" }: { data: EnquiryTabsD
               name={f.name}
               value={value}
               onChange={(e) => set(f.name, e.target.value)}
-              className={`${input} cursor-pointer appearance-none pr-10`}
+              className={`${input} min-w-0 cursor-pointer truncate appearance-none pr-10`}
             >
               {!f.noEmpty && <option value="">{f.empty ?? "Select"}</option>}
               {(f.options ?? []).map(opt).filter((o) => visible(o, tab)).map((o) => (
@@ -563,7 +563,7 @@ export default function EnquiryTabs({ data, id = "start" }: { data: EnquiryTabsD
                   {data.detailsTitle}
                 </p>
                 {CONTACT.map((c) => (
-                  <div key={c.name} className="relative grid content-start gap-1.5">
+                  <div key={c.name} className="relative grid min-w-0 grid-cols-1 content-start gap-1.5">
                     <label htmlFor={`${id}-${c.name}`} className={labelCls}>
                       {c.label}{c.name !== "company" && <span className="text-[#c41a1a]" aria-hidden="true"> *</span>}
                     </label>
@@ -607,7 +607,7 @@ export default function EnquiryTabs({ data, id = "start" }: { data: EnquiryTabsD
               <input type="hidden" name="source_button" value={source} />
 
               <RecaptchaCheckbox />
-              <div className={photo ? "grid gap-3 text-center" : "flex flex-col gap-3 sm:flex-row sm:items-center"}>
+              <div className={photo ? "grid gap-3 text-center" : "flex flex-col gap-3 sm:flex-row sm:items-center justify-between"}>
                 <button
                   type="submit"
                   disabled={status === "sending"}

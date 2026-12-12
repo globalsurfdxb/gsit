@@ -98,8 +98,9 @@ export default function ProductHero({ data }: { data: ProductHeroData }) {
         <div className="mt-5 grid grid-cols-[minmax(0,1fr)] items-start gap-7 lg:grid-cols-[minmax(0,1.05fr)_minmax(0,1fr)] lg:gap-12">
           {/* Gallery: thumbnails swap the main image */}
           <div className="min-w-0 lg:sticky lg:top-4">
-            <div className="grid aspect-[660/439] place-items-center overflow-hidden rounded-2xl p-2 border border-[#efefef] bg-white">
-              <img src={main.src} alt={main.alt} width={600} height={394} className="h-full rounded-2xl w-fit object-contain" />
+            {/* fixed-ratio box; image is absolutely fitted so it always shows whole (zoomed out) at any width */}
+            <div className="relative aspect-[660/439] overflow-hidden rounded-2xl border border-[#efefef] bg-white">
+              <img src={main.src} alt={main.alt} width={600} height={394} className="absolute inset-2 h-[calc(100%-1rem)] w-[calc(100%-1rem)] rounded-2xl object-contain" />
             </div>
             {data.gallery.length > 1 &&
               (slider ? (
@@ -133,7 +134,8 @@ export default function ProductHero({ data }: { data: ProductHeroData }) {
                 </div>
               ))}
             {data.badge && (
-              <div className="mt-3 flex items-center gap-4 rounded-2xl border border-[#efefef] bg-[#fcfcfc] px-5 py-4">
+              // Small phones (<430px): logo above the text, centred. From 430px: logo beside the text.
+              <div className="mt-3 flex flex-col items-center gap-3 rounded-2xl border border-[#efefef] bg-[#fcfcfc] px-5 py-4 text-center min-[430px]:flex-row min-[430px]:gap-4 min-[430px]:text-left">
                 <img src={data.badge.src} alt={data.badge.alt} width={560} height={162} className="h-auto w-[150px] flex-none lg:w-[180px]" />
                 <span className="text-[14px] text-paragraph">{data.badge.text}</span>
               </div>
@@ -196,7 +198,22 @@ export default function ProductHero({ data }: { data: ProductHeroData }) {
                 {data.keys.map((k) => (
                   <div key={k.label} className="min-w-0 border-b border-[#efefef] py-3.5 odd:pr-4 even:border-l even:pl-4">
                     <dt className="text-[12px] uppercase tracking-[0.06em] text-paragraph">{k.label}</dt>
-                    <dd className="mt-1 text-[17px] font-medium tracking-[-0.01em] text-[#111]">{modelKeys[k.label] ?? k.value}</dd>
+                    {/* Values like "B1/B3/B5/B7/B8/B20" have no spaces: allow a break after each "/",
+                        and break-words as a last resort, so long values never spill out of the card */}
+                    <dd className="mt-1 break-words text-[17px] font-medium tracking-[-0.01em] text-[#111]">
+                      {String(modelKeys[k.label] ?? k.value)
+                        .split("/")
+                        .map((part, i, all) => (
+                          <Fragment key={i}>
+                            {part}
+                            {i < all.length - 1 && (
+                              <>
+                                /<wbr />
+                              </>
+                            )}
+                          </Fragment>
+                        ))}
+                    </dd>
                   </div>
                 ))}
               </dl>
@@ -233,7 +250,7 @@ export default function ProductHero({ data }: { data: ProductHeroData }) {
               {data.buttons.map((b) => (
                 <CustomButton key={b.text} text={b.text} icon={b.icon} bgButton={b.bgButton} dark={b.dark} href={b.href} />
               ))}
-            </div> 
+            </div>
           </div>
         </div>
       </div>

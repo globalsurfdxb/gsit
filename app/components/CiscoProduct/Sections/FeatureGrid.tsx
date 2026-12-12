@@ -2,6 +2,7 @@
 import SectionHeader from "@/app/components/common/Heading/SectionHeader";
 import SvgIcon from "@/app/components/common/Sections/SvgIcon";
 import CustomButton from "@/app/components/common/CustomButton";
+import DiagramScroller from "@/app/components/Cabling/AudioVideoCabling/section/DiagramScroller";
 import { ArrowRight } from "lucide-react";
 import { platformLogos } from "../shared";
 
@@ -49,13 +50,18 @@ export default function FeatureGrid({ data, variant, subtitleClass }: Props) {
         <SectionHeader data={data} variant={variant} subtitleClass={subtitleClass} />
 
         {diagram && (
-          // Wide drawing: scrolls sideways on phones instead of shrinking the labels
-          <div
-            role="img"
-            aria-label={diagram.label}
-            className="mt-52 overflow-x-auto rounded-2xl border border-[#efefef] bg-gradient-to-b from-[#f2f2f9] to-[#f3f6ff] p-[clamp(12px,2vw,28px)] [&_svg]:block [&_svg]:h-auto [&_svg]:w-full [&_svg]:min-w-[680px]"
-            dangerouslySetInnerHTML={{ __html: diagram.svg }}
-          />
+          // Wide drawing: scrolls sideways on phones instead of shrinking the labels.
+          // DiagramScroller adds a slim themed scroll bar, shown only while the drawing overflows.
+          <div className="mt-52 rounded-2xl border border-[#efefef] bg-gradient-to-b from-[#f2f2f9] to-[#f3f6ff] p-[clamp(12px,2vw,28px)]">
+            <DiagramScroller barClassName="h-1">
+              <div
+                role="img"
+                aria-label={diagram.label}
+                className="[&_svg]:block [&_svg]:h-auto [&_svg]:w-full [&_svg]:min-w-[680px]"
+                dangerouslySetInnerHTML={{ __html: diagram.svg }}
+              />
+            </DiagramScroller>
+          </div>
         )}
 
         {data.table && (

@@ -9,7 +9,13 @@ import styles from "./MeetingRoomLayout.module.css";
  * so visitors can see the diagram scrolls sideways. The thumb can be dragged
  * and the track tapped to jump.
  */
-export default function DiagramScroller({ children }: { children: ReactNode }) {
+export default function DiagramScroller({
+  children,
+  barClassName = "h-1.5",
+}: {
+  children: ReactNode;
+  barClassName?: string; // track height (and spacing) override, e.g. "h-1" for a slimmer bar
+}) {
   const scrollRef = useRef<HTMLDivElement>(null);
   const trackRef = useRef<HTMLDivElement>(null);
   const dragRef = useRef<{ startX: number; startScroll: number } | null>(null);
@@ -85,7 +91,7 @@ export default function DiagramScroller({ children }: { children: ReactNode }) {
           ref={trackRef}
           onPointerDown={onTrackDown}
           role="presentation"
-          className="relative mt-3 h-1.5 cursor-pointer touch-none rounded-full bg-[#E7ECF3]"
+          className={`relative mt-3 ${barClassName} cursor-pointer touch-none rounded-full bg-[#E7ECF3]`}
         >
           <div
             onPointerDown={onThumbDown}

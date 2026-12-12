@@ -41,20 +41,55 @@ export function getRecaptchaSiteKey() {
   return siteKeyPromise;
 }
 
-/** Loads Google's script once per page. */
+const SCRIPT_ID = "gs-recaptcha-api";
+const LOAD_TIMEOUT_MS = 15000;
+const LOAD_ERROR = "The spam check could not load. Please check your connection and reload the page.";
+
+/**
+ * Loads Google's script once per page.
+ *
+ * Google only calls its onload callback the first time api.js runs. If this module is evaluated
+ * again while the script is already on the page (dev hot reload, or a second copy of the bundle),
+ * appending api.js a second time never resolves and the checkbox stays blank. So: reuse a
+ * grecaptcha that is already there, reuse a script tag that is still loading, and give up with a
+ * visible error after a timeout instead of waiting forever.
+ */
 export function loadRecaptcha() {
   scriptPromise ??= new Promise<Grecaptcha>((resolve, reject) => {
-    window.__onRecaptchaLoad = () => resolve(window.grecaptcha!);
-    const script = document.createElement("script");
-    script.src = "https://www.google.com/recaptcha/api.js?render=explicit&onload=__onRecaptchaLoad";
-    script.async = true;
-    script.defer = true;
-    script.onerror = () => {
-      scriptPromise = null;
-      script.remove();
-      reject(new Error("The spam check could not load. Please check your connection and reload the page."));
+    let settled = false;
+    const done = (fn: () => void) => {
+      if (settled) return;
+      settled = true;
+      clearTimeout(timer);
+      fn();
     };
-    document.head.appendChild(script);
+    const fail = () =>
+      done(() => {
+        scriptPromise = null; // let the next form try again
+        document.getElementById(SCRIPT_ID)?.remove();
+        reject(new Error(LOAD_ERROR));
+      });
+    const timer = setTimeout(fail, LOAD_TIMEOUT_MS);
+    const ready = () => done(() => resolve(window.grecaptcha!));
+
+    // Already loaded: wait for Google's own ready signal, then use it.
+    const existing = window.grecaptcha as (Grecaptcha & { ready?: (cb: () => void) => void }) | undefined;
+    if (existing?.ready) {
+      existing.ready(ready);
+      return;
+    }
+
+    window.__onRecaptchaLoad = ready;
+    let script = document.getElementById(SCRIPT_ID) as HTMLScriptElement | null;
+    if (!script) {
+      script = document.createElement("script");
+      script.id = SCRIPT_ID;
+      script.src = "https://www.google.com/recaptcha/api.js?render=explicit&onload=__onRecaptchaLoad";
+      script.async = true;
+      script.defer = true;
+      document.head.appendChild(script);
+    }
+    script.addEventListener("error", fail);
   });
   return scriptPromise;
 }
