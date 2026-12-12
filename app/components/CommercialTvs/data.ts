@@ -24,7 +24,7 @@ export const seo = {
 const outline = (text: string, href: string) => ({ text, icon: "", bgButton: "bg-white", dark: false, href });
 
 export const bannerData = {
-  crumbs: [{ label: "GS IT Store", href: "/" }, { label: "Commercial TVs" }],
+  // crumbs: [{ label: "GS IT Store", href: "/" }, { label: "Commercial TVs" }],
   tag: "Hotel and Business TVs",
   heading: "Commercial TVs in Dubai.\n Supplied, Mounted, Managed.",
   highlightLast: 3,

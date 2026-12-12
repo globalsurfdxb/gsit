@@ -226,16 +226,16 @@ export default function FilterCatalogue({
                       <button
                         key={`${g.key}:${o.value}`}
                         type="button"
-                        onClick={() => toggle(g.key, o.value)}
                         aria-label={`Remove filter: ${o.label}`}
-                        className="inline-flex items-center gap-1.5 rounded-full border border-[#ebf2fd] bg-[#eef5ff] py-[5px] pl-3 pr-2.5 text-[13.5px] text-primary transition-colors hover:border-primary"
+                        className="inline-flex items-center  gap-1.5 rounded-full border border-[#ebf2fd] bg-[#eef5ff] py-[5px] pl-3 pr-2.5 text-[13.5px] text-primary transition-colors hover:border-primary"
                       >
                         {o.label}
-                        <X strokeWidth={1} aria-hidden="true" className="size-3.5" />
+                        <X strokeWidth={1} 
+                        onClick={() => toggle(g.key, o.value)} aria-hidden="true" className="size-3.5 cursor-pointer" />
                       </button>
                     )),
                 )}
-                <button type="button" onClick={() => setPicked({})} className="px-2.5 py-[5px] text-[13.5px] text-paragraph underline hover:text-primary">
+                <button type="button" onClick={() => setPicked({})} className="cursor-pointer px-2.5 py-[5px] text-[13.5px] text-paragraph underline hover:text-primary">
                   Clear all
                 </button>
               </div>

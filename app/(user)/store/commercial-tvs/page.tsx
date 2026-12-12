@@ -28,15 +28,7 @@ export const metadata: Metadata = {
 };
 
 // Breadcrumb, collection (plain ListItems: no product pages or offers yet) and FAQ structured data
-const jsonLd = [
-    {
-        "@context": "https://schema.org",
-        "@type": "BreadcrumbList",
-        itemListElement: [
-            { "@type": "ListItem", position: 1, name: "Home", item: `${SITE}/` },
-            { "@type": "ListItem", position: 2, name: "Commercial TVs", item: URL },
-        ],
-    },
+const jsonLd = [ 
     {
         "@context": "https://schema.org",
         "@type": "CollectionPage",

@@ -39,24 +39,24 @@ export const ImpactStatsData = {
     "Bid Farewell To Slow Ticket Queues Or Audit Panic. Enjoy Total Operational Certainty.",
   stats: [
     {
-      stat: "40%",
-      title: "Lower IT Spend",
-      description: "Flat monthly rates cut overhead.",
+      stat: "10 min",
+      title: "Critical response",
+      description: "Remote response for clients on a GS IT AMC",
     },
     {
-      stat: "60%",
-      title: "Faster Issue Resolution",
-      description: "We fix issues before they disrupt.",
+      stat: "24/7",
+      title: "Security monitoring",
+      description: "Included in managed service plans",
     },
     {
-      stat: "Zero",
-      title: "Compliance Failures",
-      description: "Clear every local security audit.",
+      stat: "98%",
+      title: "Client retention",
+      description: "Clients who stay with us year after year",
     },
     {
-      stat: "3X",
-      title: "Faster Onboarding",
-      description: "Up and running in days, not weeks.",
+      stat: `${portfolioData.google_score}/5`,
+      title: "Google rating",
+      description: "From verified client reviews",
     },
   ],
 };
@@ -69,7 +69,7 @@ export const whatGsitData = {
   items: [
     {
       icon: "Computer",
-      title: "AV & Workplace Technology",
+      title: "AV Solutions",
       description:
         "We design smart meeting rooms and hybrid workspaces that make collaboration effortless for your team.",
     },
@@ -93,13 +93,13 @@ export const whatGsitData = {
     },
     {
       icon: "Globe",
-      title: "Network & Infrastructure",
+      title: "Network & IT Infrastructure",
       description:
         "The connectivity your business runs on, designed right from day one and built to carry you as you grow.",
     },
     {
       icon: "Cloudy",
-      title: "Cloud Solutions",
+      title: "Cloud & AI",
       description:
         "Scalable, secure cloud deployed and managed by certified engineers so your team can work from anywhere.",
     },

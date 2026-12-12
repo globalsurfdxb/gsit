@@ -11,7 +11,7 @@ import type { CompareGridProps } from "./Sections/HighlightCompare";
 // /device-management-solutions, and the network & application security pages: /next-generation-firewall,
 // /cloud-firewall, /web-application-firewall-dubai, /ai-application-security-dubai), and the IT infrastructure
 // pages built on the same design (/switching-and-routing-solutions, /managed-wifi-solutions-dubai,
-// /sd-wan-branch-connectivity-dubai, /ip-phone-solutions, /cloud-pbx-dubai, /call-center-solutions).
+// /sd-wan-branch-connectivity-dubai, /ip-phone-solutions, /cloud-pbx-dubai, /call-center-solutions) and /intercom-systems.
 // One file per page in ./data, generated word for word from the design handoff.
 
 // Section heading: two lines split by "\n"; the last `highlightLast` words are blue
@@ -75,6 +75,7 @@ export interface Choice {
   icon?: string; // lucide name or SVG markup, in a square at the top left
   iconInline?: boolean; // icon beside the title instead of above it
   logo?: { src: string; alt: string }; // brand logo at the top
+  image?: { src: string; alt: string; width: number; height: number }; // photo across the top of the card (e.g. property types on the intercom page)
   partner?: string; // small pill under the logo, e.g. "Authorized Partner"
   badge?: string; // small pill at the top right, e.g. "Most offices"
   title: string;

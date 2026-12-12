@@ -29,7 +29,7 @@ const Index = () => {
       <IndustriesWeServe data={IndustriesHeaderData} variant={'subtitle'} subtitleClass="max-w-[74ch]" />
       <Outcome data={ImpactStatsData} variant={'default'} subtitleClass="lg:max-w-[36ch]" />
        <Testimonials data={testimonialsData.review} header={testimonialsData.Header} />
-           <NumberedGrid data={quoteFactors as NumberedGridData} gridClass="grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4"  variant="subtitle"/>
+           {/* <NumberedGrid data={quoteFactors as NumberedGridData} gridClass="grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4"  variant="subtitle"/> */}
     
       <FaqSection faqHeaderData={faqHeaderData} faqData={faqHeaderData.faqData} variant={"default"} />
       <Cta data={ctaData} />

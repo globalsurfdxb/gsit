@@ -98,7 +98,7 @@ export default function DesignConnections({ data }: { data: DesignConnectionsDat
           {list.length > 0 && (
             <ul className="mt-1 grid gap-3">
               {list.map((c) => (
-                <li key={c.text} className="grid grid-cols-[28px_minmax(0,1fr)] items-start gap-2.5 text-16 text-[#111]">
+                <li key={c.text} className="grid grid-cols-[28px_minmax(0,1fr)] items-start gap-2.5 text-18 text-[#111]">
                   <span className="grid size-7 place-items-center rounded-full bg-[#eef5ff] text-primary">
                     <Check strokeWidth={1} className="size-4" aria-hidden />
                   </span>

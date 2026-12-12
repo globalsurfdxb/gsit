@@ -529,6 +529,7 @@ export const productsMenu = {
           },
           {
             label: "Intercom Systems",
+            href: "/intercom-systems",
             description: "Door and building intercoms to see and speak with visitors.",
             brands: [],
           },
