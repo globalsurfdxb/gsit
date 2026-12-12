@@ -203,7 +203,7 @@ export default function ConsultationSection({
             </h3>
             <p className="text-paragraph text-16 !leading-[1.4]">{data.form.subtitle}</p>
 
-            <form onSubmit={handleSubmit} className="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <form onSubmit={handleSubmit} className="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-x-4 gap-y-5">
               {fields.map((field) => {
                 const value = form[field.name] ?? "";
                 const mappedField = contactFieldForName(field.name);
@@ -212,7 +212,7 @@ export default function ConsultationSection({
                 const errorField = mappedField && mappedField !== "company" ? mappedField : null;
                 const errorId = `${field.name}-error`;
                 return (
-                  <div key={field.name} className={field.full ? "sm:col-span-2" : ""}>
+                  <div key={field.name} className={`relative ${field.full ? "sm:col-span-2" : ""}`}>
                     <label htmlFor={field.name} className={labelClass}>{label}</label>
                     {field.type === "select" ? (
                       <div className="relative">
@@ -261,13 +261,13 @@ export default function ConsultationSection({
                         className={`${fieldClass} placeholder:text-[#979797] placeholder:text-[13px]`}
                       />
                     )}
-                    {errorField && <FieldError id={errorId} message={fieldErrors[errorField]} />}
+                    {errorField && <FieldError id={errorId} message={fieldErrors[errorField]} floating />}
                   </div>
                 );
               })}
 
               <div className="sm:col-span-2 pt-1">
-                <RecaptchaCheckbox />
+                <RecaptchaCheckbox className="mb-4" />
                 <button
                   type="submit"
                   disabled={submitStatus === "sending"}
