@@ -69,7 +69,7 @@ export const whatGsitData = {
   items: [
     {
       icon: "Computer",
-      title: "AV & Workplace Technology",
+      title: "AV Solutions",
       description:
         "We design smart meeting rooms and hybrid workspaces that make collaboration effortless for your team.",
     },
@@ -93,13 +93,13 @@ export const whatGsitData = {
     },
     {
       icon: "Globe",
-      title: "Network & Infrastructure",
+      title: "Network & IT Infrastructure",
       description:
         "The connectivity your business runs on, designed right from day one and built to carry you as you grow.",
     },
     {
       icon: "Cloudy",
-      title: "Cloud Solutions",
+      title: "Cloud & AI",
       description:
         "Scalable, secure cloud deployed and managed by certified engineers so your team can work from anywhere.",
     },

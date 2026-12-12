@@ -112,7 +112,7 @@ export default function FeatureGrid({ data, variant, subtitleClass }: Props) {
                 </div>
                 <div className="grid content-start gap-2.5 px-6 pb-6 pt-[22px]">
                   {item.label && <p className="text-[12px] font-medium uppercase tracking-[0.06em] text-primary">{item.label}</p>}
-                  <h3 className="text-[20px] font-medium leading-[1.35] tracking-[-0.03em] text-[#111]">{item.title}</h3>
+                  <h3 className="text-20 font-medium leading-[1.35] tracking-[-0.03em] text-[#111]">{item.title}</h3>
                   <p className="text-16 text-paragraph">{item.description}</p>
                   {item.list && (
                     <>
@@ -159,7 +159,7 @@ export default function FeatureGrid({ data, variant, subtitleClass }: Props) {
                   </>
                 )}
               </h3>
-              <p className="text-16 text-paragraph">{item.description}</p>
+              <p className="text-18 text-paragraph">{item.description}</p>
               {item.outcome && (
                 <p className="mt-auto flex items-start gap-2 border-t border-[#efefef] pt-3.5 text-16 text-primary">
                   <ArrowRight aria-hidden="true" strokeWidth={1.4} className="mt-[3px] size-4 shrink-0" />
