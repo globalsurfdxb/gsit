@@ -39,24 +39,24 @@ export const ImpactStatsData = {
     "Bid Farewell To Slow Ticket Queues Or Audit Panic. Enjoy Total Operational Certainty.",
   stats: [
     {
-      stat: "40%",
-      title: "Lower IT Spend",
-      description: "Flat monthly rates cut overhead.",
+      stat: "10 min",
+      title: "Critical response",
+      description: "Remote response for clients on a GS IT AMC",
     },
     {
-      stat: "60%",
-      title: "Faster Issue Resolution",
-      description: "We fix issues before they disrupt.",
+      stat: "24/7",
+      title: "Security monitoring",
+      description: "Included in managed service plans",
     },
     {
-      stat: "Zero",
-      title: "Compliance Failures",
-      description: "Clear every local security audit.",
+      stat: "98%",
+      title: "Client retention",
+      description: "Clients who stay with us year after year",
     },
     {
-      stat: "3X",
-      title: "Faster Onboarding",
-      description: "Up and running in days, not weeks.",
+      stat: `${portfolioData.google_score}/5`,
+      title: "Google rating",
+      description: "From verified client reviews",
     },
   ],
 };
