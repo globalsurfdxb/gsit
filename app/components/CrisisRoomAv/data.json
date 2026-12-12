@@ -25,7 +25,7 @@
     "subhead": "GS IT's integrated crisis room AV solutions support faster response and informed decisions during emergencies or high-priority events.",
     "paragraphs": [
       "Clear information and fast communication shape how well an organization handles a crisis. A crisis room supports both with shared displays and conferencing in one controlled space.",
-      "GS IT has supported more than 1,500 UAE businesses with AV and IT services since 2013. Our teams design and install crisis room AV solutions in Dubai and test them with your staff before handover. Trust GS IT to fortify your organization against the unexpected."
+      "GS IT has supported more than {clients_formatted} UAE businesses with AV and IT services since 2013. Our teams design and install crisis room AV solutions in Dubai and test them with your staff before handover. Trust GS IT to fortify your organization against the unexpected."
     ],
     "verbs": [
       { "title": "Connect", "text": "Leadership, response teams and remote stakeholders on one secure call." },
@@ -220,7 +220,7 @@
 
   "reviewsHeader": {
     "tag": "Client Reviews",
-    "heading": "Trusted by \n 1,500+ UAE Businesses",
+    "heading": "Trusted by \n {clients_formatted}+ UAE Businesses",
     "highlightLast": 3
   },
 

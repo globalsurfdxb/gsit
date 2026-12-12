@@ -1,4 +1,5 @@
 "use client";
+import { portfolioFormatted } from "@/app/components/common/data";
 import BoxwithArrow from "@/app/components/common/BoxwithArrow/BoxwithArrow";
 import SectionHeader from "@/app/components/common/Heading/SectionHeader";
 
@@ -126,7 +127,7 @@ export default function IconCardGrid({
         {data.cta?.title && <Cta items={data.cta} classcta="mt-52" />}
         {footertext && (
           <p className="text-18 text-paragraph mt-52">
-            Trusted by 1,500+ UAE organizations to run their whole estate.
+            Trusted by {portfolioFormatted.clients}+ UAE organizations to run their whole estate.
           </p>
         )}
 

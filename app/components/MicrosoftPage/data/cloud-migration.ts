@@ -1,3 +1,4 @@
+import { portfolioData, portfolioFormatted } from "@/app/components/common/data";
 // /cloud-migration, from the cloud migration handoff (ai32gsit-cloud-migration-handoff), word for word.
 import type { MicrosoftPageData } from "../types";
 import { enquiryHref } from "@/app/components/common/Sections/enquiry";
@@ -174,7 +175,7 @@ export const page: MicrosoftPageData = {
       { text: "See how it works", icon: "ArrowDown", bgButton: "bg-white", dark: false, href: "#process" },
     ],
     points: [
-      { value: "14+ years", desc: "delivering IT projects in the UAE" },
+      { value: `${portfolioData.years}+ years`, desc: "delivering IT projects in the UAE" },
       { value: "Wave-based", desc: "workloads moved in tested batches" },
       { value: "In-country", desc: "UAE region options for data residency" },
       { value: "Rollback", desc: "fallback path agreed before each cutover" },
@@ -538,7 +539,7 @@ export const page: MicrosoftPageData = {
       type: "services",
       columns: 3,
       figures: [
-        { value: "1,500+", title: "Clients served", text: "Businesses across the UAE, from single offices to multi-site groups." },
+        { value: `${portfolioFormatted.clients}+`, title: "Clients served", text: "Businesses across the UAE, from single offices to multi-site groups." },
         { value: "150+", title: "Specialists in-house", text: "Cloud, network and security teams under one roof." },
         { value: "98%", title: "Client retention", text: "Most clients stay with us after the first project." },
       ],

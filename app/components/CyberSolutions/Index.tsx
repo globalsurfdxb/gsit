@@ -12,7 +12,22 @@ import HighlightCompare from "./Sections/HighlightCompare";
 import StatCards from "./Sections/StatCards";
 import WhyLead from "./Sections/WhyLead";
 import Platform from "./Sections/Platform";
-import { DARK } from "./Sections/ui";
+import TrustedBy from "@/app/components/common/TrustedBy";
+import ServicesGrid from "@/app/components/common/Sections/ServicesGrid";
+import ProblemSolution from "@/app/components/common/Sections/ProblemSolution";
+import ProcedureSteps from "@/app/components/common/Sections/ProcedureSteps";
+import Testimonials from "@/app/components/common/Testimonials";
+import { testimonialsData } from "@/app/components/common/data";
+import StepTabs from "./Sections/StepTabs";
+import StepList from "./Sections/StepList";
+import WhatIs from "./Sections/WhatIs";
+import ChoiceCards from "./Sections/ChoiceCards";
+import QuoteFactors from "./Sections/QuoteFactors";
+import TypesTable from "./Sections/TypesTable";
+import FeatureTabs from "./Sections/FeatureTabs";
+import Extras from "./Sections/Extras";
+import Definition from "./Sections/Definition";
+import { DARK, Shell } from "./Sections/ui";
 import type { CyberSolutionPage, Section } from "./types";
 
 const ARROW = "/assets/images/icons/fullarrow.svg";
@@ -27,6 +42,54 @@ const pageName = (page: CyberSolutionPage) => {
 // and the page's own select (devices / mail platform) above the contact fields
 const enquiry = (page: CyberSolutionPage): EnquiryTabsData => {
   const c = page.contact;
+  const sel = c.select;
+  const selectField = sel && {
+    name: sel.name,
+    label: sel.label,
+    type: "select" as const,
+    show: ["consultation"],
+    full: !c.fields?.length, // shares its row with a second select (e.g. hosting on the WAF page)
+    ...(sel.empty ? { empty: sel.empty } : { noEmpty: true }),
+    options: sel.options,
+  };
+  const first = sel?.options[0];
+  const engineer = c.engineer ?? "security engineer";
+  const tab = { value: "consultation", label: c.formTitle, title: c.formTitle, pickName: c.formTitle, doneName: "consultation" };
+  const shared = {
+    legend: "",
+    tabs: [tab],
+    fields: [...(selectField ? [selectField] : []), ...(c.fields ?? [])],
+    initial: !sel || sel.empty || first === undefined ? undefined : { [sel.name]: typeof first === "string" ? first : first.value },
+    formSub: c.formSub,
+    page: page.slug,
+    formKey: "security_partner_enquiry" as const,
+    hidden: { product_page: pageName(page) },
+    endpoint: "/api/lets-talk",
+    submitText: c.submit,
+    sendingText: "Sending…",
+    smallText: `A GS IT ${engineer} will review your request and reply with next steps.`,
+    errorText: "Sorry, your request did not send. Please try again, or call us.",
+    doneTitle: "Thanks for your request.",
+    engineer,
+    againText: "Send another request",
+  };
+  // Photo layout: copy and numbered steps on a white fade over the photo, call / email links under them
+  if (c.image) {
+    return {
+      ...shared,
+      tag: c.tag,
+      heading: c.heading,
+      highlightLast: c.highlightLast ?? 0,
+      intro: c.text,
+      steps: c.steps ?? [],
+      note: "",
+      image: c.image,
+      contacts: c.contacts.map((x) => ({ text: x.text, href: x.href })),
+      detailsTitle: "Your details",
+      messageLabel: c.messageLabel ?? "Anything else we should know?",
+      messagePlaceholder: c.messagePlaceholder ?? "",
+    };
+  }
   return {
     tag: c.tag,
     heading: c.heading,
@@ -39,25 +102,10 @@ const enquiry = (page: CyberSolutionPage): EnquiryTabsData => {
       // "Call us" + number -> "Call +971 …" (a bare email would get a capital first letter from the button)
       buttons: c.contacts.map((x) => ({ text: `${x.label.replace(/ us$/i, "")} ${x.text}`, href: x.href, icon: x.href.startsWith("tel:") ? "Phone" : "Mail" })),
     },
-    legend: "",
-    tabs: [{ value: "consultation", label: c.formTitle, title: c.formTitle, pickName: c.formTitle, doneName: "consultation" }],
-    fields: [{ name: c.select.name, label: c.select.label, type: "select", show: ["consultation"], full: true, noEmpty: true, options: c.select.options }],
-    initial: { [c.select.name]: c.select.options[0] },
-    formSub: c.formSub,
+    ...shared,
     detailsTitle: "Your details",
     messageLabel: "Anything else we should know?",
     messagePlaceholder: "",
-    page: page.slug,
-    formKey: "security_partner_enquiry",
-    hidden: { product_page: pageName(page) },
-    endpoint: "/api/lets-talk",
-    submitText: c.submit,
-    sendingText: "Sending…",
-    smallText: "A GS IT security engineer will review your request and reply with next steps.",
-    errorText: "Sorry, your request did not send. Please try again, or call us.",
-    doneTitle: "Thanks for your request.",
-    engineer: "security engineer",
-    againText: "Send another request",
   };
 };
 
@@ -89,6 +137,32 @@ function Cards({ s }: { s: Extract<Section, { type: "cards" }> }) {
   ) : (
     grid
   );
+}
+
+// Main content of the sections that use the plain section shell
+function Body({ s }: { s: Section }) {
+  switch (s.type) {
+    case "stepTabs":
+      return <StepTabs items={s.items} />;
+    case "stepList":
+      return <StepList items={s.items} aside={s.aside} />;
+    case "what":
+      return <WhatIs lead={s.lead} paragraphs={s.paragraphs} facts={s.facts} diagram={s.diagram} />;
+    case "choices":
+      return (
+        <div className="mt-52 grid gap-8">
+          {s.groups.map((g, i) => (
+            <ChoiceCards key={i} title={g.title} items={g.items} columns={s.columns} />
+          ))}
+        </div>
+      );
+    case "quote":
+      return <QuoteFactors checks={s.checks} table={s.table} tableFirst={s.tableFirst} />;
+    case "table":
+      return <TypesTable label={s.label} columns={s.columns} rows={s.rows} plainLast={s.plainLast} />;
+    default:
+      return null; // "blocks": only the blocks under it
+  }
 }
 
 function Block({ s }: { s: Section }) {
@@ -159,8 +233,73 @@ function Block({ s }: { s: Section }) {
     case "faq":
       return (
         <div id={s.id} className="scroll-mt-8">
-          <FaqSection faqHeaderData={s.head} faqData={s.items} variant="default" />
+          <FaqSection faqHeaderData={s.head} faqData={s.items} variant="default" numberOfListLeft={s.left} related={s.related} />
         </div>
+      );
+    // Network & application security sections
+    case "logos":
+      return <TrustedBy TrustedbyData={s.logos} label={s.label} />;
+    case "overview":
+      return (
+        <div id={s.id} className="scroll-mt-8">
+          <OverviewBento variant="defaultBorder" subtitleClass="max-w-[52ch]" data={{ ...s.head, subhead: s.head.subhead, layout: s.layout, data: s.tiles }}>
+            <Extras items={s.after} />
+          </OverviewBento>
+        </div>
+      );
+    case "grid":
+      return (
+        <div id={s.id} className="scroll-mt-8">
+          {s.tabs ? (
+            <Shell head={s.head}>
+              <FeatureTabs tabs={s.tabs} columns={s.columns === 4 ? 4 : 3} />
+              <Extras items={s.after} />
+            </Shell>
+          ) : (
+            <ServicesGrid variant="defaultBorder" subtitleClass="max-w-[52ch]" data={{ ...s.head, subhead: s.head.subhead, data: s.items }} columns={s.columns === 4 ? 4 : 3} tint={s.tint}>
+              <Extras items={s.after} />
+            </ServicesGrid>
+          )}
+        </div>
+      );
+    case "problems":
+      return (
+        <div id={s.id} className="scroll-mt-8">
+          <ProblemSolution
+            variant="defaultBorder"
+            subtitleClass="max-w-[52ch]"
+            data={{ ...s.head, subhead: s.head.subhead, problemLabel: s.problemLabel, solutionLabel: s.solutionLabel, data: s.rows }}
+          >
+            <Extras items={s.after} />
+          </ProblemSolution>
+        </div>
+      );
+    case "procedure":
+      return (
+        <div id={s.id} className="scroll-mt-8">
+          <ProcedureSteps variant="defaultBorder" subtitleClass="max-w-[52ch]" data={{ ...s.head, subhead: s.head.subhead, data: s.items }} columns={s.items.length === 3 ? 3 : 5}>
+            <Extras items={s.after} />
+          </ProcedureSteps>
+        </div>
+      );
+    case "def":
+      return (
+        <Definition id={s.id} head={s.head} headInside={s.headInside} lead={s.lead} paragraphs={s.paragraphs} feats={s.feats} panel={s.panel}>
+          <Extras items={s.after} />
+        </Definition>
+      );
+    case "reviews":
+      return (
+        <div id={s.id} className="scroll-mt-8">
+          <Testimonials data={testimonialsData.review} header={s.head} />
+        </div>
+      );
+    default:
+      return (
+        <Shell id={s.id} head={s.head}>
+          <Body s={s} />
+          <Extras items={s.after} />
+        </Shell>
       );
   }
 }
@@ -180,16 +319,19 @@ export default function CyberSolution({ page }: { page: CyberSolutionPage }) {
           backgroundImage: h.image.src,
           backgroundImageAlt: h.image.alt,
           mobbanner: h.image.src,
+          keypoints: h.keypoints,
           buttons: h.buttons.map((b) => ({
             text: b.text,
             href: b.href,
-            icon: ARROW,
+            icon: b.icon ? "" : ARROW,
+            leadingIcon: b.icon,
             bgButton: b.outline ? "bg-white" : "bg-primary",
             dark: !b.outline,
           })),
           points: h.points,
         }}
         descstyle="max-w-[60ch]"
+        keypointsColumns={1}
         desktopOverlay
         contentWidthLg="57"
       />

@@ -4,6 +4,7 @@ export const FORM_CATEGORIES = [
   "callback_request",
   "demo_request",
   "consultation_request",
+  "job_application",
 ] as const;
 
 export type FormCategory = (typeof FORM_CATEGORIES)[number];
@@ -11,6 +12,7 @@ export type FormCategory = (typeof FORM_CATEGORIES)[number];
 export const FORM_KEY_CATEGORIES = {
   general_enquiry_popup: "general_enquiry",
   contact_page: "general_enquiry",
+  home_enquiry: "general_enquiry",
   acronis_callback: "callback_request",
   product_enquiry: "product_enquiry",
   fortinet_tabbed_enquiry: "product_enquiry",
@@ -28,6 +30,7 @@ export const FORM_KEY_CATEGORIES = {
   yealink_demo_request: "demo_request",
   cctv_quote_request: "consultation_request",
   cabling_enquiry: "consultation_request",
+  career_application: "job_application",
 } as const satisfies Record<string, FormCategory>;
 
 export type FormKey = keyof typeof FORM_KEY_CATEGORIES;
@@ -88,6 +91,26 @@ export const FORM_UPLOAD_MAX_FILES = 3;
 export const FORM_UPLOAD_MAX_BYTES = 4 * 1024 * 1024;
 export const FORM_UPLOAD_MAX_TOTAL_BYTES = 4 * 1024 * 1024;
 export const FORM_UPLOAD_EXTENSIONS = ["pdf", "png", "jpg", "jpeg", "webp", "heic", "dwg", "dxf"] as const;
+
+// Forms that take other file types than FORM_UPLOAD_EXTENSIONS. Every type listed
+// needs a check in app/lib/file-signature.ts.
+const FORM_UPLOAD_EXTENSIONS_BY_KEY: Partial<Record<FormKey, readonly string[]>> = {
+  career_application: ["pdf", "doc", "docx"], // CVs
+};
+
+/** File types a form accepts. */
+export function uploadExtensionsFor(formKey: string): readonly string[] {
+  return FORM_UPLOAD_EXTENSIONS_BY_KEY[formKey as FormKey] ?? FORM_UPLOAD_EXTENSIONS;
+}
+
+// File fields a form cannot be sent without, by input name.
+const FORM_REQUIRED_UPLOADS: Partial<Record<FormKey, { field: string; message: string }[]>> = {
+  career_application: [{ field: "cv", message: "Please attach your CV." }],
+};
+
+export function requiredUploadsFor(formKey: string) {
+  return FORM_REQUIRED_UPLOADS[formKey as FormKey] ?? [];
+}
 
 /** Shape of a saved public form submission. */
 export interface FormSubmission {

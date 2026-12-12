@@ -10,6 +10,14 @@ export const bannerData = {
     "IT professional working on technology solutions for a business",
   mobbanner: "/assets/images/home/home-mobile-banner.jpg",
   buttons: [
+   
+    {
+      text: "Talk to an IT Consultant",
+      icon: "/assets/images/icons/fullarrow.svg",
+      bgButton: "bg-primary",
+      dark: true,
+      href: "/",
+    }, 
     {
       text: "View Our IT Solutions",
       icon: "/assets/images/icons/fullarrow.svg",
@@ -18,79 +26,11 @@ export const bannerData = {
       dark: false,
       href: "#whatwedo",
     },
-    {
-      text: "Talk to an IT Consultant",
-      icon: "/assets/images/icons/fullarrow.svg",
-      bgButton: "bg-primary",
-      dark: true,
-      href: "/",
-    },
   ],
 };
 
-export const servicesData = {
-  tag: "Why GS IT ",
-  heading: "One Partner. \n Every Layer of Your IT. ",
-  highlightLast: 5,
-  subhead:
-    "We take on the technical weight so your team can focus on what actually matters. ",
-  servicesData: [
-    {
-      icon: "User",
-      title: "A Single Partner",
-      description:
-        "One clear point of contact for every single technical layer.",
-      href: "#",
-      featured: true,
-    },
-    {
-      icon: "LockKeyhole",
-      title: "Security at the Core",
-      description:
-        "Integrated protection that lowers risk across your environment.",
-      href: "#",
-      featured: true,
-    },
-    {
-      icon: "Boxes",
-      title: "Scalable Architecture",
-      description:
-        "Flexible infrastructure built to evolve alongside your growth.",
-      href: "#",
-      featured: true,
-    },
-    {
-      icon: "GraduationCap",
-      title: "Certified Specialists",
-      description:
-        "Over 150 IT experts, from 24/7 helpdesk to dedicated engineers.",
-      href: "#",
-      featured: true,
-    },
-    {
-      icon: "/assets/images/icons/dubai-palm-islands.svg",
-      title: "UAE Compliance",
-      description:
-        "Fully aligned with strict SIRA, TDRA, and UAE data residency laws.",
-      href: "#",
-      featured: true,
-    },
-    {
-      icon: "Wallet",
-      title: "Predictable Expenses",
-      description:
-        "Trade chaotic, constant repair bills for a transparent, monthly rate.      ",
-      href: "#",
-      featured: true,
-    },
-  ],
-};
-export const WhoWeAreData = {
-  tag: "who we are",
-  heading: `${portfolioData.years}+ Years of IT Done \n the Right Way`,
-  highlightLast: 3,
-  description: `Based in Dubai Silicon Oasis, GS IT has spent ${portfolioData.years}+ years solving the real IT challenges in the UAE. We design, deploy and manage infrastructure, security and workplace tech for businesses treating uptime as non-negotiable. Our team is certified across the industry's leading vendors and built to handle complexity without passing it on to you. `,
-};
+ 
+ 
 export const ImpactStatsData = {
   tag: "Outcome",
   heading: "The Impact We Deliver",
@@ -166,59 +106,12 @@ export const whatGsitData = {
   ],
 };
 
-export const partnersData = {
-  tag: " tech partners",
-  heading: "Powered by Global \n Tech Leaders ",
-  highlightLast: 3,
-};
-export const logoData = [
-  {
-    src: "/assets/images/home/partners/client01.svg",
-    alt: "Sophos MSP Partner",
-  },
-  { src: "/assets/images/home/partners/client2.svg", alt: "Mimecast" },
-  {
-    src: "/assets/images/home/partners/client03.svg",
-    alt: "Gold Microsoft Partner",
-  },
-  {
-    src: "/assets/images/home/partners/client04.svg",
-    alt: "Dell Technologies Partner",
-  },
-  { src: "/assets/images/home/partners/client5.svg", alt: "CrowdStrike" },
-  { src: "/assets/images/home/partners/client6.svg", alt: "Logitech" },
-  { src: "/assets/images/home/partners/client7.svg", alt: "Yealink" },
-  { src: "/assets/images/home/partners/client8.svg", alt: "Pelco" },
-  {
-    src: "/assets/images/home/partners/client009.svg",
-    alt: "Fortinet Engage Partner Specialization: Secure Networking Firewall",
-  },
-  { src: "/assets/images/home/partners/client10.svg", alt: "Bose" },
-  { src: "/assets/images/home/partners/client12.svg", alt: "Barco" },
-  {
-    src: "/assets/images/home/partners/client013.svg",
-    alt: "Hewlett Packard Enterprise",
-  },
-  { src: "/assets/images/home/partners/client14.svg", alt: "Proofpoint" },
-  {
-    src: "/assets/images/home/partners/client15.svg",
-    alt: "Ubiquiti Networks",
-  },
-  {
-    src: "/assets/images/home/partners/client016.svg",
-    alt: "Acronis Gold Service Provider",
-  },
-  {
-    src: "/assets/images/home/partners/client017.svg",
-    alt: "Huawei Authorized Enterprise Partner",
-  },
-  { src: "/assets/images/home/partners/client18.svg", alt: "Hikvision" },
-  { src: "/assets/images/home/partners/client19.svg", alt: "Cisco" },
-];
+ 
 export const ClienteleData = {
-  tag: " clientele",
+  tag: " clients",
   heading: "Trusted by Organizations \n Across the UAE  ",
   highlightLast: 3,
+  subhead:"Our clients include organisations in government, real estate and development, automotive, luxury hospitality And many more."
 };
 export const logosData = [
   { src: "/assets/images/home/org/org1.svg", alt: "Emaar" },
@@ -304,8 +197,202 @@ export const KnowledgeData = {
   ],
 };
 export const ctaData = {
-  title: "Let’s Build a Smarter, More Secure \nTechnology Environment.",
-  btntext: "Talk to an IT Consultant",
-  icon: "/assets/images/icons/fullarrow.svg",
-  link: "#",
+  tag: "Contact",
+  heading: "Tell us what \nyou're working on",
+  highlightLast: 7,
+  text: "Share what you know so far, even if the scope isn't defined yet.",
+  steps: [
+    "Send the form. A few lines about your sites or systems are enough.",
+    "A specialist for the relevant area reviews your enquiry.",
+    "We contact you to suggest next steps, such as a call or an assessment.",
+  ],
+  image: "/assets/images/home/cta.jpg",
+  form: {
+    title: "Send an enquiry",
+    sub: "Fields marked * are required.",
+    serviceLabel: "Service",
+    servicePlaceholder: "Choose an option",
+    services: [
+      "Managed IT",
+      "Cloud & AI",
+      "Cybersecurity",
+      "IT Infrastructure",
+      "Audio Visual",
+      "ELV & Surveillance",
+      "Not sure yet",
+    ],
+    serviceHelp:
+      'Not sure which service you need? Choose "Not sure yet" and a specialist will review your enquiry and suggest next steps.',
+    messageLabel: "Message",
+    messagePlaceholder: "Sites, systems, timeline or the problem you want to solve",
+    submitText: "Contact Us",
+    note: "We only use your details to reply to this enquiry.",
+    doneText: "Thank you. A GS IT specialist will review your enquiry and contact you shortly.",
+  },
+};
+export const gsitApproachData = {
+  tag: "The GS IT Approach",
+  heading: "Technical depth.\nHuman accountability.",
+  highlightLast: 2,
+  subhead:
+    "Good technology starts with understanding your business. We bring the right expertise to the table and stay involved beyond installation.",
+  button: { text: "Get To Know GS IT", href: "/about-us" },
+  items: [
+    {
+      icon: "MessageSquare",
+      title: "Understand before we recommend.",
+      description:
+        "Your environment, users and priorities shape the solution. We start by asking the right questions.",
+    },
+    {
+      icon: "Network",
+      title: "Design for the whole environment.",
+      description:
+        "Infrastructure, security and workplace systems work best when the connections between them are considered.",
+    },
+    {
+      icon: "Headset",
+      title: "Stay accountable after delivery.",
+      description:
+        "Clear handover, ongoing support and a team you can return to as your needs evolve.",
+    },
+  ],
+  partnersTag: "Technology Partners",
+  partners: [ 
+
+    {  src: "/assets/images/home/partners/client01.svg", alt: "Sophos MSP Partner", width: 88, height: 80 }, 
+  { src: "/assets/images/home/partners/client2.svg", alt: "Mimecast",width: 88, height: 80  },
+  {
+    src: "/assets/images/home/partners/client03.svg",alt: "Gold Microsoft Partner",width: 88, height: 80 },  
+  {
+    src: "/assets/images/home/partners/client04.svg",alt: "Dell Technologies Partner",width: 88, height: 80
+  },
+  { src: "/assets/images/home/partners/client5.svg", alt: "CrowdStrike", width: 88, height: 80 },
+  { src: "/assets/images/home/partners/client6.svg", alt: "Logitech", width: 88, height: 80 },
+  { src: "/assets/images/home/partners/client7.svg", alt: "Yealink", width: 88, height: 80 },
+  { src: "/assets/images/home/partners/client8.svg", alt: "Pelco", width: 88, height: 80 },
+  {
+    src: "/assets/images/home/partners/client009.svg",alt: "Fortinet Engage Partner Specialization: Secure Networking Firewall", width: 88,   height: 80
+  },
+  { src: "/assets/images/home/partners/client10.svg", alt: "Bose", width: 88, height: 80 },
+  { src: "/assets/images/home/partners/client12.svg", alt: "Barco", width: 88, height: 80 },
+  {
+    src: "/assets/images/home/partners/client013.svg",
+    alt: "Hewlett Packard Enterprise",    width: 88,    height: 80
+  },
+  { src: "/assets/images/home/partners/client14.svg", alt: "Proofpoint", width: 88, height: 80 },
+  {
+    src: "/assets/images/home/partners/client15.svg",    alt: "Ubiquiti Networks",    width: 88,    height: 80
+  },
+  {
+    src: "/assets/images/home/partners/client016.svg", alt: "Acronis Gold Service Provider",width: 88,height: 80
+  },
+  {
+    src: "/assets/images/home/partners/client017.svg", alt: "Huawei Authorized Enterprise Partner",width: 88,height: 80
+  },
+  { src: "/assets/images/home/partners/client18.svg", alt: "Hikvision", width: 88, height: 80 },
+  { src: "/assets/images/home/partners/client19.svg", alt: "Cisco", width: 88, height: 80 },
+
+  
+  ],
+};
+
+export const whyOnePartnerData = {
+  tag: "Why One Partner",
+  heading: "Fewer vendors to manage,\none company accountable",
+  highlightLast: 3,
+  subhead:
+    "Choosing an IT solution provider in Dubai often means approving separate firms for the network, cameras and meeting rooms. With GS IT, one company designs those systems to work together and answers for all of them.",
+  cards: [
+    {
+      icon: "ShieldCheck",
+      title: "One point of accountability",
+      description:
+        "When a fault crosses systems, such as a camera that drops off the network, you report it once. GS IT traces it across the network and the CCTV system.",
+      highlight: "Less time spent working out whose system failed.",
+    },
+    {
+      icon: "ClipboardCheck",
+      title: "Fewer suppliers to approve",
+      description:
+        "Your organisation approves one supplier for IT, security and AV work, so supplier onboarding, document checks and contract reviews happen once.",
+      highlight: "Less procurement and contract admin.",
+    },
+    {
+      icon: "HandCoins",
+      title: "Lower total cost of ownership",
+      description:
+        "Cabling, network capacity and racks are planned once for IT, CCTV and AV, which avoids duplicate infrastructure and rework later. A combined AMC can then cover IT, AV and CCTV under one maintenance contract.",
+      highlight: "Support costs you can plan for each year.",
+    },
+  ],
+  footer: {
+    title: "Specialist teams for each discipline",
+    description:
+      "Network, security, cloud, AV and ELV projects are handled by separate specialist teams, each with its own certifications. GS IT stays accountable for the whole scope.",
+  },
+  
+};
+
+export const quoteFactors = { 
+    "tag": "How we work",
+    "heading": "How a project runs, \n from assessment to support",
+    "highlightLast": 4,
+    "subhead": "Each stage ends with a clear output, from the first assessment to a documented handover.",
+    "items": [
+      {
+        "title": "Assess",
+        "description": "We review your sites, current systems and requirements, then agree the scope with your team."
+      },
+      {
+        "title": "Design",
+        "description": "We design the solution and send a proposal with the design, bill of materials, timeline and quote. Work starts once you approve it."
+      }, 
+      {
+        "title": "Deploy",
+        "description": "Specialist teams install, configure and test each system, then hand it over with documentation."
+      }, 
+      {
+        "title": "Support",
+        "description": "After handover, we maintain and support the systems under an AMC or managed service plan, if you choose one."
+      },  
+    ],
+    "note": ""
+  };
+export const faqHeaderData = {
+  tag: "FAQ",
+  heading: "Questions about working with GS IT",
+  highlightLast: 4,
+  faqData: [
+    {
+      question: "Can one company really cover IT, AV and physical security?",
+      answer:
+        "Yes, through separate specialist teams. AVIXA-certified engineers (CTS, ANP) design AV systems, CCTV installation is SIRA-approved, and network, security and cloud work each have their own team. GS IT manages the whole scope, so you deal with one company from assessment to support.",
+    },
+    {
+      question: "How is pricing structured?",
+      answer:
+        "We don't publish prices, because scope differs from site to site. Projects are quoted after an assessment, in a proposal that sets out the design, bill of materials, timeline and quote. Ongoing support is priced as an annual maintenance contract (AMC) or a managed service plan, based on the systems and response times it covers.",
+    },
+    {
+      question: "What do your contracts and warranties cover?",
+      answer:
+        "Your agreement lists the scope of work, the response times that apply and the warranty terms. Equipment we supply carries the manufacturer's warranty, and any warranty on GS IT's own workmanship is written into the same agreement.",
+    },
+    {
+      question: "How do you handle security and compliance requirements?",
+      answer:
+        "We configure systems to the security and regulatory requirements you give us, and document what we install. GS IT is a Microsoft Solutions Partner for Security, a Fortinet Authorized Partner and a Sophos Gold Partner, and our CCTV installation is SIRA-approved. Responsibility for compliance stays with your organisation.",
+    },
+    {
+      question: "What happens if a critical system fails outside office hours?",
+      answer:
+        "Remote support is available 24/7, so you can report a fault at any time. Clients on a GS IT AMC get a 10-minute remote response on critical issues, and managed service plans include 24/7 security monitoring. Whether an engineer comes on site, and when, depends on the terms in your agreement.",
+    },
+    {
+      question: "Which cloud platforms do you work with?",
+      answer:
+        "Microsoft only. We license, migrate, secure and manage Microsoft 365 and Azure, and roll out Microsoft Copilot. We don't deliver AWS, Google Cloud or Oracle Cloud projects.",
+    },
+  ],
 };

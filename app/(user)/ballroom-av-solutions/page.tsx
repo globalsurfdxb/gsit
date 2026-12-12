@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import Index from "@/app/components/BallroomAvSolutions/Index";
 
 export const metadata: Metadata = {
-    title: "Immersive Room Solutions Solutions Dubai",
+    title: "Ballroom AV Solutions in Dubai | GS IT",
     description:
-        "Immersive Room Solutions solutions in Dubai from GS IT. We design, install and support townhall audio, displays, cameras and streaming so every office hears and sees leadership clearly.",
+        "Ballroom AV solutions in Dubai from GS IT: LED screens, projection, zoned speech-first audio and room combining for galas, banquets and formal events.",
 };
 
 const page = async () => {

@@ -14,7 +14,16 @@ export interface ServiceItem {
   link?: TextLink; // the card's own page: links the title and adds e.g. "Learn more" at the bottom
   moreLinks?: TextLink[]; // small arrow links at the bottom of the card, e.g. related pages
   cost?: { label: string; text: string }; // line under a rule at the bottom, e.g. "What it means day to day: ..."
+  badge?: { text: string; tone?: "neutral" | "blue" | "green" }; // small status pill at the bottom, e.g. "Usually included"
+  kicker?: string; // small uppercase line above the icon, e.g. "AI features"
+  dark?: boolean; // navy card, e.g. the lead card of a row or a closing call to action
 }
+
+const BADGE = {
+  neutral: "bg-[#f1f2f5] text-paragraph",
+  blue: "bg-[#eaf1fd] text-primary",
+  green: "bg-[#e7f6ec] text-[#0a7a1e]",
+};
 
 export interface TextLink {
   text: string;
@@ -61,16 +70,23 @@ function linkify(text: string, links?: TextLink[]): ReactNode {
 export function ServiceCard({ item, tint }: { item: ServiceItem; tint?: boolean }) {
   return (
     <article
-      className={`flex min-w-0 flex-col gap-3.5 rounded-2xl border border-[#efefef] p-6 transition-colors duration-300 ${
-        tint ? "bg-[#fafafd]" : "bg-[#fcfcfc]"
+      className={`flex min-w-0 flex-col gap-3.5 rounded-2xl border p-4 lg:p-6 transition-colors duration-300 ${
+        item.dark
+          ? "border-transparent bg-[linear-gradient(143.49deg,#1a2e6e_3.29%,#4578ff_94.24%)] text-white"
+          : `border-[#efefef] ${tint ? "bg-[#fafafd]" : "bg-[#fcfcfc]"}`
       }`}
     >
+      {item.kicker && <span className={`text-[13px] uppercase tracking-[0.06em] ${item.dark ? "text-white/75" : "text-paragraph"}`}>{item.kicker}</span>}
       {item.icon && (
-        <span className="grid size-11 place-items-center rounded-lg border border-[#ebf2fd] bg-[#eef5ff] text-primary">
-          <LucideIcon name={item.icon} className="size-5.5 text-primary" strokeWidth={1} />
+        <span
+          className={`grid size-11 place-items-center rounded-lg border ${
+            item.dark ? "border-white/10 bg-white/14 text-white" : "border-[#ebf2fd] bg-[#eef5ff] text-primary"
+          }`}
+        >
+          <LucideIcon name={item.icon} className={`size-5.5 ${item.dark ? "text-white" : "text-primary"}`} strokeWidth={1} />
         </span>
       )}
-      <h3 className="text-[20px] font-medium leading-[1.35] tracking-[-0.03em] text-[#111]">
+      <h3 className={`text-[20px] font-medium leading-[1.35] tracking-[-0.03em] ${item.dark ? "text-white" : "text-[#111]"}`}>
         {item.link ? (
           <Link href={item.link.href} className="transition-colors hover:text-primary">
             {item.title}
@@ -79,16 +95,22 @@ export function ServiceCard({ item, tint }: { item: ServiceItem; tint?: boolean 
           item.title
         )}
       </h3>
-      <p className="text-16 text-paragraph">{linkify(item.description, item.links)}</p>
+      <p className={`text-18 ${item.dark ? "text-white/80" : "text-paragraph"}`}>{linkify(item.description, item.links)}</p>
+      {item.badge && (
+        <span className={`mt-auto inline-flex items-center gap-1.5 self-start rounded-full px-3 py-1 text-[13px] font-medium ${item.dark ? "bg-white/14 text-white" : BADGE[item.badge.tone ?? "neutral"]}`}>
+          <i aria-hidden="true" className="size-1.5 rounded-full bg-current" />
+          {item.badge.text}
+        </span>
+      )}
       {item.cost && (
-        <p className="mt-auto border-t border-[#e3e8f0] pt-3 text-[14.5px] text-paragraph">
+        <p className="mt-auto border-t border-[#e3e8f0] pt-3 text-16 text-paragraph">
           <b className="font-medium text-[#111]">{item.cost.label}</b> {item.cost.text}
         </p>
       )}
       {item.link && (
         <Link
           href={item.link.href}
-          className="group/more mt-auto inline-flex items-center gap-1.5 self-start pt-1 text-16 font-medium text-primary hover:underline"
+          className={`group/more mt-auto inline-flex items-center gap-1.5 self-start pt-1 text-18 font-medium hover:underline ${item.dark ? "text-white" : "text-primary"}`}
         >
           {item.link.text}
           <ArrowRight aria-hidden="true" strokeWidth={1} className="size-4 transition-transform duration-300 group-hover/more:translate-x-1" />
@@ -139,21 +161,21 @@ export default function ServicesGrid({ data, variant, subtitleClass, columns = 4
 
         {data.platforms && (
           <div className="mt-5 grid gap-4 rounded-2xl bg-linear-to-r from-[#eef4fd] to-[#eaf1fc] p-5 lg:grid-cols-[260px_1fr] lg:items-center lg:px-7 lg:py-6">
-            <p className="text-16 text-paragraph">
+            <p className="text-18 text-paragraph">
               {data.platforms.strong && <strong className="font-medium text-[#111]">{data.platforms.strong} </strong>}
               {linkify(data.platforms.text, data.platforms.links)}
             </p>
             <div className="flex flex-wrap gap-2.5">
               {data.platforms.chips.map((c) =>
                 typeof c === "string" ? (
-                  <span key={c} className="rounded-lg bg-white px-4 py-2.5 text-16 font-medium tracking-[-0.01em] text-[#111]">
+                  <span key={c} className="rounded-lg bg-white px-4 py-2.5 text-18 font-medium tracking-[-0.01em] text-[#111]">
                     {c}
                   </span>
                 ) : (
                   <Link
                     key={c.href}
                     href={c.href}
-                    className="rounded-lg border border-transparent bg-white px-4 py-2.5 text-16 font-medium tracking-[-0.01em] text-primary transition-colors duration-300 hover:border-primary"
+                    className="rounded-lg border border-transparent bg-white px-4 py-2.5 text-18 font-medium tracking-[-0.01em] text-primary transition-colors duration-300 hover:border-primary"
                   >
                     {c.text}
                   </Link>

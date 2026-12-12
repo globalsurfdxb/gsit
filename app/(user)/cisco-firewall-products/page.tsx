@@ -3,9 +3,9 @@ import type { Metadata } from "next";
 import Index from "../../components/CiscoFirewallProducts/Index";
 
 export const metadata: Metadata = {
-    title: "Yealink Video Conferencing Solutions in Dubai | GS IT",
+    title: "Cisco Firewall Solutions in Dubai | GS IT",
     description:
-        "Yealink video conferencing in Dubai: MeetingBars, Teams Rooms and Zoom Rooms kits, USB cameras and displays. Supplied, installed and supported by GS IT, a Yealink Gold partner.",
+        "Cisco Secure Firewall appliances in Dubai with intrusion prevention, application control and VPN in one device. Sized, installed and supported by GS IT.",
      
 };
 

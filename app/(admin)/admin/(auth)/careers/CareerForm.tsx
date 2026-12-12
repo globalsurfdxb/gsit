@@ -18,7 +18,7 @@ import ReorderableList from "../services/ReorderableList";
 import SortableCard from "../services/SortableCard";
 import { CAREER_STATUS_LABELS, type CareerStatus } from "./types";
 
-export const DEFAULT_NOTE = "NB: Proceed to apply if the above job description matches with your profile.";
+export const DEFAULT_NOTE = "NB: Apply if this description matches your experience.";
 
 const defaultSeo: SeoFormValues = {
   metaTitle: "",

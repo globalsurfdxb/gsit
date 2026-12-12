@@ -1,9 +1,22 @@
+// GS IT has delivered in the UAE since 2013. Years in business counts 2013 as year one
+// (14 in 2026) and goes up by one each January.
+export const FOUNDED_YEAR = 2013;
+
 export const portfolioData = {
-  years: "14",
+  years: String(new Date().getFullYear() - FOUNDED_YEAR + 1),
   clients: "1500",
   employees: "150",
   projects: "4500",
   google_score: "4.8",
+};
+
+// The same counts with thousands separators, for use in text: `${portfolioFormatted.clients}+ clients` → "1,500+ clients".
+// JSON data files use the {clients_formatted}, {employees_formatted} and {projects_formatted} tokens instead.
+const withCommas = (n: string) => Number(n).toLocaleString("en-US");
+export const portfolioFormatted = {
+  clients: withCommas(portfolioData.clients),
+  employees: withCommas(portfolioData.employees),
+  projects: withCommas(portfolioData.projects),
 };
 
 // GS IT contact details used across pages. Change the number here and every page follows.
@@ -156,10 +169,10 @@ export const partnersData = [
 ];
 export const IndustriesHeaderData = {
   tag: "Industries we serve",
-  heading: "IT AMC for \nEvery Sector in Dubai",
+  heading: "IT That Understands {{Your Sector}}",
   highlightLast: 4,
   subhead:
-    "As an active presence on the ground, we know the IT realities of Dubai's key industries including compliance pressures, operational demands, and the things that cannot go wrong.",
+    "As an active presence on the ground, we know the IT realities of Dubai's key industries including compliance pressures, operational demands, and the things that can't go wrong.",
   data: [
     {
       icon: "Landmark",
@@ -206,7 +219,7 @@ export const IndustriesHeaderData = {
   ],
   industryCTA: {
     title: "Your Industry",
-    description: `Do not see yours? ${portfolioData.clients}+ clients across all sectors, we have got you covered.`,
+    description: `Don't you see yours ? ${portfolioData.clients}+ clients across every sector. Let's talk`,
     href: "/contact-it-services-dubai",
   },
 };

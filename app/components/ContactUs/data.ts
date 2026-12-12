@@ -7,7 +7,7 @@ export const PAGE_PATH = "/contact-it-services-dubai";
 export const seo = {
   title: "Contact GS IT in Dubai | IT, AV & Security Services",
   description:
-    "Contact GS IT in Dubai Silicon Oasis. Call +971 4 578 6518 or send an enquiry, and a specialist for your network, AV or security project will call you back.",
+    `Contact GS IT in Dubai Silicon Oasis. Call ${contactData.phone} or send an enquiry, and a specialist for your network, AV or security project will call you back.`,
 };
 
 export const intro = {

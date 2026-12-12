@@ -1,3 +1,5 @@
+// Shared GS IT phone number; this file has its own local contactData section
+import { contactData as siteContact } from "@/app/components/common/data";
 import type { FeatureItem as HeroData } from "@/app/components/common/Banner/BannerMain";
 import type { TestimonialItem } from "@/app/components/CablingServicePage/types";
 
@@ -408,8 +410,8 @@ export const cableRearrangementData = {
     image: "/assets/images/cabling/rearrange-cable-footer.jpg",
     imageAlt: "Network cabling inside a server room",
     ...contactData,
-    phone: "+971 4 578 6518",
-    phoneHref: "tel:+97145786518",
+    phone: siteContact.phone,
+    phoneHref: siteContact.phoneHref,
     formTitle: "What do you need?",
     formSubtitle: "Lets discuss your IT support needs",
     messageLabel: "Tell us more",

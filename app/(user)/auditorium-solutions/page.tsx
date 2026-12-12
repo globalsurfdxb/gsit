@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import Index from "@/app/components/AuditoriumAvSolutions/Index";
 
 export const metadata: Metadata = {
-    title: "Auditorium Solutions Solutions Dubai",
+    title: "Auditorium AV Solutions in Dubai | GS IT",
     description:
-        "Auditorium Solutions solutions in Dubai from GS IT.",
+        "Auditorium AV solutions in Dubai from GS IT. Sound, displays, cameras, streaming and stage control sized to your seating, so every seat hears and sees clearly.",
 };
 
 const page = async () => {

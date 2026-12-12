@@ -160,7 +160,7 @@
   },
   "reviewsData": {
     "tag": "Client Reviews",
-    "heading": "Trusted by 1,500+ UAE Clients, \n From Classrooms to Boardrooms",
+    "heading": "Trusted by {clients_formatted}+ UAE Clients, \n From Classrooms to Boardrooms",
     "highlightLast": 4,
     "subhead": "Clear timelines and a smooth handover are what schools mention most about our AV solutions for education.",
     "feature": {

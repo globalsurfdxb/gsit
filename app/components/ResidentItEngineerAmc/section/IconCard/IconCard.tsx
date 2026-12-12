@@ -1,4 +1,5 @@
 "use client"
+import { portfolioFormatted } from "@/app/components/common/data";
 import BoxwithArrow from "./BoxwithArrow";
 import SectionHeader from "@/app/components/common/Heading/SectionHeader";
  
@@ -71,7 +72,7 @@ export default function IconCard({
             {data.cta && (  <Cta items={data.cta} classcta="mt-52"/>
                             )}
                             {footertext && (
-                            <p className="text-18 text-paragraph mt-52">Trusted by 1,500+ UAE organizations to run their whole estate.</p>
+                            <p className="text-18 text-paragraph mt-52">Trusted by {portfolioFormatted.clients}+ UAE organizations to run their whole estate.</p>
                             )}
       </div>
     </section>

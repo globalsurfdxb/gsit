@@ -129,6 +129,15 @@ export const solutionsMenu = {
           ],
         },
         {
+          label: "Network & Application Security",
+          items: [
+            { label: "Next-Generation Firewall", href: "/next-generation-firewall" },
+            { label: "Cloud Firewall", href: "/cloud-firewall" },
+            { label: "Web Application Firewall", href: "/web-application-firewall-dubai" },
+            { label: "AI Application Security", href: "/ai-application-security-dubai" },
+          ],
+        },
+        {
           label: "Protection",
           items: [
             { label: "Endpoint Security", href: "/endpoint-security" },
@@ -172,6 +181,7 @@ export const solutionsMenu = {
             { label: "Structured Cabling", href: "/structured-cabling" },
             { label: "Server & Storage", href: "/server-and-storage" },
             { label: "NAS Storage", href: "/nas-storage" },
+            { label: "Synchronized Data Storage", href: "/synchronized-data-storage" },
           ],
         },
         {
@@ -206,6 +216,7 @@ export const solutionsMenu = {
             { label: "Auditorium Solutions", href: "/auditorium-solutions" },
             { label: "Ballroom AV", href: "/ballroom-av-solutions" },
             { label: "Townhall Solutions", href: "/townhall-solutions" },
+            { label: "Professional Audio & PA", href: "/professional-audio-pa-systems" },
             { label: "Command & Control Centres", href: "/command-and-control-center-solutions" },
             { label: "Video Walls", href: "/videowall-solutions" },
             { label: "Immersive Rooms", href: "/immersive-room-solutions" },

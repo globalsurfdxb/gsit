@@ -1,3 +1,4 @@
+import { portfolioData, portfolioFormatted } from "@/app/components/common/data";
 // Generated from the Microsoft pages handoff (a131-gsit-microsoft-pages), word for word.
 import type { MicrosoftPageData } from "../types";
 
@@ -5,9 +6,9 @@ export const page: MicrosoftPageData = {
   slug: "microsoft-365",
   seo: {
     title: "Microsoft 365 in Dubai | Plans, Licensing and Setup | GS IT",
-    description: "Microsoft 365 Business, Enterprise and Frontline plans in Dubai, with licensing, migration and support from GS IT, trusted by 1,500+ UAE businesses.",
+    description: `Microsoft 365 Business, Enterprise and Frontline plans in Dubai, with licensing, migration and support from GS IT, trusted by ${portfolioFormatted.clients}+ UAE businesses.`,
     ogTitle: "Microsoft 365 in Dubai | GS IT",
-    ogDescription: "Microsoft 365 Business, Enterprise and Frontline plans in Dubai, with licensing, migration and support from GS IT, trusted by 1,500+ UAE businesses.",
+    ogDescription: `Microsoft 365 Business, Enterprise and Frontline plans in Dubai, with licensing, migration and support from GS IT, trusted by ${portfolioFormatted.clients}+ UAE businesses.`,
     image: "/assets/images/microsoft/microsoft-365-copilot-app.webp"
   },
   jsonLd: [
@@ -675,7 +676,7 @@ export const page: MicrosoftPageData = {
     note: "Clicked Ask about it on a plan? The form is already filled in with what you picked.",
     glance: {
       strong: "Microsoft partner in Dubai",
-      text: "· 1,500+ UAE clients · 14+ years. See every Microsoft product we supply on our Microsoft partner page.",
+      text: `· ${portfolioFormatted.clients}+ UAE clients · ${portfolioData.years}+ years. See every Microsoft product we supply on our Microsoft partner page.`,
       links: [
         {
           text: "Microsoft partner page",

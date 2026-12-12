@@ -1,4 +1,8 @@
 /* eslint-disable @next/next/no-img-element */
+import Link from "next/link";
+import { ArrowRight } from "lucide-react";
+import CustomButton from "@/app/components/common/CustomButton";
+import { Linked } from "@/app/components/common/TextLinks";
 import SectionHeader from "@/app/components/common/Heading/SectionHeader";
 import LucideIcon from "@/app/components/common/LucideIcon";
 
@@ -17,7 +21,12 @@ export interface BentoTile {
   icon?: string; // lucide name or raw SVG markup, shown in a square at the top left
   label?: string; // small uppercase pill at the top right, e.g. "Threat 01"
   list?: string[]; // ticked lines under the text
-  tall?: boolean; // "side" layout: this tile runs down the third column
+  tall?: boolean; // "side" layout: this tile runs down the third column ("side4": the fourth)
+  links?: { text: string; href?: string }[]; // phrases in the text that link to another page
+  button?: { text: string; href: string }; // button at the bottom of the tile
+  textAfterList?: boolean; // the text follows the ticked list, e.g. "If you answered yes…" under a quick check
+  href?: string; // the whole tile links here (its title is the link), e.g. "Your Industry" → the enquiry form
+  link?: { text: string; href: string }; // text link with an arrow under the list, e.g. "Compare SD-WAN platforms"
 }
 
 export interface BentoData {
@@ -29,19 +38,22 @@ export interface BentoData {
   // "four": four tiles, the first spanning two rows and the last two columns (e.g. Synology partner page)
   // "five": five tiles, the first spanning two rows beside a 2×2 grid (e.g. AV consulting page)
   // "side": tiles three to a row, the tall tile filling the third column of the first two rows (e.g. email security)
-  layout?: "four" | "five" | "side";
+  // "row": equal tiles four to a row (e.g. "Why GS IT", the first tile dark)
+  // "side4": tiles three to a row beside a tall tile in the fourth column (e.g. AI application security)
+  layout?: "four" | "five" | "side" | "side4" | "row";
 }
 
 interface Props {
   data: BentoData;
   variant: "default" | "defaultBorder" | "subtitle" | "subtitleBorder";
   subtitleClass?: string;
+  children?: React.ReactNode; // extra content under the grid, e.g. a call-to-action band
 }
 
 const LIGHT = "bg-[#f6fbff]";
 const DARK = "bg-linear-[143.49deg,#1a2e6e_3.29%,#2f5fd6_94.24%]";
 
-export default function OverviewBento({ data, variant, subtitleClass }: Props) {
+export default function OverviewBento({ data, variant, subtitleClass, children }: Props) {
   return (
     <section className="bg-white py-82 rounded-2xl">
       <div className="container">
@@ -53,13 +65,26 @@ export default function OverviewBento({ data, variant, subtitleClass }: Props) {
               ? "md:grid-cols-2 lg:grid-cols-[1.1fr_1fr_1fr] lg:auto-rows-[minmax(230px,auto)]"
               : data.layout === "side"
                 ? "md:grid-cols-2 md:gap-6 lg:grid-cols-3"
-                : "lg:grid-cols-[1.25fr_1fr_1fr] lg:auto-rows-[minmax(300px,auto)]"
+                : data.layout === "side4"
+                  ? "md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4"
+                  : data.layout === "row"
+                    ? "md:grid-cols-2 xl:grid-cols-4"
+                    : "lg:grid-cols-[1.25fr_1fr_1fr] lg:auto-rows-[minmax(300px,auto)]"
           }`}
         >
           {data.data.map((tile, i) => {
             const isPhoto = tile.variant === "photo";
             const isDark = tile.variant === "dark";
             const last = i === data.data.length - 1;
+            const paragraphs = (
+                  <div className={`flex flex-col gap-3 `}>
+                    {tile.text.map((t, j) => (
+                    <p key={j} className={`text-18 ${isDark ? "text-white/80" : "text-paragraphlte"}`}>
+                      {tile.links ? <Linked value={{ text: t, links: tile.links }} className={isDark ? "text-white underline underline-offset-[3px]" : undefined} /> : t}
+                    </p>
+                  ))}
+                  </div>
+            );
             const span =
               data.layout === "four"
                 ? i === 0 ? "lg:row-span-2" : last ? "lg:col-span-2" : ""
@@ -67,12 +92,14 @@ export default function OverviewBento({ data, variant, subtitleClass }: Props) {
                   ? i === 0 ? "md:col-span-2 lg:col-span-1 lg:row-span-2" : ""
                   : data.layout === "side" && tile.tall
                     ? "md:col-span-2 lg:col-span-1 lg:col-start-3 lg:row-span-2 lg:row-start-1"
-                    : "";
+                    : data.layout === "side4" && tile.tall
+                      ? "md:col-span-2 lg:col-span-3 xl:col-span-1 xl:col-start-4 xl:row-span-2 xl:row-start-1"
+                      : "";
 
             return (
               <article
                 key={i}
-                className={`min-w-0 rounded-2xl ${span} ${
+                className={`min-w-0 rounded-2xl ${tile.href ? "relative" : ""} ${span} ${
                   isPhoto
                     ? "overflow-hidden border border-[#efefef] bg-white"
                     : `flex flex-col justify-between gap-5 p-6 ${isDark ? DARK : LIGHT}`
@@ -83,7 +110,7 @@ export default function OverviewBento({ data, variant, subtitleClass }: Props) {
                     src={tile.image}
                     alt={tile.alt ?? ""}
                     loading="lazy"
-                    className="aspect-[372/300] w-full object-cover"
+                    className={`aspect-[372/300] w-full object-cover ${data.layout === "five" ? "lg:aspect-auto lg:h-full" : ""}`}
                   />
                 )}
 
@@ -130,16 +157,16 @@ export default function OverviewBento({ data, variant, subtitleClass }: Props) {
                       isDark ? "text-white" : "text-[#111]"
                     }`}
                   >
-                    {tile.title}
+                    {tile.href ? (
+                      <Link href={tile.href} className="after:absolute after:inset-0 after:rounded-2xl">
+                        {tile.title}
+                      </Link>
+                    ) : (
+                      tile.title
+                    )}
                     <span className={`block ${isDark ? "opacity-70" : "opacity-50"}`}>{tile.dim}</span>
                   </h3>
-                  <div className={`flex flex-col gap-3 `}>
-                    {tile.text.map((t, j) => (
-                    <p key={j} className={`text-16 ${isDark ? "text-white/80" : "text-paragraphlte"}`}>
-                      {t}
-                    </p>
-                  ))}
-                  </div>
+                  {!tile.textAfterList && paragraphs}
                   {tile.list && (
                     <ul className="mt-2.5 flex list-none flex-col gap-2.5 p-0">
                       {tile.list.map((l) => (
@@ -153,6 +180,16 @@ export default function OverviewBento({ data, variant, subtitleClass }: Props) {
                       ))}
                     </ul>
                   )}
+                  {tile.link && (
+                    <Link
+                      href={tile.link.href}
+                      className={`group/more inline-flex items-center gap-1.5 self-start pt-1.5 text-[15px] font-medium hover:underline ${isDark ? "text-white" : "text-primary"}`}
+                    >
+                      {tile.link.text}
+                      <ArrowRight aria-hidden="true" strokeWidth={1.5} className="size-4 transition-transform duration-300 group-hover/more:translate-x-1" />
+                    </Link>
+                  )}
+                  {tile.textAfterList && paragraphs}
                   {tile.chips && (
                     <div className="flex flex-wrap gap-1.5">
                       {tile.chips.map((c) => (
@@ -161,6 +198,16 @@ export default function OverviewBento({ data, variant, subtitleClass }: Props) {
                         </span>
                       ))}
                     </div>
+                  )}
+                  {tile.button && (
+                    <CustomButton
+                      text={tile.button.text}
+                      href={tile.button.href}
+                      icon="/assets/images/icons/fullarrow.svg"
+                      bgButton={isDark ? "bg-white" : "bg-primary"}
+                      dark={!isDark}
+                      className="mt-4 self-start"
+                    />
                   )}
                   {tile.note && (
                     <p className={`mt-auto border-t pt-3.5 text-[14px] ${isDark ? "border-white/20 text-white/80" : "border-[#dde4f2] text-primary"}`}>
@@ -172,6 +219,7 @@ export default function OverviewBento({ data, variant, subtitleClass }: Props) {
             );
           })}
         </div>
+        {children}
       </div>
     </section>
   );

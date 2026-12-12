@@ -389,6 +389,6 @@ export const quoteData: QuoteData = {
     submitText: "Request a Quote",
     sendingText: "Sending…",
     doneText: "Thanks. We have received your request and will be in touch shortly.",
-    errorText: "Sorry, your request did not send. Please try again, or call us on +971 4 578 6518.",
+    errorText: `Sorry, your request did not send. Please try again, or call us on ${contactData.phone}.`,
   },
 };

@@ -37,7 +37,7 @@ export default function IndustriesWeServe({ data,subtitleClass,variant}: xtsProp
     <section className="bg-white py-82 rounded-2xl"> 
       <div className="container ">
          <SectionHeader data={data}  subtitleClass={subtitleClass}variant={variant} />
-           <GridFour industriesData={data.data} industryCTA={data.industryCTA} gap={true} heightclass="min-h-[196px] lg:min-h-[227px] xl:min-h-[286px]"/>
+           <GridFour industriesData={data.data} industryCTA={data.industryCTA} gap={true} heightclass=""/>
            {data.cta &&(
             <Cta items={data.cta} classcta="mt-4 lg:mt-7.5"/>
            )}

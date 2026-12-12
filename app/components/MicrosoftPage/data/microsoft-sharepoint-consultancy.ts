@@ -1,3 +1,4 @@
+import { portfolioData, portfolioFormatted } from "@/app/components/common/data";
 // Generated from the Microsoft pages handoff (a131-gsit-microsoft-pages), word for word.
 import type { MicrosoftPageData } from "../types";
 
@@ -146,7 +147,7 @@ export const page: MicrosoftPageData = {
         desc: "SharePoint services we deliver"
       },
       {
-        value: "14+ years",
+        value: `${portfolioData.years}+ years`,
         desc: "delivering IT in the UAE"
       }
     ]
@@ -447,7 +448,7 @@ export const page: MicrosoftPageData = {
     note: "Clicked a button elsewhere on this page? The form is already filled in with what you picked.",
     glance: {
       strong: "Microsoft partner in Dubai",
-      text: "· 1,500+ UAE clients · 14+ years. See every migration type on our Microsoft 365 migration page.",
+      text: `· ${portfolioFormatted.clients}+ UAE clients · ${portfolioData.years}+ years. See every migration type on our Microsoft 365 migration page.`,
       links: [
         {
           text: "Microsoft 365 migration page",

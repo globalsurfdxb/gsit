@@ -1,3 +1,4 @@
+import { contactData } from "@/app/components/common/data";
 import { DoorClosed, User } from "lucide-react";
 import { portfolioData, TrustedbyData as sharedTrustedbyData } from "../common/data";
 import { SITE } from "../common/site";
@@ -606,7 +607,7 @@ export const platformCompatibilityData = {
   heading: "Built for the Platforms {{You}} \n  {{Use Everyday}}",
   highlightLast: 4,
   paragraphs: [
-    "GS IT has been delivering interactive display solutions across Dubai and the UAE for 13 Years. Businesses searching for interactive screens in Dubai trust GS IT to transform their meeting rooms, training centers, boardrooms, and classrooms into environments built for real collaboration.",
+    `GS IT has been delivering interactive display solutions across Dubai and the UAE for ${portfolioData.years} Years. Businesses searching for interactive screens in Dubai trust GS IT to transform their meeting rooms, training centers, boardrooms, and classrooms into environments built for real collaboration.`,
     "Every interactive panel GS IT supply is a purpose-built professional tool. Unlike a consumer TV, an interactive flat panel display combines a high-resolution touch surface with built-in processing, integrated AV, and collaboration software all in a single device.",
   ],
   platforms: [
@@ -1093,7 +1094,7 @@ export const seo = {
         "We are a leading professional IT solutions company in Dubai, offering a wide range of IT services and solutions.",
       image: `${SITE}/images/logo.png`,
       url: `${SITE}/`,
-      telephone: "+971 4 578 6518",
+      telephone: contactData.phone,
       email: "hello@gs-it.ae",
       address: {
         "@type": "PostalAddress",
@@ -1126,7 +1127,7 @@ export const seo = {
       ],
       aggregateRating: {
         "@type": "AggregateRating",
-        ratingValue: 4.8,
+        ratingValue: Number(portfolioData.google_score),
         ratingCount: 82,
         reviewCount: 82,
       },
@@ -1170,7 +1171,7 @@ export const seo = {
         logo: `${SITE}/images/gsit-logo.svg`,
         description:
           "GS IT (Global Surf IT Infrastructure) provides IT infrastructure, audio visual, collaboration, and technology solutions for businesses in Dubai.",
-        telephone: "+971 4 578 6518",
+        telephone: contactData.phone,
         email: "support@gs-it.ae",
         address: {
           "@type": "PostalAddress",
@@ -1190,7 +1191,7 @@ export const seo = {
           "@type": "ContactPoint",
           name: "GS IT Support Contact Point",
           "@id": `${SITE}/contact-it-services-dubai#ContactPoint`,
-          telephone: "+971 4 578 6518",
+          telephone: contactData.phone,
           email: "support@gs-it.ae",
           availableLanguage: "English",
         },

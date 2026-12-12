@@ -1,3 +1,4 @@
+import { portfolioData, portfolioFormatted } from "@/app/components/common/data";
 import { enquiryHref, type EnquiryTabsData } from "@/app/components/common/Sections/enquiry";
 import type { TrustItem } from "@/app/components/SophosProduct/Sections/Trust";
 import type { CapabilitiesData } from "@/app/components/SophosProduct/Sections/Capabilities";
@@ -24,10 +25,10 @@ export const heroData: PartnerHeroData = {
   primary: { text: "Explore Sophos products", href: "#range" },
   secondary: { text: "Talk to a Sophos specialist", href: "#start" },
   stats: [
-    { value: "14+ years", label: "in the UAE" },
-    { value: "1,500+", label: "clients" },
+    { value: `${portfolioData.years}+ years`, label: "in the UAE" },
+    { value: `${portfolioFormatted.clients}+`, label: "clients" },
     { value: "150+", label: "specialists" },
-    { value: "4.8/5", label: "Google rating" },
+    { value: `${portfolioData.google_score}/5`, label: "Google rating" },
   ],
 };
 
@@ -210,11 +211,11 @@ export const whyGsitData: OverviewData = {
   highlightLast: 5,
   paragraphs: [
     "Sophos is one part of what we run for clients. GS IT also covers core IT, cabling, AV and cloud, so the team securing your network understands everything connected to it.",
-    "Our 150+ specialists support organizations including Dubai Municipality, Emaar and Nakheel, and clients rate us 4.8/5 on Google.",
+    `Our 150+ specialists support organizations including Dubai Municipality, Emaar and Nakheel, and clients rate us ${portfolioData.google_score}/5 on Google.`,
   ],
   facts: [
-    { value: "14+ years", label: "delivering IT in the UAE" },
-    { value: "1,500+", label: "clients across the UAE" },
+    { value: `${portfolioData.years}+ years`, label: "delivering IT in the UAE" },
+    { value: `${portfolioFormatted.clients}+`, label: "clients across the UAE" },
     { value: "98%", label: "client retention" },
     { value: "10 min", label: "remote critical response for AMC clients", dark: true },
   ],

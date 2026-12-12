@@ -1,3 +1,4 @@
+import { portfolioFormatted } from "@/app/components/common/data";
 import { portfolioData, contactData } from "../common/data";
 import type { CallbackFormData } from "../common/Banner/FooterCtaWithForm";
 
@@ -988,7 +989,7 @@ export const gettingStartedHeaderData = {
 };
 export const amcTestimonialsHeader = {
   tag: "Client Reviews",
-  heading: "Trusted by \n 1,500+ Dubai Businesses",
+  heading: `Trusted by \n ${portfolioFormatted.clients}+ Dubai Businesses`,
   highlightLast: 3,
 };
 

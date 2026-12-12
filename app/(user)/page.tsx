@@ -1,6 +1,7 @@
+import { portfolioData } from "@/app/components/common/data";
 import type { Metadata } from "next";
 import Index from "../components/home/Index";
-import { whatGsitData } from "../components/home/data";
+import { whatGsitData, faqHeaderData } from "../components/home/data";
 import { SITE } from "../components/common/site";
 import { footerData } from "@/public/data/data";
 
@@ -80,7 +81,7 @@ const jsonLd = {
             ],
             aggregateRating: {
                 "@type": "AggregateRating",
-                ratingValue: 4.8,
+                ratingValue: Number(portfolioData.google_score),
                 ratingCount: 77,
                 reviewCount: 77,
             },
@@ -118,6 +119,15 @@ const jsonLd = {
                     name: service.title,
                     description: service.description,
                 },
+            })),
+        },
+        {
+            "@type": "FAQPage",
+            "@id": `${SITE}/#faq`,
+            mainEntity: faqHeaderData.faqData.map((f) => ({
+                "@type": "Question",
+                name: f.question,
+                acceptedAnswer: { "@type": "Answer", text: f.answer },
             })),
         },
     ],

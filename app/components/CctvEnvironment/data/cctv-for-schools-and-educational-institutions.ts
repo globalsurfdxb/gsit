@@ -1,3 +1,4 @@
+import { contactData } from "@/app/components/common/data";
 import type { EnvPageData } from "../types";
 
 // Generated from the CCTV handoff page cctv-for-schools-and-educational-institutions.html
@@ -675,7 +676,7 @@ export const data: EnvPageData = {
     "tag": "FAQs",
     "heading": "School CCTV\n Questions",
     "highlightLast": 1,
-    "subhead": "Can’t find your question? Call +971 4 578 6518 or email hello@gs-it.ae.",
+    "subhead": `Can’t find your question? Call ${contactData.phone} or email hello@gs-it.ae.`,
     "faqData": [
       {
         "question": "Is CCTV a legal requirement for schools in Dubai?",

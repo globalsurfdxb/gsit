@@ -1,14 +1,16 @@
 import Banner from "./Sections/Banner";
-import CounterHome from "./Sections/CounterHome";
-import WhoWeAre from "./Sections/WhoWeAre";
+import CounterHome from "./Sections/CounterHome"; 
 import WhatWeDo from "./Sections/WhyGsit";
-import IndustriesWeServe from '@/app/components/common/IndustriesWeServe';
-import WhyGSIT from '@/app/components/common/IconCardGrid';
+import IndustriesWeServe from '@/app/components/common/IndustriesWeServe'; 
 import Testimonials from "../common/Testimonials";
 import KnowledgeInsights from "./Sections/KnowledgeInsights";
+import ApproachSection from "./Sections/ApproachSection";
+import WhyOnePartnerSection from "./Sections/WhyOnePartnerSection";
+import NumberedGrid, { type NumberedGridData } from "../CctvSolutions/sections/NumberedGrid";
 import Outcome from "./Sections/ImpactStats";
 import TechPartner from "@/app/components/common/PartnersSlider";
-import { servicesData, ImpactStatsData, bannerData, WhoWeAreData, whatGsitData, ctaData, ClienteleData, logosData, KnowledgeData, logoData, partnersData } from "./data";
+import FaqSection from "@/app/components/common/Faq/FaqSection";
+import { ImpactStatsData, bannerData, gsitApproachData, whyOnePartnerData, whatGsitData, ctaData, ClienteleData, logosData, KnowledgeData, quoteFactors, faqHeaderData } from "./data";
 import { statsData, testimonialsData, IndustriesHeaderData } from "@/app/components/common/data";
 
 
@@ -20,16 +22,18 @@ const Index = () => {
     <>
       <Banner data={bannerData} />
       <CounterHome data={statsData} />
-      <div id="whatwedo"> <WhatWeDo data={whatGsitData} variant={'defaultBorder'} subtitleClass="lg:max-w-[29ch]" /></div>
-      <WhoWeAre data={WhoWeAreData} />
-      <WhyGSIT data={servicesData} gridcount={3} iconbg={'bg-[#E8EDF6]'} variant={'default'} footertext={true} subtitleClass="lg:max-w-[32ch] xl:max-w-[38ch]" />
+       <TechPartner headerData={ClienteleData} variant={'default'} subtitleClass="lg:max-w-[32ch] xl:max-w-[45ch] " logo={logosData} />
+       <div id="whatwedo"> <WhatWeDo data={whatGsitData} variant={'defaultBorder'} subtitleClass="lg:max-w-[29ch]" /></div>
+       <ApproachSection data={gsitApproachData } variant="subtitleBorder" /> 
+      <WhyOnePartnerSection data={whyOnePartnerData} variant="subtitleBorder" />
       <IndustriesWeServe data={IndustriesHeaderData} variant={'subtitle'} subtitleClass="max-w-[74ch]" />
       <Outcome data={ImpactStatsData} variant={'default'} subtitleClass="lg:max-w-[36ch]" />
-      <TechPartner headerData={partnersData} variant={'subtitle'} logo={logoData} imgheight='h-[38px] lg:h-[50px] 2xl:h-[107px] 2xl:w-[190px]' />
-      <Testimonials data={testimonialsData.review} header={testimonialsData.Header} />
-      <TechPartner headerData={ClienteleData} variant={'subtitle'} logo={logosData} />
-      <div className="overflow-hidden"><KnowledgeInsights data={KnowledgeData} variant={'subtitle'} /></div>
+       <Testimonials data={testimonialsData.review} header={testimonialsData.Header} />
+           <NumberedGrid data={quoteFactors as NumberedGridData} gridClass="grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4"  variant="subtitle"/>
+    
+      <FaqSection faqHeaderData={faqHeaderData} faqData={faqHeaderData.faqData} variant={"default"} />
       <Cta data={ctaData} />
+      <div className="overflow-hidden"><KnowledgeInsights data={KnowledgeData} variant={'subtitle'} /></div>
     </>
   );
 };

@@ -42,7 +42,7 @@ export default function ProcedureSteps({ data, variant, subtitleClass, children,
                 {String(i + 1).padStart(2, "0")}
               </span>
               <h3 className="text-18 font-medium leading-[1.35] tracking-[-0.03em] text-[#111]">{step.title}</h3>
-              <p className="text-18 text-paragraph">{step.text}</p>
+              {step.text && <p className="text-18 text-paragraph">{step.text}</p>}
               {step.receive && (
                 <p className="mt-auto border-t border-[#e3e8f0] pt-3 text-[14px] text-paragraph">
                   <b className="font-medium text-[#111]">{step.receive.label}</b> {step.receive.text}

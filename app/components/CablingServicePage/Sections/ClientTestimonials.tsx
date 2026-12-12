@@ -1,4 +1,5 @@
 "use client";
+import { portfolioData } from "@/app/components/common/data";
 
 import Image from "next/image";
 import { useRef, useState, type ReactNode } from "react";
@@ -23,7 +24,7 @@ export interface ClientTestimonialsData {
 }
 
 const DEFAULT_METRICS: TestimonialMetric[] = [
-  { value: "4.8/5", label: "Google rating" },
+  { value: `${portfolioData.google_score}/5`, label: "Google rating" },
   { value: "98%", label: "Client Retention" },
   { value: "15-minute", label: "critical response under AMC" },
 ];

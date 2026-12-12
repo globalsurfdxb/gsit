@@ -1,3 +1,4 @@
+import { portfolioData } from "@/app/components/common/data";
 import type { Metadata } from "next";
 import Index from "../../components/ItAmcDubai/Index";
 import {
@@ -82,7 +83,7 @@ const jsonLd = {
             ],
             aggregateRating: {
                 "@type": "AggregateRating",
-                ratingValue: 4.8,
+                ratingValue: Number(portfolioData.google_score),
                 ratingCount: 81,
                 reviewCount: 81,
             },

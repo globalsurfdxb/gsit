@@ -1,3 +1,4 @@
+import { portfolioFormatted } from "@/app/components/common/data";
 import { icons } from "lucide-react";
 import { portfolioData } from "../common/data";
 
@@ -165,7 +166,7 @@ export const differenceData = {
   {
     scenario: "Experience and Scale ",
     without: "Smaller bench, limited history, and narrower delivery capability ",
-    with: `${portfolioData.years}+ years of experience, supporting 1,500+ UAE businesses with 150+ specialists`
+    with: `${portfolioData.years}+ years of experience, supporting ${portfolioFormatted.clients}+ UAE businesses with 150+ specialists`
   },  
 ]
 };

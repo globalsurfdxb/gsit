@@ -1,3 +1,4 @@
+import { portfolioFormatted } from "@/app/components/common/data";
 import { portfolioData } from "../common/data";
 export const bannerData = {
     backgroundImage: "/assets/images/network-infrastructure/banner.jpeg", 
@@ -225,11 +226,11 @@ export const partnersHeaderData = {
   tag: "Why Choose GS IT",
   heading: "What Sets Us Apart as a \n Network Solutions Provider ",
   highlightLast: 3,  
-  subhead: "GS IT takes end-to-end accountability for every network infrastructure solution under one written SLA, delivered by our own certified engineers. Here's why over 1,500 UAE businesses have chosen GS IT as their network solutions company and why they stay.",
+  subhead: `GS IT takes end-to-end accountability for every network infrastructure solution under one written SLA, delivered by our own certified engineers. Here's why over ${portfolioFormatted.clients} UAE businesses have chosen GS IT as their network solutions company and why they stay.`,
   whygs:[
   {
     "title": "Enterprise Deployment Experience",
-    "description": "Thirteen years of deploying complex network systems across fast-moving corporate environments within the UAE."
+    "description": `${portfolioData.years} years of deploying complex network systems across fast-moving corporate environments within the UAE.`
   }, 
   {
     "title": "UAE Standards-Aligned Deployment",

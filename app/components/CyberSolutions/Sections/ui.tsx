@@ -1,4 +1,6 @@
+import { Check } from "lucide-react";
 import LucideIcon from "@/app/components/common/LucideIcon";
+import SectionHeader from "@/app/components/common/Heading/SectionHeader";
 
 // Small pieces shared by the cybersecurity solution sections
 
@@ -49,5 +51,37 @@ export function Checklist({ items, className = "" }: { items: string[]; classNam
         </li>
       ))}
     </ul>
+  );
+}
+
+// Section shell for the network & application security sections: header with a rule, then the content
+export function Shell({
+  id,
+  head,
+  children,
+}: {
+  id?: string;
+  head: { tag: string; heading: string; highlightLast: number; subhead?: string };
+  children: React.ReactNode;
+}) {
+  return (
+    <section id={id} className="scroll-mt-8 rounded-2xl bg-white py-82">
+      <div className="container">
+        <SectionHeader data={head} variant="defaultBorder" subtitleClass="max-w-[52ch]" />
+        {children}
+      </div>
+    </section>
+  );
+}
+
+// Small ticked line, e.g. in option cards and checklists
+export function Tick({ children, dark, className = "" }: { children: React.ReactNode; dark?: boolean; className?: string }) {
+  return (
+    <li className={`flex items-start gap-2.5 text-18 ${dark ? "text-white/85" : "text-paragraph"} ${className}`}>
+      <span className={`mt-[3px] grid size-[18px] shrink-0 place-items-center rounded-full ${dark ? "bg-white/14 text-white" : "bg-[#eef5ff] text-primary"}`}>
+        <Check aria-hidden="true" strokeWidth={2.6} className="size-3" />
+      </span>
+      <span>{children}</span>
+    </li>
   );
 }

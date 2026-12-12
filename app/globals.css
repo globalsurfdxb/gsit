@@ -744,3 +744,13 @@ body {
     transition-duration: 0.01ms;
   }
 }
+/* Cloud firewall traffic-flow diagram (CyberSolutions/Sections/Diagram): a picked flow is drawn bold and moving, the rest fade */
+.cf-diagram .cf-flow { stroke: #114a9f; stroke-width: 2.2; opacity: .55; transition: opacity .3s, stroke-width .3s; }
+.cf-diagram .cf-flow-vpn { stroke-dasharray: 6 5; }
+.cf-diagram[data-active] .cf-flow { opacity: .1; }
+.cf-diagram[data-active="in"] .cf-flow[data-flow="in"],
+.cf-diagram[data-active="out"] .cf-flow[data-flow="out"],
+.cf-diagram[data-active="ew"] .cf-flow[data-flow="ew"],
+.cf-diagram[data-active="office"] .cf-flow[data-flow="office"] { opacity: 1; stroke-width: 3.4; stroke-dasharray: 9 6; animation: cf-run 1.1s linear infinite; }
+@keyframes cf-run { to { stroke-dashoffset: -15; } }
+@media (prefers-reduced-motion: reduce) { .cf-diagram[data-active] .cf-flow { animation: none !important; } }

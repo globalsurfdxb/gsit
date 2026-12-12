@@ -646,7 +646,7 @@ export const endpointSecurity: CyberSolutionPage = {
         height: 41,
       },
       image: `${SITE}/assets/images/logo.svg`,
-      telephone: "+971 4 578 6518",
+      telephone: contactData.phone,
       email: "hello@gs-it.ae",
       address: {
         "@type": "PostalAddress",

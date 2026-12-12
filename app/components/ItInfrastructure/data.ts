@@ -63,7 +63,7 @@ export const ITArchitectureData = {
   heading: "Advanced IT Architecture for \n Modern Businesses",
   highlightLast: 2,
   subhead:
-    "GS IT has spent over 13 years supporting IT infrastructure in Dubai, working with businesses across the UAE on projects of different sizes. Our IT infrastructure solutions and services span core networking and cabling to server, cloud and security systems.",
+    `GS IT has spent over ${portfolioData.years} years supporting IT infrastructure in Dubai, working with businesses across the UAE on projects of different sizes. Our IT infrastructure solutions and services span core networking and cabling to server, cloud and security systems.`,
   items: [
     {
       type: "image",

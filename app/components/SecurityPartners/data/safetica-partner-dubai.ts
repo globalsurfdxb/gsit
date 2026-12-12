@@ -1,4 +1,4 @@
-import { portfolioData } from "@/app/components/common/data";
+import { portfolioData, portfolioFormatted } from "@/app/components/common/data";
 import { enquiryHref as enq } from "@/app/components/common/Sections/enquiry";
 import type { SecurityPartnerData } from "../types";
 
@@ -10,7 +10,7 @@ export const safeticaPartnerDubai: SecurityPartnerData = {
   heroStyle: "light",
   seo: {
     title: "Safetica Partner in Dubai | DLP and Insider Risk | GS IT",
-    description: "GS IT is a Safetica partner in Dubai, supplying and managing Safetica DLP and insider risk protection for 1,500+ UAE clients. Talk to a security engineer.",
+    description: `GS IT is a Safetica partner in Dubai, supplying and managing Safetica DLP and insider risk protection for ${portfolioFormatted.clients}+ UAE clients. Talk to a security engineer.`,
     image: img("safetica/safetica-hero.webp"),
     imageAlt: "Safetica data protection with the Dubai skyline",
   },
@@ -31,7 +31,7 @@ export const safeticaPartnerDubai: SecurityPartnerData = {
     ],
     points: [
       { value: `${portfolioData.years}+ years`, desc: "delivering IT in the UAE" },
-      { value: "1,500+", desc: "clients served" },
+      { value: `${portfolioFormatted.clients}+`, desc: "clients served" },
       { value: `${portfolioData.employees}+`, desc: "in-house specialists" },
       { value: `${portfolioData.google_score}/5`, desc: "Google rating" },
     ],

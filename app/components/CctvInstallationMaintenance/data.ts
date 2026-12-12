@@ -212,7 +212,7 @@ export const whygsData = {
   tag: "Why GS IT",
   heading: "Professional Security Experts \n Strengthening Business Surveillance",
   highlightLast: 3,  
-  subhead: "With over 13 years of expertise in security solutions, GS IT excels as a trusted security camera installation and CCTV maintenance company in Dubai for protecting various indoor and outdoor premises. We provide personalized services that align with your specific infrastructural needs.",
+  subhead: `With over ${portfolioData.years} years of expertise in security solutions, GS IT excels as a trusted security camera installation and CCTV maintenance company in Dubai for protecting various indoor and outdoor premises. We provide personalized services that align with your specific infrastructural needs.`,
  whygs: [
   {
     title: "SIRA-Certified Provider",

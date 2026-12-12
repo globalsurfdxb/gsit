@@ -169,7 +169,7 @@ export default function BannerWithForm({
         </div>
       )}
     <div
-      className="xl:min-h-[79.44dvh] flex items-center w-full md:rounded-2xl relative overflow-hidden xl:mt-[11px] md:bg-cover md:bg-right md:bg-no-repeat md:bg-[image:var(--banner-bg)]"
+      className="xl:min-h-[79.44dvh] 3xl:min-h-[765px] flex items-center w-full md:rounded-2xl relative overflow-hidden xl:mt-[11px] md:bg-cover md:bg-right md:bg-no-repeat md:bg-[image:var(--banner-bg)]"
       style={{ "--banner-bg": `url('${bannerData.backgroundImage}')` } as React.CSSProperties}
     >
       {/* desktop white fade from the left (image -> content) */}
