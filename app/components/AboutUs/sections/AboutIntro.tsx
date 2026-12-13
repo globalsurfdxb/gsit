@@ -1,5 +1,5 @@
-import Image from "next/image";
-import SectionHeader from "@/app/components/common/Heading/SectionHeader";
+import Image from "next/image"; 
+import HeadingTag from "@/app/components/common/HeadingTag";
 import CustomButton from "@/app/components/common/CustomButton";
 import LucideIcon from "@/app/components/common/LucideIcon";
 
@@ -48,9 +48,24 @@ export default function AboutIntro({
         <div className="grid grid-cols-1 lg:grid-cols-[minmax(0,1.5fr)_minmax(0,1fr)] items-center gap-10 3xl:gap-[57.82px]">
           {/* Content */}
           <div>
-            <SectionHeader data={data} variant={variant} subtitleClass={subtitleClass} />
-
-            <div className="mt-6 lg:mt-8 flex flex-wrap items-center gap-x-6 gap-y-3">
+            <div className="">
+              <div className="flex  gap-2">
+                <span className="min-w-2.5 min-h-2.5 w-2.5 h-2.5 bg-primary relative top-2 "></span>
+                <span className="text-paragraph text-[12px] leading-[2.167] md:leading-[1.6255] lg:leading-[1.625] 3xl:leading-[1.445] md:text-18 uppercase">
+                  {data.heading}</span>
+                  </div>
+                  <div className="pt-4 xl:pt-6.5 flex flex-col lg:flex-row justify-between items-baseline lg:items-center">
+                    <HeadingTag
+                              as={'h1'}
+                              highlightLast={data.highlightLast} 
+                              text={data.heading} 
+                            />
+                    </div>
+                    <p className="text-paragraph text-24   mt-4 lg:mt-6 !text-paragraphlte   3xl:!leading-[32px] cms-maxw undefined" >
+                      {data.subhead}
+                      </p>
+               </div>
+            <div className="mt-6  flex flex-wrap items-center gap-x-6 gap-y-3">
               <ul className="flex flex-wrap gap-x-4 gap-y-1">
                 {data.services.map((service) => (
                   <li key={service} className="text-16 font-medium text-primary">
@@ -61,8 +76,8 @@ export default function AboutIntro({
 
               <span className="hidden sm:block w-px h-8 bg-[#D3D3D3]" aria-hidden="true" />
 
-              <p className="flex items-center gap-2.5 text-16 font-semibold text-primary">
-                <LucideIcon name={data.badge.icon} className="w-5 h-5 shrink-0" strokeWidth={1.5} />
+              <p className="flex items-center gap-2.5 text-16 font-medium text-primary">
+                <LucideIcon name={data.badge.icon} className="w-6 h-6 shrink-0" strokeWidth={1} />
                 {data.badge.text}
               </p>
             </div>
