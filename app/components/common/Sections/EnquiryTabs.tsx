@@ -1,7 +1,7 @@
 "use client";
 
 import { Fragment, useEffect, useRef, useState, type FormEvent } from "react";
-import { ArrowRight, Check, CheckCircle2, ChevronDown } from "lucide-react";
+import { ArrowRight, Check, CheckCircle2 } from "lucide-react";
 import SectionTag from "@/app/components/common/SectionTag";
 import HeadingTag from "@/app/components/common/HeadingTag";
 import CustomButton from "@/app/components/common/CustomButton";
@@ -10,6 +10,7 @@ import { submitFormElement } from "@/app/lib/form-submissions";
 import RecaptchaCheckbox from "@/app/components/common/forms/RecaptchaCheckbox";
 import FieldError from "@/app/components/common/forms/FieldError";
 import { fieldErrorsFrom, formErrorMessage, validateContact, validateNumberControls } from "@/app/lib/form-validation";
+import { Select, SelectContent, SelectGroup, SelectItem, SelectLabel, SelectTrigger, SelectValue } from "@/components/ui/select";
 
 // Types and the enquiryHref() link helper live in ./enquiry (a plain module, so server data files can use them)
 import type { EnquiryField, EnquiryOption, EnquiryTabsData } from "./enquiry";
@@ -30,6 +31,7 @@ const visible = (o: EnquiryOption, tab: string) => !(o.onlyIn && !o.onlyIn.inclu
 const input =
   "w-full rounded-[10px] border border-[#e3eff6] bg-white px-4 py-3 text-[15.5px] text-[#111] placeholder:text-[#9a9a9a] outline-none transition-colors hover:border-[#b9c6dc] focus:border-primary  aria-[invalid=true]:border-[#c41a1a]";
 const labelCls = "text-[14px] font-medium text-[#111]";
+const EMPTY_SELECT_VALUE = "__enquiry_empty__";
 
 type Status = "idle" | "sending" | "done" | "error";
 
@@ -243,30 +245,40 @@ export default function EnquiryTabs({ data, id = "start" }: { data: EnquiryTabsD
         </label>
         {f.type === "select" ? (
           <div className="relative">
-            <select
-              id={fid}
-              name={f.name}
-              value={value}
-              onChange={(e) => set(f.name, e.target.value)}
-              className={`${input} min-w-0 cursor-pointer truncate appearance-none pr-10`}
+            <input type="hidden" name={f.name} value={value} />
+            <Select
+              value={value || EMPTY_SELECT_VALUE}
+              onValueChange={(next) => set(f.name, next === EMPTY_SELECT_VALUE ? "" : next)}
             >
-              {!f.noEmpty && <option value="">{f.empty ?? "Select"}</option>}
-              {(f.options ?? []).map(opt).filter((o) => visible(o, tab)).map((o) => (
-                <option key={o.label} value={val(o)}>
-                  {o.label}
-                </option>
-              ))}
-              {f.groups?.map((g) => (
-                <optgroup key={g.label} label={g.label}>
-                  {g.options.map(opt).filter((o) => visible(o, tab)).map((o) => (
-                    <option key={o.label} value={val(o)}>
-                      {o.label}
-                    </option>
-                  ))}
-                </optgroup>
-              ))}
-            </select>
-            <ChevronDown aria-hidden="true" strokeWidth={1} className="pointer-events-none absolute right-3.5 top-1/2 size-[18px] -translate-y-1/2 text-[#8a97ad]" />
+              <SelectTrigger
+                id={fid}
+                className="h-auto min-h-[48px] min-w-0 rounded-[10px] border-[#e3eff6] bg-white px-4 py-3 text-[15.5px] font-normal shadow-none transition-colors hover:border-[#b9c6dc] focus:border-[#c7d9fb] focus:ring-1 focus:ring-[#ebf2fd] focus:ring-offset-0 [&>span]:min-w-0 [&>span]:truncate [&>svg]:size-4 [&>svg]:text-[#8a97ad] [&>svg]:opacity-100"
+              >
+                <SelectValue />
+              </SelectTrigger>
+              <SelectContent className="max-h-72 w-[var(--radix-select-trigger-width)] max-w-[calc(100vw-2rem)] rounded-xl border-[#dbe7f5] bg-white p-1.5 text-[#111] shadow-[0_12px_32px_rgb(15_23_42/0.14)]">
+                {!f.noEmpty && (
+                  <SelectItem value={EMPTY_SELECT_VALUE} className="min-h-10 rounded-lg py-2.5 pl-3 pr-9 text-[14px] text-[#111] focus:bg-[#eff6ff] focus:text-primary">
+                    {f.empty ?? "Select"}
+                  </SelectItem>
+                )}
+                {(f.options ?? []).map(opt).filter((o) => visible(o, tab)).map((o) => (
+                  <SelectItem key={o.label} value={val(o)} className="min-h-10 whitespace-normal break-words rounded-lg py-2.5 pl-3 pr-9 text-[14px] text-[#111] focus:bg-[#eff6ff] focus:text-primary">
+                    {o.label}
+                  </SelectItem>
+                ))}
+                {f.groups?.map((g) => (
+                  <SelectGroup key={g.label}>
+                    <SelectLabel className="px-3 py-1.5 text-xs font-medium text-paragraph">{g.label}</SelectLabel>
+                    {g.options.map(opt).filter((o) => visible(o, tab)).map((o) => (
+                      <SelectItem key={`${g.label}-${o.label}`} value={val(o)} className="min-h-10 whitespace-normal break-words rounded-lg py-2.5 pl-3 pr-9 text-[14px] text-[#111] focus:bg-[#eff6ff] focus:text-primary">
+                        {o.label}
+                      </SelectItem>
+                    ))}
+                  </SelectGroup>
+                ))}
+              </SelectContent>
+            </Select>
           </div>
         ) : f.type === "textarea" ? (
           <textarea

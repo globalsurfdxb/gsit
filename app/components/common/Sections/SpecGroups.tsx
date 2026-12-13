@@ -66,11 +66,15 @@ export default function SpecGroups({ data, variant, subtitleClass }: Props) {
             {tbl.title && <h3 className="mb-4 text-[20px] font-medium tracking-[-0.02em] text-[#111]">{tbl.title}</h3>}
             {/* The table scrolls sideways on narrow screens; the label column stays readable */}
             <div className="overflow-x-auto rounded-2xl border border-[#e3e8f0]">
-              <table className="w-full min-w-[560px] border-collapse text-[14.5px] leading-[1.5]">
+              <table className={`w-full border-separate border-spacing-0 text-[14.5px] leading-[1.5] ${tbl.columns.length === 2 ? "min-w-[360px] table-fixed" : "min-w-[560px]"}`}>
                 <thead className="bg-bgF5F9FC">
                   <tr>
-                    {tbl.columns.map((c) => (
-                      <th key={c} scope="col" className="px-4 py-3.5 text-left text-[14px] font-medium text-[#111] lg:px-5">
+                    {tbl.columns.map((c, ci) => (
+                      <th
+                        key={c}
+                        scope="col"
+                        className={`border-b border-r border-[#e3e8f0] px-4 py-3.5 text-left text-[14px] font-medium text-[#111] last:border-r-0 lg:px-5 ${tbl.columns.length === 2 ? "w-1/2" : ci === 0 ? "max-[899px]:sticky max-[899px]:left-0 max-[899px]:z-10 max-[899px]:w-[140px] max-[899px]:min-w-[140px] max-[899px]:bg-bgF5F9FC max-[899px]:shadow-[inset_-1px_0_0_#e3e8f0,6px_0_8px_-6px_rgb(17_74_159_/_0.18)]" : ""}`}
+                      >
                         {c}
                       </th>
                     ))}
@@ -78,13 +82,13 @@ export default function SpecGroups({ data, variant, subtitleClass }: Props) {
                 </thead>
                 <tbody>
                   {tbl.rows.map((r) => (
-                    <tr key={r.label} className="border-t border-[#e3e8f0]">
-                      <th scope="row" className="px-4 py-3 text-left align-top font-normal text-paragraph lg:px-5">
+                    <tr key={r.label}>
+                      <th scope="row" className={`border-t border-r border-[#e3e8f0] px-4 py-3 text-left align-top font-normal text-paragraph last:border-r-0 lg:px-5 ${tbl.columns.length === 2 ? "w-1/2" : "max-[899px]:sticky max-[899px]:left-0 max-[899px]:z-[1] max-[899px]:w-[140px] max-[899px]:min-w-[140px] max-[899px]:bg-white max-[899px]:shadow-[inset_-1px_0_0_#e3e8f0,6px_0_8px_-6px_rgb(17_74_159_/_0.18)]"}`}>
                         {r.label}
                       </th>
                       {r.values.map((v, i) => (
                         // A tick cell (✓) is highlighted in the brand colour
-                        <td key={i} className={`px-4 py-3 align-top lg:px-5 ${v.trim() === "✓" ? "text-primary" : "text-[#111]"}`}>
+                        <td key={i} className={`border-t border-r border-[#e3e8f0] px-4 py-3 align-top break-words text-[#111] last:border-r-0 lg:px-5 ${v.trim() === "✓" ? "text-primary" : ""}`}>
                           {v}
                         </td>
                       ))}

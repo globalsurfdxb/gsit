@@ -8,7 +8,7 @@ export const tapIp2: LogitechProductData = {
     title: "Logitech Tap IP 2 Dubai | Network Touch Controller | GS IT",
     description: "A 10.1-inch network-connected touch controller that starts and manages meetings in Microsoft Teams, Zoom and Google Meet rooms.",
   },
-  name: "Logitech Tap IP 2",
+  name: "Logitech Tap IP2",
   sku: "Graphite 952-000289, Off-White 952-000292",
   image: "/assets/images/logitech/products/logitech-tap-ip-2/gallery-1.webp",
   heroData: {
@@ -32,7 +32,7 @@ export const tapIp2: LogitechProductData = {
       },
     ],
     tag: "Network Touch Controller",
-    heading: "Logitech Tap IP 2",
+    heading: "Logitech Tap IP2",
     highlightLast: 3,
     description: "A 10.1-inch network-connected touch controller that starts and manages meetings in Microsoft Teams, Zoom and Google Meet rooms.",
     pills: ["Available on enquiry", "Power over Ethernet", "Graphite & Off-White"],
@@ -392,7 +392,7 @@ export const tapIp2: LogitechProductData = {
   },
   faqHeaderData: {
     tag: "FAQs",
-    heading: "Common Questions\n About Logitech Tap IP 2",
+    heading: "Common Questions\n About Logitech Tap IP2",
     highlightLast: 5,
     faqData: [
       {

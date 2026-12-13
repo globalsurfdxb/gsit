@@ -200,6 +200,7 @@ export default function ProductHero({ data }: { data: ProductHeroData }) {
               as="h1"
               text={data.heading}
               highlightLast={data.highlightLast}
+              titlebrake="hidden"
               className="home-banner-heading mt-3 !text-[clamp(28px,2.4vw_+_8px,44px)] !leading-[1.15]"
             />
             <p className="mt-2.5 text-18 text-paragraph">{data.description}</p>

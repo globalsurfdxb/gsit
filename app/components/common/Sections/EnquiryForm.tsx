@@ -8,6 +8,7 @@ import HeadingTag from "@/app/components/common/HeadingTag";
 import { submitFormElement } from "@/app/lib/form-submissions";
 import RecaptchaCheckbox from "@/app/components/common/forms/RecaptchaCheckbox";
 import FieldError from "@/app/components/common/forms/FieldError";
+import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import {
   contactFieldForName,
   fieldErrorsFrom,
@@ -56,7 +57,7 @@ const FIELDS: Field[] = [
 // const POINTS = ["test", "test2", "test3"];
 
 const inputBase =
-  "w-full rounded-[10px] border border-[#e3eff6] bg-white py-3 pl-11 pr-4 text-[15.5px] text-[#111] placeholder:text-[#9a9a9a] outline-none transition-colors hover:border-[#b9c6dc] focus:border-primary focus:ring-[3px]  aria-[invalid=true]:border-[#c41a1a]";
+  "w-full rounded-[10px] border border-[#e3eff6] bg-white py-3 pl-11 pr-4 text-[15.5px] text-[#111] placeholder:text-[#9a9a9a] outline-none transition-colors hover:border-[#b9c6dc] focus:border-[#c7d9fb] focus:ring-1 focus:ring-[#ebf2fd] aria-[invalid=true]:border-[#c41a1a]";
 
 const iconBase = "pointer-events-none absolute left-3.5 size-[18px] text-[#8a97ad] transition-colors group-focus-within:text-primary";
 
@@ -170,19 +171,29 @@ export default function EnquiryForm({ data }: { data: EnquiryDataType }) {
                   <label htmlFor={`enq-${data.select.name}`} className="text-[14px] font-medium text-[#111]">
                     {data.select.label}
                   </label>
-                  <select
-                    id={`enq-${data.select.name}`}
+                  <Select
                     name={data.select.name}
                     value={selected}
-                    onChange={(e) => setSelected(e.target.value)}
-                    className={inputBase.replace("pl-11", "pl-4")} // no icon in the select
+                    onValueChange={setSelected}
                   >
-                    {options.map((o) => (
-                      <option key={o.value} value={o.value}>
-                        {o.label}
-                      </option>
-                    ))}
-                  </select>
+                    <SelectTrigger
+                      id={`enq-${data.select.name}`}
+                      className="h-auto min-h-[48px] rounded-[10px] border-[#e3eff6] bg-white px-4 py-3 text-[15.5px] font-normal shadow-none transition-colors hover:border-[#b9c6dc] focus:border-[#c7d9fb] focus:ring-1 focus:ring-[#ebf2fd] focus:ring-offset-0 [&>svg]:size-4 [&>svg]:text-[#8a97ad] [&>svg]:opacity-100"
+                    >
+                      <SelectValue />
+                    </SelectTrigger>
+                    <SelectContent className="max-h-72 rounded-xl border-[#dbe7f5] bg-white p-1.5 text-[#111] shadow-[0_12px_32px_rgb(15_23_42/0.14)]">
+                      {options.map((o) => (
+                        <SelectItem
+                          key={o.value}
+                          value={o.value}
+                          className="rounded-lg py-2.5 pl-3 pr-9 text-[15px] text-[#111] focus:bg-[#eff6ff] focus:text-[#114a9f]"
+                        >
+                          {o.label}
+                        </SelectItem>
+                      ))}
+                    </SelectContent>
+                  </Select>
                 </div>
               )}
 
