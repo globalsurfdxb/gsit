@@ -74,12 +74,6 @@ export const whatGsitData = {
         "We design smart meeting rooms and hybrid workspaces that make collaboration effortless for your team.",
     },
     {
-      icon: "GlobeLock",
-      title: "ELV & Physical Security",
-      description:
-        "Every door, camera, and access point secured to Dubai compliance standards and giving you unified control.",
-    },
-    {
       icon: "ShieldCheck",
       title: "Cyber Security",
       description:
@@ -92,16 +86,23 @@ export const whatGsitData = {
         "Think of us as your dedicated, 24/7 tech team, handling daily user tickets and system upkeep proactively.",
     },
     {
-      icon: "Globe",
-      title: "Network & IT Infrastructure",
-      description:
-        "The connectivity your business runs on, designed right from day one and built to carry you as you grow.",
-    },
-    {
       icon: "Cloudy",
       title: "Cloud & AI",
       description:
         "Scalable, secure cloud deployed and managed by certified engineers so your team can work from anywhere.",
+    },
+
+    {
+      icon: "GlobeLock",
+      title: "ELV & Physical Security",
+      description:
+        "Every door, camera, and access point secured to Dubai compliance standards and giving you unified control.",
+    },
+    {
+      icon: "Globe",
+      title: "Network & IT Infrastructure",
+      description:
+        "The connectivity your business runs on, designed right from day one and built to carry you as you grow.",
     },
   ],
 };

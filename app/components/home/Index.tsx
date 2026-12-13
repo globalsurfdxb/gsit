@@ -11,10 +11,7 @@ import Outcome from "./Sections/ImpactStats";
 import TechPartner from "@/app/components/common/PartnersSlider";
 import FaqSection from "@/app/components/common/Faq/FaqSection";
 import { ImpactStatsData, bannerData, gsitApproachData, whyOnePartnerData, whatGsitData, ctaData, ClienteleData, logosData, KnowledgeData, quoteFactors, faqHeaderData } from "./data";
-import { statsData, testimonialsData, IndustriesHeaderData } from "@/app/components/common/data";
-
-
-
+import { statsData, testimonialsData, IndustriesHeaderData } from "@/app/components/common/data";  
 
 import Cta from "./Sections/Cta";
 const Index = () => {
