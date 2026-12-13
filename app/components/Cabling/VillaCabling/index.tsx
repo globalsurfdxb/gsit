@@ -24,7 +24,7 @@ export default function VillaCabling() {
         subtitleClassName="!font-medium"
         descriptionClassName="!font-normal !text-[18px] !leading-[1.444]"
         bannerData={data.hero}
-        contentWidthLg="50"
+        contentWidthLg="55"
         contentWidth3xl="55"
         contentClass="md:!max-w-[55.25%]"
         desktopOverlay
@@ -38,7 +38,7 @@ export default function VillaCabling() {
       />
       <PlanningSection />
       <ProblemsSection />
-   
+
       <CablingStandards data={data.standards} />
       <CablingDelivery
         data={{

@@ -40,7 +40,7 @@ export default function RelatedProducts({ data, variant, subtitleClass }: Props)
             <li key={it.href} className="flex">
               <Link
                 href={it.href}
-                className="group flex w-full flex-col overflow-hidden rounded-2xl border border-[#efefef] bg-white shadow-[0_0_0_0_#114a9f00] transition-[border-color,box-shadow,translate] duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] will-change-transform hover:-translate-y-1.5 hover:border-[#c7d9fb] hover:shadow-[0_18px_32px_-8px_#114a9f2e] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary motion-reduce:transition-none motion-reduce:hover:translate-y-0"
+                className="group flex w-full flex-col overflow-hidden rounded-lg lg:rounded-2xl border border-[#efefef] bg-white shadow-[0_0_0_0_#114a9f00] transition-[border-color,box-shadow,translate] duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] will-change-transform hover:-translate-y-1.5 hover:border-[#c7d9fb] hover:shadow-[0_18px_32px_-8px_#114a9f2e] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary motion-reduce:transition-none motion-reduce:hover:translate-y-0"
               >
                 <div className="relative aspect-[263/240] overflow-hidden bg-gradient-to-b from-[#f2f2f9] to-[#f3f6ff] p-4 sm:p-5">
                   <img

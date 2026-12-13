@@ -45,7 +45,8 @@ const displayDate = (value: string) => {
 
 function Field({ id, label, children, required = true }: { id: string; label: string; children: React.ReactNode; required?: boolean }) {
   return (
-    <div className="grid min-w-0 content-start gap-1.5">
+    // relative: anchors a floating FieldError just below the input, inside the row gap
+    <div className="relative grid min-w-0 content-start gap-1.5">
       <label htmlFor={id} className="text-[14px] text-[#111]">
         {label} {required && <i className="not-italic text-[#c41a1a]">*</i>}
       </label>
@@ -201,20 +202,21 @@ export default function DemoForm({ data }: { data: DemoFormData }) {
   }
 
   return (
-    <div className="grid min-w-0 gap-3 rounded-2xl border border-[#e3e8f0] bg-white p-[clamp(20px,3vw,36px)]">
+    <div className="grid min-w-0 grid-cols-1 gap-3 rounded-2xl border border-[#e3e8f0] bg-white p-[clamp(20px,3vw,36px)]">
       {status === "done" ? (
         <div ref={doneRef} tabIndex={-1} className="grid gap-2 px-2 py-6 outline-none">
           <h2 className="text-[28px] font-normal text-primary">{data.successTitle}</h2>
           <p className="text-paragraph">{data.successText}</p>
         </div>
       ) : (
-        <form noValidate onSubmit={onSubmit} className={`grid gap-[22px] ${tried ? invalidCls : ""}`}>
+        <form noValidate onSubmit={onSubmit} className={`grid grid-cols-1 gap-[22px] ${tried ? invalidCls : ""}`}>
           <fieldset className="m-0 grid min-w-0 gap-3.5 border-0 p-0">
             <legend className={legendCls}>{data.detailsLegend}</legend>
-            <div className="grid gap-3.5 sm:grid-cols-2">
+            {/* gap-y-5 (20px): room for the floating error under each field, nothing reserved */}
+            <div className="grid grid-cols-1 gap-x-3.5 gap-y-5 sm:grid-cols-2">
               <Field id="name" label="Full name">
                 <input id="name" name="name" type="text" required aria-invalid={Boolean(fieldErrors.name)} aria-describedby="name-error" onChange={() => setFieldErrors((current) => ({ ...current, name: undefined }))} autoComplete="name" className={fieldCls} />
-                <FieldError id="name-error" message={fieldErrors.name} />
+                <FieldError id="name-error" message={fieldErrors.name} floating />
               </Field>
               <Field id="job" label="Job title">
                 <input
@@ -243,7 +245,7 @@ export default function DemoForm({ data }: { data: DemoFormData }) {
                   onChange={() => setFieldErrors((current) => ({ ...current, email: undefined }))}
                   className={fieldCls}
                 />
-                <FieldError id="email-error" message={fieldErrors.email} />
+                <FieldError id="email-error" message={fieldErrors.email} floating />
               </Field>
               <Field id="phone" label="Mobile number">
                 <input
@@ -258,7 +260,7 @@ export default function DemoForm({ data }: { data: DemoFormData }) {
                   onChange={() => setFieldErrors((current) => ({ ...current, phone: undefined }))}
                   className={fieldCls}
                 />
-                <FieldError id="phone-error" message={fieldErrors.phone} />
+                <FieldError id="phone-error" message={fieldErrors.phone} floating />
               </Field>
               <Field id="emirate" label="Location">
                 <Select id="emirate" name="emirate" options={data.locations} />

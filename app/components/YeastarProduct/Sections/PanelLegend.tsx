@@ -69,7 +69,8 @@ export default function PanelLegend({ data, variant, subtitleClass }: Props) {
                 )}
               </div>
               <ol
-                className={`mt-5 grid gap-2.5 sm:grid-cols-2 ${p.items.length > 4 ? "lg:grid-cols-3" : "lg:grid-cols-4"}`}
+                className={`mt-5 grid gap-2.5 min-[600
+                  px]:grid-cols-2 ${p.items.length > 4 ? "lg:grid-cols-3" : "lg:grid-cols-4"}`}
               >
                 {p.items.map((item, i) => (
                   <li key={item.label} className="flex items-start gap-3 rounded-xl border border-[#e3e8f0] bg-white px-3.5 py-3">

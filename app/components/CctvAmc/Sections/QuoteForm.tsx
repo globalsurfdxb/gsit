@@ -37,7 +37,7 @@ const input =
 const label = "mb-2 block text-[16px] leading-[1.445] text-paragraph 3xl:text-18";
 
 // Closing quote section: copy and contact chips on the left, the AMC quote form on the right, over a faded photo.
-// Submits to /api/form-submissions as "cctv_amc_enquiry" (phone optional).
+// Submits to /api/form-submissions as "cctv_amc_enquiry" (phone required).
 export default function QuoteForm({ data, id }: { data: QuoteData; id?: string }) {
   const { form } = data;
   const [status, setStatus] = useState<Status>("idle");
@@ -69,7 +69,9 @@ export default function QuoteForm({ data, id }: { data: QuoteData; id?: string }
   }
 
   const field = (key: string, name: string, lbl: string, type: string, placeholder: string, required: boolean, autoComplete: string) => (
-    <div>
+    // Floating error: sits in the 20px row gap below the field instead of reserving
+    // an empty line under every field (rows/blocks below must keep gap-y-5 / gap-5).
+    <div className="relative">
       <label htmlFor={`am-${key}`} className={label}>
         {lbl}
       </label>
@@ -85,16 +87,30 @@ export default function QuoteForm({ data, id }: { data: QuoteData; id?: string }
         onChange={clear(key)}
         className={input}
       />
-      <FieldError id={`am-${key}-error`} message={errors[key]} />
+      <FieldError id={`am-${key}-error`} message={errors[key]} floating />
     </div>
   );
 
   return (
     <section id={id} className="relative scroll-mt-4 overflow-hidden rounded-2xl bg-white">
-      <img src={data.image} alt="" aria-hidden="true" className="absolute inset-0 h-full w-full object-cover object-right" />
-      <div className="absolute inset-0 z-[1] bg-white/90 md:bg-transparent md:bg-[linear-gradient(90deg,#fff_0%,#fff_45%,rgba(255,255,255,0.75)_62%,rgba(255,255,255,0)_85%)]" />
-      <div className="container relative z-[2] grid items-start gap-8 py-82 lg:grid-cols-2 lg:gap-16">
-        <div>
+      {data.image && (
+        <>
+          {/* Mobile & tablet: the photo is a banner on top of the section, fading into white */}
+          <div className="relative h-[220px] sm:h-[280px] lg:hidden">
+            <img src={data.image} alt="" aria-hidden="true" className="absolute inset-0 h-full w-full object-cover object-right" />
+            <div className="absolute inset-x-0 top-0 -bottom-2 bg-[linear-gradient(180deg,rgba(255,255,255,0)_35%,rgba(255,255,255,0.5)_62%,rgba(255,255,255,0.88)_82%,#fff_94%)]" />
+          </div>
+          {/* Desktop: the photo is the section background, faded behind the copy */}
+          <div className="absolute inset-0 hidden lg:block">
+            <img src={data.image} alt="" aria-hidden="true" className="absolute inset-0 h-full w-full object-cover object-right" />
+            <div className="absolute inset-0 z-[1] bg-[linear-gradient(90deg,#fff_0%,#fff_45%,rgba(255,255,255,0.75)_62%,rgba(255,255,255,0)_85%)]" />
+          </div>
+        </>
+      )}
+      {/* grid-cols-1 (minmax(0,1fr)) + min-w-0: the select (sized to its longest
+          option) and the 304px reCAPTCHA must not stretch the column past the screen. */}
+      <div className={`container relative z-[2] grid grid-cols-1 items-start gap-8 lg:grid-cols-2 lg:gap-16 ${data.image ? "pt-2 pb-82 lg:pt-82" : "py-82"}`}>
+        <div className="min-w-0">
           <SectionTag text={data.tag} />
           <div className="mt-4 xl:mt-6.5">
             <HeadingTag as="h2" text={data.heading} highlightLast={data.highlightLast} />
@@ -115,14 +131,14 @@ export default function QuoteForm({ data, id }: { data: QuoteData; id?: string }
           </ul>
         </div>
 
-        <div className="flex flex-col gap-5 rounded-2xl border border-[#e9e9e9] bg-white p-6 shadow-[0_24px_48px_-28px_rgba(17,74,159,0.3)] md:p-8">
+        <div className="flex min-w-0 flex-col gap-5 rounded-2xl border border-[#e9e9e9] bg-white p-4 shadow-[0_24px_48px_-28px_rgba(17,74,159,0.3)] sm:p-6 md:p-8">
           <h3 className="text-[24px] leading-[1.5] font-medium tracking-[-0.03em] text-primary">{form.title}</h3>
           {status === "sent" ? (
             <p role="status" className="text-[16px] leading-[1.5] text-primary">
               {form.doneText}
             </p>
           ) : (
-            <form onSubmit={onSubmit} noValidate={false} className="flex flex-col gap-4">
+            <form onSubmit={onSubmit} noValidate={false} className="flex flex-col gap-5">
               <div>
                 <label htmlFor="am-service" className={label}>
                   {form.serviceLabel}
@@ -144,13 +160,13 @@ export default function QuoteForm({ data, id }: { data: QuoteData; id?: string }
                 </label>
                 <textarea id="am-msg" name="Comment" rows={3} maxLength={1000} placeholder={form.messagePlaceholder} className={`${input} min-h-24 resize-y`} />
               </div>
-              <div className="grid gap-4 md:grid-cols-2">
+              <div className="grid gap-x-4 gap-y-5 md:grid-cols-2">
                 {field("name", "Name", "Name*", "text", "Your name", true, "name")}
                 {field("company", "Company", "Company name*", "text", "Company name", true, "organization")}
               </div>
-              <div className="grid gap-4 md:grid-cols-2">
+              <div className="grid gap-x-4 gap-y-5 md:grid-cols-2">
                 {field("email", "EmailId", "Email*", "email", "name@company.com", true, "email")}
-                {field("phone", "Phone", "Phone", "tel", "+971", false, "tel")}
+                {field("phone", "Phone", "Phone*", "tel", "+971", true, "tel")}
               </div>
               <RecaptchaCheckbox />
               <button

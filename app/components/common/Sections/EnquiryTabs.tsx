@@ -214,7 +214,7 @@ export default function EnquiryTabs({ data, id = "start" }: { data: EnquiryTabsD
         set(f.name, allOptions(f).map(val).filter((o) => next.includes(o)).join(", "));
       };
       return (
-        <fieldset key={f.name} className={`grid content-start gap-2.5 ${f.full ? "sm:col-span-2" : ""}`}>
+        <fieldset key={f.name} className={`grid min-w-0 content-start gap-2.5 ${f.full ? "sm:col-span-2" : ""}`}>
           <legend className={`${labelCls} mb-2.5`}>{f.label}</legend>
           <input type="hidden" name={f.name} value={value} />
           <div className="flex flex-wrap gap-2">
@@ -237,7 +237,7 @@ export default function EnquiryTabs({ data, id = "start" }: { data: EnquiryTabsD
       );
     }
     return (
-      <div key={f.name} className={`grid content-start gap-1.5 ${f.full ? "sm:col-span-2" : ""}`}>
+      <div key={f.name} className={`relative grid min-w-0 grid-cols-1 content-start gap-1.5 ${f.full ? "sm:col-span-2" : ""}`}>
         <label htmlFor={fid} className={labelCls}>
           {f.label}
         </label>
@@ -248,7 +248,7 @@ export default function EnquiryTabs({ data, id = "start" }: { data: EnquiryTabsD
               name={f.name}
               value={value}
               onChange={(e) => set(f.name, e.target.value)}
-              className={`${input} cursor-pointer appearance-none pr-10`}
+              className={`${input} min-w-0 cursor-pointer truncate appearance-none pr-10`}
             >
               {!f.noEmpty && <option value="">{f.empty ?? "Select"}</option>}
               {(f.options ?? []).map(opt).filter((o) => visible(o, tab)).map((o) => (
@@ -293,7 +293,7 @@ export default function EnquiryTabs({ data, id = "start" }: { data: EnquiryTabsD
             className={input}
           />
         )}
-        {f.type === "number" && <FieldError id={`${fid}-err`} message={errors[f.name]} />}
+        {f.type === "number" && <FieldError id={`${fid}-err`} message={errors[f.name]} floating />}
       </div>
     );
   };
@@ -311,7 +311,7 @@ export default function EnquiryTabs({ data, id = "start" }: { data: EnquiryTabsD
           <div aria-hidden="true" className="absolute inset-0 -z-10 hidden bg-linear-to-r from-white from-35% via-white/85 via-50% to-white/0 lg:block" />
         </>
       )}
-      <div className="container grid items-start gap-8 lg:grid-cols-[1fr_1.2fr] lg:gap-14">
+      <div className="container grid grid-cols-1 items-start gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.2fr)] lg:gap-14 [&>*]:min-w-0">
         {/* CTA copy */}
         {dark ? (
           <div className="flex flex-col gap-4 lg:sticky lg:top-8">
@@ -498,7 +498,7 @@ export default function EnquiryTabs({ data, id = "start" }: { data: EnquiryTabsD
               </button>
             </div>
           ) : (
-            <form ref={formRef} onSubmit={onSubmit} noValidate aria-labelledby={`${id}-form-title`} className="grid gap-5">
+            <form ref={formRef} onSubmit={onSubmit} noValidate aria-labelledby={`${id}-form-title`} className="grid grid-cols-1 gap-5">
               <div className="flex flex-wrap items-center justify-between gap-3">
                 <h3
                   id={`${id}-form-title`}
@@ -529,7 +529,7 @@ export default function EnquiryTabs({ data, id = "start" }: { data: EnquiryTabsD
               {data.tabs.length === 1 ? (
                 <input type="hidden" name="enquiry_type" value={tab} />
               ) : (
-              <fieldset className="grid gap-2.5">
+              <fieldset className="grid min-w-0 gap-2.5">
                 <legend className={`${labelCls} mb-2.5`}>{data.legend}</legend>
                 <div className="flex flex-wrap gap-2">
                   {data.tabs.map((t) => (
@@ -556,14 +556,14 @@ export default function EnquiryTabs({ data, id = "start" }: { data: EnquiryTabsD
               </fieldset>
               )}
 
-              <div className="grid gap-4 sm:grid-cols-2">
+              <div className="grid grid-cols-1 gap-x-4 gap-y-5 sm:grid-cols-2">
                 {fields.map(renderField)}
 
                 <p className="border-t border-[#dfe6f2] pt-4 text-[13px] font-medium uppercase tracking-[0.06em] text-paragraph sm:col-span-2">
                   {data.detailsTitle}
                 </p>
                 {CONTACT.map((c) => (
-                  <div key={c.name} className="grid content-start gap-1.5">
+                  <div key={c.name} className="relative grid min-w-0 grid-cols-1 content-start gap-1.5">
                     <label htmlFor={`${id}-${c.name}`} className={labelCls}>
                       {c.label}{c.name !== "company" && <span className="text-[#c41a1a]" aria-hidden="true"> *</span>}
                     </label>
@@ -581,7 +581,7 @@ export default function EnquiryTabs({ data, id = "start" }: { data: EnquiryTabsD
                       aria-describedby={`${id}-${c.name}-err`}
                       className={input}
                     />
-                    <FieldError id={`${id}-${c.name}-err`} message={errors[c.name]} />
+                    <FieldError id={`${id}-${c.name}-err`} message={errors[c.name]} floating />
                   </div>
                 ))}
                 <div className="grid gap-1.5 sm:col-span-2">
@@ -607,7 +607,7 @@ export default function EnquiryTabs({ data, id = "start" }: { data: EnquiryTabsD
               <input type="hidden" name="source_button" value={source} />
 
               <RecaptchaCheckbox />
-              <div className={photo ? "grid gap-3 text-center" : "flex flex-col gap-3 sm:flex-row sm:items-center"}>
+              <div className={photo ? "grid gap-3 text-center" : "flex flex-col gap-3 sm:flex-row sm:items-center justify-between"}>
                 <button
                   type="submit"
                   disabled={status === "sending"}

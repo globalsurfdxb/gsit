@@ -48,7 +48,9 @@ export default function Footer() {
                 </a>
               ))}
             </div>
-            <div className="flex items-center gap-2 lg:gap-6 flex-wrap mt-5 md:mt-0">
+            {/* wraps on the smallest phones. The divider hangs off the phone link, centred in the gap;
+                when the phone wraps to its own line the divider falls left of the row and overflow-hidden clips it */}
+            <div className="mt-5 flex flex-wrap items-center gap-x-4 gap-y-2 overflow-hidden md:mt-0 lg:gap-x-12">
               <a
                 href={`mailto:${footerData.contact.email}`}
                 className="flex items-center gap-2 lg:gap-4 "
@@ -57,19 +59,18 @@ export default function Footer() {
                <Mail strokeWidth={1}/>
                 </div>
 
-                <span className="text-paragraph text-18 !leading-[1.1.945] hover:text-primary transition-colors duration-200 font-[500]">{footerData.contact.email}</span>
+                <span className="text-paragraph text-18 !leading-[1.945] hover:text-primary transition-colors duration-200 font-[500]">{footerData.contact.email}</span>
               </a>
-              <div className="w-[1px] h-full bg-paragraph"> </div>
               <a
                 href={`tel:${footerData.contact.phone.replace(/\s/g, "")}`}
-                className="flex items-center gap-2 lg:gap-4"
+                className="relative flex items-center gap-2 lg:gap-4 before:absolute before:inset-y-0 before:-left-2 before:w-px before:bg-paragraph lg:before:-left-6"
               >
                 <div className="py-[5.5px]">
                
                <Phone strokeWidth={1}/>
                 </div>
 
-                 <span className="text-paragraph text-18 !leading-[1.1.945] hover:text-primary transition-colors duration-200 font-[500]">{footerData.contact.phone}</span>
+                 <span className="text-paragraph text-18 !leading-[1.945] hover:text-primary transition-colors duration-200 font-[500]">{footerData.contact.phone}</span>
               </a>
             </div>
            

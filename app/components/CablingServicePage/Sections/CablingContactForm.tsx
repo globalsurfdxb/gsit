@@ -37,7 +37,11 @@ function describeField({ label, type }: FieldConfig) {
   return { name, type, contactField, required, label: contactField === "company" ? text : label };
 }
 
-const errorCls = "mt-1 block text-[14px] leading-5 text-red-700";
+// Floating error: positioned just below the field, inside the gap to the next row,
+// so showing it never moves the rest of the form. Same look as the shared
+// FieldError `floating` mode (a <span> here because it sits inside a <label>).
+// Needs a `relative` field wrapper and a gap of at least 20px (mt-5 / gap-y-5) below it.
+const errorCls = "absolute inset-x-0 top-full block pt-1 text-xs leading-4 text-red-700";
 
 export default function CablingContactForm({ data }: { data: ContactSectionData }) {
   const id = useId();
@@ -80,13 +84,13 @@ export default function CablingContactForm({ data }: { data: ContactSectionData 
 
   return (
     <form className="mt-6" onSubmit={handleSubmit}>
-      <div className="grid grid-cols-1 gap-x-4 gap-y-4 sm:grid-cols-2">
+      <div className="grid grid-cols-1 gap-x-4 gap-y-5 sm:grid-cols-2">
         {fields.map((field) => {
           const errorKey = field.contactField ?? field.name;
           const error = errors[errorKey];
           const inputId = `${id}-${field.name}`;
           return (
-            <label key={field.name} htmlFor={inputId} className="block text-[16px] leading-6 text-paragraph">
+            <label key={field.name} htmlFor={inputId} className="relative block text-[16px] leading-6 text-paragraph">
               {field.label}
               <input
                 id={inputId}
@@ -104,7 +108,7 @@ export default function CablingContactForm({ data }: { data: ContactSectionData 
           );
         })}
       </div>
-      <label htmlFor={`${id}-message`} className="mt-4 block text-[16px] leading-6 text-paragraph">
+      <label htmlFor={`${id}-message`} className="mt-5 block text-[16px] leading-6 text-paragraph">
         {data.messageLabel}
         <textarea
           id={`${id}-message`}
@@ -115,7 +119,7 @@ export default function CablingContactForm({ data }: { data: ContactSectionData 
           className="mt-2 h-[76px] w-full resize-none rounded-xl border border-[#D3D3D3] bg-[#F8F9FB] p-3 text-[16px] outline-none focus:border-primary"
         />
       </label>
-      <div className="mt-4 block text-[16px] leading-6 text-paragraph">
+      <div className="relative mt-4 block text-[16px] leading-6 text-paragraph">
         {/* Separate <label> so the saved answer is labelled with just the upload label */}
         <label htmlFor={`${id}-file`}>{data.uploadLabel}</label>
         <span className="mt-2 flex h-12 items-center justify-between gap-3 rounded-xl border border-[#D3D3D3] bg-[#F8F9FB] px-3 text-[16px] text-paragraph">
@@ -143,7 +147,8 @@ export default function CablingContactForm({ data }: { data: ContactSectionData 
           <span id={`${id}-file-error`} role="alert" className={errorCls}>{errors[FILE_FIELD]}</span>
         )}
       </div>
-      <RecaptchaCheckbox className="mt-4" />
+      {/* Extra room on mobile: the file-type error can wrap to two lines there. */}
+      <RecaptchaCheckbox className="mt-9 sm:mt-5" />
       <button
         type="submit"
         disabled={sending}
