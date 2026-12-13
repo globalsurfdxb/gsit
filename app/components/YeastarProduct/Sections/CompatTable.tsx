@@ -40,7 +40,7 @@ export default function CompatTable({ data, variant, subtitleClass }: Props) {
                   <th
                     key={c}
                     scope="col"
-                    className={`bg-bgF5F9FC px-4 py-3.5 text-left text-[14px] font-medium text-[#111] lg:px-5 ${ci === 0 ? frozen : ""}`}
+                    className={`bg-bgF5F9FC px-4 py-3.5 text-left text-[14px] font-medium text-[#111] lg:px-5 ${ci === 0 ? frozen : ""} ${c.trim().toLowerCase() === "series" ? "whitespace-nowrap" : ""}`}
                   >
                     {c}
                   </th>
@@ -54,7 +54,7 @@ export default function CompatTable({ data, variant, subtitleClass }: Props) {
                     {r.label}
                   </th>
                   {r.values.map((v, i) => (
-                    <td key={i} className="border-t border-[#e3e8f0] px-4 py-3 align-top text-[#111] lg:px-5">
+                    <td key={i} className={`border-t border-[#e3e8f0] px-4 py-3 align-top text-[#111] lg:px-5 ${table.columns[i + 1]?.trim().toLowerCase() === "series" ? "whitespace-nowrap" : ""}`}>
                       {v}
                     </td>
                   ))}
