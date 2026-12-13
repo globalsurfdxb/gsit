@@ -137,6 +137,7 @@ export const fortiswitch348G: LogitechProductData = {
     subhead: "Every version side by side. Need a comparison with another model? Ask us.",
     table: {
       columns: ["Specification", "FS-348G", "FS-348G-FPOE"],
+      mobileLayout: { columnWidths: ["28%", "36%", "36%"], minWidth: 520, freezeFirst: true },
       rows: [
         { label: "Ports", values: ["24x GE RJ45, 24x 2.5GE RJ45, 4x 10GE SFP+", "24x GE RJ45, 24x 2.5GE RJ45, 4x 10GE SFP+"] },
         { label: "PoE ports", values: ["None", "802.3af/at/bt"] },

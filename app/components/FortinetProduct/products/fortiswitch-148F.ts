@@ -144,6 +144,7 @@ export const fortiswitch148F: LogitechProductData = {
     subhead: "Every version side by side. Need a comparison with another model? Ask us.",
     table: {
       columns: ["Specification", "FS-148F", "FS-148F-POE", "FS-148F-FPOE"],
+      mobileLayout: { columnWidths: ["25%", "25%", "25%", "25%"], minWidth: 720, freezeFirst: true },
       rows: [
         { label: "Ports", values: ["48x GE RJ45, 4x 10GE SFP+", "48x GE RJ45, 4x 10GE SFP+", "48x GE RJ45, 4x 10GE SFP+"] },
         { label: "PoE ports", values: ["None", "24 (802.3af/at)", "48 (802.3af/at)"] },

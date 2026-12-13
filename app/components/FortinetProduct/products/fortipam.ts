@@ -147,6 +147,7 @@ export const fortipam: LogitechProductData = {
       {
         title: "VM sizing by seat tier",
         columns: ["Tier", "Seats", "vCPUs", "Memory", "Log disk", "Video disk"],
+        mobileLayout: { columnWidths: ["26%", "12%", "12%", "14%", "17%", "19%"], minWidth: 720, freezeFirst: true },
         rows: [
           { label: "FC1-10-PAVUL-591", values: ["Under 10", "2", "8 GB", "20 GB", "150 GB"] },
           { label: "FC2-10-PAVUL-591", values: ["Under 25", "4", "8 GB", "40 GB", "300 GB"] },
@@ -158,6 +159,7 @@ export const fortipam: LogitechProductData = {
       {
         title: "Hardware appliances",
         columns: ["Specification", "FPA-1000G", "FPA-3000G"],
+        mobileLayout: { columnWidths: ["40%", "30%", "30%"] },
         rows: [
           { label: "Users included", values: ["50", "100"] },
           { label: "Secrets", values: ["5,000", "10,000"] },

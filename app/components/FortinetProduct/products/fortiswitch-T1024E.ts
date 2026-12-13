@@ -137,6 +137,7 @@ export const fortiswitchT1024E: LogitechProductData = {
     subhead: "Every version side by side. Need a comparison with another model? Ask us.",
     table: {
       columns: ["Specification", "FS-T1024E", "FS-T1024F-FPOE"],
+      mobileLayout: { columnWidths: ["28%", "36%", "36%"], minWidth: 520, freezeFirst: true },
       rows: [
         { label: "Ports", values: ["24x 10G/5G/2.5G/1G RJ45, 2x 100GE QSFP28", "24x 10G/5G/2.5G/1G RJ45, 2x 100GE QSFP28"] },
         { label: "PoE ports", values: ["None", "24 (802.3af/at/bt type 4)"] },

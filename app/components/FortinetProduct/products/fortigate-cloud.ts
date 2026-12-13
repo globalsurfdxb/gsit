@@ -139,6 +139,7 @@ export const fortigateCloud: LogitechProductData = {
       {
         title: "Tiers compared",
         columns: ["Capability", "Basic", "Standard", "Advanced"],
+        mobileLayout: { columnWidths: ["34%", "22%", "22%", "22%"], minWidth: 480, freezeFirst: true },
         rows: [
           { label: "Zero-touch cloud provisioning", values: ["✓", "✓", "✓"] },
           { label: "Remote access to FortiGate", values: ["Read-only", "Full", "Full"] },

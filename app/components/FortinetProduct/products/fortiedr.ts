@@ -147,6 +147,7 @@ export const fortiedr: LogitechProductData = {
       {
         title: "Tiers compared",
         columns: ["Capability", "Discover and Protect", "Discover, Protect and Respond", "With XDR"],
+        mobileLayout: { columnWidths: ["32%", "23%", "29%", "16%"], minWidth: 640, freezeFirst: true },
         rows: [
           { label: "Asset discovery and assessment", values: ["✓", "✓", "✓"] },
           { label: "Attack surface reduction and application control", values: ["✓", "✓", "✓"] },

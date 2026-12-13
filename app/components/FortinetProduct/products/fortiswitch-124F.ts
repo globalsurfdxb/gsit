@@ -144,6 +144,7 @@ export const fortiswitch124F: LogitechProductData = {
     subhead: "Every version side by side. Need a comparison with another model? Ask us.",
     table: {
       columns: ["Specification", "FS-124F", "FS-124F-POE", "FS-124F-FPOE"],
+      mobileLayout: { columnWidths: ["25%", "25%", "25%", "25%"], minWidth: 720, freezeFirst: true },
       rows: [
         { label: "Ports", values: ["24x GE RJ45, 4x 10GE SFP+", "24x GE RJ45, 4x 10GE SFP+", "24x GE RJ45, 4x 10GE SFP+"] },
         { label: "PoE ports", values: ["None", "12 (802.3af/at)", "24 (802.3af/at)"] },

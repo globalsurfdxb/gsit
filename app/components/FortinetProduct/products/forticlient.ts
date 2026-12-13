@@ -147,6 +147,7 @@ export const forticlient: LogitechProductData = {
       {
         title: "Editions compared",
         columns: ["Capability", "VPN/ZTNA", "EPP/APT", "Managed"],
+        mobileLayout: { columnWidths: ["34%", "22%", "22%", "22%"], minWidth: 480, freezeFirst: true },
         rows: [
           { label: "Zero trust network access (ZTNA)", values: ["✓", "✓", "✓"] },
           { label: "SSL and IPsec VPN with MFA", values: ["✓", "✓", "✓"] },
