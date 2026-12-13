@@ -754,3 +754,29 @@ body {
 .cf-diagram[data-active="office"] .cf-flow[data-flow="office"] { opacity: 1; stroke-width: 3.4; stroke-dasharray: 9 6; animation: cf-run 1.1s linear infinite; }
 @keyframes cf-run { to { stroke-dashoffset: -15; } }
 @media (prefers-reduced-motion: reduce) { .cf-diagram[data-active] .cf-flow { animation: none !important; } }
+
+/* Smooth open/close for native <details> accordions (add class "details-smooth"). Pure CSS, no JS:
+   the content stays in the HTML (crawlable), and only the clicked panel animates.
+   Chrome/Edge 131+ animate the height; browsers without ::details-content / interpolate-size
+   simply open instantly as before. */
+.details-smooth {
+  interpolate-size: allow-keywords;
+}
+.details-smooth::details-content {
+  block-size: 0;
+  overflow: hidden;
+  opacity: 0;
+  transition:
+    block-size 0.35s cubic-bezier(0.4, 0, 0.2, 1),
+    opacity 0.3s ease,
+    content-visibility 0.35s allow-discrete;
+}
+.details-smooth[open]::details-content {
+  block-size: auto;
+  opacity: 1;
+}
+@media (prefers-reduced-motion: reduce) {
+  .details-smooth::details-content {
+    transition: none;
+  }
+}

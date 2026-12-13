@@ -38,7 +38,7 @@ export const popups: Record<string, PopupConfig> = {
       },
       { name: "name", label: "Name", type: "text", required: true, half: true },
       { name: "email", label: "Email", type: "email", required: true, half: true },
-      { name: "phone", label: "Phone", type: "tel", half: true },
+      { name: "phone", label: "Phone", type: "tel", required: true, half: true },
       { name: "company", label: "Company name", type: "text", half: true },
     ],
   },

@@ -39,7 +39,9 @@ export default function SpecTabs({ panes }: { panes: SpecPane[] }) {
 
   return (
     <div className="mt-52">
-      <div role="tablist" aria-label="Components" className="mb-5 flex flex-wrap gap-2" onKeyDown={onKey}>
+      {/* Small phones (<430px): two equal columns; inside a button the size sits beside the name
+          and only wraps under it (2px gap) when there is no room. From 430px: the usual wrapping row. */}
+      <div role="tablist" aria-label="Components" className="mb-5 grid grid-cols-2 gap-2 min-[430px]:flex min-[430px]:flex-wrap" onKeyDown={onKey}>
         {panes.map((p, i) => (
           <button
             key={p.label}
@@ -53,7 +55,7 @@ export default function SpecTabs({ panes }: { panes: SpecPane[] }) {
             aria-selected={i === cur}
             tabIndex={i === cur ? 0 : -1}
             onClick={() => setCur(i)}
-            className={`flex items-baseline gap-2 rounded-xl border px-[18px] py-2.5 text-[15px] font-medium transition-colors ${
+            className={`flex min-w-0 flex-wrap items-baseline content-start gap-x-2 gap-y-0.5 break-words rounded-xl border px-3.5 py-2.5 text-left text-[15px] font-medium transition-colors min-[430px]:flex-nowrap min-[430px]:px-[18px] ${
               i === cur ? "border-primary bg-primary text-white" : "border-[#e3e8f0] bg-white text-[#111] hover:border-[#c7d9fb]"
             }`}
           >

@@ -168,7 +168,7 @@ export default function ModelsTabs({
               </div>
 
               {/* Panels: accordion on mobile, tab panels on md+ */}
-              <div className="grid gap-3 md:mt-5 md:block">
+              <div className="grid gap-3 md:relative md:mt-5 md:grid md:grid-cols-1 md:gap-0">
                 {groups.map((g, i) => {
                   const isOpen = open === i;
                   return (
@@ -197,11 +197,17 @@ export default function ModelsTabs({
                         role="tabpanel"
                         id={`${uid}-p-${i}`}
                         aria-labelledby={`${uid}-t-${i}`}
-                        className={`px-4 pb-4 md:px-0 md:pb-0 ${
-                          isOpen ? "block" : "hidden"
-                        } ${tab === i ? "md:block" : "md:hidden"}`}
+                        className={`grid overflow-hidden transition-[grid-template-rows,opacity,transform] duration-300 ease-in-out motion-reduce:transition-none ${
+                          isOpen ? "grid-rows-[1fr] opacity-100" : "grid-rows-[0fr] opacity-0"
+                        } ${tab === i ? "md:relative md:col-start-1 md:row-start-1 md:grid-rows-[1fr] md:overflow-visible md:opacity-100 md:translate-y-0" : "md:absolute md:inset-x-0 md:top-0 md:col-start-1 md:row-start-1 md:pointer-events-none md:grid-rows-[1fr] md:opacity-0 md:translate-y-1"}`}
                       >
-                        <Panel group={g} onEnquire={onEnquire} />
+                        <div
+                          className={`min-h-0 overflow-hidden px-4 transition-[padding] duration-300 motion-reduce:transition-none ${
+                            isOpen ? "pb-4" : "pb-0"
+                          } md:overflow-visible md:px-0 md:pb-0`}
+                        >
+                          <Panel group={g} onEnquire={onEnquire} />
+                        </div>
                       </div>
                     </div>
                   );

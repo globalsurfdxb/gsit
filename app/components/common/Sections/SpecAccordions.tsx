@@ -17,7 +17,7 @@ export default function SpecAccordions({ columns, className = "" }: { columns: S
       {columns.map((col, ci) => (
         <div key={ci} className="grid gap-3">
           {col.map((g) => (
-            <details key={g.title} open={g.open} className="group rounded-xl border border-[#e3e8f0] bg-white open:border-[#c7d9fb]">
+            <details key={g.title} open={g.open} className="details-smooth group rounded-xl border border-[#e3e8f0] bg-white transition-colors duration-300 open:border-[#c7d9fb]">
               <summary className="flex cursor-pointer list-none items-center justify-between px-5 py-4 text-[17px] font-medium tracking-[-0.02em] text-[#111] [&::-webkit-details-marker]:hidden">
                 {g.title}
                 <span className="grid size-[26px] flex-none place-items-center rounded-full bg-[#eef5ff] text-primary transition-transform duration-300 group-open:rotate-45">

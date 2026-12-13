@@ -124,7 +124,8 @@ export default function EnquiryForm({ data }: { data: EnquiryDataType }) {
               </button>
             </div>
           ) : (
-            <form onSubmit={onSubmit} className="grid gap-4 sm:grid-cols-2">
+            <form onSubmit={onSubmit} className="grid gap-x-4 gap-y-5 sm:grid-cols-2">
+              {/* gap-y-5 (20px): room for the floating error under each field, nothing reserved */}
               <p className="text-[13.5px] text-paragraph sm:col-span-2">
                 Fields marked <span className="text-[#c41a1a]">*</span> are required.
               </p>
@@ -136,7 +137,7 @@ export default function EnquiryForm({ data }: { data: EnquiryDataType }) {
                 const errorKey = mappedKey && mappedKey !== "company" ? mappedKey as ContactField : null;
                 const fieldErrorId = `enq-${f.name}-error`;
                 return (
-                  <div key={f.name} className="grid gap-1.5">
+                  <div key={f.name} className="relative grid min-w-0 content-start gap-1.5">
                     <label htmlFor={`enq-${f.name}`} className="text-[14px] font-medium text-[#111]">
                       {f.label}
                       {required && <span className="ml-0.5 text-[#c41a1a]" aria-hidden>*</span>}
@@ -159,7 +160,7 @@ export default function EnquiryForm({ data }: { data: EnquiryDataType }) {
                         className={inputBase}
                       />
                     </div>
-                    <FieldError id={fieldErrorId} message={errorKey ? fieldErrors[errorKey] : undefined} />
+                    <FieldError id={fieldErrorId} message={errorKey ? fieldErrors[errorKey] : undefined} floating />
                   </div>
                 );
               })}
@@ -204,11 +205,12 @@ export default function EnquiryForm({ data }: { data: EnquiryDataType }) {
               <input type="hidden" name="Product" value={data.product} />
 
               <RecaptchaCheckbox className="sm:col-span-2" />
-              <div className="flex flex-col gap-3 sm:col-span-2 sm:flex-row sm:items-center sm:justify-between">
+              {/* Note sits under the button up to 1260px; side by side only on wider screens */}
+              <div className="flex flex-col items-start gap-3 sm:col-span-2 min-[1261px]:flex-row min-[1261px]:items-center min-[1261px]:justify-between">
                 <button
                   type="submit"
                   disabled={status === "sending"}
-                  className="inline-flex w-full items-center justify-center gap-2 rounded-[15px] border border-primary bg-primary px-7 py-3.5 text-16 font-medium text-white shadow-[0_0_2px_0_#0000000a,0_8px_8px_0_#00000014] transition-colors hover:bg-[#152d7a] disabled:cursor-wait disabled:opacity-60 sm:w-auto lg:px-8 lg:py-4 lg:text-[17px] lg:font-light"
+                  className="inline-flex w-full shrink-0 items-center justify-center gap-2 whitespace-nowrap rounded-[15px] border border-primary bg-primary px-7 py-3.5 text-16 font-medium text-white shadow-[0_0_2px_0_#0000000a,0_8px_8px_0_#00000014] transition-colors hover:bg-[#152d7a] disabled:cursor-wait disabled:opacity-60 sm:w-auto lg:px-8 lg:py-4 lg:text-[17px] lg:font-light"
                 >
                   {status === "sending" ? data.sendingText : data.submitText}
                   <ArrowRight strokeWidth={1} className="size-5" aria-hidden />
