@@ -6,6 +6,7 @@ import { submitFormElement } from "@/app/lib/form-submissions";
 import RecaptchaCheckbox from "@/app/components/common/forms/RecaptchaCheckbox";
 import { fieldErrorsFrom, formErrorMessage, type FormFieldErrors } from "@/app/lib/form-validation";
 import { uploadExtensionsFor } from "@/app/types/formSubmission";
+import { uploadFileError } from "@/app/lib/upload-validation";
 import { applyData, CAREERS_EMAIL } from "./data";
 
 const FORM_KEY = "career_application";
@@ -101,9 +102,15 @@ export default function ApplyForm({ role }: { role: string }) {
                 accept={ACCEPT}
                 aria-invalid={Boolean(errors[FILE_FIELD])}
                 aria-describedby={`${id}-cv-hint${errors[FILE_FIELD] ? ` ${id}-cv-error` : ""}`}
-                onChange={(event) => {
-                  setFileName(event.target.files?.[0]?.name ?? "");
+                onChange={async (event) => {
+                  const input = event.currentTarget;
+                  const file = input.files?.[0];
+                  setFileName(file?.name ?? "");
                   clearError(FILE_FIELD);
+                  // Check the CV straight away (type, size, real content), not only on submit.
+                  const error = file ? await uploadFileError(file, FORM_KEY) : null;
+                  // Ignore the result if another file was picked meanwhile.
+                  if (error && input.files?.[0] === file) setErrors((current) => ({ ...current, [FILE_FIELD]: error }));
                 }}
                 className="absolute inset-0 cursor-pointer opacity-0"
               />

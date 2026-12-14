@@ -1,11 +1,12 @@
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowLeft } from "lucide-react";
+import { ArrowLeft, Mail } from "lucide-react";
 import SectionTag from "@/app/components/common/SectionTag";
+import CustomButton from "@/app/components/common/CustomButton";
 import { jobTypeParts, type PublicCareer } from "@/app/lib/careers";
 import { JobMeta } from "./Index";
 import ApplyForm from "./ApplyForm";
-import { applyData, detailData } from "./data";
+import { applyData, CAREERS_EMAIL, closedData, detailData } from "./data";
 
 const blockCls = "border-b border-[#D3D3D3] py-6 lg:py-8";
 const headingCls = "text-24-medium text-primary";
@@ -32,7 +33,12 @@ const Detail = ({ job }: { job: PublicCareer }) => {
               {detailData.backLabel}
             </Link>
           </div>
-          <SectionTag text={detailData.tag} />
+          <div className="flex flex-wrap items-center gap-3">
+            <SectionTag text={detailData.tag} />
+            {job.closed && (
+              <span className="rounded-full bg-red-50 px-3 py-1 text-[14px] font-medium text-red-700">{closedData.badge}</span>
+            )}
+          </div>
           <h1 className="mt-4 md:mt-6.5 text-heading text-primary">{job.title}</h1>
           <div className="border-b border-[#D3D3D3] pb-6 lg:pb-8">
             <JobMeta jobType={job.jobType} location={job.location} all className="text-18" />
@@ -56,8 +62,8 @@ const Detail = ({ job }: { job: PublicCareer }) => {
             <div className="py-6 lg:py-8">
               <h2 className={headingCls}>{detailData.responsibilitiesHeading}</h2>
               <ul className="mt-5 flex flex-col gap-4">
-                {job.responsibilities.map((item) => (
-                  <li key={item} className="flex gap-4 text-18 text-paragraph">
+                {job.responsibilities.map((item, index) => (
+                  <li key={`${index}-${item}`} className="flex gap-4 text-18 text-paragraph">
                     <span aria-hidden className="mt-[0.6em] size-2.5 shrink-0 bg-primary" />
                     {item}
                   </li>
@@ -82,9 +88,29 @@ const Detail = ({ job }: { job: PublicCareer }) => {
                 <dd className="mt-1 text-paragraph">{job.location || "—"}</dd>
               </div>
             </dl>
-            <h2 className="mt-5 text-24-medium text-primary">{applyData.heading}</h2>
-            <p className="mt-1 text-18 text-paragraph">{applyData.subhead}</p>
-            <ApplyForm role={job.title} />
+            {job.closed ? (
+              <>
+                <h2 className="mt-5 text-24-medium text-primary">{closedData.heading}</h2>
+                <p className="mt-1 text-18 text-paragraph">{closedData.description}</p>
+                <div className="mt-6 flex flex-col gap-3">
+                  <CustomButton text={closedData.openRolesText} href={closedData.openRolesHref} dark />
+                  {/* Plain link: CustomButton capitalises its first letter, which would change the address */}
+                  <a
+                    href={`mailto:${CAREERS_EMAIL}`}
+                    className="inline-flex items-center justify-center gap-2 text-16 text-primary hover:underline"
+                  >
+                    <Mail className="size-4 shrink-0" strokeWidth={1.5} aria-hidden />
+                    {CAREERS_EMAIL}
+                  </a>
+                </div>
+              </>
+            ) : (
+              <>
+                <h2 className="mt-5 text-24-medium text-primary">{applyData.heading}</h2>
+                <p className="mt-1 text-18 text-paragraph">{applyData.subhead}</p>
+                <ApplyForm role={job.title} />
+              </>
+            )}
           </div>
         </aside>
       </div>

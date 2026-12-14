@@ -75,6 +75,15 @@ export const detailData = {
   backgroundImage: `${IMG}/creer-details-banner.jpeg`,
 };
 
+// Shown in place of the application form when the admin sets a job to Closed.
+export const closedData = {
+  badge: "Role closed",
+  heading: "This role is no longer open",
+  description: "We are not taking applications for this role. See our current openings, or send us your CV for future roles.",
+  openRolesText: "See open roles",
+  openRolesHref: "/careers#open-roles",
+};
+
 export const applyData = {
   jobTypeLabel: "Job type",
   locationLabel: "Location",

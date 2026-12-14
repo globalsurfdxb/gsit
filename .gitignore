@@ -43,9 +43,12 @@ next-env.d.ts
 
 /dev-asset
 
-/html
+
 
 .claude
 .aiignore
 .codeiumignore
 .aiexclude
+
+
+/html
