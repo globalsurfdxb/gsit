@@ -154,6 +154,7 @@ export const fortiap23JF: LogitechProductData = {
       {
         title: "Compare with similar models",
         columns: ["Specification", "FortiAP 23JF", "FortiAP 23JK", "FortiAP 432FR", "FortiAP 831F"],
+        mobileLayout: { columnWidths: ["22%", "19.5%", "19.5%", "19.5%", "19.5%"], minWidth: 780, freezeFirst: true },
         rows: [
           { label: "Wi-Fi standard", values: ["Wi-Fi 6", "Wi-Fi 7", "Wi-Fi 6", "Wi-Fi 6"] },
           { label: "Form factor", values: ["Wall plate or desk", "Wall plate or desk", "Industrial", "Indoor ceiling"] },

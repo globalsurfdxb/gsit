@@ -145,6 +145,7 @@ export const fortiswitchRugged: LogitechProductData = {
     subhead: "Every version side by side. Need a comparison with another model? Ask us.",
     table: {
       columns: ["Specification", "FSR-108F", "FSR-112F-POE", "FSR-216F-POE", "FSR-424F-POE"],
+      mobileLayout: { columnWidths: ["24%", "19%", "19%", "19%", "19%"], minWidth: 840, freezeFirst: true },
       rows: [
         { label: "Ports", values: ["6x GE RJ45, 2x GE SFP", "8x GE RJ45, 4x GE SFP", "16x GE RJ45, 4x 10GE SFP+", "12x 2.5GE RJ45, 12x 2.5GE SFP, 4x 10GE SFP+, 2x 40GE QSFP+"] },
         { label: "PoE ports", values: ["None", "8 (802.3af/at/bt)", "16 (802.3af/at/bt)", "12 (802.3af/at, UPOE 60 W)"] },

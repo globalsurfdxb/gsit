@@ -79,7 +79,7 @@ export default function ProductRange({ data, variant, subtitleClass }: Props) {
             id={`range-pane-${i}`}
             aria-labelledby={`range-tab-${i}`}
             hidden={i !== cur}
-            className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4"
+            className="grid gap-3 md:grid-cols-2 xl:grid-cols-4"
           >
             {t.items.map((p) => (
               <Link

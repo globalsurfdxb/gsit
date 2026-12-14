@@ -147,6 +147,7 @@ export const fortisase: LogitechProductData = {
       {
         title: "Editions compared",
         columns: ["Capability", "Standard", "Advanced", "Comprehensive"],
+        mobileLayout: { columnWidths: ["30%", "18%", "18%", "34%"], minWidth: 560, freezeFirst: true },
         rows: [
           { label: "Secure internet access (firewall, SWG)", values: ["✓", "✓", "✓"] },
           { label: "SSL inspection", values: ["✓", "✓", "✓"] },

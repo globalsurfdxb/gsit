@@ -162,6 +162,7 @@ export const fortiap244K: LogitechProductData = {
       {
         title: "Compare with similar models",
         columns: ["Specification", "FortiAP 244K", "FortiAP 222KL", "FortiAP 234G", "FortiAP 432G"],
+        mobileLayout: { columnWidths: ["22%", "19.5%", "19.5%", "19.5%", "19.5%"], minWidth: 780, freezeFirst: true },
         rows: [
           { label: "Wi-Fi standard", values: ["Wi-Fi 7", "Wi-Fi 7", "Wi-Fi 6E", "Wi-Fi 6E"] },
           { label: "Form factor", values: ["Outdoor", "Outdoor", "Outdoor", "Outdoor"] },

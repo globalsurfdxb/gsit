@@ -162,6 +162,7 @@ export const fortiap241K: LogitechProductData = {
       {
         title: "Compare with similar models",
         columns: ["Specification", "FortiAP 241K", "FortiAP 221K", "FortiAP 231K", "FortiAP 243K"],
+        mobileLayout: { columnWidths: ["22%", "19.5%", "19.5%", "19.5%", "19.5%"], minWidth: 780, freezeFirst: true },
         rows: [
           { label: "Wi-Fi standard", values: ["Wi-Fi 7", "Wi-Fi 7", "Wi-Fi 7", "Wi-Fi 7"] },
           { label: "Form factor", values: ["Indoor ceiling", "Indoor ceiling", "Indoor ceiling", "Indoor ceiling"] },

@@ -139,6 +139,7 @@ export const fortiauthenticator: LogitechProductData = {
       {
         title: "VM capacity by licence",
         columns: ["Capacity", "Base VM", "100-user upgrade", "1,000-user upgrade", "10,000-user upgrade", "100,000-user upgrade"],
+        mobileLayout: { columnWidths: ["28%", "14.4%", "14.4%", "14.4%", "14.4%", "14.4%"], minWidth: 720, freezeFirst: true },
         rows: [
           { label: "Local and remote users, user certificates", values: ["100", "+100", "+1,000", "+10,000", "+100,000"] },
           { label: "NAS devices", values: ["33", "+33", "+333", "+3,333", "+33,333"] },

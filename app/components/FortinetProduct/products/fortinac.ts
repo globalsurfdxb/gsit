@@ -147,6 +147,7 @@ export const fortinac: LogitechProductData = {
       {
         title: "Plus and Pro compared",
         columns: ["Capability", "Plus", "Pro"],
+        mobileLayout: { columnWidths: ["60%", "20%", "20%"] },
         rows: [
           { label: "Network discovery, profiling and classification", values: ["✓", "✓"] },
           { label: "Host registration and onboarding", values: ["✓", "✓"] },

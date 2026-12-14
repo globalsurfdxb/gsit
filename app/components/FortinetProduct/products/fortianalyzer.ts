@@ -147,6 +147,7 @@ export const fortianalyzer: LogitechProductData = {
       {
         title: "FortiAnalyzer Cloud daily allowance per FortiGate",
         columns: ["FortiGate size", "Daily log limit", "Rate limit"],
+        mobileLayout: { columnWidths: ["50%", "25%", "25%"] },
         rows: [
           { label: "FortiGate 30 to 90 series, or VM with 2 CPUs", values: ["200 MB", "6 logs per second"] },
           { label: "FortiGate 100 to 900 series, or VM with 4 CPUs", values: ["1 GB", "30 logs per second"] },
@@ -156,6 +157,7 @@ export const fortianalyzer: LogitechProductData = {
       {
         title: "Appliances",
         columns: ["Model", "GB per day", "Sustained logs per second", "Max ADOMs"],
+        mobileLayout: { columnWidths: ["32%", "18%", "32%", "18%"], minWidth: 640, freezeFirst: true },
         rows: [
           { label: "FortiAnalyzer 150G", values: ["25", "500", "3"] },
           { label: "FortiAnalyzer 300G", values: ["100", "2,000", "25"] },

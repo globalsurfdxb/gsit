@@ -144,6 +144,7 @@ export const fortiswitch108F: LogitechProductData = {
     subhead: "Every version side by side. Need a comparison with another model? Ask us.",
     table: {
       columns: ["Specification", "FS-108F", "FS-108F-POE", "FS-108F-FPOE"],
+      mobileLayout: { columnWidths: ["25%", "25%", "25%", "25%"], minWidth: 720, freezeFirst: true },
       rows: [
         { label: "Ports", values: ["7x GE RJ45, 1x GE PoE-powered RJ45, 2x GE SFP", "8x GE RJ45, 2x GE SFP", "8x GE RJ45, 2x GE SFP"] },
         { label: "PoE ports", values: ["None", "8 (802.3af/at)", "8 (802.3af/at)"] },

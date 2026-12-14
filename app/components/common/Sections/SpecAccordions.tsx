@@ -3,7 +3,7 @@ import { Plus } from "lucide-react";
 
 export interface SpecGroup {
   title: string;
-  open?: boolean; // starts expanded
+  open?: boolean; // legacy page hint; initial open state is set by the first group below
   // A row without a label spans the full width
   rows: { label?: string; value: string }[];
 }
@@ -16,8 +16,8 @@ export default function SpecAccordions({ columns, className = "" }: { columns: S
     <div className={`${className}grid gap-3 min-[900px]:grid-cols-2 min-[900px]:items-start`}>
       {columns.map((col, ci) => (
         <div key={ci} className="grid gap-3">
-          {col.map((g) => (
-            <details key={g.title} open={g.open} className="details-smooth group rounded-xl border border-[#e3e8f0] bg-white transition-colors duration-300 open:border-[#c7d9fb]">
+          {col.map((g, gi) => (
+            <details key={g.title} open={ci === 0 && gi === 0} className="details-smooth group rounded-xl border border-[#e3e8f0] bg-white transition-colors duration-300 open:border-[#c7d9fb]">
               <summary className="flex cursor-pointer list-none items-center justify-between px-5 py-4 text-[17px] font-medium tracking-[-0.02em] text-[#111] [&::-webkit-details-marker]:hidden">
                 {g.title}
                 <span className="grid size-[26px] flex-none place-items-center rounded-full bg-[#eef5ff] text-primary transition-transform duration-300 group-open:rotate-45">

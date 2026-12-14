@@ -77,7 +77,7 @@ export const meetup2: LogitechProductData = {
   },
   featuresData: {
     tag: "Features",
-    heading: "Core Capabilities\n of the Logitech MeetUp 2",
+    heading: "Core Capabilities\n of the Logitech MeetUp2",
     highlightLast: 5,
     subhead: "MeetUp 2 combines a wide-view camera, beamforming microphones and AI processing in one compact bar. Logitech software keeps each room easy to manage.",
     data: [
@@ -130,7 +130,7 @@ export const meetup2: LogitechProductData = {
   },
   packageData: {
     tag: "Package Content",
-    heading: "Included Items\n With Logitech MeetUp 2",
+    heading: "Included Items\n With Logitech MeetUp2",
     highlightLast: 4,
     layout: "five",
     items: [

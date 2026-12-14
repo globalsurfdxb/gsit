@@ -163,6 +163,7 @@ export const fortitokenMobile: LogitechProductData = {
       {
         title: "Licence packs",
         columns: ["SKU", "Users", "Licence", "Delivery"],
+        mobileLayout: { columnWidths: ["28%", "13%", "29.5%", "29.5%"], minWidth: 480 },
         rows: [
           { label: "FTM-ELIC-5", values: ["5", "Perpetual", "Electronic"] },
           { label: "FTM-ELIC-10", values: ["10", "Perpetual", "Electronic"] },

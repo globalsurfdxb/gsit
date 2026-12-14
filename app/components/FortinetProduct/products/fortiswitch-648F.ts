@@ -137,6 +137,7 @@ export const fortiswitch648F: LogitechProductData = {
     subhead: "Every version side by side. Need a comparison with another model? Ask us.",
     table: {
       columns: ["Specification", "FS-648F", "FS-648F-FPOE"],
+      mobileLayout: { columnWidths: ["28%", "36%", "36%"], minWidth: 520, freezeFirst: true },
       rows: [
         { label: "Ports", values: ["32x 1/2.5GE RJ45, 16x 1/2.5/5GE RJ45, 8x 25GE SFP28", "32x 1/2.5GE RJ45, 16x 1/2.5/5GE RJ45, 8x 25GE SFP28"] },
         { label: "PoE ports", values: ["None", "48 (802.3af/at/bt type 4)"] },

@@ -59,7 +59,7 @@ function Panel({
         </div>
       )}
 
-      <div className={`grid gap-3 md:grid-cols-2 ${group.columns === 2 ? "" : "xl:grid-cols-4"}`}>
+      <div className={`grid gap-3 sm:grid-cols-2  lg:grid-cols-3 ${group.columns === 2 ? "" : "xl:grid-cols-4"}`}>
         {group.models.map((m) => (
           <article
             key={m.name}

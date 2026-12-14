@@ -49,7 +49,7 @@ export const fortiswitch1024E: LogitechProductData = {
   },
   modelsData: {
     tag: "Model",
-    heading: "The\n FortiSwitch 1024E",
+    heading: "The FortiSwitch 1024E",
     highlightLast: 2,
     subhead: "We confirm the fit during a short network review.",
     groups: [
