@@ -30,6 +30,9 @@ import Extras from "./Sections/Extras";
 import RiskCards from "./Sections/RiskCards";
 import PartnerTiles from "./Sections/PartnerTiles";
 import RoleCards from "./Sections/RoleCards";
+import ServiceRows from "./Sections/ServiceRows";
+import AudienceCards from "./Sections/AudienceCards";
+import FlowCards from "./Sections/FlowCards";
 import Definition from "./Sections/Definition";
 import { DARK, Shell } from "./Sections/ui";
 import type { CyberSolutionPage, Section } from "./types";
@@ -119,6 +122,7 @@ function Cards({ s }: { s: Extract<Section, { type: "cards" }> }) {
     <IconCardGrid
       data={{
         ...s.head,
+        ...(s.note ? { footnote: s.note } : {}), // optional line under the grid
         servicesData: s.items.map((it) => ({
           icon: it.icon,
           title: it.title,
@@ -167,9 +171,15 @@ function Body({ s }: { s: Section }) {
     case "risks":
       return <RiskCards items={s.items} />;
     case "partners":
-      return <PartnerTiles logos={s.logos} />;
+      return <PartnerTiles logos={s.logos} links={s.links} />;
+    case "flow":
+      return <FlowCards items={s.items} />;
     case "roles":
       return <RoleCards items={s.items} />;
+    case "services":
+      return <ServiceRows items={s.items} />;
+    case "audience":
+      return <AudienceCards items={s.items} columns={s.columns} />;
     default:
       return null; // "blocks": only the blocks under it
   }

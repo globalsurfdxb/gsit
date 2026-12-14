@@ -5,7 +5,7 @@ import { Chip, DARK, Squares, TINT } from "./ui";
 interface Props {
   id?: string;
   head: Head;
-  lead: { value: string; title: string; text: string };
+  lead: { icon?: string; value: string; title: string; text: string }; // icon: optional chip above the figure (IAM)
   items: IconItem[];
 }
 
@@ -18,6 +18,7 @@ export default function WhyLead({ id, head, lead, items }: Props) {
         <div className="mt-52 grid gap-3 md:gap-6 lg:grid-cols-[minmax(0,.9fr)_minmax(0,2fr)]">
           <article className={`relative flex min-h-[280px] flex-col justify-between gap-10 overflow-hidden rounded-2xl p-6 lg:p-8 ${DARK}`}>
             <Squares />
+            {lead.icon && <Chip icon={lead.icon} dark size="sm" />}
             <p className="text-[88px] font-medium leading-[0.9] tracking-[-0.04em] lg:text-[120px]">
               {lead.value}
             </p>

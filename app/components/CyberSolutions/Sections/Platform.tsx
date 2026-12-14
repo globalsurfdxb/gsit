@@ -12,17 +12,18 @@ interface Props {
   text: string;
   checks: string[];
   button?: LinkItem; // optional action under the text
+  imagePosition?: string; // optional focal point of the photo, e.g. "66% 50%" (default: centre)
 }
 
 // Photo beside a panel: a short title and text (and an optional button) over a checklist
-export default function Platform({ id, head, image, title, text, checks, button }: Props) {
+export default function Platform({ id, head, image, title, text, checks, button, imagePosition }: Props) {
   return (
     <section id={id} className="scroll-mt-8 rounded-2xl bg-white py-82">
       <div className="container">
         <SectionHeader data={head} variant="defaultBorder" subtitleClass="max-w-[52ch]" />
         <div className="mt-52 grid gap-3 lg:grid-cols-[1fr_1.25fr] lg:gap-6">
           <figure className="relative min-h-[280px] overflow-hidden rounded-2xl">
-            <Image src={image.src} alt={image.alt} fill sizes="(min-width:1024px) 45vw, 100vw" className="object-cover" />
+            <Image src={image.src} alt={image.alt} fill sizes="(min-width:1024px) 45vw, 100vw" className="object-cover" style={imagePosition ? { objectPosition: imagePosition } : undefined} />
           </figure>
           <div className="flex flex-col justify-center gap-8 rounded-2xl border border-[#e9e9e9] bg-[linear-gradient(90deg,rgba(255,255,255,.85),rgba(248,250,255,.6))] p-6 md:p-8 xl:p-10">
             <div>

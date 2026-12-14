@@ -382,7 +382,7 @@ export default function EnquiryTabs({ data, id = "start" }: { data: EnquiryTabsD
           </div>
         ) : (
         <div className="grid gap-4 lg:sticky lg:top-8">
-          <SectionTag text={data.tag} />
+          {data.tag && <SectionTag text={data.tag} />}
           <div id={`${id}-heading`}>
             <HeadingTag as="h2" text={data.heading} highlightLast={data.highlightLast} />
           </div>

@@ -35,7 +35,6 @@ export const backupAsAService: CyberSolutionPage = {
     twitterDescription: SHARE_DESCRIPTION,
   },
   hero: {
-    crumbs: [{ label: "Home", href: "/" }, { label: "Backup as a Service" }],
     tag: "Managed Backup as a Service · Dubai, UAE",
     heading: "Backups You Can Actually Restore:\nBackup as a Service in Dubai",
     highlightLast: 6,
@@ -248,14 +247,15 @@ export const backupAsAService: CyberSolutionPage = {
       ],
       overlap: {
         title: "What BaaS changes for your business",
+        // bold lead-in on each line, as in the handoff
         items: [
-          "Predictable monthly costs instead of sudden hardware purchases & refreshes",
-          "Rapid recovery when needed, with planned & tested restore processes",
-          "Audit reports ready on demand for reviews & compliance documentation",
-          "Internal IT time freed up from chasing failed backup jobs",
-          "Ransomware & disaster protection through off-site, protected copies",
-          "Coverage that scales as you add systems, data & storage",
-        ],
+          ["Predictable monthly costs", " instead of sudden hardware purchases & refreshes"],
+          ["Rapid recovery when needed", ", with planned & tested restore processes"],
+          ["Audit reports ready on demand", " for reviews & compliance documentation"],
+          ["Internal IT time freed up", " from chasing failed backup jobs"],
+          ["Ransomware & disaster protection", " through off-site, protected copies"],
+          ["Coverage that scales", " as you add systems, data & storage"],
+        ].map(([bold, rest]) => ({ text: bold + rest, links: [{ text: bold }] })),
       },
     },
     {
@@ -550,7 +550,8 @@ export const backupAsAService: CyberSolutionPage = {
       "@id": `${URL}#breadcrumb`,
       itemListElement: [
         { "@type": "ListItem", position: 1, name: "Home", item: `${SITE}/` },
-        { "@type": "ListItem", position: 2, name: "Backup as a Service", item: URL },
+        { "@type": "ListItem", position: 2, name: "Cybersecurity", item: `${SITE}/cyber-security` },
+        { "@type": "ListItem", position: 3, name: "Backup as a Service", item: URL },
       ],
     },
     {

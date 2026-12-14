@@ -53,7 +53,7 @@ export default function Deliver({ id, head, card, caption, steps }: Props) {
                 >
                   <Chip icon={s.icon} size="sm" />
                   <div>
-                    <p className="text-[14px] text-paragraph">{s.meta}</p>
+                    {s.meta && <p className="text-[14px] text-paragraph">{s.meta}</p>}
                     <h3 className="mt-1 text-[20px] font-medium leading-[1.4] tracking-[-0.03em] text-primary lg:text-[22px]">{s.title}</h3>
                     <p className="mt-1.5 text-[16px] leading-[1.55] text-paragraph 3xl:text-[18px] 3xl:leading-[1.445]">{s.text}</p>
                   </div>
