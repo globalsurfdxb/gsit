@@ -87,7 +87,6 @@ export default function EnquiryTabs({ data, id = "start" }: { data: EnquiryTabsD
       // e.g. the FortiGate fields only while the product area is empty or "FortiGate firewalls"
       !(f.onlyWhen && f.onlyWhen.tabs.includes(tab) && values[f.onlyWhen.field] && !f.onlyWhen.values.includes(values[f.onlyWhen.field])),
   );
-  const modelField = current.modelField;
 
   // Switching tab clears any choice that the new tab does not offer
   const switchTab = (next: string) => {
@@ -154,12 +153,6 @@ export default function EnquiryTabs({ data, id = "start" }: { data: EnquiryTabsD
     return () => document.removeEventListener("click", onClick, true);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [data, id, scrollTo]);
-
-  // Chip: what was picked; a link-filled field (e.g. product area) stands in when no model is picked
-  const linkValue = (data.linkFields ?? []).filter((k) => fields.some((f) => f.name === k)).map((k) => values[k]).find(Boolean);
-  const pickText = [current.pickName, (modelField && values[modelField]) || linkValue, tab === "bundle" && values.bundle]
-    .filter(Boolean)
-    .join(" · ");
 
   async function onSubmit(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
@@ -519,22 +512,6 @@ export default function EnquiryTabs({ data, id = "start" }: { data: EnquiryTabsD
                   {current.title}
                   {data.formSub && <span className="mt-1.5 block text-16 font-normal tracking-normal text-paragraph">{data.formSub}</span>}
                 </h3>
-                {source && (
-                  <span className="inline-flex items-center gap-2 rounded-full border border-[#c7d9fb] bg-white py-1 pl-3 pr-1 text-[13.5px] text-primary">
-                    {pickText}
-                    <button
-                      type="button"
-                      onClick={() => {
-                        setSource("");
-                        if (modelField) set(modelField, "");
-                      }}
-                      aria-label="Clear selection"
-                      className="rounded-full px-2.5 py-1 text-[13px] text-paragraph hover:bg-bgF5F9FC hover:text-primary"
-                    >
-                      Change
-                    </button>
-                  </span>
-                )}
               </div>
 
               {/* Tabs: each one shows its own fields below. A single-tab form skips the picker and sends its type hidden. */}
