@@ -1,6 +1,7 @@
 import Image from "next/image";
 import SectionHeader from "@/app/components/common/Heading/SectionHeader";
-import type { Head, Img } from "../types";
+import CustomButton from "@/app/components/common/CustomButton";
+import type { Head, Img, LinkItem } from "../types";
 import { Checklist } from "./ui";
 
 interface Props {
@@ -10,10 +11,11 @@ interface Props {
   title: string;
   text: string;
   checks: string[];
+  button?: LinkItem; // optional action under the text
 }
 
-// Photo beside a panel: a short title and text over a checklist
-export default function Platform({ id, head, image, title, text, checks }: Props) {
+// Photo beside a panel: a short title and text (and an optional button) over a checklist
+export default function Platform({ id, head, image, title, text, checks, button }: Props) {
   return (
     <section id={id} className="scroll-mt-8 rounded-2xl bg-white py-82">
       <div className="container">
@@ -26,6 +28,11 @@ export default function Platform({ id, head, image, title, text, checks }: Props
             <div>
               <h3 className="text-24 font-medium leading-[1.4] tracking-[-0.03em] text-primary">{title}</h3>
               <p className="mt-4 text-[16px] leading-[1.625] text-paragraph 3xl:text-[18px]">{text}</p>
+              {button && (
+                <div className="mt-6">
+                  <CustomButton text={button.text} href={button.href} dark icon="/assets/images/icons/fullarrow.svg" />
+                </div>
+              )}
             </div>
             <Checklist items={checks} className="w-full" />
           </div>

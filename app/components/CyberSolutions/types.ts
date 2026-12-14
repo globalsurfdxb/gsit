@@ -207,8 +207,16 @@ export type Section =
   | (Base & { type: "stats"; items: { value: string; label: string; source: string; dark?: boolean }[] })
   // Large figure card beside four reasons
   | (Base & { type: "why"; lead: { value: string; title: string; text: string }; items: IconItem[] })
-  // Photo beside a checklist panel
-  | (Base & { type: "platform"; image: Img; title: string; text: string; checks: string[] })
+  // Photo beside a checklist panel; button: optional action under the text (e.g. "Book a backup assessment")
+  | (Base & { type: "platform"; image: Img; title: string; text: string; checks: string[]; button?: LinkItem })
+  // Red-tagged risk cards with a "How we stop it" line (RiskCards; data protection pages)
+  | (Base & { type: "risks"; items: IconItem[] })
+  // "Why GS IT" cards on a light tint, dark: the navy lead card (RoleCards; data protection pages)
+  | (Base & { type: "roles"; items: (IconItem & { dark?: boolean })[] })
+  // Brand logos in dashed tiles under a section heading (PartnerTiles)
+  | (Base & { type: "partners"; logos: Img[] })
+  // Photo link cards to related service pages (RelatedCards)
+  | (Base & { type: "related"; items: { href: string; image: string; title: string; text: string }[] })
   // Call-to-action panel with a checklist
   | {
       type: "cta";

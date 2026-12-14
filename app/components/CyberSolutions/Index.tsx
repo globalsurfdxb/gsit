@@ -16,6 +16,7 @@ import TrustedBy from "@/app/components/common/TrustedBy";
 import ServicesGrid from "@/app/components/common/Sections/ServicesGrid";
 import ProblemSolution from "@/app/components/common/Sections/ProblemSolution";
 import ProcedureSteps from "@/app/components/common/Sections/ProcedureSteps";
+import RelatedCards from "@/app/components/common/Sections/RelatedCards";
 import Testimonials from "@/app/components/common/Testimonials";
 import { testimonialsData } from "@/app/components/common/data";
 import StepTabs from "./Sections/StepTabs";
@@ -26,6 +27,9 @@ import QuoteFactors from "./Sections/QuoteFactors";
 import TypesTable from "./Sections/TypesTable";
 import FeatureTabs from "./Sections/FeatureTabs";
 import Extras from "./Sections/Extras";
+import RiskCards from "./Sections/RiskCards";
+import PartnerTiles from "./Sections/PartnerTiles";
+import RoleCards from "./Sections/RoleCards";
 import Definition from "./Sections/Definition";
 import { DARK, Shell } from "./Sections/ui";
 import type { CyberSolutionPage, Section } from "./types";
@@ -160,6 +164,12 @@ function Body({ s }: { s: Section }) {
       return <QuoteFactors checks={s.checks} table={s.table} tableFirst={s.tableFirst} />;
     case "table":
       return <TypesTable label={s.label} columns={s.columns} rows={s.rows} plainLast={s.plainLast} />;
+    case "risks":
+      return <RiskCards items={s.items} />;
+    case "partners":
+      return <PartnerTiles logos={s.logos} />;
+    case "roles":
+      return <RoleCards items={s.items} />;
     default:
       return null; // "blocks": only the blocks under it
   }
@@ -287,6 +297,12 @@ function Block({ s }: { s: Section }) {
         <Definition id={s.id} head={s.head} headInside={s.headInside} lead={s.lead} paragraphs={s.paragraphs} feats={s.feats} panel={s.panel}>
           <Extras items={s.after} />
         </Definition>
+      );
+    case "related":
+      return (
+        <div id={s.id} className="scroll-mt-8">
+          <RelatedCards variant="defaultBorder" subtitleClass="max-w-[52ch]" data={{ ...s.head, linkLabel: "", items: s.items }} />
+        </div>
       );
     case "reviews":
       return (
