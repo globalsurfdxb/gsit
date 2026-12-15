@@ -36,12 +36,11 @@ export default function ServiceRows({ items }: { items: ServiceRow[] }) {
             {s.list && (
               <ul className="m-0 grid w-full list-none grid-cols-1 gap-[18px] p-0 md:grid-cols-2 md:gap-x-7 md:gap-y-[22px]">
                 {s.list.map((it) => (
-                  <li key={it.title} className="flex items-start gap-3.5">
-                    <CheckCircle className="mt-0.5 size-7 shrink-0 text-primary" />
-                    <div>
-                      <b className="block text-18 font-medium leading-[1.4] text-primary">{it.title}</b>
-                      <span className="mt-1 block text-17 leading-[1.6] text-paragraph">{it.text}</span>
-                    </div>
+                  // below 500px no tick: title and text run from the left edge; from 500px the tick sits beside them
+                  <li key={it.title} className="grid grid-cols-[auto_minmax(0,1fr)] items-start gap-x-3.5">
+                    <CheckCircle className="mt-0.5 hidden size-7 shrink-0 text-primary min-[500px]:block" />
+                    <b className="col-span-2 block text-18 font-medium leading-[1.4] text-primary min-[500px]:col-span-1">{it.title}</b>
+                    <span className="col-span-2 mt-1 block text-17 max-sm:leading-[1.6]! text-paragraph min-[500px]:col-span-1 min-[500px]:col-start-2">{it.text}</span>
                   </li>
                 ))}
               </ul>

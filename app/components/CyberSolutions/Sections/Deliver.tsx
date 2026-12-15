@@ -8,14 +8,15 @@ interface Props {
   card: { icon: string; title: string; muted: string; text: string; link: LinkItem };
   caption: string;
   steps: { icon: string; meta: string; title: string; text: string }[];
+  subtitleClass?: string; // width of the section description (default max-w-[52ch]; the BaaS page uses 46ch)
 }
 
 // "What we do": a navy summary card beside the "How we deliver" steps, joined by a dashed line
-export default function Deliver({ id, head, card, caption, steps }: Props) {
+export default function Deliver({ id, head, card, caption, steps, subtitleClass = "max-w-[52ch]" }: Props) {
   return (
     <section id={id} className="scroll-mt-8 rounded-2xl bg-white py-82">
       <div className="container">
-        <SectionHeader data={head} variant="defaultBorder" subtitleClass="max-w-[52ch]" />
+        <SectionHeader data={head} variant="defaultBorder" subtitleClass={subtitleClass} />
         <div className="mt-52 grid gap-3 md:gap-6 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.45fr)]">
           <article className={`relative flex flex-col justify-between gap-8 overflow-hidden rounded-2xl p-4 md:p-6 lg:p-8 ${DARK}`}>
             <Squares />
@@ -39,13 +40,13 @@ export default function Deliver({ id, head, card, caption, steps }: Props) {
             </a>
           </article>
 
-          <div className={`rounded-2xl px-5 py-2 lg:px-8 ${TINT}`}>
+          <div className={`rounded-2xl max-sm:px-3! px-5 py-2 lg:px-8 ${TINT}`}>
             <p className="pt-5 text-[14px] uppercase tracking-[0.04em] text-paragraph">{caption}</p>
             <ol className="list-none p-0">
               {steps.map((s, i) => (
                 <li
                   key={s.title}
-                  className={`relative grid grid-cols-[42px_minmax(0,1fr)] gap-4 py-5 lg:gap-5 ${i ? "border-t border-[#dfe6f3]" : ""} ${
+                  className={`relative grid grid-cols-[42px_minmax(0,1fr)] gap-4 py-5 lg:gap-5 ${i ? "after:absolute after:right-0 after:top-0 after:left-[58px] after:h-px after:bg-[#dfe6f3] after:content-[''] lg:after:left-[62px]" : ""} ${
                     i < steps.length - 1
                       ? "before:absolute before:-bottom-[22px] before:left-[20.5px] before:top-[66px] before:w-px before:bg-[repeating-linear-gradient(180deg,#c7d9fb_0_5px,transparent_5px_10px)] before:content-['']"
                       : ""

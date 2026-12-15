@@ -324,7 +324,7 @@
     "description": "GS IT helps businesses across the UAE give staff safe access from anywhere: a business VPN, zero trust network access (ZTNA), or both, with every device checked first.",
     "backgroundImage": "/assets/images/secure-remote-access-dubai/sra-hero.webp",
     "backgroundImageAlt": "Employee working on a laptop over a secure business VPN connection",
-    "mobbanner": "/assets/images/secure-remote-access-dubai/sra-hero.webp",
+    "mobbanner": "/assets/images/secure-remote-access-dubai/mobile-bnr.jpg",
     "mobbannerAlt": "Employee working on a laptop over a secure business VPN connection",
     "buttons": [
       {
@@ -734,6 +734,7 @@
   "cta": {
     "id": "ia-quote",
     "image": "/assets/images/secure-remote-access-dubai/sra-hero.webp",
+    "narrowForm": true,
     "tag": "",
     "heading": "Book a Remote\nAccess Review",
     "highlightLast": 2,

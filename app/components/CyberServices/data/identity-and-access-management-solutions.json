@@ -348,7 +348,7 @@
     "description": "GS IT deploys identity and access management, multi-factor authentication and single sign-on that verify every user across cloud and on-premises systems for businesses across the UAE.",
     "backgroundImage": "/assets/images/identity-and-access-management-solutions/iam-hero-key-cabinet.webp",
     "backgroundImageAlt": "Employee presenting a key fob to the reader on a secure key cabinet",
-    "mobbanner": "/assets/images/identity-and-access-management-solutions/iam-hero-key-cabinet.webp",
+    "mobbanner": "/assets/images/identity-and-access-management-solutions/key-security.jpg",
     "mobbannerAlt": "Employee presenting a key fob to the reader on a secure key cabinet",
     "buttons": [
       {
@@ -975,6 +975,7 @@
   "cta": {
     "id": "ia-quote",
     "image": "/assets/images/identity-and-access-management-solutions/iam-hero-key-cabinet.webp",
+    "narrowForm": true,
     "tag": "",
     "heading": "Book an\nAccess Review",
     "highlightLast": 2,

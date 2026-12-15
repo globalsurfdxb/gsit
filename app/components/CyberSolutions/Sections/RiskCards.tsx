@@ -25,7 +25,7 @@ export default function RiskCards({ items }: { items: RiskItem[] }) {
           <h3 className="text-24 font-medium leading-[1.4] tracking-[-0.03em] text-paragraph">{it.title}</h3>
           <p className="text-18 leading-[1.6] text-paragraph">{it.text}</p>
           {it.fix && (
-            <p className="mt-auto border-t border-[#efefef] pt-3.5 text-18 leading-[1.6] text-paragraph">
+            <p className="mt-auto border-t border-[#efefef] pt-3.5 text-[16px] leading-[1.6] text-paragraph">
               <b className="font-medium text-primary">{it.fix.label}</b>{" "}
               {typeof it.fix.text === "string" ? it.fix.text : <Linked value={it.fix.text} boldClassName="font-medium text-primary" />}
             </p>

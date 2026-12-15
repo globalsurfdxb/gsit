@@ -51,7 +51,10 @@ export const backupAsAService: CyberSolutionPage = {
       { value: "Monitored", desc: "Backup Health Monitoring & Reporting" },
     ],
     image: { src: `${IMG}/baas-hero.webp`, alt: HERO_ALT, width: 1672, height: 941 },
+    // Phone banner (below 768px): replace with the mobile image in public/assets/images/backup-as-a-service/
+    mobbanner: `${IMG}/mobile-bnr.jpg`,
   },
+  subheadClass: "max-w-[46ch]",
   sections: [
     {
       id: "wwd",
@@ -130,6 +133,7 @@ export const backupAsAService: CyberSolutionPage = {
       id: "offer",
       type: "choices",
       columns: 3,
+      photo: true,
       head: {
         tag: "What we manage",
         heading: "What GS IT\nManages for You",
@@ -471,6 +475,7 @@ export const backupAsAService: CyberSolutionPage = {
     formSub: "Tell us what you need to protect and we’ll review your current backups.",
     submit: "Book a Backup Assessment",
     image: `${IMG}/baas-hero.webp`,
+    narrowForm: true,
     steps: [
       { title: "Review your data & workloads", text: "Volumes, environments and how backups run today." },
       { title: "Agree recovery targets", text: "RTO, RPO and retention for each workload." },

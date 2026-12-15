@@ -27,6 +27,7 @@ export interface BentoTile {
   textAfterList?: boolean; // the text follows the ticked list, e.g. "If you answered yes…" under a quick check
   href?: string; // the whole tile links here (its title is the link), e.g. "Your Industry" → the enquiry form
   link?: { text: string; href: string }; // text link with an arrow under the list, e.g. "Compare SD-WAN platforms"
+  risk?: boolean; // optional (light tiles): red "Risk 01" tag and red outlined icon, like the risk cards (device encryption)
 }
 
 export interface BentoData {
@@ -75,6 +76,7 @@ export default function OverviewBento({ data, variant, subtitleClass, children }
           {data.data.map((tile, i) => {
             const isPhoto = tile.variant === "photo";
             const isDark = tile.variant === "dark";
+            const risk = !!tile.risk && !isDark;
             const last = i === data.data.length - 1;
             const paragraphs = (
                   <div className={`flex flex-col gap-3 `}>
@@ -102,7 +104,7 @@ export default function OverviewBento({ data, variant, subtitleClass, children }
                 className={`min-w-0 rounded-2xl ${tile.href ? "relative" : ""} ${span} ${
                   isPhoto
                     ? "overflow-hidden border border-[#efefef] bg-white"
-                    : `flex flex-col justify-between gap-5 p-6 ${isDark ? DARK : LIGHT}`
+                    : `flex flex-col justify-between gap-5 p-6 ${isDark ? DARK : risk ? "border border-[#f0f0f5] bg-[#fafafd]" : LIGHT}`
                 }`}
               >
                 {isPhoto && tile.image && (
@@ -119,13 +121,19 @@ export default function OverviewBento({ data, variant, subtitleClass, children }
                     {tile.icon && (
                       <span
                         className={`grid size-[52px] shrink-0 place-items-center rounded-lg sm:size-[58px] ${
-                          isDark ? "bg-white/14 text-white" : "bg-white text-primary"
+                          isDark ? "bg-white/14 text-white" : risk ? "border border-colorred/15 bg-white text-colorred" : "bg-white text-primary"
                         }`}
                       >
                         <LucideIcon name={tile.icon} className="size-6" strokeWidth={1.5} />
                       </span>
                     )}
-                    {tile.label && (
+                    {tile.label && risk && (
+                      <span className="inline-flex items-center gap-2 whitespace-nowrap text-[14px] uppercase leading-[1.4] tracking-[0.02em] text-colorred">
+                        <span aria-hidden="true" className="size-2 bg-colorred" />
+                        {tile.label}
+                      </span>
+                    )}
+                    {tile.label && !risk && (
                       <span
                         className={`whitespace-nowrap rounded-full px-3 py-1 text-[13px] font-medium uppercase leading-[1.4] tracking-[0.04em] ${
                           isDark ? "bg-white/14 text-white" : "bg-white text-primary"

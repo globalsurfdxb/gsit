@@ -222,6 +222,7 @@ export type Section =
   // Threat cards around a dark "Our Solution" card
   | (Base & {
       type: "bento";
+      risk?: boolean; // optional: red "Risk 01" tags and icons on the light tiles, like the risk cards (device encryption)
       items: (
         | { icon: string; tag: string; title: string; text: string; fix: { label: string; text: string }; dark?: boolean }
         | { icon: string; tag: string; solution: true; title: string; muted: string; text: string; list: string[]; dark?: boolean }
@@ -257,6 +258,8 @@ export type Section =
       text: string;
       button: LinkItem;
       checks: string[];
+      image?: string; // optional background photo; empty or left off: the shared cybersecurity photo
+      mobImage?: string; // optional phone photo; default: image, else the shared phone photo
     }
   | (Base & {
       type: "faq";
@@ -281,7 +284,7 @@ export type Section =
   // Definition: a bold lead, paragraphs, label / value facts and a diagram
   | (Base & { type: "what"; lead: { strong: string; text?: string }; paragraphs: string[]; facts?: { label: string; text: string }[]; diagram?: "ngfw" | "cloud" })
   // Option, brand or comparison cards, optionally in titled groups
-  | (Base & { type: "choices"; columns?: 2 | 3 | 4 | 5; groups: { title?: string; items: Choice[] }[] })
+  | (Base & { type: "choices"; columns?: 2 | 3 | 4 | 5; photo?: boolean /* 16:9 photo cards with a plain number (BaaS) */; groups: { title?: string; items: Choice[] }[] })
   // Ticked list beside a navy table of what a quote is made of
   | (Base & {
       type: "quote";
@@ -327,7 +330,9 @@ export interface CyberSolutionPage {
     keypoints?: string[]; // ticked lines under the description
     points: { value: string; desc: string }[];
     image: Img;
+    mobbanner?: string; // phones (below 768px): a separate banner image; default: image.src
   };
+  subheadClass?: string; // width of every section description, e.g. "max-w-[46ch]" (default max-w-[52ch]; the FAQ keeps its own)
   sections: Section[];
   // Closing enquiry form
   contact: {
@@ -345,6 +350,7 @@ export interface CyberSolutionPage {
     // Photo layout (network & application security pages): the copy on a white fade over the photo, numbered steps,
     // call / email links and the form on a frosted card
     image?: string;
+    narrowForm?: boolean; // optional: form card at most 542px wide, like the IT AMC page (BaaS)
     steps?: { title: string; text: string }[];
     fields?: EnquiryField[]; // more fields after the select, e.g. hosting
     messageLabel?: string;

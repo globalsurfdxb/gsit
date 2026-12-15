@@ -18,6 +18,7 @@ interface Props extends Omit<CompareGridProps, "className"> {
   id?: string;
   head: Head;
   overlap?: { title: string; items: (string | Rich)[] }; // "Where EPP & EDR Overlap" panel under the table
+  subtitleClass?: string; // width of the section description (default max-w-[52ch]; the BaaS page uses 46ch)
 }
 
 // lg: the value columns of each row line up in one grid, the first sitting on a raised navy panel.
@@ -105,11 +106,11 @@ export function CompareGrid({ caption, label, columns, rows, highlight = 0, clas
   );
 }
 
-export default function HighlightCompare({ id, head, overlap, ...grid }: Props) {
+export default function HighlightCompare({ id, head, overlap, subtitleClass = "max-w-[52ch]", ...grid }: Props) {
   return (
     <section id={id} className="scroll-mt-8 rounded-2xl bg-white py-82">
       <div className="container">
-        <SectionHeader data={head} variant="defaultBorder" subtitleClass="max-w-[52ch]" />
+        <SectionHeader data={head} variant="defaultBorder" subtitleClass={subtitleClass} />
         <CompareGrid {...grid} />
 
         {overlap && (

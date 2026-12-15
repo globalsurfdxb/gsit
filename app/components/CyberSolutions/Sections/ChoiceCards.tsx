@@ -138,16 +138,55 @@ function ChoiceCard({ c, className = "" }: { c: Choice; className?: string }) {
   );
 }
 
+// Photo card (BaaS "What GS IT Manages"): 16:9 photo, then a plain number, title and text on a light tint
+function PhotoCard({ c }: { c: Choice }) {
+  return (
+    <article className="flex min-w-0 flex-col overflow-hidden rounded-2xl border border-[#efefef] bg-linear-to-b from-[#f2f2f9] to-[#f3f6ff]">
+      {c.image && (
+        <img
+          src={c.image.src}
+          alt={c.image.alt}
+          width={c.image.width}
+          height={c.image.height}
+          loading="lazy"
+          className="block aspect-video w-full object-cover"
+        />
+      )}
+      <div className="px-6 pb-[26px] pt-5">
+        {c.badge && <span className="block text-14 font-medium text-primary">{c.badge}</span>}
+        <h3 className="mt-1.5 text-20 font-medium leading-[1.4] tracking-[-0.03em] text-primary">{c.title}</h3>
+        {c.text && (
+          <p className="mt-2 text-16 leading-[1.55] text-paragraph">
+            <Linked value={c.text} />
+          </p>
+        )}
+      </div>
+    </article>
+  );
+}
+
 // Option, brand or comparison cards in a grid, optionally under a small group title
-export default function ChoiceCards({ items, title, columns, className = "" }: { items: Choice[]; title?: string; columns?: 2 | 3 | 4 | 5; className?: string }) {
+export default function ChoiceCards({
+  items,
+  title,
+  columns,
+  className = "",
+  photo,
+}: {
+  items: Choice[];
+  title?: string;
+  columns?: 2 | 3 | 4 | 5;
+  className?: string;
+  photo?: boolean; // optional: photo cards with wider gaps (BaaS)
+}) {
   const cols = columns ?? (items.length >= 4 ? 4 : items.length === 2 ? 2 : 3);
   return (
     <div className={className}>
       {title && <h3 className="mb-4 text-[19px] font-medium tracking-[-0.02em] text-[#111]">{title}</h3>}
-      <div className={`grid items-stretch gap-3 lg:gap-4 ${COLS[cols]}`}>
-        {items.map((c, i) => (
-          <ChoiceCard key={c.title} c={c} className={cols === 5 ? SPAN5(i, items.length) : ""} />
-        ))}
+      <div className={`grid items-stretch ${photo ? "gap-5 xl:gap-6" : "gap-3 lg:gap-4"} ${COLS[cols]}`}>
+        {items.map((c, i) =>
+          photo ? <PhotoCard key={c.title} c={c} /> : <ChoiceCard key={c.title} c={c} className={cols === 5 ? SPAN5(i, items.length) : ""} />
+        )}
       </div>
     </div>
   );

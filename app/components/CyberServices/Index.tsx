@@ -117,6 +117,7 @@ const enquiry = (data: CyberPageData): EnquiryTabsData => {
     contacts: c.contacts,
     note: "",
     image: c.image,
+    ...(c.narrowForm ? { narrowForm: true, paragraphLabels: true } : {}),
     legend: "",
     tabs: [{ value: "consultation", label: c.formTitle, title: c.formTitle, pickName: c.formTitle, doneName: "consultation" }],
     fields: [

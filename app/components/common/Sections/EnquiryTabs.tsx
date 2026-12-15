@@ -30,7 +30,7 @@ const visible = (o: EnquiryOption, tab: string) => !(o.onlyIn && !o.onlyIn.inclu
 
 const input =
   "w-full rounded-[10px] border border-[#e3eff6] bg-white px-4 py-3 text-[15.5px] text-[#111] placeholder:text-[#9a9a9a] outline-none transition-colors hover:border-[#b9c6dc] focus:border-primary  aria-[invalid=true]:border-[#c41a1a]";
-const labelCls = "text-[14px] font-medium text-[#111]";
+const LABEL = "text-[14px] font-medium";
 const EMPTY_SELECT_VALUE = "__enquiry_empty__";
 
 type Status = "idle" | "sending" | "done" | "error";
@@ -70,6 +70,7 @@ export default function EnquiryTabs({ data, id = "start" }: { data: EnquiryTabsD
 
   const current = data.tabs.find((t) => t.value === tab)!;
   const photo = !!data.image; // background-photo layout
+  const labelCls = `${LABEL} ${data.paragraphLabels ? "text-paragraph" : "text-[#111]"}`; // field labels (opt-in #525252)
   // A step is plain text, or a title with its text under it
   const stepText = (step: EnquiryTabsData["steps"][number], titleCls = "") =>
     typeof step === "string" ? (
@@ -316,7 +317,11 @@ export default function EnquiryTabs({ data, id = "start" }: { data: EnquiryTabsD
           <div aria-hidden="true" className="absolute inset-0 -z-10 hidden bg-linear-to-r from-white from-35% via-white/85 via-50% to-white/0 lg:block" />
         </>
       )}
-      <div className="container grid grid-cols-1 items-start gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.2fr)] lg:gap-14 [&>*]:min-w-0">
+      <div
+        className={`container grid grid-cols-1 items-start gap-8 lg:gap-14 [&>*]:min-w-0 ${
+          data.narrowForm ? "lg:grid-cols-[minmax(0,1fr)_minmax(0,542px)]" : "lg:grid-cols-[minmax(0,1fr)_minmax(0,1.2fr)]"
+        }`}
+      >
         {/* CTA copy */}
         {dark ? (
           <div className="flex flex-col gap-4 lg:sticky lg:top-8">

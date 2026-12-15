@@ -62,15 +62,17 @@ export function Shell({
   id,
   head,
   children,
+  subtitleClass = "max-w-[52ch]",
 }: {
   id?: string;
   head: { tag: string; heading: string; highlightLast: number; subhead?: string };
   children: React.ReactNode;
+  subtitleClass?: string; // width of the section description (default max-w-[52ch])
 }) {
   return (
     <section id={id} className="scroll-mt-8 rounded-2xl bg-white py-82">
       <div className="container">
-        <SectionHeader data={head} variant="defaultBorder" subtitleClass="max-w-[52ch]" />
+        <SectionHeader data={head} variant="defaultBorder" subtitleClass={subtitleClass} />
         {children}
       </div>
     </section>

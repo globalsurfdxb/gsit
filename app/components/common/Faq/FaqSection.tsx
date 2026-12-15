@@ -24,6 +24,7 @@ interface FaqProps {
   containertopline?: boolean;
   numberOfListLeft?: number;
   related?: { label: string; links: { text: string; href: string }[] }; // row of link chips under the questions
+  subtitleClass?: string; // optional width of the description (default: the variant's)
 }
 export default function FaqSection({
   faqHeaderData,
@@ -33,6 +34,7 @@ export default function FaqSection({
   containertopline,
   numberOfListLeft,
   related,
+  subtitleClass,
 }: FaqProps) {
   const [openIndex, setOpenIndex] = useState<number | null>(0);
   const [showAll, setShowAll] = useState(false);
@@ -62,7 +64,7 @@ export default function FaqSection({
             containertopline == true ? "border-t border-[#d3d3d3]" : ""
           }`}
         >
-          <SectionHeader data={faqHeaderData} variant={variant} />
+          <SectionHeader data={faqHeaderData} variant={variant} {...(subtitleClass ? { subtitleClass } : {})} />
           {/* Mobile layout */}
           <div className="lg:hidden">
             {/* Always visible first 5 */}

@@ -348,7 +348,7 @@
     "description": "GS IT helps businesses across the UAE control admin access: passwords stay in a secure vault, admin rights are given only when needed, and every privileged session is recorded.",
     "backgroundImage": "/assets/images/privileged-access-management-dubai/pam-hero.webp",
     "backgroundImageAlt": "Two IT engineers reviewing privileged account activity on a monitor",
-    "mobbanner": "/assets/images/privileged-access-management-dubai/pam-hero.webp",
+    "mobbanner": "/assets/images/privileged-access-management-dubai/Collaborative.jpg",
     "mobbannerAlt": "Two IT engineers reviewing privileged account activity on a monitor",
     "buttons": [
       {
@@ -813,6 +813,7 @@
   "cta": {
     "id": "ia-quote",
     "image": "/assets/images/privileged-access-management-dubai/pam-hero.webp",
+    "narrowForm": true,
     "tag": "",
     "heading": "Book a Privileged\nAccess Review",
     "highlightLast": 2,

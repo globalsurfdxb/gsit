@@ -119,6 +119,7 @@ export interface CyberPageData {
   cta: {
     id: string; // anchor the page's "Discuss your requirements" buttons point at
     image: string;
+    narrowForm?: boolean; // optional: form card at most 542px wide, like the IT AMC page
     tag: string; // "" for none
     heading: string;
     highlightLast: number;
