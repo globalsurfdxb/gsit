@@ -23,18 +23,24 @@ const nextConfig: NextConfig = {
       destination: "/yealink-headsets-and-speakerphones",
       statusCode: 301 as const,
     })).concat(
-      // Touch consoles moved from the video conferencing store to /yealink-touch-consoles/<slug>
+      // Touch consoles moved from the video conferencing store to /store/yealink-touch-consoles/<slug>
       ["ctp25", "mtouch-plus", "mtouch-plus-ext", "mtouch-plus-mb", "ct200", "ct300"].map((model) => ({
         source: `/store/video-conferencing-devices/yealink/yealink-${model}`,
-        destination: `/yealink-touch-consoles/yealink-${model}`,
+        destination: `/store/yealink-touch-consoles/yealink-${model}`,
         statusCode: 301 as const,
       })),
-      // Wireless presentation devices moved to /yealink-wireless-presentation-system/<slug>
+      // Wireless presentation devices moved to /store/yealink-wireless-presentation-system/<slug>
       ["roomcast-e2", "pa20", "wpp30", "mb-remote"].map((model) => ({
         source: `/store/video-conferencing-devices/yealink/yealink-${model}`,
-        destination: `/yealink-wireless-presentation-system/yealink-${model}`,
+        destination: `/store/yealink-wireless-presentation-system/yealink-${model}`,
         statusCode: 301 as const,
       })),
+      // Yealink product pages moved under /store (category pages such as /yealink-touch-consoles stay where they are)
+      [
+        ["/yealink-touch-consoles/:product", "/store/yealink-touch-consoles/:product"],
+        ["/yealink-wireless-presentation-system/:product", "/store/yealink-wireless-presentation-system/:product"],
+        ["/yealink/:type(headset|ip-phone|speakerphone)/:product", "/store/yealink/:type/:product"],
+      ].map(([source, destination]) => ({ source, destination, statusCode: 301 as const })),
         [
         ["/store/next-generation-firewall-products/cisco/cisco-firepower-1200", "/store/next-generation-firewall-products/cisco/cisco-secure-firewall-1200"],
         ["/store/wireless-access-points/cisco/cisco-catalyst-9115-series", "/store/wireless-access-points/cisco/cisco-wireless-9174-series"],

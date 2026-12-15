@@ -10,7 +10,7 @@ export const storeCrumbs = [
 ];
 
 // IP phone pages live under their own route and category
-export const IP_PHONE_STORE = "/yealink/ip-phone";
+export const IP_PHONE_STORE = "/store/yealink/ip-phone";
 export const IP_PHONE_CATEGORY_URL = "/yealink-ip-phones";
 
 export const ipPhoneCrumbs = [
@@ -19,8 +19,8 @@ export const ipPhoneCrumbs = [
 ];
 
 // Headset pages live under their own route and category
-export const HEADSET_STORE = "/yealink/headset";
-export const SPEAKERPHONE_STORE = "/yealink/speakerphone";
+export const HEADSET_STORE = "/store/yealink/headset";
+export const SPEAKERPHONE_STORE = "/store/yealink/speakerphone";
 export const HEADSET_CATEGORY_URL = "/yealink-headsets-and-speakerphones";
 
 export const headsetCrumbs = [
@@ -28,18 +28,18 @@ export const headsetCrumbs = [
   { label: "Yealink headsets and speakerphones", href: HEADSET_CATEGORY_URL },
 ];
 
-// Touch consoles have their own category, and their product pages sit under it (/yealink-touch-consoles/<slug>)
+// Touch consoles have their own category, and their product pages sit under the store (/store/yealink-touch-consoles/<slug>)
 export const CONSOLE_CATEGORY_URL = "/yealink-touch-consoles";
-export const CONSOLE_STORE = CONSOLE_CATEGORY_URL;
+export const CONSOLE_STORE = `/store${CONSOLE_CATEGORY_URL}`;
 
 export const consoleCrumbs = [
   { label: "GS IT Store", href: "" },
   { label: "Yealink touch consoles and room control", href: CONSOLE_CATEGORY_URL },
 ];
 
-// Wireless presentation devices have their own category, and their product pages sit under it (/yealink-wireless-presentation-system/<slug>)
+// Wireless presentation devices have their own category, and their product pages sit under the store (/store/yealink-wireless-presentation-system/<slug>)
 export const PRESENTATION_CATEGORY_URL = "/yealink-wireless-presentation-system";
-export const PRESENTATION_STORE = PRESENTATION_CATEGORY_URL;
+export const PRESENTATION_STORE = `/store${PRESENTATION_CATEGORY_URL}`;
 
 export const presentationCrumbs = [
   { label: "GS IT Store", href: "" },

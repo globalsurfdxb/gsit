@@ -194,27 +194,27 @@ export const ct300: YealinkProductData = {
       {
         title: "CT200",
         image: "/assets/images/yealink/products/yealink-ct200/gallery-1.webp",
-        href: "/yealink-touch-consoles/yealink-ct200",
+        href: "/store/yealink-touch-consoles/yealink-ct200",
       },
       {
         title: "MTouch Plus-MB",
         image: "/assets/images/yealink/products/yealink-mtouch-plus-mb/gallery-1.webp",
-        href: "/yealink-touch-consoles/yealink-mtouch-plus-mb",
+        href: "/store/yealink-touch-consoles/yealink-mtouch-plus-mb",
       },
       {
         title: "MTouch Plus-EXT",
         image: "/assets/images/yealink/products/yealink-mtouch-plus-ext/gallery-1.webp",
-        href: "/yealink-touch-consoles/yealink-mtouch-plus-ext",
+        href: "/store/yealink-touch-consoles/yealink-mtouch-plus-ext",
       },
       {
         title: "MTouch Plus",
         image: "/assets/images/yealink/products/yealink-mtouch-plus/gallery-1.webp",
-        href: "/yealink-touch-consoles/yealink-mtouch-plus",
+        href: "/store/yealink-touch-consoles/yealink-mtouch-plus",
       },
       {
         title: "CTP25",
         image: "/assets/images/yealink/products/yealink-ctp25/gallery-1.webp",
-        href: "/yealink-touch-consoles/yealink-ctp25",
+        href: "/store/yealink-touch-consoles/yealink-ctp25",
       },
     ],
   },
