@@ -56,6 +56,7 @@ export type Section =
       callout?: { strong?: string; text: string }; // strong: bold lead-in (IAM's callout is plain text)
       image: Img;
       centered?: boolean; // photo in a centred box at its own proportions instead of filling the column
+      imageTop?: boolean; // anchor the cropped photo to its top edge (secure remote access)
     })
   // columns 4: four to a row from 1280px; iconLeft + tint: icon beside the text on tinted cards (IAM capabilities)
   | (Base & { type: "cards"; items: { icon: string; title: string; text: string }[]; columns?: 4; iconLeft?: boolean; tint?: boolean })

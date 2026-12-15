@@ -382,7 +382,8 @@
         "alt": "Smiling support team member with a headset working at her desk",
         "width": 1600,
         "height": 1200
-      }
+      },
+      "imageTop": true
     },
     {
       "id": "ia-problem",
