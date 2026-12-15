@@ -5,7 +5,7 @@ import { useRouter } from "next/navigation";
 import Link from "next/link";
 import { Controller, useFieldArray, useForm } from "react-hook-form";
 import { toast } from "sonner";
-import { ArrowLeft, Plus, Trash2 } from "lucide-react";
+import { ArrowLeft, ExternalLink, Plus, Trash2 } from "lucide-react";
 import AdminCustomButton from "@/app/components/common/AdminCustomButton";
 import AdminPageActions from "@/app/components/common/AdminPageActions";
 import SeoFields from "@/app/components/common/SeoFields";
@@ -16,9 +16,18 @@ import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@
 import { SeoFormValues } from "@/app/types/seo";
 import ReorderableList from "../services/ReorderableList";
 import SortableCard from "../services/SortableCard";
+import { detailData } from "@/app/components/Careers/data";
 import { CAREER_STATUS_LABELS, type CareerStatus } from "./types";
 
-export const DEFAULT_NOTE = "NB: Apply if this description matches your experience.";
+// The same text the job page shows when the Note is left empty.
+export const DEFAULT_NOTE = detailData.defaultNote;
+
+// What each status means on the website, shown under the Status field and in the header.
+const STATUS_HELP: Record<CareerStatus, string> = {
+  published: "listed on the careers page and open for applications",
+  closed: "not listed; its page stays up with a “role closed” notice and no application form",
+  draft: "not shown on the website",
+};
 
 const defaultSeo: SeoFormValues = {
   metaTitle: "",
@@ -132,6 +141,8 @@ const CareerForm = ({ id, initialValues = emptyCareer }: CareerFormProps) => {
   // Status as last saved, so the header and Publish button don't change while the
   // dropdown is being edited.
   const [savedStatus, setSavedStatus] = useState<CareerStatus>(initialValues.status);
+  // Slug as last saved, for the "View on website" link.
+  const [savedSlug, setSavedSlug] = useState(initialValues.slug);
 
   const save = async (values: CareerFormValues, action: "save" | "publish") => {
     setSaving(action);
@@ -156,7 +167,10 @@ const CareerForm = ({ id, initialValues = emptyCareer }: CareerFormProps) => {
       if (isEdit) {
         setValue("status", status);
         setSavedStatus(status);
-        if (data.data?.slug) setValue("slug", data.data.slug);
+        if (data.data?.slug) {
+          setValue("slug", data.data.slug);
+          setSavedSlug(data.data.slug);
+        }
       } else {
         router.push(`/admin/careers/${data.data._id}`);
       }
@@ -184,7 +198,18 @@ const CareerForm = ({ id, initialValues = emptyCareer }: CareerFormProps) => {
             {isEdit ? (
               <>
                 Status: <span className="font-medium">{CAREER_STATUS_LABELS[savedStatus]}</span>
-                {savedStatus === "published" ? " — shown on the website" : " — not shown on the website"}
+                {` — ${STATUS_HELP[savedStatus]}`}
+                {savedStatus !== "draft" && savedSlug && (
+                  <a
+                    href={`/careers/${savedSlug}`}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="ml-2 inline-flex items-center gap-1 font-medium text-[#114A9F] hover:underline"
+                  >
+                    View on website
+                    <ExternalLink className="h-3.5 w-3.5" />
+                  </a>
+                )}
               </>
             ) : (
               "Save as a draft first, or publish straight away."
@@ -242,13 +267,17 @@ const CareerForm = ({ id, initialValues = emptyCareer }: CareerFormProps) => {
               },
             })}
           />
-          <p className="text-xs text-gray-400">Used in the job&apos;s web address. Filled in from the title.</p>
+          <p className="text-xs text-gray-400">
+            Used in the job&apos;s web address (/careers/slug). Filled in from the title. Changing it later breaks
+            links already shared.
+          </p>
         </div>
 
         <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
           <div className="flex flex-col gap-1.5">
             <Label className="font-bold">Job type</Label>
             <Input placeholder="Full-time, Permanent" {...register("jobType")} />
+            <p className="text-xs text-gray-400">Separate with commas. The first part is shown on the careers list.</p>
           </div>
           <div className="flex flex-col gap-1.5">
             <Label className="font-bold">Location</Label>
@@ -277,7 +306,9 @@ const CareerForm = ({ id, initialValues = emptyCareer }: CareerFormProps) => {
                 </Select>
               )}
             />
-            <p className="text-xs text-gray-400">Only Published jobs are shown on the website.</p>
+            <p className="text-xs text-gray-400">
+              Published: {STATUS_HELP.published}. Closed: {STATUS_HELP.closed}. Draft: {STATUS_HELP.draft}.
+            </p>
           </div>
           <div className="flex flex-col gap-1.5">
             <Label className="font-bold">Display order</Label>
@@ -288,6 +319,10 @@ const CareerForm = ({ id, initialValues = emptyCareer }: CareerFormProps) => {
       </Section>
 
       <Section title="Job description">
+        <p className="-mt-2 text-xs text-gray-400">
+          1–2 sentences. Shown on the careers list card and at the top of the job page, and used as the search
+          result description when Meta Description is empty.
+        </p>
         <Textarea
           rows={3}
           placeholder="We are looking for an experienced IT sales professional in Dubai..."
@@ -295,7 +330,8 @@ const CareerForm = ({ id, initialValues = emptyCareer }: CareerFormProps) => {
         />
       </Section>
 
-      <Section title="Job summary">
+      <Section title="About the role (job summary)">
+        <p className="-mt-2 text-xs text-gray-400">Shown on the job page under the heading “About the role”.</p>
         <Textarea
           rows={5}
           placeholder="We are looking for dynamic and target-driven IT Sales professionals to join our team..."
@@ -344,7 +380,9 @@ const CareerForm = ({ id, initialValues = emptyCareer }: CareerFormProps) => {
 
       <Section title="Note">
         <Input placeholder={DEFAULT_NOTE} {...register("note")} />
-        <p className="-mt-2 text-xs text-gray-400">Shown above the Apply Now button.</p>
+        <p className="-mt-2 text-xs text-gray-400">
+          Shown in a box at the end of the job description. Left empty, the default note (shown greyed out in the field) is used.
+        </p>
       </Section>
 
       <div className="flex flex-col gap-6 rounded-xl border-2 border-dashed border-[#114A9F]/30 bg-white p-5">

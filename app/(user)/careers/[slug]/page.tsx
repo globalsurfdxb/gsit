@@ -3,7 +3,7 @@ import { notFound } from "next/navigation";
 import { connection } from "next/server";
 import Detail from "@/app/components/Careers/Detail";
 import { seo as careersSeo } from "@/app/components/Careers/data";
-import { getPublishedCareer, jobTypeParts } from "@/app/lib/careers";
+import { getCareerPage, jobTypeParts } from "@/app/lib/careers";
 
 type PageProps = { params: Promise<{ slug: string }> };
 
@@ -11,7 +11,7 @@ type PageProps = { params: Promise<{ slug: string }> };
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
   await connection();
   const { slug } = await params;
-  const job = await getPublishedCareer(slug);
+  const job = await getCareerPage(slug);
   if (!job) return {};
 
   const s = job.seo;
@@ -22,6 +22,8 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     title,
     description,
     alternates: { canonical: url },
+    // A closed role keeps its page for old links, but drops out of search results.
+    robots: job.closed ? { index: false, follow: true } : undefined,
     openGraph: {
       type: "website",
       siteName: "GS IT",
@@ -51,7 +53,7 @@ const EMPLOYMENT_TYPES: Record<string, string> = {
 export default async function Page({ params }: PageProps) {
   await connection();
   const { slug } = await params;
-  const job = await getPublishedCareer(slug);
+  const job = await getCareerPage(slug);
   if (!job) notFound();
 
   const employmentType = jobTypeParts(job.jobType)
@@ -80,7 +82,10 @@ export default async function Page({ params }: PageProps) {
 
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }} />
+      {/* No JobPosting for a closed role: Google treats a listed posting as open. */}
+      {!job.closed && (
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }} />
+      )}
       <Detail job={job} />
     </>
   );

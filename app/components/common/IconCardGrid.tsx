@@ -5,6 +5,7 @@ import SectionHeader from "@/app/components/common/Heading/SectionHeader";
 
 import Cta from "@/app/components/common/Cta";
 import Image from "next/image";
+import type { ReactNode } from "react";
 
 export interface ButtonItem {
   icon: string;
@@ -30,7 +31,7 @@ export interface FeatureItem {
   subhead?: string;
   servicesData: ButtonItem[];
   footerdata?: string;
-  footnote?: string; // small grey note shown under the works-with band
+  footnote?: ReactNode; // small grey note shown under the works-with band (text, or text with links)
   cta?: ctaItem;
   ecosystemBadges?: ecosystemBadgesProps;
   worksWith?: WorksWithItem; // optional "Works with" logo band

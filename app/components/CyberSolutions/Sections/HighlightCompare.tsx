@@ -1,7 +1,7 @@
 import Link from "next/link";
 import type { CSSProperties } from "react";
 import SectionHeader from "@/app/components/common/Heading/SectionHeader";
-import type { CompareCell, Head } from "../types";
+import type { CompareCell, Head, Rich } from "../types";
 import { CheckCircle, Checklist, TINT } from "./ui";
 
 export interface CompareGridProps {
@@ -10,14 +10,15 @@ export interface CompareGridProps {
   // short: name above each value on phones; sub: small line under the column name
   columns: { label: string; short?: string; badge?: string; href?: string; sub?: string }[];
   rows: { label: string; values: CompareCell[] }[];
-  highlight?: number; // value column on the raised navy panel (default: the first)
+  highlight?: number; // value column on the raised navy panel (default: the first; -1: no highlighted column)
   className?: string;
 }
 
 interface Props extends Omit<CompareGridProps, "className"> {
   id?: string;
   head: Head;
-  overlap?: { title: string; items: string[] }; // "Where EPP & EDR Overlap" panel under the table
+  overlap?: { title: string; items: (string | Rich)[] }; // "Where EPP & EDR Overlap" panel under the table
+  subtitleClass?: string; // width of the section description (default max-w-[52ch]; the BaaS page uses 46ch)
 }
 
 // lg: the value columns of each row line up in one grid, the first sitting on a raised navy panel.
@@ -39,11 +40,13 @@ export function CompareGrid({ caption, label, columns, rows, highlight = 0, clas
               : "lg:grid-cols-[minmax(180px,.7fr)_minmax(0,1.15fr)_minmax(0,1.15fr)]"
           }`}
         >
-          {/* raised navy panel behind the first value column */}
-          <div
-            aria-hidden="true"
-            className={`mx-3 -mt-6 hidden rounded-2xl bg-[linear-gradient(126.83deg,#1a2e6e_3.29%,#4578ff_140%)] shadow-[0_24px_40px_-16px_rgba(17,74,159,.45)] lg:row-start-1 lg:block lg:[grid-row-end:var(--rows)] ${COL[hi]}`}
-          />
+          {/* raised navy panel behind the first value column (none when highlight is -1) */}
+          {hi >= 0 && (
+            <div
+              aria-hidden="true"
+              className={`mx-3 -mt-6 hidden rounded-2xl bg-[linear-gradient(126.83deg,#1a2e6e_3.29%,#4578ff_140%)] shadow-[0_24px_40px_-16px_rgba(17,74,159,.45)] lg:row-start-1 lg:block lg:[grid-row-end:var(--rows)] ${COL[hi]}`}
+            />
+          )}
           <div className="hidden pb-6 pt-8 text-[16px] uppercase text-[#6d6d6d] lg:col-start-1 lg:row-start-1 lg:flex lg:items-end">{caption}</div>
           {columns.map((c, i) => (
             <div
@@ -103,11 +106,11 @@ export function CompareGrid({ caption, label, columns, rows, highlight = 0, clas
   );
 }
 
-export default function HighlightCompare({ id, head, overlap, ...grid }: Props) {
+export default function HighlightCompare({ id, head, overlap, subtitleClass = "max-w-[52ch]", ...grid }: Props) {
   return (
     <section id={id} className="scroll-mt-8 rounded-2xl bg-white py-82">
       <div className="container">
-        <SectionHeader data={head} variant="defaultBorder" subtitleClass="max-w-[52ch]" />
+        <SectionHeader data={head} variant="defaultBorder" subtitleClass={subtitleClass} />
         <CompareGrid {...grid} />
 
         {overlap && (

@@ -5,13 +5,8 @@ import type {
   FormContact,
   FormKey,
 } from "@/app/types/formSubmission";
-import {
-  FORM_UPLOAD_MAX_BYTES,
-  FORM_UPLOAD_MAX_FILES,
-  FORM_UPLOAD_MAX_TOTAL_BYTES,
-  requiredUploadsFor,
-  uploadExtensionsFor,
-} from "@/app/types/formSubmission";
+// Same file check as the API (type, size, real content), so a bad file is caught before sending.
+import { uploadErrors } from "@/app/lib/upload-validation";
 import {
   FormValidationError,
   OPTIONAL_PHONE_FORM_KEYS,
@@ -76,33 +71,6 @@ function normalizeContact(values: Record<string, string[]>, form: HTMLFormElemen
 /** A file picked in a form, with the field it came from. */
 export type FormUpload = { field: string; label: string; file: File };
 
-function validateUploads(uploads: FormUpload[], formKey: FormKey): FormFieldErrors {
-  const errors: FormFieldErrors = {};
-  for (const { field, message } of requiredUploadsFor(formKey)) {
-    if (!uploads.some((upload) => upload.field === field)) errors[field] = message;
-  }
-  if (Object.keys(errors).length > 0) return errors;
-  const extensions = uploadExtensionsFor(formKey);
-  if (uploads.length > FORM_UPLOAD_MAX_FILES) {
-    errors[uploads[0].field] = `Attach up to ${FORM_UPLOAD_MAX_FILES} files.`;
-    return errors;
-  }
-  for (const { field, file } of uploads) {
-    const extension = file.name.split(".").pop()?.toLowerCase() ?? "";
-    if (!extensions.includes(extension)) {
-      errors[field] = `Upload a ${extensions.map((item) => item.toUpperCase()).join(", ")} file.`;
-    } else if (file.size > FORM_UPLOAD_MAX_BYTES) {
-      errors[field] = `Files must be ${FORM_UPLOAD_MAX_BYTES / (1024 * 1024)} MB or smaller.`;
-    }
-  }
-  const total = uploads.reduce((sum, { file }) => sum + file.size, 0);
-  if (Object.keys(errors).length === 0 && total > FORM_UPLOAD_MAX_TOTAL_BYTES) {
-    errors[uploads[uploads.length - 1].field] =
-      `Attached files must be ${FORM_UPLOAD_MAX_TOTAL_BYTES / (1024 * 1024)} MB or smaller in total.`;
-  }
-  return errors;
-}
-
 export async function submitFormElement(
   form: HTMLFormElement,
   metadata: { category: FormCategory; formKey: FormKey },
@@ -126,7 +94,7 @@ export async function submitFormElement(
       phoneRequired: !OPTIONAL_PHONE_FORM_KEYS.has(metadata.formKey),
     }),
     ...validateNumberControls(form),
-    ...validateUploads(uploads, metadata.formKey),
+    ...(await uploadErrors(uploads, metadata.formKey)),
   };
   if (Object.keys(fieldErrors).length > 0) throw new FormValidationError(fieldErrors);
 
@@ -168,7 +136,7 @@ export async function submitFormSubmission(
       phoneRequired: !OPTIONAL_PHONE_FORM_KEYS.has(payload.formKey),
     }),
     ...validateNumericAnswers(payload.formKey, payload.answers ?? []),
-    ...validateUploads(uploads, payload.formKey),
+    ...(await uploadErrors(uploads, payload.formKey)),
   };
   if (Object.keys(fieldErrors).length > 0) throw new FormValidationError(fieldErrors);
 

@@ -2,7 +2,9 @@
 import type { CyberSolutionPage } from "../types";
 import { SITE } from "@/app/components/common/site";
 import { contactData, portfolioData } from "@/app/components/common/data";
-import { CLIENT_LOGOS, CONTACTS, ROBOTS, ROUTES, SITE_NAME, partnerLogo } from "./it-infrastructure-shared";
+import { CONTACTS, ROBOTS, ROUTES, SITE_NAME, partnerLogo } from "./it-infrastructure-shared";
+// TEMP: reuse the IT AMC page's client logos until cloud PBX has its own
+import { TrustedbyData as CLIENT_LOGOS } from "@/app/components/ItAmcDubai/data";
 
 const QUOTE = "#cloud-pbx-quote";
 const CALL = { text: contactData.phone, href: contactData.phoneHref, outline: true, icon: "Phone" };

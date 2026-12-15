@@ -7,7 +7,7 @@ const img = (file: string) => `/assets/images/security-partners/${file}`;
 // Generated from the security partner pages handoff: pages/eset-partner-dubai.html
 export const esetPartnerDubai: SecurityPartnerData = {
   slug: "eset-partner-dubai",
-  heroStyle: "inset",
+  heroStyle: "light",
   seo: {
     title: "ESET Partner in Dubai | ESET PROTECT Licences | GS IT",
     description: "GS IT is an ESET partner in Dubai, supplying ESET PROTECT endpoint, XDR and MDR licences, with deployment, renewals and managed support across the UAE.",

@@ -1,6 +1,8 @@
 import { Check } from "lucide-react";
 import LucideIcon from "@/app/components/common/LucideIcon";
 import SectionHeader from "@/app/components/common/Heading/SectionHeader";
+import { Linked } from "@/app/components/common/TextLinks";
+import type { Rich } from "../types";
 
 // Small pieces shared by the cybersecurity solution sections
 
@@ -41,13 +43,14 @@ export function CheckCircle({ className = "size-8" }: { className?: string }) {
 }
 
 // Two-column list of ticked lines
-export function Checklist({ items, className = "" }: { items: string[]; className?: string }) {
+// A line is plain text, or text with linked / bold phrases (Rich: a phrase without href is bold)
+export function Checklist({ items, className = "" }: { items: (string | Rich)[]; className?: string }) {
   return (
     <ul className={`grid list-none gap-x-8 gap-y-5 p-0 md:grid-cols-2 ${className}`}>
       {items.map((t) => (
-        <li key={t} className="flex items-center gap-4 text-[16px] leading-[1.445] text-paragraph 3xl:text-[18px]">
+        <li key={typeof t === "string" ? t : t.text} className="flex items-center gap-4 text-[16px] leading-[1.445] text-paragraph 3xl:text-[18px]">
           <CheckCircle className="size-8 text-primary" />
-          <span>{t}</span>
+          <span>{typeof t === "string" ? t : <Linked value={t} />}</span>
         </li>
       ))}
     </ul>
@@ -59,15 +62,17 @@ export function Shell({
   id,
   head,
   children,
+  subtitleClass = "max-w-[52ch]",
 }: {
   id?: string;
   head: { tag: string; heading: string; highlightLast: number; subhead?: string };
   children: React.ReactNode;
+  subtitleClass?: string; // width of the section description (default max-w-[52ch])
 }) {
   return (
     <section id={id} className="scroll-mt-8 rounded-2xl bg-white py-82">
       <div className="container">
-        <SectionHeader data={head} variant="defaultBorder" subtitleClass="max-w-[52ch]" />
+        <SectionHeader data={head} variant="defaultBorder" subtitleClass={subtitleClass} />
         {children}
       </div>
     </section>

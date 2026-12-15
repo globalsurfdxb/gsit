@@ -16,6 +16,7 @@ import TrustedBy from "@/app/components/common/TrustedBy";
 import ServicesGrid from "@/app/components/common/Sections/ServicesGrid";
 import ProblemSolution from "@/app/components/common/Sections/ProblemSolution";
 import ProcedureSteps from "@/app/components/common/Sections/ProcedureSteps";
+import RelatedCards from "@/app/components/common/Sections/RelatedCards";
 import Testimonials from "@/app/components/common/Testimonials";
 import { testimonialsData } from "@/app/components/common/data";
 import StepTabs from "./Sections/StepTabs";
@@ -26,6 +27,12 @@ import QuoteFactors from "./Sections/QuoteFactors";
 import TypesTable from "./Sections/TypesTable";
 import FeatureTabs from "./Sections/FeatureTabs";
 import Extras from "./Sections/Extras";
+import RiskCards from "./Sections/RiskCards";
+import PartnerTiles from "./Sections/PartnerTiles";
+import RoleCards from "./Sections/RoleCards";
+import ServiceRows from "./Sections/ServiceRows";
+import AudienceCards from "./Sections/AudienceCards";
+import FlowCards from "./Sections/FlowCards";
 import Definition from "./Sections/Definition";
 import { DARK, Shell } from "./Sections/ui";
 import type { CyberSolutionPage, Section } from "./types";
@@ -84,6 +91,7 @@ const enquiry = (page: CyberSolutionPage): EnquiryTabsData => {
       steps: c.steps ?? [],
       note: "",
       image: c.image,
+      ...(c.narrowForm ? { narrowForm: true, paragraphLabels: true } : {}),
       contacts: c.contacts.map((x) => ({ text: x.text, href: x.href })),
       detailsTitle: "Your details",
       messageLabel: c.messageLabel ?? "Anything else we should know?",
@@ -110,11 +118,12 @@ const enquiry = (page: CyberSolutionPage): EnquiryTabsData => {
 };
 
 // Icon cards on the shared grid; a "How we stop it" line becomes the card's highlight
-function Cards({ s }: { s: Extract<Section, { type: "cards" }> }) {
+function Cards({ s, w }: { s: Extract<Section, { type: "cards" }>; w: string }) {
   const grid = (
     <IconCardGrid
       data={{
         ...s.head,
+        ...(s.note ? { footnote: s.note } : {}), // optional line under the grid
         servicesData: s.items.map((it) => ({
           icon: it.icon,
           title: it.title,
@@ -126,7 +135,7 @@ function Cards({ s }: { s: Extract<Section, { type: "cards" }> }) {
       }}
       gridcount={s.variant === "devices" ? 5 : 3}
       variant="defaultBorder"
-      subtitleClass="max-w-[52ch]"
+      subtitleClass={w}
     />
   );
   // IconCardGrid takes no id: wrap it so in-page links (#offer) can reach it
@@ -152,7 +161,7 @@ function Body({ s }: { s: Section }) {
       return (
         <div className="mt-52 grid gap-8">
           {s.groups.map((g, i) => (
-            <ChoiceCards key={i} title={g.title} items={g.items} columns={s.columns} />
+            <ChoiceCards key={i} title={g.title} items={g.items} columns={s.columns} photo={s.photo} />
           ))}
         </div>
       );
@@ -160,28 +169,41 @@ function Body({ s }: { s: Section }) {
       return <QuoteFactors checks={s.checks} table={s.table} tableFirst={s.tableFirst} />;
     case "table":
       return <TypesTable label={s.label} columns={s.columns} rows={s.rows} plainLast={s.plainLast} />;
+    case "risks":
+      return <RiskCards items={s.items} />;
+    case "partners":
+      return <PartnerTiles logos={s.logos} links={s.links} />;
+    case "flow":
+      return <FlowCards items={s.items} />;
+    case "roles":
+      return <RoleCards items={s.items} />;
+    case "services":
+      return <ServiceRows items={s.items} />;
+    case "audience":
+      return <AudienceCards items={s.items} columns={s.columns} />;
     default:
       return null; // "blocks": only the blocks under it
   }
 }
 
-function Block({ s }: { s: Section }) {
+// w: width of the section descriptions; faqW: set only when the page asks for one
+function Block({ s, w, faqW }: { s: Section; w: string; faqW?: string }) {
   switch (s.type) {
     case "deliver":
-      return <Deliver {...s} />;
+      return <Deliver {...s} subtitleClass={w} />;
     case "intro":
       return <Intro {...s} />;
     case "cards":
-      return <Cards s={s} />;
+      return <Cards s={s} w={w} />;
     case "compare":
-      return <HighlightCompare {...s} />;
+      return <HighlightCompare {...s} subtitleClass={w} />;
     case "steps":
       return (
         <div id={s.id} className="scroll-mt-8">
           <GridNumber
             data={{ ...s.head, data: s.items }}
             variant="defaultBorder"
-            subtitleClass="max-w-[52ch]"
+            subtitleClass={w}
             gridclass={`grid-cols-1 md:grid-cols-2 ${s.items.length === 5 ? "lg:grid-cols-3 2xl:grid-cols-5" : "lg:grid-cols-4"}`}
           />
         </div>
@@ -191,32 +213,32 @@ function Block({ s }: { s: Section }) {
         <div id={s.id} className="scroll-mt-8">
           <OverviewBento
             variant="defaultBorder"
-            subtitleClass="max-w-[52ch]"
+            subtitleClass={w}
             data={{
               ...s.head,
               layout: "side",
               data: s.items.map((it) =>
                 "solution" in it
                   ? { variant: "dark", tall: true, icon: it.icon, label: it.tag, title: it.title, dim: it.muted, text: [it.text], list: it.list }
-                  : { variant: "light", icon: it.icon, label: it.tag, title: it.title, dim: "", text: [it.text], noteLabel: it.fix.label, note: it.fix.text },
+                  : { variant: "light", icon: it.icon, label: it.tag, title: it.title, dim: "", text: [it.text], noteLabel: it.fix.label, note: it.fix.text, ...(s.risk ? { risk: true } : {}) },
               ),
             }}
           />
         </div>
       );
     case "stats":
-      return <StatCards {...s} />;
+      return <StatCards {...s} subtitleClass={w} />;
     case "why":
-      return <WhyLead {...s} />;
+      return <WhyLead {...s} subtitleClass={w} />;
     case "platform":
-      return <Platform {...s} />;
+      return <Platform {...s} subtitleClass={w} />;
     case "cta":
       return (
         <div id={s.id} className="scroll-mt-8">
           <FooterCta
             data={{
-              backgroundImage: "/assets/images/cybersecurity/cta.jpeg",
-              mobbanner: "/assets/images/cybersecurity/mobcta.jpg",
+              backgroundImage: s.image || "/assets/images/cybersecurity/cta.jpeg",
+              mobbanner: s.mobImage || s.image || "/assets/images/cybersecurity/mobcta.jpg",
               tag: s.tag,
               heading: s.heading,
               highlightLast: s.highlightLast,
@@ -233,7 +255,7 @@ function Block({ s }: { s: Section }) {
     case "faq":
       return (
         <div id={s.id} className="scroll-mt-8">
-          <FaqSection faqHeaderData={s.head} faqData={s.items} variant="default" numberOfListLeft={s.left} related={s.related} />
+          <FaqSection faqHeaderData={s.head} faqData={s.items} variant="default" numberOfListLeft={s.left} related={s.related} subtitleClass={faqW} />
         </div>
       );
     // Network & application security sections
@@ -242,7 +264,7 @@ function Block({ s }: { s: Section }) {
     case "overview":
       return (
         <div id={s.id} className="scroll-mt-8">
-          <OverviewBento variant="defaultBorder" subtitleClass="max-w-[52ch]" data={{ ...s.head, subhead: s.head.subhead, layout: s.layout, data: s.tiles }}>
+          <OverviewBento variant="defaultBorder" subtitleClass={w} data={{ ...s.head, subhead: s.head.subhead, layout: s.layout, data: s.tiles }}>
             <Extras items={s.after} />
           </OverviewBento>
         </div>
@@ -251,12 +273,12 @@ function Block({ s }: { s: Section }) {
       return (
         <div id={s.id} className="scroll-mt-8">
           {s.tabs ? (
-            <Shell head={s.head}>
+            <Shell head={s.head} subtitleClass={w}>
               <FeatureTabs tabs={s.tabs} columns={s.columns === 4 ? 4 : 3} />
               <Extras items={s.after} />
             </Shell>
           ) : (
-            <ServicesGrid variant="defaultBorder" subtitleClass="max-w-[52ch]" data={{ ...s.head, subhead: s.head.subhead, data: s.items }} columns={s.columns === 4 ? 4 : 3} tint={s.tint}>
+            <ServicesGrid variant="defaultBorder" subtitleClass={w} data={{ ...s.head, subhead: s.head.subhead, data: s.items }} columns={s.columns === 4 ? 4 : 3} tint={s.tint}>
               <Extras items={s.after} />
             </ServicesGrid>
           )}
@@ -267,7 +289,7 @@ function Block({ s }: { s: Section }) {
         <div id={s.id} className="scroll-mt-8">
           <ProblemSolution
             variant="defaultBorder"
-            subtitleClass="max-w-[52ch]"
+            subtitleClass={w}
             data={{ ...s.head, subhead: s.head.subhead, problemLabel: s.problemLabel, solutionLabel: s.solutionLabel, data: s.rows }}
           >
             <Extras items={s.after} />
@@ -277,7 +299,7 @@ function Block({ s }: { s: Section }) {
     case "procedure":
       return (
         <div id={s.id} className="scroll-mt-8">
-          <ProcedureSteps variant="defaultBorder" subtitleClass="max-w-[52ch]" data={{ ...s.head, subhead: s.head.subhead, data: s.items }} columns={s.items.length === 3 ? 3 : 5}>
+          <ProcedureSteps variant="defaultBorder" subtitleClass={w} data={{ ...s.head, subhead: s.head.subhead, data: s.items }} columns={s.items.length === 3 ? 3 : 5}>
             <Extras items={s.after} />
           </ProcedureSteps>
         </div>
@@ -288,6 +310,12 @@ function Block({ s }: { s: Section }) {
           <Extras items={s.after} />
         </Definition>
       );
+    case "related":
+      return (
+        <div id={s.id} className="scroll-mt-8">
+          <RelatedCards variant="defaultBorder" subtitleClass={w} data={{ ...s.head, linkLabel: "", items: s.items }} />
+        </div>
+      );
     case "reviews":
       return (
         <div id={s.id} className="scroll-mt-8">
@@ -296,7 +324,7 @@ function Block({ s }: { s: Section }) {
       );
     default:
       return (
-        <Shell id={s.id} head={s.head}>
+        <Shell id={s.id} head={s.head} subtitleClass={w}>
           <Body s={s} />
           <Extras items={s.after} />
         </Shell>
@@ -318,7 +346,7 @@ export default function CyberSolution({ page }: { page: CyberSolutionPage }) {
           description: h.description,
           backgroundImage: h.image.src,
           backgroundImageAlt: h.image.alt,
-          mobbanner: h.image.src,
+          mobbanner: h.mobbanner ?? h.image.src,
           keypoints: h.keypoints,
           buttons: h.buttons.map((b) => ({
             text: b.text,
@@ -336,7 +364,7 @@ export default function CyberSolution({ page }: { page: CyberSolutionPage }) {
         contentWidthLg="57"
       />
       {page.sections.map((s, i) => (
-        <Block key={i} s={s} />
+        <Block key={i} s={s} w={page.subheadClass ?? "max-w-[52ch]"} faqW={page.subheadClass} />
       ))}
       <EnquiryTabs data={enquiry(page)} id={page.contact.formId} />
     </>

@@ -30,7 +30,7 @@ const visible = (o: EnquiryOption, tab: string) => !(o.onlyIn && !o.onlyIn.inclu
 
 const input =
   "w-full rounded-[10px] border border-[#e3eff6] bg-white px-4 py-3 text-[15.5px] text-[#111] placeholder:text-[#9a9a9a] outline-none transition-colors hover:border-[#b9c6dc] focus:border-primary  aria-[invalid=true]:border-[#c41a1a]";
-const labelCls = "text-[14px] font-medium text-[#111]";
+const LABEL = "text-[14px] font-medium";
 const EMPTY_SELECT_VALUE = "__enquiry_empty__";
 
 type Status = "idle" | "sending" | "done" | "error";
@@ -70,6 +70,7 @@ export default function EnquiryTabs({ data, id = "start" }: { data: EnquiryTabsD
 
   const current = data.tabs.find((t) => t.value === tab)!;
   const photo = !!data.image; // background-photo layout
+  const labelCls = `${LABEL} ${data.paragraphLabels ? "text-paragraph" : "text-[#111]"}`; // field labels (opt-in #525252)
   // A step is plain text, or a title with its text under it
   const stepText = (step: EnquiryTabsData["steps"][number], titleCls = "") =>
     typeof step === "string" ? (
@@ -87,7 +88,6 @@ export default function EnquiryTabs({ data, id = "start" }: { data: EnquiryTabsD
       // e.g. the FortiGate fields only while the product area is empty or "FortiGate firewalls"
       !(f.onlyWhen && f.onlyWhen.tabs.includes(tab) && values[f.onlyWhen.field] && !f.onlyWhen.values.includes(values[f.onlyWhen.field])),
   );
-  const modelField = current.modelField;
 
   // Switching tab clears any choice that the new tab does not offer
   const switchTab = (next: string) => {
@@ -154,12 +154,6 @@ export default function EnquiryTabs({ data, id = "start" }: { data: EnquiryTabsD
     return () => document.removeEventListener("click", onClick, true);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [data, id, scrollTo]);
-
-  // Chip: what was picked; a link-filled field (e.g. product area) stands in when no model is picked
-  const linkValue = (data.linkFields ?? []).filter((k) => fields.some((f) => f.name === k)).map((k) => values[k]).find(Boolean);
-  const pickText = [current.pickName, (modelField && values[modelField]) || linkValue, tab === "bundle" && values.bundle]
-    .filter(Boolean)
-    .join(" · ");
 
   async function onSubmit(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
@@ -323,7 +317,11 @@ export default function EnquiryTabs({ data, id = "start" }: { data: EnquiryTabsD
           <div aria-hidden="true" className="absolute inset-0 -z-10 hidden bg-linear-to-r from-white from-35% via-white/85 via-50% to-white/0 lg:block" />
         </>
       )}
-      <div className="container grid grid-cols-1 items-start gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.2fr)] lg:gap-14 [&>*]:min-w-0">
+      <div
+        className={`container grid grid-cols-1 items-start gap-8 lg:gap-14 [&>*]:min-w-0 ${
+          data.narrowForm ? "lg:grid-cols-[minmax(0,1fr)_minmax(0,542px)]" : "lg:grid-cols-[minmax(0,1fr)_minmax(0,1.2fr)]"
+        }`}
+      >
         {/* CTA copy */}
         {dark ? (
           <div className="flex flex-col gap-4 lg:sticky lg:top-8">
@@ -389,7 +387,7 @@ export default function EnquiryTabs({ data, id = "start" }: { data: EnquiryTabsD
           </div>
         ) : (
         <div className="grid gap-4 lg:sticky lg:top-8">
-          <SectionTag text={data.tag} />
+          {data.tag && <SectionTag text={data.tag} />}
           <div id={`${id}-heading`}>
             <HeadingTag as="h2" text={data.heading} highlightLast={data.highlightLast} />
           </div>
@@ -519,22 +517,6 @@ export default function EnquiryTabs({ data, id = "start" }: { data: EnquiryTabsD
                   {current.title}
                   {data.formSub && <span className="mt-1.5 block text-16 font-normal tracking-normal text-paragraph">{data.formSub}</span>}
                 </h3>
-                {source && (
-                  <span className="inline-flex items-center gap-2 rounded-full border border-[#c7d9fb] bg-white py-1 pl-3 pr-1 text-[13.5px] text-primary">
-                    {pickText}
-                    <button
-                      type="button"
-                      onClick={() => {
-                        setSource("");
-                        if (modelField) set(modelField, "");
-                      }}
-                      aria-label="Clear selection"
-                      className="rounded-full px-2.5 py-1 text-[13px] text-paragraph hover:bg-bgF5F9FC hover:text-primary"
-                    >
-                      Change
-                    </button>
-                  </span>
-                )}
               </div>
 
               {/* Tabs: each one shows its own fields below. A single-tab form skips the picker and sends its type hidden. */}

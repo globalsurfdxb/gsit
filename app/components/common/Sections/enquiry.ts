@@ -63,6 +63,8 @@ export interface EnquiryTabsData {
   contacts?: { text: string; href: string }[]; // optional phone / email links under the steps (background-photo layout)
   formSub?: string; // optional line under the form title
   image?: string; // optional background photo: the copy sits on a white fade and the form on a frosted card (AV consulting page)
+  paragraphLabels?: boolean; // optional: field labels in the paragraph colour (#525252) instead of #111 (cyber pages)
+  narrowForm?: boolean; // optional: form card at most 542px wide from lg, like the IT AMC page (BaaS)
   endpoint: string;
   submitText: string;
   sendingText: string;

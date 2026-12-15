@@ -1,4 +1,5 @@
 /* eslint-disable @next/next/no-img-element */
+import { Linked } from "@/app/components/common/TextLinks";
 import Band from "./Band";
 import type { Section } from "../types";
 
@@ -15,9 +16,10 @@ export default function Overview({ data }: { data: Data }) {
         <div className="flex flex-col gap-5">
           {data.paragraphs.map((p) => (
             <p key={p} className="text-18 !leading-[1.5] text-paragraph">
-              {p}
+              {data.paragraphLinks ? <Linked value={{ text: p, links: data.paragraphLinks }} className="text-primary underline underline-offset-[3px] hover:no-underline" /> : p}
             </p>
           ))}
+          {data.list && (
           <ul className="grid list-none gap-3 p-0">
             {data.list.map((it) => (
               <li key={it.title} className={`flex gap-3.5 px-5 py-[18px] ${tint}`}>
@@ -32,6 +34,7 @@ export default function Overview({ data }: { data: Data }) {
               </li>
             ))}
           </ul>
+          )}
           {data.cycle && (
             <div>
               <p className="text-[14px] font-medium text-primary">{data.cycle.title}</p>
@@ -50,7 +53,12 @@ export default function Overview({ data }: { data: Data }) {
           )}
           {data.callout && (
             <p className="rounded-r-xl border-l-[3px] border-primary bg-[#eef5ff] px-5 py-[18px] text-16 !leading-[1.55] text-[#2e2e2e]">
-              <strong className="font-semibold">{data.callout.strong}</strong> {data.callout.text}
+              {data.callout.strong && (
+                <>
+                  <strong className="font-semibold">{data.callout.strong}</strong>{" "}
+                </>
+              )}
+              {data.callout.text}
             </p>
           )}
         </div>
