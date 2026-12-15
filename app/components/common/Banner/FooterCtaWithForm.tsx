@@ -2,8 +2,6 @@
 
 import {
   useEffect,
-  useLayoutEffect,
-  useRef,
   useState,
   type FormEvent,
 } from "react";
@@ -117,7 +115,6 @@ export default function FooterCtaWithForm({
   onSubmit,
 }: ctaProps) {
   const [isMobile, setIsMobile] = useState(false);
-  const [overlayWidth, setOverlayWidth] = useState<number | null>(null);
   const fields = form ? form.fields ?? defaultFields(form.userOptions) : [];
   const [values, setValues] = useState<FormValues>(() => emptyValues(fields));
   const [submitting, setSubmitting] = useState(false);
@@ -125,7 +122,6 @@ export default function FooterCtaWithForm({
   const [submitError, setSubmitError] = useState(false);
   const [fieldErrors, setFieldErrors] = useState<FormFieldErrors>({});
   const reduceMotion = useReducedMotion();
-  const sourceRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
     const check = () => setIsMobile(window.innerWidth < 768);
@@ -133,34 +129,6 @@ export default function FooterCtaWithForm({
     window.addEventListener("resize", check);
     return () => window.removeEventListener("resize", check);
   }, []);
-
-  // Overlay width follows the content block (+50%), recalculated on resize/content change.
-  useLayoutEffect(() => {
-    const measure = () => {
-      if (sourceRef.current) {
-        const width = sourceRef.current.getBoundingClientRect().width;
-        setOverlayWidth(width * 1.5);
-      }
-    };
-
-    measure();
-    window.addEventListener("resize", measure);
-
-    let resizeObserver: ResizeObserver | undefined;
-    if (typeof ResizeObserver !== "undefined" && sourceRef.current) {
-      resizeObserver = new ResizeObserver(measure);
-      resizeObserver.observe(sourceRef.current);
-    }
-
-    if (typeof document !== "undefined" && "fonts" in document) {
-      document.fonts.ready.then(measure);
-    }
-
-    return () => {
-      window.removeEventListener("resize", measure);
-      resizeObserver?.disconnect();
-    };
-  }, [data]);
 
   const handleChange =
     (key: string) =>
@@ -240,10 +208,7 @@ export default function FooterCtaWithForm({
         />
       )}
 
-      <div
-        className="hidden md:block 3xl:hidden absolute inset-y-0 left-0 w-full bg-[linear-gradient(270deg,rgba(255,255,255,0)_0%,rgba(255,255,255,0.9)_36%,#fff_66%)]"
-        style={overlayWidth ? { maxWidth: `${overlayWidth}px` } : undefined}
-      />
+      <div className="hidden md:block absolute inset-0 bg-[linear-gradient(90deg,#fff_0%,#fff_38%,rgba(255,255,255,0.9)_48%,rgba(255,255,255,0.55)_60%,rgba(255,255,255,0.2)_70%,rgba(255,255,255,0)_80%)]" />
 
       <div className="hidden md:block 3xl:hidden absolute inset-x-0 bottom-0 h-[55%] bg-[linear-gradient(0deg,#fff_0%,rgba(255,255,255,0.82)_38%,rgba(255,255,255,0)_100%)]" />
 
@@ -254,7 +219,6 @@ export default function FooterCtaWithForm({
           {/* ───────── Left content ───────── */}
           <div
             className={`${sectionspace} py-12 md:py-20 lg:py-52 relative xl:w-fit`}
-            ref={sourceRef}
           >
             <div className="relative flex flex-col gap-6 2xl:gap-6">
               <div>
@@ -280,8 +244,8 @@ export default function FooterCtaWithForm({
               {data.points && data.points.length > 0 && (
                 <div className="grid grid-cols-1 md:grid-cols-[max-content_max-content] w-fit gap-2 md:gap-6 xl:gap-x-[52px]">
                   {data.points.map((item, i) => (
-                    <div className="flex gap-2 items-center" key={i}>
-                      <div className="flex items-center w-5 h-5 rounded-full bg-primary justify-center">
+                    <div className="flex gap-2 items-start" key={i}>
+                      <div className="mt-[3px] md:mt-1 flex items-center w-5 h-5 shrink-0 rounded-full bg-primary justify-center">
                         <svg
                           width="8"
                           height="6"

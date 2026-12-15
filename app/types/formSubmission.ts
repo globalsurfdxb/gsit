@@ -23,6 +23,7 @@ export const FORM_KEY_CATEGORIES = {
   barco_demo_request: "demo_request",
   it_amc_hero_callback: "callback_request",
   new_office_hero_callback: "callback_request",
+  elv_callback: "callback_request",
   it_amc_footer_callback: "callback_request",
   meeting_room_consultation: "consultation_request",
   it_amc_switching_callback: "callback_request",
