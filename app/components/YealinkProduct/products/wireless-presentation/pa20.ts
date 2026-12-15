@@ -174,17 +174,17 @@ export const pa20: YealinkProductData = {
       {
         title: "MB-Remote",
         image: "/assets/images/yealink/products/yealink-mb-remote/gallery-1.webp",
-        href: "/yealink-wireless-presentation-system/yealink-mb-remote",
+        href: "/store/yealink-wireless-presentation-system/yealink-mb-remote",
       },
       {
         title: "WPP30",
         image: "/assets/images/yealink/products/yealink-wpp30/gallery-1.webp",
-        href: "/yealink-wireless-presentation-system/yealink-wpp30",
+        href: "/store/yealink-wireless-presentation-system/yealink-wpp30",
       },
       {
         title: "RoomCast E2",
         image: "/assets/images/yealink/products/yealink-roomcast-e2/gallery-1.webp",
-        href: "/yealink-wireless-presentation-system/yealink-roomcast-e2",
+        href: "/store/yealink-wireless-presentation-system/yealink-roomcast-e2",
       },
     ],
   },

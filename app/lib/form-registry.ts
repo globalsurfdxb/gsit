@@ -131,6 +131,17 @@ export const FORM_REGISTRY: Record<FormKey, FormDefinition> = {
     title: "New office IT setup callback",
     summary: ["users"],
   },
+  elv_callback: {
+    title: "ELV & surveillance callback",
+    titleForPage: (path) => {
+      if (path.includes("access-control")) return "Access control callback";
+      if (path.includes("visitor-management")) return "Visitor management callback";
+      if (path.includes("queue-management")) return "Queue management callback";
+      if (path.includes("video-analytics")) return "AI video analytics & ANPR callback";
+      return undefined;
+    },
+    summary: ["service"],
+  },
   it_amc_footer_callback: {
     title: "Callback request (end of page)",
     titleForPage: (path) => {

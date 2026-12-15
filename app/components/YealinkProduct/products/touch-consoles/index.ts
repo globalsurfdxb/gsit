@@ -6,7 +6,7 @@ import { mtouchPlusMb } from "./mtouch-plus-mb";
 import { ct200 } from "./ct200";
 import { ct300 } from "./ct300";
 
-// Every Yealink touch console page, keyed by its URL slug (/yealink-touch-consoles/<slug>). Add new consoles here.
+// Every Yealink touch console page, keyed by its URL slug (/store/yealink-touch-consoles/<slug>). Add new consoles here.
 export const touchConsoleProducts: Record<string, YealinkProductData> = {
   [ctp25.slug]: ctp25,
   [mtouchPlus.slug]: mtouchPlus,

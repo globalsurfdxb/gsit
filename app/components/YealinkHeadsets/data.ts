@@ -5,8 +5,8 @@ import { wirelessHeadsetProducts, wiredHeadsetProducts } from "@/app/components/
 import { speakerphoneProducts } from "@/app/components/YealinkProduct/products/speakerphones";
 import type { CataloguePhone } from "@/app/components/common/Sections/PhoneCatalogue";
 
-const STORE = "/yealink/headset";
-const SPEAKERPHONE_STORE = "/yealink/speakerphone";
+const STORE = "/store/yealink/headset";
+const SPEAKERPHONE_STORE = "/store/yealink/speakerphone";
 const DEMO_URL = "/yealink-product-demo";
 const CONTACT_URL = "/contact-it-services-dubai";
 
