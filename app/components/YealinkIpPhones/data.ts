@@ -4,7 +4,7 @@ import { ipPhoneProducts } from "@/app/components/YealinkProduct/products/ip-pho
 import type { CataloguePhone } from "@/app/components/common/Sections/PhoneCatalogue";
 
 const IMG = "/assets/images/yealink/ip-phones";
-const STORE = "/yealink/ip-phone";
+const STORE = "/store/yealink/ip-phone";
 const DEMO_URL = "/yealink-product-demo";
 const CONTACT_URL = "/contact-it-services-dubai";
 
