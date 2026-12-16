@@ -51,7 +51,16 @@ export type Section =
   // Three option cards with a big figure (IT AMC SLA cards), then an optional CTA bar
   | Sec<"tiers", { data: import("react").ComponentProps<typeof import("@/app/components/ItAmcDubai/Sections/SlaEscalationSection").default>["data"]; cta?: CtaBar }>
   // Numbered steps, then an optional info box with a button
-  | Sec<"steps", { head: Head; items: { title: string; text: string }[]; box?: InfoBox }>
+  // Optional cards: a titled row of soft gradient icon cards under the steps (NOC page: incident priorities)
+  | Sec<
+      "steps",
+      {
+        head: Head;
+        items: { title: string; text: string }[];
+        cards?: { title: string; text: string; items: { icon: string; title: string; description: string; gradient: string }[] };
+        box?: InfoBox;
+      }
+    >
   // Two ticked lists in a tinted panel, then a blue note (IT AMC "right fit" block)
   | Sec<"checklists", { head: Head; fit: BusinessFitData }>
   // Team roles and the accreditation badges (IT AMC team block); leave teams empty for badges only
@@ -71,6 +80,8 @@ export type Section =
       {
         image: string;
         imageRatio: number; // photo height ÷ width: sizes the space above the copy on phones
+        mobileImage?: string; // optional phone photo (default: image)
+        mobileImageRatio?: number; // its height ÷ width; used instead of imageRatio when mobileImage is set
         tag: string;
         heading: string;
         highlightLast: number;
@@ -104,6 +115,7 @@ export interface ManagedItPage {
     points: { value: string; desc: string }[];
     image: Img; // desktop background
     mobileImage: Img;
+    tabletImage?: string; // optional photo for 768–1279px, behind a white fade
   };
   trustedBy: { src: string; alt: string }[];
   sections: Section[];

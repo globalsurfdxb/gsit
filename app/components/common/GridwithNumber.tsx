@@ -1,9 +1,28 @@
 "use client";
 
+import Link from "next/link";
+import type { ReactNode } from "react";
+
 export interface ProcessStep {
   number: string;
   title: string;
   description: string;
+  links?: { text: string; href: string }[]; // phrases in the description that link to another page (first match of each)
+}
+
+// Turns the first match of each link phrase into a link
+function linked(text: string, links?: ProcessStep["links"]): ReactNode {
+  if (!links?.length) return text;
+  const out: ReactNode[] = [];
+  let rest = text;
+  links.forEach((l, i) => {
+    const at = rest.indexOf(l.text);
+    if (at < 0) return;
+    out.push(rest.slice(0, at), <Link key={i} href={l.href} className="text-primary underline underline-offset-2 hover:no-underline">{l.text}</Link>);
+    rest = rest.slice(at + l.text.length);
+  });
+  out.push(rest);
+  return out;
 }
 
 interface ProcessStepsProps {
@@ -29,7 +48,7 @@ export default function GridwithNumber({ data, gridclass="grid-cols-1 md:grid-co
                   {step.title}
                 </h3>
                 <p className="text-paragraph text-18">
-                  {step.description}
+                  {linked(step.description, step.links)}
                 </p>
                 </div>
               </div>

@@ -780,3 +780,14 @@ body {
     transition: none;
   }
 }
+
+/* About page team collage: the photos drift upward in a seamless loop (two identical sets, -50%) */
+@keyframes team-up {
+  from { transform: translateY(0); }
+  to { transform: translateY(-50%); }
+}
+.team-up { animation: team-up var(--team-speed, 120s) linear infinite; }
+.team-up:hover { animation-play-state: paused; }
+@media (prefers-reduced-motion: reduce) { .team-up { animation: none; } }
+/* About page team collage photos in black and white */
+.team-photo { filter: grayscale(100%); }

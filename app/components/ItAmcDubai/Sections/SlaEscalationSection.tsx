@@ -20,6 +20,7 @@ type SlaEscalationSectionProps = {
     }[];
     disclaimer: string;
     disclaimerLink?: { text: string; href: string }; // appended to the disclaimer
+    disclaimerLinks?: { text: string; href: string; after?: string }[]; // more links after disclaimerLink, each followed by its "after" text
     escalationHeader?: { tag: string; heading: string; subhead: string };
     escalationLevels?: { id: string; level: string; role: string; title: string; description: string }[];
   };
@@ -165,6 +166,15 @@ export const SlaEscalationSection: React.FC<SlaEscalationSectionProps> = ({
                 </Link>
               </>
             )}
+            {data.disclaimerLinks?.map((l) => (
+              <React.Fragment key={l.href}>
+                {" "}
+                <Link href={l.href} className="underline underline-offset-2 hover:text-primary">
+                  {l.text}
+                </Link>
+                {l.after}
+              </React.Fragment>
+            ))}
           </span>
         </p>
 

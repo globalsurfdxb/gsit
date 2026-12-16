@@ -183,6 +183,25 @@ export function Steps({ s }: { s: Of<"steps"> }) {
           </li>
         ))}
       </ol>
+      {s.cards && (
+        <div className="mt-10 md:mt-12">
+          <h3 className="mb-3 text-20 font-medium leading-[1.5] text-primary md:mb-4 lg:text-24">{s.cards.title}</h3>
+          <p className="mb-6 text-18 text-paragraph">{s.cards.text}</p>
+          <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 md:gap-6 lg:grid-cols-4">
+            {s.cards.items.map((c) => (
+              <div key={c.title} className="flex items-start rounded-[16px] p-5 md:p-6" style={{ background: c.gradient }}>
+                <div className="w-full">
+                  <LucideIcon name={c.icon} strokeWidth={1.5} className="size-7 text-primary md:size-8" />
+                  <div className="mt-4 flex flex-col gap-4 lg:mt-6">
+                    <h4 className="text-18 font-semibold text-primary">{c.title}</h4>
+                    <p className="text-[16px] leading-[1.4] text-paragraph">{c.description}</p>
+                  </div>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      )}
       {s.box && <InfoBoxView b={s.box} />}
     </Shell>
   );
