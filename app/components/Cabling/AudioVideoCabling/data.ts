@@ -94,7 +94,7 @@ const explainer = {
   callout: {
     text: "AV design, equipment and programming are handled by our audio visual solutions team, or by your own integrator. This page covers the cabling the AV system runs on.",
     linkText: "audio visual solutions",
-    href: "/audio-video-solutions",
+    href: "/av-solutions",
   },
   // Mobile copy: same content as desktop, in two paragraphs.
   mobile: {
@@ -118,7 +118,7 @@ const explainer = {
     callout: {
       text: "AV design, equipment and programming are handled by our audio visual solutions team, or by your own integrator. This page covers the cabling the AV system runs on.",
       linkText: "audio visual solutions",
-      href: "/audio-video-solutions",
+      href: "/av-solutions",
     },
   },
 };

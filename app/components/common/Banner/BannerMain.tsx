@@ -50,6 +50,8 @@ export interface FeatureItem {
   backgroundImageAlt?: string;
   mobbanner: string;
   mobbannerAlt?: string;
+  tabletImage?: string; // optional photo for tablets (768–1279px): sits at the right behind a white fade, so the copy stays readable
+
   keypoints?: string[]; // shown as a checklist under the description
   buttons: ButtonItem[];
   points?: PointsItem[];
@@ -291,7 +293,18 @@ export default function BannerMain({
             alt={bannerData.backgroundImageAlt}
             fill
             sizes="100vw"
-            className="hidden rounded-2xl object-cover object-right md:block"
+            className={`hidden rounded-2xl object-cover object-right ${bannerData.tabletImage ? "xl:block" : "md:block"}`}
+          />
+        )}
+        {!productShot && bannerData.tabletImage && (
+          <div
+            aria-hidden="true"
+            className="absolute inset-0 hidden rounded-2xl bg-white bg-no-repeat md:block xl:hidden"
+            style={{
+              backgroundImage: `linear-gradient(90deg, #fff 0%, rgb(255 255 255 / 97%) 64%, rgb(255 255 255 / 60%) 74%, rgb(255 255 255 / 0) 86%), url('${bannerData.tabletImage}')`,
+              backgroundSize: "100% 100%, auto 100%",
+              backgroundPosition: "0 0, right center",
+            }}
           />
         )}
         {productShot && framed ? (
@@ -312,7 +325,7 @@ export default function BannerMain({
           />
         ) : desktopOverlay ? (
           <div
-            className="hidden md:block absolute inset-0 rounded-2xl"
+            className={`hidden absolute inset-0 rounded-2xl ${bannerData.tabletImage ? "xl:block" : "md:block"}`}
             style={{
               backgroundImage: toneFade
                 ? toneFade

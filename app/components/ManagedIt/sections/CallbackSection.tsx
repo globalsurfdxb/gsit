@@ -6,11 +6,11 @@ export default function CallbackSection({ s }: { s: SectionOf<"callback"> }) {
   const phone = footerData.contact.phone;
   const email = footerData.contact.email;
   return (
-    <div id={s.id} className="scroll-mt-8" style={{ "--cta-ratio": s.imageRatio } as React.CSSProperties}>
+    <div id={s.id} className="scroll-mt-8" style={{ "--cta-ratio": s.mobileImage ? (s.mobileImageRatio ?? s.imageRatio) : s.imageRatio } as React.CSSProperties}>
       <FooterCtaWithForm
         data={{
           backgroundImage: s.image,
-          mobbanner: s.image,
+          mobbanner: s.mobileImage ?? s.image,
           tag: s.tag,
           heading: s.heading,
           highlightLast: s.highlightLast,

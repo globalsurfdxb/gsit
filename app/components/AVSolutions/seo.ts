@@ -27,7 +27,7 @@ export const seo = {
     description:
       "Enhance business communication and collaboration with professional audio video solutions in Dubai. GS IT provides AV design, installation, integration and consulting services for modern business environments.",
     type: "website" as const,
-    url: `${SITE}/audio-video-solutions`,
+    url: `${SITE}/av-solutions`,
     image: {
       url: "/assets/images/avsolution/smart-av.jpeg",
       alt: "GS IT Smart Audio Video Solutions and AV Integration Services in Dubai",
@@ -102,7 +102,7 @@ export const seo = {
       "@context": "https://schema.org",
       "@type": "OfferCatalog",
       name: "Audio Video Solutions and Services",
-      url: `${SITE}/audio-video-solutions`,
+      url: `${SITE}/av-solutions`,
       description:
         "GS IT provides commercial audio video solutions, corporate AV solutions and audio visual systems across Dubai and the UAE.",
       itemListElement: [
