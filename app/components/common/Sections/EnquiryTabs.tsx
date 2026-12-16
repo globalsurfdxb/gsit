@@ -248,7 +248,8 @@ export default function EnquiryTabs({ data, id = "start" }: { data: EnquiryTabsD
             >
               <SelectTrigger
                 id={fid}
-                className="h-auto min-h-[48px] min-w-0 rounded-[10px] border-[#e3eff6] bg-white px-4 py-3 text-[15.5px] font-normal shadow-none transition-colors hover:border-[#b9c6dc] focus:border-[#c7d9fb] focus:ring-1 focus:ring-[#ebf2fd] focus:ring-offset-0 [&>span]:min-w-0 [&>span]:truncate [&>svg]:size-4 [&>svg]:text-[#8a97ad] [&>svg]:opacity-100"
+                // The dark layout's section sets text-white: keep the picked option readable on the white field
+                className={`${dark ? "text-[#111]" : ""} h-auto min-h-[48px] min-w-0 rounded-[10px] border-[#e3eff6] bg-white px-4 py-3 text-[15.5px] font-normal shadow-none transition-colors hover:border-[#b9c6dc] focus:border-[#c7d9fb] focus:ring-1 focus:ring-[#ebf2fd] focus:ring-offset-0 [&>span]:min-w-0 [&>span]:truncate [&>svg]:size-4 [&>svg]:text-[#8a97ad] [&>svg]:opacity-100`}
               >
                 <SelectValue />
               </SelectTrigger>
@@ -310,7 +311,7 @@ export default function EnquiryTabs({ data, id = "start" }: { data: EnquiryTabsD
     <section
       id={id}
       aria-labelledby={`${id}-heading`}
-      className={`scroll-mt-8 rounded-2xl py-82 ${dark ? `${dark.bg ?? "bg-[#000c27]"} text-white` : "bg-white"} ${photo ? "relative isolate overflow-hidden" : ""}`}
+      className={`scroll-mt-8 rounded-2xl py-82 ${dark ? `${dark.bg ?? "bg-[#000c27]"} text-white` : "bg-white"} ${photo ? "relative isolate overflow-clip" : ""}`}
     >
       {photo && (
         <>
@@ -388,7 +389,7 @@ export default function EnquiryTabs({ data, id = "start" }: { data: EnquiryTabsD
             )}
           </div>
         ) : (
-        <div className="grid gap-4 lg:sticky lg:top-8">
+        <div className="grid gap-4 lg:sticky top-5">
           {data.tag && <SectionTag text={data.tag} />}
           <div id={`${id}-heading`}>
             <HeadingTag as="h2" text={data.heading} highlightLast={data.highlightLast} />

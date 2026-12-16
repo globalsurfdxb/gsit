@@ -14,7 +14,7 @@ export const ucBm35: LogitechProductData = {
     crumbs: mxCrumbs("UC BM35"),
     gallery: [
       { src: `${IMG}/maxhub-uc-bm35-top-view.webp`, alt: "Top view of the MAXHUB UC BM35 speakerphone with its metal speaker grille and touch controls" },
-      { src: `${IMG}/maxhub-uc-bm35-angled-view.webp`, alt: "MAXHUB UC BM35 seen at an angle, showing its square body and side edges" },
+      { src: `${IMG}/maxhub-uc-bm35-angled-view.png`, alt: "MAXHUB UC BM35 seen at an angle, showing its square body and side edges" },
     ],
     tag: "Bluetooth Speakerphone",
     heading: "MAXHUB\n UC BM35",
