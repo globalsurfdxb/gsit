@@ -2,7 +2,7 @@
 // Images: public/assets/images/dlp-solutions. Icons: lucide names where lucide has the same icon, otherwise the design's SVG.
 import type { CyberSolutionPage } from "../types";
 import { SITE } from "@/app/components/common/site";
-import { contactData } from "@/app/components/common/data";
+import { contactData, portfolioData } from "@/app/components/common/data";
 
 const SLUG = "dlp-solutions";
 const IMG = `/assets/images/${SLUG}`;
@@ -55,7 +55,10 @@ export const dlpSolutions: CyberSolutionPage = {
       { text: "Explore DLP channels", href: "#offer", outline: true },
     ],
     points: [
-      { value: "13+ Years", desc: "Securing UAE Businesses" },
+      {
+        value: `${portfolioData.years}+ Years`,
+        desc: "Securing UAE Businesses",
+      },
       { value: "4 Layers", desc: "Endpoint, Email, Cloud & Network" },
       { value: "Policy Tuning", desc: "Fewer False Alerts After Go-Live" },
       { value: "Dubai-Based", desc: "Remote & On-Site Engineers" },
@@ -217,7 +220,11 @@ export const dlpSolutions: CyberSolutionPage = {
       imagePosition: "66% 50%",
       title: "What a DLP policy can do",
       text: "Depending on the configured policy, the platform can block a transfer, restrict it, send an alert or ask for approval before sensitive data leaves the business. Every action is recorded, so your team can review events and show auditors how data is handled.",
-      button: { text: "Book your data risk audit", shortText: "Book a risk audit", href: FORM },
+      button: {
+        text: "Book your data risk audit",
+        shortText: "Book a risk audit",
+        href: FORM,
+      },
       checks: [
         "Protects client records, financial details, IDs & confidential files",
         "Covers endpoints, email, cloud & SaaS apps and network traffic",

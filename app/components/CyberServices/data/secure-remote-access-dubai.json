@@ -329,6 +329,7 @@
     "buttons": [
       {
         "text": "Book a Remote Access Review",
+        "shortText": "Book a Review",
         "icon": "ArrowRight",
         "bgButton": "bg-primary",
         "dark": true,
@@ -336,6 +337,7 @@
       },
       {
         "text": "View Remote Access Solutions",
+        "shortText": "View Solutions",
         "icon": "ArrowRight",
         "bgButton": "bg-white",
         "dark": false,
@@ -344,7 +346,7 @@
     ],
     "points": [
       {
-        "value": "14+ Years",
+        "value": "{years}+ Years",
         "desc": "Securing UAE Businesses"
       },
       {

@@ -5,8 +5,8 @@ export const bannerData = {
   heading: "Touch. Present. Collaborate. \n Interactive Display Solutions in Dubai",
   highlightLast: 5,
   description: "GS IT equips your workspaces with interactive screens that turn every meeting, lesson, and presentation into an engaging experience.",
-  backgroundImage: "/assets/images/intractivedisplay/banner.jpeg", 
-  mobbanner: "/assets/images/intractivedisplay/Interactive-display-mob1.jpeg", 
+  backgroundImage: "/assets/images/intractivedisplay/banner.jpeg",
+  mobbanner: "/assets/images/intractivedisplay/Interactive-display-mob1.jpeg",
   points:[
    { value: `${portfolioData.years}+ Years`, desc:"Interactive Display Solutions Across Dubai & UAE"},
    { value:"4K Ultra", desc:"HD resolution"},
@@ -20,19 +20,19 @@ export const bannerData = {
       bgButton: "bg-primary",
       dark: true,
       href: "/",
-    } 
+    }
   ],
-};     
+};
 export const overviewData = {
-    backgroundImage: "/assets/images/intractivedisplay/main.jpeg", 
-  mobbanner: "/assets/images/intractivedisplay/mobmain.jpg", 
+    backgroundImage: "/assets/images/intractivedisplay/main.jpeg",
+  mobbanner: "/assets/images/intractivedisplay/mobmain.jpg",
   tag: "Overview",
   heading: "Smart Displays.\n Smarter Workspaces ",
   highlightLast: 2,
   description: [`GS IT has been delivering interactive display solutions across Dubai and the UAE for ${portfolioData.years} Years. Businesses searching for interactive screens in Dubai trust GS IT to transform their meeting rooms, training centers, boardrooms, and classrooms into environments built for real collaboration.`
   ,`Every interactive panel GS IT supply is a purpose-built professional tool. Unlike a consumer TV, an interactive flat panel display combines a high-resolution touch surface with built-in processing, integrated AV, and collaboration software all in a single device.`]
- 
-}; 
+
+};
 export const usecaseData = {
   tag: "USE CASE ",
   heading: "Interactive Display Solutions \n for Every Industry ",
@@ -50,7 +50,7 @@ export const usecaseData = {
       image: "/assets/images/intractivedisplay/usecase1.jpeg",
       highlighted: true,
       url: "",
-    }, 
+    },
     {
       id: "cctv-installation-maintenance",
       titleLine1: "Healthcare ",
@@ -60,7 +60,7 @@ export const usecaseData = {
       image: "/assets/images/intractivedisplay/usecase2.jpeg",
       highlighted: true,
       url: "",
-    }, 
+    },
     {
       id: "cctv-installation-maintenance",
       titleLine1: "Hospitality ",
@@ -70,7 +70,7 @@ export const usecaseData = {
       image: "/assets/images/intractivedisplay/usecase3.jpeg",
       highlighted: true,
       url: "",
-    }, 
+    },
     {
       id: "cctv-installation-maintenance",
       titleLine1: "Retail & Experience Centers ",
@@ -80,7 +80,7 @@ export const usecaseData = {
       image: "/assets/images/intractivedisplay/usecase4.jpeg",
       highlighted: true,
       url: "",
-    }, 
+    },
     {
       id: "cctv-installation-maintenance",
       titleLine1: "Corporate ",
@@ -90,7 +90,7 @@ export const usecaseData = {
       image: "/assets/images/intractivedisplay/usecase5.jpeg",
       highlighted: true,
       url: "",
-    }, 
+    },
     {
       id: "cctv-installation-maintenance",
       titleLine1: "Government & Public Sector ",
@@ -100,36 +100,36 @@ export const usecaseData = {
       image: "/assets/images/intractivedisplay/usecase6.jpeg",
       highlighted: true,
       url: "",
-    }, 
+    },
   ],
 };
 export const howitorksData = {
   tag: "How It Works",
   heading: "Built. Installed. \n Ready to Perform",
-  highlightLast: 3, 
+  highlightLast: 3,
   subhead: "GS IT handles every step, so your team can focus on what matters.",
  data: [
   {
     "number": "01",
     "title": "Consultation",
     "description": "GS IT helps you choose the ideal interactive touch screen monitor or interactive display setup based on your room size, workflow, and collaboration needs. "
-  }, 
+  },
    {
     "number": "02",
     "title": "Design and Sizing",
     "description": 'We propose the ideal screen size (55" to 105"), mounting setup, and connectivity configuration based on your room dimensions and how the space will be used.'
-  }, 
+  },
    {
     "number": "03",
     "title": "Installation",
     "description": "Our certified technicians handle the full installation, including AV integration with your video conferencing platforms, wireless presentation systems, and room automation controls."
-  }, 
+  },
    {
     "number": "04",
     "title": "Ongoing Support",
     "description": "GS IT provides 24/7 technical support, remote diagnostics, and scheduled on-site maintenance to keep every interactive display performing at its best throughout its lifetime."
-  }, 
-], 
+  },
+],
 };
 export const technicaldata = {
     tag: "Technical Capabilities",
@@ -138,54 +138,54 @@ export const technicaldata = {
   subhead:
     "Explore the powerful features behind GS IT's interactive display solutions, built to support smooth communication, real-time interaction, and reliable performance.",
   items:[
-    { 
+    {
     title: "4K Ultra \n HD Display",
     description:  "Clear visuals for presentations, training, and collaboration across every interactive display screen."
-  }, 
-    { 
+  },
+    {
     title: "Integrated \n Collaboration Tools",
     description:  "Annotate, brainstorm, and share ideas in real time using built-in whiteboarding and productivity tools.",
-  },  
-    { 
+  },
+    {
     title: "Wireless \n Presentation",
     description:  "Connect laptops, tablets, and mobile devices instantly without cable clutter.",
-  },  
-    { 
+  },
+    {
     title: "Multiuser User \n Connectivity",
     description:  "Supports simultaneous interaction, making every interactive touch screen ideal for teamwork.",
-  },  
-    { 
+  },
+    {
     title: "Wireless Device \n Connectivity",
     description:  "Seamlessly connect with Microsoft Teams, Zoom, Google Meet, and BYOD environments.",
-  },  
-    { 
+  },
+    {
     title: "Built-In Audio-Visual \n System",
     description:  "Integrated speakers, microphones, and conferencing support for interactive displays for business.",
-  },  
-    { 
+  },
+    {
     title: "Extended Interactive \n Whiteboard",
     description:  "Clear visuals for presentations, training, and collaboration across every interactive display screen.",
-  },  
-    { 
+  },
+    {
     title: "Centralized Tool \n Navigation",
     description:  "Quickly access presentation, conferencing, and annotation features through an intuitive interface.",
-  },  
-    { 
+  },
+    {
     title: "Interactive Touch Monitor \n Experience",
     description:  "Connect laptops, tablets, and mobile devices instantly without cable clutter.",
-  }, 
+  },
   ]
-}; 
- 
+};
+
 
 export const roomFitItems = {
-  tag: "Available Sizes", 
-       
+  tag: "Available Sizes",
+
   heading: "Every Room \n Has the Right Fit",
   highlightLast:4,
   subhead:
     "GS IT Provides Interactive Displays In A Full Range Of Sizes To Match Any Room Configuration:",
-  
+
 items:[
   {
     id: "size-55",
@@ -234,7 +234,7 @@ items:[
 export const partnersHeaderData = {
   tag: " Technology Partnership",
   heading: "Trusted Brands.  \n Proven Technology ",
-  highlightLast: 3 , 
+  highlightLast: 3 ,
 };
   export const logoData= [
   { src: "/assets/images/intractivedisplay/partner1.svg", alt: "" },
@@ -243,58 +243,58 @@ export const partnersHeaderData = {
   { src: "/assets/images/intractivedisplay/partner4.svg", alt: "" },
   { src: "/assets/images/intractivedisplay/partner5.svg", alt: "" },
   { src: "/assets/images/intractivedisplay/partner6.svg", alt: "" },
-  { src: "/assets/images/intractivedisplay/partner7.svg", alt: "" }, 
-]  ; 
+  { src: "/assets/images/intractivedisplay/partner7.svg", alt: "" },
+]  ;
 export const whygsData = {
   tag: "Why GS IT",
   heading: "Why Businesses in \n Dubai Choose GS IT ",
-  highlightLast: 4,  
+  highlightLast: 4,
   subhead: "GS IT brings together technology expertise, certified partnerships, and a commitment to long-term service that sets it apart from other interactive screen display service providers in the UAE.",
-  whygs:[  
+  whygs:[
   {
     "title": `${portfolioData.years}+ Years \n Experience`,
-    "description": `GS IT has been installing interactive displays for business and education across Dubai since 2011, with a track record covering boardrooms, classrooms, training centers, and retail environments.`,
+    "description": `GS IT has been installing interactive displays for business and education across Dubai since 2013, with a track record covering boardrooms, classrooms, training centers, and retail environments.`,
     "url":""
-  },   
+  },
   {
     "title": "Certified \n Technology Partners",
     "description": "GS IT holds authorized partner status with Clevertouch, OneScreen, SMART, and other leading interactive display brands, ensuring access to genuine products, warranties, and technical resources.",
     "url":""
-  },   
+  },
   {
     "title": "End-to-End \n Delivery",
     "description": "GS IT manages the entire project: initial consultation, design, installation, integration with existing platforms, and post-deployment support.",
     "url":""
-  },   
+  },
   {
     "title": "BYOD and \n Platform Integration",
     "description": "GS IT's interactive screens integrate with Microsoft Teams, Google Meet, Zoom, and other platforms already used by your team, with no additional hardware required for wireless casting.",
     "url":""
-  },   
+  },
   {
     "title": "Flexible Sizing \n for Every Room",
     "description": 'With interactive panels from 55" to 105", GS IT provides the right fit for every space, from small huddle rooms to large auditoriums and command centers.',
     "url":""
-  },  
-  
+  },
+
   {
     "title": "Annual Maintenance Contract (AMC) ",
     "description": "Keep your interactive displays performing at their best with GS IT's optional Annual Maintenance Contract, including preventive maintenance, firmware updates, and dedicated technical assistance. ",
     "url":"#"
-  },  
+  },
 ]
-}; 
+};
 
 export const recomData = {
-    backgroundImage: "/assets/images/intractivedisplay/cta.jpeg", 
-  mobbanner: "/assets/images/intractivedisplay/mobcta.jpg", 
+    backgroundImage: "/assets/images/intractivedisplay/cta.jpeg",
+  mobbanner: "/assets/images/intractivedisplay/mobcta.jpg",
   tag: "",
   heading: "Ready to Upgrade Your Workspace with \n Interactive Displays? ",
     highlightLast: 9,
   description: "GS IT helps businesses, schools, and organizations deploy the right interactive display solutions for smarter meetings, better learning, and stronger collaboration. Get started with the right setup today.",
 
   cta: "Get a free site assessment",
-}; 
+};
 
 export const faqHeaderData = {
   tag: "FAQs",
@@ -304,43 +304,43 @@ export const faqHeaderData = {
   {
     question: "What is an interactive display?",
     answer: 'An interactive display is a large-format touchscreen panel that allows users to write, annotate, present, and collaborate directly on the screen. Unlike regular monitors or TV, interactive displays are designed for active participation, with multi-touch input, built-in software, and connectivity for multiple devices and platforms. GS IT supplies interactive displays across Dubai for offices, schools, hospitals, and retail environments. ',
-  },  
+  },
   {
     question: "What is an interactive whiteboard, and how does it differ from an interactive panel? ",
     answer: 'An interactive whiteboard is a touch-sensitive surface that replaces the traditional classroom or meeting room board. A modern interactive panel combines the whiteboard functionality with a full HD or 4K display, processing power, making it a complete collaboration device rather than just a writing surface. GS IT supplies both dedicated interactive whiteboards for schools and all-in-one interactive flat panel displays for corporate use. ',
-  },  
+  },
   {
     question: "What is the difference between an interactive screen and a regular TV? ",
     answer: "A TV is built for passive content viewing. An interactive screen is a professional tool designed for active use: users touch, draw, annotate, and cast content directly to the screen. An interactive touch screen monitor also includes built-in computing, cameras, microphones, and speakers, whereas a TV does not. GS IT's interactive touch screen panels are purpose-built for meeting rooms, classrooms, and conference rooms. ",
-  },  
+  },
   {
     question: "Which screen sizes does GS IT provide? ",
     answer: 'GS IT supplies interactive displays from 55" to 105" to suit rooms of all sizes. A 55" or 65" interactive flat panel is well suited to small meeting rooms and huddle spaces. Larger rooms such as boardrooms, training centers, and auditoriums typically use 86", 98", or 105" panels. ',
-  },  
+  },
   {
     question: "Can GS IT's interactive display work with Microsoft Teams or Zoom? ",
     answer: "Yes. GS IT's interactive display solutions integrate natively with Microsoft Teams, Zoom, Google Meet, and other video conferencing platforms, allowing teams to run a full meeting directly from the interactive screen without connecting a separate laptop. ",
-  },  
+  },
   {
     question: "Can remote team members interact during a session? ",
     answer: "Yes. GS IT's interactive screens support full remote collaboration: remote participants can join live sessions, view content in real time, and annotate shared materials as if they were in the room. Cloud sync ensures all participants work from the same up-to-date content. ",
-  },  
+  },
   {
     question: "How long do interactive displays typically last? ",
     answer: 'With proper care and maintenance, interactive displays from GS IT typically last 7 to 10 years. GS IT offers preventive maintenance programmes, regular software updates, and hardware servicing to extend the lifespan of every interactive panel and protect your investment. ',
-  },  
+  },
   {
     question: "Does GS IT provide installation and training? ",
     answer: "Yes. GS IT handles the complete installation of every interactive display screen, including wall mounting, cabling, and platform integration. After installation, GS IT's team provides hands-on training so your staff can use every feature confidently from day one. ",
-  },  
+  },
   {
     question: "What support does GS IT provide after installation?",
     answer: 'GS IT offers 24/7 technical support covering remote diagnostics, a dedicated help desk, on-site visits, and scheduled preventive maintenance. Whether you have a single interactive screen for a meeting room or a multi-display setup across an entire facility, GS IT ensures every screen continues to perform reliably. ',
-  },  
+  },
   {
     question: "How do I choose the right interactive display for my space?",
     answer: 'The right interactive display depends on room size, number of users, viewing distance, and usage requirements. GS IT assesses your environment and recommends the ideal interactive panel for meeting rooms, classrooms, training centers, or conference spaces. ',
-  },   
-   
+  },
+
 ]
 };

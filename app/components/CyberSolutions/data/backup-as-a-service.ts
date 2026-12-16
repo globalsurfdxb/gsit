@@ -2,7 +2,7 @@
 // Images: public/assets/images/backup-as-a-service. Icons: lucide names where lucide has the same icon, otherwise the design's SVG.
 import type { CyberSolutionPage } from "../types";
 import { SITE } from "@/app/components/common/site";
-import { contactData } from "@/app/components/common/data";
+import { contactData, portfolioData } from "@/app/components/common/data";
 
 const IMG = "/assets/images/backup-as-a-service";
 const URL = `${SITE}/backup-as-a-service`;
@@ -45,7 +45,7 @@ export const backupAsAService: CyberSolutionPage = {
       { text: "Explore what we manage", href: "#offer", outline: true },
     ],
     points: [
-      { value: "13+ Years", desc: "As a Technology Service Provider in the UAE" },
+      { value: `${portfolioData.years}+ Years`, desc: "As a Technology Service Provider in the UAE" },
       { value: "Immutable", desc: "Ransomware-Resistant Storage Options" },
       { value: "SLA-Backed", desc: "Agreed Recovery Timelines" },
       { value: "Monitored", desc: "Backup Health Monitoring & Reporting" },

@@ -8,7 +8,7 @@ export default function Band({ id, head, note, noteLinks, children }: { id?: str
   return (
     <section id={id} className="scroll-mt-8 rounded-2xl bg-white py-82">
       <div className="container">
-        <SectionHeader data={head} variant="defaultBorder" subtitleClass="max-w-[60ch]" />
+        <SectionHeader data={head} variant="defaultBorder" subtitleClass="max-w-[52ch]" />
         <div className="mt-52">{children}</div>
         {note && <Note text={note} links={noteLinks} />}
       </div>
