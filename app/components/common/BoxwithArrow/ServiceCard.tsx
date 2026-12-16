@@ -1,3 +1,4 @@
+import Link from "next/link";
 import IconBox from "@/app/components/common/IconBox";
 import LucideIcon from "@/app/components/common/LucideIcon";
 
@@ -37,16 +38,20 @@ export default function ServiceCard({
   titleMargin=16,
   iconLeft = false,
 }: ServiceCardProps) {
+  // Only real page links make the card clickable; "#" and "/" are placeholders
+  const link = href && href !== "#" && href !== "/" ? href : undefined;
+  const Wrapper = link ? Link : "div";
   return (
-    <div
+    <Wrapper
+      href={link as string}
       className="flex flex-col gap-4 max-md:mt-4 transition-all duration-300 group"
+      onMouseEnter={onHover}
+      onMouseLeave={onLeave}
+      onTouchStart={onHover}
+      onTouchEnd={onLeave}
     >
       <div
         className={` ${redtheme ? "2xl:pb-10.5" : "px-0 pt-4 md:p-4 2xl:p-6"} ${bg ?? ""}  rounded-2xl  flex ${iconLeft ? "flex-row items-start" : "flex-col"} max-md:mt-2 first:mt-0 gap-2 lg:gap-4 transition-all  duration-300 group  `}
-        onMouseEnter={onHover}
-        onMouseLeave={onLeave}
-        onTouchStart={onHover}
-        onTouchEnd={onLeave}
       >
         <IconBox
           icon={
@@ -81,7 +86,8 @@ export default function ServiceCard({
       {/* always rendered to prevent layout shift */}
       <div
         className={
-          arrow ? "ps-4   xl:ps-6 pe-4 ps-4 lg:pe-6 3xl:pe-1 " : "hidden"
+          // no link: keep the space so cards in a row stay aligned, but show no arrow or line
+          arrow ? `ps-4   xl:ps-6 pe-4 ps-4 lg:pe-6 3xl:pe-1 ${link ? "" : "invisible"}` : "hidden"
         }
       >
         <div
@@ -119,6 +125,6 @@ export default function ServiceCard({
           }`}
         />
       </div>
-    </div>
+    </Wrapper>
   );
 }

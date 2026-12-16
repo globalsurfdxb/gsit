@@ -1,9 +1,30 @@
 import React from "react";
-import { ArrowRight, CircleAlert, Clock, Headset } from "lucide-react";
+import Link from "next/link";
+import { ArrowRight, CircleAlert, Headset } from "lucide-react";
 import SectionHeader from "../../common/Heading/SectionHeader";
+import LucideIcon from "@/app/components/common/LucideIcon";
 
 type SlaEscalationSectionProps = {
-  data: typeof import("../data").slaEscalationData;
+  data: {
+    header: { tag: string; heading: string; subhead: string; highlightLast: number };
+    topBanner?: { icon?: string; time: string; description: string }; // icon: Lucide name or SVG markup (default headset)
+    labels?: { metric: string; approach: string }; // default "On-site support" / "Target Resolution approach"
+    priorityLevels: {
+      id: string; // high-priority | medium-priority | low-priority sets the card colour
+      priorityLabel: string;
+      title: string;
+      description: string;
+      onsiteSupportTime: string;
+      resolutionApproachTitle: string;
+      resolutionApproachDesc: string;
+    }[];
+    disclaimer: string;
+    disclaimerLink?: { text: string; href: string }; // appended to the disclaimer
+    escalationHeader?: { tag: string; heading: string; subhead: string };
+    escalationLevels?: { id: string; level: string; role: string; title: string; description: string }[];
+  };
+  id?: string;
+  children?: React.ReactNode; // extra blocks after the disclaimer, inside the same section
 };
 
 /* Colour tokens per priority (mirrors .sla-card.high/.med/.low and .sla-badge.*) */
@@ -24,6 +45,8 @@ const PRIORITY_STYLES: Record<string, { card: string; badge: string }> = {
 
 export const SlaEscalationSection: React.FC<SlaEscalationSectionProps> = ({
   data,
+  id,
+  children,
 }) => {
   const {
     header,
@@ -33,9 +56,10 @@ export const SlaEscalationSection: React.FC<SlaEscalationSectionProps> = ({
     escalationHeader,
     escalationLevels,
   } = data;
+  const labels = data.labels ?? { metric: "On-site support", approach: "Target Resolution approach" };
 
   return (
-    <section className="w-full bg-white rounded-2xl py-82">
+    <section id={id} className="w-full scroll-mt-8 bg-white rounded-2xl py-82">
       <div className="container mx-auto px-4 md:px-8">
         {/* ───────────── SLA ───────────── */}
 
@@ -53,13 +77,22 @@ export const SlaEscalationSection: React.FC<SlaEscalationSectionProps> = ({
 
         <div className="pt-52">
           {/* Top banner */}
+          {topBanner && (
           <div className="mb-6 flex flex-col gap-2 rounded-[16px] bg-[#EEFAEE] px-6 py-8 md:flex-row md:flex-wrap md:items-center md:gap-[18px]">
             <div className="flex items-center gap-4 md:gap-6">
-              <Headset
-                aria-hidden="true"
-                strokeWidth={1}
-                className="h-[32px] w-[32px] lg:h-[44px] lg:w-[44px] shrink-0 text-primary"
-              />
+              {topBanner.icon ? (
+                <LucideIcon
+                  name={topBanner.icon}
+                  strokeWidth={1}
+                  className="h-[32px] w-[32px] lg:h-[44px] lg:w-[44px] shrink-0 text-primary"
+                />
+              ) : (
+                <Headset
+                  aria-hidden="true"
+                  strokeWidth={1}
+                  className="h-[32px] w-[32px] lg:h-[44px] lg:w-[44px] shrink-0 text-primary"
+                />
+              )}
               <span className="whitespace-nowrap text-[28px] leading-[34px] sm:text-[34px] sm:leading-[41px] lg:text-[42px] lg:leading-[50px] font-bold text-primary">
                 {topBanner.time}
               </span>
@@ -68,6 +101,7 @@ export const SlaEscalationSection: React.FC<SlaEscalationSectionProps> = ({
               {topBanner.description}
             </p>
           </div>
+          )}
 
           {/* Priority cards */}
           <div className="grid grid-cols-1 gap-[24px] lg:gap-[30px] lg:grid-cols-3">
@@ -95,7 +129,7 @@ export const SlaEscalationSection: React.FC<SlaEscalationSectionProps> = ({
                   </div>
                   <div>
                     <div className="mb-4 text-18  font-semibold leading-[1.777] text-paragraph">
-                      On-site support
+                      {labels.metric}
                     </div>
                     <div className="text-[48px] font-extrabold !leading-[1] text-primary md:text-[48px]">
                       {item.onsiteSupportTime}
@@ -104,7 +138,7 @@ export const SlaEscalationSection: React.FC<SlaEscalationSectionProps> = ({
 
                   <div>
                     <div className="mb-2 text-[14px] leading-[1.2] text-paragraph">
-                      Target Resolution approach
+                      {labels.approach}
                     </div>
                     <h4 className="mb-2 text-18-medium text-primary">
                       {item.resolutionApproachTitle}
@@ -121,10 +155,24 @@ export const SlaEscalationSection: React.FC<SlaEscalationSectionProps> = ({
 
         <p className="flex gap-2 lg:gap-4 items-center mt-52 inline-flex font-light text-16 italic leading-[1.444] text-[#A9A9A9] ">
           <CircleAlert className="shrink-0 self-start w-5 h-5 md:w-8 md:h-8 text-[#FF5900]" />
-          <span>{disclaimer}</span>
+          <span>
+            {disclaimer}
+            {data.disclaimerLink && (
+              <>
+                {" "}
+                <Link href={data.disclaimerLink.href} className="underline underline-offset-2 hover:text-primary">
+                  {data.disclaimerLink.text}
+                </Link>
+              </>
+            )}
+          </span>
         </p>
 
+        {children}
+
         {/* ───────────── Escalation ───────────── */}
+        {escalationHeader && escalationLevels && (
+        <>
         <div className="pt-52">
           <SectionHeader
             data={{
@@ -181,6 +229,8 @@ export const SlaEscalationSection: React.FC<SlaEscalationSectionProps> = ({
             );
           })}
         </ol>
+        </>
+        )}
       </div>
     </section>
   );

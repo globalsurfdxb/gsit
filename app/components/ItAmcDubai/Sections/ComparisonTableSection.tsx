@@ -4,7 +4,25 @@ import SectionHeader from "../../common/Heading/SectionHeader";
 
 type Cell = { status: string; text: string };
 type ComparisonTableSectionProps = {
-  data: typeof import("../data").comparisonData;
+  subtitleClass?: string; // width of the subhead; defaults to 61ch
+  data: {
+    header: { tag: string; heading: string; highlightLast: number; subhead: string };
+    columns: string[]; // 4 columns, or 3 to drop the middle comparison column
+    badge?: string;
+    highlight?: { title: string; sub: string }; // heading of the highlighted (GS IT) column
+    ariaLabel?: string;
+    rows: {
+      id: string;
+      coverageArea: string;
+      typicalITAMC: Cell;
+      specialistAVELV?: Cell; // left out in 3-column tables
+      gsIt360: Cell; // status "text" shows the words without a tick
+    }[];
+    footers: {
+      left: { value?: string; title: string; description: string };
+      right: { value?: string; title: string; description: string };
+    };
+  };
 };
 
 const ICON_BASE = "/assets/images/itamc";
@@ -24,11 +42,18 @@ const firstCol =
   md  (768+) : 720px = 160 + 165 + 165 + 230
   lg (1024+) : 820px = original proportions
 */
-const W = {
+const W4 = {
   c1: "w-[18.8%] md:w-[22.2%] lg:w-[27.6%]",
   c2: "w-[25.1%] md:w-[22.9%] lg:w-[23%]",
   c3: "w-[25.1%] md:w-[22.9%] lg:w-[24.2%]",
   c4: "w-[31%] md:w-[32%] lg:w-[25.2%]",
+};
+// 3 columns: label, one comparison column, highlighted column
+const W3 = {
+  c1: "w-[28%] md:w-[28%] lg:w-[30%]",
+  c2: "w-[36%] md:w-[37%] lg:w-[35%]",
+  c3: "",
+  c4: "w-[36%] md:w-[35%] lg:w-[35%]",
 };
 
 const STATUS_MAP: Record<
@@ -95,9 +120,13 @@ const StatusCell: React.FC<{ cell: Cell }> = ({ cell }) => {
 
 export const ComparisonTableSection: React.FC<ComparisonTableSectionProps> = ({
   data,
+  subtitleClass = "max-w-[61ch]",
 }) => {
   const { header, columns, rows, badge, footers } = data;
   const lastIndex = rows.length - 1;
+  const three = columns.length === 3;
+  const W = three ? W3 : W4;
+  const highlight = data.highlight ?? { title: "GS IT 360° AMC", sub: "One Partner One Contract" };
 
   return (
     <section className="w-full rounded-[16px] bg-white py-12 md:py-20">
@@ -112,17 +141,17 @@ export const ComparisonTableSection: React.FC<ComparisonTableSectionProps> = ({
           }}
           variant="subtitle"
           className="!pt-2"
-          subtitleClass="w-full !mt-2 max-w-[61ch]"
+          subtitleClass={`w-full !mt-2 ${subtitleClass}`}
         />
 
         {/* Table */}
         <div
           role="region"
-          aria-label="IT AMC coverage comparison"
+          aria-label={data.ariaLabel ?? "IT AMC coverage comparison"}
           tabIndex={0}
           className="overflow-x-auto  pt-[42px] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
         >
-          <div className="relative w-full min-w-[596px] md:min-w-[720px] lg:min-w-[820px]">
+          <div className={`relative w-full ${three ? "min-w-[520px] md:min-w-[680px]" : "min-w-[596px] md:min-w-[720px]"} lg:min-w-[820px]`}>
             {/* Highlighted column background: ONE continuous gradient + shadow */}
             <span
               aria-hidden="true"
@@ -131,12 +160,12 @@ export const ComparisonTableSection: React.FC<ComparisonTableSectionProps> = ({
 
             <table className="relative z-10 w-full table-fixed border-separate border-spacing-0 rounded-[16px] border border-r-0 border-t-0 border-color-border text-left">
               <caption className="sr-only">
-                Comparison of IT AMC coverage across providers
+                {data.ariaLabel ?? "Comparison of IT AMC coverage across providers"}
               </caption>
               <colgroup>
                 <col className={W.c1} />
                 <col className={W.c2} />
-                <col className={W.c3} />
+                {!three && <col className={W.c3} />}
                 <col className={W.c4} />
               </colgroup>
 
@@ -150,32 +179,34 @@ export const ComparisonTableSection: React.FC<ComparisonTableSectionProps> = ({
                   </th>
                   <th
                     scope="col"
-                    className={`${cell} border-t border-color-border text-[13px] font-medium uppercase tracking-[0.03em] text-primary md:text-sm lg:text-base`}
+                    className={`${three ? cellBase : cell} border-t border-color-border text-[13px] font-medium uppercase tracking-[0.03em] text-primary md:text-sm lg:text-base`}
                   >
                     {columns[1]}
                   </th>
-                  <th
-                    scope="col"
-                    className={`${cellBase} border-t border-color-border text-[13px] font-medium uppercase tracking-[0.03em] text-primary md:text-sm lg:text-base`}
-                  >
-                    {columns[2]}
-                  </th>
+                  {!three && (
+                    <th
+                      scope="col"
+                      className={`${cellBase} border-t border-color-border text-[13px] font-medium uppercase tracking-[0.03em] text-primary md:text-sm lg:text-base`}
+                    >
+                      {columns[2]}
+                    </th>
+                  )}
 
                   {/* Highlighted header: transparent, sits on the overlay */}
                   <th
                     scope="col"
                     className="relative !border-t-0 pt-[5px] border-b border-white/25 px-3 pb-4 align-middle text-white md:px-4 md:pb-6 "
                   >
-                    <span className="absolute -top-[38px] left-0 rounded-full bg-[linear-gradient(180deg,#FEE5B4_0%,#CEB600_100%)] px-3 py-0.5 text-[10px] font-bold capitalize leading-[18px] text-[#6B5834] shadow-[0px_8px_16px_0px_#F9D47733] lg:px-4 lg:py-1 lg:text-sm lg:leading-[26px]">
+                    {badge && <span className="absolute -top-[38px] left-0 rounded-full bg-[linear-gradient(180deg,#FEE5B4_0%,#CEB600_100%)] px-3 py-0.5 text-[10px] font-bold capitalize leading-[18px] text-[#6B5834] shadow-[0px_8px_16px_0px_#F9D47733] lg:px-4 lg:py-1 lg:text-sm lg:leading-[26px]">
                       {badge}
-                    </span>
+                    </span>}
 
                     <div className="flex flex-col justify-center gap-1 md:gap-1.5 lg:gap-2">
                       <span className="text-base font-medium normal-case leading-[1.77] tracking-[-0.03em] lg:text-18">
-                        GS IT 360° AMC
+                        {highlight.title}
                       </span>
                       <span className="text-[12px] font-normal normal-case tracking-normal leading-[1] text-white md:text-[13px] lg:text-[14px]">
-                        One Partner One Contract
+                        {highlight.sub}
                       </span>
                     </div>
                   </th>
@@ -196,12 +227,14 @@ export const ComparisonTableSection: React.FC<ComparisonTableSectionProps> = ({
                       >
                         {row.coverageArea}
                       </th>
-                      <td className={`${cell} ${bb}`}>
+                      <td className={`${three ? cellBase : cell} ${bb}`}>
                         <StatusCell cell={row.typicalITAMC} />
                       </td>
-                      <td className={`${cellBase} ${bb}`}>
-                        <StatusCell cell={row.specialistAVELV} />
-                      </td>
+                      {!three && row.specialistAVELV && (
+                        <td className={`${cellBase} ${bb}`}>
+                          <StatusCell cell={row.specialistAVELV} />
+                        </td>
+                      )}
 
                       {/* Highlighted cells: no background, the overlay shows through */}
                       <td
@@ -210,15 +243,17 @@ export const ComparisonTableSection: React.FC<ComparisonTableSectionProps> = ({
                         }`}
                       >
                         <span className="inline-flex items-center gap-2 text-[14px] leading-[1.444] md:text-base lg:gap-3 lg:text-18">
-                          <span className="flex h-[22px] w-[22px] shrink-0 items-center justify-center self-start rounded-full">
-                            <Image
-                              src={`${ICON_BASE}/green-check.svg`}
-                              width={24}
-                              height={24}
-                              alt=""
-                              className="h-[24px] w-[24px]"
-                            />
-                          </span>
+                          {row.gsIt360.status !== "text" && (
+                            <span className="flex h-[22px] w-[22px] shrink-0 items-center justify-center self-start rounded-full">
+                              <Image
+                                src={`${ICON_BASE}/green-check.svg`}
+                                width={24}
+                                height={24}
+                                alt=""
+                                className="h-[24px] w-[24px]"
+                              />
+                            </span>
+                          )}
                           {row.gsIt360.text}
                         </span>
                       </td>
@@ -233,9 +268,11 @@ export const ComparisonTableSection: React.FC<ComparisonTableSectionProps> = ({
         {/* Footer cards */}
         <div className="mt-6 grid grid-cols-1 gap-[30px] lg:grid-cols-2">
           <div className="flex h-full items-center gap-[16px] rounded-[16px] bg-[#CACACA1A] glass-effect !border-none p-6 max-md:flex-col max-md:items-start max-md:gap-2.5">
-            <span className="shrink-0 self-start text-[35px] font-bold leading-none text-[#AAB1C2]">
-              {(footers.left as { value?: string }).value ?? "2-3"}
-            </span>
+            {footers.left.value && (
+              <span className="shrink-0 self-start text-[35px] font-bold leading-none text-[#AAB1C2]">
+                {footers.left.value}
+              </span>
+            )}
             <div>
               <h4 className="mb-2 text-24-medium text-paragraph">
                 {footers.left.title}

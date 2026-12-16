@@ -12,6 +12,7 @@ import PartnerGroups, { type PartnerGroupsData } from "@/app/components/common/A
 import ProblemSolution, { type ProblemsDataType } from "@/app/components/common/AvSections/ProblemSolution";
 import WhyChooseUs, { type WhyDataType } from "@/app/components/common/AvSections/WhyChooseUs";
 import DeploymentStages, { type DeploymentDataType } from "@/app/components/common/AvSections/DeploymentStages";
+import AmcSection, { type AmcData } from "@/app/components/common/AvSections/AmcSection";
 import RelatedCards, { type RelatedCardsData } from "@/app/components/common/Sections/RelatedCards";
 import OperatingModes, { type OperatingModesData } from "./Sections/OperatingModes";
 import SystemTabs, { type SystemTabsData } from "./Sections/SystemTabs";
@@ -32,6 +33,7 @@ const Index = () => (
     <Testimonials data={testimonialsData.review} header={data.reviewsHeader} />
     <WhyChooseUs data={data.whyData as WhyDataType} variant={"defaultBorder"} subtitleClass="max-w-[47ch]" />
     <DeploymentStages data={data.deploymentData as DeploymentDataType} variant={"defaultBorder"} subtitleClass="max-w-[47ch]" />
+    <AmcSection data={data.amcData as AmcData} variant={"defaultBorder"} subtitleClass="max-w-[47ch]" />
     <FaqSection faqHeaderData={data.faqHeaderData} faqData={data.faqHeaderData.faqData} variant={"default"} numberOfListLeft={6} />
     <div id="contact" className="scroll-mt-8">
       <ContactCta data={data.ctaData as CtaData} descclass="max-w-[56ch]" sectionspace="pt-[393px] pb-4 md:py-82 2xl:py-[100px]  3xl:py-[135.5px]" />

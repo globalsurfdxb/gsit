@@ -1,8 +1,8 @@
 import type { Metadata, Viewport } from "next";
-import CyberSolution from "@/app/components/CyberSolutions/Index";
-import { solutionJsonLd, solutionMetadata } from "@/app/components/CyberSolutions/seo";
+import Index from "@/app/components/CyberSolutions/BackupAsAService/Index";
+import { solutionMetadata } from "@/app/components/CyberSolutions/seo";
 import { SITE } from "@/app/components/common/site";
-import { backupAsAService } from "@/app/components/CyberSolutions/data/backup-as-a-service";
+import { backupAsAService } from "@/app/components/CyberSolutions/BackupAsAService/data";
 
 const base = solutionMetadata(backupAsAService);
 const s = backupAsAService.seo;
@@ -20,10 +20,7 @@ export const metadata: Metadata = {
 export const viewport: Viewport = { themeColor: "#114a9f" };
 
 const page = () => (
-  <>
-    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: solutionJsonLd(backupAsAService) }} />
-    <CyberSolution page={backupAsAService} />
-  </>
+  <Index />
 );
 
 export default page;

@@ -13,6 +13,7 @@ export interface ButtonItem {
   description: string;
   featured: boolean;
   href: string;
+  group?: string;
 }
 export interface ctaItem {
   title: string;
@@ -89,7 +90,7 @@ export default function IconCardGrid({
           bg={bg}
           iconbg={iconbg}
           titleMargin={titleMargin}
-          iconLeft={iconLeft}
+          iconLeft={iconLeft} 
         />
 
         {/* Optional: "Works with" logo band */}

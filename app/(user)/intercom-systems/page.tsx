@@ -1,14 +1,9 @@
-import CyberSolution from "@/app/components/CyberSolutions/Index";
-import { solutionJsonLd, solutionMetadata } from "@/app/components/CyberSolutions/seo";
-import { intercomSystems } from "@/app/components/CyberSolutions/data/intercom-systems";
+import Index from "@/app/components/CyberSolutions/IntercomSystems/Index";
+import { solutionMetadata } from "@/app/components/CyberSolutions/seo";
+import { intercomSystems } from "@/app/components/CyberSolutions/IntercomSystems/data";
 
 export const metadata = solutionMetadata(intercomSystems);
 
-const page = () => (
-  <>
-    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: solutionJsonLd(intercomSystems) }} />
-    <CyberSolution page={intercomSystems} />
-  </>
-);
+const page = () => <Index />;
 
 export default page;

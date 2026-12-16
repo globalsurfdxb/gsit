@@ -174,6 +174,16 @@ export const FORM_REGISTRY: Record<FormKey, FormDefinition> = {
     },
     summary: ["service"],
   },
+  managed_it_callback: {
+    title: "Managed IT callback",
+    titleForPage: (path) => {
+      if (path.includes("it-relocation")) return "IT relocation callback";
+      if (path.includes("on-call-it-support")) return "On-call IT support callback";
+      if (path.includes("resident-onsite-engineers")) return "Resident & on-site engineers callback";
+      return undefined;
+    },
+    summary: ["requirement"],
+  },
   it_amc_footer_callback: {
     title: "Callback request (end of page)",
     titleForPage: (path) => {

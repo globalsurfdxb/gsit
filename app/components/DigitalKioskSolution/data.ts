@@ -6,8 +6,8 @@ export const bannerData = {
   heading: "Digital Kiosk Solutions \nfor Every Space & Business",
   highlightLast: 5,
   description: "GS IT executes end-to-end digital kiosk setup across the UAE, handling site preparation, mounting, system integration, and post-launch support. ",
-  backgroundImage: "/assets/images/bgm-solutions/banner.jpeg",
-  mobbanner: "/assets/images/bgm-solutions/banner.jpeg",
+  backgroundImage: "/assets/images/digital-kiosk/banner.jpeg",
+  mobbanner: "/assets/images/digital-kiosk/mob-banner.jpeg",
   points: [
     { value: `${portfolioData.years}+ Years`, desc: "Of AV & IT delivery in the UAE" },
     { value: "IP65 Sealing", desc: "Sealed builds for exposed outdoor sites" },
@@ -23,7 +23,7 @@ export const bannerData = {
       href: "/",
     },
     {
-      text: "Talk to Kisok experts",
+      text: "Talk to Kiosk experts",
       icon: "/assets/images/icons/fullarrow.svg",
       bgButton: "bg-white",
       dark: false,
@@ -32,7 +32,7 @@ export const bannerData = {
   ],
 };
 export const servicesData = {
-  tag: "OUR SOLUTIONS",
+  tag: "Our Solutions",
   heading: "Digital Kiosk Solutions: \nStreamlining High-Traffic Venues",
   highlightLast: 3,
   subhead: "Our digital kiosk installations streamline daily foot traffic, guest check-ins, and on-site payments automatically.",
@@ -90,110 +90,70 @@ servicesData: [
  items: [
   {
     type: "card",
-    icon: "Palette",
+    icon: "FileVolume",
     title: "Few Taps to \nFinish a Request",
     description: "Shallow menu depth enables guests to finish routine payments or check-ins with minimal screen taps.",
   },
   {
     type: "card",
-    icon: "Palette",
+    icon: "LayersPlus",
     title: "Modular \nComponent Upgrades",
     description: "A new payment module or scanner goes into the existing unit when the service you offer changes later.",
   },
   {
     type: "image",
-    image: "/assets/images/bgm-solutions/overview1.jpeg",
+    image: "/assets/images/digital-kiosk/overview1.jpeg",
     title: "",
   },
   {
     type: "image",
-    image: "/assets/images/bgm-solutions/overview2.jpeg",
+    image: "/assets/images/digital-kiosk/overview2.jpeg",
     title: "",
   },
   {
     type: "card",
-    icon: "Fullscreen",
+    icon: "Paintbrush",
     title: "Design Matched \nto the Interior",
     description: "The bezel color and body finish are chosen to pair with surrounding wall treatments and lobby furniture.",
   },
   {
     type: "card",
-    icon: "ThermometerSun",
+    icon: "Split",
     title: "Standardized \nMulti-Site Rollout",
     description: "Deploying identical configurations across branches gives returning users a familiar interface everywhere.",
   },
 ],
 };
 export const whyChooseUsData = {
-  tag: "WHY CHOOSE US",
-  heading: "Measured Acoustic Precision \n Executed by Certified AV Experts",
-  highlightLast: 5,
-  subhead: `GS IT's engineering discipline and site-specific planning ensure background music for streaming performs reliably for every business across the UAE.`,
+  tag: "Why Choose Us",
+  heading: "In-House Network Setup & \nCustom Kiosk Integration in the UAE",
+  highlightLast: 6,
+  subhead: "Direct manufacturer ties and local technical teams keep hardware deployment running on schedule.",
   points: [
-    {
-      title: "Peak Occupancy Calibration",
-      description: "System settings account for high-occupancy hours to keep music clear and relaxing.",
-    },
-    {
-      title: "Off-Site Rack Staging",
-      description: "Equipment racks are wired and signal-tested off-site before arriving at your venue.",
-    },
-    {
-      title: "Surface-Safe Speaker Mounting",
-      description: "Exact ceiling layouts guide every cutout, preserving high-end decorative finishes.",
-    },
-
-    {
-      title: "Dedicated Zone Routing",
-      description: "Individual signal feeds are mapped directly to each venue zone to prevent overlap.",
-    },
-    {
-      title: "Complete As-Built Documentation",
-      description: "Handover packages include updated zone layouts, cable schedules, and DSP records.",
-    },
-    {
-      title: "Ongoing AMC Coverage",
-      description: "Dedicated support contracts cover routine preventive visits and rapid fault response.",
-    },
+    { title: "Network & Power Groundwork", description: "In-house cabling teams manage site power runs and data connections before setup." },
+    { title: "Public Use Durability Focus", description: "Capacitive screens handle high repeat taps, while resistive glass allows gloved input." },
+    { title: "Authorized Hardware Partnerships", description: "Direct factory channels secure genuine commercial panels and shorten lead times." },
+    { title: "Outdoor Kiosks Suited to UAE Weather", description: "IP65 dust-tight enclosures with active thermal cooling withstand the UAE climate." },
+    { title: "Certified Payment Integration", description: "Engineers configure card terminals and printers aligned with local banking rules." },
+    { title: "Custom Software & API Integration", description: "Internal software teams link front-end interface screens to active core databases." },
   ],
-}
-export const sixFeaturesGridData = {
-  tag: "Podcast Room Solutions ",
-  heading: "Record. Produce. Publish",
-  highlightLast:1,
-  subhead:
-    "Bring recording space, acoustic treatment, and AV equipment together with integrated solutions designed by GS IT to support professional podcasts, wherever you record in Dubai.",
+};
 
-  image: "/assets/images/podcast-room-solutions/main.jpeg",
-  imageAlt: "Record. Produce. Publish",
-leftItems: [
-  {
-    title: "Professional \n Audio Systems",
-    description: "Microphones, audio mixers, interfaces, headphones, and monitoring systems for clear, studio-quality podcast audio.",
-  },
-  {
-    title: "Acoustic \n Solutions",
-    description: "Acoustic treatment solutions designed to control unwanted reflections, reduce echo, and create a cleaner recording environment.",
-  },
-  {
-    title: "Recording & \n Streaming Solutions",
-    description: "Integrated systems for audio and video recording, live streaming, content capture, switching, and online broadcasting.",
-  },
-],
-rightItems: [
-  {
-    title: "Podcast \n Video Systems",
-    description: "Professional cameras, PTZ cameras, camera controllers, and multi-camera setups for high-quality video podcasts.",
-  },
-  {
-    title: "Studio \n Lighting Solutions",
-    description: "Professional lighting systems that provide balanced illumination for hosts, guests, interviews, and video podcast production.",
-  },
-  {
-    title: "AV Control & \n Integration",
-    description: "Centralised control of cameras, audio, displays, lighting, and other AV systems for a more efficient recording workflow.",
-  },
-],
+export const sixFeaturesGridData = {
+  tag: "Software & Integration",
+  heading: "Centralized Kiosk Software, \nSimplifying Business Workflows",
+  highlightLast: 3,
+  subhead: "Custom software connects user interface screens to internal tools, maintaining quick daily operations.",
+  image: "/assets/images/digital-kiosk/swintegration.jpeg",
+  imageAlt: "Self-service kiosk with a welcome screen and boarding pass scanner in an airport terminal",
+  leftItems: [
+    { title: "Interface & Journey Design", description: "Intuitive screen flows reduce user errors, speeding up transaction times." },
+    { title: "Backend Connections", description: "Live webhooks automatically send local kiosk transactions to your CRM." },
+  ],
+  rightItems: [
+    { title: "Bilingual Interfaces", description: "Dual-language support renders RTL typography without screen distortion." },
+    { title: "Remote Content Updates", description: "A single network dashboard pushes media changes across all locations." },
+  ],
 };
 
 export const throwDistanceData = {
@@ -203,10 +163,10 @@ export const throwDistanceData = {
   subhead:
     "Selecting the proper enclosure format ensures your interactive kiosk setup matches your space and foot traffic.",
   tablecolumn: [
-  { key: "key1", label: "Space Type" },
-  { key: "key2", label: "Typical Zones" },
-  { key: "key3", label: "Distance for 6 m Wide Image" },
-  { key: "key4", label: "Source Setup" },
+  { key: "key1", label: "Enclosure Format" },
+  { key: "key2", label: "Typical Screen" },
+  { key: "key3", label: "Suited To" },
+  { key: "key4", label: "Planning Note" },
 ],
 items: [
   {
@@ -254,220 +214,118 @@ export const partnersHeaderData = {
   highlightLast: 1,
 }
 export const partnerslogoData = [
-  { src: "/assets/images/bgm-solutions/partner1.svg", alt: "" },
-  { src: "/assets/images/bgm-solutions/partner2.svg", alt: "" },
-  { src: "/assets/images/bgm-solutions/partner3.svg", alt: "" },
-  { src: "/assets/images/bgm-solutions/partner4.svg", alt: "" },
-  { src: "/assets/images/bgm-solutions/partner5.svg", alt: "" },  
-  { src: "/assets/images/bgm-solutions/partner6.svg", alt: "" },  
-  { src: "/assets/images/bgm-solutions/partner7.svg", alt: "" },
-  { src: "/assets/images/bgm-solutions/partner8.svg", alt: "" },
-  { src: "/assets/images/bgm-solutions/partner9.svg", alt: "" },   
+  { src: "/assets/images/partners/bose.svg", alt: "Bose logo" },
+  { src: "/assets/images/partners/jbl-by-harman.webp", alt: "JBL by Harman logo" },
+  { src: "/assets/images/partners/shure.svg", alt: "Shure logo" },
+  { src: "/assets/images/partners/sony.webp", alt: "Sony logo" },
 ];
 
-
-
-
-
 export const recomData = {
-  backgroundImage: "/assets/images/bgm-solutions/ctabanner.jpeg",
-  mobbanner: "/assets/images/bgm-solutions/ctabanner.jpeg",
+  backgroundImage: "/assets/images/digital-kiosk/cta-banner.jpeg",
+  mobbanner: "/assets/images/digital-kiosk/mob-cta.jpeg",
   tag: "",
-  heading: "Start your BGM project with \n complete engineering support and \n custom design.",
-  highlightLast: 13,
-  description: "Talk to our technical specialists to align zone requirements, coverage needs, and installation schedules.",
-  points:["Site Walkthrough at No Cost","Existing Cabling Assessed for Reuse","Room Left for Future Upgrades","Extended Support through AMC"],
-  cta: "Book a consultaton ",
+  heading: "Need expert assistance on your \ndigital kiosk rollout?",
+  highlightLast: 9,
+  description: "Speak directly with our technical team to discuss hardware options, site requirements, and deployment schedules.",
+  points: ["Site Survey with Power & Data Mapping", "Reach Height Against the Access Code", "Enclosure Format Shortlist for Your Floor", "Arabic & English on a Single Build"],
+  cta: "Book a consultation",
 };
 
- 
-
- 
- 
 export const faqHeaderData = {
   tag: "FAQs",
-  heading: "Common Questions on BGM Solutions",
+  heading: "Common Questions on Digital Kiosk Solutions",
   highlightLast: 6,
   faqData: [
-  {
-    question: "How many BGM zones does our building actually need?",
-    answer: "The total number of BGM zones is determined by how many areas require independent volume controls and distinct music sources. Small retail floors typically operate on two or three zones, whereas hotels may require ten or more. We confirm this count during our floor plan walkthrough to set the precise amplifier channel requirements for your background music & multi-zone audio solutions.",
-  },
-  {
-    question: "Can a BGM system be installed in a building that is already trading?",
-    answer: "Yes, a BGM system can be installed while your building remains fully operational. Cable runs and ceiling work are scheduled outside business hours or completed in phased sections to keep trading active. If ceilings are fully sealed, surface or pendant units are specified to preserve finished interiors without disruption.",
-  },
-  {
-    question: "Do you supply music content or handle licensing?",
-    answer: "No, we function solely as a background music service provider focused on hardware supply, installation, and system configuration. Licensing duties and content subscriptions remain the client's responsibility. We make sure your BGM sound system easily accepts inputs from local media devices, radio tuners, or dedicated hardware for streaming.",
-  },
-  {
-    question: "Can maximum and minimum volume limits be set per zone?",
-    answer: "Yes, volume limits can be locked within a predefined range on each control panel to prevent accidental adjustments. Source selection is restricted per zone, so staff cannot pull audio from adjacent areas. Our BGM solutions are delivered with these boundary controls already programmed into your presets.",
-  },
-  {
-    question: "Will the BGM systems run over our existing office network?",
-    answer: "Yes, a background music system for office use typically runs over standard IT cabling alongside existing network traffic. We review switch capacity and PoE availability during the initial survey to set up required VLAN and QoS parameters. If your current network handles heavy data traffic, the audio distribution is separated into its own network segment.",
-  },
-  {
-    question: "Which manufacturers do you work with?",
-    answer: "As an experienced background music provider, GS IT partners with leading brands like Biamp, Bose, QSC, Crestron, and Yamaha to supply reliable BGM systems. Selection depends on your specific acoustic needs and physical mounting space. Equipment choices are finalized only after the coverage design is fully approved.",
-  },
-  {
-    question: "How long does an installation usually take?",
-    answer: "Single-zone installations are completed within a few days of hardware delivery. Larger multi-floor projects typically span several weeks to align with broader fit-out schedules. You receive a structured timetable once coverage plans are finalized, with every major milestone confirmed in advance.",
-  },
-  {
-    question: "What happens if a speaker or amplifier fails after a handover?",
-    answer: "Hardware issues fall under the standard manufacturer warranty. On-site labor and hardware replacement by our engineers are included for clients with an active GS IT AMC contract. Non-contract sites can request pay-as-you-go service calls, though remote monitoring is only provided under the AMC.",
-  },
-  {
-    question: "Can we add zones later without replacing the system?",
-    answer: "Yes, future expansion is simple when the headroom is factored into the initial design. We provision extra amplifier channels and cable pathways from the start, so new zones connect smoothly. Networked systems make adding coverage straightforward via your existing cabling following a brief site assessment.",
-  },
-  {
-    question: "Do you deliver BGM projects outside Dubai?",
-    answer: "Yes, we provide background music services across the entire UAE, including Abu Dhabi, Sharjah, and the Northern Emirates. Headquartered in Dubai Silicon Oasis, our team handles commercial installations for all business background music setups. Mobilization timelines are outlined clearly during the quotation phase.",
-  },
-],
+    {
+      question: "How long does a digital kiosk installation take in Dubai?",
+      answer: "A kiosk installation in Dubai typically takes three to six weeks from approved specs to handover. Hardware lead times drive most of the schedule. Sites requiring civil work or wall pockets take longer, as fit-outs must wrap up before hardware placement.",
+    },
+    {
+      question: "What affects the touch screen kiosk price?",
+      answer: "Screen size and enclosure design primarily drive the touch screen kiosk price. Integrating peripherals like card readers or printers increases overall costs. Additionally, outdoor models require specialized weather sealing and cooling systems that push pricing higher than indoor units.",
+    },
+    {
+      question: "Can an outdoor digital kiosk handle UAE summer conditions?",
+      answer: "Yes, an outdoor digital kiosk handles UAE summers using an IP65-sealed enclosure with active thermal management. Display panels exceeding 2,500 nits maintain clear visibility in direct sunlight. Placing an outdoor interactive kiosk in shaded areas reduces strain on the cooling unit.",
+    },
+    {
+      question: "Do you supply the software or only the hardware?",
+      answer: "We supply both components through our digital signage kiosk solutions. Custom interfaces match your service workflow during the kiosk setup phase. If you use an existing booking or record system, we connect directly using supported APIs.",
+    },
+    {
+      question: "Can the kiosk interface run in Arabic and English?",
+      answer: "Yes, both languages run natively within the application, featuring proper right-to-left layout support for Arabic. Users select their preferred language on the initial screen. Adding extra languages requires providing translated text files.",
+    },
+    {
+      question: "What happens if a kiosk stops working after installation?",
+      answer: "Support depends on your maintenance agreement. Clients with an active AMC receive remote monitoring and scheduled field service. Without an AMC, support ends at handover, and subsequent site visits are billed individually.",
+    },
+    {
+      question: "Can existing screens be converted into interactive digital kiosks?",
+      answer: "Yes, adding a touch overlay and compatible mount turns a commercial panel into interactive digital kiosks. Consumer TVs are unsuitable for this conversion because their display panels only support six hours of daily use.",
+    },
+    {
+      question: "How do you setup kiosk hardware in an occupied building?",
+      answer: "We schedule the process in phases to prevent disruption to daily operations. Technicians who setup kiosk hardware complete mounting and running cables after business hours. Content configuration and system testing occur quietly the next day.",
+    },
+    {
+      question: "Are digital signage kiosks and self service kiosks the same thing?",
+      answer: "No, digital signage kiosks display promotional content to passersby, while self-service units process user inputs and transactions. Certain deployments run both functions together on a single digital kiosks screen.",
+    },
+    {
+      question: "Can kiosks be relocated or repurposed later?",
+      answer: "Freestanding units move easily if the new spot offers power and network drops. Wall-mounted or recessed models require wall repairs at the old location. Updating the software changes the kiosk's function without replacing hardware.",
+    },
+  ],
 };
 
-
- 
- 
 export const WifiServicesData = {
-  tag: "Speaker Types",  
-  heading: "Versatile Speaker Options",
-  highlightLast: 2 ,
-  subhead:
-    "BGM system design incorporates specialized speaker profiles to handle varying ceiling heights and room acoustics.",
- items: [
-  {
-    image: "/assets/images/bgm-solutions/speaker1.jpeg",
-    title: "In-Ceiling Audio Systems",
-    description: "Flush-mounted units install cleanly into suspended or plastered ceiling surfaces.",
-  },
-  {
-    image: "/assets/images/bgm-solutions/speaker2.jpeg",
-    title: "Surface-Mount Wall Speakers",
-    description: "Slim indoor models attach directly to walls where ceiling access is restricted.",
-  },
-  {
-    image: "/assets/images/bgm-solutions/speaker3.jpeg",
-    title: "Weatherproof Wall Speakers",
-    description: "Sealed wall enclosures provide full-range music across outdoor patios and decks.",
-  },
-  {
-    image: "/assets/images/bgm-solutions/speaker4.jpeg",
-    title: "Pendant & Open-Ceiling Loudspeakers",
-    description: "Suspended hardware projects audio downward via high, open plenum structures.",
-  },
-  {
-    image: "/assets/images/bgm-solutions/speaker5.jpeg",
-    title: "Column & Slim Line-Array Speakers",
-    description: "Narrow sound beams reduce echo across tall, hard-surfaced lobby environments.",
-  },
-  {
-    image: "/assets/images/bgm-solutions/speaker6.jpeg",
-    title: "Weatherproof & High-Output Horns",
-    description: "Durable enclosures carry voice and audio across wide outdoor service areas.",
-  },
-],
-};
-export const IndustriesHeaderData = {
-  tag: "Who We Support",
-  heading: "BGM Solutions \n Adapted to Your Space",
-  highlightLast: 4,
-  subhead:
-    "Unique room acoustics and occupancy patterns decide how each BGM system is laid out on site.",
-  data: [
-  {
-    icon: "HouseHeart",
-    title: "Hotels & Resorts",
-    description: "Balanced audio streams adjust sound across lobbies, bars, and pools.",
-    href: "",
-  },
-  {
-    icon: "Building2",
-    title: "Shopping Malls",
-    description: "Central amplifier racks power concourses, dining, and parking zones.",
-    href: "",
-  },
-  {
-    icon: "ShoppingCart",
-    title: "Supermarkets & Hypermarkets",
-    description: "Wide-dispersion ceiling units project even sound down high-shelf aisles.",
-    href: "",
-  },
-  {
-    icon: "Building",
-    title: "Corporate Offices & IT Parks",
-    description: "Lobbies play ambient music while open desk spaces remain undisturbed.",
-    href: "",
-  },
-  {
-    icon: "Warehouse",
-    title: "Showrooms & Galleries",
-    description: "Discreet wall speakers integrate seamlessly into tall exhibition spaces.",
-    href: "",
-  },
-  {
-    icon: "Hospital",
-    title: "Healthcare Facilities",
-    description: "Soft music calms waiting areas without bleeding into clinical rooms.",
-    href: "",
-  },
-  {
-    icon: "Landmark",
-    title: "Theme Parks & Attractions",
-    description: "Targeted outdoor and indoor zones run distinct themed music profiles.",
-    href: "",
-  },
-],
-industryCTA: {
-  title: "Your Environment",
-  description: `Trusted by ${portfolioFormatted.clients}+ clients, we can adapt the BGM setups to your venue.`,
-  href: "/",
-},
-};
-export const postdevelopmentData = {
-  tag: "Deployment Procedure ",
-  heading: "BGM System Rollout: \n Executed Across Stages",
+  tag: "Add-On Components",
+  heading: "Custom Peripheral Modules: \nOptimizing Interactive Kiosks",
   highlightLast: 3,
-  subhead:
-    "System implementation follows an organized process, aligning hardware rollouts with venue operating schedules.",
- data: [
-  {
-    number: "01",
-    title: "Site Survey",
-    description: "Assess ceiling construction, structural access, and room volume on location.",
-  },
-  {
-    number: "02",
-    title: "Zone & Coverage Design",
-    description: "Map speaker coordinates and zone boundaries directly onto floor CAD layouts.",
-  },
-  {
-    number: "03",
-    title: "Equipment Specification",
-    description: "Calculate the load capacity to specify matching amp channels and speaker models.",
-  },
-  {
-    number: "04",
-    title: "Infrastructure Pre-Wiring",
-    description: "Pull plenum-rated speaker wire and Cat6 network runs through open ceiling voids.",
-  },
-  {
-    number: "05",
-    title: "Installation & Tuning",
-    description: "Mount hardware, set gain staging, and program DSP curves to match ambient SPL.",
-  },
-  {
-    number: "06",
-    title: "Handover & Training",
-    description: "Save control presets on local touch panels and train the staff in daily operation.",
-  },
-],
+  subhead: "Module choice decides what a visitor can complete at touch screen kiosks without reaching a staffed counter.",
+  items: [
+    { image: "/assets/images/digital-kiosk/add-on-1.jpeg", title: "Card Payment Terminal", description: "Contactless and chip acceptance certified with your acquiring bank in the UAE." },
+    { image: "/assets/images/digital-kiosk/add-on-2.jpeg", title: "Receipt & Ticket Printer", description: "Thermal output handles fast token generation and customer transaction slips." },
+    { image: "/assets/images/digital-kiosk/add-on-3.jpeg", title: "Barcode & QR Scanner", description: "Optical sensors scan mobile booking codes and printed access passes instantly." },
+    { image: "/assets/images/digital-kiosk/add-on-4.jpeg", title: "ID & Passport Reader", description: "Optical extraction captures guest credentials for swift visitor entry workflows." },
+    { image: "/assets/images/digital-kiosk/add-on-5.jpeg", title: "Camera & Badge Photo", description: "Privacy-compliant photo capture logs visitor profiles for secure building entry." },
+    { image: "/assets/images/digital-kiosk/add-on-6.jpeg", title: "Assistance Call Button", description: "Instant notifications signal floor staff whenever a user requires manual help." },
+  ],
 };
 
+export const IndustriesHeaderData = {
+  tag: "Key Environments",
+  heading: "Kiosk Deployments \nSupporting Various Venues",
+  highlightLast: 3,
+  subhead: "Different commercial facilities require specific physical builds to match unique floor spaces.",
+  data: [
+    { icon: "ShoppingCart", title: "Retail Chains & Malls", description: "Interactive floor maps help shoppers locate stores quickly.", href: "" },
+    { icon: "Handshake", title: "Hospitality & Hotels", description: "Lobby reception screens manage check-ins and concierge info.", href: "" },
+    { icon: "Hospital", title: "Healthcare & Clinics", description: "Patient intake and queue token issuance happen at entryways.", href: "" },
+    { icon: "Landmark", title: "Government & Public Service", description: "Service centers automate document submission and bill pay.", href: "" },
+    { icon: "GraduationCap", title: "Education & Campuses", description: "Digital navigation displays guide students across campus.", href: "" },
+    { icon: "Building", title: "Corporate & Office Towers", description: "Fast badge printing speeds up visitor arrivals at reception.", href: "" },
+    { icon: "CreditCard", title: "Banking & Finance", description: "Branch locations distribute queue passes for account desks.", href: "" },
+  ],
+  industryCTA: {
+    title: "Your Environment",
+    description: "Send your floor layout drawings to customize unit placements.",
+    href: "/",
+  },
+};
 
+export const postdevelopmentData = {
+  tag: "Deployment Procedure",
+  heading: "Interactive Kiosk Project Rollout Stages",
+  highlightLast: 4,
+  subhead: "Structured implementation stages prepare physical sites ahead of actual hardware assembly.",
+  data: [
+    { number: "01", title: "Requirement Review", description: "Core user tasks and target visitor volumes are mapped out during early reviews." },
+    { number: "02", title: "Site Survey", description: "Verifying physical power outlets and network cabling prepares the floor space." },
+    { number: "03", title: "Hardware & Software Scope", description: "Final technical specifications receive official client sign-off prior to assembly." },
+    { number: "04", title: "Build & Configuration", description: "Enclosures are fully assembled in-house and pre-loaded with custom software." },
+    { number: "05", title: "Installation & Commissioning", description: "Physical mounting proceeds on site, followed immediately by live system tests." },
+    { number: "06", title: "Handover & Training", description: "Staff get full administrative documentation and hands-on operational guidance." },
+  ],
+};

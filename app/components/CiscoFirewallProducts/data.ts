@@ -11,7 +11,7 @@ export const ciscoBadge = {
 
 export const bannerData = {
   badge: ciscoBadge,
-  crumbs: [{ label: "GS IT Store", href: "/" }, { label: "Firewalls" }, { label: "Cisco" }],
+  
   tag: "Cisco Partner in Dubai",
   heading: "Cisco Firewall Solutions \n in Dubai",
   highlightLast: 2,

@@ -1,14 +1,9 @@
-import CyberSolution from "@/app/components/CyberSolutions/Index";
-import { solutionJsonLd, solutionMetadata } from "@/app/components/CyberSolutions/seo";
-import { nextGenerationFirewall } from "@/app/components/CyberSolutions/data/next-generation-firewall";
+import Index from "@/app/components/CyberSolutions/NextGenerationFirewall/Index";
+import { solutionMetadata } from "@/app/components/CyberSolutions/seo";
+import { nextGenerationFirewall } from "@/app/components/CyberSolutions/NextGenerationFirewall/data";
 
 export const metadata = solutionMetadata(nextGenerationFirewall);
 
-const page = () => (
-  <>
-    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: solutionJsonLd(nextGenerationFirewall) }} />
-    <CyberSolution page={nextGenerationFirewall} />
-  </>
-);
+const page = () => <Index />;
 
 export default page;

@@ -1,8 +1,8 @@
 import type { Metadata, Viewport } from "next";
-import CyberSolution from "@/app/components/CyberSolutions/Index";
-import { solutionJsonLd, solutionMetadata } from "@/app/components/CyberSolutions/seo";
+import Index from "@/app/components/CyberSolutions/DeviceEncryption/Index";
+import { solutionMetadata } from "@/app/components/CyberSolutions/seo";
 import { SITE } from "@/app/components/common/site";
-import { deviceEncryption as data } from "@/app/components/CyberSolutions/data/device-encryption";
+import { deviceEncryption as data } from "@/app/components/CyberSolutions/DeviceEncryption/data";
 
 const base = solutionMetadata(data);
 const s = data.seo;
@@ -20,10 +20,7 @@ export const metadata: Metadata = {
 export const viewport: Viewport = { themeColor: "#114a9f" };
 
 const page = () => (
-  <>
-    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: solutionJsonLd(data) }} />
-    <CyberSolution page={data} />
-  </>
+  <Index />
 );
 
 export default page;
