@@ -54,7 +54,7 @@ export const valuesData = {
   highlightLast: 1,
   items: [
     { icon: "LaptopMinimalCheck", title: "Comprehensive AMC", description: "We recommend what your business actually needs after proper site assessments." },
-    { icon: "StarCheck", title: "Proactive", description: "Our team resolves system issues before they can impact your daily business operations." },
+    { icon: "Star", title: "Proactive", description: "Our team resolves system issues before they can impact your daily business operations." },
     { icon: "Target", title: "Precise", description: "Every implementation is executed to your exact needs and specifications without error." },
     { icon: "HeartHandshake", title: "Transparent", description: "All project scopes, timelines, and expenses are fully finalized prior to signing contracts." },
     { icon: "ShieldUser", title: "Responsible", description: "Our engineers own accountability for your system from the initial scope through support." },

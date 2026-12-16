@@ -58,7 +58,7 @@ export const cloudPbxDubai: CyberSolutionPage = {
     },
   },
   sections: [
-    { type: "logos", label: "Trusted By", logos: CLIENT_LOGOS },
+    { type: "logos", label: "Trusted By", logos: CLIENT_LOGOS, small: true },
     {
       id: "cloud-pbx-services",
       type: "grid",

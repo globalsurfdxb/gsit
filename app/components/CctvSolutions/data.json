@@ -1,18 +1,5 @@
 {
-  "bannerData": {
-    "crumbs": [
-      {
-        "label": "Home",
-        "href": "/"
-      },
-      {
-        "label": "ELV & Physical Security",
-        "href": "/elv"
-      },
-      {
-        "label": "CCTV Solutions"
-      }
-    ],
+  "bannerData": { 
     "tag": "CCTV solutions provider · Dubai",
     "heading": "CCTV Company in Dubai\n Designed around your site.",
     "highlightLast": 4,

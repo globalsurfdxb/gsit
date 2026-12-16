@@ -27,7 +27,7 @@ export default function AmcSection({ data, variant, subtitleClass }: Props) {
         <SectionHeader data={data} variant={variant} subtitleClass={subtitleClass} />
 
         <div className="mt-52 grid gap-[30px] lg:grid-cols-[1fr_1.6fr]">
-          <div className="flex flex-col justify-between gap-7 rounded-2xl bg-[#132250] p-8 text-white/80">
+          <div className="flex flex-col justify-between gap-7 rounded-2xl bg-[#132250] p-4 md:p-6 lg:p-8 text-white/80">
             <div>
               <h3 className="text-[30px] font-normal leading-[1.25] tracking-[-0.01em] text-white">{lead.title}</h3>
               <p className="mt-3.5 text-[17px] leading-[1.6]">{lead.text}</p>

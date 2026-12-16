@@ -168,7 +168,7 @@ export default function ServicesGrid({ data, variant, subtitleClass, columns = 4
             <div className="flex flex-wrap gap-2.5">
               {data.platforms.chips.map((c) =>
                 typeof c === "string" ? (
-                  <span key={c} className="rounded-lg bg-white px-4 py-2.5 text-18 font-medium tracking-[-0.01em] text-[#111]">
+                  <span key={c} className="rounded-lg bg-white px-2.5 md:px-4 py-1 md:py-2.5 text-[14px] md:text-18 lg:font-medium tracking-[-0.01em] text-[#111]">
                     {c}
                   </span>
                 ) : (

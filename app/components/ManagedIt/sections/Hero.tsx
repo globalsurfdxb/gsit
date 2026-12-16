@@ -33,7 +33,7 @@ export default function Hero({ page }: { page: ManagedItPage }) {
       desktopOverlay
       contentWidthLg="57"
     />
-      <TrustedBy TrustedbyData={page.trustedBy} />
+      <TrustedBy TrustedbyData={page.trustedBy} small={page.trustedBySmall} />
     </>
   );
 }

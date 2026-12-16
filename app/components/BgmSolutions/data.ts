@@ -7,7 +7,7 @@ export const bannerData = {
   highlightLast: 5,
   description: "GS IT designs and installs multi-zone BGM solutions for all commercial sites in the UAE with speaker coverage planned area by area from a measured site survey.",
   backgroundImage: "/assets/images/bgm-solutions/banner.jpeg",
-  mobbanner: "/assets/images/bgm-solutions/banner.jpeg",
+  mobbanner: "/assets/images/bgm-solutions/mob-banner.jpeg",
   points: [
     { value: `${portfolioData.years}+ Years`, desc: "Delivering AV & IT projects in the UAE" },
     { value: "100V Line", desc: "Distribution for long speaker runs across floors" },
@@ -240,7 +240,7 @@ export const partnerslogoData = [
 
 export const recomData = {
   backgroundImage: "/assets/images/bgm-solutions/ctabanner.jpeg",
-  mobbanner: "/assets/images/bgm-solutions/ctabanner.jpeg",
+  mobbanner: "/assets/images/bgm-solutions/mob-ctabanner.jpeg",
   tag: "",
   heading: "Start your BGM project with \n complete engineering support and \n custom design.",
   highlightLast: 13,

@@ -44,9 +44,11 @@ export default function FooterCta({ data,descclass ,sectionspace="" }: ctaProps)
 
   return (
     <section
-      className={`min-h-[60dvh] xl:min-h-[81.913dvh] flex items-center   w-full bg-cover  rounded-2xl relative overflow-hidden   ${isMobile ? 'bg-top':'bg-right'}`}
+      className={`min-h-[60dvh] xl:min-h-[81.913dvh] flex items-center   w-full  rounded-2xl relative overflow-hidden   ${isMobile ? 'bg-top bg-white bg-no-repeat':'bg-right bg-cover'}`}
     style={data.backgroundImageAlt ? undefined : {
         backgroundImage: `url('${isMobile ? data.mobbanner : data.backgroundImage}')`,
+        // Phones: the photo across the top at full width (not zoomed to cover the whole section), white below it
+        backgroundSize: isMobile ? "100% auto" : undefined,
       }}
     >  
       {data.backgroundImageAlt && (

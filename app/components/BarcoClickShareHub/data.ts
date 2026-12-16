@@ -4,7 +4,7 @@ import { barcoBadge } from "@/app/components/BarcoPartnerDubai/data";
 
 export const bannerData = {
   badge: barcoBadge,
-  crumbs: [{ label: "Barco", href: "/barco-partner-dubai" }, { label: "ClickShare Hub" }],
+  
   tag: "ClickShare Hub range",
   heading: "Barco ClickShare Hub\nMicrosoft Teams Room System",
   highlightLast: 4,

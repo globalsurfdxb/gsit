@@ -45,19 +45,7 @@ export const data: EnvPageData = {
     ]
   },
   "banner": {
-    "crumbs": [
-      {
-        "label": "Home",
-        "href": "/"
-      },
-      {
-        "label": "CCTV Solutions",
-        "href": "/cctv-solutions"
-      },
-      {
-        "label": "School CCTV"
-      }
-    ],
+     
     "tag": "CCTV Solutions · Schools & Campuses",
     "heading": "CCTV for Educational Institutions\n in Dubai",
     "highlightLast": 2,

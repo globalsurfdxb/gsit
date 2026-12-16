@@ -18,7 +18,7 @@ type ComparisonTableSectionProps = {
       specialistAVELV?: Cell; // left out in 3-column tables
       gsIt360: Cell; // status "text" shows the words without a tick
     }[];
-    footers: {
+    footers?: { // optional: no footer cards when left out
       left: { value?: string; title: string; description: string };
       right: { value?: string; title: string; description: string };
     };
@@ -266,6 +266,7 @@ export const ComparisonTableSection: React.FC<ComparisonTableSectionProps> = ({
         </div>
 
         {/* Footer cards */}
+        {footers && (
         <div className="mt-6 grid grid-cols-1 gap-[30px] lg:grid-cols-2">
           <div className="flex h-full items-center gap-[16px] rounded-[16px] bg-[#CACACA1A] glass-effect !border-none p-6 max-md:flex-col max-md:items-start max-md:gap-2.5">
             {footers.left.value && (
@@ -290,6 +291,7 @@ export const ComparisonTableSection: React.FC<ComparisonTableSectionProps> = ({
             </p>
           </div>
         </div>
+        )}
       </div>
     </section>
   );

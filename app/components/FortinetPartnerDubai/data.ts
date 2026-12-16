@@ -30,7 +30,7 @@ export const bannerData = {
   highlightLast: 7,
   description: "GS IT is a Fortinet Authorized Partner, supplying genuine FortiGate firewalls, FortiSwitch, FortiAP and Fortinet security subscriptions across the UAE. We size them to your traffic, configure them to your policies and keep the licences current, so your protection never lapses quietly.",
   backgroundImage: BANNER,
-  mobbanner: BANNER,
+  mobbanner: img("mob-fortinet-hero-banner.webp"),
   buttons: [
     { text: "Explore products", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#range" },
     outline("Get a quote", enq("quote", { src: "Hero: Get a quote" })),

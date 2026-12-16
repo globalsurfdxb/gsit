@@ -21,7 +21,7 @@ export const bannerData = {
   description:
     "GS IT supplies, installs and supports Absen LED displays across the UAE, from all-in-one meeting room screens to lobby video walls, control rooms and outdoor signage. We match the pixel pitch to your viewing distance, engineer the structure and power, and stay accountable once the wall is live.",
   backgroundImage: `${IMG}/banner.webp`,
-  mobbanner: `${IMG}/banner.webp`,
+  mobbanner: `${IMG}/mob-banner-v3.webp`,
   buttons: [
     { text: "Explore displays", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#range" },
     { text: "Get a quote", icon: "", bgButton: "bg-white", dark: false, href: START },

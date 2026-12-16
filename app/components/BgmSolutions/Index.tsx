@@ -31,7 +31,7 @@ const Index = () => {
       <WhyChooseUs data={whyChooseUsData} variant={'subtitle'} subtitleClass="max-w-full" />
       <Testimonials data={testimonialsData.review} header={testimonialsData.Header} />
       <TechPartners headerData={partnersHeaderData} variant={'subtitle'} logo={partnerslogoData} />
-      <FooterCta data={recomData} descclass="max-w-[67ch]" sectionspace="pt-[393px] pb-4 md:py-82 2xl:py-[100px]  3xl:py-[132.5px]" />
+      <FooterCta data={recomData} descclass="max-w-[67ch]" sectionspace="pt-[calc((100vw-32px)*0.837+16px)] pb-4 md:py-82 2xl:py-[100px]  3xl:py-[132.5px]" />
       <FaqSection faqHeaderData={faqHeaderData} faqData={faqHeaderData.faqData} variant={'default'} />
 
     </>

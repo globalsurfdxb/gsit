@@ -158,6 +158,7 @@ export default function LogoSlider({
               alt={partner.alt}
               width={190}
               height={73}
+              unoptimized // logos are small files: serve them as-is so their edges stay crisp (no re-compression at quality 75)
               className={`w-auto pointer-events-none ${imgheight}`}
             />
           </div>
