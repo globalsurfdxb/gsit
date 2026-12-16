@@ -332,9 +332,9 @@ function Why({ data }: { data: WhySection }) {
       <AmcHead data={data.head} />
       <ul className={`mt-52 grid md:grid-cols-2 xl:grid-cols-4 ${data.tinted ? "gap-3 md:gap-6" : "gap-6"}`}>
         {data.items.map((it) => (
-          <li key={it.title} className={`flex flex-col rounded-2xl p-6 ${data.tinted ? "gap-6 bg-linear-to-b from-[#f2f2f9] to-[#f3f6ff]" : "gap-[55px]"}`}>
-            <span className="flex h-[58px] items-center">
-              <img src={it.icon.src} alt="" width={it.icon.width} height={it.icon.height} loading="lazy" className={`${data.tinted ? "h-[52px]" : "h-[58px]"} w-auto`} />
+          <li key={it.title} className={`flex flex-col rounded-2xl p-1 md:p-6 ${data.tinted ? "gap-6 bg-linear-to-b from-[#f2f2f9] to-[#f3f6ff]" : "gap-6 lg:gap-[55px]"}`}>
+            <span className="flex h-8 md:h-[58px] items-center">
+              <img src={it.icon.src} alt="" width={it.icon.width} height={it.icon.height} loading="lazy" className={`${data.tinted ? "h-8 md:h-[52px]" : "h-8 md:h-[58px]"} w-auto`} />
             </span>
             <div>
               <h3

@@ -10,13 +10,13 @@ export const CRUMBS = (page: string): CrumbItem[] => [{ label: "Home", href: "/"
 
 // "Trusted By" strip
 export const CLIENT_LOGOS = [
-  { src: "/assets/images/clients/united-foods-logo.png", alt: "United Foods logo" },
-  { src: "/assets/images/clients/tiger-group-logo.png", alt: "Tiger Group logo" },
-  { src: "/assets/images/clients/tasleeh-facilities-management-logo.png", alt: "Tasleeh Facilities Management logo" },
-  { src: "/assets/images/clients/mirfa-logo.png", alt: "Mirfa logo" },
-  { src: "/assets/images/clients/seara-logo.png", alt: "Seara logo" },
-  { src: "/assets/images/clients/bayara-logo.png", alt: "Bayara logo" },
-  { src: "/assets/images/clients/odoo-logo.png", alt: "Odoo logo" },
+  { src: "/assets/images/clients/united-foods-logo-large.png", alt: "United Foods logo" },
+  { src: "/assets/images/clients/tiger-group-logo-large.png", alt: "Tiger Group logo" },
+  { src: "/assets/images/clients/tasleeh-facilities-management-logo-large.png", alt: "Tasleeh Facilities Management logo" },
+  { src: "/assets/images/clients/mirfa-logo-large.png", alt: "Mirfa logo" },
+  { src: "/assets/images/clients/seara-logo-large.png", alt: "Seara logo" },
+  { src: "/assets/images/clients/bayara-logo-large.png", alt: "Bayara logo" },
+  { src: "/assets/images/clients/odoo-logo-large.png", alt: "Odoo logo" },
 ];
 
 export const partnerLogo = (file: string, alt: string) => ({ src: `/assets/images/partners/${file}`, alt });

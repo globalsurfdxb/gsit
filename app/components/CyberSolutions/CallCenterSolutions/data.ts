@@ -56,7 +56,7 @@ export const callCenterSolutions: CyberSolutionPage = {
     },
   },
   sections: [
-    { type: "logos", label: "Trusted By", logos: CLIENT_LOGOS },
+    { type: "logos", label: "Trusted By", logos: CLIENT_LOGOS, small: true },
     {
       id: "call-center-services",
       type: "grid",

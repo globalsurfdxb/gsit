@@ -27,7 +27,7 @@ export const bannerData = {
   description:
     "GS IT is a Cisco partner and authorized reseller in the UAE. We supply genuine Cisco wireless, switching, firewalls, routing, IP phones and video conferencing, then design, deploy and support it as one network. One partner owns it from the first survey to the last firmware update.",
   backgroundImage: BANNER,
-  mobbanner: BANNER,
+  mobbanner: `${IMG}/mob-cisco-partner-hero.webp`,
   buttons: [
     { text: "Explore products", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#range" },
     { text: "Get a quote", icon: "", bgButton: "bg-white", dark: false, href: CONTACT_URL },

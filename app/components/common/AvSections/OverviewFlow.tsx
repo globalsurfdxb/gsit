@@ -22,6 +22,18 @@ interface Props {
   subtitleClass?: string;
 }
 
+// Dashed down arrow between the stacked steps on phones
+function FlowArrow() {
+  return (
+    <div className="flex justify-center py-2" aria-hidden="true">
+      <svg width="14" height="28" viewBox="0 0 14 28" fill="none" stroke="#4C8BE8" strokeWidth="1.5">
+        <path d="M7 1v24" strokeDasharray="4 4" />
+        <path d="M2 21l5 5 5-5" strokeDasharray="none" />
+      </svg>
+    </div>
+  );
+}
+
 // Curves from each source box into the processor block
 const SOURCE_PATHS = [
   "M166 58 C200 58 205 160 232 180",
@@ -62,11 +74,45 @@ export default function OverviewFlow({ data, variant, subtitleClass }: Props) {
               <span>{flow.title}</span>
               <span>{flow.label}</span>
             </div>
+            {/* Phones: the same flow stacked top to bottom, so nothing is cut off at the right edge */}
+            <div className="sm:hidden">
+              <p className="mt-3 text-[11px] uppercase tracking-[0.06em] text-paragraph">Sources</p>
+              <ul className="mt-2 flex flex-wrap gap-2">
+                {flow.sources.map((s) => (
+                  <li key={s} className="rounded-lg border border-[#D3D3D3] bg-white px-3 py-2 text-[13px] text-[#132250]">
+                    {s}
+                  </li>
+                ))}
+              </ul>
+              <FlowArrow />
+              <p className="text-[11px] uppercase tracking-[0.06em] text-paragraph">Process &amp; control</p>
+              <div className="mt-2 rounded-[10px] bg-[#114A9F] px-4 py-3 text-center text-white">
+                <p className="text-[14px]">Video wall processor</p>
+                <p className="mt-2 border-t border-white/30 pt-2 text-[13px]">+ touch panel control</p>
+              </div>
+              <ul className="mt-2 text-center text-[12px] text-paragraph">
+                {flow.network.map((t) => (
+                  <li key={t}>{t}</li>
+                ))}
+              </ul>
+              <FlowArrow />
+              <p className="text-[11px] uppercase tracking-[0.06em] text-paragraph">Outputs</p>
+              <ul className="mt-2 grid gap-2">
+                <li className="rounded-lg border border-[#D6E4FA] bg-[#EEF5FF] px-4 py-3 text-[13px] text-[#114A9F]">{flow.outputs.wall}</li>
+                <li className="rounded-lg border border-[#D6E4FA] bg-[#EEF5FF] px-4 py-3 text-[13px] text-[#114A9F]">{flow.outputs.operator}</li>
+                <li className="rounded-lg border border-[#D6E4FA] bg-[#EEF5FF] px-4 py-3 text-[13px] text-[#114A9F]">
+                  {flow.outputs.vc}
+                  {flow.outputs.vcSub.map((t) => (
+                    <span key={t} className="mt-1 block text-[12px] text-paragraph">{t}</span>
+                  ))}
+                </li>
+              </ul>
+            </div>
             <svg
               viewBox="0 0 600 380"
               role="img"
               aria-label={`Signal flow: ${flow.sources.join(", ")} feed a video wall processor and control system, which drive the ${flow.outputs.wall.toLowerCase()}, ${flow.outputs.operator.toLowerCase()} and ${flow.outputs.vc.toLowerCase()}.`}
-              className="block h-auto w-full min-w-[560px]"
+              className="hidden h-auto w-full min-w-[560px] sm:block"
               fontSize={13}
             >
               <text x={16} y={24} fill="#525252" fontSize={11} letterSpacing=".8">SOURCES</text>

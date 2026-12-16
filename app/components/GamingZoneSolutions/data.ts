@@ -6,7 +6,7 @@ export const bannerData = {
   highlightLast: 6,
   description: "GS IT designs and installs the display, audio, lighting, and network systems that keep high-density gaming venues stable under real player load, not just on launch day.",
   backgroundImage: "/assets/images/gaming-zone/banner.jpeg",
-  mobbanner: "/assets/images/gaming-zone/banner.jpeg",
+  mobbanner: "/assets/images/gaming-zone/mob-banner.jpeg",
   points: [
     { value: `${portfolioData.years}+ Years`, desc: "IT Experience" },
     { value: "1 Team", desc: "Complete Setup" },

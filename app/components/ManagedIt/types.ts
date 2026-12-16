@@ -34,8 +34,8 @@ export type Section =
   | Sec<
       "intro",
       {
-        overview: { tag: string; heading: string; highlightLast: number; paragraphs: Rich[]; images: Img[] };
-        benefits: {
+        overview: { tag: string; heading: string; highlightLast: number; paragraphs: Rich[]; images?: Img[] }; // no images: copy runs full width
+        benefits?: {
           head: Head;
           cards: (Required<Pick<PartnerCard, "icon">> & Pick<PartnerCard, "title" | "description" | "gradient">)[];
           outcome: { tag: string; title: string; description: string; badges: string[] };
@@ -48,8 +48,8 @@ export type Section =
   | Sec<"iconGrid", { head: Head; items: { icon: string; title: string; text: string }[]; last: { title: string; text: string; href: string } }>
   // Comparison table (IT AMC table): data as ComparisonTableSection takes it
   | Sec<"comparison", { data: import("react").ComponentProps<typeof import("@/app/components/ItAmcDubai/Sections/ComparisonTableSection").default>["data"] }>
-  // Three option cards with a big figure (IT AMC SLA cards), then an optional CTA bar
-  | Sec<"tiers", { data: import("react").ComponentProps<typeof import("@/app/components/ItAmcDubai/Sections/SlaEscalationSection").default>["data"]; cta?: CtaBar }>
+  // Three option cards with a big figure (IT AMC SLA cards), then an optional info box and CTA bar
+  | Sec<"tiers", { data: import("react").ComponentProps<typeof import("@/app/components/ItAmcDubai/Sections/SlaEscalationSection").default>["data"]; box?: InfoBox; cta?: CtaBar }>
   // Numbered steps, then an optional info box with a button
   // Optional cards: a titled row of soft gradient icon cards under the steps (NOC page: incident priorities)
   | Sec<
@@ -69,6 +69,8 @@ export type Section =
   | Sec<"gradientCards", { head: Head; cards: { icon: string; title: string; description: string; gradient: string }[]; cta?: CtaBar }>
   // Numbered reason cards with an icon and a blue top edge
   | Sec<"why", { head: Head; items: { icon: string; title: string; text: string }[] }>
+  // A standalone blue CTA bar between sections
+  | Sec<"ctaBar", { cta: CtaBar }>
   // Google reviews (shared testimonials)
   | Sec<"reviews", { head: Head }>
   // Related services slider (IT AMC related block)
@@ -118,6 +120,7 @@ export interface ManagedItPage {
     tabletImage?: string; // optional photo for 768–1279px, behind a white fade
   };
   trustedBy: { src: string; alt: string }[];
+  trustedBySmall?: boolean; // shorter logos, centred in their slots
   sections: Section[];
   jsonLd: Record<string, unknown>[];
 }

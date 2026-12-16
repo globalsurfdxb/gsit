@@ -256,8 +256,10 @@ export default function BannerMain({
         <div className="relative md:hidden ">
           <Image
             src={bannerData.mobbanner}
-            width={300}
-            height={400}
+            width={900}
+            height={900}
+            sizes="(max-width: 767px) 100vw, 1px"
+            quality={75}
             alt=""
             className="w-full rounded-t-2xl min-h-[340px] object-cover"
           />

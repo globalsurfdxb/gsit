@@ -137,22 +137,7 @@ export const page: MicrosoftPageData = {
       ]
     }
   ],
-  hero: {
-    crumbs: [
-      {
-        label: "GS IT Store"
-      },
-      {
-        label: "Cloud and AI"
-      },
-      {
-        label: "Microsoft",
-        href: "/microsoft-partner-dubai"
-      },
-      {
-        label: "Azure"
-      }
-    ],
+  hero: { 
     tag: "Microsoft partner in Dubai",
     heading: "Azure cloud solutions in Dubai\nhosted in the UAE",
     highlightLast: 4,

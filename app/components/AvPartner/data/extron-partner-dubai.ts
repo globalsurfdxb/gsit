@@ -19,7 +19,7 @@ export const extronPartner: AvPartnerData = {
     highlightLast: 5,
     description: "GS IT is an Extron partner in Dubai. We design, supply, install and program Extron switching, control, audio and AV over IP, so your meeting rooms, classrooms and boardrooms across the UAE behave the same way every time someone walks in.",
     backgroundImage: `${IMG}/extron-hero.webp`,
-    mobbanner: `${IMG}/extron-hero.webp`,
+    mobbanner: `${IMG}/mob-extron-hero.webp`,
     buttons: [
       { text: "Explore the range", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#range" },
       { text: "Talk to an AV engineer", icon: "", bgButton: "bg-white", dark: false, href: "#start" },

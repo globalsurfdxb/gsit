@@ -12,6 +12,7 @@ export interface AvPartnerData {
   slug: string; // URL path without the leading slash
   seo: { title: string; description: string; image: string; imageAlt: string };
   bannerData: FeatureItem;
+  bannerOverlay?: boolean; // black gradient over the hero photo behind the copy (e.g. Jabra, AVer)
   whyData: BentoData;
   rangeData: CategoryGroupsData;
   servicesData: ServicesDataType;

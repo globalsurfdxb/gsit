@@ -17,11 +17,12 @@ type SlaEscalationSectionProps = {
       onsiteSupportTime: string;
       resolutionApproachTitle: string;
       resolutionApproachDesc: string;
+      features?: { label: string; value: string }[]; // optional label/value rows under the description
     }[];
-    disclaimer: string;
+    disclaimer: string; // empty: no disclaimer line
     disclaimerLink?: { text: string; href: string }; // appended to the disclaimer
     disclaimerLinks?: { text: string; href: string; after?: string }[]; // more links after disclaimerLink, each followed by its "after" text
-    escalationHeader?: { tag: string; heading: string; subhead: string };
+    escalationHeader?: { tag: string; heading: string; subhead: string }; // optional: levels can show without it
     escalationLevels?: { id: string; level: string; role: string; title: string; description: string }[];
   };
   id?: string;
@@ -105,7 +106,7 @@ export const SlaEscalationSection: React.FC<SlaEscalationSectionProps> = ({
           )}
 
           {/* Priority cards */}
-          <div className="grid grid-cols-1 gap-[24px] lg:gap-[30px] lg:grid-cols-3">
+          <div className={`grid grid-cols-1 gap-[24px] lg:gap-[30px] ${priorityLevels.length === 4 ? "lg:grid-cols-2" : "lg:grid-cols-3"}`}>
             {priorityLevels.map((item) => {
               const style =
                 PRIORITY_STYLES[item.id] ?? PRIORITY_STYLES["low-priority"];
@@ -127,7 +128,18 @@ export const SlaEscalationSection: React.FC<SlaEscalationSectionProps> = ({
                     <p className="text-[16px] leading-[1.4] lg:leading-[1.625] text-paragraph">
                       {item.description}
                     </p>
+                    {item.features && (
+                      <dl className="mt-4 flex flex-col gap-2">
+                        {item.features.map((f) => (
+                          <div key={f.label} className="flex justify-between gap-4 border-b border-white pb-2 text-[16px] leading-[1.5]">
+                            <dt className="text-paragraph">{f.label}</dt>
+                            <dd className="m-0 text-right font-medium text-primary">{f.value}</dd>
+                          </div>
+                        ))}
+                      </dl>
+                    )}
                   </div>
+                  {item.onsiteSupportTime && (
                   <div>
                     <div className="mb-4 text-18  font-semibold leading-[1.777] text-paragraph">
                       {labels.metric}
@@ -136,11 +148,14 @@ export const SlaEscalationSection: React.FC<SlaEscalationSectionProps> = ({
                       {item.onsiteSupportTime}
                     </div>
                   </div>
+                  )}
 
                   <div>
-                    <div className="mb-2 text-[14px] leading-[1.2] text-paragraph">
-                      {labels.approach}
-                    </div>
+                    {labels.approach && (
+                      <div className="mb-2 text-[14px] leading-[1.2] text-paragraph">
+                        {labels.approach}
+                      </div>
+                    )}
                     <h4 className="mb-2 text-18-medium text-primary">
                       {item.resolutionApproachTitle}
                     </h4>
@@ -154,6 +169,7 @@ export const SlaEscalationSection: React.FC<SlaEscalationSectionProps> = ({
           </div>
         </div>
 
+        {disclaimer && (
         <p className="flex gap-2 lg:gap-4 items-center mt-52 inline-flex font-light text-16 italic leading-[1.444] text-[#A9A9A9] ">
           <CircleAlert className="shrink-0 self-start w-5 h-5 md:w-8 md:h-8 text-[#FF5900]" />
           <span>
@@ -177,12 +193,14 @@ export const SlaEscalationSection: React.FC<SlaEscalationSectionProps> = ({
             ))}
           </span>
         </p>
+        )}
 
         {children}
 
         {/* ───────────── Escalation ───────────── */}
-        {escalationHeader && escalationLevels && (
+        {escalationLevels && (
         <>
+        {escalationHeader && (
         <div className="pt-52">
           <SectionHeader
             data={{
@@ -196,6 +214,7 @@ export const SlaEscalationSection: React.FC<SlaEscalationSectionProps> = ({
             subtitleClass="w-full !mt-4 lg:!mt-6"
           />
         </div>
+        )}
 
         <ol className="flex flex-col pt-52 gap-y-[82px] lg:flex-row lg:items-stretch lg:gap-x-16 xl:gap-x-[82px]">
           {escalationLevels.map((item, index) => {

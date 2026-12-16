@@ -43,7 +43,7 @@ export default function ProcessOutputs({ data, variant, subtitleClass }: Props) 
         </ol>
 
         {data.note && (
-          <div className="mt-52 flex flex-col items-start gap-5 rounded-2xl bg-bgF5F9FC p-6 lg:flex-row lg:items-center lg:justify-between lg:gap-10">
+          <div className="mt-52 flex flex-col items-start gap-5 rounded-2xl bg-bgF5F9FC p-4 md:p-6 lg:flex-row lg:items-center lg:justify-between lg:gap-10">
             <p className="max-w-[80ch] text-18 text-paragraph">
               {data.note.link && data.note.text.includes("{link}") ? (
                 <>

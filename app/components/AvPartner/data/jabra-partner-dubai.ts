@@ -13,6 +13,7 @@ export const jabraPartner: AvPartnerData = {
     image: `${IMG}/jabra-hero.webp`,
     imageAlt: "Meeting pod with a Jabra PanaCast 40 VBS video bar",
   },
+  bannerOverlay: true,
   bannerData: {
     tag: "Jabra partner in Dubai",
     heading: "Jabra partner in Dubai\n for PanaCast meeting rooms",

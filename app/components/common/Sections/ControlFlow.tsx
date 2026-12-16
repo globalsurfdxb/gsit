@@ -22,7 +22,7 @@ interface Props {
 
 function ListColumn({ col }: { col: ControlFlowData["inputs"] }) {
   return (
-    <div className="min-w-0 rounded-2xl border border-[#efefef] bg-[#fcfcfc] p-[22px]">
+    <div className="min-w-0 rounded-2xl border border-[#efefef] bg-[#fcfcfc] p-4 md:p-[22px]">
       <p className="mb-3 text-[12px] font-medium uppercase tracking-[0.06em] text-primary">{col.title}</p>
       <ul className="grid list-none gap-2 p-0">
         {col.items.map((it) => (
@@ -60,7 +60,7 @@ export default function ControlFlow({ data, variant, subtitleClass }: Props) {
           </div>
           <Arrow />
           <ListColumn col={data.outputs} />
-          <div className="rounded-2xl bg-linear-to-r from-[#eef4fd] to-[#eaf1fc] p-[22px] lg:col-span-full">
+          <div className="rounded-2xl bg-linear-to-r from-[#eef4fd] to-[#eaf1fc] p-4 md:p-[22px] lg:col-span-full">
             <p className="text-[15px] text-paragraph">
               <b className="font-medium text-[#111]">{data.band.strong}</b> {data.band.text}
             </p>

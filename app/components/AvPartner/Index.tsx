@@ -12,7 +12,7 @@ import type { AvPartnerData } from "./types";
 // Shared layout for the AV brand partner pages; each brand has a data file in ./data
 const Index = ({ data }: { data: AvPartnerData }) => (
   <>
-    <BannerMain bannerData={data.bannerData} darkMode descstyle="max-w-[62ch]" />
+    <BannerMain bannerData={data.bannerData} darkMode desktopOverlay={data.bannerOverlay} darkTone={data.bannerOverlay ? "#000000" : undefined} descstyle="max-w-[62ch]" />
     <OverviewBento data={data.whyData} variant={"defaultBorder"} subtitleClass="max-w-[52ch]" />
     <CategoryGroups data={data.rangeData} variant={"defaultBorder"} subtitleClass="max-w-[52ch]" />
     <ServicesGrid data={data.servicesData} variant={"defaultBorder"} subtitleClass="max-w-[52ch]" />

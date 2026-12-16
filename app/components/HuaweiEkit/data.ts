@@ -23,14 +23,14 @@ export const seo = {
 };
 
 export const bannerData = {
-  badge: { label: "Huawei partner in Dubai", logo: "/assets/images/huawei/huawei-logo.svg", alt: "Huawei" },
+  
   crumbs: [{ label: "GS IT Store", href: "/" }, { label: "SME networking" }, { label: "Huawei" }],
   tag: "Huawei eKit",
   heading: "Huawei eKit\n networking for small and mid-size businesses",
   highlightLast: 6,
   description: "Current Huawei eKit Wi-Fi 7 access points, 2.5GE switches, routers and firewalls, built for offices, hotels, schools and shops, and managed from one app. GS IT designs the network, installs it and supports it after go-live.",
   backgroundImage: BANNER,
-  mobbanner: BANNER,
+  mobbanner: "/assets/images/huawei/mob-ekit-hero.webp",
   buttons: [
     { text: "Explore the range", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#range" },
     { text: "Get a quote", icon: "", bgButton: "bg-white", dark: false, href: enq("quote", { src: "Hero: Get a quote" }) },
