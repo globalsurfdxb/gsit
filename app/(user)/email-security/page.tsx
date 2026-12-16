@@ -1,14 +1,9 @@
-import CyberSolution from "@/app/components/CyberSolutions/Index";
-import { solutionJsonLd, solutionMetadata } from "@/app/components/CyberSolutions/seo";
-import { emailSecurity } from "@/app/components/CyberSolutions/data/email-security";
+import Index from "@/app/components/CyberSolutions/EmailSecurity/Index";
+import { solutionMetadata } from "@/app/components/CyberSolutions/seo";
+import { emailSecurity } from "@/app/components/CyberSolutions/EmailSecurity/data";
 
 export const metadata = solutionMetadata(emailSecurity);
 
-const page = () => (
-  <>
-    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: solutionJsonLd(emailSecurity) }} />
-    <CyberSolution page={emailSecurity} />
-  </>
-);
+const page = () => <Index />;
 
 export default page;

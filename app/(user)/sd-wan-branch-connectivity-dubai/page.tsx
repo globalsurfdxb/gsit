@@ -1,14 +1,9 @@
-import CyberSolution from "@/app/components/CyberSolutions/Index";
-import { solutionJsonLd, solutionMetadata } from "@/app/components/CyberSolutions/seo";
-import { sdWanBranchConnectivityDubai } from "@/app/components/CyberSolutions/data/sd-wan-branch-connectivity-dubai";
+import Index from "@/app/components/CyberSolutions/SdWanBranchConnectivityDubai/Index";
+import { solutionMetadata } from "@/app/components/CyberSolutions/seo";
+import { sdWanBranchConnectivityDubai } from "@/app/components/CyberSolutions/SdWanBranchConnectivityDubai/data";
 
 export const metadata = solutionMetadata(sdWanBranchConnectivityDubai);
 
-const page = () => (
-  <>
-    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: solutionJsonLd(sdWanBranchConnectivityDubai) }} />
-    <CyberSolution page={sdWanBranchConnectivityDubai} />
-  </>
-);
+const page = () => <Index />;
 
 export default page;

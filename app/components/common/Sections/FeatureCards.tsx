@@ -36,10 +36,12 @@ export default function FeatureCards({ data, variant, subtitleClass }: Props) {
               className="flex min-w-0 flex-col overflow-hidden rounded-2xl border border-[#efefef] bg-white"
             >
               <img src={f.image} alt={f.alt} loading="lazy" className="aspect-[785/460] w-full object-cover" />
-              <div className="grid gap-2 px-6 pb-6 pt-5">
-                <h3 className="text-[20px] font-medium leading-[1.35] tracking-[-0.03em] text-[#111]">{f.title}</h3>
-                <p className="text-16 text-paragraph">{f.text}</p>
-              </div>
+              {f.text && (
+                <div className="grid gap-2 px-6 pb-6 pt-5">
+                  <h3 className="text-[20px] font-medium leading-[1.35] tracking-[-0.03em] text-[#111]">{f.title}</h3>
+                  <p className="text-16 text-paragraph">{f.text}</p>
+                </div>
+              )}
             </article>
           ))}
         </div>

@@ -33,7 +33,7 @@ export default function Range({ data, id }: { data: RangeData; id?: string }) {
             <article
               key={f.id}
               id={f.id}
-              className="mt-10 grid scroll-mt-24 items-stretch first:mt-6 gap-[clamp(28px,3.4vw,64px)] rounded-2xl border border-[#efefef] bg-[#fcfcfc] p-[clamp(16px,1.4vw,24px)] min-[1001px]:grid-cols-2"
+              className="mt-10 grid scroll-mt-24 items-stretch first:mt-0   gap-[clamp(28px,3.4vw,64px)] rounded-2xl border border-[#efefef] bg-[#fcfcfc] p-[clamp(16px,1.4vw,24px)] min-[1001px]:grid-cols-2"
             >
               <div
                 className={`grid aspect-[4/3] place-items-center overflow-hidden rounded-xl bg-linear-to-b from-[#eef4ff] to-[#f7fafe] min-[1001px]:aspect-auto min-[1001px]:min-h-[320px] ${

@@ -1,0 +1,32 @@
+import type { Metadata } from "next";
+import { SITE } from "@/app/components/common/site";
+import type { ManagedItPage } from "./types";
+
+// Head tags for a Managed IT page, from the handoff's <head>
+export const managedItMetadata = (page: ManagedItPage): Metadata => {
+  const s = page.seo;
+  const url = `${SITE}/${page.slug}`;
+  const image = { url: `${SITE}${s.image}`, width: s.imageWidth, height: s.imageHeight, alt: s.imageAlt };
+  return {
+    title: s.title,
+    description: s.description,
+    robots: s.robots,
+    alternates: { canonical: url },
+    openGraph: { type: "website", siteName: "GS IT", locale: "en_US", url, title: s.ogTitle, description: s.ogDescription, images: [image] },
+    twitter: { card: "summary_large_image", site: "@gsituae", title: s.twitterTitle, description: s.twitterDescription, images: [{ url: image.url, alt: image.alt }] },
+  };
+};
+
+// The handoff's JSON-LD blocks; the FAQPage answers are rebuilt from the visible FAQ so the two always match
+export const managedItJsonLd = (page: ManagedItPage) => {
+  const faq = page.sections.find((s) => s.type === "faq");
+  const blocks = page.jsonLd.map((b) =>
+    b["@type"] === "FAQPage" && faq?.type === "faq"
+      ? {
+          ...b,
+          mainEntity: faq.items.map((f) => ({ "@type": "Question", name: f.question, acceptedAnswer: { "@type": "Answer", text: f.answer } })),
+        }
+      : b,
+  );
+  return JSON.stringify(blocks).replace(/</g, "\\u003c");
+};

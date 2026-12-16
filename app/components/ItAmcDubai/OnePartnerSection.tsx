@@ -2,11 +2,14 @@ import React from "react";
 import { CircleCheck } from "lucide-react";
 import SectionHeader from "../common/Heading/SectionHeader";
 import Image from "next/image";
+import LucideIcon from "@/app/components/common/LucideIcon";
 
 export interface PartnerCard {
   id: string;
-  logo: string;
-  alt: string;
+  logo?: string; // brand logo (IT AMC page)
+  alt?: string;
+  icon?: string; // or a line icon: Lucide name or raw SVG markup; gives a compact card
+  href?: string;
   title: string;
   description: string;
   gradient: string;
@@ -20,7 +23,8 @@ interface OnePartnerSectionProps {
     subhead?: string;
   };
   cards: PartnerCard[];
-  resultBox: {
+  columns?: 3 | 4; // cards per row on desktop
+  resultBox?: {
     tag: string;
     title: string;
     description: string;
@@ -31,6 +35,7 @@ interface OnePartnerSectionProps {
 export const OnePartnerSection: React.FC<OnePartnerSectionProps> = ({
   header,
   cards,
+  columns = 4,
   resultBox,
 }) => {
   return (
@@ -53,22 +58,22 @@ export const OnePartnerSection: React.FC<OnePartnerSectionProps> = ({
         </div>
 
         {/* 4 Cards Grid */}
-        <div className="grid grid-cols-1 sm:grid-cols-2  lg:grid-cols-4 gap-6 mb-6">
+        <div className={`grid grid-cols-1 sm:grid-cols-2 ${columns === 3 ? "lg:grid-cols-3" : "lg:grid-cols-4"} gap-4 md:gap-6 ${resultBox ? "mb-6" : ""}`}>
           {cards.map((card) => (
             <div
               key={card.id}
-              className="relative rounded-[16px] flex items-end p-6 h-[250px] md:h-[382px] last:mb-2"
+              className={`relative rounded-[16px] flex p-5 md:p-6 ${card.icon ? "items-start" : "items-end h-[250px] md:h-[382px] last:mb-2"}`}
               style={{ background: card.gradient }}
             >
               {/* Top/Middle Content */}
               <div className="w-full ">
-                <Image
-                  src={card.logo}
-                  alt={card.alt}
-                  width={32}
-                  height={32}
-                  className="w-auto h-[32px] "
-                />
+                {card.icon ? (
+                  <LucideIcon name={card.icon} strokeWidth={1.5} className="size-7 text-primary md:size-8" />
+                ) : (
+                  card.logo && (
+                    <Image src={card.logo} alt={card.alt ?? ""} width={32} height={32} className="w-auto h-[32px] " />
+                  )
+                )}
                 <div className="flex flex-col gap-4 mt-4 lg:mt-6">
                   <h4 className="text-18 font-semibold text-primary">
                     {card.title}
@@ -83,6 +88,7 @@ export const OnePartnerSection: React.FC<OnePartnerSectionProps> = ({
         </div>
 
         {/* Bottom Result Footer Banner */}
+        {resultBox && (
         <div className="w-full bg-primary rounded-[16px] p-4 lg:p-6  text-white flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6 shadow-lg">
           {/* Left Text Info */}
           <div>
@@ -108,6 +114,7 @@ export const OnePartnerSection: React.FC<OnePartnerSectionProps> = ({
             ))}
           </div>
         </div>
+        )}
       </div>
     </section>
   );

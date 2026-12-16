@@ -31,8 +31,9 @@ export interface OperatingModesData {
   caption: string;
   specLabels: { key: SpecKey; icon: string; title: string }[];
   modes: Mode[];
-  rules: { title: string; key: string; value: string; text: string }[];
-  cta: { title: string; text: string; button: string; href: string };
+  rules?: { title: string; key: string; value: string; text: string }[];
+  // Without a title the CTA renders as a single button under the specs
+  cta: { title?: string; text?: string; button: string; href: string };
 }
 
 interface Props {
@@ -230,9 +231,13 @@ export default function OperatingModes({ data, variant, subtitleClass }: Props) 
                 <b className="font-medium text-primary">{mode.fit.title}</b> {mode.fit.text}
               </p>
             </div>
+            {!data.cta.title && (
+              <CustomButton text={data.cta.button} icon="ArrowRight" bgButton="bg-primary" dark href={data.cta.href} className="w-fit sm:col-span-2" />
+            )}
           </div>
         </div>
 
+        {data.rules?.length ? (
         <div className="mt-52 grid gap-[30px] md:grid-cols-3">
           {data.rules.map((r) => (
             <div key={r.title} className="flex flex-col gap-3.5 rounded-2xl bg-[#F6F6F6] p-6">
@@ -245,7 +250,9 @@ export default function OperatingModes({ data, variant, subtitleClass }: Props) 
             </div>
           ))}
         </div>
+        ) : null}
 
+        {data.cta.title && (
         <div className="mt-[30px] flex flex-col items-start justify-between gap-6 rounded-2xl border border-dashed border-[#D3D3D3] px-7 py-6 lg:flex-row lg:items-center">
           <div>
             <h3 className="mb-1.5 text-24 font-medium tracking-[-0.03em] text-primary">{data.cta.title}</h3>
@@ -253,6 +260,7 @@ export default function OperatingModes({ data, variant, subtitleClass }: Props) 
           </div>
           <CustomButton text={data.cta.button} icon="ArrowRight" bgButton="bg-primary" dark href={data.cta.href} className="shrink-0" />
         </div>
+        )}
       </div>
     </section>
   );

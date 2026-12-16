@@ -3,7 +3,12 @@ import Link from "next/link";
 import SectionHeader from "../../common/Heading/SectionHeader";
 
 type CoverageModelsSectionProps = {
-  data: typeof import("../data").coverageModelsData;
+  data: {
+    header: { tag: string; heading: string; subhead: string; highlightLast: number };
+    models: (CoverageModelItem & { href?: string })[];
+  };
+  id?: string;
+  children?: React.ReactNode; // extra blocks under the cards, inside the same section
 };
 
 export interface CoverageModelItem {
@@ -32,7 +37,7 @@ const CardBody: React.FC<{ item: CoverageModelItem; linked: boolean }> = ({
 }) => {
   // On linked cards the whole card is the link, so "Learn more." becomes a
   // plain cue with an arrow instead of a separate inline link.
-  const match = linked ? item.description.match(/^(.*?)\s*(Learn more)\.?$/) : null;
+  const match = linked ? item.description.match(/^(.*?)\s*(Learn more|See how it works)\.?$/) : null;
 
   return (
     <>
@@ -81,11 +86,13 @@ const CardBody: React.FC<{ item: CoverageModelItem; linked: boolean }> = ({
 
 export const CoverageModelsSection: React.FC<CoverageModelsSectionProps> = ({
   data,
+  id,
+  children,
 }) => {
   const { header, models } = data;
 
   return (
-    <section className="w-full rounded-2xl bg-white py-82">
+    <section id={id} className="w-full scroll-mt-8 rounded-2xl bg-white py-82">
       <div className="container ">
         {/* Header */}
         <SectionHeader
@@ -103,7 +110,7 @@ export const CoverageModelsSection: React.FC<CoverageModelsSectionProps> = ({
         {/* Cards */}
         <ul className="pt-52 grid grid-cols-1 gap-5 md:grid-cols-2 md:gap-[30px] lg:grid-cols-3">
           {models.map((item) => {
-            const href = (item as { href?: string }).href;
+            const href = item.href;
             return (
               <li key={item.id} className="flex">
                 {href ? (
@@ -129,6 +136,7 @@ export const CoverageModelsSection: React.FC<CoverageModelsSectionProps> = ({
             );
           })}
         </ul>
+        {children}
       </div>
     </section>
   );

@@ -1,14 +1,9 @@
-import CyberSolution from "@/app/components/CyberSolutions/Index";
-import { solutionJsonLd, solutionMetadata } from "@/app/components/CyberSolutions/seo";
-import { callCenterSolutions } from "@/app/components/CyberSolutions/data/call-center-solutions";
+import Index from "@/app/components/CyberSolutions/CallCenterSolutions/Index";
+import { solutionMetadata } from "@/app/components/CyberSolutions/seo";
+import { callCenterSolutions } from "@/app/components/CyberSolutions/CallCenterSolutions/data";
 
 export const metadata = solutionMetadata(callCenterSolutions);
 
-const page = () => (
-  <>
-    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: solutionJsonLd(callCenterSolutions) }} />
-    <CyberSolution page={callCenterSolutions} />
-  </>
-);
+const page = () => <Index />;
 
 export default page;

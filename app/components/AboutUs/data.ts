@@ -14,10 +14,9 @@ export const aboutIntroData = {
     dark: true,
     href: "/about-us",
   },
-  // team-01.png ... team-12.png in /public/assets/images/about/
-  team: Array.from(
-    { length: 12 },
-    (_, i) => `/assets/images/about/team-${String(i + 1).padStart(2, "0")}.png`
+  // team-01.png ... team-12.png in /public/assets/images/about/, in the order shown in the design
+  team: [5, 6, 4, 7, 3, 8, 9, 2, 10, 1, 12, 11].map(
+    (n) => `/assets/images/about/teamss-${String(n).padStart(2, "0")}.png`
   ),
 };
 

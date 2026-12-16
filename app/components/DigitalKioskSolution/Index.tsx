@@ -26,9 +26,9 @@ const Index = () => {
       <Overview data={overviewData} variant={'defaultBorder'} subtitleClass="lg:max-w-[32ch] xl:max-w-[50ch]" />
       <OurSolutions data={servicesData} gridcount={3} variant={'subtitleBorder'} />
       <VersatileMountingOptions data={throwDistanceData} variant={'subtitle'}  classdesc="max-w-[66ch]" />
+     <SpeakerTypes data={WifiServicesData} variant={'subtitle'} />
       <PodcastRoomSolutions data={sixFeaturesGridData} variant={'defaultBorder'} imagePosition="left" subtitleClass="lg:max-w-[38ch] xl:max-w-[67ch]" />
-      <SpeakerTypes data={WifiServicesData} variant={'subtitle'} />
-      <DeploymentProcedure approachData={postdevelopmentData} variant={'subtitleBorder'} subtitleClass="max-w-[240ch]" gridclass="grid-cols-1 md:grid-cols-2 lg:grid-cols-3   2xl:!gap-x-7.5   " />
+       <DeploymentProcedure approachData={postdevelopmentData} variant={'subtitleBorder'} subtitleClass="max-w-[240ch]" gridclass="grid-cols-1 md:grid-cols-2 lg:grid-cols-3   2xl:!gap-x-7.5   " />
       <WhoWeSupport data={IndustriesHeaderData} variant={'subtitle'} subtitleClass="max-w-[134ch]" />
       <WhyChooseUs data={whyChooseUsData} variant={'subtitle'} subtitleClass="max-w-full" />
       <Testimonials data={testimonialsData.review} header={testimonialsData.Header} />

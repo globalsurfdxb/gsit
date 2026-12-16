@@ -151,7 +151,7 @@ export default function OverviewBento({ data, variant, subtitleClass, children }
                   </p>
                 )}
 
-                <div className={isPhoto ? "grid gap-2 px-6 pb-6 pt-5" : `flex flex-col gap-2.5 ${tile.list ? "" : "h-full justify-between"}`}>
+                <div className={isPhoto ? "grid " : `flex flex-col gap-2.5 ${tile.list ? "" : "h-full justify-between"}`}>
                   <h3
                     className={`text-[20px] font-medium leading-[1.4] tracking-[-0.03em] lg:text-[24px] lg:leading-[1.35] ${
                       isDark ? "text-white" : "text-[#111]"

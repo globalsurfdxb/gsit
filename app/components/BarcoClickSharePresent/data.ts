@@ -7,7 +7,6 @@ const C10_URL = "/barco/wireless-presentation/clickshare-c-10";
 
 export const bannerData = {
   badge: barcoBadge,
-  crumbs: [{ label: "Barco", href: "/barco-partner-dubai" }, { label: "Wireless presentation" }],
   tag: "ClickShare Present range",
   heading: "Barco ClickShare\nWireless Presentation System",
   highlightLast: 3,
