@@ -17,7 +17,8 @@ export interface DarkCtaData {
 
 // Closing call to action on a dark photo (Clevertouch category, QSC partner):
 // optional numbered steps, a main button, and call and email tiles
-export default function DarkCta({ data, id }: { data: DarkCtaData; id?: string }) {
+// overlay: an extra even black layer over the whole photo (Shure / Sennheiser partner pages)
+export default function DarkCta({ data, id, overlay }: { data: DarkCtaData; id?: string; overlay?: boolean }) {
   const words = data.heading.trim().split(/(\s+)/);
   const wordIdx = words.map((w, i) => (i % 2 === 0 ? i : -1)).filter((i) => i >= 0);
   const cut = wordIdx[Math.max(0, wordIdx.length - data.highlightLast)];
@@ -42,6 +43,7 @@ export default function DarkCta({ data, id }: { data: DarkCtaData; id?: string }
           className="absolute inset-0 h-full w-full object-cover object-right opacity-40 md:opacity-100"
         />
       )}
+      {overlay && <div className="absolute inset-0 bg-black/50" />}
       {/* Darken the copy side so the text stays readable over the photo */}
       <div className="absolute inset-0 bg-linear-to-r from-black/70 via-black/30 to-transparent" />
       <div className="container relative py-82 2xl:py-[100px]">

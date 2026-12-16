@@ -19,6 +19,7 @@ export default function Hero({ page }: { page: ManagedItPage }) {
         backgroundImageAlt: h.image.alt,
         mobbanner: h.mobileImage.src,
         mobbannerAlt: h.mobileImage.alt,
+        tabletImage: h.tabletImage,
         buttons: h.buttons.map((b) => ({
           text: b.text,
           href: b.href,

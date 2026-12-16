@@ -9,6 +9,7 @@ export interface FeatureItem {
  number: string;
         title: string;
         description: string;
+        links?: { text: string; href: string }[];
 }
 export interface cddata {
    tag: string;

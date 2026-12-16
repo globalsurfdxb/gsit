@@ -219,7 +219,7 @@ export type Section =
       overlap?: { title: string; items: (string | Rich)[] }; // Rich: a line with linked or bold phrases
     })
   
-  | (Base & { type: "steps"; items: { number: string; title: string; description: string }[] })
+  | (Base & { type: "steps"; items: { number: string; title: string; description: string; links?: LinkItem[] }[] })
   // Threat cards around a dark "Our Solution" card
   | (Base & {
       type: "bento";
@@ -295,7 +295,7 @@ export type Section =
     })
   // Plain table; the first cell of a row can link to a page; the last column is a quote (italic)
   // plainLast: the last column in plain dark text instead of an italic quote (e.g. "How SD-WAN handles it")
-  | (Base & { type: "table"; label: string; columns: string[]; rows: { label: string; href?: string; cells: string[] }[]; plainLast?: boolean })
+  | (Base & { type: "table"; label: string; columns: string[]; rows: { label: string; href?: string; cells: string[] }[]; plainLast?: boolean; accentLast?: boolean })
   // Definition: a lead, paragraphs and icon features beside a panel (link health, or switching & routing layers).
   // lead.strong: large bold lead; otherwise a plain intro line. headInside: tag and heading at the top of the left column
   | (Base & { type: "def"; headInside?: boolean; lead?: { text: string; strong?: boolean }; paragraphs: string[]; feats: IconItem[]; panel: DefPanel })
