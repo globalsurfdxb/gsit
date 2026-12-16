@@ -12,9 +12,11 @@ import styles from "./MeetingRoomLayout.module.css";
 export default function DiagramScroller({
   children,
   barClassName = "h-1.5",
+  label,
 }: {
   children: ReactNode;
   barClassName?: string; // track height (and spacing) override, e.g. "h-1" for a slimmer bar
+  label?: string; // opt-in: makes the scroll area a focusable, named region (keyboard scrolling)
 }) {
   const scrollRef = useRef<HTMLDivElement>(null);
   const trackRef = useRef<HTMLDivElement>(null);
@@ -82,7 +84,12 @@ export default function DiagramScroller({
 
   return (
     <div>
-      <div ref={scrollRef} onScroll={update} className={`overflow-x-auto ${styles.noScrollbar}`}>
+      <div
+        ref={scrollRef}
+        onScroll={update}
+        className={`overflow-x-auto ${styles.noScrollbar}`}
+        {...(label ? { tabIndex: 0, role: "region", "aria-label": label } : {})}
+      >
         {children}
       </div>
 

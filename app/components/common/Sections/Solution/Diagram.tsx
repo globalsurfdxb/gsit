@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import DiagramScroller from "@/app/components/Cabling/AudioVideoCabling/section/DiagramScroller";
 import { CLOUD_DIAGRAM, NGFW_DIAGRAM } from "./diagrams";
 
 // Cloud diagram: each button shows one traffic flow and its caption
@@ -23,13 +24,16 @@ export default function Diagram({ name }: { name: "ngfw" | "cloud" }) {
         <b className="font-medium text-primary">{cloud ? "How traffic flows" : "Where an NGFW sits in your network"}</b>
         <span className="text-[13px] text-[#6d6d6d]">{cloud ? "Illustrative" : "Illustrative example"}</span>
       </figcaption>
-      <div tabIndex={0} role="region" aria-label="Network diagram, scrolls sideways on small screens" className="overflow-x-auto">
-        <div
-          className={`cf-diagram min-w-[520px] ${cloud ? "" : "[&_svg]:rounded-xl"}`}
-          data-active={cloud && flow !== "all" ? flow : undefined}
-          dangerouslySetInnerHTML={{ __html: cloud ? CLOUD_DIAGRAM : NGFW_DIAGRAM }}
-        />
-      </div>
+      {cloud ? (
+        // Cloud page: native bar hidden, slim theme-coloured bar under the diagram on small screens
+        <DiagramScroller label="Network diagram, scrolls sideways on small screens" barClassName="h-[2px]">
+          <div className="cf-diagram min-w-[520px]" data-active={flow !== "all" ? flow : undefined} dangerouslySetInnerHTML={{ __html: CLOUD_DIAGRAM }} />
+        </DiagramScroller>
+      ) : (
+        <div tabIndex={0} role="region" aria-label="Network diagram, scrolls sideways on small screens" className="overflow-x-auto">
+          <div className="cf-diagram min-w-[520px] [&_svg]:rounded-xl" dangerouslySetInnerHTML={{ __html: NGFW_DIAGRAM }} />
+        </div>
+      )}
       {cloud && (
         <>
           <div role="group" aria-label="Show a traffic flow" className="mt-3 flex flex-wrap gap-2">

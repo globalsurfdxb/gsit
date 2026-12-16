@@ -31,14 +31,26 @@ export const bannerData = {
   description:
     "Commercial TVs in Dubai only pay off when every room behaves the same way, every day. GS IT supplies hotel and business TVs from Samsung, LG, Sony and Panasonic across the UAE, then mounts, configures and supports them, so your guests get a familiar screen and your team gets one place to manage it.",
   backgroundImage: HERO,
-  mobbanner: `${IMG}/commercial-tvs-hero-1200.webp`,
+  mobbanner: `${IMG}/commercial-tvs-hero.webp`,
   buttons: [
-    { text: "Browse the range", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#catalogue" },
-    outline("Request a quote", enq("commercial-tv", { src: "Hero: Request a quote" })),
+    {
+      text: "Browse the range",
+      icon: "ArrowDown",
+      bgButton: "bg-primary",
+      dark: true,
+      href: "#catalogue",
+    },
+    outline(
+      "Request a quote",
+      enq("commercial-tv", { src: "Hero: Request a quote" }),
+    ),
   ],
   points: [
     { value: `${portfolioData.years}+ years`, desc: "In the UAE" },
-    { value: `${Number(portfolioData.clients).toLocaleString("en-US")}+`, desc: "Clients served" },
+    {
+      value: `${Number(portfolioData.clients).toLocaleString("en-US")}+`,
+      desc: "Clients served",
+    },
     { value: "AVIXA CTS, ANP", desc: "AV engineers" },
   ],
 };
