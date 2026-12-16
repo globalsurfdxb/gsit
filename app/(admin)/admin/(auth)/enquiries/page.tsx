@@ -52,9 +52,8 @@ type Preset = "today" | "7" | "30" | "90" | "365" | "custom";
 const categoryLabels: Record<FormCategory, string> = {
   general_enquiry: "General enquiry",
   product_enquiry: "Product enquiry",
-  callback_request: "Callback request",
+  service_enquiry: "Service enquiry",
   demo_request: "Demo request",
-  consultation_request: "Consultation request",
   job_application: "Job application",
 };
 
@@ -77,11 +76,10 @@ const statusColors: Record<FormSubmissionStatus, string> = {
 // Fixed per category, so a category keeps its colour whatever the counts are.
 const categoryColors: Record<FormCategory, string> = {
   product_enquiry: "#257de0",
-  callback_request: "#f47230",
-  consultation_request: "#00b894",
   demo_request: "#f2a600",
   general_enquiry: "#ee7fac",
   job_application: "#8a6fdf",
+  service_enquiry: "#1f3a93",
 };
 
 // Status pills reuse the submissions page's styling, so both screens match.

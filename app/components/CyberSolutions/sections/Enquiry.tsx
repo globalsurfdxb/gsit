@@ -30,11 +30,12 @@ export const enquiry = (page: CyberSolutionPage): EnquiryTabsData => {
   const shared = {
     legend: c.tabs ? "What do you need?" : "",
     tabs,
+    ...(c.tabs && c.noDefaultTab ? { noDefaultTab: true } : {}),
     fields: [...(selectField ? [selectField] : []), ...(c.fields ?? [])],
     initial: !sel || sel.empty || first === undefined ? undefined : { [sel.name]: typeof first === "string" ? first : first.value },
     formSub: c.formSub,
     page: page.slug,
-    formKey: "security_partner_enquiry" as const,
+    formKey: "cyber_service_enquiry" as const,
     hidden: { product_page: pageName(page) },
     endpoint: "/api/lets-talk",
     submitText: c.submit,

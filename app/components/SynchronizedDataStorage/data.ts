@@ -408,6 +408,7 @@ export const ctaData: EnquiryTabsData = {
   messageLabel: "What do you need to solve?",
   messagePlaceholder: "For example: branch staff wait minutes to open drawings from head office.",
   page: "synchronized-data-storage",
+  formKey: "service_tabbed_enquiry",
   endpoint: "/api/form-submissions",
   submitText: "Request assessment",
   sendingText: "Sending…",

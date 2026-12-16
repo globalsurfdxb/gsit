@@ -98,12 +98,13 @@ export function validateNumericAnswers(
   formKey: string,
   answers: readonly { key: string; label: string; value: unknown }[],
 ): FormFieldErrors {
-  if (formKey !== "fortinet_tabbed_enquiry") return {};
+  // The shared tabbed form, on vendor and service pages
+  if (formKey !== "fortinet_tabbed_enquiry" && formKey !== "service_tabbed_enquiry") return {};
 
   const errors: FormFieldErrors = {};
   for (const answer of answers) {
     const label = POSITIVE_INTEGER_ANSWER_LABELS[answer.key];
-    if (!label || (formKey !== "fortinet_tabbed_enquiry") || answer.value === "" || answer.value === null) continue;
+    if (!label || answer.value === "" || answer.value === null) continue;
     if (typeof answer.value !== "string" && typeof answer.value !== "number") {
       errors[answer.key] = `${label} must be a positive whole number.`;
       continue;

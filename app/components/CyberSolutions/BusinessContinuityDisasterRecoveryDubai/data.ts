@@ -3,6 +3,7 @@
 import type { CyberSolutionPage } from "../types";
 import { SITE } from "@/app/components/common/site";
 import { contactData, portfolioData } from "@/app/components/common/data";
+import { enquiryHref } from "@/app/components/common/Sections/enquiry";
 
 const SLUG = "business-continuity-disaster-recovery-dubai";
 const IMG = `/assets/images/${SLUG}`;
@@ -15,6 +16,12 @@ const SHARE_DESCRIPTION = "BCP consulting, IT disaster recovery and DRaaS for bu
 const HERO_ALT = "IT team reviewing recovery dashboards in a modern office meeting room";
 const OG_IMAGE = `${IMG}/${SLUG}-og.jpg`;
 const FORM = "#get-in-touch";
+// Form tabs: each service CTA opens the form on its own tab
+const TABS = [
+  { value: "bcp", label: "Business Continuity Planning (BCP)", title: "Get a Business Continuity & Disaster Recovery Assessment" },
+  { value: "disaster-recovery", label: "Disaster Recovery", title: "Get a Business Continuity & Disaster Recovery Assessment" },
+  { value: "draas", label: "Disaster Recovery as a Service (DRaaS)", title: "Get a Business Continuity & Disaster Recovery Assessment" },
+];
 
 // No matching lucide icon: shield with two lines, and three linked nodes
 const POLICY_ICON = '<path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6l-8-3Z"/><path d="M9 11h6M9 14h4"/>';
@@ -288,7 +295,7 @@ export const businessContinuityDisasterRecovery: CyberSolutionPage = {
           button: {
             text: "Discuss your business continuity requirements",
             shortText: "Get a consultation",
-            href: FORM,
+            href: enquiryHref("bcp"),
           },
           list: [
             {
@@ -328,7 +335,7 @@ export const businessContinuityDisasterRecovery: CyberSolutionPage = {
           button: {
             text: "Explore disaster recovery solutions",
             shortText: "Get a consultation",
-            href: FORM,
+            href: enquiryHref("disaster-recovery"),
           },
           list: [
             {
@@ -371,7 +378,7 @@ export const businessContinuityDisasterRecovery: CyberSolutionPage = {
           button: {
             text: "Get a DRaaS consultation",
             shortText: "Get a consultation",
-            href: FORM,
+            href: enquiryHref("draas"),
           },
           checks: [
             "Recovery environment planning & setup",
@@ -747,6 +754,8 @@ export const businessContinuityDisasterRecovery: CyberSolutionPage = {
     formTitle: "Get a Business Continuity & Disaster Recovery Assessment",
     formSub:
       "Tell us about your business and IT environment, and we’ll scope the right plan.",
+    tabs: TABS,
+    noDefaultTab: true,
     submit: "Get a BCDR Assessment",
     image: `${IMG}/bcdr-hero.webp`,
     narrowForm: true,

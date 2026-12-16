@@ -40,7 +40,7 @@ export default function ConsultCta({ data }: { data: ConsultData }) {
     setErrors({});
     setErrorMessage("");
     try {
-      await submitFormElement(el, { category: "consultation_request", formKey: "cctv_consultation" });
+      await submitFormElement(el, { category: "service_enquiry", formKey: "cctv_consultation" });
       el.reset();
       setStatus("sent");
     } catch (cause) {

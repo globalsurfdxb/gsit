@@ -29,7 +29,7 @@ const Index = () => (
     <BenefitGrid data={data.benefitsData as BenefitGridData} variant={"default"} subtitleClass="max-w-[56ch] lg:max-w-[40ch] 3xl:max-w-[60ch]" />
     <WhyCertified data={data.whyGsitData as WhyCertifiedData} variant={"default"} subtitleClass="max-w-[56ch] lg:max-w-[40ch] 3xl:max-w-[60ch]" />
     <FaqSection faqHeaderData={data.faqHeaderData} faqData={data.faqHeaderData.faqData} variant={"default"} numberOfListLeft={5} />
-    <EnquiryTabs id="contact" data={data.ctaData as EnquiryTabsData} />
+    <EnquiryTabs id="contact" data={{ ...(data.ctaData as EnquiryTabsData), formKey: "service_tabbed_enquiry" }} />
   </>
 );
 

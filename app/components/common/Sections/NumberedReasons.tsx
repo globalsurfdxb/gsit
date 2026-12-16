@@ -22,7 +22,7 @@ export default function NumberedReasons({ data, variant = "subtitle", subtitleCl
   return (
     <section className="rounded-2xl bg-white py-82">
       <div className="container grid items-start gap-10 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] lg:gap-12">
-        <div className="min-w-0">
+        <div className="min-w-0 lg:sticky top-5">
           <SectionHeader data={data} variant={variant} subtitleClass={subtitleClass} />
           {data.button && (
             <div className="mt-8 lg:mt-10">

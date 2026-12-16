@@ -136,7 +136,7 @@ const enquiry = (data: CyberPageData): EnquiryTabsData => {
     messageLabel: c.messageLabel,
     messagePlaceholder: c.messagePlaceholder,
     page: data.slug,
-    formKey: "security_partner_enquiry",
+    formKey: "cyber_service_enquiry",
     hidden: { product_page: data.hero.tag },
     endpoint: "/api/lets-talk",
     submitText: c.submit,

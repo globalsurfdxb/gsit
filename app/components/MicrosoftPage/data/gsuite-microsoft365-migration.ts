@@ -517,6 +517,7 @@ export const page: MicrosoftPageData = {
     messageLabel: "Anything else we should know?",
     messagePlaceholder: "User count, Drive size, shared drives, deadline",
     page: "gsuite-microsoft365-migration",
+    formKey: "service_tabbed_enquiry",
     endpoint: "/api/lets-talk",
     submitText: "Send request",
     sendingText: "Sending…",

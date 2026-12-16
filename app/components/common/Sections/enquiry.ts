@@ -43,13 +43,14 @@ export interface EnquiryTabsData {
   note: string;
   legend: string; // "What do you need?"
   tabs: EnquiryTab[];
+  noDefaultTab?: boolean; // optional: no tab is picked until the visitor or a link picks one (BCDR page)
   fields: EnquiryField[];
   detailsTitle: string; // "Your details"
   messageLabel: string;
   messagePlaceholder: string;
   initial?: Record<string, string>; // starting values, e.g. the product page's own model
   page: string; // hidden "page" field
-  formKey?: "fortinet_tabbed_enquiry" | "security_partner_enquiry" | "neat_enquiry" | "cctv_amc_enquiry"; // how leads are filed (default: Fortinet tabbed enquiry)
+  formKey?: "fortinet_tabbed_enquiry" | "service_tabbed_enquiry" | "security_partner_enquiry" | "cyber_service_enquiry" | "neat_enquiry" | "cctv_amc_enquiry"; // how leads are filed (default: Fortinet tabbed enquiry)
   hidden?: Record<string, string>; // more hidden fields sent with the form, e.g. { product_page: "FortiSwitch 124G" }
   linkFields?: string[]; // fields a link can fill (enquiryHref fields option); a link that does not set one clears it
   glance?: { strong: string; text: string; links?: { text: string; href: string }[] }; // optional line under the CTA note, e.g. "Fortinet Authorized Partner · ..."

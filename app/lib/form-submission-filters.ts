@@ -2,6 +2,9 @@ import {
   FORM_CATEGORIES,
   FORM_KEY_CATEGORIES,
   FORM_SUBMISSION_STATUSES,
+  mainCategory,
+  storedCategories,
+  type FormCategory,
 } from "@/app/types/formSubmission";
 
 const DATE_PATTERN = /^\d{4}-\d{2}-\d{2}$/;
@@ -16,6 +19,16 @@ function parseDay(value: string | null) {
   return Number.isFinite(date.valueOf()) && date.toISOString().slice(0, 10) === value ? date : null;
 }
 
+/** Category counts from a `$group` on category, with retired categories added to their main one. */
+export function countByMainCategory(groups: { _id: string; count: number }[]) {
+  const counts: Partial<Record<FormCategory, number>> = {};
+  for (const { _id, count } of groups) {
+    const main = mainCategory(_id);
+    counts[main] = (counts[main] ?? 0) + count;
+  }
+  return counts;
+}
+
 /**
  * Builds the MongoDB filter for the admin submissions list and export from query params:
  * category, formKey, status, from/to (YYYY-MM-DD, inclusive, UTC) and q (contact search).
@@ -26,7 +39,8 @@ export function submissionFilterFromParams(params: URLSearchParams) {
 
   const category = params.get("category") ?? "";
   if (FORM_CATEGORIES.includes(category as (typeof FORM_CATEGORIES)[number])) {
-    filter.category = category;
+    // Older records filed under a retired category (callback, consultation) count under their main one
+    filter.category = { $in: storedCategories(category as (typeof FORM_CATEGORIES)[number]) };
   }
 
   const formKey = params.get("formKey") ?? "";

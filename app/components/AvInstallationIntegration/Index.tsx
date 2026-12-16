@@ -27,7 +27,7 @@ const Index = () => (
     <ProcessOutputs data={data.processData as ProcessOutputsData} variant={"subtitleBorder"} subtitleClass="max-w-[110ch]" />
     <WhyCertified data={data.whyGsitData as WhyCertifiedData} variant={"default"} subtitleClass="max-w-[60ch]" />
     <FaqSection faqHeaderData={data.faqHeaderData} faqData={data.faqHeaderData.faqData} variant={"default"} numberOfListLeft={5} />
-    <EnquiryTabs id="contact" data={data.ctaData as EnquiryTabsData} />
+    <EnquiryTabs id="contact" data={{ ...(data.ctaData as EnquiryTabsData), formKey: "service_tabbed_enquiry" }} />
   </>
 );
 

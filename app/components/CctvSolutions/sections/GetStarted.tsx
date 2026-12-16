@@ -69,7 +69,7 @@ export default function GetStarted({ data, id }: { data: GetStartedData; id?: st
     setFieldErrors({});
 
     try {
-      await submitFormElement(el, { category: "consultation_request", formKey: "cctv_quote_request" });
+      await submitFormElement(el, { category: "service_enquiry", formKey: "cctv_quote_request" });
       el.reset();
       setStatus("success");
     } catch (cause) {

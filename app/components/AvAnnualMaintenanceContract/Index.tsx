@@ -33,7 +33,7 @@ const Index = () => (
     <div id="faq-scope" className="scroll-mt-4">
       <FaqSection faqHeaderData={data.faqHeaderData} faqData={data.faqHeaderData.faqData} variant={"default"} numberOfListLeft={5} />
     </div>
-    <EnquiryTabs id="contact" data={data.ctaData as EnquiryTabsData} />
+    <EnquiryTabs id="contact" data={{ ...(data.ctaData as EnquiryTabsData), formKey: "service_tabbed_enquiry" }} />
   </>
 );
 

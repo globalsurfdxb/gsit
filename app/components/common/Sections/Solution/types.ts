@@ -365,6 +365,8 @@ export interface CyberSolutionPage {
     // "What do you need?" pills, each with its own form heading; fields list the tabs they show on (show: [value]).
     // Without tabs the form has one type ("consultation"). Buttons built with enquiryHref(value) open a tab.
     tabs?: { value: string; label: string; title: string }[];
+    // No tab picked until the visitor (or a CTA link) picks one
+    noDefaultTab?: boolean;
   };
   jsonLd: Record<string, unknown>[];
 }

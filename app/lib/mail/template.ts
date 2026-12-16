@@ -22,9 +22,8 @@ const FONT = `'DM Sans', 'Segoe UI', Helvetica, Arial, sans-serif`;
 const CATEGORY_LABELS: Record<FormCategory, string> = {
   general_enquiry: "General enquiry",
   product_enquiry: "Product enquiry",
-  callback_request: "Callback request",
+  service_enquiry: "Service enquiry",
   demo_request: "Demo request",
-  consultation_request: "Consultation request",
   job_application: "Job application",
 };
 

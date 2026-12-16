@@ -46,7 +46,11 @@ const SHARED_FIELDS: Record<string, FieldDefinition> = {
   support_expiry: { label: "Current support expiry", type: "month" },
 };
 
-/** Pages using the shared tabbed enquiry form (fortinet_tabbed_enquiry key). */
+/**
+ * Pages using the shared tabbed enquiry form: vendor pages (fortinet_tabbed_enquiry) and service pages
+ * (service_tabbed_enquiry). Older records from service pages were saved under fortinet_tabbed_enquiry,
+ * so both keys use this list.
+ */
 function tabbedEnquiryTitle(path: string) {
   if (path.includes("fortinet") || path.startsWith("/fortigate")) return "Fortinet enquiry";
   if (path.includes("synchronized-data-storage")) return "Storage assessment request";
@@ -57,6 +61,11 @@ function tabbedEnquiryTitle(path: string) {
   if (path.includes("av-consulting-design")) return "AV consulting and design enquiry";
   if (path.includes("av-installation-integration")) return "AV installation enquiry";
   if (path.includes("av-programming")) return "AV programming enquiry";
+  if (path.includes("av-control-room-automation")) return "AV control & room automation enquiry";
+  if (path.includes("professional-audio")) return "Professional audio & PA enquiry";
+  if (path.includes("azure-cloud")) return "Azure cloud enquiry";
+  if (path.includes("sharepoint-consultancy")) return "SharePoint consultancy enquiry";
+  if (path.includes("migrat")) return "Migration enquiry";
   if (path.includes("acronis")) return "Acronis quote request";
   return undefined;
 }
@@ -79,7 +88,7 @@ export const FORM_REGISTRY: Record<FormKey, FormDefinition> = {
     summary: ["Product", "Model", "Size"],
   },
   fortinet_tabbed_enquiry: {
-    title: "Product and service enquiry",
+    title: "Vendor product enquiry",
     titleForPage: tabbedEnquiryTitle,
     variantField: "enquiry_type",
     variants: { "commercial-tv": "Request a quote" },
@@ -94,6 +103,29 @@ export const FORM_REGISTRY: Record<FormKey, FormDefinition> = {
     vendorFromPage: true,
     variantField: "enquiry_type",
     summary: ["product_area", "seats"],
+  },
+  // Cybersecurity and IT solution pages (CyberServices and CyberSolutions templates)
+  cyber_service_enquiry: {
+    title: "Cyber & IT service enquiry",
+    variantField: "enquiry_type",
+    summary: ["product_page", "service"],
+    fields: { product_page: { label: "Service page" }, service: { label: "Service needed" } },
+  },
+  // AV, cloud, Microsoft migration and storage service pages on the shared tabbed form
+  service_tabbed_enquiry: {
+    title: "Service page enquiry",
+    titleForPage: tabbedEnquiryTitle,
+    variantField: "enquiry_type",
+    summary: [
+      "product_page", "space_type", "property_type", "rooms", "users", "devices", "servers",
+      "workstations", "m365_users", "quantity", "units",
+    ],
+  },
+  absen_enquiry: {
+    title: "Absen LED enquiry",
+    // The page asks "What do you need?" first
+    variantField: "enquiry_type",
+    summary: ["application", "series", "size"],
   },
   neat_enquiry: {
     title: "Neat enquiry",

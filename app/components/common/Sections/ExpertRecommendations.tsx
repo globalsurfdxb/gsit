@@ -6,6 +6,7 @@ import Image from "next/image";
 import { ChevronDown } from "lucide-react";
 import SectionHeader from "@/app/components/common/Heading/SectionHeader";
 import { submitFormElement } from "@/app/lib/form-submissions";
+import { FORM_KEY_CATEGORIES } from "@/app/types/formSubmission";
 import RecaptchaCheckbox from "@/app/components/common/forms/RecaptchaCheckbox";
 import FieldError from "@/app/components/common/forms/FieldError";
 import { contactFieldForName, fieldErrorsFrom, type FormFieldErrors } from "@/app/lib/form-validation";
@@ -79,6 +80,7 @@ interface ConsultationSectionProps {
   data: ConsultationData;
   variant?: "default" | "defaultBorder" | "subtitle" | "subtitleBorder";
   subtitleClass?: string;
+  formKey?: "meeting_room_consultation" | "absen_enquiry"; // optional: how leads are filed (default: meeting room consultation; Absen: product enquiry)
 }
 
 const labelClass = "block text-paragraph text-[14px]  font-medium leading-[1.429] mb-2";
@@ -89,6 +91,7 @@ export default function ConsultationSection({
   data,
   variant ,
   subtitleClass,
+  formKey = "meeting_room_consultation",
 }: ConsultationSectionProps) {
   const fields = data.form.fields ?? defaultFields(data.form);
   const [form, setForm] = useState<Record<string, string>>(() =>
@@ -117,10 +120,7 @@ export default function ConsultationSection({
     setSubmitError("");
     setFieldErrors({});
     try {
-      await submitFormElement(e.currentTarget, {
-        category: "consultation_request",
-        formKey: "meeting_room_consultation",
-      });
+      await submitFormElement(e.currentTarget, { category: FORM_KEY_CATEGORIES[formKey], formKey });
       setSubmitStatus("success");
       setForm(Object.fromEntries(fields.map((field) => [field.name, ""])));
     } catch (cause) {

@@ -167,7 +167,7 @@ export default function FooterCtaWithForm({
           value,
         }));
       await submitFormSubmission({
-        category: "callback_request",
+        category: "service_enquiry",
         formKey,
         pageUrl: window.location.href,
         contact,
