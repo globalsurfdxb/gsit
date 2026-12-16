@@ -49,7 +49,7 @@ export const SectionHeaderData = {
     href: "/it-amc-dubai",
     featured: false,
   },
-  },
+  
   {
     group: "Support & Maintenance",
     icon: "Headset",
@@ -57,8 +57,7 @@ export const SectionHeaderData = {
     description: "Get help with urgent IT issues through on-call support or 24/7 coverage.",
     href: "/on-call-it-support-dubai",
     featured: false,
-  },
-  },
+  }, 
   {
     group: "Support & Maintenance",
     icon: "Waypoints",
@@ -66,8 +65,7 @@ export const SectionHeaderData = {
     description: "Monitor networks and servers around the clock and flag issues early.",
     href: "",
     featured: false,
-  },
-  },
+  }, 
   {
     group: "Support & Maintenance",
     icon: "UserPlus",
@@ -83,8 +81,7 @@ export const SectionHeaderData = {
     description: "Get a dedicated engineer at your site or arrange on-site support when you need it.",
     href: "/resident-onsite-engineers-dubai",
     featured: false,
-  },
-  },
+  }, 
   {
     group: "Projects & Advisory",
     icon: "MonitorSmartphone",
@@ -92,8 +89,7 @@ export const SectionHeaderData = {
     description: "Launch your new office with a fully ready and reliable IT environment.",
     href: "/new-office-it-setup",
     featured: false,
-  },
-  },
+  }, 
   {
     group: "Projects & Advisory",
     icon: "MapPinPen",
@@ -101,8 +97,7 @@ export const SectionHeaderData = {
     description: "Move your IT infrastructure safely with minimal disruption to business operations.",
     href: "/it-relocation",
     featured: false,
-  },
-  },
+  }, 
   {
     group: "Projects & Advisory",
     icon: "UserStar",
@@ -110,8 +105,7 @@ export const SectionHeaderData = {
     description: "Strategic guidance to align technology with your business goals.",
     href: "",
     featured: false,
-  },
-  },
+  }, 
 ]
 };
 export const rightFitData = {
