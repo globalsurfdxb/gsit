@@ -61,6 +61,8 @@ interface ctaProps {
   form?: CallbackFormData | null;
   formKey?: FormKey;
   onSubmit?: (values: FormValues) => void | Promise<void>;
+  /** Extra copy under the description, e.g. a line with phone and email links */
+  extra?: React.ReactNode;
 }
 
 const defaultUserOptions = ["1 - 10", "11 - 25", "26 - 50", "51 - 100", "100+"];
@@ -113,6 +115,7 @@ export default function FooterCtaWithForm({
   form = defaultForm,
   formKey = "it_amc_footer_callback",
   onSubmit,
+  extra,
 }: ctaProps) {
   const [isMobile, setIsMobile] = useState(false);
   const fields = form ? form.fields ?? defaultFields(form.userOptions) : [];
@@ -238,6 +241,9 @@ export default function FooterCtaWithForm({
                   >
                     {data.description}
                   </p>
+                )}
+                {extra && (
+                  <div className={`text-18 text-paragraph ${descclass ?? ""} mt-4`}>{extra}</div>
                 )}
               </div>
 

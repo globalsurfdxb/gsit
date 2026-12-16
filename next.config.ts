@@ -40,6 +40,8 @@ const nextConfig: NextConfig = {
         ["/yealink-touch-consoles/:product", "/store/yealink-touch-consoles/:product"],
         ["/yealink-wireless-presentation-system/:product", "/store/yealink-wireless-presentation-system/:product"],
         ["/yealink/:type(headset|ip-phone|speakerphone)/:product", "/store/yealink/:type/:product"],
+        // On-Call & 24/7 IT Support moved to a hyphenated slug
+        ["/oncall-it-support-dubai", "/on-call-it-support-dubai"],
       ].map(([source, destination]) => ({ source, destination, statusCode: 301 as const })),
         [
         ["/store/next-generation-firewall-products/cisco/cisco-firepower-1200", "/store/next-generation-firewall-products/cisco/cisco-secure-firewall-1200"],

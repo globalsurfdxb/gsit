@@ -1,14 +1,9 @@
-import CyberSolution from "@/app/components/CyberSolutions/Index";
-import { solutionJsonLd, solutionMetadata } from "@/app/components/CyberSolutions/seo";
-import { webApplicationFirewall } from "@/app/components/CyberSolutions/data/web-application-firewall-dubai";
+import Index from "@/app/components/CyberSolutions/WebApplicationFirewallDubai/Index";
+import { solutionMetadata } from "@/app/components/CyberSolutions/seo";
+import { webApplicationFirewall } from "@/app/components/CyberSolutions/WebApplicationFirewallDubai/data";
 
 export const metadata = solutionMetadata(webApplicationFirewall);
 
-const page = () => (
-  <>
-    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: solutionJsonLd(webApplicationFirewall) }} />
-    <CyberSolution page={webApplicationFirewall} />
-  </>
-);
+const page = () => <Index />;
 
 export default page;

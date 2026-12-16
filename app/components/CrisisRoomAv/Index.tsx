@@ -10,11 +10,11 @@ import PartnerGroups, { type PartnerGroupsData } from "@/app/components/common/A
 import ProblemSolution, { type ProblemsDataType } from "@/app/components/common/AvSections/ProblemSolution";
 import WhyChooseUs, { type WhyDataType } from "@/app/components/common/AvSections/WhyChooseUs";
 import DeploymentStages, { type DeploymentDataType } from "@/app/components/common/AvSections/DeploymentStages";
-import OverviewFlow, { type OverviewFlowData } from "./Sections/OverviewFlow";
-import RoomSystems, { type RoomSystemsData } from "./Sections/RoomSystems";
+import OverviewFlow, { type OverviewFlowData } from "@/app/components/common/AvSections/OverviewFlow";
+import RoomSystems, { type RoomSystemsData } from "@/app/components/common/AvSections/RoomSystems";
 import ComponentTabs, { type ComponentTabsData } from "./Sections/ComponentTabs";
 import Capabilities, { type CapabilitiesData } from "./Sections/Capabilities";
-import AmcSection, { type AmcData } from "./Sections/AmcSection";
+import AmcSection, { type AmcData } from "@/app/components/common/AvSections/AmcSection";
 import RelatedCards, { type RelatedCardsData } from "@/app/components/common/Sections/RelatedCards";
 import rawData from "./data.json";
 

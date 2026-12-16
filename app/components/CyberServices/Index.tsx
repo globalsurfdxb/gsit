@@ -13,7 +13,7 @@ import ProcPanel from "./Sections/ProcPanel";
 import { Note } from "./Sections/Band";
 import { ScopeCards, SimpleTable, DefineCards, TextBlock } from "./Sections/Extras";
 import { ThreatCards, FactorCards, MethodTable, OwnCards } from "./Sections/Identity";
-import WhyLead from "@/app/components/CyberSolutions/Sections/WhyLead";
+import WhyLead from "@/app/components/common/Sections/Solution/WhyLead";
 import { Linked } from "@/app/components/common/TextLinks";
 import type { CyberPageData, Section } from "./types";
 

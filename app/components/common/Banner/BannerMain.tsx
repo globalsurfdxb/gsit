@@ -257,7 +257,7 @@ export default function BannerMain({
             width={300}
             height={400}
             alt=""
-            className="w-full rounded-t-2xl min-h-[340px]"
+            className="w-full rounded-t-2xl min-h-[340px] object-cover"
           />
 
           <div

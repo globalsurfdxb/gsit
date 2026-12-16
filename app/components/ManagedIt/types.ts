@@ -1,0 +1,111 @@
+import type { CallbackFormData } from "@/app/components/common/Banner/FooterCtaWithForm";
+import type { BusinessFitData } from "@/app/components/ItAmcDubai/Sections/TheRightFit/BusinessFitGrid";
+import type { CoverageModelItem } from "@/app/components/ItAmcDubai/Sections/coverageModels";
+import type { PartnerCard } from "@/app/components/ItAmcDubai/OnePartnerSection";
+
+// Data shapes for the Managed IT service pages (IT Relocation, On-Call & 24/7 IT Support, Resident & On-Site Engineers)
+
+export type Img = { src: string; alt: string; width: number; height: number };
+export type Link = { text: string; href: string };
+
+// Section heading. variant: "split" puts the intro line beside the heading with a rule under it,
+// "stack" puts it under the heading; "stackRule" adds the rule to the stacked layout.
+export type Head = {
+  tag: string;
+  heading: string;
+  highlightLast: number;
+  subhead: string;
+  variant?: "split" | "stack" | "stackRule";
+};
+
+// Text with inline links: each link's text is found in the paragraph and linked
+export type Rich = { text: string; links?: Link[] };
+
+// Blue call-to-action bar with a white button
+export type CtaBar = { kicker?: string; title: string; text: string; button: Link };
+
+// Bordered box: copy on the left, ticked lines on the right, optional button under the copy
+export type InfoBox = { title: string; text: string; checks: string[]; button?: Link };
+
+type Sec<T extends string, P> = { type: T; id?: string } & P;
+
+export type Section =
+  // Overview (copy + crossfading photos), a rule, then the benefit cards with the blue outcome bar
+  | Sec<
+      "intro",
+      {
+        overview: { tag: string; heading: string; highlightLast: number; paragraphs: Rich[]; images: Img[] };
+        benefits: {
+          head: Head;
+          cards: (Required<Pick<PartnerCard, "icon">> & Pick<PartnerCard, "title" | "description" | "gradient">)[];
+          outcome: { tag: string; title: string; description: string; badges: string[] };
+        };
+      }
+    >
+  // Tagged cards (IT AMC coverage-model cards), then an optional info box and CTA bar
+  | Sec<"tagCards", { head: Head; items: (Omit<CoverageModelItem, "id"> & { href?: string })[]; box?: InfoBox; cta?: CtaBar }>
+  // Icon cards, four to a row; the last tile is a navy card that links on
+  | Sec<"iconGrid", { head: Head; items: { icon: string; title: string; text: string }[]; last: { title: string; text: string; href: string } }>
+  // Comparison table (IT AMC table): data as ComparisonTableSection takes it
+  | Sec<"comparison", { data: import("react").ComponentProps<typeof import("@/app/components/ItAmcDubai/Sections/ComparisonTableSection").default>["data"] }>
+  // Three option cards with a big figure (IT AMC SLA cards), then an optional CTA bar
+  | Sec<"tiers", { data: import("react").ComponentProps<typeof import("@/app/components/ItAmcDubai/Sections/SlaEscalationSection").default>["data"]; cta?: CtaBar }>
+  // Numbered steps, then an optional info box with a button
+  | Sec<"steps", { head: Head; items: { title: string; text: string }[]; box?: InfoBox }>
+  // Two ticked lists in a tinted panel, then a blue note (IT AMC "right fit" block)
+  | Sec<"checklists", { head: Head; fit: BusinessFitData }>
+  // Team roles and the accreditation badges (IT AMC team block); leave teams empty for badges only
+  | Sec<"team", { head: Head; teams: { id: string; title: string; description: string; icon: string }[]; accreditation: { title: string; subtitle: string } }>
+  // Soft gradient icon cards, three to a row, then an optional CTA bar
+  | Sec<"gradientCards", { head: Head; cards: { icon: string; title: string; description: string; gradient: string }[]; cta?: CtaBar }>
+  // Numbered reason cards with an icon and a blue top edge
+  | Sec<"why", { head: Head; items: { icon: string; title: string; text: string }[] }>
+  // Google reviews (shared testimonials)
+  | Sec<"reviews", { head: Head }>
+  // Related services slider (IT AMC related block)
+  | Sec<"related", { head: Head; items: { icon: string; title: string; href: string }[] }>
+  | Sec<"faq", { head: Head; items: { question: string; answer: string; links?: { text: string; href?: string }[] }[] }>
+  // Call-back section with the form
+  | Sec<
+      "callback",
+      {
+        image: string;
+        imageRatio: number; // photo height ÷ width: sizes the space above the copy on phones
+        tag: string;
+        heading: string;
+        highlightLast: number;
+        text: string;
+        button: Link;
+        form: CallbackFormData;
+      }
+    >;
+
+export interface ManagedItPage {
+  slug: string;
+  seo: {
+    title: string;
+    description: string;
+    robots: string;
+    ogTitle: string;
+    ogDescription: string;
+    image: string;
+    imageWidth: number;
+    imageHeight: number;
+    imageAlt: string;
+    twitterTitle: string;
+    twitterDescription: string;
+  };
+  hero: {
+    tag: string;
+    heading: string;
+    highlightLast: number;
+    description: string;
+    buttons: (Link & { outline: boolean })[];
+    points: { value: string; desc: string }[];
+    image: Img; // desktop background
+    mobileImage: Img;
+  };
+  trustedBy: { src: string; alt: string }[];
+  sections: Section[];
+  jsonLd: Record<string, unknown>[];
+}

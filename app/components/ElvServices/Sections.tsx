@@ -5,7 +5,7 @@ import { ArrowRight } from "lucide-react";
 import CustomButton from "@/app/components/common/CustomButton";
 import HeadingTag from "@/app/components/common/Heading/HeadingTag";
 import LucideIcon from "@/app/components/common/LucideIcon";
-import { CheckCircle, DARK, Shell, Squares, TINT } from "@/app/components/CyberSolutions/Sections/ui";
+import { CheckCircle, DARK, Shell, Squares, TINT } from "@/app/components/common/Sections/Solution/ui";
 import type { IconItem, Section } from "./types";
 
 // Section bodies for the ELV & Surveillance pages, built to the handoff's styles

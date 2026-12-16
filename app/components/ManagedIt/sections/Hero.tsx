@@ -1,0 +1,38 @@
+import BannerMain from "@/app/components/common/Banner/BannerMain";
+import TrustedBy from "@/app/components/common/TrustedBy";
+import type { ManagedItPage } from "../types";
+
+const ARROW = "/assets/images/icons/fullarrow.svg";
+
+// Page banner over the hero photo, then the client logo strip
+export default function Hero({ page }: { page: ManagedItPage }) {
+  const h = page.hero;
+  return (
+    <>
+    <BannerMain
+      bannerData={{
+        tag: h.tag,
+        heading: h.heading,
+        highlightLast: h.highlightLast,
+        description: h.description,
+        backgroundImage: h.image.src,
+        backgroundImageAlt: h.image.alt,
+        mobbanner: h.mobileImage.src,
+        mobbannerAlt: h.mobileImage.alt,
+        buttons: h.buttons.map((b) => ({
+          text: b.text,
+          href: b.href,
+          icon: ARROW,
+          bgButton: b.outline ? "bg-white" : "bg-primary",
+          dark: !b.outline,
+        })),
+        points: h.points,
+      }}
+      descstyle="max-w-[60ch]"
+      desktopOverlay
+      contentWidthLg="57"
+    />
+      <TrustedBy TrustedbyData={page.trustedBy} />
+    </>
+  );
+}

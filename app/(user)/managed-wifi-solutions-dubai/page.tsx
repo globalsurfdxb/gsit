@@ -1,14 +1,9 @@
-import CyberSolution from "@/app/components/CyberSolutions/Index";
-import { solutionJsonLd, solutionMetadata } from "@/app/components/CyberSolutions/seo";
-import { managedWifiSolutionsDubai } from "@/app/components/CyberSolutions/data/managed-wifi-solutions-dubai";
+import Index from "@/app/components/CyberSolutions/ManagedWifiSolutionsDubai/Index";
+import { solutionMetadata } from "@/app/components/CyberSolutions/seo";
+import { managedWifiSolutionsDubai } from "@/app/components/CyberSolutions/ManagedWifiSolutionsDubai/data";
 
 export const metadata = solutionMetadata(managedWifiSolutionsDubai);
 
-const page = () => (
-  <>
-    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: solutionJsonLd(managedWifiSolutionsDubai) }} />
-    <CyberSolution page={managedWifiSolutionsDubai} />
-  </>
-);
+const page = () => <Index />;
 
 export default page;

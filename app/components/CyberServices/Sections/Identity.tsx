@@ -1,5 +1,5 @@
 import Band from "./Band";
-import { CheckCircle, Chip, DARK, TINT } from "@/app/components/CyberSolutions/Sections/ui";
+import { CheckCircle, Chip, DARK, TINT } from "@/app/components/common/Sections/Solution/ui";
 import type { Section } from "../types";
 
 // Sections from the Identity & Access handoff (IAM, PAM, Secure Remote Access) that no existing component matched.

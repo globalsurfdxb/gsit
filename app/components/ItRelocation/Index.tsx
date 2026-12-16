@@ -1,44 +1,37 @@
-import BannerMain, { type FeatureItem as BannerData } from "@/app/components/common/Banner/BannerMain";
-import TrustedBy from "@/app/components/common/TrustedBy";
-import Overview, { type ITArchitectureData } from "@/app/components/common/Boxgrid/GridwithImageCard";
-import IconCardGrid, { type FeatureItem as IconGridData } from "@/app/components/common/IconCardGrid";
-import CutoverTable, { type TechMediumTableData as CutoverTableData } from "@/app/components/common/TableComparison/CompareTable";
-import NumberBox, { type cddata as NumberBoxData } from "@/app/components/common/Numbox/NumberBox";
-import IndustriesWeServe from "@/app/components/common/IndustriesWeServe";
-import ChecklistColumns, { type ChecklistColumnsData } from "@/app/components/common/Sections/ChecklistColumns";
-import WhyChooseUsSection, { type dataitem as WhyData } from "@/app/components/common/WhyChooseUsSection";
-import Testimonials from "@/app/components/common/Testimonials";
-import TechPartners from "@/app/components/common/PartnersSlider";
-import ContactCta, { type FeatureItem as CtaData } from "@/app/components/common/Banner/FooterCta";
-import FaqSection from "@/app/components/common/Faq/FaqSection";
-import { TrustedbyData, testimonialsData } from "@/app/components/common/data";
-import { fillPortfolio } from "@/app/components/common/fillPortfolio";
-import rawData from "./data.json";
+import { managedItJsonLd } from "@/app/components/ManagedIt/seo";
+import { section } from "@/app/components/ManagedIt/sections/pick";
+import Hero from "@/app/components/ManagedIt/sections/Hero";
+import IntroSection from "@/app/components/ManagedIt/sections/IntroSection";
+import TagCardsSection from "@/app/components/ManagedIt/sections/TagCardsSection";
+import IconGridSection from "@/app/components/ManagedIt/sections/IconGridSection";
+import ComparisonSection from "@/app/components/ManagedIt/sections/ComparisonSection";
+import TiersSection from "@/app/components/ManagedIt/sections/TiersSection";
+import StepsSection from "@/app/components/ManagedIt/sections/StepsSection";
+import ChecklistsSection from "@/app/components/ManagedIt/sections/ChecklistsSection";
+import TeamSection from "@/app/components/ManagedIt/sections/TeamSection";
+import ReviewsSection from "@/app/components/ManagedIt/sections/ReviewsSection";
+import RelatedSection from "@/app/components/ManagedIt/sections/RelatedSection";
+import FaqBlock from "@/app/components/ManagedIt/sections/FaqBlock";
+import CallbackSection from "@/app/components/ManagedIt/sections/CallbackSection";
+import { itRelocation as page } from "./data";
 
-const data = fillPortfolio(rawData);
-
-// IT Relocation page.
-// Hero buttons point to #services (services grid) and #contact (CTA banner).
+// Sections in the order of data.ts: section(page, i, type) reads entry i and checks its type
 const Index = () => (
   <>
-    <BannerMain bannerData={data.bannerData as BannerData} descstyle="max-w-[62ch]" desktopOverlay />
-    <TrustedBy TrustedbyData={TrustedbyData} />
-    <Overview data={data.overviewData as ITArchitectureData} variant={"defaultBorder"} subtitleClass="max-w-[47ch]" />
-    <div id="services" className="scroll-mt-8">
-      <IconCardGrid data={data.servicesData as IconGridData} gridcount={3} variant={"defaultBorder"} subtitleClass="max-w-[47ch]" />
-    </div>
-    <IconCardGrid data={data.moveTypesData as IconGridData} gridcount={3} iconLeft variant={"defaultBorder"} subtitleClass="max-w-[52ch]" />
-    <CutoverTable data={data.cutoverData as CutoverTableData} variant={"subtitle"} subtitleClass="max-w-[110ch]" />
-    <NumberBox approachData={data.processData as NumberBoxData} variant={"subtitleBorder"} subtitleClass="max-w-[110ch]" />
-    <IndustriesWeServe data={data.useCasesData} variant={"subtitle"} subtitleClass="max-w-[110ch]" />
-    <ChecklistColumns data={data.readinessData as ChecklistColumnsData} variant={"subtitleBorder"} subtitleClass="max-w-[110ch]" />
-    <WhyChooseUsSection data={data.whyData as WhyData} variant={"subtitle"} subtitleClass="max-w-[110ch]" />
-    <Testimonials data={testimonialsData.review} header={data.reviewsHeader} />
-    <TechPartners headerData={data.partnersHeader} variant={"subtitle"} logo={data.partnersLogos} />
-    <div id="contact" className="scroll-mt-8">
-      <ContactCta data={data.ctaData as CtaData} descclass="max-w-[65ch]" sectionspace="pt-[393px] pb-4 md:py-82 2xl:py-[100px] 3xl:py-[135.5px]" />
-    </div>
-    <FaqSection faqHeaderData={data.faqHeaderData} faqData={data.faqHeaderData.faqData} variant={"default"} numberOfListLeft={5} />
+    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: managedItJsonLd(page) }} />
+    <Hero page={page} />
+    <IntroSection s={section(page, 0, "intro")} /> {/* #overview */}
+    <TagCardsSection s={section(page, 1, "tagCards")} /> {/* #services */}
+    <IconGridSection s={section(page, 2, "iconGrid")} /> {/* #relocation-types */}
+    <ComparisonSection s={section(page, 3, "comparison")} /> {/* #comparison */}
+    <TiersSection s={section(page, 4, "tiers")} /> {/* #cutover */}
+    <StepsSection s={section(page, 5, "steps")} /> {/* #how-we-deliver */}
+    <ChecklistsSection s={section(page, 6, "checklists")} /> {/* #readiness */}
+    <TeamSection s={section(page, 7, "team")} /> {/* #team */}
+    <ReviewsSection s={section(page, 8, "reviews")} /> {/* #reviews */}
+    <RelatedSection s={section(page, 9, "related")} /> {/* #related */}
+    <FaqBlock s={section(page, 10, "faq")} /> {/* #faq */}
+    <CallbackSection s={section(page, 11, "callback")} /> {/* #get-a-quote */}
   </>
 );
 

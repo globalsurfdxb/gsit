@@ -123,8 +123,8 @@
           { "name": "Barco", "logo": "/assets/images/crisis-room-av-solutions/partner3.svg" },
           { "name": "Polywall", "logo": "/assets/images/crisis-room-av-solutions/partner1.svg" },
           { "name": "VuWall by Panoptec", "logo": "/assets/images/crisis-room-av-solutions/partner5.svg" },
-          { "name": "Samsung" },
-          { "name": "LG" }
+          { "name": "Samsung", "logo": "/assets/images/partners/samsung.webp" },
+          { "name": "LG", "logo": "/assets/images/partners/lg.webp" }
         ]
       },
       {
@@ -134,17 +134,17 @@
           { "name": "HP Poly", "logo": "/assets/images/crisis-room-av-solutions/partner4.svg" },
           { "name": "Cisco", "logo": "/assets/images/partners/cisco.svg" },
           { "name": "Yealink", "logo": "/assets/images/partners/yealink.svg" },
-          { "name": "AVer" }
+          { "name": "AVer", "logo": "/assets/images/technology-partners/logos/aver.webp" }
         ]
       },
       {
         "title": "Control & Signal Distribution",
         "brands": [
-          { "name": "Crestron" },
-          { "name": "Extron" },
-          { "name": "Q-SYS" },
-          { "name": "AMX" },
-          { "name": "Kramer" }
+          { "name": "Crestron", "logo": "/assets/images/partners/crestron.webp" },
+          { "name": "Extron", "logo": "/assets/images/partners/extron.webp" },
+          { "name": "Q-SYS", "logo": "/assets/images/partners/q-sys.webp" },
+          { "name": "AMX", "logo": "/assets/images/partners/amx.webp" },
+          { "name": "Kramer", "logo": "/assets/images/partners/kramer.webp" }
         ]
       },
       {
@@ -152,9 +152,9 @@
         "brands": [
           { "name": "Shure", "logo": "/assets/images/partners/shure.svg" },
           { "name": "Sennheiser", "logo": "/assets/images/partners/sennheiser.svg" },
-          { "name": "Biamp" },
-          { "name": "QSC", "logo": "/assets/images/partners/qsc.svg" },
-          { "name": "ClearOne", "logo": "/assets/images/partners/clearone.svg" }
+          { "name": "Biamp", "logo": "/assets/images/partners/biamp.webp" },
+          { "name": "QSC", "logo": "/assets/images/partners/qsc.svg" }
+         
         ]
       }
     ]

@@ -12,6 +12,7 @@ import {
   type LucideIcon,
 } from "lucide-react";
 import SectionHeader from "../../common/Heading/SectionHeader";
+import LucideIconByName from "@/app/components/common/LucideIcon";
 
 export interface TeamMemberRole {
   id: string;
@@ -35,6 +36,7 @@ type TeamAccreditationData = Omit<
 
 type TeamAccreditationSectionProps = {
   data: TeamAccreditationData;
+  columns?: 3 | 4; // team cards per row on desktop
 };
 
 const ICON_MAP: Record<string, LucideIcon> = {
@@ -159,7 +161,7 @@ const AccreditationLogos: React.FC<AccreditationLogosProps> = ({
 
 export const TeamAccreditationSection: React.FC<
   TeamAccreditationSectionProps
-> = ({ data }) => {
+> = ({ data, columns = 4 }) => {
   const { header, teams, accreditationSection } = data;
 
   return (
@@ -179,13 +181,16 @@ export const TeamAccreditationSection: React.FC<
         />
 
         {/* Team roles */}
-        <ul className="grid grid-cols-2 gap-x-3 md:gap-x-4 lg:gap-x-6 gap-y-3 md:gap-y-6 sm:grid-cols-2  lg:grid-cols-4 xl:gap-y-[42px] pt-52">
+        {teams.length > 0 && (
+        <ul className={`grid grid-cols-2 gap-x-3 md:gap-x-4 lg:gap-x-6 gap-y-3 md:gap-y-6 sm:grid-cols-2 ${columns === 3 ? "lg:grid-cols-3" : "lg:grid-cols-4"} xl:gap-y-[42px] pt-52`}>
           {teams.map((role) => {
             const Icon = ICON_MAP[role.id];
             return (
               <li key={role.id} className="py-1 sm:p-4 lg:p-6">
                 <div className="mb-4 lg:mb-6 flex h-[40px] w-[40px] lg:h-[58px] lg:w-[58px] items-center justify-center rounded-[8px] bg-[#F4F6FB] text-primary shadow-[0_2px_8px_rgba(17,74,159,0.06)] md:mb-[55px]">
-                  {role.icon ? (
+                  {role.icon && !role.icon.startsWith("/") ? (
+                    <LucideIconByName name={role.icon} strokeWidth={1.4} className="h-8 w-8" />
+                  ) : role.icon ? (
                     <Image
                       src={role.icon}
                       alt=""
@@ -216,6 +221,7 @@ export const TeamAccreditationSection: React.FC<
             );
           })}
         </ul>
+        )}
 
         {/* Key accreditation */}
         <div className="mt-52 p-4 lg:p-6 rounded-[16x] bg-[#FDFDFD]  ">

@@ -8,6 +8,8 @@ export interface PartnerGroupsData {
   subhead: string;
   // Brands without a logo file render as a text wordmark
   groups: { title: string; brands: { name: string; logo?: string }[] }[];
+  // Optional "Certified Engineers" band under the groups: badge images with their names
+  certs?: { title: string; text: string; items: { name: string; image: string }[] };
 }
 
 interface Props {
@@ -30,7 +32,7 @@ export default function PartnerGroups({ data, variant, subtitleClass }: Props) {
                 {g.brands.map((b) => (
                   <div key={b.name} className="grid h-16 place-items-center text-center">
                     {b.logo ? (
-                      <img src={b.logo} alt={b.name} loading="lazy" className="h-auto max-h-14 w-auto max-w-full" />
+                      <img src={b.logo} alt={b.name} loading="lazy" className="h-auto max-h-8 w-auto max-w-[80%] object-contain lg:max-h-10" />
                     ) : (
                       <span className="text-[17px] font-medium tracking-[-0.02em] text-paragraph">{b.name}</span>
                     )}
@@ -40,6 +42,25 @@ export default function PartnerGroups({ data, variant, subtitleClass }: Props) {
             </div>
           ))}
         </div>
+
+        {data.certs && (
+          <div className="mt-6 grid gap-6 rounded-2xl bg-[#F6F6F6] p-5 md:p-7 lg:grid-cols-[minmax(0,1fr)_minmax(0,2fr)] lg:items-center">
+            <div>
+              <h3 className="text-24 font-medium tracking-[-0.03em] text-primary">{data.certs.title}</h3>
+              <p className="mt-2 text-18 text-paragraph">{data.certs.text}</p>
+            </div>
+            <div className="grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-5">
+              {data.certs.items.map((c) => (
+                <div key={c.name} className="flex flex-col items-center gap-2 text-center">
+                  <div className="grid size-20 place-items-center rounded-xl bg-white p-2">
+                    <img src={c.image} alt={`${c.name} badge`} loading="lazy" className="max-h-full max-w-full object-contain" />
+                  </div>
+                  <span className="text-[15px] leading-[1.4] text-paragraph">{c.name}</span>
+                </div>
+              ))}
+            </div>
+          </div>
+        )}
       </div>
     </section>
   );
