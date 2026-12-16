@@ -1,36 +1,69 @@
+/** The five categories new submissions are filed under, and the only ones the admin shows. */
 export const FORM_CATEGORIES = [
   "general_enquiry",
   "product_enquiry",
-  "callback_request",
+  "service_enquiry",
   "demo_request",
-  "consultation_request",
   "job_application",
 ] as const;
 
 export type FormCategory = (typeof FORM_CATEGORIES)[number];
 
+/**
+ * Retired categories. Submissions saved before the restructure keep them as they are;
+ * the admin shows and filters them under the main category given here.
+ */
+export const LEGACY_FORM_CATEGORIES = {
+  callback_request: "service_enquiry",
+  consultation_request: "service_enquiry",
+} as const satisfies Record<string, FormCategory>;
+
+/** A category as saved on a submission: a main one, or a retired one on older records. */
+export type StoredFormCategory = FormCategory | keyof typeof LEGACY_FORM_CATEGORIES;
+
+/** The main category a saved category is shown under. */
+export function mainCategory(category: string): FormCategory {
+  return (LEGACY_FORM_CATEGORIES[category as keyof typeof LEGACY_FORM_CATEGORIES] ?? category) as FormCategory;
+}
+
+/** Every saved category shown under a main category, e.g. service_enquiry → service, callback, consultation. */
+export function storedCategories(category: FormCategory): StoredFormCategory[] {
+  const legacy = (Object.keys(LEGACY_FORM_CATEGORIES) as (keyof typeof LEGACY_FORM_CATEGORIES)[]).filter(
+    (key) => LEGACY_FORM_CATEGORIES[key] === category,
+  );
+  return [category, ...legacy];
+}
+
 export const FORM_KEY_CATEGORIES = {
+  // General: no product or service picked yet
   general_enquiry_popup: "general_enquiry",
   contact_page: "general_enquiry",
   home_enquiry: "general_enquiry",
-  acronis_callback: "callback_request",
+  // Product: vendor, partner, product and store pages
   product_enquiry: "product_enquiry",
   fortinet_tabbed_enquiry: "product_enquiry",
   security_partner_enquiry: "product_enquiry",
   neat_enquiry: "product_enquiry",
-  cctv_amc_enquiry: "consultation_request",
-  cctv_consultation: "consultation_request",
-  barco_demo_request: "demo_request",
-  it_amc_hero_callback: "callback_request",
-  new_office_hero_callback: "callback_request",
-  elv_callback: "callback_request",
-  it_amc_footer_callback: "callback_request",
-  meeting_room_consultation: "consultation_request",
-  it_amc_switching_callback: "callback_request",
+  absen_enquiry: "product_enquiry",
   yealink_quote_request: "product_enquiry",
+  // Service: service pages, including their callback and consultation forms
+  cyber_service_enquiry: "service_enquiry",
+  service_tabbed_enquiry: "service_enquiry",
+  acronis_callback: "service_enquiry",
+  it_amc_hero_callback: "service_enquiry",
+  new_office_hero_callback: "service_enquiry",
+  elv_callback: "service_enquiry",
+  it_amc_footer_callback: "service_enquiry",
+  it_amc_switching_callback: "service_enquiry",
+  meeting_room_consultation: "service_enquiry",
+  cctv_amc_enquiry: "service_enquiry",
+  cctv_consultation: "service_enquiry",
+  cctv_quote_request: "service_enquiry",
+  cabling_enquiry: "service_enquiry",
+  // Demo
+  barco_demo_request: "demo_request",
   yealink_demo_request: "demo_request",
-  cctv_quote_request: "consultation_request",
-  cabling_enquiry: "consultation_request",
+  // Job
   career_application: "job_application",
 } as const satisfies Record<string, FormCategory>;
 
@@ -115,7 +148,8 @@ export function requiredUploadsFor(formKey: string) {
 
 /** Shape of a saved public form submission. */
 export interface FormSubmission {
-  category: FormCategory;
+  /** Older records may hold a retired category; show it with mainCategory(). */
+  category: StoredFormCategory;
   formKey: FormKey;
   /** Full page URL at the time of submission. */
   pageUrl: string;

@@ -36,7 +36,7 @@ const Index = () => (
     <WhyMetrics data={whyData as WhyDataType} variant={"defaultBorder"} subtitleClass="max-w-[52ch]" />
     <FaqSection faqHeaderData={faqHeaderData} faqData={faqHeaderData.faqData} variant={"default"} />
     <div id="start" className="scroll-mt-4">
-      <ExpertRecommendations data={ctaData as ConsultationData} variant="subtitle" subtitleClass="max-w-[60ch]" />
+      <ExpertRecommendations data={ctaData as ConsultationData} variant="subtitle" subtitleClass="max-w-[60ch]" formKey="absen_enquiry" />
     </div>
     <p className="py-2 text-center text-[13px] text-paragraph">{footNote}</p>
   </>

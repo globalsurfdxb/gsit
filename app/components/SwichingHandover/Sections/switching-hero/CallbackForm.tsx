@@ -49,7 +49,7 @@ export default function CallbackForm({ data }: { data: CallbackFormData }) {
 
     try {
       await submitFormElement(form, {
-        category: "callback_request",
+        category: "service_enquiry",
         formKey: "it_amc_switching_callback",
       });
       form.reset();

@@ -662,6 +662,7 @@ export const page: MicrosoftPageData = {
     messageLabel: "Anything else we should know?",
     messagePlaceholder: "Applications, data volumes, deadlines, compliance needs",
     page: "azure-cloud-solutions",
+    formKey: "service_tabbed_enquiry",
     endpoint: "/api/lets-talk",
     submitText: "Send request",
     sendingText: "Sending…",

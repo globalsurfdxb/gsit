@@ -89,8 +89,8 @@ export default function SectionHeader({
       <div
         className={twMerge(
           `pt-4 xl:pt-6.5 flex ${
-            !config.subtitle ? "gap-4 md:gap-6 lg:gap-6" : ""
-          } flex-col lg:flex-row justify-between items-baseline lg:items-center`,
+            !config.subtitle ? "gap-4 md:gap-6 xl:gap-6" : ""
+          } flex-col xl:flex-row justify-between items-baseline xl:items-center`,
           className,
         )}
       >
@@ -104,7 +104,7 @@ export default function SectionHeader({
 
         {!config.subtitle && (
           <p
-            className={`text-18 text-paragraph lg:text-right ${mwClass}`}
+            className={`text-18 text-paragraph xl:text-right ${mwClass}`}
             style={mwStyle}
           >
             {data.subhead}

@@ -344,6 +344,8 @@ export interface CyberSolutionPage {
     formId: string;
     formTitle: string;
     formSub: string;
+    // optional capsule tabs above the "Your details" line, none picked at first; a link built with enquiryHref(value) picks one (BCDR page)
+    tabs?: { value: string; label: string }[];
     select?: { name: string; label: string; options: (string | { label: string; value: string })[]; empty?: string }; // empty: blank first option, e.g. "Select an option"; leave off for a form without one (call center)
     engineer?: string; // who replies, in the line under the button (default "security engineer"), e.g. "network engineer"
     submit: string;

@@ -506,6 +506,7 @@ export const ctaData: EnquiryTabsData = {
   messageLabel: "Anything else we should know?",
   messagePlaceholder: "Location, building stage, fit-out timeline",
   page: "professional-audio-pa-systems",
+  formKey: "service_tabbed_enquiry",
   endpoint: "/api/lets-talk",
   submitText: "Get consultation",
   sendingText: "Sending…",

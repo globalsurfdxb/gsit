@@ -45,31 +45,34 @@ const pageName = (page: CyberSolutionPage) => {
   return crumbs?.itemListElement.at(-1)?.name ?? page.slug;
 };
 
-// Closing enquiry: the page's contact copy on the dark layout, one form type (no tab picker),
+// Closing enquiry: the page's contact copy on the dark layout, one form type (no tab picker) unless the page lists tabs,
 // and the page's own select (devices / mail platform) above the contact fields
 const enquiry = (page: CyberSolutionPage): EnquiryTabsData => {
   const c = page.contact;
   const sel = c.select;
+  const engineer = c.engineer ?? "security engineer";
+  const one = { value: "consultation", label: c.formTitle, title: c.formTitle, pickName: c.formTitle, doneName: "consultation" };
+  // Page tabs (BCDR) share the form title and thank-you line; without them, one hidden tab
+  const tabs = c.tabs?.length ? c.tabs.map((t) => ({ ...one, value: t.value, label: t.label, pickName: t.label })) : [one];
   const selectField = sel && {
     name: sel.name,
     label: sel.label,
     type: "select" as const,
-    show: ["consultation"],
+    show: tabs.map((t) => t.value),
     full: !c.fields?.length, // shares its row with a second select (e.g. hosting on the WAF page)
     ...(sel.empty ? { empty: sel.empty } : { noEmpty: true }),
     options: sel.options,
   };
   const first = sel?.options[0];
-  const engineer = c.engineer ?? "security engineer";
-  const tab = { value: "consultation", label: c.formTitle, title: c.formTitle, pickName: c.formTitle, doneName: "consultation" };
   const shared = {
     legend: "",
-    tabs: [tab],
+    tabs,
+    ...(c.tabs?.length ? { noDefaultTab: true } : {}),
     fields: [...(selectField ? [selectField] : []), ...(c.fields ?? [])],
     initial: !sel || sel.empty || first === undefined ? undefined : { [sel.name]: typeof first === "string" ? first : first.value },
     formSub: c.formSub,
     page: page.slug,
-    formKey: "security_partner_enquiry" as const,
+    formKey: "cyber_service_enquiry" as const,
     hidden: { product_page: pageName(page) },
     endpoint: "/api/lets-talk",
     submitText: c.submit,

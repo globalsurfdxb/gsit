@@ -65,7 +65,7 @@ export default function CablingContactForm({ data }: { data: ContactSectionData 
     try {
       // On success the shared helper sends the visitor to /thank-you.
       await submitFormElement(event.currentTarget, {
-        category: "consultation_request",
+        category: "service_enquiry",
         formKey: "cabling_enquiry",
       });
     } catch (cause) {

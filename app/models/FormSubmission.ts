@@ -1,6 +1,12 @@
 import mongoose, { Schema } from "mongoose";
 import type { FormAnswer, FormAttachment, FormContact, FormNote, FormSubmission as FormSubmissionType } from "@/app/types/formSubmission";
-import { FORM_KEY_CATEGORIES, FORM_NOTE_MAX_LENGTH, FORM_SUBMISSION_STATUSES } from "@/app/types/formSubmission";
+import {
+  FORM_CATEGORIES,
+  FORM_KEY_CATEGORIES,
+  FORM_NOTE_MAX_LENGTH,
+  FORM_SUBMISSION_STATUSES,
+  LEGACY_FORM_CATEGORIES,
+} from "@/app/types/formSubmission";
 
 const FormContactSchema = new Schema<FormContact>(
   {
@@ -46,7 +52,8 @@ const FormSubmissionSchema = new Schema<FormSubmissionType>(
   {
     category: {
       type: String,
-      enum: [...new Set(Object.values(FORM_KEY_CATEGORIES))],
+      // Retired categories stay valid so older records keep theirs unchanged
+      enum: [...FORM_CATEGORIES, ...Object.keys(LEGACY_FORM_CATEGORIES)],
       required: true,
       index: true,
     },

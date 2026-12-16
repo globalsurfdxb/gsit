@@ -131,7 +131,7 @@ export default function BannerWithForm({
     setFieldErrors({});
     try {
       await submitFormSubmission({
-        category: "callback_request",
+        category: "service_enquiry",
         formKey,
         pageUrl: window.location.href,
         contact: { name: values.name, email: values.email, phone: values.phone },

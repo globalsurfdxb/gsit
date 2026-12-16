@@ -1,6 +1,8 @@
 import { NextRequest, NextResponse } from "next/server";
 import { connectDB } from "@/lib/db/connect";
 import FormSubmission from "@/app/models/FormSubmission";
+import { countByMainCategory } from "@/app/lib/form-submission-filters";
+import { mainCategory } from "@/app/types/formSubmission";
 import { verifyAdmin } from "@/lib/utils/verifyAdmin";
 
 export async function GET(request: NextRequest) {
@@ -77,7 +79,7 @@ export async function GET(request: NextRequest) {
     ]);
 
     const statuses = Object.fromEntries(groupedStatuses.map((item) => [item._id, item.count]));
-    const categories = Object.fromEntries(groupedCategories.map((item) => [item._id, item.count]));
+    const categories = countByMainCategory(groupedCategories);
 
     return NextResponse.json({
       total,
@@ -88,7 +90,8 @@ export async function GET(request: NextRequest) {
       timeline: timeline.map((item) => ({ date: item._id, count: item.count })),
       topProducts: topProducts.map((item) => ({ name: item._id, count: item.count })),
       topForms: topForms.map((item) => ({ formKey: item._id, count: item.count })),
-      recent,
+      // Older records with a retired category show under their main one
+      recent: recent.map((item) => ({ ...item, category: mainCategory(String(item.category)) })),
     });
   } catch (error) {
     console.error("Failed to fetch enquiry dashboard summary", error);

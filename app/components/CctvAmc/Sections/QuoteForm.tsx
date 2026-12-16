@@ -57,7 +57,7 @@ export default function QuoteForm({ data, id }: { data: QuoteData; id?: string }
     setErrors({});
     setErrorMessage("");
     try {
-      await submitFormElement(el, { category: "consultation_request", formKey: "cctv_amc_enquiry" });
+      await submitFormElement(el, { category: "service_enquiry", formKey: "cctv_amc_enquiry" });
       el.reset();
       setStatus("sent");
     } catch (cause) {

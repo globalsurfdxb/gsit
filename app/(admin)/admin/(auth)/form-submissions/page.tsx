@@ -9,12 +9,13 @@ import {
   FORM_KEY_CATEGORIES,
   FORM_NOTE_MAX_LENGTH,
   FORM_SUBMISSION_STATUSES,
+  mainCategory,
   type FormCategory,
   type FormKey,
   type FormSubmission,
   type FormSubmissionStatus,
 } from "@/app/types/formSubmission";
-import { describeSubmission, formDefinition, pagePath } from "@/app/lib/form-registry";
+import { describeSubmission, pagePath } from "@/app/lib/form-registry";
 
 type SubmissionRow = Omit<FormSubmission, "submittedAt" | "updatedAt" | "notes"> & {
   _id: string;
@@ -25,9 +26,8 @@ type SubmissionRow = Omit<FormSubmission, "submittedAt" | "updatedAt" | "notes">
 const categoryLabels: Record<FormCategory, string> = {
   general_enquiry: "General enquiry",
   product_enquiry: "Product enquiry",
-  callback_request: "Callback request",
+  service_enquiry: "Service enquiry",
   demo_request: "Demo request",
-  consultation_request: "Consultation request",
   job_application: "Job application",
 };
 
@@ -48,9 +48,8 @@ const statusControlStyles: Record<FormSubmissionStatus, string> = {
 const categoryBadgeStyles: Record<FormCategory, string> = {
   general_enquiry: "bg-slate-50 text-slate-700 ring-slate-200",
   product_enquiry: "bg-blue-50 text-blue-700 ring-blue-200",
-  callback_request: "bg-amber-50 text-amber-800 ring-amber-200",
+  service_enquiry: "bg-indigo-50 text-indigo-700 ring-indigo-200",
   demo_request: "bg-violet-50 text-violet-700 ring-violet-200",
-  consultation_request: "bg-teal-50 text-teal-800 ring-teal-200",
   job_application: "bg-rose-50 text-rose-700 ring-rose-200",
 };
 
@@ -62,14 +61,6 @@ const RANGE_PRESETS = [
   { value: "custom", label: "Custom dates" },
 ] as const;
 
-/** Forms grouped by category, for the Form filter. */
-const formsByCategory = FORM_CATEGORIES.map((category) => ({
-  category,
-  forms: (Object.keys(FORM_KEY_CATEGORIES) as FormKey[])
-    .filter((key) => FORM_KEY_CATEGORIES[key] === category)
-    .map((key) => ({ key, title: formDefinition(key).title }))
-    .sort((a, b) => a.title.localeCompare(b.title)),
-}));
 
 function dayValue(date: Date) {
   return date.toISOString().slice(0, 10);
@@ -415,17 +406,12 @@ export default function FormSubmissionsPage() {
       </div>
 
       <div className="flex flex-wrap items-center gap-3 rounded-xl bg-white p-4 shadow-sm">
+        {/* Main categories only, kept in step with the category tabs above */}
         <label className="flex items-center gap-2 text-sm text-gray-600">
-          Form
-          <select value={formKey} onChange={(event) => { setFormKey(event.target.value); resetPaging(); }} className={inputClass}>
-            <option value="">All forms</option>
-            {formsByCategory
-              .filter((group) => !category || group.category === category)
-              .map((group) => (
-                <optgroup key={group.category} label={categoryLabels[group.category]}>
-                  {group.forms.map((form) => <option key={form.key} value={form.key}>{form.title}</option>)}
-                </optgroup>
-              ))}
+          Category
+          <select value={category} onChange={(event) => chooseCategory(event.target.value)} className={inputClass}>
+            <option value="">All categories</option>
+            {FORM_CATEGORIES.map((value) => <option key={value} value={value}>{categoryLabels[value]}</option>)}
           </select>
         </label>
         <label className="flex items-center gap-2 text-sm text-gray-600">
@@ -583,7 +569,7 @@ export default function FormSubmissionsPage() {
                       {copyError?.field.startsWith(`${row._id}:`) && <p role="alert" className="mt-1 text-xs text-red-600">{copyError.message}</p>}
                     </td>
                     <td className="max-w-65 px-4 py-4">
-                      <span className={`inline-flex rounded-full px-2.5 py-1 text-xs font-medium ring-1 ring-inset ${categoryBadgeStyles[row.category]}`}>{categoryLabels[row.category]}</span>
+                      <span className={`inline-flex rounded-full px-2.5 py-1 text-xs font-medium ring-1 ring-inset ${categoryBadgeStyles[mainCategory(row.category)]}`}>{categoryLabels[mainCategory(row.category)]}</span>
                       <p className="mt-2 font-medium text-gray-900">{view.title}</p>
                       {view.variant && (
                         <span className="mt-1 inline-flex rounded-md border border-amber-200 bg-amber-50 px-2 py-0.5 text-xs font-medium text-amber-800">
@@ -713,8 +699,8 @@ export default function FormSubmissionsPage() {
                     <div className="grid grid-cols-2 divide-x divide-slate-100">
                       <div className="p-4">
                         <p className="text-xs font-medium text-gray-500">Category</p>
-                        <span className={`mt-1.5 inline-flex rounded-full px-2.5 py-1 text-xs font-medium ring-1 ring-inset ${categoryBadgeStyles[selectedSubmission.category]}`}>
-                          {categoryLabels[selectedSubmission.category]}
+                        <span className={`mt-1.5 inline-flex rounded-full px-2.5 py-1 text-xs font-medium ring-1 ring-inset ${categoryBadgeStyles[mainCategory(selectedSubmission.category)]}`}>
+                          {categoryLabels[mainCategory(selectedSubmission.category)]}
                         </span>
                       </div>
                       <div className="p-4">

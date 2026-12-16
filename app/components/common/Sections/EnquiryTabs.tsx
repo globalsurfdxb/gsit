@@ -7,6 +7,7 @@ import HeadingTag from "@/app/components/common/HeadingTag";
 import CustomButton from "@/app/components/common/CustomButton";
 import { useLenis, type LenisContextType } from "@/app/components/common/Layout/LenisProvider";
 import { submitFormElement } from "@/app/lib/form-submissions";
+import { FORM_KEY_CATEGORIES } from "@/app/types/formSubmission";
 import RecaptchaCheckbox from "@/app/components/common/forms/RecaptchaCheckbox";
 import FieldError from "@/app/components/common/forms/FieldError";
 import { fieldErrorsFrom, formErrorMessage, validateContact, validateNumberControls } from "@/app/lib/form-validation";
@@ -57,7 +58,8 @@ function glanceText(g: NonNullable<EnquiryTabsData["glance"]>) {
 
 export default function EnquiryTabs({ data, id = "start" }: { data: EnquiryTabsData; id?: string }) {
   const { scrollTo }: LenisContextType = useLenis();
-  const [tab, setTab] = useState(data.tabs[0].value);
+  const startTab = data.noDefaultTab ? "" : data.tabs[0].value;
+  const [tab, setTab] = useState(startTab);
   const [values, setValues] = useState<Record<string, string>>(data.initial ?? {});
   const [source, setSource] = useState(""); // which button opened the form
   const [errors, setErrors] = useState<Partial<Record<string, string>>>({});
@@ -68,7 +70,8 @@ export default function EnquiryTabs({ data, id = "start" }: { data: EnquiryTabsD
   const formRef = useRef<HTMLFormElement>(null);
   const prefilled = useRef<{ field: string; value: string } | null>(null); // model set by the last button click
 
-  const current = data.tabs.find((t) => t.value === tab)!;
+  // With noDefaultTab and nothing picked yet, the first tab's title and texts stand in
+  const current = data.tabs.find((t) => t.value === tab) ?? data.tabs[0];
   const photo = !!data.image; // background-photo layout
   const labelCls = `${LABEL} ${data.paragraphLabels ? "text-paragraph" : "text-[#111]"}`; // field labels (opt-in #525252)
   // A step is plain text, or a title with its text under it
@@ -172,10 +175,9 @@ export default function EnquiryTabs({ data, id = "start" }: { data: EnquiryTabsD
     setStatus("sending");
     setSubmitError("");
     try {
-      await submitFormElement(form, {
-        category: "product_enquiry",
-        formKey: data.formKey ?? "fortinet_tabbed_enquiry",
-      });
+      const formKey = data.formKey ?? "fortinet_tabbed_enquiry";
+      // The category the server files this form under (service pages: service_enquiry; the rest: product_enquiry)
+      await submitFormElement(form, { category: FORM_KEY_CATEGORIES[formKey], formKey });
       const firstName = (values.name ?? "").trim().split(" ")[0];
       setDoneText(
         `Thank you, ${firstName}. A GS IT ${data.engineer ?? "security engineer"} will review your ${current.doneName} request and contact you at ${values.email}.`,
@@ -195,7 +197,7 @@ export default function EnquiryTabs({ data, id = "start" }: { data: EnquiryTabsD
     setSource("");
     setErrors({});
     setStatus("idle");
-    setTab(data.tabs[0].value);
+    setTab(startTab);
   };
 
   const renderField = (f: EnquiryField) => {
@@ -524,7 +526,8 @@ export default function EnquiryTabs({ data, id = "start" }: { data: EnquiryTabsD
                 <input type="hidden" name="enquiry_type" value={tab} />
               ) : (
               <fieldset className="grid min-w-0 gap-2.5">
-                <legend className={`${labelCls} mb-2.5`}>{data.legend}</legend>
+                {/* An empty legend (cyber pages) is kept for screen readers only */}
+                <legend className={data.legend ? `${labelCls} mb-2.5` : "sr-only"}>{data.legend || "Service"}</legend>
                 <div className="flex flex-wrap gap-2">
                   {data.tabs.map((t) => (
                     <label

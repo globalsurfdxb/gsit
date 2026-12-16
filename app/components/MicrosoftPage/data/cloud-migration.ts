@@ -780,6 +780,7 @@ export const page: MicrosoftPageData = {
     messageLabel: "Servers and core applications",
     messagePlaceholder: "List your servers and key business applications, or anything else we should know",
     page: "cloud-migration",
+    formKey: "service_tabbed_enquiry",
     endpoint: "/api/lets-talk",
     submitText: "Request a migration assessment",
     sendingText: "Sending…",

@@ -1,7 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
 import { connectDB } from "@/lib/db/connect";
 import FormSubmission from "@/app/models/FormSubmission";
-import { submissionFilterFromParams } from "@/app/lib/form-submission-filters";
+import { countByMainCategory, submissionFilterFromParams } from "@/app/lib/form-submission-filters";
 import { verifyAdmin } from "@/lib/utils/verifyAdmin";
 
 export async function GET(request: NextRequest) {
@@ -37,7 +37,7 @@ export async function GET(request: NextRequest) {
       total,
       page,
       totalPages: Math.max(Math.ceil(total / limit), 1),
-      categoryCounts: Object.fromEntries(categoryCounts.map((item) => [item._id, item.count])),
+      categoryCounts: countByMainCategory(categoryCounts),
     });
   } catch (error) {
     console.error("Failed to fetch form submissions", error);
