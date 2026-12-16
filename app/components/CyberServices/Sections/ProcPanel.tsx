@@ -38,6 +38,7 @@ export default function ProcPanel({ data, flush }: { data: ProcData; flush?: boo
               <CustomButton
                 key={b.text}
                 text={b.text}
+                shortText={b.shortText}
                 icon="ArrowRight"
                 bgButton={b.outline ? "bg-white" : "bg-primary"}
                 dark={!b.outline}

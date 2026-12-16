@@ -11,7 +11,7 @@ interface Props {
   title: string;
   text: string;
   checks: string[];
-  button?: LinkItem; // optional action under the text
+  button?: LinkItem & { shortText?: string }; // optional action under the text; shortText: shown instead when the text would wrap
   imagePosition?: string; // optional focal point of the photo, e.g. "66% 50%" (default: centre)
   subtitleClass?: string; // width of the section description (default max-w-[52ch])
 }
@@ -32,7 +32,7 @@ export default function Platform({ id, head, image, title, text, checks, button,
               <p className="mt-4 text-[16px] leading-[1.625] text-paragraph 3xl:text-[18px]">{text}</p>
               {button && (
                 <div className="mt-6">
-                  <CustomButton text={button.text} href={button.href} dark icon="/assets/images/icons/fullarrow.svg" />
+                  <CustomButton text={button.text} shortText={button.shortText} href={button.href} dark icon="/assets/images/icons/fullarrow.svg" />
                 </div>
               )}
             </div>

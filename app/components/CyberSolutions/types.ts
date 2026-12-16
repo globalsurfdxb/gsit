@@ -183,7 +183,7 @@ export interface ServiceRow {
   title: string;
   paragraphs: string[];
   note?: { label: string; text: string }; // e.g. "Best for: …"
-  button: LinkItem;
+  button: LinkItem & { shortText?: string }; // shortText: shown instead of text when text would wrap in the button
   list?: { title: string; text: string }[]; // ticked items with a title and a line
   checks?: string[]; // plain checklist instead of the list
 }
@@ -233,7 +233,7 @@ export type Section =
   // Large figure card beside four reasons
   | (Base & { type: "why"; lead: { value: string; title: string; text: string }; items: IconItem[] })
   // Photo beside a checklist panel; button: optional action under the text (e.g. "Book a backup assessment")
-  | (Base & { type: "platform"; image: Img; title: string; text: string; checks: string[]; button?: LinkItem; imagePosition?: string })
+  | (Base & { type: "platform"; image: Img; title: string; text: string; checks: string[]; button?: LinkItem & { shortText?: string }; imagePosition?: string })
   // Red-tagged risk cards with a "How we stop it" line (RiskCards; data protection pages)
   | (Base & { type: "risks"; items: RiskItem[] })
   // Photo beside a panel per service: title, text, button, then a two-column list of titled items or a checklist (ServiceRows)

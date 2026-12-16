@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, Fragment } from "react";
+import { useState, useRef, useLayoutEffect, Fragment } from "react";
 import Link from "next/link";
 import { ArrowRight, CornerRightDown } from "lucide-react";  
 import { useLenis, type LenisContextType } from "@/app/components/common/Layout/LenisProvider";
@@ -18,6 +18,63 @@ interface ButtonProps {
   boxShadow?: string;
   leadingIcon?: string; // lucide icon name shown before the text, e.g. "Phone"
   keepCase?: boolean; // keep the text exactly as given (no capital first letter), e.g. an email address
+  // Optional shorter label, shown only when the full text would wrap onto a second line inside the button
+  // (measured on the real width, so it works at any screen size). Left off: the button behaves as before.
+  // Measures against the button's parent, so give the button a wrapper of its own (not a row shared with other buttons).
+  shortText?: string;
+}
+
+// Decides whether the full label fits on one line in the button; re-checks when the button resizes or the font loads.
+// Returns false (full text) on the server, so the HTML and crawlers always get the full label.
+function useFitsOneLine(enabled: boolean) {
+  const linkRef = useRef<HTMLAnchorElement>(null);
+  const labelRef = useRef<HTMLSpanElement>(null);
+  const measureRef = useRef<HTMLSpanElement>(null);
+  const [useShort, setUseShort] = useState(false);
+  const [measured, setMeasured] = useState(false);
+
+  useLayoutEffect(() => {
+    if (!enabled) return;
+    const link = linkRef.current;
+    const label = labelRef.current;
+    const measure = measureRef.current;
+    if (!link || !label || !measure) return;
+
+    const parent = link.parentElement;
+    if (!parent) return;
+
+    const check = () => {
+      const cs = getComputedStyle(link);
+      const ps = getComputedStyle(parent);
+      // Width the button can grow to: its parent's content box. Not the button's own width: from md the button is
+      // w-fit, so it shrinks to the short label and would never show the full one again.
+      const room = parent.clientWidth - parseFloat(ps.paddingLeft) - parseFloat(ps.paddingRight);
+      // width left for the label: that room minus the button's border, padding, other in-flow items (icons) and gaps
+      let avail =
+        room -
+        (link.offsetWidth - link.clientWidth) -
+        parseFloat(cs.paddingLeft) -
+        parseFloat(cs.paddingRight);
+      const flowItems = Array.from(link.children).filter(
+        (el) => el !== measure && getComputedStyle(el).position !== "absolute" && getComputedStyle(el).display !== "none"
+      );
+      flowItems.forEach((el) => {
+        if (el !== label) avail -= (el as HTMLElement).offsetWidth;
+      });
+      avail -= (parseFloat(cs.columnGap) || 0) * Math.max(flowItems.length - 1, 0);
+      // 1px tolerance for sub-pixel rounding
+      setUseShort(measure.getBoundingClientRect().width > avail + 1);
+      setMeasured(true);
+    };
+
+    check();
+    const ro = new ResizeObserver(check);
+    ro.observe(parent);
+    document.fonts?.ready.then(check);
+    return () => ro.disconnect();
+  }, [enabled]);
+
+  return { linkRef, labelRef, measureRef, useShort: enabled && useShort, measured };
 }
 
 function parseUppercaseTags(text: string) {
@@ -48,8 +105,13 @@ export default function CustomButton({
   hoverBg = "",
   className,
   boxShadow,
+  shortText,
 }: ButtonProps) {
-  const [isPressed, setIsPressed] = useState(false); 
+  const [isPressed, setIsPressed] = useState(false);
+  const { linkRef, labelRef, measureRef, useShort, measured } = useFitsOneLine(!!shortText);
+  // type only (size, weight, leading): shared by the label and its invisible measuring copy
+  const labelType = `${keepCase ? "" : "first-letter:uppercase"} btntext text-18 !leading-[1] lg:!leading-[1.445] font-[500] lg:font-light`;
+  const labelText = `${labelType} relative z-10 transition-colors duration-300`;
   const { scrollTo }: LenisContextType = useLenis();
   const IncomingIcon = hoverScroll ? CornerRightDown : ArrowRight;
 
@@ -69,6 +131,7 @@ export default function CustomButton({
 
   return (
     <Link
+      ref={linkRef}
       href={href}
       onClick={handleClick}
       onTouchStart={() => setIsPressed(true)}
@@ -102,9 +165,33 @@ export default function CustomButton({
       />
 
       {leadingIcon && <LucideIcon name={leadingIcon} className="relative z-10 size-5 shrink-0" strokeWidth={1} />}
-      <span className={`${keepCase ? "" : "first-letter:uppercase"} relative z-10 transition-colors duration-300 btntext text-18 !leading-[1] lg:!leading-[1.445] font-[500] lg:font-light`}>
-        {parseUppercaseTags(text)}
-      </span>
+      {shortText ? (
+        <>
+          {/* Invisible copy of the full label on one line: its width tells whether the full label fits */}
+          <span ref={measureRef} aria-hidden="true" className={`${labelType} invisible pointer-events-none absolute left-0 top-0 whitespace-nowrap`}>
+            {parseUppercaseTags(text)}
+          </span>
+          {/* Until measured: one line, clipped (no two-line button that then jumps, so no layout shift).
+              Short label shown: screen readers still get the full text. */}
+          <span
+            ref={labelRef}
+            className={`${labelText} min-w-0 ${measured ? "" : "overflow-hidden text-ellipsis whitespace-nowrap"}`}
+          >
+            {useShort ? (
+              <>
+                <span aria-hidden="true">{parseUppercaseTags(shortText)}</span>
+                <span className="sr-only">{text.replace(/<\/?uppercase>/g, "")}</span>
+              </>
+            ) : (
+              parseUppercaseTags(text)
+            )}
+          </span>
+        </>
+      ) : (
+        <span className={labelText}>
+          {parseUppercaseTags(text)}
+        </span>
+      )}
 
       {icon && (
         <span className="relative z-10 min-w-6 h-6 overflow-hidden">

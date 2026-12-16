@@ -22,6 +22,7 @@ export interface Btn {
   text: string;
   href: string;
   outline: boolean;
+  shortText?: string; // shown instead of text when text would wrap in the button (ProcPanel)
 }
 
 // Image beside a call-to-action panel with buttons and a checklist

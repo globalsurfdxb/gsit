@@ -541,6 +541,7 @@
         "buttons": [
           {
             "text": "Book a Remote Access Review",
+            "shortText": "Book a Review",
             "href": "#ia-quote",
             "outline": false
           }

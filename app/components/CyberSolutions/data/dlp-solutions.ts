@@ -217,7 +217,7 @@ export const dlpSolutions: CyberSolutionPage = {
       imagePosition: "66% 50%",
       title: "What a DLP policy can do",
       text: "Depending on the configured policy, the platform can block a transfer, restrict it, send an alert or ask for approval before sensitive data leaves the business. Every action is recorded, so your team can review events and show auditors how data is handled.",
-      button: { text: "Book your data risk audit", href: FORM },
+      button: { text: "Book your data risk audit", shortText: "Book a risk audit", href: FORM },
       checks: [
         "Protects client records, financial details, IDs & confidential files",
         "Covers endpoints, email, cloud & SaaS apps and network traffic",

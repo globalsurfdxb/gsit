@@ -296,7 +296,7 @@ export const backupAsAService: CyberSolutionPage = {
       image: { src: `${IMG}/baas-overview.webp`, alt: "Business user transferring files to a cloud backup from a laptop", width: 1000, height: 639 },
       title: "RPO & RTO, agreed for every workload",
       text: "The Recovery Point Objective (RPO) is the maximum amount of recent data you can afford to lose; it decides how often backups run. The Recovery Time Objective (RTO) is the target time to restore access; it decides which restore options you need. We confirm both during onboarding and document them in your service agreement.",
-      button: { text: "Book a backup assessment", href: FORM },
+      button: { text: "Book a backup assessment", shortText: "Book an assessment", href: FORM },
       checks: [
         "Targets set per workload, not one size for all",
         "Backup frequency matched to your RPO",

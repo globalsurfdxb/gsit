@@ -30,7 +30,7 @@ export default function ServiceRows({ items }: { items: ServiceRow[] }) {
                 )}
               </div>
               <div>
-                <CustomButton text={s.button.text} href={s.button.href} dark icon="/assets/images/icons/fullarrow.svg" />
+                <CustomButton text={s.button.text} shortText={s.button.shortText} href={s.button.href} dark icon="/assets/images/icons/fullarrow.svg" />
               </div>
             </div>
             {s.list && (

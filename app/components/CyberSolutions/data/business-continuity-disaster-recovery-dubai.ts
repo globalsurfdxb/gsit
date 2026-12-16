@@ -283,7 +283,8 @@ export const businessContinuityDisasterRecovery: CyberSolutionPage = {
             "A business continuity plan tells your team how to keep essential work going during a disruption. We identify your critical business functions, assess operational risks and put clear procedures in place.",
           ],
           button: {
-            text: "Discuss your requirements",
+            text: "Discuss your business continuity requirements",
+            shortText: "Get a consultation",
             href: FORM,
           },
           list: [
@@ -321,7 +322,11 @@ export const businessContinuityDisasterRecovery: CyberSolutionPage = {
           paragraphs: [
             "Disaster recovery gets your critical IT systems, applications and data back after an infrastructure failure, cyber incident or other disruption. GS IT designs and implements recovery across on-premises, cloud and hybrid environments.",
           ],
-          button: { text: "Explore disaster recovery solutions", href: FORM },
+          button: {
+            text: "Explore disaster recovery solutions",
+            shortText: "Get a consultation",
+            href: FORM,
+          },
           list: [
             {
               title: "Cloud & Hybrid Disaster Recovery",
@@ -360,7 +365,11 @@ export const businessContinuityDisasterRecovery: CyberSolutionPage = {
             label: "Best for:",
             text: "Businesses that want a managed approach to IT disaster recovery, especially those with limited in-house recovery infrastructure or staff.",
           },
-          button: { text: "Get a DRaaS consultation", href: FORM },
+          button: {
+            text: "Get a DRaaS consultation",
+            shortText: "Get a consultation",
+            href: FORM,
+          },
           checks: [
             "Recovery environment planning & setup",
             "Workload replication",

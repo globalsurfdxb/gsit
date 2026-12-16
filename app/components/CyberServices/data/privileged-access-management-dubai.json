@@ -625,6 +625,7 @@
         "buttons": [
           {
             "text": "Book a Privileged Access Review",
+            "shortText": "Book a Review",
             "href": "#ia-quote",
             "outline": false
           }
