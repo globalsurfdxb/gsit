@@ -2,7 +2,7 @@
 // Images: public/assets/images/business-continuity-disaster-recovery-dubai. Icons: lucide names where lucide has the same icon, otherwise the design's SVG.
 import type { CyberSolutionPage } from "../types";
 import { SITE } from "@/app/components/common/site";
-import { contactData } from "@/app/components/common/data";
+import { contactData, portfolioData } from "@/app/components/common/data";
 
 const SLUG = "business-continuity-disaster-recovery-dubai";
 const IMG = `/assets/images/${SLUG}`;
@@ -54,7 +54,10 @@ export const businessContinuityDisasterRecovery: CyberSolutionPage = {
       { text: "Explore our services", href: "#offer", outline: true },
     ],
     points: [
-      { value: "13+ Years", desc: "IT & Security Services Across the UAE" },
+      {
+        value: `${portfolioData.years}+ Years`,
+        desc: "IT & Security Services Across the UAE",
+      },
       {
         value: "BCP + DR",
         desc: "Continuity Planning & IT Recovery, One Team",
@@ -63,7 +66,7 @@ export const businessContinuityDisasterRecovery: CyberSolutionPage = {
       { value: "Tested", desc: "Recovery Tests & Continuity Exercises" },
     ],
     image: {
-      src: `${IMG}/mobile-bnr.webp`,
+      src: `${IMG}/bcdr-hero.webp`,
       alt: HERO_ALT,
       width: 1672,
       height: 941,

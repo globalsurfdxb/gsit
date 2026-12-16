@@ -79,7 +79,7 @@ export default function SectionHeader({
           as={config.headingAs}
           highlightLast={data.highlightLast}
           highlight_first={data.highlight_first}
-          text={data.heading} 
+          text={data.heading}
           className={'text-heading'}
         />
 

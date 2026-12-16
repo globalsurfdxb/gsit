@@ -1,3 +1,4 @@
+import { portfolioData } from "@/app/components/common/data";
  
 export const bannerData = {
   tag: "Cyber Security Solutions in Dubai & UAE ",
@@ -9,7 +10,7 @@ export const bannerData = {
   points:[
    { value:"100+", desc:"Cybersecurity solutions deployed"},
    { value:"25+", desc:"Certified security engineers"},
-   { value:"15+", desc:"Years securing UAE businesses"},
+   { value:`${portfolioData.years}+`, desc:"Years securing UAE businesses"},
    { value:"24/7", desc:"Monitoring & threat response"}
   ],
   buttons: [

@@ -397,7 +397,7 @@ export default function EnquiryTabs({ data, id = "start" }: { data: EnquiryTabsD
               {/* Large step numbers, then the note above a rule and a plain glance line */}
               <ol className="mt-4 grid max-w-[46ch] list-none gap-5 p-0">
                 {data.steps.map((step, i) => (
-                  <li key={i} className="grid grid-cols-[auto_1fr] items-baseline gap-3 text-18 text-primary">
+                  <li key={i} className="grid grid-cols-[auto_1fr] items-center gap-3 text-18 text-primary">
                     <b className="text-[24px] font-normal">{String(i + 1).padStart(2, "0")}</b>
                     {typeof step === "string" ? (
                       <span>{step}</span>

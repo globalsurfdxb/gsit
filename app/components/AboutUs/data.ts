@@ -1,3 +1,4 @@
+import { portfolioData } from "@/app/components/common/data";
 // Add this export to your page's data.ts
 export const aboutIntroData = {
   tag: "About GS IT · Since 2013 · Dubai, UAE",
@@ -120,7 +121,7 @@ export const clientsData = {
   stats: [
     { value: "98%", label: "of clients stay with us" },
     { value: "4.8/5", label: "Google rating", icon: "/assets/images/about/google.svg" },
-    { value: "14+ years", label: "of clients stay with us" },
+    { value: `${portfolioData.years}+ years`, label: "of clients stay with us" },
   ],
   logos: [
     { src: "/assets/images/about/dubai-municipality.svg", alt: "Dubai Municipality", width: 190, height: 107 },

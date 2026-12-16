@@ -18,6 +18,7 @@ export interface ButtonItem {
   href: string;
   hoverBg?: string; // hover fill in place of the default, e.g. "bg-white/10" for an outline button on a dark photo
   leadingIcon?: string; // lucide icon name shown before the text, e.g. "Phone" on a call button
+  shortText?: string; // optional shorter label, shown only when the full text would wrap (stacked mobile buttons)
 }
 export interface PointsItem {
   value?: string;
@@ -453,6 +454,7 @@ export default function BannerMain({
                       <CustomButton
                         key={i}
                         text={btn.text}
+                        shortText={btn.shortText}
                         icon={btn.icon}
                         bgButton={btn.bgButton}
                         dark={btn.dark}
