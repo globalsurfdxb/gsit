@@ -4,18 +4,14 @@ import { connectDB } from "@/lib/db/connect";
 import FormSubmission from "@/app/models/FormSubmission";
 import {
   FORM_KEY_CATEGORIES,
-  FORM_UPLOAD_MAX_BYTES,
-  FORM_UPLOAD_MAX_FILES,
   FORM_UPLOAD_MAX_TOTAL_BYTES,
   type CreateFormSubmissionInput,
   type FormAnswer,
   type FormAttachment,
-  requiredUploadsFor,
-  uploadExtensionsFor,
 } from "@/app/types/formSubmission";
 import { OPTIONAL_PHONE_FORM_KEYS, validateContact, validateNumericAnswers } from "@/app/lib/form-validation";
 import { uploadToDropbox } from "@/lib/utils/connectDropbox";
-import { fileMatchesExtension } from "@/app/lib/file-signature";
+import { uploadErrors } from "@/app/lib/upload-validation";
 import { clientIp, hitRateLimit, tooManyRequests } from "@/app/lib/rate-limit";
 import { RECAPTCHA_HEADER } from "@/app/lib/recaptcha";
 import { verifyRecaptcha } from "@/app/lib/recaptcha-server";
@@ -57,35 +53,6 @@ async function readBody(request: NextRequest): Promise<{ body: RequestBody; uplo
     uploads.push({ field, label: cleanString(item?.label, 200) || field, file });
   }
   return { body, uploads };
-}
-
-async function uploadErrors(uploads: UploadInput[], formKey: string) {
-  const errors: Record<string, string> = {};
-  for (const { field, message } of requiredUploadsFor(formKey)) {
-    if (!uploads.some((upload) => upload.field === field)) errors[field] = message;
-  }
-  if (Object.keys(errors).length > 0) return errors;
-  const extensions = uploadExtensionsFor(formKey);
-  if (uploads.length > FORM_UPLOAD_MAX_FILES) {
-    errors[uploads[0].field] = `Attach up to ${FORM_UPLOAD_MAX_FILES} files.`;
-    return errors;
-  }
-  for (const { field, file } of uploads) {
-    const extension = file.name.split(".").pop()?.toLowerCase() ?? "";
-    if (!extensions.includes(extension)) {
-      errors[field] = `Upload a ${extensions.map((item) => item.toUpperCase()).join(", ")} file.`;
-    } else if (file.size === 0 || file.size > FORM_UPLOAD_MAX_BYTES) {
-      errors[field] = `Files must be ${FORM_UPLOAD_MAX_BYTES / (1024 * 1024)} MB or smaller.`;
-    } else if (!(await fileMatchesExtension(file, extension))) {
-      errors[field] = `This file does not look like a real ${extension.toUpperCase()} file. Please save or export it again and re-upload.`;
-    }
-  }
-  const total = uploads.reduce((sum, { file }) => sum + file.size, 0);
-  if (Object.keys(errors).length === 0 && total > FORM_UPLOAD_MAX_TOTAL_BYTES) {
-    errors[uploads[uploads.length - 1].field] =
-      `Attached files must be ${FORM_UPLOAD_MAX_TOTAL_BYTES / (1024 * 1024)} MB or smaller in total.`;
-  }
-  return errors;
 }
 
 function safeFileName(name: string) {

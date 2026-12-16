@@ -2,13 +2,13 @@ import FooterCta from "@/app/components/common/Banner/FooterCta";
 import Anchor from "./Anchor";
 import type { SectionOf } from "./pick";
 
-export default function CtaSection({ s }: { s: SectionOf<"cta"> }) {
+export default function CtaSection({ s, w = "max-w-[52ch]" }: { s: SectionOf<"cta">; w?: string }) {
   return (
     <Anchor id={s.id}>
       <FooterCta
         data={{
-          backgroundImage: "/assets/images/cybersecurity/cta.jpeg",
-          mobbanner: "/assets/images/cybersecurity/mobcta.jpg",
+          backgroundImage: s.image || "/assets/images/cybersecurity/cta.jpeg",
+          mobbanner: s.mobImage || s.image || "/assets/images/cybersecurity/mobcta.jpg",
           tag: s.tag,
           heading: s.heading,
           highlightLast: s.highlightLast,

@@ -30,8 +30,8 @@ export default function ProviderCards({ data }: { data: Data }) {
             <h3 className="text-[20px] font-medium leading-[1.35] tracking-[-0.02em] text-[#2e2e2e]">{c.title}</h3>
             {c.sub && <p className="-mt-1.5 text-[14px] text-paragraph">{c.sub}</p>}
             {c.blocks.map((b) => (
-              <div key={b.label}>
-                <b className="mb-1.5 block text-[13px] font-semibold uppercase tracking-[0.05em] text-primary">{b.label}</b>
+              <div key={b.label ?? b.text}>
+                {b.label && <b className="mb-1.5 block text-[13px] font-semibold uppercase tracking-[0.05em] text-primary">{b.label}</b>}
                 <p className="text-[15px] leading-[1.55] text-paragraph 3xl:text-16">{b.text}</p>
               </div>
             ))}

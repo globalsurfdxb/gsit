@@ -1,4 +1,5 @@
-import Image from "next/image"; 
+import Image from "next/image";
+import type { CSSProperties } from "react";
 import HeadingTag from "@/app/components/common/HeadingTag";
 import CustomButton from "@/app/components/common/CustomButton";
 import LucideIcon from "@/app/components/common/LucideIcon";
@@ -78,15 +79,11 @@ const gridStyle = {
   background: "linear-gradient(180deg, rgba(17, 74, 159, 0) 37.63%, rgb(17 74 159 / 24%) 80.85%, rgb(17 74 159 / 0%) 95.07%)",
 };
 
-export default function AboutIntro({
-  data,
-  variant = "subtitleBorder",
-  subtitleClass = "max-w-[940px] !text-paragraphlte 3xl:!text-[22px] 3xl:!leading-[32px]",
-}: AboutIntroProps) {
+export default function AboutIntro({ data }: AboutIntroProps) {
   return (
     <section className="bg-white py-82 rounded-2xl">
       <div className="container">
-        <div className="grid grid-cols-1 lg:grid-cols-[minmax(0,1.5fr)_minmax(0,1fr)] items-center gap-10 3xl:gap-[57.82px]">
+        <div className="grid grid-cols-1 lg:grid-cols-[minmax(0,942fr)_minmax(0,620fr)] items-center gap-10 3xl:gap-[57.82px]">
           {/* Content */}
           <div>
             <div className="">
@@ -109,16 +106,16 @@ export default function AboutIntro({
             <div className="mt-6  flex flex-wrap items-center gap-x-6 gap-y-3">
               <ul className="flex flex-wrap gap-x-4 gap-y-1">
                 {data.services.map((service) => (
-                  <li key={service} className="text-16 font-medium text-primary">
+                  <li key={service} className="text-18-medium text-primary">
                     {service}
                   </li>
                 ))}
               </ul>
 
-              <span className="hidden sm:block w-px h-8 bg-[#D3D3D3]" aria-hidden="true" />
+              <span className="hidden sm:block w-px self-stretch bg-[#D3D3D3]" aria-hidden="true" />
 
-              <p className="flex items-center gap-2.5 text-16 font-medium text-primary">
-                <LucideIcon name={data.badge.icon} className="w-6 h-6 shrink-0" strokeWidth={1} />
+              <p className="flex items-center gap-2 text-16 leading-4 font-semibold capitalize text-primary">
+                <LucideIcon name={data.badge.icon} className="w-6 h-6 shrink-0" strokeWidth={1.5} />
                 {data.badge.text}
               </p>
             </div>
@@ -131,7 +128,7 @@ export default function AboutIntro({
           {/* Team collage */}
           <div className="relative" role="img" aria-label="The GS IT team">
             <div className="grid grid-cols-3 sm:grid-cols-4 gap-2.5 lg:gap-3 3xl:gap-x-5 3xl:gap-y-4">
-              {data.team.map((src) => (
+              {data.team.map((src, i) => (
                 <div key={src} className="relative aspect-[139/137] overflow-hidden" style={tileStyle}>
                   {/* <div className="pointer-events-none absolute  w-full h-full " style={gridStyle} aria-hidden="true" /> */}
                   <div className="pointer-events-none absolute w-full h-full" style={gridblueStyle} aria-hidden="true" />
@@ -139,8 +136,9 @@ export default function AboutIntro({
                     src={src}
                     alt=""
                     fill
-                    sizes="(min-width: 1024px) 140px, (min-width: 640px) 25vw, 33vw"
-                    className="object-cover object-bottom"
+                    priority={i < 4}
+                    sizes="(min-width: 1715px) 139px, (min-width: 1024px) 10vw, 25vw"
+                    className="object-cover"
                   />
                   <div className="pointer-events-none absolute " style={overlayStyle} aria-hidden="true" />
                   <div className="pointer-events-none absolute " style={overlayBlur} aria-hidden="true" />

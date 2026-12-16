@@ -167,6 +167,28 @@ export type Extra =
       rule?: string;
     };
 
+// Risk card: the line under the rule can carry bold phrases (Rich, phrase without href)
+export interface RiskItem {
+  icon: string;
+  title: string;
+  text: string;
+  fix?: { label: string; text: string | Rich };
+}
+
+// Partner tile: a logo, or a brand name in text when there is no logo; href links the tile to the partner page
+export type PartnerTile = (Img | { text: string }) & { href?: string };
+
+// One service on the "services" section
+export interface ServiceRow {
+  image: Img;
+  title: string;
+  paragraphs: string[];
+  note?: { label: string; text: string }; // e.g. "Best for: …"
+  button: LinkItem & { shortText?: string }; // shortText: shown instead of text when text would wrap in the button
+  list?: { title: string; text: string }[]; // ticked items with a title and a line
+  checks?: string[]; // plain checklist instead of the list
+}
+
 interface Base {
   id?: string;
   head: Head;
@@ -184,7 +206,8 @@ export type Section =
   // Heading over a wide photo, then paragraphs and a note
   | (Base & { type: "intro"; image: Img; paragraphs: string[]; note?: string; layout?: "split" })
   // Icon cards (IconCardGrid). devices: five to a row
-  | (Base & { type: "cards"; variant: "risks" | "caps" | "threats" | "devices" | "roles"; items: IconItem[] })
+  // note: optional line under the grid (e.g. "Feature availability depends on …")
+  | (Base & { type: "cards"; variant: "risks" | "caps" | "threats" | "devices" | "roles"; items: IconItem[]; note?: string })
   // Comparison table with the first value column highlighted
   | (Base & {
       type: "compare";
@@ -192,14 +215,15 @@ export type Section =
       label: string;
       columns: { label: string; short?: string; badge?: string; href?: string }[]; // short: name above each value on phones
       rows: { label: string; values: CompareCell[] }[];
-      highlight?: number; // value column on the navy panel (default: the first)
-      overlap?: { title: string; items: string[] };
+      highlight?: number; // value column on the navy panel (default 0); -1: no highlighted column
+      overlap?: { title: string; items: (string | Rich)[] }; // Rich: a line with linked or bold phrases
     })
   
   | (Base & { type: "steps"; items: { number: string; title: string; description: string }[] })
   // Threat cards around a dark "Our Solution" card
   | (Base & {
       type: "bento";
+      risk?: boolean; // optional: red "Risk 01" tags and icons on the light tiles, like the risk cards (device encryption)
       items: (
         | { icon: string; tag: string; title: string; text: string; fix: { label: string; text: string }; dark?: boolean }
         | { icon: string; tag: string; solution: true; title: string; muted: string; text: string; list: string[]; dark?: boolean }
@@ -209,8 +233,22 @@ export type Section =
   | (Base & { type: "stats"; items: { value: string; label: string; source: string; dark?: boolean }[] })
   // Large figure card beside four reasons
   | (Base & { type: "why"; lead: { value: string; title: string; text: string }; items: IconItem[] })
-  // Photo beside a checklist panel
-  | (Base & { type: "platform"; image: Img; title: string; text: string; checks: string[] })
+  // Photo beside a checklist panel; button: optional action under the text (e.g. "Book a backup assessment")
+  | (Base & { type: "platform"; image: Img; title: string; text: string; checks: string[]; button?: LinkItem & { shortText?: string }; imagePosition?: string })
+  // Red-tagged risk cards with a "How we stop it" line (RiskCards; data protection pages)
+  | (Base & { type: "risks"; items: RiskItem[] })
+  // Photo beside a panel per service: title, text, button, then a two-column list of titled items or a checklist (ServiceRows)
+  | (Base & { type: "services"; items: ServiceRow[] })
+  // Audience cards, five to a row on wide screens; dark: the navy lead card (AudienceCards)
+  | (Base & { type: "audience"; items: (IconItem & { dark?: boolean })[]; columns?: 4 }) // columns 4: four cards (device encryption types), 1 → 2 (640px) → 4 (1280px)
+  // "Why GS IT" cards on a light tint, dark: the navy lead card (RoleCards; data protection pages)
+  | (Base & { type: "roles"; items: (IconItem & { dark?: boolean })[] })
+  // Brand logos in dashed tiles under a section heading, then optional partner page links (PartnerTiles)
+  | (Base & { type: "partners"; logos: PartnerTile[]; links?: { title: string; text: string; href: string }[] })
+  // Numbered channel cards joined by a dashed line (FlowCards)
+  | (Base & { type: "flow"; items: { icon: string; title: string; text: string }[] })
+  // Photo link cards to related service pages (RelatedCards)
+  | (Base & { type: "related"; items: { href: string; image: string; title: string; text: string }[] })
   // Call-to-action panel with a checklist
   | {
       type: "cta";
@@ -221,6 +259,8 @@ export type Section =
       text: string;
       button: LinkItem;
       checks: string[];
+      image?: string; // optional background photo; empty or left off: the shared cybersecurity photo
+      mobImage?: string; // optional phone photo; default: image, else the shared phone photo
     }
   | (Base & {
       type: "faq";
@@ -245,7 +285,7 @@ export type Section =
   // Definition: a bold lead, paragraphs, label / value facts and a diagram
   | (Base & { type: "what"; lead: { strong: string; text?: string }; paragraphs: string[]; facts?: { label: string; text: string }[]; diagram?: "ngfw" | "cloud" })
   // Option, brand or comparison cards, optionally in titled groups
-  | (Base & { type: "choices"; columns?: 2 | 3 | 4 | 5; groups: { title?: string; items: Choice[] }[] })
+  | (Base & { type: "choices"; columns?: 2 | 3 | 4 | 5; photo?: boolean /* 16:9 photo cards with a plain number (BaaS) */; groups: { title?: string; items: Choice[] }[] })
   // Ticked list beside a navy table of what a quote is made of
   | (Base & {
       type: "quote";
@@ -292,7 +332,9 @@ export interface CyberSolutionPage {
     points: { value: string; desc: string }[];
     image: Img;
     mobileImage?: string; // hero photo on phones (default: image)
+    mobbanner?: string; // same as mobileImage (pages from main use this name)
   };
+  subheadClass?: string; // width of every section description, e.g. "max-w-[46ch]" (default max-w-[52ch]; the FAQ keeps its own)
   sections: Section[];
   // Closing enquiry form
   contact: {
@@ -310,6 +352,7 @@ export interface CyberSolutionPage {
     // Photo layout (network & application security pages): the copy on a white fade over the photo, numbered steps,
     // call / email links and the form on a frosted card
     image?: string;
+    narrowForm?: boolean; // optional: form card at most 542px wide, like the IT AMC page (BaaS)
     steps?: { title: string; text: string }[];
     fields?: EnquiryField[]; // more fields after the select, e.g. hosting
     messageLabel?: string;

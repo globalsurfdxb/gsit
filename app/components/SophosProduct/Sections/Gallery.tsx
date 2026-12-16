@@ -49,7 +49,7 @@ export default function Gallery({ image, images }: { image: { src: string; alt: 
         />
       </div>
       {images && images.length > 1 && (
-        <div role="group" aria-label="Product images" className="flex flex-wrap justify-center gap-2.5 min-[561px]:gap-[15px]">
+        <div role="group" aria-label="Product images" className="flex flex-nowrap justify-center gap-2.5 min-[561px]:flex-wrap min-[561px]:gap-[15px]">
           {images.map((g, i) => (
             <button
               key={g.src}
@@ -61,7 +61,7 @@ export default function Gallery({ image, images }: { image: { src: string; alt: 
               aria-label={`Show image ${i + 1}: ${g.alt}`}
               onClick={() => show(i)}
               onKeyDown={(e) => onKey(e, i)}
-              className={`h-[72px] w-24 cursor-pointer overflow-hidden rounded-xl border-2 p-0 transition-colors duration-200 min-[561px]:h-[90px] min-[561px]:w-[120px] ${
+              className={`aspect-[4/3] min-w-0 max-w-24 flex-1 basis-0 cursor-pointer overflow-hidden rounded-xl border-2 p-0 transition-colors duration-200 min-[561px]:aspect-auto min-[561px]:h-[90px] min-[561px]:w-[120px] min-[561px]:max-w-none min-[561px]:flex-none ${
                 i === cur ? "border-primary bg-white" : "border-transparent bg-[#f2f3fa] hover:border-[#b9c6dc]"
               }`}
             >

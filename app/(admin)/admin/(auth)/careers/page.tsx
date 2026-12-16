@@ -140,7 +140,7 @@ const AdminCareersInner = () => {
       <div className="flex items-center justify-between">
         <div>
           <h1 className="text-lg font-semibold text-gray-900">Careers</h1>
-          <p className="text-sm text-gray-500">Job openings. Only published jobs are shown on the website.</p>
+          <p className="text-sm text-gray-500">Job openings. Published jobs are listed on the website; closed jobs keep their page but take no applications.</p>
         </div>
         <AdminCustomButton type="button" className="gap-1.5 text-white" onClick={() => router.push("/admin/careers/new")}>
           <Plus className="h-4 w-4" />
@@ -256,7 +256,8 @@ const AdminCareersInner = () => {
                             <AlertDialogTitle>Delete &ldquo;{item.title}&rdquo;?</AlertDialogTitle>
                             <AlertDialogDescription>
                               The job will be removed from the admin and the website. This cannot be undone. To
-                              hide it but keep it, set its status to Closed or Draft instead.
+                              stop applications but keep its page, set its status to Closed; to hide it completely,
+                              set it to Draft.
                             </AlertDialogDescription>
                           </AlertDialogHeader>
                           <AlertDialogFooter>

@@ -16,7 +16,7 @@ export default function Hero({ page }: { page: CyberSolutionPage }) {
         description: h.description,
         backgroundImage: h.image.src,
         backgroundImageAlt: h.image.alt,
-        mobbanner: h.mobileImage ?? h.image.src,
+        mobbanner: h.mobileImage ?? h.mobbanner ?? h.image.src,
         keypoints: h.keypoints,
         buttons: h.buttons.map((b) => ({
           text: b.text,

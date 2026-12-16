@@ -128,7 +128,7 @@ function HeroBadge({
         alt={badge.alt}
         width={560}
         height={162}
-        className={`h-auto w-[180px] drop-shadow-[0_12px_20px_rgb(17_74_159_/_0.22)] min-[768px]:w-[240px] ${className}`}
+        className={`h-auto !w-[150px] self-start drop-shadow-[0_12px_20px_rgb(17_74_159_/_0.22)] min-[768px]:!w-[240px] ${className}`}
       />
     );
   }

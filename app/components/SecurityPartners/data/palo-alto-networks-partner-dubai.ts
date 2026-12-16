@@ -7,7 +7,7 @@ const img = (file: string) => `/assets/images/security-partners/${file}`;
 // Generated from the security partner pages handoff: pages/palo-alto-networks-partner-dubai.html
 export const paloAltoNetworksPartnerDubai: SecurityPartnerData = {
   slug: "palo-alto-networks-partner-dubai",
-  heroStyle: "inset",
+  heroStyle: "light",
   seo: {
     title: "Palo Alto Networks Partner in Dubai | NGFW and SASE | GS IT",
     description: "GS IT is a Palo Alto Networks partner in Dubai, supplying PA-Series firewalls, Prisma SASE and Cortex, with design, deployment and support across the UAE.",

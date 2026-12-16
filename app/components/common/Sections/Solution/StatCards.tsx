@@ -6,14 +6,15 @@ interface Props {
   id?: string;
   head: Head;
   items: { value: string; label: string; source: string; dark?: boolean }[];
+  subtitleClass?: string; // width of the section description (default max-w-[52ch]; the BaaS page uses 46ch)
 }
 
 // Large figures with a label and their source, three to a row; the first card is navy
-export default function StatCards({ id, head, items }: Props) {
+export default function StatCards({ id, head, items, subtitleClass = "max-w-[52ch]" }: Props) {
   return (
     <section id={id} className="scroll-mt-8 rounded-2xl bg-white py-82">
       <div className="container">
-        <SectionHeader data={head} variant="defaultBorder" subtitleClass="max-w-[52ch]" />
+        <SectionHeader data={head} variant="defaultBorder" subtitleClass={subtitleClass} />
         <div className="mt-52 grid gap-3 md:grid-cols-2 md:gap-6 lg:grid-cols-3">
           {items.map((s) => (
             <article

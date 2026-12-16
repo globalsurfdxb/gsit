@@ -1,3 +1,4 @@
+import { Fragment } from "react";
 import BannerMain from "@/app/components/common/Banner/BannerMain";
 import IconCardGrid from "@/app/components/common/IconCardGrid";
 import NumberBox from "@/app/components/common/Numbox/NumberBox";
@@ -11,9 +12,13 @@ import ProviderCards from "./Sections/ProviderCards";
 import ProcPanel from "./Sections/ProcPanel";
 import { Note } from "./Sections/Band";
 import { ScopeCards, SimpleTable, DefineCards, TextBlock } from "./Sections/Extras";
+import { ThreatCards, FactorCards, MethodTable, OwnCards } from "./Sections/Identity";
+import WhyLead from "@/app/components/common/Sections/Solution/WhyLead";
+import { Linked } from "@/app/components/common/TextLinks";
 import type { CyberPageData, Section } from "./types";
 
-// Shared layout for the cybersecurity service pages: SOC & MDR, XDR, vulnerability management and VAPT
+// Shared layout for the cybersecurity service pages: SOC & MDR, XDR, vulnerability management and VAPT,
+// and the Identity & Access pages (IAM)
 
 function Block({ s }: { s: Section }) {
   switch (s.type) {
@@ -27,16 +32,29 @@ function Block({ s }: { s: Section }) {
             subtitleClass="max-w-[60ch]"
             data={{
               ...s.head,
-              footnote: s.note,
+              footnote:
+                s.note && s.noteLinks ? (
+                  <Linked value={{ text: s.note, links: s.noteLinks }} className="text-primary underline underline-offset-[3px] hover:no-underline" />
+                ) : (
+                  s.note
+                ),
               servicesData: s.items.map((it) => ({ icon: it.icon, title: it.title, description: it.text, featured: false, href: "" })),
             }}
+            {...(s.columns ? { gridcount: s.columns } : {})}
+            {...(s.iconLeft ? { iconLeft: true } : {})}
+            {...(s.tint ? { bg: "border border-[#efefef] bg-linear-to-b from-[#f2f2f9] to-[#f3f6ff] !p-5 2xl:!p-6" } : {})}
           />
         </div>
       );
     case "steps":
       return (
         <div id={s.id} className="scroll-mt-8">
-          <NumberBox variant="defaultBorder" subtitleClass="max-w-[60ch]" approachData={{ ...s.head, data: s.items }}>
+          <NumberBox
+            variant="defaultBorder"
+            subtitleClass="max-w-[60ch]"
+            approachData={{ ...s.head, data: s.items }}
+            {...(s.columns === 5 ? { gridclass: "grid-cols-1 md:grid-cols-3 xl:grid-cols-5" } : {})}
+          >
             {s.note && <Note text={s.note} />}
             {s.proc && <ProcPanel data={s.proc} />}
           </NumberBox>
@@ -54,6 +72,24 @@ function Block({ s }: { s: Section }) {
       return <DefineCards data={s} />;
     case "text":
       return <TextBlock data={s} />;
+    case "threats":
+      return <ThreatCards data={s} />;
+    case "factors":
+      return <FactorCards data={s} />;
+    case "methods":
+      return <MethodTable data={s} />;
+    case "own":
+      return <OwnCards data={s} />;
+    case "why":
+      return <WhyLead id={s.id} head={s.head} lead={s.lead} items={s.items} />;
+    case "proc":
+      return (
+        <section id={s.id} className="scroll-mt-8 rounded-2xl bg-white py-82">
+          <div className="container">
+            <ProcPanel data={s.proc} flush />
+          </div>
+        </section>
+      );
     case "related":
       return (
         <div id={s.id} className="scroll-mt-8">
@@ -81,6 +117,7 @@ const enquiry = (data: CyberPageData): EnquiryTabsData => {
     contacts: c.contacts,
     note: "",
     image: c.image,
+    ...(c.narrowForm ? { narrowForm: true, paragraphLabels: true } : {}),
     legend: "",
     tabs: [{ value: "consultation", label: c.formTitle, title: c.formTitle, pickName: c.formTitle, doneName: "consultation" }],
     fields: [
@@ -112,14 +149,22 @@ const enquiry = (data: CyberPageData): EnquiryTabsData => {
   };
 };
 
-const Index = ({ data }: { data: CyberPageData }) => (
-  <>
-    <BannerMain bannerData={data.hero} desktopOverlay />
-    {data.sections.map((s) => (
-      <Block key={s.id} s={s} />
-    ))}
-    <EnquiryTabs data={enquiry(data)} id={data.cta.id} />
-  </>
-);
+// ctaBefore: the closing form goes before that section (IAM: before the FAQ); otherwise after the last section
+const Index = ({ data }: { data: CyberPageData }) => {
+  const form = <EnquiryTabs data={enquiry(data)} id={data.cta.id} />;
+  const at = data.ctaBefore ? data.sections.findIndex((s) => s.id === data.ctaBefore) : -1;
+  return (
+    <>
+      <BannerMain bannerData={data.hero} desktopOverlay />
+      {data.sections.map((s, i) => (
+        <Fragment key={s.id}>
+          {i === at && form}
+          <Block s={s} />
+        </Fragment>
+      ))}
+      {at < 0 && form}
+    </>
+  );
+};
 
 export default Index;
