@@ -368,7 +368,7 @@
     ],
     "points": [
       {
-        "value": "14+ Years",
+        "value": "{years}+ Years",
         "desc": "Securing UAE Businesses"
       },
       {
@@ -888,7 +888,7 @@
         "icon": "<circle cx=\"12\" cy=\"9\" r=\"6\"/><path d=\"m8.5 14-1.5 7 5-3 5 3-1.5-7\"/>",
         "value": "14+",
         "title": "Years of Security Expertise",
-        "text": "Our engineers have run UAE network and security projects for 14+ years, including directory and firewall integration."
+        "text": "Our engineers have run UAE network and security projects for {years}+ years, including directory and firewall integration."
       },
       "items": [
         {

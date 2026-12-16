@@ -2,7 +2,7 @@
 // Images: public/assets/images/device-encryption. Icons: lucide names where lucide has the same icon, otherwise the design's SVG.
 import type { CyberSolutionPage } from "../types";
 import { SITE } from "@/app/components/common/site";
-import { contactData } from "@/app/components/common/data";
+import { contactData, portfolioData } from "@/app/components/common/data";
 
 const SLUG = "device-encryption";
 const IMG = `/assets/images/${SLUG}`;
@@ -54,7 +54,7 @@ export const deviceEncryption: CyberSolutionPage = {
       { text: "See encryption types", href: "#types", outline: true },
     ],
     points: [
-      { value: "13+ Years", desc: "IT & Security Services in the UAE" },
+      { value: `${portfolioData.years}+ Years`, desc: "IT & Security Services in the UAE" },
       { value: "Every Device Type", desc: "Laptops, Desktops, Mobile & USB" },
       { value: "One Console", desc: "Policies, Status & Recovery Keys" },
       { value: "Dubai-Based", desc: "Setup, Changes & Troubleshooting" },

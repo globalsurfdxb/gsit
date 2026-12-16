@@ -353,6 +353,7 @@
     "buttons": [
       {
         "text": "Book a Privileged Access Review",
+        "shortText": "Book a Review",
         "icon": "ArrowRight",
         "bgButton": "bg-primary",
         "dark": true,
@@ -368,7 +369,7 @@
     ],
     "points": [
       {
-        "value": "14+ Years",
+        "value": "{years}+ Years",
         "desc": "Securing UAE Businesses"
       },
       {
