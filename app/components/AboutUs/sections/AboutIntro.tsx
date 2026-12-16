@@ -4,6 +4,10 @@ import HeadingTag from "@/app/components/common/HeadingTag";
 import CustomButton from "@/app/components/common/CustomButton";
 import LucideIcon from "@/app/components/common/LucideIcon";
 
+// Team collage scroll: seconds each photo takes to pass, and a speed factor per column (lower = faster)
+const TEAM_SECONDS_PER_PHOTO = 3;
+const TEAM_COLUMN_SPEED = [1.2, 1.5, 1.2, 1.5];
+
 export interface AboutIntroData {
   tag: string;
   heading: string;
@@ -41,9 +45,9 @@ const overlayStyle = {
   // maskImage: "linear-gradient(to bottom, transparent 37.63%, #000 70%)",
   // WebkitMaskImage: "linear-gradient(to bottom, transparent 37.63%, #000 70%)",
 
-  background: "linear-gradient(180deg, rgb(139 166 208 / 26%) 26%, rgb(17 74 159 / 23%) 79.85%, rgb(139 166 208 / 90%) 99.07%)",
+  background: "linear-gradient(180deg, #FFFFFF 0%, #999999 100%)",
    
-    maskImage: "linear-gradient(transparent 37.63%, rgb(0, 0, 0) 70%)",
+    // maskImage: "linear-gradient(transparent 37.63%, rgb(0, 0, 0) 70%)",
     bottom: 0,
     height: '100%',
     width: '100%',
@@ -125,30 +129,38 @@ export default function AboutIntro({ data }: AboutIntroProps) {
             </div>
           </div>
 
-          {/* Team collage */}
-          <div className="relative" role="img" aria-label="The GS IT team">
-            <div className="grid grid-cols-3 sm:grid-cols-4 gap-2.5 lg:gap-3 3xl:gap-x-5 3xl:gap-y-4">
-              {data.team.map((src, i) => (
-                <div key={src} className="relative aspect-[139/137] overflow-hidden" style={tileStyle}>
-                  {/* <div className="pointer-events-none absolute  w-full h-full " style={gridStyle} aria-hidden="true" /> */}
-                  <div className="pointer-events-none absolute w-full h-full" style={gridblueStyle} aria-hidden="true" />
-                  <Image
-                    src={src}
-                    alt=""
-                    fill
-                    priority={i < 4}
-                    sizes="(min-width: 1715px) 139px, (min-width: 1024px) 10vw, 25vw"
-                    className="object-cover"
-                  />
-                  <div className="pointer-events-none absolute " style={overlayStyle} aria-hidden="true" />
-                  <div className="pointer-events-none absolute " style={overlayBlur} aria-hidden="true" />
-                </div>
-              ))}
-            </div>
-
+          {/* Team collage: 12 photos in view (3 × 4 on phones, 4 × 3 from 640px); each column drifts upward at its own speed */}
+          <div className="relative aspect-[417/548] overflow-hidden sm:aspect-[556/411]" role="img" aria-label="The GS IT team">
+            {[3, 4].map((cols) => (
+              <div key={cols} className={`h-full gap-2.5 lg:gap-3 3xl:gap-x-5 ${cols === 3 ? "flex sm:hidden" : "hidden sm:flex"}`}>
+                {Array.from({ length: cols }, (_, c) => data.team.filter((_, i) => i % cols === c)).map((column, c) => (
+                  <div key={c} className="h-full flex-1 overflow-hidden">
+                    <div className="team-up" style={{ "--team-speed": `${Math.round(column.length * TEAM_SECONDS_PER_PHOTO * TEAM_COLUMN_SPEED[c])}s` } as CSSProperties}>
+                      {[0, 1].map((copy) => (
+                        <div key={copy} aria-hidden={copy === 1 || undefined} className="flex flex-col gap-2.5 pb-2.5 lg:gap-3 lg:pb-3 3xl:gap-4 3xl:pb-4">
+                          {column.map((src, i) => (
+                            <div key={src} className="relative aspect-[139/137] overflow-hidden" style={tileStyle}>
+                              <div className="pointer-events-none absolute " style={overlayStyle} aria-hidden="true" />
+                              <Image
+                                src={src}
+                                alt=""
+                                fill
+                                loading={copy === 0 && i < 4 ? "eager" : "lazy"}
+                                sizes="(min-width: 1715px) 139px, (min-width: 1024px) 10vw, 33vw"
+                                className="object-cover team-photo"
+                              />
+                            </div>
+                          ))}
+                        </div>
+                      ))}
+                    </div>
+                  </div>
+                ))}
+              </div>
+            ))}
             {/* soft fades on the top and bottom edges */}
-            <div className="pointer-events-none absolute inset-x-0 top-0 h-[9%] bg-linear-to-b from-white to-transparent" />
-            <div className="pointer-events-none absolute inset-x-0 bottom-0 h-[11%] bg-linear-to-t from-white via-white/70 to-transparent" />
+            <div className="pointer-events-none absolute inset-x-0 top-0 h-[33px] bg-[linear-gradient(0deg,rgba(217,217,217,_0)_0%,#ffffff5c_60%,#ffffffba_100%)]" />
+            <div className="pointer-events-none absolute inset-x-0 bottom-0 h-[33px] bg-[linear-gradient(180deg,rgba(217,217,217,_0)_0%,#ffffff5c_60%,#ffffffba_100%)]" />
           </div>
         </div>
       </div>
