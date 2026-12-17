@@ -23,12 +23,12 @@ export default function WhyCertified({ data, variant, subtitleClass }: Props) {
       <div className="container">
         <SectionHeader data={data} variant={variant} subtitleClass={subtitleClass} />
 
-        <div className="mt-52 grid gap-10 md:grid-cols-3 lg:gap-14">
+        <div className="mt-52 grid gap-8 md:gap-10 md:grid-cols-3 lg:gap-14">
           {data.points.map((p) => (
             <div key={p.title} className="min-w-0">
               <h3 className="text-24 font-normal leading-[1.3] tracking-[-0.02em] text-primary">{p.title}</h3>
-              <p className="mt-5 text-18 text-primary">{p.kicker}</p>
-              <p className="mt-4 text-18 text-paragraph">{p.text}</p>
+              <p className="mt-3 lg:mt-5 text-18 text-primary">{p.kicker}</p>
+              <p className="mt-1 lg:mt-4 text-18 text-paragraph">{p.text}</p>
             </div>
           ))}
         </div>

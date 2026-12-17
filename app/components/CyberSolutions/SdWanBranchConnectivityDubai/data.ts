@@ -57,7 +57,7 @@ export const sdWanBranchConnectivityDubai: CyberSolutionPage = {
     mobbanner: OG,
   },
   sections: [
-    { type: "logos", label: "Trusted By", logos: CLIENT_LOGOS },
+    { type: "logos", label: "Trusted By", logos: CLIENT_LOGOS, small: true },
     {
       id: "why-sd-wan",
       type: "problems",

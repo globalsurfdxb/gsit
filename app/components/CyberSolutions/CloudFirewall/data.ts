@@ -55,7 +55,7 @@ export const cloudFirewall: CyberSolutionPage = {
     mobbanner: "/assets/images/cyber-security/cloud-firewall-mobile-banner.webp",
   },
   sections: [
-    { type: "logos", label: "Trusted By", logos: CLIENT_LOGOS },
+    { type: "logos", label: "Trusted By", logos: CLIENT_LOGOS, small: true },
     {
       id: "cf-what",
       type: "what",

@@ -82,7 +82,7 @@ export const partnerslogoData = [
 
 export const recomData = {
   backgroundImage: "/assets/images/campuswi-fi/ctabanner.jpeg",
-  mobbanner: "/assets/images/campuswi-fi/ctabanner.jpeg",
+  mobbanner: "/assets/images/campuswi-fi/mob-ctabanner.jpeg",
   tag: "",
   heading: "Need seamless Wi-Fi across multi- \n site large campuses? ",
   highlightLast: 9,

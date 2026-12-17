@@ -44,7 +44,7 @@ export const aiApplicationSecurity: CyberSolutionPage = {
     image: { src: HERO, alt: "Company chatbot where an AI guardrail blocks a prompt injection attempt", width: 1856, height: 630 },
   },
   sections: [
-    { type: "logos", label: "Trusted By", logos: CLIENT_LOGOS },
+    { type: "logos", label: "Trusted By", logos: CLIENT_LOGOS, small: true },
     {
       id: "ai-what",
       type: "choices",

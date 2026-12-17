@@ -5,7 +5,7 @@
     "highlightLast": 3,
     "description": "Advanced AV systems that unify video walls, live monitoring, and secure conferencing for faster, coordinated incident response in crisis rooms across the UAE.",
     "backgroundImage": "/assets/images/crisis-room-av-solutions/banner.jpeg",
-    "mobbanner": "/assets/images/crisis-room-av-solutions/banner.jpeg",
+    "mobbanner": "/assets/images/crisis-room-av-solutions/mob-banner.jpeg",
     "buttons": [
       { "text": "Explore room types", "icon": "ArrowRight", "hoverScroll": true, "bgButton": "bg-white", "dark": false, "href": "#rooms" },
       { "text": "Book a crisis room assessment", "icon": "ArrowRight", "bgButton": "bg-primary", "dark": true, "href": "#contact" }
@@ -375,7 +375,7 @@
 
   "ctaData": {
     "backgroundImage": "/assets/images/crisis-room-av-solutions/ctabanner.jpeg",
-    "mobbanner": "/assets/images/crisis-room-av-solutions/ctabanner.jpeg",
+    "mobbanner": "/assets/images/crisis-room-av-solutions/mob-ctabanner.jpeg",
     "tag": "Get in Touch",
     "heading": "Plan Your Integrated \n Crisis Room Setup Today",
     "highlightLast": 4,

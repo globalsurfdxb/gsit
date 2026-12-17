@@ -70,7 +70,7 @@ export const data: EnvPageData = {
     ],
     "keypoints": [],
     "backgroundImage": "/assets/images/cctv-hotel/hotel-cctv-system-dubai-hero.webp",
-    "mobbanner": "/assets/images/cctv-hotel/hotel-cctv-system-dubai-hero.webp",
+    "mobbanner": "/assets/images/cctv-hotel/mob-hotel-cctv-system-dubai-hero.webp",
     "buttons": [
       {
         "text": "Get a Free Consultation",

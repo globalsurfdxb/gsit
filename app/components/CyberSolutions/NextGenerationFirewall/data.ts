@@ -49,7 +49,7 @@ export const nextGenerationFirewall: CyberSolutionPage = {
     },
   },
   sections: [
-    { type: "logos", label: "Trusted By", logos: CLIENT_LOGOS },
+    { type: "logos", label: "Trusted By", logos: CLIENT_LOGOS, small: true },
     {
       id: "ngfw-services",
       type: "overview",

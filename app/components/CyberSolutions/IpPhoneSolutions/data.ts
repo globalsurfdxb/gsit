@@ -80,7 +80,7 @@ export const ipPhoneSolutions: CyberSolutionPage = {
     },
   },
   sections: [
-    { type: "logos", label: "Trusted By", logos: CLIENT_LOGOS },
+    { type: "logos", label: "Trusted By", logos: CLIENT_LOGOS, small: true },
     {
       id: "ip-phone-services",
       type: "grid",

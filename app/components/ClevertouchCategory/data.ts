@@ -27,7 +27,7 @@ export const bannerData: BannerData = {
   description:
     "GS IT supplies and installs Clevertouch interactive displays in Dubai and across the UAE, with models for classrooms, meeting rooms and high-security sites.",
   backgroundImage: seo.image,
-  mobbanner: seo.image,
+  mobbanner: `${IMG}/mob-clevertouch-category-hero.webp`,
   buttons: [
     { text: "Browse the range", icon: "ArrowRight", bgButton: "bg-primary", dark: true, href: "#range" },
     { text: "Book a consultation", icon: "", bgButton: "bg-white", dark: false, href: CONTACT },

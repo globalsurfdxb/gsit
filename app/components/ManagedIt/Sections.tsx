@@ -113,7 +113,7 @@ export function Intro({ s }: { s: Of<"intro"> }) {
   return (
     <section id={s.id} className="scroll-mt-8 rounded-2xl bg-white py-82">
       <div className="container">
-        <div className="grid gap-8 lg:grid-cols-2 lg:gap-12">
+        <div className={o.images?.length ? "grid gap-8 lg:grid-cols-2 lg:gap-12" : ""}>
           <div className="flex flex-col justify-center">
             <SectionTag text={o.tag} />
             <div className="my-4 lg:my-6">
@@ -125,14 +125,18 @@ export function Intro({ s }: { s: Of<"intro"> }) {
               ))}
             </div>
           </div>
-          <Crossfade images={o.images} />
+          {o.images?.length ? <Crossfade images={o.images} /> : null}
         </div>
+        {b && (
+          <>
         <hr className="my-10 text-color-border lg:my-14" />
         <OnePartnerSection
           header={b.head}
           cards={b.cards.map((c, i) => ({ id: String(i), ...c }))}
           resultBox={b.outcome}
         />
+          </>
+        )}
       </div>
     </section>
   );

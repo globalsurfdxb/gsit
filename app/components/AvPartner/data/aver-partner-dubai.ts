@@ -13,6 +13,7 @@ export const averPartner: AvPartnerData = {
     image: `${IMG}/aver-hero.webp`,
     imageAlt: "Meeting room with AVer AI framing on each participant",
   },
+  bannerOverlay: true,
   bannerData: {
     tag: "AVer partner in Dubai",
     heading: "AVer partner in Dubai\n for cameras that follow the room",

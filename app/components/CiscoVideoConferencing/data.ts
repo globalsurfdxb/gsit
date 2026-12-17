@@ -22,7 +22,7 @@ export const bannerData = {
     logo: "/assets/images/cisco/cisco-firewall-solutions/cisco-partner.webp",
     alt: "Cisco Partner",
   },
-  crumbs: [{ label: "GS IT Store", href: "/" }, { label: "Video Conferencing" }, { label: "Cisco" }],
+  
   tag: "Cisco Partner in Dubai",
   heading: "Cisco Video Conferencing\n in Dubai",
   highlightLast: 2,

@@ -20,14 +20,14 @@ export const seo = {
 };
 
 export const bannerData = {
-  badge: { label: "Huawei partner in Dubai", logo: "/assets/images/huawei/huawei-logo.svg", alt: "Huawei" },
+  
   crumbs: [{ label: "GS IT Store", href: "/" }, { label: "Data storage" }, { label: "Huawei" }],
   tag: "Huawei data storage",
   heading: "Huawei OceanStor storage\n and OceanProtect backup",
   highlightLast: 3,
   description: "Current Huawei all-flash, AI, scale-out and hybrid storage, plus backup appliances that protect it. GS IT sizes the system to your workloads, installs it, migrates your data and supports it after go-live.",
   backgroundImage: BANNER,
-  mobbanner: BANNER,
+  mobbanner: "/assets/images/huawei/mob-storage-hero.webp",
   buttons: [
     { text: "Explore the range", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#range" },
     { text: "Get a quote", icon: "", bgButton: "bg-white", dark: false, href: enq("quote", { src: "Hero: Get a quote" }) },
