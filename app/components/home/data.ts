@@ -70,24 +70,28 @@ export const whatGsitData = {
     {
       icon: "Computer",
       title: "AV Solutions",
+      link: "/av-solutions",
       description:
         "We design smart meeting rooms and hybrid workspaces that make collaboration effortless for your team.",
     },
     {
       icon: "ShieldCheck",
       title: "Cyber Security",
+      link: "/cyber-security",
       description:
         "Our next-gen firewalls and 24/7 SOC monitoring stop threats before they ever affect your business.",
     },
     {
       icon: "Cpu",
       title: "IT Services",
+      link: "/it-services",
       description:
         "Think of us as your dedicated, 24/7 tech team, handling daily user tickets and system upkeep proactively.",
     },
     {
       icon: "Cloudy",
       title: "Cloud & AI",
+      link: "/cloud-solutions",
       description:
         "Scalable, secure cloud deployed and managed by certified engineers so your team can work from anywhere.",
     },
@@ -95,12 +99,14 @@ export const whatGsitData = {
     {
       icon: "GlobeLock",
       title: "ELV & Physical Security",
+      link: "/elv-company-in-dubai",
       description:
         "Every door, camera, and access point secured to Dubai compliance standards and giving you unified control.",
     },
     {
       icon: "Globe",
       title: "Network & IT Infrastructure",
+      link: "/network-infrastructure",
       description:
         "The connectivity your business runs on, designed right from day one and built to carry you as you grow.",
     },

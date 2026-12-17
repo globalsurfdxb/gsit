@@ -26,7 +26,7 @@ import {
 // Yeastar partner page: links to every Yeastar PBX, module, gateway and Linkus product page
 const Index = () => (
   <>
-    <BannerMain bannerData={bannerData as FeatureItem} descstyle="max-w-[60ch]" desktopOverlay />
+    <BannerMain bannerData={bannerData as FeatureItem}  descstyle="max-w-[60ch]" />
     <OverviewBento data={overviewData as BentoData} variant={"defaultBorder"} subtitleClass="max-w-[52ch]" />
     <RangeTabs data={rangeData as RangeTabsData} variant={"defaultBorder"} subtitleClass="max-w-[52ch]" />
     <ServicesGrid data={integrationsData as ServicesDataType} variant={"defaultBorder"} subtitleClass="max-w-[52ch]" />

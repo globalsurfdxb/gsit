@@ -394,3 +394,12 @@ export const servicesData = {
 };
 
 export type ServicesData = typeof servicesData;
+
+// Technology partner logos for this page
+export const TechnologyAlliancesData = [
+  { src: "/assets/images/cybersecurity/partner10.svg", alt: "Cisco" },
+  { src: "/assets/images/cybersecurity/partner15.svg", alt: "Microsoft" },
+  { src: "/assets/images/cybersecurity/partner8.svg", alt: "Sophos" },
+  { src: "/assets/images/cybersecurity/partner17.svg", alt: "Proofpoint" },
+  { src: "/assets/images/cybersecurity/partner7.svg", alt: "Fortinet" },
+];

@@ -12,8 +12,7 @@ import FaqSection from '@/app/components/common/Faq/FaqSection';
 import BusinessResilience from './Sections/BusinessResilience';
 
 import { testimonialsData, TrustedbyData } from "@/app/components/common/data";
-import { faqHeaderData, bannerData, whyGsitData, approachData, businessData, ctabannermData, servicesData, UnderstandingData, partnersHeaderData } from "./data";
-import { TechnologyAlliancesData } from "@/app/components/common/data";
+import { faqHeaderData, bannerData, whyGsitData, approachData, businessData, ctabannermData, servicesData, UnderstandingData, partnersHeaderData, TechnologyAlliancesData } from "./data";
 const Index = () => {
   return (
     <>

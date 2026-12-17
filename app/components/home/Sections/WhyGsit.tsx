@@ -9,7 +9,7 @@ import "swiper/css/pagination";
 import SectionHeader from "@/app/components/common/Heading/SectionHeader";
 import WhyChooseCard from "./WhyChooseCard";
 
-export interface itemskey { icon: string; title: string; description: string; }
+export interface itemskey { icon: string; title: string; description: string; link?: string; }
 export interface datakey {
   tag: string; heading: string; highlightLast: number; subhead: string;
   items: itemskey[];

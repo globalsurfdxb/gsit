@@ -17,7 +17,6 @@ export const yealinkBadge = {
 
 export const bannerData = {
   badge: yealinkBadge,
-  crumbs: [{ label: "Yealink", href: "/yealink-partner-dubai" }, { label: "Video conferencing" }],
   tag: "Yealink Gold Video Conferencing Partner",
   heading: "Yealink Video Conferencing\nSolutions in Dubai",
   highlightLast: 3,
