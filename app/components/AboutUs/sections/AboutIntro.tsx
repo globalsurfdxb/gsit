@@ -85,7 +85,7 @@ const gridStyle = {
 
 export default function AboutIntro({ data }: AboutIntroProps) {
   return (
-    <section className="bg-white py-82 rounded-2xl">
+    <section className="bg-white py-82 2xl:py-[118px] rounded-2xl">
       <div className="container">
         <div className="grid grid-cols-1 lg:grid-cols-[minmax(0,942fr)_minmax(0,620fr)] items-center gap-10 3xl:gap-[57.82px]">
           {/* Content */}

@@ -53,7 +53,7 @@ export default function ClientsSection({ data, variant = "subtitle" }: ClientsSe
 
         {/* Client logo slider, same as the home page clients section */}
         <div className="mt-10 lg:mt-14">
-          <LogoSlider partnersData={data.logos} slidecount={5} imgheight="h-[38px] lg:h-[50px] 2xl:h-[73px]" />
+          <LogoSlider partnersData={data.logos} slidecount={5} imgheight="h-[72px] lg:h-[96px] 2xl:h-[124px]" />
         </div>
       </div>
     </section>
