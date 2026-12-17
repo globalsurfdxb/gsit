@@ -25,7 +25,7 @@ export const bannerData = {
   highlightLast: 5,
   description:
     "As an Authorized Ubiquiti Partner, GS IT supplies and installs UniFi ceiling, wall and outdoor access points for offices, hotels, schools and warehouses across Dubai and the UAE.",
-  backgroundImage: "/assets/images/ubiquiti/ubiquiti-wifi-hero-wide-v2.webp",
+  backgroundImage: "/assets/images/ubiquiti/ubiquiti-wifi-hero-wide-v3.webp",
   mobbanner: "/assets/images/ubiquiti/mob-ubiquiti-wifi-hero.webp",
   buttons: [
     { text: "Browse the range", icon: "ArrowRight", bgButton: "bg-primary", dark: true, href: "#range" },

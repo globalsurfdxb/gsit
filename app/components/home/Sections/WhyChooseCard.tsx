@@ -4,16 +4,18 @@ import { motion } from "framer-motion";
 import IconBox from "@/app/components/common/IconBox";
 import LucideIcon from "@/app/components/common/LucideIcon";
 import { ArrowRight } from "lucide-react";
+import Link from "next/link";
 
 interface WhyChooseCardProps {
   icon: string;
   title: string;
   description: string;
+  link?: string; // whole card links here
   forceActive?: boolean; // true when this is the swiper's active slide on mobile — simulates :hover
   className:string
 }
 
-export default function WhyChooseCard({ icon, title, description, forceActive = false ,className}: WhyChooseCardProps) {
+export default function WhyChooseCard({ icon, title, description, link, forceActive = false ,className}: WhyChooseCardProps) {
   return (
     <motion.div
       initial="rest"
@@ -71,7 +73,14 @@ export default function WhyChooseCard({ icon, title, description, forceActive = 
           transition={{ duration: 0.3 }}
           className="text-24 font-medium text-primary"
         >
-          {title}
+          {link ? (
+            // stretched link: its ::after covers the whole card, so the card is one click target
+            <Link href={link} className="after:absolute after:inset-0 after:z-10 after:rounded-[19px] focus-visible:outline-none focus-visible:after:outline-2 focus-visible:after:outline-offset-2 focus-visible:after:outline-primary">
+              {title}
+            </Link>
+          ) : (
+            title
+          )}
         </motion.h3>
 
         <motion.div

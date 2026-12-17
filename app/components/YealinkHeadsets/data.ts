@@ -12,7 +12,7 @@ const CONTACT_URL = "/contact-it-services-dubai";
 
 export const bannerData = {
   badge: yealinkBadge,
-  crumbs: [{ label: "Yealink", href: "/yealink-partner-dubai" }, { label: "Headsets and speakerphones" }],
+  
   tag: "Authorized Yealink partner in the UAE",
   heading: "Yealink Headsets &\nSpeakerphones in Dubai",
   highlightLast: 3,

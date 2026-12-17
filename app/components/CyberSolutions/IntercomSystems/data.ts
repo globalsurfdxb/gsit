@@ -10,7 +10,7 @@ const LOGO = `${IMG}/partners`;
 
 // Live gs-it.ae URLs in the handoff → routes on this site. A path missing here has no page yet, so its text is left unlinked.
 const ROUTES = {
-  elv: "/elv", // live /elv-company-in-dubai
+  elv: "/elv-company-in-dubai", // live /elv-company-in-dubai
   cctv: "/cctv-solutions", // live /sira-approved-cctv-company-dubai
   ipPhone: "/ip-phone-solutions",
   itAmc: "/it-amc-dubai",

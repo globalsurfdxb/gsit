@@ -2,7 +2,7 @@
 
 // Live gs-it.ae URLs in the handoff → routes on this site
 export const ELV_ROUTES = {
-  elv: "/elv", // live /elv-company-in-dubai
+  elv: "/elv-company-in-dubai", // live /elv-company-in-dubai
   cctv: "/cctv-solutions", // live /sira-approved-cctv-company-dubai
   cctvInstallation: "/cctv-installation-and-maintenance",
   cctvAmc: "/cctv-amc-services-dubai",

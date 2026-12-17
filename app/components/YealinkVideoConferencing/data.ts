@@ -17,14 +17,13 @@ export const yealinkBadge = {
 
 export const bannerData = {
   badge: yealinkBadge,
-  crumbs: [{ label: "Yealink", href: "/yealink-partner-dubai" }, { label: "Video conferencing" }],
   tag: "Yealink Gold Video Conferencing Partner",
   heading: "Yealink Video Conferencing\nSolutions in Dubai",
   highlightLast: 3,
   description:
     "Video bars, Teams Rooms and Zoom Rooms kits, USB cameras and collaboration displays for every room size. GS IT supplies and installs the full Yealink video range across the UAE, with ongoing support after go-live.",
-  backgroundImage: `/assets/images/yealink-video-conferencing/banner.jpeg`,
-  mobbanner: `/assets/images/yealink-video-conferencing/banner.jpeg`,
+  backgroundImage: `/assets/images/yealink-video-conferencing/banner-wide.webp`,
+  mobbanner: `/assets/images/yealink-video-conferencing/mob-banner.webp`,
   buttons: [
     { text: "Explore products", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#catalogue" },
     { text: "Contact us", icon: "", bgButton: "bg-white", dark: false, href: CONTACT_URL },

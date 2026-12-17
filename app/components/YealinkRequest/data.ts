@@ -58,8 +58,7 @@ export interface RequestFormData {
   categories: Record<string, string[]>;
 }
 
-export interface RequestPageData {
-  crumbs: { label: string; href?: string }[];
+export interface RequestPageData { 
   tag: string;
   heading: string;
   highlightLast: number;
@@ -83,7 +82,7 @@ const shared = {
 };
 
 export const quotePage: RequestPageData = {
-  crumbs: [{ label: "Yealink", href: "/yealink-partner-dubai" }, { label: "Get a quote" }],
+  
   tag: "Yealink Gold Video Conferencing Partner",
   heading: "Get a quote for {{Yealink products}}",
   highlightLast: 2,
@@ -104,7 +103,7 @@ export const quotePage: RequestPageData = {
 };
 
 export const demoPage: RequestPageData = {
-  crumbs: [{ label: "Yealink", href: "/yealink-partner-dubai" }, { label: "Product demo" }],
+   
   tag: "Yealink Gold Video Conferencing Partner",
   heading: "Book a Yealink {{product demo}}",
   highlightLast: 2,

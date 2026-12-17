@@ -42,7 +42,7 @@ const jsonLd = {
             "@type": "BreadcrumbList",
             itemListElement: [
                 { "@type": "ListItem", position: 1, name: "Home", item: `${SITE}/` },
-                { "@type": "ListItem", position: 2, name: "ELV & Physical Security", item: `${SITE}/elv` },
+                { "@type": "ListItem", position: 2, name: "ELV & Physical Security", item: `${SITE}/elv-company-in-dubai` },
                 { "@type": "ListItem", position: 3, name: "CCTV Solutions", item: URL },
             ],
         },

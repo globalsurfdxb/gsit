@@ -187,7 +187,7 @@ export const solutionsMenu = {
       label: "ELV & Surveillance",
       icon: "Video",
       subtitle: "Surveillance, access and building systems",
-      overview: { label: "ELV & Surveillance overview", href: "/elv" },
+      overview: { label: "ELV & Surveillance overview", href: "/elv-company-in-dubai" },
       groups: [
         {
           label: "Surveillance",

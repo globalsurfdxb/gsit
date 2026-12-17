@@ -480,7 +480,7 @@
         "icon": "ShieldCheck",
         "title": "Integrated security",
         "description": "CCTV linked to {{access control}}, intercom and alarm events, so a door alarm opens the right camera.",
-        "link": "/elv",
+        "link": "/elv-company-in-dubai",
         "outcome": "Events and video in one place."
       }
     ],
@@ -558,7 +558,7 @@
     "text": "Part of our",
     "link": {
       "text": "ELV services in Dubai",
-      "href": "/elv"
+      "href": "/elv-company-in-dubai"
     },
     "chips": [
       {
