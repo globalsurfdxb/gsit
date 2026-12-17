@@ -254,14 +254,27 @@ export function CameraList({ data }: { data: CameraListSection }) {
         {data.items.map((it) => (
           <div
             key={it.title}
-            className="flex items-center gap-4 rounded-2xl border border-[#efefef] bg-white p-4 transition-[border-color,box-shadow] duration-300 hover:border-[#c7d9fb] hover:shadow-[0_12px_30px_-16px_rgba(17,74,159,0.2)] motion-reduce:transition-none xl:p-5"
+            className="flex flex-col min-[430px]:flex-row items-center gap-4 rounded-2xl border border-[#efefef] bg-white p-4 transition-[border-color,box-shadow] duration-300 hover:border-[#c7d9fb] hover:shadow-[0_12px_30px_-16px_rgba(17,74,159,0.2)] motion-reduce:transition-none xl:p-5"
           >
-            <span className="flex size-[104px] shrink-0 items-center justify-center rounded-xl border border-[#efefef] bg-white">
-              <img src={it.image} alt={it.alt} width={96} height={96} loading="lazy" className="size-[88px] object-contain" />
+            <span className="flex size-[104px] shrink-0 self-start min-[430px]:self-center items-center justify-center rounded-xl border border-[#efefef] bg-white">
+              <img
+                src={it.image}
+                alt={it.alt}
+                width={96}
+                height={96}
+                loading="lazy"
+                className="size-[88px] object-contain"
+              />
             </span>
             <div>
-              <h3 className="text-[20px] leading-[1.4] font-medium tracking-[-0.03em] text-primary">{it.title}</h3>
-              <p className={`mt-1.5 text-[16px] leading-[1.5] text-paragraph ${lg18}`}>{it.text}</p>
+              <h3 className="text-[20px] leading-[1.4] font-medium tracking-[-0.03em] text-primary">
+                {it.title}
+              </h3>
+              <p
+                className={`mt-1.5 text-[16px] leading-[1.5] text-paragraph ${lg18}`}
+              >
+                {it.text}
+              </p>
               <small className="mt-2.5 inline-flex rounded-full bg-[#eef5ff] px-2.5 py-[3px] text-[13px] leading-[1.5] text-primary">
                 <span className="sr-only">{data.useLabel} </span>
                 {it.use}
