@@ -4,6 +4,7 @@ import { portfolioData, contactData } from "@/app/components/common/data";
 import type { BadgeItem, ButtonItem, CrumbItem, PointsItem } from "@/app/components/common/Banner/BannerMain";
 import { enquiryHref, type EnquiryTabsData } from "@/app/components/common/Sections/enquiry";
 import { SITE } from "@/app/components/common/site";
+import { schemaFilter } from "@/app/components/common/schemaFilter";
 
 export const ACRONIS_IMG = "/assets/images/acronis";
 export const FORM_ID = "get-started";
@@ -140,4 +141,4 @@ export const acronisJsonLd = (faqs: { question: string; answer: string }[], prod
       "@type": "FAQPage",
       mainEntity: faqs.map((f) => ({ "@type": "Question", name: f.question, acceptedAnswer: { "@type": "Answer", text: f.answer } })),
     },
-  ]).replace(/</g, "\\u003c");
+  ], schemaFilter).replace(/</g, "\\u003c");

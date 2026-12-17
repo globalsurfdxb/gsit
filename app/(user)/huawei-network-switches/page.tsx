@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Index from "@/app/components/HuaweiSwitches/Index";
 import { seo, faqHeaderData } from "@/app/components/HuaweiSwitches/data";
 import { SITE } from "@/app/components/common/site";
+import { schemaFilter } from "@/app/components/common/schemaFilter";
 
 const URL = `${SITE}/huawei-network-switches`;
 const ogImage = { url: `${SITE}${seo.image}`, width: 1200, height: 630, alt: seo.imageAlt };
@@ -46,7 +47,7 @@ const jsonLd = [
 
 const page = () => (
     <>
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd, schemaFilter).replace(/</g, "\\u003c") }} />
         <Index />
     </>
 );

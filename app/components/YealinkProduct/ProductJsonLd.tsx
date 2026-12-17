@@ -1,5 +1,6 @@
 import type { YealinkProductData } from "./Index";
 import { SITE } from "@/app/components/common/site";
+import { schemaFilter } from "@/app/components/common/schemaFilter";
 
 type JsonLdData = Pick<YealinkProductData, "name" | "sku" | "seo" | "image" | "heroData" | "faqHeaderData">;
 
@@ -32,5 +33,5 @@ export default function ProductJsonLd({ data, brand = "Yealink" }: { data: JsonL
     },
   ];
 
-  return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }} />;
+  return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd, schemaFilter).replace(/</g, "\\u003c") }} />;
 }

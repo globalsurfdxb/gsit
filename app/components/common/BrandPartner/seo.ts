@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { contactData } from "@/app/components/common/data";
 import { SITE } from "@/app/components/common/site";
+import { schemaFilter } from "@/app/components/common/schemaFilter";
 
 // Metadata and Organization / WebPage / FAQPage / BreadcrumbList structured data for a brand partner page
 export interface BrandPartnerSeo {
@@ -75,5 +76,5 @@ export function brandPartnerJsonLd(seo: BrandPartnerSeo, faqData: { question: st
       ],
     },
   ];
-  return JSON.stringify(json).replace(/</g, "\\u003c");
+  return JSON.stringify(json, schemaFilter).replace(/</g, "\\u003c");
 }

@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { SITE } from "@/app/components/common/site";
 import { footerData } from "@/public/data/data";
 import { partners, technologyPartnersPage as page } from "./data";
+import { schemaFilter } from "@/app/components/common/schemaFilter";
 
 const url = `${SITE}/${page.slug}`;
 
@@ -69,5 +70,5 @@ export const technologyPartnersJsonLd = () => {
       mainEntity: page.faq.items.map((f) => ({ "@type": "Question", name: f.question, acceptedAnswer: { "@type": "Answer", text: f.answer } })),
     },
   ];
-  return JSON.stringify({ "@context": "https://schema.org", "@graph": graph }).replace(/</g, "\\u003c");
+  return JSON.stringify({ "@context": "https://schema.org", "@graph": graph }, schemaFilter).replace(/</g, "\\u003c");
 };

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { SITE } from "@/app/components/common/site";
 import type { ElvPage } from "./types";
+import { schemaFilter } from "@/app/components/common/schemaFilter";
 
 // Head tags for an ELV & Surveillance page, from the handoff's <head>
 export const elvMetadata = (page: ElvPage): Metadata => {
@@ -28,5 +29,5 @@ export const elvJsonLd = (page: ElvPage) => {
         }
       : b,
   );
-  return JSON.stringify(blocks).replace(/</g, "\\u003c");
+  return JSON.stringify(blocks, schemaFilter).replace(/</g, "\\u003c");
 };

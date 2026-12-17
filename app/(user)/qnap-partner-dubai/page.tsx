@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Index from "@/app/components/QnapPartnerDubai/Index";
 import { seo, faqHeaderData } from "@/app/components/QnapPartnerDubai/data";
 import { SITE } from "@/app/components/common/site";
+import { schemaFilter } from "@/app/components/common/schemaFilter";
 
 const URL = `${SITE}/qnap-partner-dubai`;
 
@@ -61,7 +62,7 @@ const jsonLd = [
 
 const page = () => (
     <>
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd, schemaFilter).replace(/</g, "\\u003c") }} />
         <Index />
     </>
 );

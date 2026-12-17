@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { contactData } from "@/app/components/common/data";
 import { SITE } from "@/app/components/common/site";
 import type { EnvPageData } from "./types";
+import { schemaFilter } from "@/app/components/common/schemaFilter";
 
 // Metadata and JSON-LD (ProfessionalService, WebPage, BreadcrumbList, Service with OfferCatalog, FAQPage) for a CCTV environment page
 
@@ -94,4 +95,4 @@ export function envJsonLd(data: EnvPageData) {
   ];
 }
 
-export const ldScript = (data: EnvPageData) => JSON.stringify(envJsonLd(data)).replace(/</g, "\\u003c");
+export const ldScript = (data: EnvPageData) => JSON.stringify(envJsonLd(data), schemaFilter).replace(/</g, "\\u003c");

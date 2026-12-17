@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Index from "@/app/components/FortinetPartnerDubai/Index";
 import { seo, faqHeaderData } from "@/app/components/FortinetPartnerDubai/data";
 import { SITE } from "@/app/components/common/site";
+import { schemaFilter } from "@/app/components/common/schemaFilter";
 
 const URL = `${SITE}/fortinet-partner-in-dubai`;
 
@@ -42,7 +43,7 @@ const jsonLd = [
 
 const page = () => (
     <>
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd, schemaFilter).replace(/</g, "\\u003c") }} />
         <Index />
     </>
 );

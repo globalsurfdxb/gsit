@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { SITE } from "@/app/components/common/site";
 import type { CyberSolutionPage } from "./types";
+import { schemaFilter } from "@/app/components/common/schemaFilter";
 
 // Head tags for a cybersecurity solution page, from the handoff's <head>
 export const solutionMetadata = (page: CyberSolutionPage): Metadata => {
@@ -45,5 +46,5 @@ export const solutionJsonLd = (page: CyberSolutionPage) => {
         }
       : b,
   );
-  return JSON.stringify(blocks).replace(/</g, "\\u003c");
+  return JSON.stringify(blocks, schemaFilter).replace(/</g, "\\u003c");
 };

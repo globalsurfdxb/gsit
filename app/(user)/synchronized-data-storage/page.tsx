@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Index from "@/app/components/SynchronizedDataStorage/Index";
 import { faqData, seo } from "@/app/components/SynchronizedDataStorage/data";
+import { schemaFilter } from "@/app/components/common/schemaFilter";
 
 export const metadata: Metadata = {
   title: seo.title,
@@ -55,7 +56,7 @@ const jsonLd = {
 export default function Page() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd, schemaFilter) }} />
       <Index />
     </>
   );

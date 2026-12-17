@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { SITE } from "@/app/components/common/site";
 import type { SophosCategoryData } from "./Index";
+import { schemaFilter } from "@/app/components/common/schemaFilter";
 
 // Metadata and structured data for the Sophos category pages
 
@@ -19,7 +20,7 @@ export const sophosCategoryMetadata = (data: SophosCategoryData): Metadata => {
 
 // Organization, CollectionPage (product list), FAQPage and BreadcrumbList from the handoff, pointed at this site
 export const sophosCategoryJsonLd = (data: SophosCategoryData) =>
-  JSON.stringify(data.jsonLd)
+  JSON.stringify(data.jsonLd, schemaFilter)
     .replaceAll("https://www.gs-it.ae/images/", `${SITE}/assets/images/`)
     .replaceAll("https://www.gs-it.ae", SITE)
     .replace(/</g, "\\u003c");
