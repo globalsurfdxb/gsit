@@ -1,4 +1,4 @@
-import { portfolioData } from "../common/data";
+import { portfolioData, contactData } from "../common/data";
 export const bannerData = {
   tag: "END-TO-END IT PROVIDER DUBAI, UAE · SINCE 2013",
   heading: "One Partner.\nEvery Layer of Your IT.",
@@ -206,6 +206,11 @@ export const ctaData = {
     "Send the form. A few lines about your sites or systems are enough.",
     "A specialist for the relevant area reviews your enquiry.",
     "We contact you to suggest next steps, such as a call or an assessment.",
+  ],
+  // Call and email buttons under the steps
+  contacts: [
+    { text: contactData.phone, href: contactData.phoneHref, icon: "Phone" },
+    { text: contactData.email, href: contactData.emailHref, icon: "Mail" },
   ],
   image: "/assets/images/home/cta.jpg",
   form: {

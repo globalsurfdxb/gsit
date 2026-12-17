@@ -6,6 +6,7 @@ import HeadingTag from "@/app/components/common/Heading/HeadingTag";
 import FieldError from "@/app/components/common/forms/FieldError";
 import RecaptchaCheckbox from "@/app/components/common/forms/RecaptchaCheckbox";
 import { contactData } from "@/app/components/common/data";
+import CustomButton from "@/app/components/common/CustomButton";
 import { submitFormElement } from "@/app/lib/form-submissions";
 import { fieldErrorsFrom, type FormFieldErrors } from "@/app/lib/form-validation";
 
@@ -16,6 +17,7 @@ export interface CtaData {
   text: string;
   steps: string[];
   image: string;
+  contacts?: { text: string; href: string; icon: string }[]; // phone / email buttons under the steps
   form: {
     title: string;
     sub: string;
@@ -116,6 +118,13 @@ export default function Cta({ data }: { data: CtaData }) {
                 </li>
               ))}
             </ol>
+            {data.contacts && (
+              <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
+                {data.contacts.map((c, i) => (
+                  <CustomButton key={c.href} text={c.text} href={c.href} leadingIcon={c.icon} icon="" dark={i === 0} bgButton={i === 0 ? "bg-primary" : "bg-white"} />
+                ))}
+              </div>
+            )}
           </div>
 
           <form
