@@ -16,6 +16,7 @@ export const villaAssets = {
   overview: `${assetRoot}/overview.jpg`,
   standards: `${assetRoot}/installation.jpg`,
   contact: `${assetRoot}/contact.jpg`,
+  contactMobile: `${assetRoot}/villa-contact-mobile.jpg`,
 };
 
 const hero: FeatureItem = {
@@ -447,6 +448,7 @@ const faq = {
 
 const contact: ContactSectionData = {
   image: villaAssets.contact,
+  mobileImage: villaAssets.contactMobile,
   imageAlt: "Villa cabling walk-through",
   tag: "Book a walk-through",
   heading: "Tell Us About Your Villa.\nWe Will Plan Every Room.",

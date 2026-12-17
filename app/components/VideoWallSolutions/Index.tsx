@@ -42,7 +42,7 @@ const Index = () => {
       <AmcSection data={amcData} variant="defaultBorder" subtitleClass="max-w-[52ch]" />
       <FaqSection faqHeaderData={faqHeaderData} faqData={faqHeaderData.faqData} variant="default" numberOfListLeft={5} />
       <div id="contact" className="scroll-mt-8">
-        <ContactCta data={contactCtaData} descclass="max-w-[56ch]" sectionspace="pt-[393px] pb-4 md:py-82 2xl:py-[100px]  3xl:py-[135.5px]" />
+        <ContactCta data={contactCtaData} descclass="max-w-[56ch]" sectionspace="pt-[calc((100vw-32px)*0.806+16px)] pb-4 md:py-82 2xl:py-[100px]  3xl:py-[135.5px]" />
       </div>
       <RelatedCards data={relatedData} variant="defaultBorder" subtitleClass="max-w-[52ch]" />
     </>

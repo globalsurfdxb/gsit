@@ -319,20 +319,7 @@
    ]
   }
  ],
- "hero": {
-  "crumbs": [
-   {
-    "label": "Home",
-    "href": "/"
-   },
-   {
-    "label": "Cybersecurity",
-    "href": "/cyber-security"
-   },
-   {
-    "label": "VAPT Services"
-   }
-  ],
+ "hero": { 
   "tag": "Cybersecurity · Detect & Respond",
   "heading": "VAPT Services\nin Dubai",
   "highlightLast": 2,

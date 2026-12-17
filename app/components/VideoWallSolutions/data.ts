@@ -378,7 +378,7 @@ export const faqHeaderData = {
 // Closing call to action (anchor #contact)
 export const contactCtaData = {
   backgroundImage: `${VW}/cta-planning.jpeg`,
-  mobbanner: `${VW}/mob-cta-planning.jpeg`,
+  mobbanner: `${VW}/mob-cta-planning-fade.jpg`,
   tag: "Planning a Video Wall?",
   heading: "Start With the Room and the Content. \nWe'll Size the Wall Around Them.",
   highlightLast: 0,
