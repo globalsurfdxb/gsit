@@ -23,11 +23,11 @@ export const seo = {
 export const bannerData: FeatureItem = {
   tag: "QSC partner in Dubai",
   heading: "QSC Partner Dubai\n for networked AV and live sound",
-  highlightLast: 5,
+  highlightLast: 6,
   description:
     "GS IT is a QSC partner in Dubai for both sides of the brand: the Q-SYS platform for meeting rooms and buildings, and QSC loudspeakers for halls, venues and events. We design, install, programme and support QSC systems across the UAE, and one team stays accountable after go-live.",
   backgroundImage: seo.image,
-  mobbanner: seo.image,
+  mobbanner: `${IMG}/mob-qsc-k2-hero.webp`,
   buttons: [
     { text: "Explore the range", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#range" },
     { text: "Contact us", icon: "", bgButton: "bg-white", dark: false, href: CONTACT_URL },

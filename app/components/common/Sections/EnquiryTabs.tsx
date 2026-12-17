@@ -491,9 +491,9 @@ export default function EnquiryTabs({ data, id = "start" }: { data: EnquiryTabsD
 
         {/* Form card */}
         <div
-          className={`rounded-2xl  sm:p-7 lg:p-8 ${
+          className={`rounded-2xl  sm:p-7 lg:p-8 p-3 ${
             photo ? "border border-white/70 bg-white/80 backdrop-blur-md" : "border border-[#ebf2fd] bg-[#f6fbff]"
-          }`}
+          }  `}
         >
           {status === "done" ? (
             <div role="status" className="grid justify-items-start gap-4 py-6">

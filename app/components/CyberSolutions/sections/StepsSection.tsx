@@ -9,7 +9,8 @@ export default function StepsSection({ s, w = "max-w-[52ch]" }: { s: SectionOf<"
         data={{ ...s.head, data: s.items }}
         variant="defaultBorder"
         subtitleClass={w}
-        gridclass={`grid-cols-1 md:grid-cols-2 ${s.items.length === 5 ? "lg:grid-cols-3 2xl:grid-cols-5" : "lg:grid-cols-4"}`}
+        plain={s.plain}
+        gridclass={`grid-cols-1 md:grid-cols-2 ${s.plain ? "lg:grid-cols-3" : s.items.length === 5 ? "lg:grid-cols-3 2xl:grid-cols-5" : "lg:grid-cols-4"}`}
       />
     </Anchor>
   );

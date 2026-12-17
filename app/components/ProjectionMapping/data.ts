@@ -6,7 +6,7 @@ export const bannerData = {
   highlightLast: 3,
   description: "From architectural facades to indoor environments, GS IT deploys frame-synced projection setups with specialized optics and media control across the UAE.",
   backgroundImage: "/assets/images/projection-mapping/banner.jpeg",
-  mobbanner: "/assets/images/projection-mapping/banner.jpeg",
+  mobbanner: "/assets/images/projection-mapping/mob-banner.jpg",
   points: [
     { value: `${portfolioData.years}+ Years`, desc: "Of AV delivery across \n the UAE" },
     { value: "Survey Led", desc: "Brightness set before quoting" },
@@ -185,7 +185,7 @@ export const partnerslogoData = [
 
 export const recomData = {
   backgroundImage: "/assets/images/projection-mapping/ctabanner.jpeg",
-  mobbanner: "/assets/images/projection-mapping/ctabanner.jpeg",
+  mobbanner: "/assets/images/projection-mapping/mob-ctabanner.jpg",
   tag: "",
   heading: "Make ordinary surfaces \n communicate with high-impact \n projection mapping. ",
   highlightLast: 10,

@@ -178,17 +178,7 @@ const data: Omit<SophosCategoryData, "enquiry"> = {
       "x": 0.704,
       "y": 0.424
     },
-    "crumbs": [
-      {
-        "label": "GS IT Store"
-      },
-      {
-        "label": "Endpoint Security"
-      },
-      {
-        "label": "Sophos"
-      }
-    ],
+     
     "tag": "Device & Workload Defense",
     "heading": [
       "Sophos Endpoint Security",

@@ -138,21 +138,7 @@ export const page: MicrosoftPageData = {
     }
   ],
   hero: {
-    crumbs: [
-      {
-        label: "GS IT Store"
-      },
-      {
-        label: "Security"
-      },
-      {
-        label: "Microsoft",
-        href: "/microsoft-partner-dubai"
-      },
-      {
-        label: "Microsoft security"
-      }
-    ],
+    
     tag: "Microsoft partner in Dubai",
     heading: "Microsoft security solutions in Dubai\nfor identities, devices and data",
     highlightLast: 5,

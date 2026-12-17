@@ -11,8 +11,8 @@ export const bannerData = {
   highlightLast: 5,
   description:
     "GS IT provides end-to-end implementation for Logitech meeting spaces across the UAE. We match every huddle room to boardrooms with reliable hardware, fully configured to work with your preferred video platforms.",
-  backgroundImage: `${IMG}/banner.jpg`,
-  mobbanner: `${IMG}/banner.jpg`,
+  backgroundImage: `${IMG}/banner-wide.webp`,
+  mobbanner: `${IMG}/mob-banner.webp`,
   buttons: [
     { text: "Get a free consultation", icon: "ArrowRight", bgButton: "bg-primary", dark: true, href: CONTACT_URL },
     { text: "View the range", icon: "", bgButton: "bg-white", dark: false, href: "#range" },

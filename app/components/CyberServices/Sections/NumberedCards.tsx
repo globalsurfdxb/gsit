@@ -11,7 +11,7 @@ export default function NumberedCards({ data }: { data: Data }) {
         {data.items.map((it, i) => (
           <li
             key={it.title}
-            className="flex items-start gap-3.5 rounded-2xl border border-[#efefef] bg-linear-to-b from-[#f2f2f9] to-[#f3f6ff] px-5 py-[18px] text-16 !leading-[1.5] text-paragraph"
+            className="flex items-start gap-3.5 rounded-2xl border border-[#efefef] bg-linear-to-b from-[#f2f2f9] to-[#f3f6ff] px-4 lg:px-5 py-[18px] text-16 !leading-[1.5] text-paragraph"
           >
             <span aria-hidden="true" className="grid size-9 flex-none place-items-center rounded-lg bg-[#eef5ff] text-[14px] font-semibold text-primary">
               {String(i + 1).padStart(2, "0")}

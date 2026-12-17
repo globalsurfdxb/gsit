@@ -104,19 +104,8 @@ export const page: MicrosoftPageData = {
     }
   ],
   hero: {
-    crumbs: [
-      {
-        label: "Microsoft",
-        href: "/microsoft-partner-dubai"
-      },
-      {
-        label: "Microsoft 365",
-        href: "/microsoft-365"
-      },
-      {
-        label: "Windows 365"
-      }
-    ],
+    
+    
     tag: "Microsoft partner in Dubai",
     heading: "Windows 365 Cloud PC in Dubai\nyour Windows desktop on any device",
     highlightLast: 6,

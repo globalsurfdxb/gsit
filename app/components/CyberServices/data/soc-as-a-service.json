@@ -352,19 +352,7 @@
   }
  ],
  "hero": {
-  "crumbs": [
-   {
-    "label": "Home",
-    "href": "/"
-   },
-   {
-    "label": "Cybersecurity",
-    "href": "/cyber-security"
-   },
-   {
-    "label": "Managed SOC & MDR"
-   }
-  ],
+   
   "tag": "Managed SOC & MDR Services · Dubai, UAE",
   "heading": "Managed SOC & MDR\nServices in Dubai",
   "highlightLast": 3,

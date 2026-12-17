@@ -96,26 +96,7 @@ export const page: MicrosoftPageData = {
       ]
     }
   ],
-  hero: {
-    crumbs: [
-      {
-        label: "GS IT Store"
-      },
-      {
-        label: "Security"
-      },
-      {
-        label: "Microsoft",
-        href: "/microsoft-partner-dubai"
-      },
-      {
-        label: "Microsoft security",
-        href: "/microsoft-365-security"
-      },
-      {
-        label: "Microsoft Purview"
-      }
-    ],
+  hero: { 
     tag: "Microsoft partner in Dubai",
     heading: "Microsoft Purview in Dubai\ndata protection and compliance",
     highlightLast: 4,

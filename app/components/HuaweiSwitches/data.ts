@@ -8,7 +8,6 @@ import { contactData } from "@/app/components/common/data";
 
 // Generated from huawei-partner-dubai/huawei-network-switches/index.html
 
-const BANNER = "/assets/images/huawei/switches-hero.webp";
 const store = swHref;
 // Card images: the same generic photos the product pages use
 const img = (name: string) => `${SW_IMG}/${name}.webp`;
@@ -22,13 +21,13 @@ export const seo = {
 
 export const bannerData = {
   badge: { label: "Huawei partner in Dubai", logo: "/assets/images/huawei/huawei-logo.svg", alt: "Huawei" },
-  crumbs: [{ label: "GS IT Store", href: "/" }, { label: "Switches" }, { label: "Huawei" }],
+  
   tag: "Huawei network switches",
   heading: "Huawei CloudEngine switches\n from desk to data centre",
   highlightLast: 5,
   description: "Access, aggregation, core and data centre switches from Huawei's current CloudEngine range, ready for Wi-Fi 7 and 10 Gbps campuses. GS IT sizes them to your site, installs them and supports them after go-live.",
-  backgroundImage: BANNER,
-  mobbanner: BANNER,
+  backgroundImage: "/assets/images/huawei/switches-hero-wide.webp",
+  mobbanner: "/assets/images/huawei/mob-switches-hero.webp",
   buttons: [
     { text: "Explore the range", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#range" },
     { text: "Get a quote", icon: "", bgButton: "bg-white", dark: false, href: enq("quote", { src: "Hero: Get a quote" }) },

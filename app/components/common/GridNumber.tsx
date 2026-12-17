@@ -21,6 +21,7 @@ export interface cddata {
 interface BannerProps {
   gridclass?:string;
   boxheight?:string;  
+  plain?: boolean;
   data: cddata;  
   variant: "default" | "defaultBorder" | "subtitle" |"subtitleBorder"; 
   subtitleClass?:string;  
@@ -30,13 +31,13 @@ interface BannerProps {
 
 
  
-export default function GridNumber({ data, gridclass, boxheight,variant,subtitleClass,  }: BannerProps ) { 
+export default function GridNumber({ data, gridclass, boxheight,variant,subtitleClass, plain }: BannerProps ) { 
   return (
     <section className="bg-white py-82 rounded-2xl"> 
       <div className="container ">
          <SectionHeader data={data} variant={variant}    subtitleClass={subtitleClass} />  
          <div className="pt2 lg:pt-[24px]"> 
-           <GridwithNumber data={data.data} gridclass={gridclass} boxheight={boxheight} />
+           <GridwithNumber data={data.data} gridclass={gridclass} boxheight={boxheight} plain={plain} />
          </div>
       </div>
     </section>

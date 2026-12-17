@@ -149,22 +149,7 @@ export const page: MicrosoftPageData = {
       ]
     }
   ],
-  hero: {
-    crumbs: [
-      {
-        label: "GS IT Store"
-      },
-      {
-        label: "Cloud and AI"
-      },
-      {
-        label: "Microsoft",
-        href: "/microsoft-partner-dubai"
-      },
-      {
-        label: "Microsoft 365"
-      }
-    ],
+  hero: { 
     tag: "Microsoft partner in Dubai",
     heading: "Microsoft 365 in Dubai\nplans, licensing and setup",
     highlightLast: 4,

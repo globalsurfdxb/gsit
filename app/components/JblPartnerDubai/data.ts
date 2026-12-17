@@ -28,7 +28,7 @@ export const bannerData: FeatureItem = {
   description:
     "GS IT is a JBL partner in Dubai for hotels, offices, retail, schools, halls and sports venues. Our AV engineers design, install, programme and support JBL Professional sound systems across the UAE, with clear speech and even coverage in every space, and one team stays accountable after go-live.",
   backgroundImage: seo.image,
-  mobbanner: seo.image,
+  mobbanner: `${IMG}/mob-jbl-partner-banner.webp`,
   buttons: [
     { text: "Explore the range", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#range" },
     { text: "Contact us", icon: "", bgButton: "bg-white", dark: false, href: CONTACT_URL },

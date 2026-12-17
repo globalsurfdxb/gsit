@@ -106,24 +106,7 @@ export const page: MicrosoftPageData = {
       ]
     }
   ],
-  hero: {
-    crumbs: [
-      {
-        label: "Microsoft",
-        href: "/microsoft-partner-dubai"
-      },
-      {
-        label: "Microsoft 365",
-        href: "/microsoft-365"
-      },
-      {
-        label: "Migration",
-        href: "/microsoft-365-migration-service"
-      },
-      {
-        label: "Files to SharePoint"
-      }
-    ],
+  hero: { 
     tag: "Microsoft partner in Dubai",
     heading: "File server migration to SharePoint\nand OneDrive",
     highlightLast: 2,

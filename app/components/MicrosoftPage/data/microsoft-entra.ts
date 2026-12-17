@@ -96,26 +96,7 @@ export const page: MicrosoftPageData = {
       ]
     }
   ],
-  hero: {
-    crumbs: [
-      {
-        label: "GS IT Store"
-      },
-      {
-        label: "Security"
-      },
-      {
-        label: "Microsoft",
-        href: "/microsoft-partner-dubai"
-      },
-      {
-        label: "Microsoft security",
-        href: "/microsoft-365-security"
-      },
-      {
-        label: "Microsoft Entra"
-      }
-    ],
+  hero: { 
     tag: "Microsoft partner in Dubai",
     heading: "Microsoft Entra ID in Dubai\nidentity and access for every app",
     highlightLast: 6,

@@ -6,7 +6,7 @@ export const bannerData = {
   highlightLast: 5,
   description: "GS IT delivers customized IPTV solutions, unifying guest and patient displays with your existing property management and clinical systems.",
   backgroundImage: "/assets/images/iptv-hospitality/banner.jpeg", 
-  mobbanner: "/assets/images/iptv-hospitality/banner.jpeg", 
+  mobbanner: "/assets/images/iptv-hospitality/mob-banner.jpeg", 
   points:[
    { value: `${portfolioData.years}+ Years`, desc:"of network & AV deployments in the UAE"},
    { value: `End-to-End`, desc:"Site survey & design to commissioning"},

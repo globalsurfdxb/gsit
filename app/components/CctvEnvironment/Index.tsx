@@ -18,7 +18,7 @@ const Index = ({ data: raw }: { data: EnvPageData }) => {
         descstyle="max-w-[65ch]"
         desktopOverlay
       />
-      {data.clients && <TrustedBy TrustedbyData={logos} label="Our clients" />}
+      {data.clients && <TrustedBy TrustedbyData={logos} label="Our clients" fit />}
       {data.sections.map((s) => (
         <EnvSectionView key={s.id} section={s} />
       ))}

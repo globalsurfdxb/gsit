@@ -199,7 +199,7 @@ export type Section =
   // Dark summary card beside "How we deliver" steps
   | (Base & {
       type: "deliver";
-      card: { icon: string; title: string; muted: string; text: string; link: LinkItem };
+      card: { icon: string; title: string; muted: string; text: string; link?: LinkItem }; // link optional
       caption: string;
       steps: { icon: string; meta: string; title: string; text: string }[];
     })
@@ -219,7 +219,8 @@ export type Section =
       overlap?: { title: string; items: (string | Rich)[] }; // Rich: a line with linked or bold phrases
     })
   
-  | (Base & { type: "steps"; items: { number: string; title: string; description: string; links?: LinkItem[] }[] })
+  // plain: no boxes, large number above each title, three to a row
+  | (Base & { type: "steps"; plain?: boolean; items: { number: string; title: string; description: string; links?: LinkItem[] }[] })
   // Threat cards around a dark "Our Solution" card
   | (Base & {
       type: "bento";

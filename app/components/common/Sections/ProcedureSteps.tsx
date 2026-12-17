@@ -34,7 +34,7 @@ export default function ProcedureSteps({ data, variant, subtitleClass, children,
           {data.data.map((step, i) => (
             <li
               key={i}
-              className={`flex min-w-0 flex-col gap-2.5 rounded-2xl border p-[22px] border-[#efefef] bg-white group hover:border-[#c7d9fb] hover:bg-linear-to-b hover:from-[#f2f2f9] hover:to-[#f3f6ff] `}
+              className={`flex min-w-0 flex-col gap-2.5 rounded-2xl border p-4 lg:p-[22px] border-[#efefef] bg-white group hover:border-[#c7d9fb] hover:bg-linear-to-b hover:from-[#f2f2f9] hover:to-[#f3f6ff] `}
             >
               <span
                 className={`text-[40px] font-bold leading-none tracking-[-0.03em] text-[#dae7f0] group-hover:text-primary group hover:drop-shadow-[0_4px_8px_rgba(0,0,0,0.15)] `}

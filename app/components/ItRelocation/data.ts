@@ -50,7 +50,7 @@ export const itRelocation: ManagedItPage = {
       { value: "Documented", desc: "Asset register and port maps at handover" },
     ],
     image: { src: `${IMG}/it-relocation-hero.webp`, alt: HERO_ALT, width: 1800, height: 1071 },
-    mobileImage: { src: `${IMG}/it-relocation-hero-mobile.webp`, alt: HERO_ALT, width: 900, height: 887 },
+    mobileImage: { src: `${IMG}/it-relocation-hero-mobile-v2.webp`, alt: HERO_ALT, width: 900, height: 1140 },
   },
   trustedBy: [
     { src: "/assets/images/clients/tiger-group-logo.svg", alt: "Tiger Group logo" },
@@ -541,6 +541,8 @@ export const itRelocation: ManagedItPage = {
       id: "get-a-quote",
       image: `${IMG}/it-relocation-cta-background.webp`,
       imageRatio: 0.383,
+      mobileImage: `${IMG}/it-relocation-cta-background-mobile.webp`,
+      mobileImageRatio: 0.696,
       tag: "Plan Your Move",
       heading: "Shifting Offices in the UAE?\nPlan the IT Side With Us.",
       highlightLast: 6,

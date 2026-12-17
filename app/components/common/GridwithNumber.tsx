@@ -29,9 +29,24 @@ interface ProcessStepsProps {
   data: ProcessStep[];
   gridclass?:string;
   boxheight?:string;
+  plain?: boolean; // no box: the large number above the title (IoT approach steps)
 }
 
-export default function GridwithNumber({ data, gridclass="grid-cols-1 md:grid-cols-2 lg:grid-cols-3  ",boxheight }: ProcessStepsProps) {
+export default function GridwithNumber({ data, gridclass="grid-cols-1 md:grid-cols-2 lg:grid-cols-3  ",boxheight, plain }: ProcessStepsProps) {
+  if (plain)
+    return (
+      <section className="pt-52">
+        <ol className={`m-0 grid list-none p-0 ${gridclass} gap-x-8 gap-y-10 xl:gap-x-12`}>
+          {data.map((step) => (
+            <li key={step.number}>
+              <span className="mb-4 block text-[40px] font-bold leading-none tracking-[-0.02em] text-[#DAE7F0] select-none md:text-[50px] lg:mb-5 lg:text-[62px]">{step.number}</span>
+              <h3 className="mb-2.5 text-24 font-medium tracking-[-0.03em] text-primary">{step.title}</h3>
+              <p className="text-18 text-paragraph">{linked(step.description, step.links)}</p>
+            </li>
+          ))}
+        </ol>
+      </section>
+    );
   return (
     <section className="pt-52">
       <div className="">

@@ -19,7 +19,7 @@ const Index = () => {
     <>
       <BannerMain bannerData={bannerData} classpointdes="lg:w-[177px]  3xl:w-[195px]" descstyle="max-w-[59ch]" padding={'pt-[332px] pb-4 md:py-[82px]  lg:py-[80px] 2xl:py-[128px]  3xl:py-[176px]'} />
       <TrustedBy TrustedbyData={TrustedbyData} />
-      <ResidentitSupport data={overviewData} spacey="pt-[333px] pb-4 md:py-82 2xl:py-[95px]" maxw="max-w-[64.3ch]" />
+      <ResidentitSupport data={overviewData} mobileFit spacey="pt-[calc((100vw-32px)*0.667)] pb-4 md:py-82 2xl:py-[95px]" maxw="max-w-[64.3ch]" />
       <KnowWhenYouNeed data={knowwhenData} gridcount={3} variant={'subtitle'} />
       <DaytoDay data={sixFeaturesGridData} variant={'defaultBorder'} subtitleClass="lg:max-w-[38ch] xl:max-w-[53ch]" />
       <HowItWorks data={supportLayerData} variant="subtitleBorder" />
@@ -28,7 +28,7 @@ const Index = () => {
       <WhyChooseUs data={whyChooseUsData} variant={'subtitle'} subtitleClass="max-w-full" />
       <Testimonials data={testimonialsData.review} header={testimonialsData.Header} />
       <TechPartners headerData={partnersData} variant={'defaultBorder'} subtitleClass="max-w-[44ch]" parnerpoints={parnerpoints} logo={logoData} imgheight=' 3xl:mt-[10px] 3xl:mb-6 h-[38px] lg:h-[50px] 2xl:h-[112px]' />
-      <FooterCta data={recomData} descclass="max-w-[70ch]" sectionspace="pt-[393px] pb-4 md:py-82 2xl:py-[100px]  3xl:py-[182.5px]" />
+      <FooterCta data={recomData} descclass="max-w-[70ch]" sectionspace="pt-[calc((100vw-32px)*0.766+16px)] pb-4 md:py-82 2xl:py-[100px]  3xl:py-[182.5px]" />
       <FaqSection faqHeaderData={faqHeaderData} faqData={faqHeaderData.faqData} variant={'default'} />
     </>
   );

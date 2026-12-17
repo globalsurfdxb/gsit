@@ -100,20 +100,7 @@ export const page: MicrosoftPageData = {
       ]
     }
   ],
-  hero: {
-    crumbs: [
-      {
-        label: "Microsoft",
-        href: "/microsoft-partner-dubai"
-      },
-      {
-        label: "Microsoft 365",
-        href: "/microsoft-365"
-      },
-      {
-        label: "SharePoint consulting"
-      }
-    ],
+  hero: { 
     tag: "Microsoft partner in Dubai",
     heading: "SharePoint consulting in Dubai\nintranets, documents and governance",
     highlightLast: 4,
