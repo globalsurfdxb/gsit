@@ -1,5 +1,6 @@
 import { SITE } from "@/app/components/common/site";
 import type { SophosProductData } from "./Index";
+import { schemaFilter } from "@/app/components/common/schemaFilter";
 
 // Product (no price), breadcrumb and FAQ structured data for a Sophos product page
 export default function SophosJsonLd({ data, url }: { data: SophosProductData; url: string }) {
@@ -30,5 +31,5 @@ export default function SophosJsonLd({ data, url }: { data: SophosProductData; u
     },
   ];
 
-  return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }} />;
+  return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd, schemaFilter).replace(/</g, "\\u003c") }} />;
 }

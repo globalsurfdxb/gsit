@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { SITE } from "@/app/components/common/site";
 import { faqHeaderData } from "./data";
+import { schemaFilter } from "@/app/components/common/schemaFilter";
 
 // Head tags and JSON-LD for /cloud-solutions, from the handoff's <head> (ai50 Cloud & AI handoff)
 const PATH = "/cloud-solutions";
@@ -312,5 +313,5 @@ export const cloudSolutionsJsonLd = () =>
       b["@type"] === "FAQPage"
         ? { ...b, mainEntity: faqHeaderData.faqData.map((f) => ({ "@type": "Question", name: f.question.trim(), acceptedAnswer: { "@type": "Answer", text: f.answer.trim() } })) }
         : b,
-    ),
+    ), schemaFilter,
   ).replace(/</g, "\\u003c");

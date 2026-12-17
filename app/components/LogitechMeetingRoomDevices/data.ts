@@ -7,7 +7,7 @@ const CONTACT_URL = "/contact-it-services-dubai";
 export const bannerData = {
   badge: { label: "Logitech Partner", logo: `${IMG}/badge-logo.png`, alt: "Logitech" },
   tag: "Logitech meeting room devices",
-  heading: "Logitech Partner\n for Meeting Rooms in Dubai",
+  heading: "Logitech Partner\n for Meeting Rooms",
   highlightLast: 5,
   description:
     "GS IT provides end-to-end implementation for Logitech meeting spaces across the UAE. We match every huddle room to boardrooms with reliable hardware, fully configured to work with your preferred video platforms.",

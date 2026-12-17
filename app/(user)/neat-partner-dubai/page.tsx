@@ -3,6 +3,7 @@ import Index from "@/app/components/NeatPartnerDubai/Index";
 import { seo, faqHeaderData } from "@/app/components/NeatPartnerDubai/data";
 import { contactData } from "@/app/components/common/data";
 import { SITE } from "@/app/components/common/site";
+import { schemaFilter } from "@/app/components/common/schemaFilter";
 
 const URL = `${SITE}${seo.url}`;
 const ogImage = { url: `${SITE}${seo.image}`, alt: seo.imageAlt };
@@ -78,7 +79,7 @@ const jsonLd = [
 
 const page = () => (
     <>
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd, schemaFilter).replace(/</g, "\\u003c") }} />
         <Index />
     </>
 );

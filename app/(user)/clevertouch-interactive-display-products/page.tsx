@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Index from "@/app/components/ClevertouchCategory/Index";
 import { seo, rangeData, faqHeaderData } from "@/app/components/ClevertouchCategory/data";
 import { SITE } from "@/app/components/common/site";
+import { schemaFilter } from "@/app/components/common/schemaFilter";
 
 const URL = `${SITE}${seo.url}`;
 const ogImage = { url: `${SITE}${seo.image}`, width: 1850, height: 850, alt: seo.imageAlt };
@@ -59,7 +60,7 @@ const jsonLd = [
 
 const page = () => (
     <>
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd, schemaFilter).replace(/</g, "\\u003c") }} />
         <Index />
     </>
 );

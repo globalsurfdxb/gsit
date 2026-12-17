@@ -3,6 +3,7 @@ import Index from "@/app/components/QscPartnerDubai/Index";
 import { seo, faqHeaderData } from "@/app/components/QscPartnerDubai/data";
 import { contactData } from "@/app/components/common/data";
 import { SITE } from "@/app/components/common/site";
+import { schemaFilter } from "@/app/components/common/schemaFilter";
 
 const URL = `${SITE}${seo.url}`;
 const ogImage = { url: `${SITE}${seo.image}`, width: 2700, height: 1000, alt: seo.imageAlt };
@@ -81,7 +82,7 @@ const jsonLd = [
 
 const page = () => (
     <>
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd, schemaFilter).replace(/</g, "\\u003c") }} />
         <Index />
     </>
 );
