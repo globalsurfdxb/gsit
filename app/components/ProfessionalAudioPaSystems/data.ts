@@ -11,7 +11,7 @@ import type { WhyCertifiedData } from "@/app/components/AvConsultingDesign/Secti
 // Professional audio & PA systems page (/professional-audio-pa-systems)
 
 const years = portfolioData.years;
-const clients = Number(portfolioData.clients).toLocaleString("en-US");
+const clients = portfolioData.clients;
 
 const BANNER = "/assets/images/professional-audio-pa-systems/banner.webp";
 const BANNER_ALT =

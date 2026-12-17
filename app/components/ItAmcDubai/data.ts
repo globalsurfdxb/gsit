@@ -433,8 +433,7 @@ export const videoData = {
   thumbnail: "/assets/images/itamc/video-thumb.jpeg",
   mobthumbnail: "/assets/images/itamc/mob-video-thumb.jpg",
   mobthumbnailAlt: "IT AMC engineer monitoring business server infrastructure",
-  videoUrl: "/assets/videos/itamcmain.mp4",
-  // videoUrl: "https://www.youtube.com/embed/2kVbUEsn8uk?si=wc77rvXdgdY6whzA",
+  videoUrl: "https://www.youtube.com/embed/g7nOktN0Jas",
   label: "Watch The IT AMC Overview",
 };
 export const rightFitData = {
@@ -446,6 +445,7 @@ export const rightFitData = {
 };
 // data/businessFitData.ts
 export const businessFitData = {
+  itemHeading: "h3" as const,
   business: {
     title: "Who We Support",
     items: [
@@ -927,8 +927,7 @@ export const seeITData = {
   thumbnail: "/assets/images/itamc/itamcthumb2.jpg",
   mobthumbnail: "/assets/images/itamc/itamcthumb2mob.jpg",
   mobthumbnailAlt: "IT AMC engineer inspecting server and network equipment",
-  videoUrl: "/assets/videos/itamc.mp4",
-  // videoUrl: "https://www.youtube.com/embed/2kVbUEsn8uk?si=wc77rvXdgdY6whzA",
+  videoUrl: "https://www.youtube.com/embed/2kVbUEsn8uk",
   label: "See Our IT AMC in Action",
 };
 
@@ -1066,7 +1065,7 @@ export const faqHeaderData = {
     {
       question: "What is the IT AMC response and resolution SLA?",
       answer:
-        "GS IT guarantees a 0–10 minute remote response time across all priority levels for ticket acknowledgement and initial troubleshooting. Onsite dispatch and resolution timelines are priority-based—1–4 hours for high-priority outages, 4–8 hours for medium-priority issues, and 8–36 hours for low-priority requests. Final resolution times depend on issue complexity, parts availability, vendor or ISP dependencies, and site access.",
+        "GS IT provides a 0–10 minute remote response time across all priority levels for ticket acknowledgement and initial troubleshooting. Onsite support targets are 1–4 hours for high-priority outages, 4–8 hours for medium-priority issues, and 8–36 hours for low-priority requests. Resolution targets are defined separately, with same-day restoration for high-priority outages, same-day or next-business-day resolution for medium-priority issues, and queue-based resolution for low-priority requests. Actual resolution times depend on issue complexity, site access, approvals, parts availability, third-party dependencies, support availability and the agreed AMC scope.",
     },
     {
       question: "Does GS IT provide a ticketing portal and support reports?",
@@ -1162,9 +1161,11 @@ export const recomData = {
   backgroundImage: "/assets/images/itamc/ftbanner.jpeg",
   mobbanner: "/assets/images/itamc/mobftbanner-v2.jpg",
   tag: "Get Started Today",
-  heading: "Ready to Fix Your IT \n Permanently? ",
+  heading: "Ready for Reliable,\nHassle-Free IT?",
   highlightLast: 7,
-  cta: "Get a free <uppercase>IT AMC</uppercase> quote",
+  cta: `Call ${contactData.phone}`,
+  ctaHref: contactData.phoneHref,
+  ctaOutline: true,
   description:
     "Free infrastructure audit · Custom proposal in 24hrs · No lock-in commitment",
 };
@@ -1172,6 +1173,7 @@ export const recomData = {
 // Footer callback form: Name | Company, Phone | Email, then Number of users.
 export const itAmcFooterForm: CallbackFormData = {
   title: "Request a Call Back",
+  titleAs: "p",
   subtitle: "Lets discuss your IT support needs",
   submitText: "Request Call Back",
   fields: [
@@ -1452,6 +1454,8 @@ export const coverageModelsData = {
     },
     {
       id: "demand-support",
+      href: "/on-call-it-support-dubai",
+      cue: "Learn more",
       tag: "Pay per incident",
       title: "Demand / Issue Based Support",
       description:
@@ -1459,6 +1463,8 @@ export const coverageModelsData = {
     },
     {
       id: "resident-engineer",
+      href: "/resident-It-engineer-amc", // capital "I": matches the page's URL
+      cue: "Learn more",
       tag: "On-premise",
       title: "Resident Engineer AMC",
       description:
@@ -1466,6 +1472,8 @@ export const coverageModelsData = {
     },
     {
       id: "remote-only",
+      href: "/remote-it-support-amc",
+      cue: "Learn more",
       tag: "24/7 HELP DESK",
       title: "Remote Only Support",
       description:
@@ -1479,6 +1487,7 @@ export const coverageModelsData = {
         "Already under AMC elsewhere? Upgrade to GS IT in 3 days with no service gaps. Learn more.",
         href: "/switching-it-amc-provider-dubai", // Optional: Add a link if needed
       isDarkTag: true, // Matches the dark blue tag badge style in the design
+      defaultActive: true, // looks hovered until another linked card is hovered
     },
   ],
 };
@@ -1591,7 +1600,7 @@ export const pricingPlansData = {
   subhead:
     "IT AMC pricing depends on your team size, device count, SLA tier, and compliance needs. Here's what to expect — and what to watch out for.",
   bannerText:
-    "Every plan : priority-based SLA (High 0-10 min · Med · Low) · support hours & AV / ELV / SIRA scoped to your needs",
+    "Every plan: priority-based SLA (0–10 minutes Remote support for all priorities) · support hours & AV / ELV / SIRA scoped to your needs",
 
   plans: [
     {
@@ -1618,7 +1627,7 @@ export const pricingPlansData = {
     {
       id: "business-360",
       name: "Business 360 AMC",
-      tagline: "For Small Offices",
+      tagline: "For Small to Medium Offices",
       isPopular: true,
       features: [
         { label: "Remote support", value: "8x5 to 24x7" },

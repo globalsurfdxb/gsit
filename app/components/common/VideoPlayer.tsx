@@ -5,7 +5,7 @@ import Image from "next/image";
 
 interface VideoPlayerProps {
   thumbnail: string;
-  videoUrl: string;
+  videoUrl: string; // video file, or a https://www.youtube.com/embed/<id> link for the YouTube player
   label: string;
   mobthumbnail: string;
   mobthumbnailAlt?: string;
@@ -15,6 +15,7 @@ interface VideoPlayerProps {
 export default function VideoPlayer({ thumbnail, videoUrl, label, mobthumbnail, mobthumbnailAlt, className="" }: VideoPlayerProps) {
   const [playing, setPlaying] = useState(false);
   const [muted, setMuted] = useState(true);
+  const isYouTube = videoUrl.startsWith("https://www.youtube.com/embed/");
 
 
 
@@ -56,6 +57,15 @@ export default function VideoPlayer({ thumbnail, videoUrl, label, mobthumbnail, 
             </span>
           </div>
         </button>
+      ) : isYouTube ? (
+        <iframe
+          src={`${videoUrl}?autoplay=1&playsinline=1&rel=0`}
+          title={label}
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerPolicy="strict-origin-when-cross-origin"
+          allowFullScreen
+          className="absolute inset-0 w-full h-full border-0 bg-black"
+        />
       ) : (
         <video
           src={videoUrl}

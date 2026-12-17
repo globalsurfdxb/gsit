@@ -24,6 +24,7 @@ interface OnePartnerSectionProps {
   };
   cards: PartnerCard[];
   columns?: 3 | 4; // cards per row on desktop
+  cardHeading?: "h3" | "h4"; // heading level of the card titles (default h4)
   resultBox?: {
     tag: string;
     title: string;
@@ -36,6 +37,7 @@ export const OnePartnerSection: React.FC<OnePartnerSectionProps> = ({
   header,
   cards,
   columns = 4,
+  cardHeading: CardHeading = "h4",
   resultBox,
 }) => {
   return (
@@ -75,9 +77,9 @@ export const OnePartnerSection: React.FC<OnePartnerSectionProps> = ({
                   )
                 )}
                 <div className="flex flex-col gap-4 mt-4 lg:mt-6">
-                  <h4 className="text-18 font-semibold text-primary">
+                  <CardHeading className="text-18 font-semibold text-primary">
                     {card.title}
-                  </h4>
+                  </CardHeading>
                   <p className="text-[16px]  text-paragraph  leading-[1.4]">
                     {card.description}
                   </p>

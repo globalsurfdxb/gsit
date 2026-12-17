@@ -1,7 +1,7 @@
  import { portfolioData } from "../common/data";
 
-    
- 
+
+
 export const BannerFormItem = {
   tag: "Plan · Build · Integrate · Go-Live",
   heading: "New Office IT Setup in Dubai",
@@ -34,7 +34,7 @@ export const BannerFormItem = {
     { value: "IT · AV · ELV", desc: "One project team" },
   ],
 };
- 
+
  export const officeSetupData = {
   tag: "360° Technology Services for Your New Office",
   heading: "One Plan. One Partner.\nEvery Technology Your Office Needs.",
@@ -257,43 +257,43 @@ export const whyGsitDeliversData = {
 export const clientSuccessData = {
   bgImage: `/assets/images/structured-handover/slider-banner.jpeg`,
   quoteIcon: `/assets/images/structured-handover/invertedcomma.svg`,
- slides: [
-  {
-    tags: ["Client Success", "Food Retail", "UAE"],
-    number: "360°",
-    numberLabel: "FULL-SCOPE COVERAGE",
-    title: "One Partner.\nFull 360° Service",
-    desc: "A leading international food company has trusted GS IT for over 7 years — a dedicated team delivering full 360° coverage across their Dubai offices and warehouse, spanning IT infrastructure, AV, ELV and SIRA-approved support, all under one accountable AMC.",
-  },
-  {
-    tags: ["Client Success", "Government", "UAE"],
-    number: "24/7",
-    numberLabel: "COMMAND & CONTROL AV",
-    title: "Complex AV.\nExperience center",
-    desc: "For a UAE government client, GS IT maintains a complete, mission-critical AV environment — including a full command-and-control centre — kept operational around the clock.",
-  },
-  {
-    tags: ["Client Success", "Real estate", "UAE"],
-    number: `${portfolioData.years}`,
-    numberLabel: "Years | Zero downtime",
-    title: `${portfolioData.years} Years of IT AMC.\nZero Critical Downtime.`,
-    desc: `A leading UAE real-estate company has trusted GS IT with their IT AMC for ${portfolioData.years} consecutive years — we keep their entire IT environment running with zero critical downtime across every site.`,
-  },
-  {
-    tags: ["Client Success", "Retail outlet", "UAE"],
-    number: "20+",
-    numberLabel: "Outlets Managed",
-    title: "20+ Outlets.\nOne IT & ELV Partner",
-    desc: "For 5 years, GS IT has run the complete IT and ELV stack for a leading UAE bakery-retail brand — full IT infrastructure and SIRA-approved ELV across the head office and 20+ outlets in Dubai and across the UAE, backed by a dedicated",
-  },
-],
+  slides: [
+    {
+      tags: ["Client Success", "Food Retail", "UAE"],
+      number: "360°",
+      numberLabel: "FULL-SCOPE COVERAGE",
+      title: "One Partner.\nFull 360° Service",
+      desc: "A leading international food company has trusted GS IT for over 7 years — a dedicated team delivering full 360° coverage across their Dubai offices and warehouse, spanning IT infrastructure, AV, ELV and SIRA-approved support, all under one accountable AMC.",
+    },
+    {
+      tags: ["Client Success", "Government", "UAE"],
+      number: "24/7",
+      numberLabel: "COMMAND & CONTROL AV",
+      title: "Complex AV.\nExperience center",
+      desc: "For a UAE government client, GS IT maintains a complete, mission-critical AV environment — including a full command-and-control centre — kept operational around the clock.",
+    },
+    {
+      tags: ["Client Success", "Real estate", "UAE"],
+      number: `${portfolioData.years}`,
+      numberLabel: "Years | Zero downtime",
+      title: `${portfolioData.years} Years of IT AMC.\nZero Critical Downtime.`,
+      desc: `A leading UAE real-estate company has trusted GS IT with their IT AMC for ${portfolioData.years} consecutive years — we keep their entire IT environment running with zero critical downtime across every site.`,
+    },
+    {
+      tags: ["Client Success", "Retail outlet", "UAE"],
+      number: "20+",
+      numberLabel: "Outlets Managed",
+      title: "20+ Outlets.\nOne IT & ELV Partner",
+      desc: "For 5 years, GS IT has run the complete IT and ELV stack for a leading UAE bakery-retail brand — full IT infrastructure and SIRA-approved ELV across the head office and 20+ outlets in Dubai and across the UAE, backed by a dedicated AMC engineer",
+    },
+  ],
 };
-  
-   
- 
+
+
+
 export const recomData = {
-    backgroundImage: "/assets/images/new-office-it-setup/ctabanner.jpeg", 
-  mobbanner: "/assets/images/new-office-it-setup/mobctabanner.jpg", 
+    backgroundImage: "/assets/images/new-office-it-setup/ctabanner.jpeg",
+  mobbanner: "/assets/images/new-office-it-setup/mobctabanner.jpg",
   tag: "",
   heading: "Your team should walk into a new \n office and start working, not wait for \n the IT to catch up.",
   highlightLast: 21,
@@ -311,7 +311,7 @@ export const recomData = {
     userOptions: ["1 - 10", "11 - 25", "26 - 50", "51 - 100", "100+"],
   },
  };
- 
+
 export const faqHeaderData = {
   tag: "FAQs",
   heading: "Frequently Asked Questions ",
