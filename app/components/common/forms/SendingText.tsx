@@ -6,9 +6,9 @@ export default function SendingText({ text = "Sending" }: { text?: string }) {
       <span>{text.replace(/[.…\s]+$/, "")}</span>
 
       <span className="sending-dots" aria-hidden="true">
-        <span >.</span>
-        <span >.</span>
-        <span >.</span>
+        <span />
+        <span />
+        <span />
       </span>
     </span>
   );

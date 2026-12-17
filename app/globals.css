@@ -807,6 +807,9 @@ body {
 }
 
 .sending-dots > span {
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
   background-color: currentColor;
   animation: sending-wave 1.4s ease-in-out infinite;
   will-change: transform, opacity;
