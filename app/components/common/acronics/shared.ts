@@ -9,7 +9,7 @@ import { schemaFilter } from "@/app/components/common/schemaFilter";
 export const ACRONIS_IMG = "/assets/images/acronis";
 export const FORM_ID = "get-started";
 
-const CLIENTS = Number(portfolioData.clients).toLocaleString("en-US");
+const CLIENTS = portfolioData.clients;
 
 export const acronisBadge: BadgeItem = {
   logo: `${ACRONIS_IMG}/acronis-gold-service-provider.png`,

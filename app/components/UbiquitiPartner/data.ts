@@ -22,7 +22,7 @@ export const seo = {
   imageAlt: "Ubiquiti UniFi access point, switch, Cloud Gateway, cameras and door readers",
 };
 
-const clients = Number(portfolioData.clients).toLocaleString("en-US");
+const clients = portfolioData.clients;
 
 export const bannerData = { 
   badge: { label: "Authorized Partner", alt: "Authorized Ubiquiti Partner", mark: { text: "UBIQUITI", accent: "" } },

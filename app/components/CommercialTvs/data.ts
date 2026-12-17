@@ -48,7 +48,7 @@ export const bannerData = {
   points: [
     { value: `${portfolioData.years}+ years`, desc: "In the UAE" },
     {
-      value: `${Number(portfolioData.clients).toLocaleString("en-US")}+`,
+      value: `${portfolioData.clients}+`,
       desc: "Clients served",
     },
     { value: "AVIXA CTS, ANP", desc: "AV engineers" },

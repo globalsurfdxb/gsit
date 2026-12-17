@@ -26,7 +26,7 @@ export const bannerData = {
   ], 
    points: [
                   { value: `${portfolioData.years}+ years`, desc: "delivering IT and AV in the UAE" },
-                  { value: `${Number(portfolioData.clients).toLocaleString("en-US")}+`, desc: "clients served" },
+                  { value: `${portfolioData.clients}+`, desc: "clients served" },
                   { value: `${portfolioData.employees}+`, desc: "in-house specialists" },
                   { value: `${portfolioData.google_score}`, desc: "Google rating" },
             ],

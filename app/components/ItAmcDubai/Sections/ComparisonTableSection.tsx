@@ -6,6 +6,7 @@ import { Linked, type TextWithLinks } from "@/app/components/common/TextLinks";
 type Cell = { status: string; text: string };
 type ComparisonTableSectionProps = {
   subtitleClass?: string; // width of the subhead; defaults to 61ch
+  footerHeading?: "h3" | "h4"; // heading level of the footer card titles (default h4)
   data: {
     header: { tag: string; heading: string; highlightLast: number; subhead: string };
     columns: string[]; // 4 columns, or 3 to drop the middle comparison column
@@ -122,6 +123,7 @@ const StatusCell: React.FC<{ cell: Cell }> = ({ cell }) => {
 export const ComparisonTableSection: React.FC<ComparisonTableSectionProps> = ({
   data,
   subtitleClass = "max-w-[61ch]",
+  footerHeading: FooterHeading = "h4",
 }) => {
   const { header, columns, rows, badge, footers } = data;
   const lastIndex = rows.length - 1;
@@ -282,9 +284,9 @@ export const ComparisonTableSection: React.FC<ComparisonTableSectionProps> = ({
               </span>
             )}
             <div>
-              <h4 className="mb-2 text-24-medium text-paragraph">
+              <FooterHeading className="mb-2 text-24-medium text-paragraph">
                 {footers.left.title}
-              </h4>
+              </FooterHeading>
               <p className="m-0 text-18 leading-[1.4444] text-[#8188A0]">
                 {footers.left.description}
               </p>
@@ -292,7 +294,7 @@ export const ComparisonTableSection: React.FC<ComparisonTableSectionProps> = ({
           </div>
 
           <div className="flex h-full flex-col justify-center rounded-[16px] bg-[#F5F9FC] p-6 text-primary">
-            <h4 className="mb-2 text-24-medium">{footers.right.title}</h4>
+            <FooterHeading className="mb-2 text-24-medium">{footers.right.title}</FooterHeading>
             <p className="m-0 text-18 leading-[1.444] text-primary">
               {footers.right.description}
             </p>

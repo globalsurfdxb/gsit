@@ -26,6 +26,7 @@ export interface FeatureItem {
   description?: string;
   cta?: string; // omit when the form is the only action
   ctaHref?: string;
+  ctaOutline?: boolean; // outlined main button instead of the filled one
   secondaryCta?: string;
   secondaryCtaHref?: string;
   points?: string[];
@@ -48,6 +49,7 @@ export interface FormField {
 
 export interface CallbackFormData {
   title: string;
+  titleAs?: "h2" | "p"; // tag of the form title (default h2)
   subtitle: string;
   submitText: string;
   fields?: FormField[]; // defaults to name, email, phone, number of users
@@ -129,6 +131,7 @@ export default function FooterCtaWithForm({
   const [submitError, setSubmitError] = useState(false);
   const [fieldErrors, setFieldErrors] = useState<FormFieldErrors>({});
   const reduceMotion = useReducedMotion();
+  const FormTitle = form?.titleAs ?? "h2";
 
   useEffect(() => {
     const check = () => setIsMobile(window.innerWidth < 768);
@@ -202,9 +205,9 @@ export default function FooterCtaWithForm({
                 : "w-full xl:w-[542px] xl:max-w-[542px] shrink-0 rounded-[18px] border border-white/50 bg-white/40 p-6 shadow-[0_8px_32px_0_rgba(17,74,159,0.10)] backdrop-blur-xl"}
             >
               <div>
-                <h2 className="text-primary text-24  leading-[1.333] tracking-[-0.03em]">
+                <FormTitle className="text-primary text-24  leading-[1.333] tracking-[-0.03em]">
                   {form.title}
-                </h2>
+                </FormTitle>
                 <p className="mt-1 text-paragraph text-18 leading-[1.444]">
                   {form.subtitle}
                 </p>
@@ -427,7 +430,8 @@ export default function FooterCtaWithForm({
             <div className="pt-6 md:pt-8 flex flex-col md:flex-row md:items-center gap-4">
               <CustomButton
                 text={data.cta}
-                dark={true}
+                dark={!data.ctaOutline}
+                bgButton={data.ctaOutline ? "bg-white" : undefined}
                 href={data.ctaHref}
                 icon="/assets/images/icons/fullarrow.svg"
               />

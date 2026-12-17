@@ -12,7 +12,7 @@ import type { WhyCertifiedData } from "@/app/components/AvConsultingDesign/Secti
 // AV control & room automation page (/av-control-room-automation)
 
 const years = portfolioData.years;
-const clients = Number(portfolioData.clients).toLocaleString("en-US");
+const clients = portfolioData.clients;
 
 // A space card: opens the form on the given tab with the space picked
 // (pick: the form's space option, when the card's title differs from it)

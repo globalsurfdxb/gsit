@@ -82,7 +82,7 @@ export default function Footer() {
           <div className="grid grid-cols-1 md:grid-cols-3 2xl:grid-cols-[auto_auto_209px]  gap-8 md:gap-16 lg:gap-0">
             {footerData.navColumns.map((col, i) => (
               <div key={i} className="flex flex-col gap-2">
-                <h4 className="text-black text-27-medium  tracking-[-3%]">{col.title}</h4>
+                <p className="text-black text-27-medium  tracking-[-3%]">{col.title}</p>
                 <ul className="flex flex-col ">
                   {col.links.map((link, j) => (
                     <li key={j} className="md:my-[2px]">

@@ -359,7 +359,7 @@ export const ctaData = {
   tag: "Get started",
   heading: "Plan your Absen LED display\n with an AV engineer",
   highlightLast: 4,
-  subhead: `Absen partner · ${Number(portfolioData.clients).toLocaleString("en-US")}+ UAE clients · ${portfolioData.years}+ years. Supply, design, installation and support from one accountable team.`,
+  subhead: `Absen partner · ${portfolioData.clients}+ UAE clients · ${portfolioData.years}+ years. Supply, design, installation and support from one accountable team.`,
   backgroundImage: `${IMG}/banner.webp`,
   steps: [
     { num: "01", title: "Tell us the space, its size and what the display needs to do." },

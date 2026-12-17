@@ -2,17 +2,18 @@
 // (14 in 2026) and goes up by one each January.
 export const FOUNDED_YEAR = 2013;
 
+// clients and projects are written with the thousands separator, as shown on the site ("1,500").
 export const portfolioData = {
   years: String(new Date().getFullYear() - FOUNDED_YEAR + 1),
-  clients: "1500",
+  clients: "1,500",
   employees: "150",
-  projects: "4500",
+  projects: "4,500",
   google_score: "4.8",
 };
 
 // The same counts with thousands separators, for use in text: `${portfolioFormatted.clients}+ clients` → "1,500+ clients".
 // JSON data files use the {clients_formatted}, {employees_formatted} and {projects_formatted} tokens instead.
-const withCommas = (n: string) => Number(n).toLocaleString("en-US");
+const withCommas = (n: string) => Number(n.replace(/,/g, "")).toLocaleString("en-US");
 export const portfolioFormatted = {
   clients: withCommas(portfolioData.clients),
   employees: withCommas(portfolioData.employees),

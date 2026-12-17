@@ -86,12 +86,13 @@ const Index = () => {
           <OnePartnerSection
             header={onePartnerData.header}
             cards={onePartnerData.cards}
+            cardHeading="h3"
             resultBox={onePartnerData.resultBox}
           />
         </div>
       </div>
       {/* section 6 */}
-      <ComparisonTableSection data={comparisonData} />
+      <ComparisonTableSection data={comparisonData} footerHeading="h3" />
       {/* section 7 */}
       <TeamAccreditationSection data={teamAccreditationData} />
       {/* section 8 */}

@@ -87,7 +87,7 @@ const unifiEnquiry = (c: FormCopy, p: PageBits): EnquiryTabsData => ({
   note: p.note ?? "Clicked Enquire on an option? The form is already filled in with your choice.",
   glance: {
     strong: "Authorized Ubiquiti Partner",
-    text: ` · ${Number(portfolioData.clients).toLocaleString("en-US")}+ UAE clients · ${portfolioData.years}+ years. Supply, installation and support from one accountable team.`,
+    text: ` · ${portfolioData.clients}+ UAE clients · ${portfolioData.years}+ years. Supply, installation and support from one accountable team.`,
   },
   legend: "What do you need?",
   tabs: c.tabs,
