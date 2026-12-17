@@ -140,17 +140,18 @@
         "leads": [
           {
             "text": "RP-SMA connectors",
-            "top": "calc((100% - var(--pb)) * .64)",
-            "left": "32.7%"
+            "top": "64%",
+            "right": "84%"
           },
           {
             "text": "GbE PoE in RJ45 port",
-            "top": "calc((100% - var(--pb)) * .46)",
-            "left": "78.8%"
+            "top": "46%",
+            "left": "78.8%",
+            "below": true
           },
           {
             "text": "Reset button",
-            "top": "calc((100% - var(--pb)) * .13)",
+            "top": "13%",
             "left": "75.4%"
           }
         ]
