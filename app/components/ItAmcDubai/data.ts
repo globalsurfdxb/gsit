@@ -1066,7 +1066,7 @@ export const faqHeaderData = {
     {
       question: "What is the IT AMC response and resolution SLA?",
       answer:
-        "GS IT uses different response times based on the priority of an issue. High-priority issues can have a 0–5 minute response time, while medium-priority issues can have a 15–30 minute response time and low-priority issues 30–45 minutes. The time needed for final resolution can vary based on technical complexity, replacement part availability, vendor or ISP dependencies, and access permissions.",
+        "GS IT guarantees a 0–10 minute remote response time across all priority levels for ticket acknowledgement and initial troubleshooting. Onsite dispatch and resolution timelines are priority-based—1–4 hours for high-priority outages, 4–8 hours for medium-priority issues, and 8–36 hours for low-priority requests. Final resolution times depend on issue complexity, parts availability, vendor or ISP dependencies, and site access.",
     },
     {
       question: "Does GS IT provide a ticketing portal and support reports?",

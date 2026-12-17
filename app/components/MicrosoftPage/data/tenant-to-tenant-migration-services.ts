@@ -106,24 +106,7 @@ export const page: MicrosoftPageData = {
       ]
     }
   ],
-  hero: {
-    crumbs: [
-      {
-        label: "Microsoft",
-        href: "/microsoft-partner-dubai"
-      },
-      {
-        label: "Microsoft 365",
-        href: "/microsoft-365"
-      },
-      {
-        label: "Migration",
-        href: "/microsoft-365-migration-service"
-      },
-      {
-        label: "Tenant to tenant"
-      }
-    ],
+  hero: { 
     tag: "Microsoft partner in Dubai",
     heading: "Tenant-to-tenant migration in Dubai\nfor mergers, acquisitions and divestitures",
     highlightLast: 5,

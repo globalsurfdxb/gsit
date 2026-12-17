@@ -103,7 +103,7 @@ export const partnerslogoData = [
 
 export const recomData = {
   backgroundImage: "/assets/images/wi-fi-solutions/ctabanner.jpeg",
-  mobbanner: "/assets/images/wi-fi-solutions/ctabanner.jpeg",
+  mobbanner: "/assets/images/wi-fi-solutions/mob-ctabanner.jpg",
   tag: "",
   heading: "Ready to switch to professional Wi-Fi \n solutions for network stability? ",
   highlightLast: 11,

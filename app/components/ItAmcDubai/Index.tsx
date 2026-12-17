@@ -131,7 +131,7 @@ const Index = () => {
       <GettingStartedSection data={gettingStartedData} />
 
       {/* section 17 */}
-      <LatestInsightsSection data={latestInsightsData} />
+      {/* <LatestInsightsSection data={latestInsightsData} /> */}
 
       {/* section 18 */}
       <RelatedServices

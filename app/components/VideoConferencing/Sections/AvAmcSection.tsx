@@ -34,7 +34,7 @@ export const AVAMCSection: React.FC<AVAMCSectionProps> = ({
       <div className="container mx-auto px-4 md:px-8">
         <div className="flex flex-col lg:flex-row gap-[20px] lg:gap-[30px] items-start">
           {/* Left Column: Reusable Header Block */}
-          <div className="w-full sticky top-2 lg:max-w-[765px] flex flex-col justify-between">
+          <div className="w-full lg:sticky top-2 lg:max-w-[765px] flex flex-col justify-between">
           
               <HeaderContentAction
                 tag={tag}

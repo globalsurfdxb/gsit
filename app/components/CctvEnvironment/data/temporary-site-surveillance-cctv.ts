@@ -44,20 +44,7 @@ export const data: EnvPageData = {
       "SIRA-Compliant Event & Exhibition CCTV"
     ]
   },
-  "banner": {
-    "crumbs": [
-      {
-        "label": "Home",
-        "href": "/"
-      },
-      {
-        "label": "CCTV Solutions",
-        "href": "/cctv-solutions"
-      },
-      {
-        "label": "Temporary Site CCTV"
-      }
-    ],
+  "banner": { 
     "tag": "CCTV Solutions · Construction & Events",
     "heading": "Temporary Site CCTV\n Solutions in Dubai",
     "highlightLast": 3,

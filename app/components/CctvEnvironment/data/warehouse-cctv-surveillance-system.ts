@@ -45,19 +45,7 @@ export const data: EnvPageData = {
     ]
   },
   "banner": {
-    "crumbs": [
-      {
-        "label": "Home",
-        "href": "/"
-      },
-      {
-        "label": "CCTV Solutions",
-        "href": "/cctv-solutions"
-      },
-      {
-        "label": "Warehouse CCTV"
-      }
-    ],
+    
     "tag": "CCTV Solutions · Warehouses",
     "heading": "Warehouse CCTV Systems\n in Dubai",
     "highlightLast": 2,

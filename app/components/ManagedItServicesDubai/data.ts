@@ -224,8 +224,8 @@ export const managedItServicesDubai: ManagedItPage = {
         { id: "delivery", title: "Service Delivery Lead", description: "Owns your SLA, escalations and monthly reporting as your single point of contact.", icon: "UserCheck" },
       ],
       accreditation: {
-        title: "Key technology partners",
-        subtitle: "The cloud, security, server and networking platforms we deploy, monitor and maintain for you.",
+        title: "Our team's certifications",
+        subtitle: "Individual certifications held by GS IT engineers across the cloud, security and networking platforms we manage for you.",
       },
     },
     {
@@ -498,13 +498,13 @@ export const managedItServicesDubai: ManagedItPage = {
     {
       type: "callback",
       id: "get-started",
-      image: `${IMG}/managed-it-services-dubai-cta.webp`,
-      imageRatio: 0.6,
+      plain: true,
       tag: "Get started",
       heading: "Book Your Free\nIT Assessment",
       highlightLast: 2,
       text: "Share a few details about your business. A GS IT specialist will call you to arrange the assessment and scope your managed IT proposal.",
       button: { text: "Request my quote", href: "#cb-name" },
+      points: ["Free assessment, no commitment", "Documented scope and SLA", "One fixed monthly fee", "Reply within one business day"],
       form: {
         title: "Request a managed IT quote",
         subtitle: "We reply within one business day.",
@@ -514,6 +514,8 @@ export const managedItServicesDubai: ManagedItPage = {
           { name: "company", label: "Company", type: "text", required: true, autoComplete: "organization", half: true },
           { name: "phone", label: "Phone", type: "tel", required: true, autoComplete: "tel", half: true },
           { name: "email", label: "Work email", type: "email", required: true, autoComplete: "email", half: true },
+          { name: "users", label: "Number of users", type: "select", required: true, half: true, placeholder: "Select", options: ["1 to 20", "21 to 60", "61 to 150", "150+"] },
+          { name: "current_support", label: "Current IT support", type: "select", half: true, placeholder: "Select", options: ["GS IT AMC client", "Another provider", "In-house IT", "No formal support"] },
           { name: "requirement", label: "About your IT (optional)", type: "textarea", rows: 3 },
         ],
       },

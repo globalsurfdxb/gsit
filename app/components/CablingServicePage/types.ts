@@ -96,6 +96,7 @@ export interface RelatedServicesSectionData {
 
 export interface ContactSectionData {
   image: string;
+  mobileImage?: string; // phones: own crop for the banner above the copy (defaults to image)
   imageAlt: string;
   tag: string;
   heading: string;

@@ -5,6 +5,7 @@ import CustomButton from "@/app/components/common/CustomButton";
 
 interface LayoutRequestCTAData {
   image: string;
+  mobileImage?: string; // phones: own crop for the banner above the copy (defaults to image)
   imageAlt: string;
   tag: string;
   heading: string;
@@ -29,7 +30,7 @@ export default function LayoutRequestCTA({ data }: { data: LayoutRequestCTAData 
 
       {/* Mobile: photo as a banner above the copy */}
       <div className="relative h-[220px] sm:h-[280px] md:hidden">
-        <Image src={data.image} alt={data.imageAlt} fill sizes="100vw" className="object-cover object-[85%_center]" />
+        <Image src={data.mobileImage ?? data.image} alt={data.imageAlt} fill sizes="100vw" className={`object-cover ${data.mobileImage ? "object-center" : "object-[85%_center]"}`} />
         <div className="absolute inset-x-0 top-0 -bottom-2 bg-[linear-gradient(180deg,rgba(255,255,255,0)_35%,rgba(255,255,255,0.5)_62%,rgba(255,255,255,0.88)_82%,#fff_94%)]" />
       </div>
 

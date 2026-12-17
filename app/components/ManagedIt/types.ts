@@ -80,8 +80,10 @@ export type Section =
   | Sec<
       "callback",
       {
-        image: string;
-        imageRatio: number; // photo height ÷ width: sizes the space above the copy on phones
+        image?: string; // not used with plain
+        imageRatio?: number; // photo height ÷ width: sizes the space above the copy on phones
+        plain?: boolean; // white section with no photo: copy and checklist left, bordered form right
+        points?: string[]; // checklist under the text
         mobileImage?: string; // optional phone photo (default: image)
         mobileImageRatio?: number; // its height ÷ width; used instead of imageRatio when mobileImage is set
         tag: string;
