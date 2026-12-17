@@ -77,6 +77,8 @@ interface BannerProps {
   // Full-width overlay on every desktop size (md and up, including 3xl),
   // replacing the default overlay that is hidden from 3xl.
   desktopOverlay?: boolean;
+  // Tablet and desktop: a semi-transparent black layer over the image, under the text.
+  blackOverlay?: boolean;
   // Optional content ordering and marker styles used by service-page heroes.
   // Defaults preserve the existing banner layout on all current pages.
   bannerCtaBeforeDescription?: boolean;
@@ -180,6 +182,7 @@ export default function BannerMain({
   darkMode = false,
   darkTone,
   desktopOverlay = false,
+  blackOverlay = false,
   bannerCtaBeforeDescription = false,
   bannerCtaClassName = "",
   keypointsAfterButtons = false,
@@ -369,6 +372,7 @@ export default function BannerMain({
             }}
           />
         )}
+        {blackOverlay && <div aria-hidden="true" className="hidden md:block absolute inset-0 rounded-2xl bg-black/55" />}
 
         {/* Desktop badge sits in the banner's bottom-right corner (inside the photo frame for productShot) */}
         {bannerData.badge && (
