@@ -97,25 +97,7 @@ export const page: MicrosoftPageData = {
     }
   ],
   hero: {
-    crumbs: [
-      {
-        label: "GS IT Store"
-      },
-      {
-        label: "Security"
-      },
-      {
-        label: "Microsoft",
-        href: "/microsoft-partner-dubai"
-      },
-      {
-        label: "Microsoft security",
-        href: "/microsoft-365-security"
-      },
-      {
-        label: "Microsoft Intune"
-      }
-    ],
+     
     tag: "Microsoft partner in Dubai",
     heading: "Microsoft Intune in Dubai\ndevice management from the cloud",
     highlightLast: 5,

@@ -7,7 +7,6 @@ import { enquiryHref as enq, type EnquiryTabsData } from "@/app/components/commo
 // From huawei-partner-dubai/index.html
 
 const IMG = "/assets/images/huawei/partner";
-const BANNER = "/assets/images/huawei/partner-hero.webp";
 const primary = (text: string, href: string) => ({ text, icon: "ArrowRight", bgButton: "bg-primary", dark: true, href });
 const outline = (text: string, href: string) => ({ text, icon: "", bgButton: "bg-white", dark: false, href });
 
@@ -22,10 +21,10 @@ export const bannerData = {
   badge: { label: "Huawei partner in Dubai", logo: "/assets/images/huawei/huawei-logo.svg", alt: "Huawei" },
   tag: "Huawei Partner in Dubai",
   heading: "Huawei Partner in Dubai\n for networks, storage and smart meeting rooms",
-  highlightLast: 6,
+  highlightLast: 7,
   description: "GS IT supplies, deploys and supports Huawei enterprise technology across the UAE: campus switching and Wi-Fi 7, OceanStor data storage, IdeaHub collaboration boards and the eKit range for smaller offices. One team sizes it, installs it and stays accountable after go-live.",
-  backgroundImage: BANNER,
-  mobbanner: BANNER,
+  backgroundImage: "/assets/images/huawei/partner-hero-wide.webp",
+  mobbanner: "/assets/images/huawei/mob-partner-hero.webp",
   buttons: [
     { text: "Explore products", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#range" },
     outline("Get a quote", enq("quote", { src: "Hero: Get a quote" })),

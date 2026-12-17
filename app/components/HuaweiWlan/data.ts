@@ -8,7 +8,6 @@ import { contactData } from "@/app/components/common/data";
 
 // Generated from huawei-partner-dubai/huawei-wlan-solutions/index.html
 
-const BANNER = "/assets/images/huawei/wlan-hero.webp";
 const store = wlHref;
 // Card images: the same generic photos the product pages use
 const img = (name: string) => `${WL_IMG}/${name}.webp`;
@@ -22,13 +21,13 @@ export const seo = {
 
 export const bannerData = {
   badge: { label: "Huawei partner in Dubai", logo: "/assets/images/huawei/huawei-logo.svg", alt: "Huawei" },
-  crumbs: [{ label: "GS IT Store", href: "/" }, { label: "Wireless" }, { label: "Huawei" }],
+  
   tag: "Huawei WLAN",
   heading: "Huawei AirEngine Wi-Fi 7\n access points and controllers",
   highlightLast: 4,
   description: "Current Huawei Wi-Fi 7 access points for offices, schools, hotels and outdoor areas, plus the controllers that run them. GS IT surveys your site, plans coverage, installs the access points and supports them after go-live.",
-  backgroundImage: BANNER,
-  mobbanner: BANNER,
+  backgroundImage: "/assets/images/huawei/wlan-hero-wide.webp",
+  mobbanner: "/assets/images/huawei/mob-wlan-hero.webp",
   buttons: [
     { text: "Explore the range", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#range" },
     { text: "Get a quote", icon: "", bgButton: "bg-white", dark: false, href: enq("quote", { src: "Hero: Get a quote" }) },

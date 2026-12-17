@@ -100,20 +100,7 @@ export const page: MicrosoftPageData = {
       ]
     }
   ],
-  hero: {
-    crumbs: [
-      {
-        label: "Microsoft",
-        href: "/microsoft-partner-dubai"
-      },
-      {
-        label: "Microsoft 365",
-        href: "/microsoft-365"
-      },
-      {
-        label: "Migration"
-      }
-    ],
+  hero: { 
     tag: "Microsoft partner in Dubai",
     heading: "Microsoft 365 migration in Dubai\nmail, files and whole tenants",
     highlightLast: 5,
@@ -395,7 +382,7 @@ export const page: MicrosoftPageData = {
   },
   enquiry: {
     tag: "Get started",
-    heading: "Plan your Microsoft 365 migration\nwith a migration specialist",
+    heading: "Plan your Microsoft 365 migration {{with a migration specialist}}",
     highlightLast: 4,
     steps: [
       "Tell us what you are moving and how much.",

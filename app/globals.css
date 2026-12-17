@@ -841,3 +841,15 @@ body {
     opacity: 1;
   }
 }
+
+/* IoT page illustrations (CyberSolutions/IotSolutionsDubai/IotArt.tsx): sensor rings pulse, data lines flow */
+@keyframes iot-pulse { 0% { transform: scale(.3); opacity: .7; } 100% { transform: scale(1.6); opacity: 0; } }
+@keyframes iot-dash { to { stroke-dashoffset: -24; } }
+.iot-ring { transform-origin: center; transform-box: fill-box; opacity: 0; animation: iot-pulse 3.2s ease-out infinite; }
+.iot-flow path { animation: iot-dash 2.4s linear infinite; }
+@media (prefers-reduced-motion: reduce) { .iot-ring { animation: none; opacity: .25; } .iot-flow path { animation: none; } }
+
+/* AI agents page illustrations (CyberSolutions/AiAgentsAutomation/AiArt.tsx): the hub glow breathes */
+@keyframes ai-glow { 0%, 100% { opacity: .35; transform: scale(1); } 50% { opacity: .6; transform: scale(1.04); } }
+.ai-glow { transform-origin: center; transform-box: fill-box; animation: ai-glow 4s ease-in-out infinite; }
+@media (prefers-reduced-motion: reduce) { .ai-glow { animation: none; } }

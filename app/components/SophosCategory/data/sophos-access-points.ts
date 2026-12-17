@@ -166,17 +166,7 @@ const data: Omit<SophosCategoryData, "enquiry"> = {
       "x": 0.72,
       "y": 0.454
     },
-    "crumbs": [
-      {
-        "label": "GS IT Store"
-      },
-      {
-        "label": "Access Points"
-      },
-      {
-        "label": "Sophos"
-      }
-    ],
+    
     "tag": "Cloud-Managed Wi-Fi 6 & 6E",
     "heading": [
       "Sophos Wireless Access Points",

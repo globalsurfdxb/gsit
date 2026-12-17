@@ -30,7 +30,7 @@ const Index = () => {
     
       <FaqSection faqHeaderData={faqHeaderData} faqData={faqHeaderData.faqData} variant={"default"} />
       <Cta data={ctaData} />
-      <div className="overflow-hidden"><KnowledgeInsights data={KnowledgeData} variant={'subtitle'} /></div>
+      {/* <div className="overflow-hidden"><KnowledgeInsights data={KnowledgeData} variant={'subtitle'} /></div> */}
     </>
   );
 };

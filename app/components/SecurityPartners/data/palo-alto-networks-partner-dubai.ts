@@ -15,16 +15,13 @@ export const paloAltoNetworksPartnerDubai: SecurityPartnerData = {
     imageAlt: "Palo Alto Networks firewall security protecting a network in Dubai",
   },
   bannerData: {
-    crumbs: [
-      { label: "Cyber Security", href: "/cyber-security" },
-      { label: "Palo Alto Networks Partner" },
-    ],
+    
     tag: "Palo Alto Networks Partner in Dubai",
     heading: "Palo Alto Networks partner in Dubai\n for firewalls, SASE and security operations",
     highlightLast: 6,
     description: "GS IT is a Palo Alto Networks partner in Dubai, supplying PA-Series firewalls, Prisma SASE and Cortex across the UAE. We size each firewall to your real traffic, migrate your rules and keep subscriptions current, so your protection works as hard in year three as on day one.",
-    backgroundImage: img("paloalto/paloalto-hero.webp"),
-    mobbanner: img("paloalto/paloalto-hero.webp"),
+    backgroundImage: img("paloalto/paloalto-hero-wide-v4.webp"),
+    mobbanner: img("paloalto/mob-paloalto-hero-v4.webp"),
     buttons: [
       { text: "Explore products", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#range" },
       { text: "Get a quote", icon: "", bgButton: "bg-white", dark: false, href: enq("new", { src: "Hero: Get a quote" }) },

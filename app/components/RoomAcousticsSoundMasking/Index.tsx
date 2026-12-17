@@ -33,7 +33,7 @@ const Index = () => (
     <Testimonials data={testimonialsData.review} header={data.reviewsHeader} />
     <TechPartners headerData={data.partnersHeader} variant={"subtitle"} logo={data.partnersLogos} />
     <div id="contact" className="scroll-mt-8">
-      <ContactCta data={data.ctaData as CtaData} descclass="max-w-[65ch]" sectionspace="pt-[393px] pb-4 md:py-82 2xl:py-[100px] 3xl:py-[135.5px]" />
+      <ContactCta data={data.ctaData as CtaData} mobileBgSize="auto" descclass="max-w-[65ch] md:max-w-[38ch]" sectionspace="pt-[393px] pb-4 md:py-82 2xl:py-[100px] 3xl:py-[135.5px]" />
     </div>
     <FaqSection faqHeaderData={data.faqHeaderData} faqData={data.faqHeaderData.faqData} variant={"default"} numberOfListLeft={5} />
   </>

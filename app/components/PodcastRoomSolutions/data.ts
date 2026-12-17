@@ -6,7 +6,7 @@ export const bannerData = {
   highlightLast: 8,
   description: "Create a professional podcast room with integrated AV systems that bring audio, video, lighting, and control together around your recording workflow in Dubai.",
   backgroundImage: "/assets/images/podcast-room-solutions/banner.jpeg",
-  mobbanner: "/assets/images/podcast-room-solutions/banner.jpeg",
+  mobbanner: "/assets/images/podcast-room-solutions/mob-banner.jpg",
   points: [
     { value: `${portfolioData.years}+`, desc: "Years of Experience" },
     { value: "4K", desc: "Podcast Video" },
@@ -163,7 +163,7 @@ export const whyChooseUsData = {
 }
 export const recomData = {
   backgroundImage: "/assets/images/podcast-room-solutions/ctabanner.jpeg",
-  mobbanner: "/assets/images/podcast-room-solutions/ctabanner.jpeg",
+  mobbanner: "/assets/images/podcast-room-solutions/mob-ctabanner.jpg",
   tag: "",
   heading: "Build a Podcast Room Ready to \n Record",
   highlightLast: 8,

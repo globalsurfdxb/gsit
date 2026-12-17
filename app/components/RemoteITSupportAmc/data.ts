@@ -6,7 +6,7 @@ export const bannerData = {
   highlightLast: 3,
   description: "A fully remote support model that keeps your business backed by responsive IT expertise, proactive checks and specialist escalation when needed.",
   backgroundImage: "/assets/images/remoteitsupport/banner.jpeg",
-  mobbanner: "/assets/images/remoteitsupport/banner.jpeg",
+  mobbanner: "/assets/images/remoteitsupport/mob-banner.jpg",
   points: [
     { value: `${portfolioData.years}+ Years`, desc: "IT Service & Consulting" },
     { value: "0-15 Min", desc: "Target Initial Response" },
@@ -91,7 +91,7 @@ servicesData: [
 
 export const recomData = {
   backgroundImage: "/assets/images/remoteitsupport/ctabanner.jpeg",
-  mobbanner: "/assets/images/remoteitsupport/ctabanner.jpeg",
+  mobbanner: "/assets/images/remoteitsupport/mob-ctabanner.jpg",
   tag: "",
   heading: "Ready to give your IT team a remote \n backline?",
   highlightLast: 10,

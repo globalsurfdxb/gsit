@@ -106,24 +106,7 @@ export const page: MicrosoftPageData = {
       ]
     }
   ],
-  hero: {
-    crumbs: [
-      {
-        label: "Microsoft",
-        href: "/microsoft-partner-dubai"
-      },
-      {
-        label: "Microsoft 365",
-        href: "/microsoft-365"
-      },
-      {
-        label: "Migration",
-        href: "/microsoft-365-migration-service"
-      },
-      {
-        label: "Exchange Online"
-      }
-    ],
+  hero: { 
     tag: "Microsoft partner in Dubai",
     heading: "Exchange to Exchange Online migration\nfrom on-premises to Microsoft 365",
     highlightLast: 5,

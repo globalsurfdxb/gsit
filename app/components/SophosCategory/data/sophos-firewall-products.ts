@@ -280,17 +280,7 @@ const data: Omit<SophosCategoryData, "enquiry"> = {
       "x": 0.722,
       "y": 0.454
     },
-    "crumbs": [
-      {
-        "label": "GS IT Store"
-      },
-      {
-        "label": "Firewalls"
-      },
-      {
-        "label": "Sophos"
-      }
-    ],
+    
     "tag": "Next-Gen Network Defense",
     "heading": [
       "Sophos XGS Firewalls",

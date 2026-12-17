@@ -14,18 +14,13 @@ export const safeticaDlpSolutions: SecurityPartnerData = {
     image: img("safetica/safetica-dlp-hero.webp"),
     imageAlt: "Safetica DLP data protection shield",
   },
-  bannerData: {
-    crumbs: [
-      { label: "Cyber Security", href: "/cyber-security" },
-      { label: "Safetica Partner", href: "/safetica-partner-dubai" },
-      { label: "Safetica DLP" },
-    ],
+  bannerData: { 
     tag: "Safetica DLP in Dubai",
     heading: "Safetica DLP in Dubai\n stop sensitive data leaving the business",
     highlightLast: 6,
     description: "Safetica DLP finds your confidential files, classifies them and controls where they can go, across laptops, cloud apps, external devices and AI assistants. GS IT supplies Safetica DLP in Dubai and across the UAE, sets policies that fit how your teams work, and manages it after go-live.",
     backgroundImage: img("safetica/safetica-dlp-hero.webp"),
-    mobbanner: img("safetica/safetica-dlp-hero.webp"),
+    mobbanner: img("safetica/mob-safetica-dlp-hero.webp"),
     buttons: [
       {
         text: "Get a DLP quote",

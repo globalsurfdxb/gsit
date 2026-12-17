@@ -44,20 +44,7 @@ export const data: EnvPageData = {
       "Maintenance & AMC"
     ]
   },
-  "banner": {
-    "crumbs": [
-      {
-        "label": "Home",
-        "href": "/"
-      },
-      {
-        "label": "CCTV Solutions",
-        "href": "/cctv-solutions"
-      },
-      {
-        "label": "Residential Building CCTV"
-      }
-    ],
+  "banner": { 
     "tag": "CCTV Solutions · Residential Buildings",
     "heading": "Smart Residential Building CCTV\n Systems in Dubai",
     "highlightLast": 3,

@@ -44,20 +44,7 @@ export const data: EnvPageData = {
       "Maintenance & 24/7 Support"
     ]
   },
-  "banner": {
-    "crumbs": [
-      {
-        "label": "Home",
-        "href": "/"
-      },
-      {
-        "label": "CCTV Solutions",
-        "href": "/cctv-solutions"
-      },
-      {
-        "label": "Office CCTV"
-      }
-    ],
+  "banner": { 
     "tag": "CCTV Solutions · Offices",
     "heading": "Office CCTV\n Installation in Dubai",
     "highlightLast": 3,

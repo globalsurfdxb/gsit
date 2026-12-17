@@ -15,10 +15,7 @@ export const sentinelonePartnerDubai: SecurityPartnerData = {
     imageAlt: "SentinelOne Singularity security over the Dubai skyline",
   },
   bannerData: {
-    crumbs: [
-      { label: "Cyber Security", href: "/cyber-security" },
-      { label: "SentinelOne Partner" },
-    ],
+     
     tag: "SentinelOne Partner in Dubai",
     heading: "SentinelOne partner in Dubai\n for autonomous endpoint, cloud and identity security",
     highlightLast: 7,

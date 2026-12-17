@@ -14,17 +14,13 @@ export const safeticaPartnerDubai: SecurityPartnerData = {
     image: img("safetica/safetica-hero.webp"),
     imageAlt: "Safetica data protection with the Dubai skyline",
   },
-  bannerData: {
-    crumbs: [
-      { label: "Cyber Security", href: "/cyber-security" },
-      { label: "Safetica Partner" },
-    ],
+  bannerData: { 
     tag: "Safetica Partner in Dubai",
     heading: "Safetica partner in Dubai\n for data loss prevention and insider risk",
     highlightLast: 7,
     description: "GS IT is a Safetica partner in Dubai, supplying and managing Safetica for organisations across the UAE. We license it, find where your sensitive data lives, and set policies that match how your teams actually work, so data stays inside the business without slowing anyone down.",
     backgroundImage: img("safetica/safetica-hero.webp"),
-    mobbanner: img("safetica/safetica-hero.webp"),
+    mobbanner: img("safetica/mob-safetica-hero.webp"),
     buttons: [
       { text: "Explore products", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#range" },
       { text: "Get a quote", icon: "", bgButton: "bg-white", dark: false, href: enq("new", { src: "Hero: Get a quote" }) },

@@ -20,14 +20,14 @@ export const seo = {
 };
 
 export const bannerData = {
-  crumbs: [{ label: "Home", href: "/" }, { label: "Technology Partners" }, { label: "HP Poly" }],
+  
   tag: "HP Poly partner in Dubai",
   heading: "HP Poly Partner Dubai\n for meeting rooms and phones",
   highlightLast: 5,
   description:
     "GS IT is an HP Poly partner in Dubai. We supply, install and support HP Poly video bars, modular room systems, conference phones and desk phones for businesses across the UAE. We size each room, demo the system in your own space, and order only once you agree.",
   backgroundImage: `${IMG}/hp-poly-meeting-room-hero.jpeg`,
-  mobbanner: `${IMG}/hp-poly-meeting-room-hero.jpeg`,
+  mobbanner: `${IMG}/mob-hp-poly-meeting-room-hero.jpg`,
   buttons: [
     { text: "Explore products", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#range" },
     { text: "Contact us", icon: "", bgButton: "bg-white", dark: false, href: CONTACT_URL },
