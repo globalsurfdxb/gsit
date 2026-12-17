@@ -202,17 +202,7 @@ const data: Omit<SophosCategoryData, "enquiry"> = {
       "x": 0.69,
       "y": 0.502
     },
-    "crumbs": [
-      {
-        "label": "GS IT Store"
-      },
-      {
-        "label": "Switches"
-      },
-      {
-        "label": "Sophos"
-      }
-    ],
+     
     "tag": "LAN Edge Connectivity",
     "heading": [
       "Sophos Network Switches",

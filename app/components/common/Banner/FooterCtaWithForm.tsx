@@ -64,6 +64,8 @@ interface ctaProps {
   onSubmit?: (values: FormValues) => void | Promise<void>;
   /** Extra copy under the description, e.g. a line with phone and email links */
   extra?: React.ReactNode;
+  /** White section, no photo: copy and a two-column checklist on the left, a bordered form card on the right */
+  plain?: boolean;
 }
 
 const defaultUserOptions = ["1 - 10", "11 - 25", "26 - 50", "51 - 100", "100+"];
@@ -117,6 +119,7 @@ export default function FooterCtaWithForm({
   formKey = "it_amc_footer_callback",
   onSubmit,
   extra,
+  plain = false,
 }: ctaProps) {
   const [isMobile, setIsMobile] = useState(false);
   const fields = form ? form.fields ?? defaultFields(form.userOptions) : [];
@@ -186,6 +189,150 @@ export default function FooterCtaWithForm({
       setSubmitting(false);
     }
   };
+
+  const formEl = form ? (
+            <motion.form
+              variants={reduceMotion ? undefined : formCard}
+              initial={reduceMotion ? undefined : "hidden"}
+              whileInView={reduceMotion ? undefined : "show"}
+              viewport={{ once: true, amount: 0.2 }}
+              onSubmit={handleSubmit}
+              className={plain
+                ? "w-full shrink-0 rounded-2xl border border-[#E5E7EB] bg-white p-6"
+                : "w-full xl:w-[542px] xl:max-w-[542px] shrink-0 rounded-[18px] border border-white/50 bg-white/40 p-6 shadow-[0_8px_32px_0_rgba(17,74,159,0.10)] backdrop-blur-xl"}
+            >
+              <div>
+                <h2 className="text-primary text-24  leading-[1.333] tracking-[-0.03em]">
+                  {form.title}
+                </h2>
+                <p className="mt-1 text-paragraph text-18 leading-[1.444]">
+                  {form.subtitle}
+                </p>
+              </div>
+
+              <div className="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-x-3 gap-y-4">
+                {fields.map((field) => {
+                  const id = `cb-${field.name}`;
+                  const value = values[field.name] ?? "";
+                  const mappedField = contactFieldForName(field.name);
+                  const required = mappedField !== "company" && field.required;
+                  const label = mappedField === "company" ? field.label.replace(/\s*\*\s*$/, "") : field.label;
+                  const errorField = mappedField && mappedField !== "company" ? mappedField as ContactField : null;
+                  const errorId = `${id}-error`;
+                  return (
+                    <div key={field.name} className={field.half ? "" : "sm:col-span-2"}>
+                      <label htmlFor={id} className={labelClass}>
+                        {label}
+                      </label>
+
+                      {field.type === "select" ? (
+                        <FormSelect
+                          id={id}
+                          name={field.name}
+                          required={required}
+                          clearable={!required}
+                          placeholder={field.placeholder ?? "Select an option"}
+                          options={field.options ?? []}
+                          value={value}
+                          onChange={(v) => changeValue(field.name, v)}
+                          invalid={Boolean(errorField && fieldErrors[errorField])}
+                          describedBy={errorField ? errorId : undefined}
+                          className={fieldClass}
+                        />
+                      ) : field.type === "textarea" ? (
+                        <textarea
+                          id={id}
+                          name={field.name}
+                          required={required}
+                          rows={field.rows ?? 3}
+                          placeholder={field.placeholder}
+                          value={value}
+                          onChange={handleChange(field.name)}
+                          aria-invalid={Boolean(errorField && fieldErrors[errorField])}
+                          aria-describedby={errorField ? errorId : undefined}
+                          className={textareaClass}
+                        />
+                      ) : (
+                        <input
+                          id={id}
+                          name={field.name}
+                          type={field.type}
+                          required={required}
+                          autoComplete={field.autoComplete}
+                          placeholder={field.placeholder}
+                          value={value}
+                          onChange={handleChange(field.name)}
+                          aria-invalid={Boolean(errorField && fieldErrors[errorField])}
+                          aria-describedby={errorField ? errorId : undefined}
+                          className={fieldClass}
+                        />
+                      )}
+                      {errorField && <FieldError id={errorId} message={fieldErrors[errorField]} />}
+                    </div>
+                  );
+                })}
+
+                <RecaptchaCheckbox />
+                <motion.button
+                  type="submit"
+                  disabled={submitting}
+                  whileHover={reduceMotion ? undefined : { scale: 1.015 }}
+                  whileTap={reduceMotion ? undefined : { scale: 0.98 }}
+                  className="sm:col-span-2 mt-2 lg:mt-2 w-full h-[45px] rounded-xl
+  bg-primary text-white text-[16px] leading-none
+  transition-colors duration-300
+  hover:bg-[#0d3a7d]
+  disabled:opacity-60 disabled:cursor-not-allowed"
+                >
+                  {submitting ? <SendingText /> : form.submitText}
+                </motion.button>
+                {submitMessage && (
+                  <p role={submitError ? "alert" : "status"} className={`sm:col-span-2 text-sm ${submitError ? "text-red-600" : "text-green-700"}`}>
+                    {submitMessage}
+                  </p>
+                )}
+              </div>
+            </motion.form>
+  ) : null;
+
+  if (plain) {
+    return (
+      <section className="relative overflow-hidden rounded-2xl bg-white">
+        <div className="container relative z-[1] grid gap-8 py-10 lg:grid-cols-[1fr_520px] lg:items-center lg:gap-16 lg:py-[72px] 3xl:py-82">
+          <div>
+            {data.tag && <SectionTag text={data.tag} />}
+            <div className={data.tag ? "mt-4" : ""}>
+              <HeadingTag
+                as="h2"
+                highlightLast={data.highlightLast}
+                className="text-heading md:whitespace-pre-line"
+                text={data.heading}
+                titlebrake="hidden "
+              />
+            </div>
+            {data.description && (
+              <p className={`text-18 text-paragraph ${descclass ?? ""} mt-4`}>{data.description}</p>
+            )}
+            {extra && <div className={`text-18 text-paragraph ${descclass ?? ""} mt-4`}>{extra}</div>}
+            {data.points && data.points.length > 0 && (
+              <ul className="mt-7 grid max-w-[640px] grid-cols-1 gap-x-8 gap-y-6 md:grid-cols-2">
+                {data.points.map((item) => (
+                  <li key={item} className="flex gap-4 text-18 text-paragraph">
+                    <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" strokeWidth="1.6" aria-hidden="true" className="h-8 w-8 shrink-0 text-primary">
+                      <circle cx="16" cy="16" r="13" />
+                      <path d="M10.5 16.5l3.5 3.5 7.5-8" />
+                    </svg>
+                    <span className="self-center">{item}</span>
+                  </li>
+                ))}
+              </ul>
+            )}
+          </div>
+          {formEl}
+        </div>
+      </section>
+    );
+  }
 
   return (
     <section
@@ -298,117 +445,7 @@ export default function FooterCtaWithForm({
           </div>
 
           {/* ───────── Right glass form card ───────── */}
-          {form && (
-            <motion.form
-              variants={reduceMotion ? undefined : formCard}
-              initial={reduceMotion ? undefined : "hidden"}
-              whileInView={reduceMotion ? undefined : "show"}
-              viewport={{ once: true, amount: 0.2 }}
-              onSubmit={handleSubmit}
-              className="w-full xl:w-[542px] xl:max-w-[542px] shrink-0
-       
-        rounded-[18px]
-        border border-white/50
-        bg-white/40
-        p-6
-
- 
-  shadow-[0_8px_32px_0_rgba(17,74,159,0.10)]
-  backdrop-blur-xl"
-            >
-              <div>
-                <h2 className="text-primary text-24  leading-[1.333] tracking-[-0.03em]">
-                  {form.title}
-                </h2>
-                <p className="mt-1 text-paragraph text-18 leading-[1.444]">
-                  {form.subtitle}
-                </p>
-              </div>
-
-              <div className="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-x-3 gap-y-4">
-                {fields.map((field) => {
-                  const id = `cb-${field.name}`;
-                  const value = values[field.name] ?? "";
-                  const mappedField = contactFieldForName(field.name);
-                  const required = mappedField !== "company" && field.required;
-                  const label = mappedField === "company" ? field.label.replace(/\s*\*\s*$/, "") : field.label;
-                  const errorField = mappedField && mappedField !== "company" ? mappedField as ContactField : null;
-                  const errorId = `${id}-error`;
-                  return (
-                    <div key={field.name} className={field.half ? "" : "sm:col-span-2"}>
-                      <label htmlFor={id} className={labelClass}>
-                        {label}
-                      </label>
-
-                      {field.type === "select" ? (
-                        <FormSelect
-                          id={id}
-                          name={field.name}
-                          required={required}
-                          clearable={!required}
-                          placeholder={field.placeholder ?? "Select an option"}
-                          options={field.options ?? []}
-                          value={value}
-                          onChange={(v) => changeValue(field.name, v)}
-                          invalid={Boolean(errorField && fieldErrors[errorField])}
-                          describedBy={errorField ? errorId : undefined}
-                          className={fieldClass}
-                        />
-                      ) : field.type === "textarea" ? (
-                        <textarea
-                          id={id}
-                          name={field.name}
-                          required={required}
-                          rows={field.rows ?? 3}
-                          placeholder={field.placeholder}
-                          value={value}
-                          onChange={handleChange(field.name)}
-                          aria-invalid={Boolean(errorField && fieldErrors[errorField])}
-                          aria-describedby={errorField ? errorId : undefined}
-                          className={textareaClass}
-                        />
-                      ) : (
-                        <input
-                          id={id}
-                          name={field.name}
-                          type={field.type}
-                          required={required}
-                          autoComplete={field.autoComplete}
-                          placeholder={field.placeholder}
-                          value={value}
-                          onChange={handleChange(field.name)}
-                          aria-invalid={Boolean(errorField && fieldErrors[errorField])}
-                          aria-describedby={errorField ? errorId : undefined}
-                          className={fieldClass}
-                        />
-                      )}
-                      {errorField && <FieldError id={errorId} message={fieldErrors[errorField]} />}
-                    </div>
-                  );
-                })}
-
-                <RecaptchaCheckbox />
-                <motion.button
-                  type="submit"
-                  disabled={submitting}
-                  whileHover={reduceMotion ? undefined : { scale: 1.015 }}
-                  whileTap={reduceMotion ? undefined : { scale: 0.98 }}
-                  className="sm:col-span-2 mt-2 lg:mt-2 w-full h-[45px] rounded-xl
-  bg-primary text-white text-[16px] leading-none
-  transition-colors duration-300
-  hover:bg-[#0d3a7d]
-  disabled:opacity-60 disabled:cursor-not-allowed"
-                >
-                  {submitting ? <SendingText /> : form.submitText}
-                </motion.button>
-                {submitMessage && (
-                  <p role={submitError ? "alert" : "status"} className={`sm:col-span-2 text-sm ${submitError ? "text-red-600" : "text-green-700"}`}>
-                    {submitMessage}
-                  </p>
-                )}
-              </div>
-            </motion.form>
-          )}
+          {formEl}
         </div>
       </div>
     </section>

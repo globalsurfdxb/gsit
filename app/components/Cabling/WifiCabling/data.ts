@@ -579,6 +579,7 @@ const faq = {
 /* ───────────── Plan the wired foundation (CTA) ───────────── */
 const contact = {
   image: wifiCablingAssets.contact,
+  mobileImage: wifiCablingAssets.contactMobile,
   imageAlt: "Adding Wi-Fi Access Points or Upgrading Your Wireless Network?",
   tag: "Plan the wired foundation",
   heading: "Adding Wi-Fi Access Points\nor Upgrading Your Wireless Network?",

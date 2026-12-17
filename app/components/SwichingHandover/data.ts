@@ -344,10 +344,10 @@ export const clientSuccessData = {
   },
   {
     tags: ["Client Success", "Real estate", "UAE"],
-    number: "13",
+    number: `${portfolioData.years}`,
     numberLabel: "Years | Zero downtime",
     title: `${portfolioData.years} Years of IT AMC.\nZero Critical Downtime.`,
-    desc: "A leading UAE real-estate company has trusted GS IT with their IT AMC for 13 consecutive years — we keep their entire IT environment running with zero critical downtime across every site.",
+    desc: `A leading UAE real-estate company has trusted GS IT with their IT AMC for ${portfolioData.years} consecutive years — we keep their entire IT environment running with zero critical downtime across every site.`,
   },
   {
     tags: ["Client Success", "Retail outlet", "UAE"],

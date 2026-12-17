@@ -18,15 +18,15 @@ export const seo = {
 };
 
 export const bannerData = {
-  crumbs: [{ label: "GS IT Store", href: "/" }, { label: "Network Switches" }, { label: "Ubiquiti" }],
+  
   badge: { label: "Authorized Partner", alt: "Authorized Ubiquiti Partner", mark: { text: "UBIQUITI", accent: "" } },
   tag: "UniFi PoE & Aggregation",
   heading: "Ubiquiti Network Switches\n for Business LANs in Dubai",
   highlightLast: 5,
   description:
     "GS IT, an Authorized Ubiquiti Partner, supplies and configures UniFi PoE, aggregation and compact switches for comms rooms, server racks and branch offices in Dubai and across the UAE.",
-  backgroundImage: HERO,
-  mobbanner: HERO,
+  backgroundImage: "/assets/images/ubiquiti/ubiquiti-switches-hero-wide.webp",
+  mobbanner: "/assets/images/ubiquiti/mob-ubiquiti-switches-hero.webp",
   buttons: [
     { text: "Browse the range", icon: "ArrowRight", bgButton: "bg-primary", dark: true, href: "#range" },
     { text: "Book a consultation", icon: "", bgButton: "bg-white", dark: false, href: enq("expert", { src: "Hero: Book a consultation" }) },

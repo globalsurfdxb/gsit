@@ -9,16 +9,18 @@ export default function CallbackSection({ s }: { s: SectionOf<"callback"> }) {
     <div id={s.id} className="scroll-mt-8" style={{ "--cta-ratio": s.mobileImage ? (s.mobileImageRatio ?? s.imageRatio) : s.imageRatio } as React.CSSProperties}>
       <FooterCtaWithForm
         data={{
-          backgroundImage: s.image,
-          mobbanner: s.mobileImage ?? s.image,
+          backgroundImage: s.image ?? "",
+          mobbanner: s.mobileImage ?? s.image ?? "",
           tag: s.tag,
           heading: s.heading,
           highlightLast: s.highlightLast,
           description: s.text,
-          cta: s.button.text,
+          cta: s.plain ? undefined : s.button.text,
           ctaHref: s.button.href,
+          points: s.points,
         }}
-        extra={
+        plain={s.plain}
+        extra={s.plain ? undefined : (
           <p>
             Prefer to talk first? Call{" "}
             <a href={`tel:${phone.replace(/\s/g, "")}`} className="text-primary hover:underline">
@@ -30,7 +32,7 @@ export default function CallbackSection({ s }: { s: SectionOf<"callback"> }) {
             </a>
             .
           </p>
-        }
+        )}
         form={s.form}
         formKey="managed_it_callback"
         descclass="max-w-[60ch]"

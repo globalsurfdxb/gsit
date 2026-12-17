@@ -492,7 +492,7 @@ export default function EnquiryTabs({ data, id = "start" }: { data: EnquiryTabsD
 
         {/* Form card */}
         <div
-          className={`rounded-2xl p-5 sm:p-7 lg:p-8 ${
+          className={`rounded-2xl p-4.5 sm:p-7 lg:p-8 ${
             photo ? "border border-white/70 bg-white/80 backdrop-blur-md" : "border border-[#ebf2fd] bg-[#f6fbff]"
           }  `}
         >

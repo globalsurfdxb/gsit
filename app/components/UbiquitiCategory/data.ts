@@ -18,15 +18,15 @@ export const seo = {
 };
 
 export const bannerData = {
-  crumbs: [{ label: "GS IT Store", href: "/" }, { label: "WiFi & Access Points" }, { label: "Ubiquiti" }],
+  
   badge: { label: "Authorized Partner", alt: "Authorized Ubiquiti Partner", mark: { text: "UBIQUITI", accent: "" } },
   tag: "UniFi Wireless Range",
   heading: "Ubiquiti Access Points\n for Business WiFi in Dubai",
   highlightLast: 5,
   description:
     "As an Authorized Ubiquiti Partner, GS IT supplies and installs UniFi ceiling, wall and outdoor access points for offices, hotels, schools and warehouses across Dubai and the UAE.",
-  backgroundImage: HERO,
-  mobbanner: HERO,
+  backgroundImage: "/assets/images/ubiquiti/ubiquiti-wifi-hero-wide-v2.webp",
+  mobbanner: "/assets/images/ubiquiti/mob-ubiquiti-wifi-hero.webp",
   buttons: [
     { text: "Browse the range", icon: "ArrowRight", bgButton: "bg-primary", dark: true, href: "#range" },
     { text: "Book a consultation", icon: "", bgButton: "bg-white", dark: false, href: enq("expert", { src: "Hero: Book a consultation" }) },

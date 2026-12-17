@@ -15,16 +15,13 @@ export const veeamPartnerDubai: SecurityPartnerData = {
     imageAlt: "Veeam backup and recovery storage with cloud copy",
   },
   bannerData: {
-    crumbs: [
-      { label: "Cyber Security", href: "/cyber-security" },
-      { label: "Veeam Partner" },
-    ],
+    
     tag: "Veeam Partner in Dubai",
     heading: "Veeam partner in Dubai\n for backup and recovery you can prove",
     highlightLast: 7,
     description: "GS IT is a Veeam partner in Dubai, supplying Veeam licences and managing backup for organisations across the UAE. We design where every copy lives, lock backups against ransomware and test restores on a schedule, so recovery is a known process, not a hope.",
-    backgroundImage: img("veeam/veeam-hero.webp"),
-    mobbanner: img("veeam/veeam-hero.webp"),
+    backgroundImage: img("veeam/veeam-hero-wide-v2.webp"),
+    mobbanner: img("veeam/mob-veeam-hero.webp"),
     buttons: [
       { text: "Explore products", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#range" },
       { text: "Get a quote", icon: "", bgButton: "bg-white", dark: false, href: enq("new", { src: "Hero: Get a quote" }) },

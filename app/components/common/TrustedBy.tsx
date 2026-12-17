@@ -24,7 +24,7 @@ export default function TrustedBy({ TrustedbyData, label = "Trusted By", small =
              <div className="min-w-fit"><SectionTag text={label} /></div>
              <div className="w-[1px] h-[58px] hidden md:block bg-[#CEC9C9]"></div>
             <div className="w-full">
-                <LogoSlider partnersData={TrustedbyData} slidecount={5} imgheight={logoClass ?? (fit ? "h-[30px] w-[96px] lg:h-[36px] lg:w-[120px] object-contain mx-auto" : small ? "h-[26px] lg:h-[32px] 3xl:h-[38px] max-w-[40%] object-contain mx-auto" : "h-[42px] lg:h-[50px] 3xl:h-[58px]")}/>
+                <LogoSlider partnersData={TrustedbyData} slidecount={5} imgheight={logoClass ?? (fit ? "h-[24px] w-[80px] lg:h-[30px] lg:w-[100px] object-contain mx-auto" : small ? "h-[26px] lg:h-[32px] 3xl:h-[38px] max-w-[40%] object-contain mx-auto" : "h-[42px] lg:h-[50px] 3xl:h-[58px]")}/>
             </div>
           </div>
       </div>
