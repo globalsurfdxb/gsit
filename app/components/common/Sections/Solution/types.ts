@@ -327,7 +327,7 @@ export interface CyberSolutionPage {
     heading: string;
     highlightLast: number;
     description: string;
-    buttons: (LinkItem & { outline: boolean; icon?: string })[]; // icon: lucide name before the text, e.g. "Phone"
+    buttons: (LinkItem & { outline: boolean; icon?: string; shortText?: string })[]; // icon: lucide name before the text, e.g. "Phone"; shortText: shown when the text would wrap
     keypoints?: string[]; // ticked lines under the description
     points: { value: string; desc: string }[];
     image: Img;

@@ -2,6 +2,7 @@ import CustomButton from "@/app/components/common/CustomButton";
 
 export interface CtaBandButton {
   text: string;
+  shortText?: string; // optional shorter label, shown only when the full text would wrap in the button
   href: string;
   outline?: boolean; // white button with a blue outline
   icon?: string; // lucide icon before the text (e.g. "Phone"), in place of the arrow after it
@@ -28,6 +29,7 @@ export default function CtaBand({ data, className = "mt-52" }: { data: CtaBandDa
           <CustomButton
             key={b.text}
             text={b.text}
+            shortText={b.shortText}
             href={b.href}
             leadingIcon={b.icon}
             icon={b.icon ? "" : "ArrowRight"}

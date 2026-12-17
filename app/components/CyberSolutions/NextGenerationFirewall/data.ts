@@ -32,7 +32,7 @@ export const nextGenerationFirewall: CyberSolutionPage = {
       "Protect your business network, users and connected systems with next-generation firewall solutions from GS IT. We assess your network, recommend the right firewall for it, and handle supply, licensing, installation, configuration and migration.",
     keypoints: ["Firewall capacity matched to your users & internet speed", "Leading NGFW brands compared for your network", "Installation, migration & ongoing support"],
     buttons: [
-      { text: "Request a Firewall Consultation", href: QUOTE, outline: false },
+      { text: "Request a Firewall Consultation", shortText: "Get a Consultation", href: QUOTE, outline: false },
       { text: `Call ${contactData.phone}`, href: contactData.phoneHref, outline: true, icon: "Phone" },
     ],
     points: [
@@ -133,33 +133,34 @@ export const nextGenerationFirewall: CyberSolutionPage = {
         { title: "Test, document & hand over", text: "We test connectivity, apps and filtering, and walk your team through the dashboard and reports.", receive: { label: "You receive", text: "Test results, configuration backup & handover notes" } },
       ],
       after: [
-        {
-          kind: "sample",
-          sample: {
-            title: "Sample Firewall Sizing Summary",
-            label: "Illustrative example",
-            rows: [
-              { label: "Site profile", text: "Head office plus 2 branches, 140 users" },
-              { label: "Internet", text: "Two 500 Mbps links with failover" },
-              { label: "Remote access", text: "40 VPN users, 2 site-to-site tunnels" },
-            ],
-            bars: {
-              title: "Throughput with protection turned on",
-              items: [
-                { label: "Peak traffic today", value: "800 Mbps", percent: 53 },
-                { label: "Needed with headroom", value: "1.1 Gbps", percent: 73 },
-                { label: "Recommended rating", value: "1.5 Gbps", percent: 100, ok: true },
-              ],
-              note: "Compare the datasheet’s threat protection figure, not the headline firewall throughput.",
-            },
-            chips: [{ text: "HA pair", active: true }, { text: "IPS" }, { text: "App control" }, { text: "Web filtering" }, { text: "Sandboxing" }, { text: "4 network zones" }],
-          },
-        },
+        // Hidden for now: sample sizing summary card. Uncomment to show it again.
+        // {
+        //   kind: "sample",
+        //   sample: {
+        //     title: "Sample Firewall Sizing Summary",
+        //     label: "Illustrative example",
+        //     rows: [
+        //       { label: "Site profile", text: "Head office plus 2 branches, 140 users" },
+        //       { label: "Internet", text: "Two 500 Mbps links with failover" },
+        //       { label: "Remote access", text: "40 VPN users, 2 site-to-site tunnels" },
+        //     ],
+        //     bars: {
+        //       title: "Throughput with protection turned on",
+        //       items: [
+        //         { label: "Peak traffic today", value: "800 Mbps", percent: 53 },
+        //         { label: "Needed with headroom", value: "1.1 Gbps", percent: 73 },
+        //         { label: "Recommended rating", value: "1.5 Gbps", percent: 100, ok: true },
+        //       ],
+        //       note: "Compare the datasheet’s threat protection figure, not the headline firewall throughput.",
+        //     },
+        //     chips: [{ text: "HA pair", active: true }, { text: "IPS" }, { text: "App control" }, { text: "Web filtering" }, { text: "Sandboxing" }, { text: "4 network zones" }],
+        //   },
+        // },
         {
           kind: "band",
           title: "Planning a firewall upgrade or new deployment?",
           text: "Whether you need a new business firewall, a replacement for an out-of-support appliance or a multi-site deployment, we’ll assess your requirements and recommend a suitable solution.",
-          buttons: [{ text: "Discuss Your Firewall Requirements", href: QUOTE }, CALL],
+          buttons: [{ text: "Discuss Your Firewall Requirements", shortText: "Discuss Requirements", href: QUOTE }, CALL],
         },
       ],
     },
@@ -355,7 +356,7 @@ export const nextGenerationFirewall: CyberSolutionPage = {
           kind: "band",
           title: "Not sure which fits?",
           text: "We compare two brands side by side for your network, with sizing and licence costs for each.",
-          buttons: [{ text: "Request a Firewall Consultation", href: QUOTE }],
+          buttons: [{ text: "Request a Firewall Consultation", shortText: "Get a Consultation", href: QUOTE }],
         },
       ],
     },
