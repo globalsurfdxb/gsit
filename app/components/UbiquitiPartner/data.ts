@@ -24,15 +24,14 @@ export const seo = {
 
 const clients = Number(portfolioData.clients).toLocaleString("en-US");
 
-export const bannerData = {
-  crumbs: [{ label: "GS IT Store", href: "/" }, { label: "Ubiquiti" }],
+export const bannerData = { 
   badge: { label: "Authorized Partner", alt: "Authorized Ubiquiti Partner", mark: { text: "UBIQUITI", accent: "" } },
   tag: "Authorized Ubiquiti Partner",
   heading: "Ubiquiti UniFi, Planned\n & Installed Across the UAE",
   highlightLast: 4,
   description: "GS IT is an Authorized Ubiquiti Partner in Dubai, working with organisations across the UAE on networks of all sizes.",
-  backgroundImage: HERO,
-  mobbanner: HERO,
+  backgroundImage: `${IMG}/ubiquiti-partner-hero-wide-v2.webp`,
+  mobbanner: `${IMG}/mob-ubiquiti-partner-hero.webp`,
   buttons: [
     { text: "Browse the range", icon: "ArrowRight", bgButton: "bg-primary", dark: true, href: "#range" },
     { text: "Book a consultation", icon: "", bgButton: "bg-white", dark: false, href: enq("expert", { src: "Hero: Book a consultation" }) },

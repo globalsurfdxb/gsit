@@ -26,7 +26,7 @@ export const bannerData: FeatureItem = {
   highlightLast: 5,
   description: "As an Authorized Synology Partner in Dubai, GS IT designs, supplies and supports Synology storage and data protection systems for organisations across the UAE.",
   backgroundImage: `${IMG}/synology-rackmount-storage-units.webp`,
-  mobbanner: `${IMG}/synology-rackmount-storage-units.webp`,
+  mobbanner: `${IMG}/mob-synology-hero.webp`,
   buttons: [
     { text: "Explore the range", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#products" },
     { text: "Book a consultation", icon: "", bgButton: "bg-white", dark: false, href: CONTACT_URL },

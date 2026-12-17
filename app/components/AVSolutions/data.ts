@@ -1,32 +1,33 @@
+import type { EnquiryTabsData } from "@/app/components/common/Sections/enquiry";
 import { portfolioData } from "../common/data";
 export const bannerData = {
-  tag: " Custom AV Solutions since 2013",
+  tag: "AV COMPANY IN DUBAI DELIVERING ACROSS UAE SINCE 2013",
   heading: "Audio Video Solutions \n Company in Dubai.  ",
   highlightLast: 3,
-  description: "GS IT delivers advanced AV solutions in Dubai designed for modern workspaces, meeting rooms, learning environments, and enterprise communication. ",
+  description: "GS IT delivers advanced AV solutions in Dubai and the UAE designed for modern workspaces, meeting rooms, learning environments, and enterprise communication.",
  bannercta:"Total Ownership from Design to Delivery",
   backgroundImage: "/assets/images/avsolution/banner1.jpeg", 
   mobbanner: "/assets/images/avsolution/mobbanner4.jpeg", 
    points:[
    { value: `${portfolioData.years}+`, desc:"Years in UAE",icon:""},
-   { value:`500+`, desc:"Projects completed",icon:""},
-   { value:`${portfolioData.employees}+`, desc:"Certified engineers",icon:""},
+   { value:`500+`, desc:"AV Projects completed",icon:""},
+   { value:`25+`, desc:"Certified AV engineers",icon:""},
    { value:`${portfolioData.google_score}`, desc:"Google rating",icon:"/assets/images/icons/stars.svg"}
   ],
   buttons: [
     {
-      text: "View Plans",
+      text: "Explore solutions",
       icon: "/assets/images/icons/fullarrow.svg",
       bgButton: "bg-primary",
       dark: true,
       href: "/",
     },
     {
-      text: "Get a Free Quote",
+      text: "Get a consultation",
       icon: "/assets/images/icons/fullarrow.svg",
       bgButton: "bg-white",
       dark: false,
-      href: "/",
+      href: "/contact-it-services-dubai",
     },
   ],
 };  
@@ -41,10 +42,10 @@ export const statsData = [
 
 export const solutionstitleData = {
   tag: "Our Audio Video Solutions",
-  heading: "Everything AV. \n All in One Place",
+  heading: "Everything AV. \n All in One Place.",
   highlightLast: 4,
   subhead:
-    "GS IT is a full-service AV solutions company delivering commercial AV solutions, corporate AV solutions, and commercial audio visual solutions across Dubai and the UAE. Our complete range of audio and video solutions covers every environment, from huddle rooms to enterprise campuses.",
+    "GS IT is a full-service AV solutions company delivering commercial and corporate AV solutions across Dubai and the UAE. Our audio and video solutions cover a wide range of environments, from huddle rooms to enterprise campuses.",
   cardData: [
   {
     id: "meeting-rooms-collaboration",
@@ -101,6 +102,7 @@ export const solutionstitleData = {
         titleLine2: "",
         description: "Panels and software to book and manage meeting spaces.",
         image: "/assets/images/avsolution/meeting-room6.jpeg",
+        url: "/yealink-room-scheduling",
         highlighted: false,
       },
     ],
@@ -113,7 +115,7 @@ export const solutionstitleData = {
         id: "led-lcd-video-walls",
         titleLine1: "LED & LCD Video Walls",
         titleLine2: "",
-        description: "Large-format walls for high-impact visuals and data.",
+        description: "Large-format LED and LCD displays for high-impact visuals and live data.",
         image: "/assets/images/avsolution/displays-audio-control1.jpeg",
         url: "/videowall-solutions",
         highlighted: true,
@@ -182,7 +184,7 @@ export const solutionstitleData = {
         id: "auditoriums",
         titleLine1: "Auditoriums",
         titleLine2: "",
-        description: "Large-format walls for high-impact visuals and data.",
+        description: "Dynamic audio-video setups for presentations and live events.",
         image: "/assets/images/avsolution/venue-events1.jpeg",
         url: "/auditorium-solutions",
         highlighted: true,
@@ -362,7 +364,7 @@ export const AvProfessionalSolutionsData = {
   tag: "AV Professional Services",
   heading: "AV Professional Solutions that \n Elevate Engagement",
   subhead:
-    "Expert <a href='/av-consulting-services' class='font-medium no-underline text-primary transition-colors duration-200 hover:text-[#4578FF]'>AV consulting</a> and professional services to assess requirements, design customized solutions, manage implementation, and provide ongoing support for reliable, high-performing audio visual systems.",
+    "Expert <a href='/av-consulting-design' class='font-medium no-underline text-primary transition-colors duration-200 hover:text-[#4578FF]'>AV consulting</a> and professional services to assess requirements, design customized solutions, manage implementation, and provide ongoing support for reliable, high-performing commercial audio visual solutions.",
   highlightLast: 2,
   items: [
     {
@@ -371,7 +373,7 @@ export const AvProfessionalSolutionsData = {
       description:
         "We assess your space, usage, and equipment needs to create practical AV designs that support communication, collaboration, and daily operations.",
       image: "/assets/images/avsolution/ser1.jpeg",
-      href: "/av-consulting-services",
+      href: "/av-consulting-design",
     },
     {
       title: "AV Integration & Installation",
@@ -379,7 +381,7 @@ export const AvProfessionalSolutionsData = {
       description:
         "We integrate AV equipment and handle professional installation, connecting displays, audio, conferencing, and control systems for dependable day-to-day operation.",
       image: "/assets/images/avsolution/ser2.jpeg",
-      href: "/av-installation",
+      href: "/av-installation-integration",
     },
     {
       title: "AV Programming",
@@ -393,9 +395,9 @@ export const AvProfessionalSolutionsData = {
       title: "AV Annual Maintenance Contract (AMC)",
       imageAlt: "AV Annual Maintenance Contract (AMC)",
       description:
-        "We program AV control systems to simplify device management, automate routine functions, and give users straightforward control over connected equipment.",
+        "Scheduled maintenance, firmware updates and fault response that keep your audiovisual systems working reliably after installation.",
       image: "/assets/images/avsolution/amc.jpg",
-      href: "/it-amc-dubai",
+      href: "/av-annual-maintenance-contract",
     },
   ],
 };
@@ -404,43 +406,43 @@ export const CompetitorData = {
   heading: "Why GS IT vs Other AV \n Companies in Dubai? ",
   highlightLast: 7, 
   highlight_first:true,
-  subhead: "When evaluating audio visual companies in Dubai, GS IT stands apart from other audio visual companies with a structured, space-specific, and fully integrated approach. As a dedicated AV company in Dubai, we deliver more than any general solutions listing, we deliver precision-built environments.",
+  subhead: "When evaluating audio visual companies in Dubai, GS IT stands apart with a structured, space-specific and fully integrated approach. We go beyond a general solutions listing and design each environment around how it will be used.",
   headers : {
     scenario: "Scenario",
-    without: "Other AV Vendors",
+    without: "Typical AV Setups",
     with: "GS IT ",
   },
-   table: [ 
+   table: [
   {
-    scenario: "Solution Categorization ",
-    without: "Generalized service listings  ",
-    with: "Well structured and detailed solution categories "
-  }, 
+    scenario: "Design Approach",
+    without: "Generic packages applied to most rooms",
+    with: "Designs planned around each space and how it is used"
+  },
   {
-    scenario: "AV by Space Solutions",
-    without: "Limited or unavailable",
-    with: "Dedicated space-based AV solutions available"
-  },  
+    scenario: "Solution Range",
+    without: "Limited to a few room types",
+    with: "Meeting rooms, venues, learning and specialist spaces"
+  },
   {
     scenario: "Meeting & Collaboration Solutions",
     without: "Basic meeting room offerings",
     with: "Comprehensive collaboration and conferencing solutions"
-  },  
+  },
   {
-    scenario: "Digital Signage Solutions",
-    without: "Often briefly mentioned",
-    with: "Dedicated digital signage solution section"
-  },  
+    scenario: "Programming & Control",
+    without: "Default settings with limited customization",
+    with: "Control systems programmed for one-touch operation"
+  },
   {
-    scenario: "User Experience & Navigation",
-    without: "Standard website structure",
-    with: "Organized layout with easy navigation"
-  },  
+    scenario: "Documentation & Training",
+    without: "Minimal handover materials",
+    with: "Manuals and user training at handover"
+  },
   {
-    scenario: "Industry Focused Solutions",
-    without: "Limited industry-specific focus",
-    with: "Solutions tailored for multiple industries"
-  }, 
+    scenario: "Support After Installation",
+    without: "Ad hoc or on-call fixes",
+    with: "SLA-backed AMC with scheduled maintenance"
+  },
 ]
 };
 export const  OverviewData = {
@@ -448,33 +450,33 @@ export const  OverviewData = {
   heading: "Smart AV. One Solution. \n Flawless Communication.",
   highlightLast: 2,
   subhead:
-    "GS IT is a leading AV solution provider delivering complete audio and visual solutions for businesses of every size across the UAE. Every AV solution we design is built around your space, your workflow, and your communication goals.",
+    "GS IT is an experienced AV solution provider delivering complete audio and visual solutions for businesses of every size across the UAE. Every AV solution we design is built around your space, your workflow, and communication goals.",
   image: "/assets/images/avsolution/smart-av.jpeg",
   cards: [
     {
       id: "design",
       titleLine1: "Design",
       titleLine2: "to Delivery",
-      description: "End-to-end AV execution from concept to setup.",
+      description: "End-to-end AV execution covering site survey, system design, installation and handover.",
     },
     {
       id: "spaces",
       titleLine1: "Spaces",
       titleLine2: "that Perform",
-      description: "Wide-angle cameras engineered to frame everyone in the room.",
+      description: "AV designed around each room's size, acoustics and purpose, with one simple way to start a meeting.",
       highlighted: true,
     },
     {
       id: "support",
-      titleLine1: "Long",
-      titleLine2: "Term Support",
-      description: "SLA-backed maintenance post-installation.",
+      titleLine1: "Long-Term",
+      titleLine2: "Support",
+      description: "SLA-backed maintenance after installation, with scheduled checks and fast fault response.",
     },
     {
       id: "future",
-      titleLine1: "Future",
-      titleLine2: "Ready Innovation",
-      description: "Scalable AV tech built for future needs.",
+      titleLine1: "Future-Ready",
+      titleLine2: "Innovation",
+      description: "Scalable AV technology that lets you add rooms, displays and platforms as you grow.",
     },
   ],
 };
@@ -492,32 +494,32 @@ export const workData = {
    {
     "number": "02",
     "title": "Solution Design",
-    "description": "Create detailed AV system design with layout and planning process."
+    "description": "A detailed AV design is created, covering layouts and system planning."
   }, 
    {
     "number": "03", 
     "title": "Estimation",
-    "description": "Provide accurate cost estimates and project timelines for the approval of clients"
+    "description": "Clients receive accurate cost estimates and project timelines for approval."
   }, 
    {
     "number": "04",
     "title": "Project Execution",
-    "description": "Install and deploy AV systems according to approved design plan"
+    "description": "AV systems are installed and deployed according to the approved design."
   }, 
    {
     "number": "05",
     "title": "Quality Check",
-    "description": "Test and evaluate AV systems to ensure reliability standards."
+    "description": "Testing confirms that each system meets reliability standards."
   }, 
    {
     "number": "06",
     "title": "Documentation & Training",
-    "description": "Provide manuals and training for effective AV system usage support."
+    "description": "Manuals and training help staff use the systems confidently."
   }, 
    {
     "number": "07",
     "title": "Maintenance",
-    "description": "Provide ongoing maintenance, technical support, and system optimization. "
+    "description": "Ongoing maintenance, technical support, and system optimization after handover."
   }, 
 ], 
 };
@@ -549,11 +551,11 @@ export const partnersHeaderData = {
   export const ctabannermData = {
     backgroundImage: "/assets/images/avsolution/cta.jpeg", 
   mobbanner: "/assets/images/avsolution/mobcta.jpg", 
-  tag: "Get expert recommendations",
-  heading: "Transform Your Spaces with \n Intelligent AV Solutions from GS IT ",
+  tag: "Get started",
+  heading: "Transform Your Spaces {{with Intelligent AV Solutions from GS IT}} ",
   highlightLast: 6,
   description:"Better meetings, clearer communication, and effortless collaboration across every environment.",
-  cta: "Get Started", 
+  cta: "Book your consultation", 
 }; 
 
 export const faqHeaderData = {
@@ -563,15 +565,15 @@ export const faqHeaderData = {
  faqData : [
   {
     question: "What are audio video solutions?",
-    answer: "Audio and video solutions, also known as AV solutions, are integrated technologies combining displays, microphones, speakers, and cameras designed to capture, process, and distribute high-quality audio and visual content. They remove communication barriers in professional settings, improving collaboration and engagement through seamless video conferencing, interactive displays, and automation, making distance less noticeable.",
+    answer: "Audio and video solutions, also known as AV solutions, are integrated technologies combining displays, microphones, speakers, and cameras designed to capture, process, and distribute high-quality audio and visual content. They improve collaboration and reduce communication barriers through video conferencing, interactive displays and automation, giving remote and in-room participants an equally effective meeting experience.",
   },   
   {
-    question: "What is Audio Video Technology?",
+    question: "What is audio video technology?",
     answer: "AV technology refers to electronic systems that combine sound and visual components to enhance communication, collaboration, and entertainment. It encompasses hardware like microphones, projectors, cameras, and displays, as well as software used for video conferencing and streaming. Common uses include corporate video conferencing, educational smartboards, live stage performances, and digital signage.",
   },   
   {
     question: "What industries commonly use AV technology solutions in Dubai?",
-    answer: "Audio visual technology in Dubai is widely used across hospitality, corporate, education, real estate, and events sectors. It enhances guest experiences, improves communication, supports smart learning, enables home automation, and powers large events. These industries adopt audio visual solutions in Dubai to boost engagement, efficiency, and align with Dubai's smart city and digital transformation goals.",
+    answer: "Audio visual technology in Dubai is widely used across hospitality, corporate, education, real estate, and events sectors. It enhances guest experiences, improves communication, supports smart learning, equips private home cinemas, and powers large events. These industries adopt audio visual solutions in Dubai to boost engagement, efficiency, and align with Dubai's smart city and digital transformation goals.",
   },   
   {
     question: "What components are used for audio video solutions?",
@@ -579,27 +581,69 @@ export const faqHeaderData = {
   },   
   {
     question: "How are audio video solutions integrated into meeting rooms?",
-    answer: "Audio visual (AV) solutions are integrated into meeting rooms by combining high-definition displays, AI-powered cameras, beamforming microphones, and intelligent control systems into a unified platform. These systems are connected via corporate networks and BYOD (Bring Your Own Device) cables to enable seamless hybrid collaboration, auto-framing, noise cancellation, and one-touch meeting joining.",
+    answer: "Audio visual (AV) solutions are integrated into meeting rooms by combining high-definition displays, AI-powered cameras, beamforming microphones, and intelligent control systems into a unified platform. These systems connect over the corporate network, with wired or wireless BYOD (Bring Your Own Device) connections for laptops and phones. Together they support hybrid collaboration, auto-framing and noise cancellation with one-touch meeting joining.",
   },   
   {
     question: "What are the advantages of wireless AV solutions?",
-    answer: "Wireless AV solutions offer significant advantages, including enhanced, real-time collaboration, improved flexibility, reduced cable clutter, and seamless screen sharing without the need for adapters or IT support. These systems support hybrid work by integrating smoothly with existing equipment for better video conferencing and enabling BYOD (Bring Your Own Device) policies, leading to increased productivity and lower installation costs.",
+    answer: "Wireless AV solutions improve flexibility and real-time collaboration, with less cable clutter and simple screen sharing that needs fewer adapters. These systems support hybrid work by integrating smoothly with existing equipment and enabling BYOD (Bring Your Own Device) policies, which can raise productivity and reduce installation work.",
   },   
   {
     question: "How are AV solutions evolving with cloud computing?",
-    answer: 'Audio Visual (AV) solutions are evolving from hardware-centric, on-premises systems into software-defined, cloud-managed platforms, enabling remote management, enhanced scalability, and reduced infrastructure costs. This transition to AV-over-IP (AVoIP) allows businesses to connect to disparate AV components such as displays, microphones, and cameras over existing IT networks, which are then controlled via centralized, cloud-based dashboards.',
+    answer: "Audio Visual (AV) solutions are evolving from hardware-centric, on-premises systems into software-defined, cloud-managed platforms, enabling remote management, enhanced scalability, and reduced infrastructure costs. This transition to AV-over-IP (AVoIP) lets businesses connect disparate AV components such as displays, microphones and cameras over IT networks. Those networks may need upgrades for bandwidth and quality of service, and the components can be controlled from centralized, cloud-based dashboards.",
   },   
   {
     question: "Why choose GS IT as your audio video company in Dubai?",
-    answer: "GS IT is a reputable audio video company in Dubai and trusted audio video solution provider with more than ten years of experience in providing customized AV solutions for diverse industries. Unlike other audio visual companies, our group specializes in comprehending your business requirements and creating systems that improve productivity and communication. We offer complete services, including installation, integration, maintenance, consultancy, and 24/7 remote support. GS IT guarantees the smooth deployment of innovative AV technology to achieve your objectives with an emphasis on innovation, dependability, and outstanding customer service.",
+    answer: "GS IT is a reputable audio video company in Dubai and trusted audio video solution provider with more than 14 years of experience in providing customized AV solutions for diverse industries. Our group specializes in comprehending your business requirements and creating systems that improve productivity and communication. We offer complete services, including installation, integration, maintenance, consultancy, and 24/7 remote support. We deploy innovative AV technology to achieve your objectives, with a focus on reliability and responsive service.",
   },   
   {
     question: "How does GS IT ensure seamless installation of audio visual systems in Dubai?",
     answer: "GS IT ensures seamless installation of audio visual systems through meticulous planning, expert execution, and thorough testing. Our process begins with a comprehensive needs assessment and site evaluation. We then design and install AV systems using advanced tools and technologies. Our team ensures all components are integrated flawlessly and provides training for your staff to maximize system usage. Post-installation support and maintenance services guarantee smooth operation.",
   },   
   {
-    question: "What are the maintenance requirements for Audio Visual solutions?",
-    answer: "AV solutions need frequent maintenance to work well and last. Quarterly or biannual system checks, firmware updates, and equipment cleaning constitute preventive maintenance. Cable connections, system operation, display calibration, and control system programming updates are routine chores. Users should often test and change audio components' levels and EQ settings. Based on usage, projectors need lamp replacement and filter cleaning. Regular security and performance updates are needed for networked components. Your audio visual solution provider in Dubai can help you create a maintenance program to prevent system failures and extend equipment life. Remote monitoring can help identify issues before they escalate.",
+    question: "What are the maintenance requirements for audio visual solutions?",
+    answer: "AV solutions need regular maintenance to work well and last longer. Preventive maintenance covers quarterly or biannual system checks, firmware updates and equipment cleaning, plus lamp and filter care for lamp-based projectors. A technician should also check audio levels and EQ settings periodically, and networked components need regular security updates. Your audio visual solution provider in Dubai can set up a maintenance program with remote monitoring to catch issues before they escalate.",
   },      
 ]
+};
+
+// CTA with the tabbed enquiry form (same layout as the AV AMC page); left copy kept from ctabannermData
+export const ctaEnquiryData: EnquiryTabsData = {
+  tag: ctabannermData.tag,
+  heading: ctabannermData.heading,
+  highlightLast: ctabannermData.highlightLast,
+  intro: ctabannermData.description,
+  image: ctabannermData.backgroundImage,
+  steps: [],
+  note: "",
+  legend: "What do you need?",
+  tabs: [
+    { value: "new", label: "New AV Solutions", title: "Plan a new AV project", pickName: "New AV project", doneName: "AV project" },
+    { value: "upgrade", label: "Renew or extend", title: "Upgrade your existing AV", pickName: "Upgrade existing AV", doneName: "AV upgrade" },
+    { value: "multi", label: "Multiple rooms or sites", title: "AV for multiple rooms or sites", pickName: "Multiple rooms or sites", doneName: "multi-site AV" },
+    { value: "expert", label: "Talk to an AV specialist", title: "Talk to an AV specialist", pickName: "Talk to an AV specialist", doneName: "consultation" },
+  ],
+  fields: [
+    {
+      name: "space_type", label: "Type of space", type: "select", show: ["new", "upgrade", "multi"], full: true, empty: "Not sure yet",
+      options: ["Meeting and boardrooms", "Training and conference rooms", "Auditoriums and event spaces", "Video walls and LED displays", "Command and control rooms", "Multiple rooms or sites"],
+    },
+    { name: "rooms", label: "Number of rooms", type: "select", show: ["new", "upgrade", "multi"], empty: "Select", options: ["1", "2 to 5", "6 to 15", "16 to 50", "Over 50"] },
+    { name: "sites", label: "Number of locations", type: "number", show: ["multi"], placeholder: "2" },
+    { name: "timeline", label: "Timeline", type: "select", show: ["new", "upgrade", "multi"], empty: "Not fixed yet", options: ["Immediately", "Within 1 month", "1 to 3 months", "3 months or more"] },
+    { name: "current_setup", label: "Current setup and what you would like to change", type: "textarea", show: ["upgrade"], full: true, placeholder: "e.g. 4 meeting rooms with old projectors, want wireless sharing and video calls" },
+  ],
+  linkFields: ["space_type"],
+  detailsTitle: "Your details",
+  messageLabel: "Anything else we should know?",
+  messagePlaceholder: "Location, room sizes, platforms you use",
+  page: "av-solutions",
+  formKey: "service_tabbed_enquiry",
+  endpoint: "/api/lets-talk",
+  submitText: "Get my AV recommendation",
+  sendingText: "Sending…",
+  smallText: "A GS IT AV specialist will review your request and reply with next steps.",
+  errorText: "Sorry, your request did not send. Please try again, or call {phone}.",
+  doneTitle: "Thank you. Your request is in.",
+  engineer: "AV specialist",
+  againText: "Send another request",
 };

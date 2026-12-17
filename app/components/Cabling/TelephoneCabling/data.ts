@@ -28,6 +28,7 @@ export const telephoneCablingAssets = {
   },
   relatedServices: `${assetRoot}/related-services-telephone-cabling.png`,
   contact: `${assetRoot}/telephone-cabling-request.jpg`,
+  contactMobile: `${assetRoot}/telephone-cabling-request-mobile.jpg`,
 } as const;
 
 const arrowIcon = "/assets/images/icons/fullarrow.svg";
@@ -584,6 +585,7 @@ const faq = {
 /* ───────────── Start with the phone list (CTA) ───────────── */
 const contact = {
   image: telephoneCablingAssets.contact,
+  mobileImage: telephoneCablingAssets.contactMobile,
   imageAlt: "Telephone cabling patch panel",
   tag: "Start with the phone list",
   heading: "Send Us Your Floor Plan and Phone List.\nWe Will Cable Every Extension.",

@@ -6,12 +6,12 @@ import Understanding from '../common/Boxgrid/OverviewCard';
 import HowWeWork from '@/app/components/common/Numbox/NumberBox';
 import Comparison from '@/app/components/common/Comparison'; 
 import TechPartner from "@/app/components/common/PartnersSlider";
-import CtaBanner from "../common/Banner/FooterCta";
+import EnquiryTabs from "@/app/components/common/Sections/EnquiryTabs";
 import Testimonials from "../common/Testimonials";
 import FaqSection from '@/app/components/common/Faq/FaqSection';
 
 import { testimonialsData, TrustedbyData } from "@/app/components/common/data";
-import { bannerData, faqHeaderData, CompetitorData, ctabannermData, AvProfessionalSolutionsData, TechnologyAlliancesData, partnersHeaderData, workData, solutionstitleData, OverviewData } from "./data";
+import { bannerData, faqHeaderData, CompetitorData, ctaEnquiryData, AvProfessionalSolutionsData, TechnologyAlliancesData, partnersHeaderData, workData, solutionstitleData, OverviewData } from "./data";
 const Index = () => (
   <>
      <BannerMain bannerData={bannerData} classpointdes="lg:w-[200px] xl:w-[219px]"  descstyle="max-w-[56ch]" padding={'pt-[292px]   pb-4 md:py-[82px]  lg:py-[80px] 2xl:py-[114px]'}/>
@@ -24,7 +24,7 @@ const Index = () => (
     variant={'subtitleBorder'} subtitleClass="max-w[200ch]"  />
     <TechPartner headerData={partnersHeaderData} variant={'subtitle'} logo={TechnologyAlliancesData} />
     <Testimonials data={testimonialsData.review} header={testimonialsData.Header} />
-    <CtaBanner data={ctabannermData} descclass="max-w-[51ch]" sectionspace="pt-[393px] pb-4 md:py-82 2xl:py-[100px]   3xl:py-[213.5px] " />
+    <EnquiryTabs id="contact" data={ctaEnquiryData} />
     <FaqSection faqHeaderData={faqHeaderData} faqData={faqHeaderData.faqData} variant={'default'}  />
   </>
 );
