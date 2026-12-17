@@ -21,15 +21,14 @@ export const seo = {
   imageAlt: "QNAP NAS units for business storage in Dubai",
 };
 
-export const bannerData: FeatureItem = {
-  crumbs: [{ label: "Home", href: "/" }, { label: "QNAP Partner" }],
+export const bannerData: FeatureItem = { 
   tag: "QNAP partner in Dubai",
   heading: "QNAP Partner in Dubai.\n Storage That Grows With You.",
   highlightLast: 5,
   description:
     "GS IT is a QNAP partner in Dubai, supplying and installing QNAP NAS and cloud storage for businesses across the UAE. You get a model sized to your data, backup and snapshots set up from day one, and one team accountable after go-live.",
-  backgroundImage: `${IMG}/qnap-nas-hero-banner.webp`,
-  mobbanner: `${IMG}/qnap-nas-hero-banner.webp`,
+  backgroundImage: `${IMG}/qnap-nas-hero-wide.webp`,
+  mobbanner: `${IMG}/mob-qnap-nas-hero.webp`,
   buttons: [
     { text: "Explore QNAP range", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#range" },
     { text: "Talk to a storage specialist", icon: "", bgButton: "bg-white", dark: false, href: CONTACT_URL },

@@ -148,17 +148,7 @@ const data: Omit<SophosCategoryData, "enquiry"> = {
       "x": 0.656,
       "y": 0.428
     },
-    "crumbs": [
-      {
-        "label": "GS IT Store"
-      },
-      {
-        "label": "Email Security"
-      },
-      {
-        "label": "Sophos"
-      }
-    ],
+    
     "tag": "Inbox & Phishing Defense",
     "heading": [
       "Sophos Email Security",

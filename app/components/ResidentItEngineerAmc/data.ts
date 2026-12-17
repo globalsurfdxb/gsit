@@ -6,7 +6,7 @@ export const bannerData = {
   highlightLast: 3,
   description: "GS IT places a qualified, dedicated engineer at your office to manage daily IT support, preventive maintenance, and hands on infrastructure tasks.",
   backgroundImage: "/assets/images/resident-it-engineer/banner.jpeg",
-  mobbanner: "/assets/images/resident-it-engineer/banner.jpeg",
+  mobbanner: "/assets/images/resident-it-engineer/mob-banner.jpg",
   points: [
     { value: `${portfolioData.years}+ Years`, desc: "Serving UAE" },
     { value: "Ticket Ownership", desc: "End to end" },
@@ -138,7 +138,7 @@ export const whyChooseUsData = {
 }
 export const recomData = {
   backgroundImage: "/assets/images/resident-it-engineer/ctabanner.jpeg",
-  mobbanner: "/assets/images/resident-it-engineer/ctabanner.jpeg",
+  mobbanner: "/assets/images/resident-it-engineer/mob-ctabanner.jpg",
   tag: "",
   heading: "Give your business an onsite IT \n expert with a full support team \n behind them.",
   highlightLast: 16,
@@ -238,7 +238,7 @@ export const faqHeaderData = {
  
 export const overviewData = {
   backgroundImage: "/assets/images/resident-it-engineer/main.jpeg",
-  mobbanner: "/assets/images/resident-it-engineer/main.jpeg",
+  mobbanner: "/assets/images/resident-it-engineer/mob-main.jpg",
   tag: "Resident IT Support",
   heading: "When IT Breaks, {{The Day Stops}} ",
   highlightLast: 3,

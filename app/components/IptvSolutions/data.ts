@@ -6,7 +6,7 @@ export const bannerData = {
   highlightLast: 4,
   description: "GS IT integrates site-wide IPTV systems for hospitality and healthcare facilities in the UAE, centralizing live broadcasting and on-demand media control across the whole property.",
   backgroundImage: "/assets/images/iptvsolutions/banner.jpeg",
-  mobbanner: "/assets/images/iptvsolutions/banner.jpeg",
+  mobbanner: "/assets/images/iptvsolutions/mob-banner.jpeg",
   points: [
     { value: `${portfolioData.years}+ Years`, desc: "delivering technology across the UAE" },
     { value: "4K Live TV", desc: "and on-demand video at full resolution" },
@@ -123,7 +123,7 @@ export const licensingComplianceData = {
 
 export const recomData = {
   backgroundImage: "/assets/images/iptvsolutions/ctabanner.jpeg",
-  mobbanner: "/assets/images/iptvsolutions/ctabanner.jpeg",
+  mobbanner: "/assets/images/iptvsolutions/mob-ctabanner.jpeg",
   tag: "",
   heading: "Planning an IPTV rollout across your \n property or fleet in the UAE? ",
   highlightLast: 13,

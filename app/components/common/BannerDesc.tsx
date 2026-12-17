@@ -24,9 +24,10 @@ interface WhatWeOfferProps {
   data: FeatureItem; 
   spacey?:string;
   maxw?:string;
+  mobileFit?: boolean; // phones: photo across the top at full width (not zoomed to cover the section), white below
 }
 
-export default function BannerDesc({ data, spacey="py-82 2xl:py-[152px]",maxw="max-w-[61ch]" }: WhatWeOfferProps) {  
+export default function BannerDesc({ data, spacey="py-82 2xl:py-[152px]",maxw="max-w-[61ch]", mobileFit = false }: WhatWeOfferProps) {  
  
  
 
@@ -44,9 +45,10 @@ export default function BannerDesc({ data, spacey="py-82 2xl:py-[152px]",maxw="m
 
   return (
     <section
-      className={`w-full bg-cover  rounded-2xl relative  overflow-hidden ${isMobile ? 'bg-top':'bg-right'}`}
+      className={`w-full bg-cover  rounded-2xl relative  overflow-hidden ${isMobile ? (mobileFit ? "bg-top bg-white bg-no-repeat" : "bg-top") : "bg-right"}`}
     style={{
         backgroundImage: `url('${isMobile ? data.mobbanner : data.backgroundImage}')`,
+        ...(isMobile && mobileFit ? { backgroundSize: "100% auto" } : {}),
       }}
     >   
  

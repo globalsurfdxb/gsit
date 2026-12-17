@@ -1,6 +1,8 @@
+import type { ReactNode } from "react";
 import Intro from "@/app/components/common/Sections/Solution/Intro";
 import type { SectionOf } from "./pick";
 
-export default function IntroSection({ s, w = "max-w-[52ch]" }: { s: SectionOf<"intro">; w?: string }) {
-  return <Intro {...s} />;
+// art: optional inline illustration in place of the photo (split layout)
+export default function IntroSection({ s, art }: { s: SectionOf<"intro">; w?: string; art?: ReactNode }) {
+  return <Intro {...s} art={art} />;
 }

@@ -14,12 +14,14 @@ import WhyGsit from '@/app/components/common/GridThree/gridspace';
 import Testimonials from "../common/Testimonials";
 import ExpertRecommendations from "../common/Banner/FooterCta";
 import FaqSection from '@/app/components/common/Faq/FaqSection';
+import { itInfrastructureJsonLd } from "./seo";
 
 import { TrustedbyData, testimonialsData } from "@/app/components/common/data";
 import { bannerData, strugglingIssuesData, ITArchitectureData, whyGsitData, BridgingData, faqHeaderData, BusinessImpactData, infrastructureData, approachData, trackRecordData, partnersData, logoData, whygsData, recomData } from "./data";
 const Index = () => {
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: itInfrastructureJsonLd() }} />
       <BannerMain bannerData={bannerData} classpointdes="lg:max-w-[195px] 2xl:max-w-[200px]"  descstyle="max-w-[62ch]" padding={'pt-[332px]   pb-4 md:py-[82px]  lg:py-[80px] 2xl:py-[128px]  3xl:py-[136.5px]'} />
       <TrustedBy TrustedbyData={TrustedbyData} />
       <StrugglingIssuesSection data={strugglingIssuesData} />

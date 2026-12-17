@@ -1,10 +1,12 @@
+import type { ReactNode } from "react";
 import BannerMain from "@/app/components/common/Banner/BannerMain";
 import type { CyberSolutionPage } from "../types";
 
 const ARROW = "/assets/images/icons/fullarrow.svg";
 
 // Page banner: tag, heading, buttons and key figures over the hero photo (its own crop on phones)
-export default function Hero({ page }: { page: CyberSolutionPage }) {
+// art: optional inline illustration in place of the hero photo (e.g. the IoT page's animated building SVG)
+export default function Hero({ page, art }: { page: CyberSolutionPage; art?: ReactNode }) {
   const h = page.hero;
   return (
     <BannerMain
@@ -32,6 +34,7 @@ export default function Hero({ page }: { page: CyberSolutionPage }) {
       keypointsColumns={1}
       desktopOverlay
       contentWidthLg="57"
+      art={art}
     />
   );
 }

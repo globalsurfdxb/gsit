@@ -131,7 +131,7 @@ export default function ConsultCta({ data }: { data: ConsultData }) {
                 >
                   <span
                     aria-hidden="true"
-                    className="md:block flex size-[42px] items-center justify-center rounded-lg bg-primary text-[16px] font-medium text-white"
+                    className="  flex size-[42px] items-center justify-center rounded-lg bg-primary text-[16px] font-medium text-white"
                   >
                     {String(i + 1).padStart(2, "0")}
                   </span>

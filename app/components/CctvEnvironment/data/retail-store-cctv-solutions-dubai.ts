@@ -43,19 +43,7 @@ export const data: EnvPageData = {
     ]
   },
   "banner": {
-    "crumbs": [
-      {
-        "label": "Home",
-        "href": "/"
-      },
-      {
-        "label": "CCTV Solutions",
-        "href": "/cctv-solutions"
-      },
-      {
-        "label": "Retail Store CCTV"
-      }
-    ],
+    
     "tag": "CCTV Solutions · Retail Stores",
     "heading": "Retail Store CCTV\n Solutions in Dubai",
     "highlightLast": 3,

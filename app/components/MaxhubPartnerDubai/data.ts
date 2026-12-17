@@ -25,8 +25,8 @@ export const bannerData: FeatureItem = {
   heading: "MAXHUB Collaboration Tech\n for Workplaces & Classrooms",
   highlightLast: 4,
   description: "GS IT is an Authorized MAXHUB Partner in Dubai delivering end-to-end supply, site installation, and system configuration across corporate and academic environments throughout the UAE.",
-  backgroundImage: `${IMG}/maxhub-partner-hero.webp`,
-  mobbanner: `${IMG}/maxhub-partner-hero.webp`,
+  backgroundImage: `${IMG}/maxhub-partner-hero-wide.webp`, // photo on the right of a wide canvas, so large screens are not zoomed in
+  mobbanner: `${IMG}/mob-maxhub-partner-hero.webp`,
   buttons: [
     { text: "Explore the range", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#products" },
     { text: "Book a consultation", icon: "", bgButton: "bg-white", dark: false, href: CONTACT_URL },
@@ -287,6 +287,7 @@ export const faqHeaderData = {
 
 export const ctaData: CtaDataType = {
   tag: "Get started",
+  image: `${IMG}/maxhub-cta-meeting-room.webp`,
   heading: "Plan Your\n Next MAXHUB Space",
   highlightLast: 3,
   steps: ["Share a floor plan or a list of your spaces.", "We survey the site and arrange a live demo.", "Supply begins after you approve the proposal."],

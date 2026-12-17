@@ -9,7 +9,7 @@ export const page: MicrosoftPageData = {
     description: `Microsoft 365 Copilot in Dubai: licences, data readiness and rollout for your team. GS IT checks permissions first, then trains users. ${portfolioFormatted.clients}+ UAE clients.`,
     ogTitle: "Microsoft 365 Copilot in Dubai | GS IT",
     ogDescription: `Microsoft 365 Copilot in Dubai: licences, data readiness and rollout for your team. GS IT checks permissions first, then trains users. ${portfolioFormatted.clients}+ UAE clients.`,
-    image: "/assets/images/microsoft/microsoft-365-copilot-excel.webp"
+    image: "/assets/images/microsoft/microsoft-365-copilot-excel-v2.webp"
   },
   jsonLd: [
     {
@@ -23,7 +23,7 @@ export const page: MicrosoftPageData = {
       category: "Productivity software",
       description: `Microsoft 365 Copilot in Dubai: licences, data readiness and rollout for your team. GS IT checks permissions first, then trains users. ${portfolioFormatted.clients}+ UAE clients.`,
       url: "https://www.gs-it.ae/microsoft-copilot",
-      image: "https://www.gs-it.ae/images/microsoft/microsoft-365-copilot-excel.webp"
+      image: "https://www.gs-it.ae/images/microsoft/microsoft-365-copilot-excel-v2.webp"
     },
     {
       "@context": "https://schema.org",
@@ -104,27 +104,14 @@ export const page: MicrosoftPageData = {
       ]
     }
   ],
-  hero: {
-    crumbs: [
-      {
-        label: "Microsoft",
-        href: "/microsoft-partner-dubai"
-      },
-      {
-        label: "Microsoft 365",
-        href: "/microsoft-365"
-      },
-      {
-        label: "Microsoft 365 Copilot"
-      }
-    ],
+  hero: { 
     tag: "Microsoft partner in Dubai",
     heading: "Microsoft 365 Copilot in Dubai\nset up safely, used every day",
     highlightLast: 6,
     description: "Microsoft 365 Copilot works inside Word, Excel, PowerPoint, Outlook and Teams, using your mail, files and meetings to draft, summarise and analyse. GS IT helps businesses in Dubai and across the UAE choose the right Copilot licence, fix file permissions before Copilot can see them, and train teams so the licences get used.",
-    backgroundImage: "/assets/images/microsoft/microsoft-365-copilot-excel.webp",
+    backgroundImage: "/assets/images/microsoft/microsoft-365-copilot-excel-v2.webp",
     backgroundImageAlt: "Microsoft 365 Copilot analysing data in Excel",
-    mobbanner: "/assets/images/microsoft/microsoft-365-copilot-excel.webp",
+    mobbanner: "/assets/images/microsoft/microsoft-365-copilot-excel-v2.webp",
     buttons: [
       {
         text: "Compare Copilot options",

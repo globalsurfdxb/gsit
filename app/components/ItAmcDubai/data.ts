@@ -1160,7 +1160,7 @@ export const logoData = [
 ];
 export const recomData = {
   backgroundImage: "/assets/images/itamc/ftbanner.jpeg",
-  mobbanner: "/assets/images/itamc/mobftbanner.jpg",
+  mobbanner: "/assets/images/itamc/mobftbanner-v2.jpg",
   tag: "Get Started Today",
   heading: "Ready to Fix Your IT \n Permanently? ",
   highlightLast: 7,

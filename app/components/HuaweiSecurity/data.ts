@@ -8,7 +8,6 @@ import { contactData } from "@/app/components/common/data";
 
 // Generated from huawei-partner-dubai/huawei-network-security-products/index.html
 
-const BANNER = "/assets/images/huawei/security-hero.webp";
 const store = fwHref;
 // Card images: the product photos the firewall pages use
 const img = (slug: string) => `${FW_IMG}/${slug}.webp`;
@@ -22,13 +21,13 @@ export const seo = {
 
 export const bannerData = {
   badge: { label: "Huawei partner in Dubai", logo: "/assets/images/huawei/huawei-logo.svg", alt: "Huawei" },
-  crumbs: [{ label: "GS IT Store", href: "/" }, { label: "Firewalls" }, { label: "Huawei" }],
+  
   tag: "Huawei network security",
   heading: "Huawei HiSecEngine\n AI firewalls",
   highlightLast: 2,
   description: "Current Huawei HiSecEngine firewalls for branches, head offices and data centres, including the new G series launched in 2026. GS IT designs your security policy, installs the firewalls and supports them after go-live.",
-  backgroundImage: BANNER,
-  mobbanner: BANNER,
+  backgroundImage: "/assets/images/huawei/security-hero-wide.webp",
+  mobbanner: "/assets/images/huawei/mob-security-hero.webp",
   buttons: [
     { text: "Explore the range", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#range" },
     { text: "Get a quote", icon: "", bgButton: "bg-white", dark: false, href: enq("quote", { src: "Hero: Get a quote" }) },

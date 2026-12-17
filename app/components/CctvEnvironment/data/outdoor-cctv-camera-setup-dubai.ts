@@ -45,19 +45,7 @@ export const data: EnvPageData = {
     ]
   },
   "banner": {
-    "crumbs": [
-      {
-        "label": "Home",
-        "href": "/"
-      },
-      {
-        "label": "CCTV Solutions",
-        "href": "/cctv-solutions"
-      },
-      {
-        "label": "Outdoor CCTV"
-      }
-    ],
+    
     "tag": "CCTV Solutions · Outdoor & Perimeter",
     "heading": "Outdoor CCTV\n Installation in Dubai",
     "highlightLast": 3,

@@ -106,26 +106,9 @@ export const page: MicrosoftPageData = {
       ]
     }
   ],
-  hero: {
-    crumbs: [
-      {
-        label: "Microsoft",
-        href: "/microsoft-partner-dubai"
-      },
-      {
-        label: "Microsoft 365",
-        href: "/microsoft-365"
-      },
-      {
-        label: "Migration",
-        href: "/microsoft-365-migration-service"
-      },
-      {
-        label: "Public folders"
-      }
-    ],
+  hero: { 
     tag: "Microsoft partner in Dubai",
-    heading: "Public folder migration to Microsoft 365\nfrom Exchange to Exchange Online",
+    heading: "Public folder migration to Microsoft 365 {{from Exchange to Exchange Online}}",
     highlightLast: 5,
     description: "Public folders often hold years of shared mail, calendars and contacts, and they are usually the last thing keeping an old Exchange server running. GS IT moves them to Exchange Online public folders or to Microsoft 365 Groups, keeps their permissions, and keeps the final switch short.",
     backgroundImage: "/assets/images/microsoft/office-365-public-folder-migration-hero.svg",

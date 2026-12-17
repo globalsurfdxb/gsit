@@ -1,6 +1,6 @@
 "use client";
 
-import { Fragment, useRef } from "react";
+import { Fragment, useRef, type ReactNode } from "react";
 import Link from "next/link";
 import CustomButton from "@/app/components/common/CustomButton";
 import SectionTag from "@/app/components/common/SectionTag";
@@ -93,6 +93,9 @@ interface BannerProps {
   // illustrations) instead of sitting small on a grey panel. Uses backgroundImageAlt as its alt text.
   framed?: boolean;
   contentClass?: string;
+  // Inline illustration (e.g. an animated SVG) in place of the photos: on top on phones, in the right half from 768px.
+  // The element fills its box; give it its own background. backgroundImage / mobbanner are not shown when it is set.
+  art?: ReactNode;
 }
 // Partner badge: label above a logo on a white card
 function HeroBadge({
@@ -188,6 +191,7 @@ export default function BannerMain({
   framed = false,
   subtitleClassName = "",
   contentClass = "",
+  art,
 }: BannerProps) {
   const descW = parseMaxW(descstyle);
   const keypoints = (bannerData.keypoints ?? []).filter((p) => p.trim() !== "");
@@ -250,9 +254,19 @@ export default function BannerMain({
   const toneFade = tone && `linear-gradient(90deg, ${tone} 0%, ${tone}f0 28%, ${tone}8c 44%, ${tone}00 60%)`;
 
   return (
-    <section className={`rounded-2xl ${productShot ? "bg-white" : ""}`}>
+    <section className={`rounded-2xl ${productShot ? "bg-white" : art ? "bg-white lg:bg-transparent" : ""}`}>
       {/* Phones: image on top, fading into the content below. Tablet and up use the background image. */}
-      {!productShot && bannerData.mobbanner && (
+      {art && (
+        <div className="relative h-[340px] overflow-hidden rounded-t-2xl md:h-[420px] lg:hidden">
+          {art}
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute inset-0 bottom-[-1px]"
+            style={{ backgroundImage: "linear-gradient(0deg, rgb(255, 255, 255) 0%, rgb(255 255 255 / 78%) 16%, rgb(255 255 255 / 0%) 44%)" }}
+          />
+        </div>
+      )}
+      {!art && !productShot && bannerData.mobbanner && (
         <div className="relative md:hidden ">
           <Image
             src={bannerData.mobbanner}
@@ -278,9 +292,9 @@ export default function BannerMain({
         </div>
       )}
       <div
-        className="xl:min-h-[79.44dvh]  3xl:min-h-[765px] flex items-center w-full rounded-2xl relative xl:mt-[11px] md:bg-cover md:bg-right md:bg-no-repeat md:bg-[image:var(--banner-bg)]"
+        className={`xl:min-h-[79.44dvh]  3xl:min-h-[765px] flex items-center w-full rounded-2xl relative ${art ? "lg:bg-white" : ""} ${productShot && framed ? "flex-col md:flex-row" : ""} xl:mt-[11px] md:bg-cover md:bg-right md:bg-no-repeat md:bg-[image:var(--banner-bg)]`}
         style={
-          productShot
+          productShot || art
             ? undefined
             : bannerData.backgroundImageAlt
               ? undefined
@@ -289,7 +303,14 @@ export default function BannerMain({
                 } as React.CSSProperties)
         }
       >
-        {!productShot && bannerData.backgroundImageAlt && (
+        {art && (
+          <div className="absolute inset-y-0 right-0 hidden w-[48%] overflow-hidden rounded-r-2xl lg:block">
+            {art}
+            {/* fade from the copy side, as in the design (40% of the art) */}
+            <div aria-hidden="true" className="pointer-events-none absolute inset-y-0 left-0 w-[40%] bg-gradient-to-r from-white to-white/0" />
+          </div>
+        )}
+        {!art && !productShot && bannerData.backgroundImageAlt && (
           <Image
             src={bannerData.backgroundImage}
             alt={bannerData.backgroundImageAlt}
@@ -298,7 +319,7 @@ export default function BannerMain({
             className={`hidden rounded-2xl object-cover object-right ${bannerData.tabletImage ? "xl:block" : "md:block"}`}
           />
         )}
-        {!productShot && bannerData.tabletImage && (
+        {!art && !productShot && bannerData.tabletImage && (
           <div
             aria-hidden="true"
             className="absolute inset-0 hidden rounded-2xl bg-white bg-no-repeat md:block xl:hidden"
@@ -310,13 +331,13 @@ export default function BannerMain({
           />
         )}
         {productShot && framed ? (
-          <div className="absolute inset-x-4 top-4 flex h-[300px] items-center justify-center md:inset-x-auto md:bottom-6 md:right-6 md:top-6 md:h-auto md:w-[44%] lg:right-[50px] lg:w-[42%]">
+          <div className="relative flex items-center justify-center px-4 pt-4 md:absolute md:px-0 md:pt-0 md:inset-x-auto md:bottom-6 md:right-6 md:top-6 md:h-auto md:w-[44%] lg:right-[50px] lg:w-[42%]">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src={bannerData.backgroundImage}
               alt={bannerData.backgroundImageAlt ?? ""}
               fetchPriority="high"
-              className="block h-auto max-h-full w-auto max-w-full rounded-2xl object-contain shadow-[0_18px_40px_rgb(26_46_110_/_0.12)]"
+              className="block h-auto w-full max-w-full rounded-2xl object-contain md:max-h-full md:w-auto shadow-[0_18px_40px_rgb(26_46_110_/_0.12)]"
             />
           </div>
         ) : productShot ? (
@@ -325,7 +346,7 @@ export default function BannerMain({
             className="absolute inset-x-4 top-4 h-[300px] rounded-xl bg-[#f8f8f8] bg-[length:72%_auto] bg-center bg-no-repeat md:inset-x-auto md:bottom-6 md:right-6 md:top-6 md:h-auto md:w-[42%] md:bg-[length:74%_auto] md:bg-[position:center_42%]"
             style={{ backgroundImage: `url('${bannerData.backgroundImage}')` }}
           />
-        ) : desktopOverlay ? (
+        ) : art ? null : desktopOverlay ? (
           <div
             className={`hidden absolute inset-0 rounded-2xl ${bannerData.tabletImage ? "xl:block" : "md:block"}`}
             style={{
@@ -374,7 +395,7 @@ export default function BannerMain({
         >
           <div className="">
             <div
-              className={`${productShot ? "pt-[332px] pb-4" : "pt-2 pb-4"} md:py-52 relative`}
+              className={`${productShot ? (framed ? "pt-6 pb-4" : "pt-[332px] pb-4") : "pt-2 pb-4"} md:py-52 relative`}
               ref={sourceRef}
             >
               <div

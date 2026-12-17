@@ -253,7 +253,7 @@ export const whyChooseUsData = {
 }  
 export const recomData = {
     backgroundImage: "/assets/images/iptv-cruiseship/ctabanner.jpeg", 
-  mobbanner: "/assets/images/iptv-cruiseship/mobctabanner.jpg", 
+  mobbanner: "/assets/images/iptv-cruiseship/mobctabanner-v2.jpg", 
   tag: "",
   heading: "Planning a cabin entertainment refit \n for your next docking window?",
     highlightLast: 11,

@@ -1,7 +1,7 @@
  import { portfolioData } from "../common/data";
 
 export const bannerData = {
-  tag: "IT INFRASTRUCTURE DUBAI, UAE · SINCE 2013 ",
+  tag: "IT INFRASTRUCTURE · DUBAI & UAE · SINCE 2013",
   heading: "Reliable & Ready to Scale \n IT Infrastructure Services in Dubai ",
   highlightLast: 5,
   description: "GS IT deploys and supports the network, cabling and server systems that keep a growing business in the UAE connected. We build these setups for daily reliability and steady performance. ",
@@ -10,7 +10,7 @@ export const bannerData = {
   points:[
    { value: `${portfolioData.years}+ Years `, desc:"Hands-on infrastructure experience"},
    { value: `Full Coverage`, desc:"From cabling to servers and storage "},
-   { value: `Multi-Sector`, desc:"Spanning offices, healthcare, retail, etc. "},
+   { value: `Multi-Sector`, desc:"Offices, healthcare, retail and more"},
    { value: `UAE Wide`, desc:"Projects delivered across the Emirates "}
   ],
   buttons: [
@@ -103,7 +103,7 @@ export const ITArchitectureData = {
       title: "Explore IT \nInfrastructure Consulting",
       description:
         "Strategic guidance on network design, capacity planning, and infrastructure optimization as your business grows.",
-      href: "/it-infrastructure-consulting",
+      href: "/it-consulting",
     },
   ],
 };
@@ -123,7 +123,7 @@ export const whyGsitData = {
   {
     icon: "/assets/images/it-infrastructure/load.svg",
     title: "Slow File Access",
-    description: "Delayed access to shared drives often signals a storage issue or local pipe congestion.",
+    description: "Delayed access to shared drives often signals a storage issue or local network congestion.",
     href: "#",
     featured: false,
   }, 
@@ -162,7 +162,7 @@ export const infrastructureData = {
   heading: "The Core Layers \n We Design, Deploy & Support",
   highlightLast: 5,
   subhead:
-    "Networks, servers and business communications: the three layers every business system depends on. We design, install and support all three as one connected infrastructure.",
+    "Networks, servers and business communications: the three layers most business systems depend on. We design, install and support all three as one connected infrastructure.",
   cta:{
   title: "Looking for a specific IT infrastructure solution? ",
   description:"Our scope extends beyond the services featured here. Reach out today to evaluate how we can support your specific infrastructure needs. ",
@@ -180,7 +180,7 @@ export const infrastructureData = {
           id: "structured-cabling",
           titleLine1: "Structured Cabling",
           titleLine2: "",
-          description: "Cat6A and fiber built to TIA/EIA standards, Fluke tested and fully documented at handover.",
+          description: "Cat6A and fiber built to ANSI/TIA-568 and ISO/IEC 11801 standards, Fluke tested and fully documented at handover.",
           image: "/assets/images/it-infrastructure/cabling1.jpeg",
           highlighted: true,
           url: "/structured-cabling",
@@ -189,19 +189,19 @@ export const infrastructureData = {
           id: "switching-routing",
           titleLine1: "Switching & Routing",
           titleLine2: "",
-          description: "Core switches and edge routers configured for maximum uptime and speed.",
+          description: "Core switches and edge routers configured for reliable uptime and consistent speed.",
           image: "/assets/images/it-infrastructure/networking2.jpeg",
           highlighted: true,
-          url: "/switching-routing",
+          url: "/switching-and-routing-solutions",
         },
         {
           id: "business-managed-wi-fi",
           titleLine1: "Business & Managed Wi-Fi",
           titleLine2: "",
-          description: "Wi-Fi 6/6E with RF surveys, guest isolation and central management for full coverage.",
+          description: "Wi-Fi 6/6E with RF surveys, guest isolation and central management for planned coverage across each floor.",
           image: "/assets/images/it-infrastructure/networking4.jpeg",
           highlighted: true,
-          url: "/wi-fi-solutions",
+          url: "/managed-wifi-solutions-dubai",
         },
         {
           id: "sd-wan-branch-connectivity",
@@ -210,16 +210,16 @@ export const infrastructureData = {
           description: "Intelligent traffic steering and secure links between branches, without costly MPLS dependency.",
           image: "/assets/images/it-infrastructure/networking3.jpeg",
           highlighted: true,
-          url: "",
+          url: "/sd-wan-branch-connectivity-dubai",
         },
         {
           id: "iot-solutions",
           titleLine1: "IoT Solutions",
           titleLine2: "",
-          description: "Segmented networks that connect sensors, smart meters and building systems without exposing core systems.",
+          description: "Segmented networks that connect sensors, smart meters and building systems, kept separate from core business systems.",
           image: "/assets/images/it-infrastructure/physical04.jpeg",
           highlighted: true,
-          url: "",
+          url: "/iot-solutions-dubai",
         },
       ],
     },
@@ -249,10 +249,10 @@ export const infrastructureData = {
           id: "virtualization",
           titleLine1: "Virtualization",
           titleLine2: "",
-          description: "Run more workloads on fewer servers, with failover that keeps applications online.",
+          description: "Run more workloads on fewer servers, with failover that helps keep applications online.",
           image: "/assets/images/it-infrastructure/server2.jpeg",
           highlighted: true,
-          url: "",
+          url: "/virtualization",
         },
       ],
     },
@@ -264,10 +264,10 @@ export const infrastructureData = {
           id: "ip-telephony-pbx",
           titleLine1: "IP Telephony & PBX",
           titleLine2: "",
-          description: "On-premise IP PBX and desk phones that bring calls, extensions and voicemail into one system.",
+          description: "On-premises IP PBX and desk phones that bring calls, extensions and voicemail into one system.",
           image: "/assets/images/it-infrastructure/physical3.jpeg",
           highlighted: true,
-          url: "/ip-phone",
+          url: "/ip-phone-solutions",
         },
         {
           id: "cloud-pbx",
@@ -276,13 +276,13 @@ export const infrastructureData = {
           description: "A hosted phone system your team uses from the office, at home or on mobile.",
           image: "/assets/images/ip-phone/overview1.jpeg",
           highlighted: true,
-          url: "",
+          url: "/cloud-pbx-dubai",
         },
         {
           id: "call-contact-center-solutions",
           titleLine1: "Call & Contact Center Solutions",
           titleLine2: "",
-          description: "Call queues, IVR, recording and reporting, so every customer call reaches the right person.",
+          description: "Call queues, IVR, recording and reporting, so customer calls reach the right person.",
           image: "/assets/images/call-center-solutions/core-capabilities.jpeg",
           highlighted: true,
           url: "/call-center-solutions",
@@ -293,7 +293,7 @@ export const infrastructureData = {
 };
 export const BridgingData = {
   tag: "Bridging the Gaps",
-  heading: "Common Infrastructure \n Gaps & How We Fixes Them",
+  heading: "Common Infrastructure \n Gaps & How We Fix Them",
   highlightLast: 6, 
   subhead: "Most infrastructure problems start small and go unaddressed. This is where an experienced IT infrastructure management company like GS IT makes a measurable difference.",
   headers : {
@@ -320,7 +320,7 @@ export const BridgingData = {
   {
     scenario: "Storage with no backup or mirroring plan",
     without: "A single failure can mean permanent data loss",
-    with: "Synchronized storage set up across separate locations"
+    with: "Backup and synchronized storage planned together, with copies kept off-site"
   },  
   {
     scenario: "Wi-Fi access points added only after complaints",
@@ -349,7 +349,7 @@ export const approachData = {
   heading: "Structured Site Engineering & \n Infrastructure Delivery",
   highlightLast: 2,
   subhead:
-    "As one of the leading IT infrastructure companies in Dubai, we plan structured setups that protect daily work hours. ",
+    "As one of the established IT infrastructure companies in Dubai, we plan installations around your working hours to limit disruption.",
   data: [
     {
       number: "01",
@@ -373,7 +373,7 @@ export const approachData = {
       number: "04",
       title: "Installation & Testing",
       description:
-        "Racks, switches, and cabling are set up on site, followed by speed testing.",
+        "Racks, switches, and cabling are set up on site, followed by certification and performance testing.",
     }, 
     {
       number: "05",
@@ -385,7 +385,7 @@ export const approachData = {
       number: "06",
       title: "Ongoing Support & Maintenance ",
       description:
-        "An AMC maintains the IT infrastructure and resolves issues as they arise. ",
+        "Optional AMC coverage maintains the infrastructure and resolves issues as they arise.",
     }, 
   ],
 };
@@ -397,14 +397,14 @@ export const trackRecordData = {
     "Key local standards and conditions that guide how we design and deploy IT infrastructure in Dubai.",
   stats: [
     {  
-      title: "ISO/IEC 11801 Cabling Standards",
+      title: "Global Cabling Standards",
       description:
-        "Cabling layouts follow ISO/IEC 11801 cabling standards used across the UAE.",
+        "Cabling and testing follow ANSI/TIA-568 and ISO/IEC 11801, the standards common on UAE projects.",
     },
     { 
-      title: "TDRA Data Residency Awareness",
+      title: "UAE Data Residency Awareness",
       description:
-        "Data center and cloud links are planned with TDRA data residency rules in mind.",
+        "Data center and cloud links are planned around UAE data protection law and the sector rules that apply to your business.",
     },
     { 
       title: "SIRA-Certified CCTV Installations",
@@ -412,9 +412,9 @@ export const trackRecordData = {
         "We are SIRA-licensed for the installation of CCTV systems across Dubai.",
     },
     { 
-      title: "Du & Etisalat Aligned Designs",
+      title: "du & e& Aligned Designs",
       description:
-        "Connectivity design accounts for reliance on du and Etisalat as primary carriers.",
+        "Connectivity design accounts for reliance on du and e& (Etisalat) as the primary carriers serving UAE offices.",
     },
   ],
 };
@@ -448,12 +448,12 @@ export const whygsData = {
   },   
   {
     "title": "Vendor-Neutral Approach",
-    "description": "Hardware recommendations strictly reflect technical fit and exact workplace necessities.",
+    "description": "Hardware is recommended on technical fit and your workplace needs.",
     "url":""
   },  
   {
-    "title": "One Team from End to End",
-    "description": "Dedicated project engineers oversee initial design, physical setup, and ultimate testing.",
+    "title": "Fixed Scope, Clear Pricing",
+    "description": "Each project is priced against a written scope, so costs are clear before work begins.",
     "url":""
   },  
   {
@@ -482,7 +482,7 @@ export const recomData = {
   description:"Connect with GS IT to walk through your setup and figure out where to begin. ",
   cta: "Connect with experts ",
   ctaHref: "/contact-it-services-dubai",
-  points:['No Cost Site Evaluation  ','Room to Scale as You Grow ','Initial Scope-Aligned Pricing','Configs and Cable Maps Provided  '  ]
+  points:['No-Cost Site Evaluation','Room to Scale as You Grow','Pricing Matched to Scope','Configs and Cable Maps Provided']
 }; 
 export const BusinessImpactData = {
   tag: "Related services",
@@ -493,26 +493,26 @@ export const BusinessImpactData = {
    {
     icon: "Toolbox",
     title: "IT AMC Services",
-    description: "A fixed annual contract covers preventive maintenance and issue resolution. ",
-    href: "",
+    description: "A fixed annual contract covers preventive maintenance and issue resolution.",
+    href: "/it-amc-dubai",
   }, 
    {
     icon: "/assets/images/icons/grid.svg",
     title: "Managed IT Services",
     description: "GS IT manages daily IT operations and resolves issues before they escalate.",
-    href: "",
+    href: "/managed-it-services-dubai",
   }, 
    {
     icon: "Handshake",
     title: "IT Outsourcing Solutions",
-    description: "IT operations are handled entirely by GS IT as an outsourced technical partner.",
-    href: "",
+    description: "IT operations are handled by GS IT as your outsourced technical partner.",
+    href: "/it-outsourcing-dubai",
   }, 
    {
     icon: "MapPinSearch",
     title: "IT Infrastructure Relocation",
-    description: "Complete IT hardware, cable, and network deployment for new business spaces. ",
-    href: "#",
+    description: "Hardware, cabling and network moves to your relocated workspace.",
+    href: "/it-relocation",
   },   
 ],
  
@@ -523,8 +523,8 @@ export const faqHeaderData = {
   highlightLast:7,
  faqData : [
   {
-    question: "How long do IT infrastructure services in Dubai typically take for an office cabling project? ",
-    answer: 'Timelines depend on office size and existing cable runs. A single floor usually takes three to five working days from installation to testing. Larger IT infrastructure solutions in Dubai covering multiple floors or buildings can extend over several weeks. ',
+    question: "What is the typical turnaround for office cabling under IT infrastructure services in Dubai?",
+    answer: 'Timelines depend on office size and existing cable runs. A single floor usually takes three to five working days from installation to testing. Large-scale IT infrastructure solutions in Dubai, covering multiple floors or buildings, can extend over several weeks.',
   },   
   {
     question: "Can GS IT redesign an existing network without replacing everything? ",
@@ -536,7 +536,7 @@ export const faqHeaderData = {
   },   
   {
     question: "What is included in an IT infrastructure consulting engagement? ",
-    answer: 'An IT infrastructure consulting services engagement typically starts with an assessment of the current network to identify inefficiencies and areas for optimization. Most IT infrastructure consulting firms like GS IT then provide guidance on network design, implementation and ongoing management as the business expands. This covers capacity planning, layout and equipment choices that extend well beyond the first installation. ',
+    answer: 'Our IT infrastructure consulting services include a review of your current network, a design and capacity plan, and ongoing guidance as the business expands. The review highlights inefficiencies and areas to improve, and its findings guide layout and equipment choices well beyond the first installation.',
   },   
   {
     question: "How do you decide between structured cabling and wireless setups for an office?",
@@ -544,7 +544,7 @@ export const faqHeaderData = {
   },   
   {
     question: "Can a small business benefit from IT infrastructure outsourcing services? ",
-    answer: 'It can be, depending on the size of the internal team already in place. Businesses without dedicated IT staff often rely on IT infrastructure outsourcing services for network setup and cabling work. Larger teams may only need support for specific projects. ',
+    answer: 'Yes, especially when no dedicated IT team is in place. Smaller businesses often rely on IT infrastructure outsourcing services for network setup and cabling work. Larger teams may only need support for specific projects.',
   },   
   {
     question: "What happens during a site assessment before a project starts? ",
@@ -556,11 +556,11 @@ export const faqHeaderData = {
   },    
   {
     question: "Do you work with businesses moving to a new office space?  ",
-    answer: 'Yes, office relocation is one of the more common project types handled. Many IT infrastructure companies in Dubai plan cabling and network equipment before the move date to avoid delays. This keeps IT infrastructure solutions in Dubai on schedule during a relocation.  ',
+    answer: 'Yes, office relocation is one of the most common project types we handle. As one of the IT infrastructure companies in Dubai with relocation experience, GS IT plans cabling and network equipment before the move date to avoid delays. This keeps IT infrastructure solutions in Dubai on schedule during a relocation.',
   },   
   {
     question: "How is IT infrastructure management different from basic IT support? ",
-    answer: 'Basic IT support usually covers day to day user issues like devices and software. IT infrastructure management solutions focus on the underlying network, cabling, and server systems those devices depend on. Understanding this distinction helps businesses partner with the right IT infrastructure management companies for their specific operational needs ',
+    answer: 'Basic IT support usually covers day-to-day user issues like devices and software. IT infrastructure management solutions focus on the underlying network, cabling, and server systems those devices depend on. Understanding this distinction helps businesses partner with the right IT infrastructure management companies for their specific operational needs.',
   },   
 ]
 };

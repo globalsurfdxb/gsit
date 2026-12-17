@@ -4,80 +4,80 @@ import { portfolioFormatted } from "@/app/components/common/data";
 export const bannerData = {
     backgroundImage: "/assets/images/cloud-solutions/banner.jpeg", 
   mobbanner: "/assets/images/cloud-solutions/mob-cloud2.jpeg", 
-  tag: "Cloud Solutions Dubai, UAE · Since 2013",
-  heading: "Scalable Cloud Based \n Infrastructures Built for Dubai Businesses",
+  tag: "Cloud Solutions · Dubai & UAE · Since 2013",
+  heading: "Scalable Cloud-Based \n Infrastructures Built for Dubai Businesses",
   highlightLast: 5,
-  description: "Expert cloud service providers in Dubai deploying Azure and Microsoft environments with automated backup, recovery, and secure workload management.",
-  keypoints: ["Microsoft Certified Experts", "Hybrid Cloud Support", "Security-First Architecture", "Zero Downtime Focus"],
+  description: "As cloud service providers in Dubai, GS IT deploys Azure and Microsoft environments with automated backup, recovery, and secure workload management for businesses across the UAE.",
+  keypoints: ["Microsoft Certified Experts", "Hybrid Cloud Support", "Security-First Architecture", "Minimal Downtime Focus"],
   buttons: [
     {
       text: "See Our Solutions",
       icon: "/assets/images/icons/fullarrow.svg",
       bgButton: "bg-primary",
       dark: true,
-      href: "#",
+      href: "#solutions",
     },
     {
       text: "Free Cloud Assessment",
       icon: "/assets/images/icons/fullarrow.svg",
       bgButton: "bg-white",
       dark: false,
-      href: "#",
+      href: "#assessment",
     },
   ],
 };
 export const issuesData = {
     tag: "Overview",
-    heading: "The Shift Toward \n Smarter Cloud Infrastructure",
-    highlightLast: 3,  
-    desc:"<p>Cloud solutions are secure, internet-based systems that allow you to store data and run applications remotely without relying on physical, on-site servers. They are ideal for SMBs, enterprises, and multi-branch businesses that need reliable access and flexibility to scale as they grow.</p><p>Many businesses struggle with slow systems and limited remote access in Dubai. Backup failures and rising IT costs create additional pressure. GS IT's cloud services solve these issues by building stable environments using Microsoft platforms, virtual desktops, and secure storage systems. Moving to the business cloud solutions simplifies system management and enables secure remote access, allowing teams to stay productive from any location.</p>",
-    cta:"At GS IT, we deliver managed cloud services designed to remain stable under pressure, support long-term growth, and simplify how businesses handle infrastructure, security, and daily operations."
+    heading: "Smarter \n Cloud Infrastructure",
+    highlightLast: 2,  
+    desc:"<p>Cloud solutions are secure, internet-based systems that let you store data and run applications without relying on physical, on-site servers.</p><p>They suit SMBs, enterprises and multi-branch businesses that need reliable access and room to scale. Many businesses in Dubai still face slow systems, backup failures and rising IT costs. GS IT's cloud services solve these issues with stable environments using Microsoft platforms, virtual desktops and secure storage. Moving to business cloud solutions simplifies system management and gives teams secure remote access from any location.</p>",
+    cta:"At GS IT, we deliver managed cloud services that perform reliably at peak demand and simplify how businesses handle infrastructure, security and daily operations."
     };
 export const SectionHeaderData = {
   tag: "The Problem",
   heading: "What Businesses Face \n Without Proper Cloud Strategy",
   highlightLast: 4,
-  subhead: "Many Dubai businesses operate with traditional IT setups, unorganized data, and no disaster recovery plan. This is how it impacts them,",
+  subhead: "Many Dubai businesses operate with traditional IT setups, unorganized data, and no disaster recovery plan. Here is how it affects them:",
   servicesData : [
   {
     icon: "CircleDollarSign",
-    title: "High On-Premise IT Costs",
-    description: "Maintaining physical servers, hardware refreshes, and data center costs consume IT budgets without delivering scalability or flexibility.",
+    title: "High On-Premises IT Costs",
+    description: "Physical servers and hardware refreshes drain IT budgets without adding scalability.",
     href: "#",
     featured: true,
   },
   {
     icon: "TrendingDown",
     title: "Data Exposure & Potential Loss",
-    description: "Dubai businesses without automated cloud backup solutions risk critical data loss from ransomware, hardware failures, or human error.",
+    description: "Without automated cloud backup solutions, ransomware or human error can erase key data.",
     href: "#",
     featured: false,
   },  
   {
     icon: "ShieldAlert",
-    title: "Business Interruption During Outages",
-    description: "Without a disaster recovery plan, a server failure or data center issue can halt operations for days, directly impacting revenue and client trust.",
+    title: "Unplanned Downtime",
+    description: "A single server failure can halt operations for days when no disaster recovery plan is in place.",
     href: "#",
     featured: false,
   },  
   {
     icon: "FoldHorizontal",
-    title: "Collaboration Barriers for Remote Teams",
-    description: "Disconnected tools and on-premise file storage prevents remote and hybrid teams from working efficiently, affecting productivity across the organization.",
+    title: "Remote Collaboration Barriers",
+    description: "Disconnected tools and on-premises file storage slow down remote and hybrid teams.",
     href: "#",
     featured: false,
   },  
   {
     icon: "KeyRound",
     title: "Security & Compliance Gaps",
-    description: "Sensitive business data exposed without cloud network security controls creates compliance risks under UAE data regulations and industry standards.",
+    description: "Data left without cloud network security controls creates risk under UAE data regulations.",
     href: "#",
     featured: false,
   },  
   {
     icon: "ChartScatter",
-    title: "Inability to Scale with Business Needs",
-    description: "Fixed on-premises infrastructure cannot scale on demand, causing capacity bottlenecks and long procurement delays when business expands.",
+    title: "Limited Scalability",
+    description: "Fixed on-premises infrastructure cannot scale on demand, causing delays as you grow.",
     href: "#",
     featured: false,
   },  
@@ -87,50 +87,70 @@ export const OurSolutionsData = {
   tag: "Our Solutions",
   heading: "Cloud Services \n Customized to Your Business ",
   highlightLast: 4, 
-  subhead: "From cloud infrastructure to collaboration tools and data protection, our full-stack IT cloud services in Dubai are designed to replace fragmented IT with one integrated, managed environment.",
+  subhead: "Our IT cloud services in Dubai cover the productivity tools, AI and infrastructure your business runs on, all managed under one support agreement.",
   headers : {
     scenario: "Area of Difference",
     without: "Typical IT Service Provider",
     with: "GS IT ",
   },
     offerData : [
-  {
-    "icon": "Cloud",
-    "title": "Microsoft Azure Cloud Solutions ",
-    "description": "Infrastructure as a Service, PaaS, and managed Azure services, deployed, configured, and monitored for your specific workloads and security needs.",
-    "href": "#"
-  }, 
+  // Microsoft
   {
     "icon": "ShieldPlus",
-    "title": "Microsoft 365 Cloud Solutions ",
-    "description": "Microsoft 365 licensing, setup, and migration, including Exchange Online, SharePoint, OneDrive, and Teams with security and compliance policies.",
-    "href": "#"
-  }, 
+    "title": "Microsoft 365",
+    "description": "We license, set up and migrate email, files and Teams with security policies configured for your organization.",
+    "href": "/microsoft-365"
+  },
+  // Microsoft
   {
-    "icon": "MonitorSmartphone",
-    "title": "Desktop as a Service (DaaS) ",
-    "description": "Cloud-hosted virtual desktops accessible from any device and location replaces physical workstations for secure, centrally managed Windows setups.",
-    "href": "#"
-  }, 
+    "icon": "ShieldCheck",
+    "title": "Microsoft Security",
+    "description": "Identity protection, device compliance checks and threat detection guard your users and cloud apps.",
+    "href": "/microsoft-365-security"
+  },
+  // Microsoft
   {
-    "icon": "GlobeCheck",
-    "title": "Web Hosting ",
-    "description": "Cloud hosting for business websites and applications ensures high availability, SSL security, performance optimization, and complete technical support.",
-    "href": "#"
-  }, 
+    "icon": "Cloud",
+    "title": "Azure Cloud",
+    "description": "Your workloads run on Azure virtual machines and platform services that our engineers deploy and monitor.",
+    "href": "/azure-cloud-solutions"
+  },
+  // AI & Automation
   {
-    "icon": "Users",
-    "title": "User Collaboration Tools",
-    "description": "Business cloud solutions like Microsoft Teams and SharePoint enable chat, video, file sharing, and task coordination for remote and office teams.",
-    "href": "#"
-  }, 
+    "icon": "Sparkles",
+    "title": "Microsoft Copilot",
+    "description": "We handle Copilot licensing and readiness checks, then support the rollout as teams start drafting and summarizing in Microsoft 365.",
+    "href": "/microsoft-copilot"
+  },
+  // AI & Automation
+  {
+    "icon": "Bot",
+    "title": "AI Agents & Automation",
+    "description": "Routine work like approvals, requests and data entry moves to custom AI agents and automated workflows.",
+    "href": "/ai-agents-automation"
+  },
+  // Infrastructure & Hosting
   {
     "icon": "RefreshCw",
-    "title": "Cloud Migration & Assessment ",
-    "description": "Infrastructure assessment, cloud readiness evaluation, and phased migration planning reduce downtime and enable a smooth transition to cloud.",
+    "title": "Cloud Migration",
+    "description": "Servers, files and applications move to the cloud in phases after a readiness assessment, keeping disruption low.",
+    "href": "/cloud-migration"
+  },
+  // Infrastructure & Hosting
+  {
+    "icon": "MonitorSmartphone",
+    "title": "Desktop as a Service (DaaS)",
+    "description": "Your staff opens secure cloud desktops from any device, hosted in UAE regions and managed by our team.",
+    "href": "/desktop-as-a-service"
+  },
+  // Infrastructure & Hosting
+  {
+    "icon": "GlobeCheck",
+    "title": "Web Hosting",
+    "description": "Business website hosting across shared, VPS, dedicated or cloud servers with migration and support.",
     "href": "#"
-  },  
-] 
+  },
+]
 };
 export const networkData = {
   tag: "Cloud vs. On-Premises",
@@ -146,11 +166,11 @@ export const networkData = {
   {
     scenario: "Infrastructure Cost",
     without: "Large upfront capital investment in servers and networking hardware ",
-    with: "Pay-as-you-go model without any hardware purchases or refresh cycles"
+    with: "Pay-as-you-go or subscription pricing with no hardware purchases or refresh cycles"
   },  
   {
     scenario: "Remote Access",
-    without: "Limited to office VPN; remote access is  complex and often slow",
+    without: "Limited to office VPN; remote access is complex and often slow",
     with: "Secure access from any device, any location globally"
   },  
   {
@@ -160,13 +180,13 @@ export const networkData = {
   },  
   {
     scenario: "Disaster Recovery",
-    without: "Recovery depends on physical backup tapes or secondary site which is a lengthy process",
+    without: "Recovery depends on physical backup tapes or a secondary site, which makes recovery slow",
     with: "Automated failover; defined RTO/RPO with cloud-based replication"
   },  
   {
     scenario: "Security Updates ",
     without: "Manual patching requires IT involvement and scheduled maintenance windows",
-    with: "Patches and updates applied automatically without downtime"
+    with: "Patches and updates applied on a managed schedule with little or no downtime"
   },  
   {
     scenario: "Data Backup",
@@ -181,7 +201,7 @@ export const networkData = {
   {
     scenario: "Ongoing Maintenance ",
     without: "Requires dedicated internal IT team or outsourced support contracts",
-    with: "Managed by GS IT, so no internal IT overhead for cloud infrastructure"
+    with: "Managed by GS IT, with little internal IT overhead for cloud infrastructure"
   },   
   
 ],
@@ -202,17 +222,17 @@ export const approachData = {
    {
     "number": "02",
     "title": "Design & Procurement",
-    "description": "Setting up secure cloud environments and licenses before moving data. "
+    "description": "Secure cloud environments and licenses are set up before any data moves."
   }, 
    {
     "number": "03",
     "title": "Migration & Deployment",
-    "description": "Executing a phased data transfer with zero downtime during cutover. "
+    "description": "A phased transfer keeps downtime to a minimum when your systems cut over."
   }, 
    {
     "number": "04",
     "title": "Monitoring & Support",
-    "description": "SLA contracts commit our team to manage your cloud around the clock. "
+    "description": "Monitoring, updates and support continue after launch under a managed contract."
   }, 
 ], 
 };
@@ -225,25 +245,25 @@ export const CoreFeaturesData = {
    {
     icon: "ShieldCheck",
     title: "Eliminate Hardware Overheads",
-    description: "Shift from CapEx to OpEx with no server or data center costs. Pay only for the cloud resources your business actually uses.",
+    description: "Shift spending from CapEx to OpEx by replacing on-site servers with cloud resources, and pay only for what your business uses.",
     href: "",
   },
   {
     icon: "HouseWifi",
     title: "Work from Anywhere, Securely",
-    description: "Access files, apps, and virtual desktops from any device or location, perfectly supporting hybrid work without risking security.",
+    description: "Staff reach files, apps and virtual desktops securely from any device or location, which makes hybrid work easier to support.",
     href: "",
   }, 
   {
     icon: "Handshake",
     title: "Always-On Business Continuity",
-    description: "Automated backups, failovers, and disaster recovery ensure continuous operations even during unexpected hardware failures.",
+    description: "Automated backups, failovers, and disaster recovery keep disruption low during unexpected hardware failures.",
     href: "",
   }, 
   {
     icon: "Columns3Cog",
     title: "Enterprise-Grade Security",
-    description: "Advanced encryption, multi-factor authentication, and threat detection protect vital business data across every cloud access point. ",
+    description: "Advanced encryption, multi-factor authentication, and threat detection protect vital business data across your cloud access points.",
     href: "",
   }, 
   {
@@ -263,9 +283,9 @@ export const CoreFeaturesData = {
 };
 export const IndustriesHeaderData = {
   tag: "Who We Serve",
-  heading: "Cloud Solutions for \n Every Dubai Industry",
+  heading: "Cloud Solutions for \n Every UAE Industry",
   highlightLast: 3, 
-  subhead: "Our cloud IT services in Dubai are customized to the operational and compliance needs of businesses across key sectors.",
+  subhead: "Our cloud IT services in Dubai are customized to the operational and compliance needs of businesses across every sector in the UAE.",
  data : [
   {
     icon: "LandPlot",
@@ -276,7 +296,7 @@ export const IndustriesHeaderData = {
   {
     icon: "Hospital",
     title: "Healthcare",
-    description: "Protecting patient data via encrypted, HIPAA-aligned storage.",
+    description: "Protecting patient data with encrypted storage aligned with UAE health data rules.",
     href: "",
   },
   {
@@ -294,7 +314,7 @@ export const IndustriesHeaderData = {
   {
     icon: "HandCoins",
     title: "Retail & E-Commerce",
-    description: "Scalable cloud ERP hosting built to handle major traffic spikes. ",
+    description: "Scalable hosting for online stores and cloud ERP during peak sales.",
     href: "",
   },
   {
@@ -306,14 +326,14 @@ export const IndustriesHeaderData = {
   {
     icon: "Clapperboard",
     title: "Technology & Media",
-    description: "Deploying Azure DevOps infrastructure and massive media storage. ",
+    description: "Azure DevOps pipelines and scalable media storage for production teams.",
     href: "",
   },
 ],
 industryCTA : {
   title: "Your Industry",
-  description: `Don't you see yours ? ${portfolioFormatted.clients}+ clients across every sector. Let's talk`,
-  href: "/",
+  description: `Don't see yours? ${portfolioFormatted.clients}+ clients across every sector. Let's talk.`,
+  href: "/contact-it-services-dubai",
 }
 };
 export const whyGsitData = {
@@ -325,42 +345,42 @@ export const whyGsitData = {
   {
     icon: "ShieldCheck",
     title: "Certified Microsoft Partner",
-    description: "With active certifications covering Azure, Microsoft 365, and security, our cloud architects follow best practices and licensing standards during deployment.",
+    description: "Our cloud architects hold active Azure, Microsoft 365 and security certifications and follow licensing standards on each deployment.",
     href: "#",
     featured: true,
   },
   {
     icon: "BriefcaseBusiness",
     title: `${portfolioData.years}+ Years UAE IT Experience`,
-    description: "IT deployment experience across Dubai and the UAE have equipped us with a strong understanding of local business needs, compliance, and telecom systems.",
+    description: "IT deployment experience across Dubai and the UAE has equipped us with a strong understanding of local business needs, compliance, and telecom systems.",
     href: "#",
     featured: false,
   },  
   {
     icon: "Binoculars",
     title: "24/7 Monitoring & Support",
-    description: "Real-time cloud monitoring with guaranteed SLA response times. Our remote and on-site teams proactively resolve issues before they impact your operations.",
+    description: "Around-the-clock monitoring lets our remote and on-site teams spot issues early and respond within guaranteed SLA times.",
     href: "#",
     featured: false,
   },  
   {
     icon: "Cloud",
     title: "Customized Cloud Architecture",
-    description: "Every environment is designed around your specific workloads, team size, security needs, and growth requirements. We don't deliver one-size-fits-all packages.",
+    description: "Each environment is designed around your workloads, team size, security needs and growth plans, never as a one-size-fits-all package.",
     href: "#",
     featured: false,
   },  
   {
     icon: "CircleDollarSign",
     title: "Flexible Pricing Models",
-    description: "Pay-as-you-go and subscription options let you adopt cloud at your pace, scaling investment in line with business growth without unexpected billing surprises.",
+    description: "Choose pay-as-you-go or subscription billing and scale your cloud spending at the pace your business grows.",
     href: "#",
     featured: false,
   },  
   {
     icon: "ArrowDownAZ",
     title: "End-to-End Project Delivery",
-    description: "As trusted cloud service providers in Dubai, we manage the full cloud infrastructure lifecycle from planning to support with a dedicated and accountable team.",
+    description: "As trusted cloud service providers in Dubai, we manage the full cloud lifecycle from planning to support with one accountable team.",
     href: "#",
     featured: false,
   },  
@@ -393,7 +413,8 @@ export const recomData = {
   mobbanner: "/assets/images/cloud-solutions/mobcta.jpg", 
   tag: "Get expert recommendations",
   heading: "Not sure which cloud solutions \n your business needs?  ",
-  description: "Connect with GS IT for a free cloud assessment. We evaluate your current setup and recommend the most effective cloud strategy, accommodating your budget and business needs ",
+  description: "Connect with GS IT for a free cloud assessment. We evaluate your current setup and recommend the most effective cloud strategy, accommodating your budget and business needs.",
+  ctaHref: "/contact-it-services-dubai",
   highlightLast: 9,
   cta: "Get Free Cloud Assessment",
   points:['Free Cloud Assessment','Cost-Aligned Solutions','Customized Cloud Strategy','Certified Cloud Engineers'  ]
@@ -411,11 +432,11 @@ export const faqHeaderData = {
   }, 
   {
     question: "Are cloud solutions secure for business data? ",
-    answer: 'Yes, cloud based solutions offer strong protection when built with proper controls. We apply encryption, access control, and monitoring as part of our cloud security services. As reliable cloud service providers in Dubai, we design systems that align with compliance needs while keeping data protected and accessible across environments. ',
+    answer: 'Yes, cloud-based solutions offer strong protection when built with proper controls. We apply encryption, access control, and monitoring as part of our cloud security services. As reliable cloud service providers in Dubai, we design systems that align with compliance needs while keeping data protected and accessible across environments. ',
   }, 
   {
     question: "What are the cost benefits of using cloud services? ",
-    answer: 'Cloud services reduce IT costs by removing the need for hardware and regular maintenance. Businesses pay only for what they use, making scaling easier. With managed cloud services, expenses stay predictable, and performance remains optimal. This model supports growth without heavy upfront investment or infrastructure expenses.',
+    answer: 'Cloud services reduce IT costs by removing the need for hardware and regular maintenance. Businesses pay only for what they use, making scaling easier. With managed cloud services and usage monitoring, costs become easier to forecast. This model supports growth without heavy upfront investment or infrastructure expenses.',
   }, 
   {
     question: "How do cloud solutions support business continuity? ",
@@ -431,7 +452,7 @@ export const faqHeaderData = {
   }, 
   {
     question: " Can GS IT integrate our existing applications with cloud solutions?",
-    answer: 'Yes, we connect existing systems with cloud based infrastructure using proven integration methods. Compatibility is reviewed during planning to support smooth data flow. This approach allows businesses to retain current tools while adopting cloud solutions. ',
+    answer: 'Yes, we connect existing systems with cloud-based infrastructure using proven integration methods. Compatibility is reviewed during planning to support smooth data flow. This approach allows businesses to retain current tools while adopting cloud solutions. ',
   }, 
   {
     question: "Does GS IT provide training for the staff?",
@@ -439,7 +460,7 @@ export const faqHeaderData = {
   }, 
   {
     question: "Is it possible to migrate existing systems to the cloud without disruptions?",
-    answer: 'Yes, migration is handled in phases to reduce downtime. As experienced cloud based service providers in Dubai, we test systems before moving them and plan each step carefully. Backup and rollback options are included, allowing businesses to shift to cloud solutions in Dubai with minimal interruption. ',
+    answer: 'Disruption can be kept to a minimum by migrating in phases. As experienced cloud-based service providers in Dubai, we test systems before moving them and plan each step carefully. Backup and rollback options are included, allowing businesses to shift to cloud solutions in Dubai with minimal interruption. ',
   }, 
   {
     question: "Can small businesses benefit from cloud services?",
@@ -456,30 +477,30 @@ export const cloudSolutionsData ={
  
  data:[ {
     title: "DLP Solution",
-    description: "It tracks and blocks unauthorized data leaks across all cloud applications.",
+    description: "Sensitive data stays protected as we track and block unauthorized leaks across your cloud apps.",
     icon: "/assets/images/cloud-solutions/sec1.svg",
-    href: "",
+    href: "/dlp-solutions",
     featured: true
   },
   {
     title: "Business Continuity Plan",
-    description: "This strategy keeps essential cloud operations running through outages.",
+    description: "We prepare a continuity plan with you that lets essential cloud operations continue through outages.",
     icon: "/assets/images/cloud-solutions/sec2.svg",
-    href: "",
+    href: "/business-continuity-disaster-recovery-dubai",
     featured: false
   },
   {
     title: "Disaster Recovery Solutions",
-    description: "Rapidly restoring systems and data via automated cloud failover technology.",
+    description: "Automated cloud failover lets us restore your systems and data quickly after a disruption.",
     icon: "/assets/images/cloud-solutions/sec3.svg",
-    href: "",
+    href: "/business-continuity-disaster-recovery-dubai",
     featured: false
   },
   {
     title: "Backup as a Service (BaaS)",
-    description: "A provider-managed service automating cloud backups and system recovery.",
+    description: "Our team automates your cloud backups and handles system recovery when you need it.",
     icon: "/assets/images/cloud-solutions/sec4.svg",
-    href: "",
+    href: "/backup-as-a-service",
     featured: false
   }
 ]

@@ -27,10 +27,11 @@ export interface FeatureItem {
 interface ctaProps {
   data: FeatureItem; 
   descclass?:string;
+  mobileBgSize?: string; // phones: background-size of the photo (default "100% auto")
   sectionspace?:string;
 }
 
-export default function FooterCta({ data,descclass ,sectionspace="" }: ctaProps) {  
+export default function FooterCta({ data,descclass ,sectionspace="", mobileBgSize = "100% auto" }: ctaProps) {  
   
    const [isMobile, setIsMobile] = useState(false);
 
@@ -48,7 +49,7 @@ export default function FooterCta({ data,descclass ,sectionspace="" }: ctaProps)
     style={data.backgroundImageAlt ? undefined : {
         backgroundImage: `url('${isMobile ? data.mobbanner : data.backgroundImage}')`,
         // Phones: the photo across the top at full width (not zoomed to cover the whole section), white below it
-        backgroundSize: isMobile ? "100% auto" : undefined,
+        backgroundSize: isMobile ? mobileBgSize : undefined,
       }}
     >  
       {data.backgroundImageAlt && (
