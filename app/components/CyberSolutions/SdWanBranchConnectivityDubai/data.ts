@@ -53,6 +53,8 @@ export const sdWanBranchConnectivityDubai: CyberSolutionPage = {
       width: 1856,
       height: 630,
     },
+    // Phone banner (below 768px): the social-share image
+    mobbanner: OG,
   },
   sections: [
     { type: "logos", label: "Trusted By", logos: CLIENT_LOGOS },

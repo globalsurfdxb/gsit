@@ -269,7 +269,7 @@ export type Section =
       related?: { label: string; links: { text: string; href: string }[] };
     })
   // Logo strip beside a label (TrustedBy)
-  | { type: "logos"; label: string; logos: { src: string; alt: string }[]; small?: boolean } // small: shorter logos, centred in their slots
+  | { type: "logos"; label: string; logos: { src: string; alt: string }[]; small?: boolean; logoClass?: string } // small: shorter logos, centred in their slots; logoClass: own logo height classes
   // Bento tiles (OverviewBento)
   | (Base & { type: "overview"; layout?: BentoData["layout"]; tiles: BentoTile[] })
   // Cards on the shared ServicesGrid; tabs: the cards split into tabs (e.g. core / advanced features)
