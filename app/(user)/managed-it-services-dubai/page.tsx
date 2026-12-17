@@ -6,4 +6,4 @@ export const metadata = managedItMetadata(page);
 
 const page_ = () => <Index />;
 
-export default page_;
+export default page_; 

@@ -6,6 +6,8 @@ import HeadingTag from "@/app/components/common/Heading/HeadingTag";
 import SvgIcon from "@/app/components/common/Sections/SvgIcon";
 import FieldError from "@/app/components/common/forms/FieldError";
 import { submitFormElement } from "@/app/lib/form-submissions";
+import SendingText from "@/app/components/common/forms/SendingText";
+import FormSelect from "@/app/components/common/forms/FormSelect";
 import RecaptchaCheckbox from "@/app/components/common/forms/RecaptchaCheckbox";
 import { fieldErrorsFrom, type FormFieldErrors } from "@/app/lib/form-validation";
 
@@ -143,16 +145,7 @@ export default function QuoteForm({ data, id }: { data: QuoteData; id?: string }
                 <label htmlFor="am-service" className={label}>
                   {form.serviceLabel}
                 </label>
-                <select id="am-service" name="Service" required defaultValue="" className={`${input} appearance-none bg-[url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%20fill='none'%20stroke='%23525252'%20stroke-width='1.5'%3E%3Cpath%20d='m6%209%206%206%206-6'/%3E%3C/svg%3E")] bg-[length:18px] bg-[position:right_10px_center] bg-no-repeat pr-9`}>
-                  <option value="" disabled>
-                    {form.servicePlaceholder}
-                  </option>
-                  {form.services.map((s) => (
-                    <option key={s} value={s}>
-                      {s}
-                    </option>
-                  ))}
-                </select>
+                <FormSelect id="am-service" name="Service" required placeholder={form.servicePlaceholder} options={form.services} className={input} />
               </div>
               <div>
                 <label htmlFor="am-msg" className={label}>
@@ -174,7 +167,7 @@ export default function QuoteForm({ data, id }: { data: QuoteData; id?: string }
                 disabled={status === "sending"}
                 className="w-full cursor-pointer rounded-[15px] bg-[linear-gradient(90deg,#114a9f_0%,#032c69_100%)] px-[30px] py-3 text-[16px] leading-[1.25] text-white disabled:opacity-70"
               >
-                {status === "sending" ? form.sendingText : form.submitText}
+                {status === "sending" ? <SendingText text={form.sendingText} /> : form.submitText}
               </button>
               {status === "error" && !Object.keys(errors).length && (
                 <p role="alert" className="text-[14px] text-[#c41a1a]">

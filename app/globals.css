@@ -359,19 +359,19 @@ body {
 /* @media (min-width: 1140px) {
   .container { max-width: 1100px; }
 } */
-/*  
+/*
 @media (min-width: 1280px) {
   .container { max-width: 1200px; }
 }
- 
+
 @media (min-width: 1340px) {
   .container { max-width: 1250px; }
 }
- 
+
 @media (min-width: 1440px) {
   .container { max-width: 1360px; }
 }
- 
+
 @media (min-width: 1500px) {
   .container { max-width: 1440px; }
 } */
@@ -791,6 +791,56 @@ body {
 @media (prefers-reduced-motion: reduce) { .team-up { animation: none; } }
 /* About page team collage photos in black and white */
 .team-photo { filter: grayscale(100%); }
+
+/* Form submit buttons: the dots after "Sending" pulse one after another */
+.sending-text {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+}
+
+.sending-dots {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+}
+
+.sending-dots > span {
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background-color: currentColor;
+  animation: sending-wave 1.4s ease-in-out infinite;
+  will-change: transform, opacity;
+}
+
+.sending-dots > span:nth-child(2) {
+  animation-delay: 0.15s;
+}
+
+.sending-dots > span:nth-child(3) {
+  animation-delay: 0.3s;
+}
+
+@keyframes sending-wave {
+  0%, 60%, 100% {
+    transform: translateY(0) scale(0.85);
+    opacity: 0.4;
+  }
+
+  30% {
+    transform: translateY(-4px) scale(1.15);
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sending-dots > span {
+    animation: none;
+    opacity: 1;
+  }
+}
 
 /* IoT page illustrations (CyberSolutions/IotSolutionsDubai/IotArt.tsx): sensor rings pulse, data lines flow */
 @keyframes iot-pulse { 0% { transform: scale(.3); opacity: .7; } 100% { transform: scale(1.6); opacity: 0; } }

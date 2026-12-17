@@ -22,6 +22,7 @@ export default function Hero({ page, art }: { page: CyberSolutionPage; art?: Rea
         keypoints: h.keypoints,
         buttons: h.buttons.map((b) => ({
           text: b.text,
+          shortText: b.shortText,
           href: b.href,
           icon: b.icon ? "" : ARROW,
           leadingIcon: b.icon,

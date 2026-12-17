@@ -1,6 +1,7 @@
 import React from "react";
 import Image from "next/image";
 import SectionHeader from "../../common/Heading/SectionHeader";
+import { Linked, type TextWithLinks } from "@/app/components/common/TextLinks";
 
 type Cell = { status: string; text: string };
 type ComparisonTableSectionProps = {
@@ -16,7 +17,7 @@ type ComparisonTableSectionProps = {
       coverageArea: string;
       typicalITAMC: Cell;
       specialistAVELV?: Cell; // left out in 3-column tables
-      gsIt360: Cell; // status "text" shows the words without a tick
+      gsIt360: Cell & Pick<TextWithLinks, "links">; // links: phrases in the text that link to another page; status "text" shows the words without a tick
     }[];
     footers?: { // optional: no footer cards when left out
       left: { value?: string; title: string; description: string };
@@ -254,7 +255,13 @@ export const ComparisonTableSection: React.FC<ComparisonTableSectionProps> = ({
                               />
                             </span>
                           )}
-                          {row.gsIt360.text}
+                          {row.gsIt360.links ? (
+                            <span>
+                              <Linked value={row.gsIt360} className="text-white underline underline-offset-[3px] hover:no-underline" />
+                            </span>
+                          ) : (
+                            row.gsIt360.text
+                          )}
                         </span>
                       </td>
                     </tr>

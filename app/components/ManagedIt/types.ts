@@ -42,6 +42,8 @@ export type Section =
         };
       }
     >
+  // Heading and button on the left, icon list of common problems on the right (IT Infrastructure block)
+  | Sec<"issues", { data: import("@/app/components/ItInfrastructure/Sections/StrugglingIssuesSection").StrugglingIssuesData }>
   // Tagged cards (IT AMC coverage-model cards), then an optional info box and CTA bar
   | Sec<"tagCards", { head: Head; items: (Omit<CoverageModelItem, "id"> & { href?: string })[]; box?: InfoBox; cta?: CtaBar }>
   // Icon cards, four to a row; the last tile is a navy card that links on

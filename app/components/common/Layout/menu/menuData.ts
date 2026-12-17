@@ -172,15 +172,15 @@ export const solutionsMenu = {
             { label: "Disaster Recovery & Business Continuity", href: "/acronis-disaster-recovery" },
           ],
         },
-        {
-          label: "Compliance & Governance",
-          items: [
-            { label: "Cybersecurity Compliance & GRC" },
-            { label: "AI Governance & Compliance" },
-            { label: "Privacy & Data Protection" },
-            { label: "Virtual CISO (vCISO)" },
-          ],
-        },
+        // {
+        //   label: "Compliance & Governance",
+        //   items: [
+        //     { label: "Cybersecurity Compliance & GRC" },
+        //     { label: "AI Governance & Compliance" },
+        //     { label: "Privacy & Data Protection" },
+        //     { label: "Virtual CISO (vCISO)" },
+        //   ],
+        // },
       ],
     },
     {

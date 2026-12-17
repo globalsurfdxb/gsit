@@ -7,8 +7,10 @@ import FieldError from "@/app/components/common/forms/FieldError";
 import { contactData } from "@/app/components/common/data";
 import { Linked } from "@/app/components/common/TextLinks";
 import { submitFormElement } from "@/app/lib/form-submissions";
+import SendingText from "@/app/components/common/forms/SendingText";
 import RecaptchaCheckbox from "@/app/components/common/forms/RecaptchaCheckbox";
 import { fieldErrorsFrom, type FormFieldErrors } from "@/app/lib/form-validation";
+import FormSelect from "@/app/components/common/forms/FormSelect";
 import type { ConsultData } from "./types";
 
 type Status = "idle" | "sending" | "sent" | "error";
@@ -131,7 +133,7 @@ export default function ConsultCta({ data }: { data: ConsultData }) {
                 >
                   <span
                     aria-hidden="true"
-                    className="  flex size-[42px] items-center justify-center rounded-lg bg-primary text-[16px] font-medium text-white"
+                    className="flex size-[42px] items-center justify-center rounded-lg bg-primary text-[16px] font-medium text-white"
                   >
                     {String(i + 1).padStart(2, "0")}
                   </span>
@@ -257,22 +259,14 @@ export default function ConsultCta({ data }: { data: ConsultData }) {
                       <label htmlFor="cc-service" className={label}>
                         {form.serviceLabel}
                       </label>
-                      <select
+                      <FormSelect
                         id="cc-service"
                         name="Service"
                         required
-                        defaultValue=""
-                        className={`${input} appearance-none bg-[url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%20fill='none'%20stroke='%23525252'%20stroke-width='1.5'%3E%3Cpath%20d='m6%209%206%206%206-6'/%3E%3C/svg%3E")] bg-[length:18px] bg-[position:right_10px_center] bg-no-repeat pr-9`}
-                      >
-                        <option value="" disabled>
-                          Select a service
-                        </option>
-                        {form.services.map((s) => (
-                          <option key={s.value} value={s.value}>
-                            {s.label}
-                          </option>
-                        ))}
-                      </select>
+                        placeholder="Select a service"
+                        options={form.services}
+                        className={input}
+                      />
                     </div>
                     <div className="flex flex-col gap-1.5 sm:col-span-2">
                       <label htmlFor="cc-msg" className={label}>
@@ -294,7 +288,7 @@ export default function ConsultCta({ data }: { data: ConsultData }) {
                     disabled={status === "sending"}
                     className="w-full cursor-pointer rounded-[15px] bg-[linear-gradient(90deg,#114a9f_0%,#032c69_100%)] px-6 py-[11px] text-[16px] leading-[1.25] text-white focus-visible:outline-2 focus-visible:outline-offset-[3px] focus-visible:outline-primary disabled:opacity-70"
                   >
-                    {status === "sending" ? "Sending…" : form.submitText}
+                    {status === "sending" ? <SendingText /> : form.submitText}
                   </button>
                   {status === "error" && !Object.keys(errors).length && (
                     <p role="alert" className="text-[14px] text-[#c41a1a]">

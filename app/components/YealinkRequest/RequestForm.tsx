@@ -2,8 +2,10 @@
 
 import { useEffect, useState, type FormEvent } from "react";
 import { useRouter } from "next/navigation";
-import { ArrowRight, ChevronDown } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import { submitFormElement } from "@/app/lib/form-submissions";
+import SendingText from "@/app/components/common/forms/SendingText";
+import FormSelect, { focusFirstInvalid } from "@/app/components/common/forms/FormSelect";
 import RecaptchaCheckbox from "@/app/components/common/forms/RecaptchaCheckbox";
 import FieldError from "@/app/components/common/forms/FieldError";
 import { fieldErrorsFrom, validateNumberControls, type FormFieldErrors } from "@/app/lib/form-validation";
@@ -13,7 +15,7 @@ type Status = "idle" | "sending" | "error";
 
 const fieldCls =
   "w-full rounded-[10px] border border-[#e3eff6] bg-white px-[14px] py-3 text-[15.5px] text-[#111] outline-none transition-[border-color,box-shadow] duration-300 placeholder:text-[#8a8a8a] focus:border-primary focus:shadow-[0_0_0_3px_rgb(17_74_159/0.15)]";
-const invalidCls = "[&_:invalid]:border-[#c41a1a]";
+const invalidCls = "[&_:invalid]:border-[#c41a1a] [&_button:has(~select:invalid)]:border-[#c41a1a]";
 const labelCls = "text-[14px] text-[#111]";
 const errCls = "m-0 text-[14px] text-[#c41a1a]";
 const chipCls =
@@ -118,8 +120,7 @@ export default function RequestForm({ data }: { data: RequestFormData }) {
       const onlyNumbers =
         productsOk && invalidControls.length > 0 && invalidControls.every((el) => el instanceof HTMLInputElement && el.type === "number");
       setMessage(onlyNumbers ? Object.values(numberErrors).join(" ") : data.invalidText);
-      const invalid = form.querySelector<HTMLElement>(":invalid") ?? form.querySelector<HTMLElement>("input[name=products]");
-      invalid?.focus();
+      if (!focusFirstInvalid(form)) form.querySelector<HTMLElement>("input[name=products]")?.focus();
       return;
     }
 
@@ -148,26 +149,20 @@ export default function RequestForm({ data }: { data: RequestFormData }) {
             {data.categoryLabel}
             <Req />
           </label>
-          <div className="relative">
-            <select
-              id="r-category"
-              name="category"
-              required
-              value={category}
-              onChange={(e) => {
-                setCategory(e.target.value);
-                setPicked([]);
-                setProductsErr(false);
-              }}
-              className={`${fieldCls} cursor-pointer appearance-none pr-10`}
-            >
-              <option value="">{data.categoryEmpty}</option>
-              {Object.keys(data.categories).map((c) => (
-                <option key={c}>{c}</option>
-              ))}
-            </select>
-            <ChevronDown strokeWidth={1} aria-hidden className="pointer-events-none absolute right-3 top-1/2 size-5 -translate-y-1/2 text-paragraph" />
-          </div>
+          <FormSelect
+            id="r-category"
+            name="category"
+            required
+            placeholder={data.categoryEmpty}
+            options={Object.keys(data.categories)}
+            value={category}
+            onChange={(v) => {
+              setCategory(v);
+              setPicked([]);
+              setProductsErr(false);
+            }}
+            className={fieldCls}
+          />
         </div>
 
         {category && (
@@ -332,7 +327,7 @@ export default function RequestForm({ data }: { data: RequestFormData }) {
           disabled={status === "sending"}
           className="inline-flex w-full cursor-pointer items-center justify-center gap-2 rounded-[50px] bg-primary px-8 py-4 text-[16px] font-medium text-white shadow-[0_0_2px_0_#0000000a,0_8px_8px_0_#00000014] transition-colors hover:bg-[#152d7a] disabled:cursor-not-allowed disabled:opacity-60 sm:w-auto sm:justify-self-start"
         >
-          {status === "sending" ? data.sendingText : data.submitText}
+          {status === "sending" ? <SendingText text={data.sendingText} /> : data.submitText}
           <ArrowRight strokeWidth={1.6} aria-hidden className="size-5" />
         </button>
         {message && (

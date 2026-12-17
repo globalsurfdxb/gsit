@@ -51,6 +51,8 @@ export const cloudFirewall: CyberSolutionPage = {
       width: 1856,
       height: 630,
     },
+    // Phone banner (below 768px)
+    mobbanner: "/assets/images/cyber-security/cloud-firewall-mobile-banner.webp",
   },
   sections: [
     { type: "logos", label: "Trusted By", logos: CLIENT_LOGOS, small: true },

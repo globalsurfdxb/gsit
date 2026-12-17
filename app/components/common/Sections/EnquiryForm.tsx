@@ -6,6 +6,7 @@ import SectionTag from "@/app/components/common/SectionTag";
 import { useSyncedModel } from "./ModelSync";
 import HeadingTag from "@/app/components/common/HeadingTag";
 import { submitFormElement } from "@/app/lib/form-submissions";
+import SendingText from "@/app/components/common/forms/SendingText";
 import RecaptchaCheckbox from "@/app/components/common/forms/RecaptchaCheckbox";
 import FieldError from "@/app/components/common/forms/FieldError";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
@@ -223,7 +224,7 @@ export default function EnquiryForm({ data }: { data: EnquiryDataType }) {
                   disabled={status === "sending"}
                   className="inline-flex w-full shrink-0 items-center justify-center gap-2 whitespace-nowrap rounded-[15px] border border-primary bg-primary px-7 py-3.5 text-16 font-medium text-white shadow-[0_0_2px_0_#0000000a,0_8px_8px_0_#00000014] transition-colors hover:bg-[#152d7a] disabled:cursor-wait disabled:opacity-60 sm:w-auto lg:px-8 lg:py-4 lg:text-[17px] lg:font-light"
                 >
-                  {status === "sending" ? data.sendingText : data.submitText}
+                  {status === "sending" ? <SendingText text={data.sendingText} /> : data.submitText}
                   <ArrowRight strokeWidth={1} className="size-5" aria-hidden />
                 </button>
                 <p className="text-[13px] text-paragraph">We only use your details to reply to this enquiry.</p>

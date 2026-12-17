@@ -148,11 +148,13 @@
         "leads": [
           {
             "text": "Reset button",
-            "top": "50%"
+            "top": "46.7%",
+            "right": "57.7%"
           },
           {
             "text": "2.5 GbE PoE+ in",
-            "top": "50%"
+            "top": "42%",
+            "left": "53%"
           }
         ]
       }

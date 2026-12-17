@@ -7,6 +7,7 @@ import HeadingTag from "@/app/components/common/HeadingTag";
 import CustomButton from "@/app/components/common/CustomButton";
 import { useLenis, type LenisContextType } from "@/app/components/common/Layout/LenisProvider";
 import { submitFormElement } from "@/app/lib/form-submissions";
+import SendingText from "@/app/components/common/forms/SendingText";
 import { FORM_KEY_CATEGORIES } from "@/app/types/formSubmission";
 import RecaptchaCheckbox from "@/app/components/common/forms/RecaptchaCheckbox";
 import FieldError from "@/app/components/common/forms/FieldError";
@@ -400,7 +401,7 @@ export default function EnquiryTabs({ data, id = "start" }: { data: EnquiryTabsD
               {/* Large step numbers, then the note above a rule and a plain glance line */}
               <ol className="mt-4 grid max-w-[46ch] list-none gap-5 p-0">
                 {data.steps.map((step, i) => (
-                  <li key={i} className="grid grid-cols-[auto_1fr] items-center gap-3 text-18 text-primary">
+                  <li key={i} className={`grid grid-cols-[auto_1fr] gap-3 text-18 text-primary ${typeof step === "string" ? "items-center" : "items-start"}`}>
                     <b className="text-[24px] font-normal">{String(i + 1).padStart(2, "0")}</b>
                     {typeof step === "string" ? (
                       <span>{step}</span>
@@ -491,7 +492,7 @@ export default function EnquiryTabs({ data, id = "start" }: { data: EnquiryTabsD
 
         {/* Form card */}
         <div
-          className={`rounded-2xl  sm:p-7 lg:p-8 p-3 ${
+          className={`rounded-2xl p-4.5 sm:p-7 lg:p-8 ${
             photo ? "border border-white/70 bg-white/80 backdrop-blur-md" : "border border-[#ebf2fd] bg-[#f6fbff]"
           }  `}
         >
@@ -613,7 +614,7 @@ export default function EnquiryTabs({ data, id = "start" }: { data: EnquiryTabsD
                     photo ? "" : "sm:w-auto"
                   }`}
                 >
-                  {status === "sending" ? data.sendingText : (current.submitText ?? data.submitText)}
+                  {status === "sending" ? <SendingText text={data.sendingText} /> : (current.submitText ?? data.submitText)}
                   {!photo && <ArrowRight strokeWidth={1} className="size-5" aria-hidden="true" />}
                 </button>
                 <p className="text-[13px] text-paragraph">{data.smallText}</p>

@@ -308,6 +308,7 @@ export const webApplicationFirewall: CyberSolutionPage = {
         partnerLogo("sophos-logo.svg", "Sophos logo"),
         partnerLogo("cloudflare-logo.svg", "Cloudflare logo"),
       ],
+      logoClass: "h-[20px] lg:h-[26px] 3xl:h-[30px] max-w-full object-contain", // wide wordmarks: shorter than the default logo strip
     },
     {
       id: "waf-brands",

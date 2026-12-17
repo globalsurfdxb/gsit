@@ -270,7 +270,7 @@ export type Section =
       related?: { label: string; links: { text: string; href: string }[] };
     })
   // Logo strip beside a label (TrustedBy)
-  | { type: "logos"; label: string; logos: { src: string; alt: string }[]; small?: boolean } // small: shorter logos, centred in their slots
+  | { type: "logos"; label: string; logos: { src: string; alt: string }[]; small?: boolean; logoClass?: string } // small: shorter logos, centred in their slots; logoClass: own logo height classes
   // Bento tiles (OverviewBento)
   | (Base & { type: "overview"; layout?: BentoData["layout"]; tiles: BentoTile[] })
   // Cards on the shared ServicesGrid; tabs: the cards split into tabs (e.g. core / advanced features)
@@ -328,7 +328,7 @@ export interface CyberSolutionPage {
     heading: string;
     highlightLast: number;
     description: string;
-    buttons: (LinkItem & { outline: boolean; icon?: string })[]; // icon: lucide name before the text, e.g. "Phone"
+    buttons: (LinkItem & { outline: boolean; icon?: string; shortText?: string })[]; // icon: lucide name before the text, e.g. "Phone"; shortText: shown when the text would wrap
     keypoints?: string[]; // ticked lines under the description
     points: { value: string; desc: string }[];
     image: Img;

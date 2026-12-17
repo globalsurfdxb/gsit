@@ -3,9 +3,10 @@ import { contactData } from "@/app/components/common/data";
 
 import { useState } from "react";
 import Image from "next/image";
-import { ChevronDown } from "lucide-react";
 import SectionHeader from "@/app/components/common/Heading/SectionHeader";
 import { submitFormElement } from "@/app/lib/form-submissions";
+import SendingText from "@/app/components/common/forms/SendingText";
+import FormSelect from "@/app/components/common/forms/FormSelect";
 import { FORM_KEY_CATEGORIES } from "@/app/types/formSubmission";
 import RecaptchaCheckbox from "@/app/components/common/forms/RecaptchaCheckbox";
 import FieldError from "@/app/components/common/forms/FieldError";
@@ -74,8 +75,6 @@ const defaultFields = (form: ConsultationData["form"]): FormFieldConfig[] => [
   },
 ];
 
-const optionOf = (o: string | SelectOption): SelectOption => (typeof o === "string" ? { label: o, value: o } : o);
-
 interface ConsultationSectionProps {
   data: ConsultationData;
   variant?: "default" | "defaultBorder" | "subtitle" | "subtitleBorder";
@@ -101,11 +100,8 @@ export default function ConsultationSection({
   const [submitError, setSubmitError] = useState("");
   const [fieldErrors, setFieldErrors] = useState<FormFieldErrors>({});
 
-  const handleChange = (
-    e: React.ChangeEvent<HTMLInputElement | HTMLSelectElement | HTMLTextAreaElement>
-  ) => {
-    const field = e.target.name;
-    setForm((prev) => ({ ...prev, [field]: e.target.value }));
+  const changeValue = (field: string, value: string) => {
+    setForm((prev) => ({ ...prev, [field]: value }));
     const contactField = contactFieldForName(field);
     if (contactField && contactField !== "company") {
       setFieldErrors((current) => ({ ...current, [contactField]: undefined }));
@@ -113,6 +109,8 @@ export default function ConsultationSection({
     setSubmitStatus("idle");
     setSubmitError("");
   };
+
+  const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => changeValue(e.target.name, e.target.value);
 
   const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
@@ -215,24 +213,19 @@ export default function ConsultationSection({
                   <div key={field.name} className={`relative ${field.full ? "sm:col-span-2" : ""}`}>
                     <label htmlFor={field.name} className={labelClass}>{label}</label>
                     {field.type === "select" ? (
-                      <div className="relative">
-                        <select
-                          id={field.name}
-                          name={field.name}
-                          required={required}
-                          value={value}
-                          onChange={handleChange}
-                          aria-invalid={Boolean(errorField && fieldErrors[errorField])}
-                          aria-describedby={errorField ? errorId : undefined}
-                          className={`${fieldClass} appearance-none pr-9 ${value ? "" : "text-paragraph"}`}
-                        >
-                          <option value="">{field.placeholder ?? "Select Range"}</option>
-                          {(field.options ?? []).map(optionOf).map((o) => (
-                            <option key={o.value} value={o.value}>{o.label}</option>
-                          ))}
-                        </select>
-                        <ChevronDown className="w-4 h-4 text-paragraph absolute right-3 top-1/2 -translate-y-1/2 pointer-events-none" strokeWidth={1.5} />
-                      </div>
+                      <FormSelect
+                        id={field.name}
+                        name={field.name}
+                        required={required}
+                        clearable={!required}
+                        placeholder={field.placeholder ?? "Select Range"}
+                        options={field.options ?? []}
+                        value={value}
+                        onChange={(v) => changeValue(field.name, v)}
+                        invalid={Boolean(errorField && fieldErrors[errorField])}
+                        describedBy={errorField ? errorId : undefined}
+                        className={fieldClass}
+                      />
                     ) : field.type === "textarea" ? (
                       <textarea
                         id={field.name}
@@ -274,7 +267,7 @@ export default function ConsultationSection({
                   className="w-full h-[45px] 3xl:h-[50px] rounded-full text-white text-[14px] lg:text-16 font-medium cursor-pointer transition-opacity hover:opacity-90 disabled:opacity-60"
                   style={{ backgroundImage: "linear-gradient(90deg, #114A9F 0%, #0A3274 100%)" }}
                 >
-                  {submitStatus === "sending" ? "Sending..." : data.form.button}
+                  {submitStatus === "sending" ? <SendingText /> : data.form.button}
                 </button>
               </div>
               {submitStatus === "success" && <p role="status" className="sm:col-span-2 text-sm text-green-700">Thanks, your request has been received.</p>}

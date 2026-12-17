@@ -3,6 +3,7 @@
 import { useState, type FormEvent } from "react";
 import { CheckCircle2 } from "lucide-react";
 import { submitFormElement } from "@/app/lib/form-submissions";
+import SendingText from "@/app/components/common/forms/SendingText";
 import RecaptchaCheckbox from "@/app/components/common/forms/RecaptchaCheckbox";
 import FieldError from "@/app/components/common/forms/FieldError";
 import { fieldErrorsFrom, formErrorMessage, type FormFieldErrors } from "@/app/lib/form-validation";
@@ -95,7 +96,7 @@ export default function ContactForm() {
           disabled={status === "sending"}
           className="min-w-[220px] mt-3 lg:mt-6 cursor-pointer rounded-full bg-primary px-10 py-3.5 text-16 text-white transition-colors hover:bg-[#152d7a] disabled:opacity-70"
         >
-          {status === "sending" ? "Sending…" : formCopy.submit}
+          {status === "sending" ? <SendingText /> : formCopy.submit}
         </button>
         {message && (
           <p role="alert" className="mt-3 text-14 text-[#c41a1a]">
