@@ -79,6 +79,8 @@ interface BannerProps {
   desktopOverlay?: boolean;
   // Tablet and desktop: a semi-transparent black layer over the image, under the text.
   blackOverlay?: boolean;
+  // Custom fade over the image on tablet and desktop (all sizes, incl. 3xl), in place of the default one (Yeastar page).
+  customFade?: string;
   // Optional content ordering and marker styles used by service-page heroes.
   // Defaults preserve the existing banner layout on all current pages.
   bannerCtaBeforeDescription?: boolean;
@@ -183,6 +185,7 @@ export default function BannerMain({
   darkTone,
   desktopOverlay = false,
   blackOverlay = false,
+  customFade,
   bannerCtaBeforeDescription = false,
   bannerCtaClassName = "",
   keypointsAfterButtons = false,
@@ -349,7 +352,9 @@ export default function BannerMain({
             className="absolute inset-x-4 top-4 h-[300px] rounded-xl bg-[#f8f8f8] bg-[length:72%_auto] bg-center bg-no-repeat md:inset-x-auto md:bottom-6 md:right-6 md:top-6 md:h-auto md:w-[42%] md:bg-[length:74%_auto] md:bg-[position:center_42%]"
             style={{ backgroundImage: `url('${bannerData.backgroundImage}')` }}
           />
-        ) : art ? null : desktopOverlay ? (
+        ) : art ? null : customFade ? (
+          <div aria-hidden="true" className="hidden md:block absolute inset-0 rounded-2xl" style={{ backgroundImage: customFade }} />
+        ) : desktopOverlay ? (
           <div
             className={`hidden absolute inset-0 rounded-2xl ${bannerData.tabletImage ? "xl:block" : "md:block"}`}
             style={{

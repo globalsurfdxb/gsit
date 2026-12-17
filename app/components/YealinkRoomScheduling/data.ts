@@ -9,7 +9,7 @@ const CONTACT_URL = "/contact-it-services-dubai";
 
 export const bannerData = {
   badge: yealinkBadge,
-  crumbs: [{ label: "Yealink", href: "/yealink-partner-dubai" }, { label: "Room scheduling" }],
+ 
   tag: "Yealink Gold Video Conferencing Partner",
   heading: "Yealink Room Scheduling\nin Dubai",
   highlightLast: 2,

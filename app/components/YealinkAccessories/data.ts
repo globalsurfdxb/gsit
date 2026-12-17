@@ -10,7 +10,7 @@ const IMG = "/assets/images/yealink/accessories";
 
 export const bannerData = {
   badge: yealinkBadge,
-  crumbs: [{ label: "Yealink", href: "/yealink-partner-dubai" }, { label: "Accessories" }],
+  
   tag: "Yealink Gold Video Conferencing Partner",
   heading: "Yealink Accessories\nin Dubai",
   highlightLast: 2,
