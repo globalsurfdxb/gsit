@@ -44,7 +44,8 @@ export default function PartnerHero({ data }: { data: PartnerHeroData }) {
 
       <div className="container relative pb-12 pt-[230px] min-[761px]:pt-[59px]">
         <div className="min-[1001px]:max-w-[min(860px,50%)]">
-          {data.crumbs && (
+          {/* Breadcrumb hidden for now; uncomment to show it again
+{data.crumbs && (
             <nav aria-label="Breadcrumb" className="mb-[51px] text-[13px] leading-[1.5] text-[#afc0e4]">
               {data.crumbs.map((c, i) => (
                 <span key={c.label}>
@@ -63,7 +64,7 @@ export default function PartnerHero({ data }: { data: PartnerHeroData }) {
                 </span>
               ))}
             </nav>
-          )}
+          )} */}
           {data.badge && (
             <div className="mb-7 inline-flex items-center rounded-xl bg-white px-4 py-2.5">
               <img src={data.badge.src} alt={data.badge.alt} width={152} height={36} fetchPriority="high" className="block h-auto w-[150px]" />

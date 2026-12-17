@@ -1,6 +1,6 @@
 /* eslint-disable @next/next/no-img-element */
-import { Fragment } from "react";
-import Link from "next/link";
+// import { Fragment } from "react"; // only used by the hidden breadcrumb
+// import Link from "next/link"; // only used by the hidden breadcrumb
 import { Download } from "lucide-react";
 import CustomButton from "@/app/components/common/CustomButton";
 import Gallery, { type GalleryImage } from "./Gallery";
@@ -27,7 +27,8 @@ export default function SophosHero({ data }: { data: SophosHeroData }) {
   return (
     <section className="rounded-2xl bg-white py-82">
       <div className="container">
-        <nav aria-label="Breadcrumb" className="mb-5 flex flex-wrap gap-2 text-[14px] leading-[21px] text-paragraph">
+        {/* Breadcrumb hidden for now; uncomment to show it again
+<nav aria-label="Breadcrumb" className="mb-5 flex flex-wrap gap-2 text-[14px] leading-[21px] text-paragraph">
           {data.crumbs.map((c, i) => {
             const last = i === data.crumbs.length - 1;
             const cls = c.brand ? "text-primary" : "";
@@ -50,7 +51,7 @@ export default function SophosHero({ data }: { data: SophosHeroData }) {
               </Fragment>
             );
           })}
-        </nav>
+        </nav> */}
 
         <div className="grid grid-cols-[minmax(0,1fr)] items-start gap-12 min-[1101px]:grid-cols-[minmax(0,1.05fr)_minmax(0,1fr)]">
           <div className="grid gap-4 min-[1101px]:sticky min-[1101px]:top-4">

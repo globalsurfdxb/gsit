@@ -1,7 +1,7 @@
 "use client";
 
-import { Fragment, useRef, type ReactNode } from "react";
-import Link from "next/link";
+import { /* Fragment, */ useRef, type ReactNode } from "react";
+// import Link from "next/link"; // only used by the hidden breadcrumb
 import CustomButton from "@/app/components/common/CustomButton";
 import SectionTag from "@/app/components/common/SectionTag";
 import HeadingTag from "@/app/components/common/HeadingTag";
@@ -421,7 +421,8 @@ export default function BannerMain({
                     className="relative mb-5 w-fit min-[768px]:hidden"
                   />
                 )}
-                {bannerData.crumbs && (
+                {/* Breadcrumb hidden for now; uncomment to show it again
+{bannerData.crumbs && (
                   <nav
                     aria-label="Breadcrumb"
                     className={`mb-52 flex flex-wrap gap-1.5 text-[13px] ${darkMode ? "text-white" : "text-paragraph"}`}
@@ -446,7 +447,7 @@ export default function BannerMain({
                       </Fragment>
                     ))}
                   </nav>
-                )}
+                )} */}
                 <div className={`${darkMode ? "darkstle" : ""} `}>
                   <SectionTag text={bannerData.tag} />
                 </div>

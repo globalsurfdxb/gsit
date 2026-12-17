@@ -2,7 +2,7 @@
 
 /* eslint-disable @next/next/no-img-element */
 import { Fragment, useRef, useState } from "react";
-import Link from "next/link";
+// import Link from "next/link"; // only used by the hidden breadcrumb
 import { ChevronLeft, ChevronRight, Download } from "lucide-react";
 import { Swiper, SwiperSlide } from "swiper/react";
 import type { Swiper as SwiperType } from "swiper";
@@ -92,7 +92,8 @@ export default function ProductHero({ data }: { data: ProductHeroData }) {
   return (
     <section className="bg-white py-82 rounded-2xl">
       <div className="container">
-        <nav
+        {/* Breadcrumb hidden for now; uncomment to show it again
+<nav
           aria-label="Breadcrumb"
           className="flex flex-wrap items-center gap-2 text-[14px] text-paragraph"
         >
@@ -108,10 +109,10 @@ export default function ProductHero({ data }: { data: ProductHeroData }) {
               )}
             </Fragment>
           ))}
-        </nav>
+        </nav> */}
 
         {/* minmax(0,…) on mobile too: without it the thumbnail Swiper stretches the column endlessly */}
-        <div className="mt-5 grid grid-cols-[minmax(0,1fr)] items-start gap-7 lg:grid-cols-[minmax(0,1.05fr)_minmax(0,1fr)] lg:gap-12">
+        <div className="grid grid-cols-[minmax(0,1fr)] items-start gap-7 lg:grid-cols-[minmax(0,1.05fr)_minmax(0,1fr)] lg:gap-12">
           {/* Gallery: thumbnails swap the main image */}
           <div className="min-w-0 lg:sticky lg:top-4">
             {/* fixed-ratio box; image is absolutely fitted so it always shows whole (zoomed out) at any width */}

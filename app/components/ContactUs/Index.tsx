@@ -1,4 +1,4 @@
-import Link from "next/link";
+// import Link from "next/link"; // only used by the hidden breadcrumb
 import { ArrowUpRight, Mail, MapPin, Phone } from "lucide-react";
 import SvgIcon from "@/app/components/common/Sections/SvgIcon";
 import ContactForm from "./ContactForm";
@@ -24,7 +24,8 @@ const GoogleMark = () => (
 const Index = () => (
   <section className="rounded-2xl bg-white pb-82 pt-8 lg:pt-10">
     <div className="container">
-      <nav aria-label="Breadcrumb" className="flex items-center gap-2 text-16">
+      {/* Breadcrumb hidden for now; uncomment to show it again
+<nav aria-label="Breadcrumb" className="flex items-center gap-2 text-16">
         <Link href="/" className="text-paragraph/60 hover:text-primary">
           Home
         </Link>
@@ -34,7 +35,7 @@ const Index = () => (
         <span aria-current="page" className="text-primary">
           Contact Us
         </span>
-      </nav>
+      </nav> */}
 
       {/* Contact details and form */}
       <div className="mt-10 grid gap-12 lg:mt-14 lg:grid-cols-2 lg:gap-16 lg:gap-16 2xl:gap-[102px]">
