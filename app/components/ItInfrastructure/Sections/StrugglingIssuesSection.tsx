@@ -6,8 +6,9 @@ import { ArrowRight } from "lucide-react";
 import Link from "next/link";
 import HeadingTag from "@/app/components/common/Heading/HeadingTag"; 
 import CustomButton from "../../common/CustomButton";
+import LucideIcon from "@/app/components/common/LucideIcon";
 export interface IssueItem {
-  icon: string;
+  icon: string; // image path, or a Lucide icon name (e.g. "CalendarClock")
   text: string;
 }
 
@@ -48,7 +49,11 @@ export default function StrugglingIssuesSection({ data }: StrugglingIssuesSectio
              
               return (
                 <div key={i} className="flex gap-2 lg:gap-4">
-                 <Image src={issue.icon} width={24} height={24} alt="" className="w-6 h-6 relative top-1" />
+                 {/^[A-Z]/.test(issue.icon) ? (
+                   <LucideIcon name={issue.icon} className="relative top-1 size-6 shrink-0 text-colorred" />
+                 ) : (
+                   <Image src={issue.icon} width={24} height={24} alt="" className="w-6 h-6 relative top-1" />
+                 )}
                   <p className="text-18 text-paragraph tracking-[-3%] font-medium xl:!leading-[1.778]">
                     {issue.text}
                   </p>

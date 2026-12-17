@@ -54,6 +54,18 @@ const FAQS = [
   },
 ];
 
+// Phrases that link to another page, by comparison row id / "What's included" card title
+const ROW_LINKS: Record<string, { text: string; href: string }[]> = {
+  monitoring: [{ text: "24/7 monitoring", href: "/24-7-it-monitoring-noc-dubai" }],
+};
+const CARD_LINKS: Record<string, { text: string; href: string }[]> = {
+  "Backup & Disaster Recovery": [{ text: "Backups", href: "/backup-as-a-service" }],
+};
+// Links on the card title itself, styled as plain heading text (SEO links)
+const CARD_TITLE_LINKS: Record<string, { text: string; href: string }[]> = {
+  "IT Strategy & vCIO": [{ text: "IT Strategy & vCIO", href: "/it-consulting" }],
+};
+
 // "What's included": four domains, three services each (the domain name is the card tag)
 const DOMAINS: { tag: string; items: [string, string][] }[] = [
   {
@@ -133,24 +145,42 @@ export const managedItServicesDubai: ManagedItPage = {
     { src: "/assets/images/clients/asgc-logo.png", alt: "ASGC logo" },
   ],
   sections: [
+    // Hidden: replaced by the "issues" section below. To restore, swap the two here and in Index.tsx.
+    // {
+    //   type: "intro",
+    //   id: "understanding",
+    //   overview: {
+    //     tag: "Understanding managed IT",
+    //     heading: "Beyond Support.\nYour IT, Owned.",
+    //     highlightLast: 3,
+    //     paragraphs: [
+    //       { text: "The step from keeping IT supported to having it run for you." },
+    //       {
+    //         text: "An IT AMC keeps your infrastructure maintained and supported for a predictable monthly fee. Managed IT keeps all of that, then adds the layer most businesses end up trying to build in-house: someone watching every system around the clock, security run as one defence, recovery that is tested rather than assumed, and a plan for what your IT needs next year.",
+    //       },
+    //       {
+    //         text: "The result is fewer incidents, not just faster fixes. Your team stops managing IT and gets back to running the business, whether that is one office or twenty sites across the UAE.",
+    //       },
+    //       {
+    //         text: "As a managed IT service provider in Dubai since 2013, GS IT runs this model for SMEs and enterprises across finance, healthcare, hospitality, retail and logistics.",
+    //       },
+    //     ],
+    //   },
+    // },
+    // "Familiar Challenges?" (Figma). The list fills row by row, so the order alternates left column, right column.
     {
-      type: "intro",
-      id: "understanding",
-      overview: {
-        tag: "Understanding managed IT",
-        heading: "Beyond Support.\nYour IT, Owned.",
-        highlightLast: 3,
-        paragraphs: [
-          { text: "The step from keeping IT supported to having it run for you." },
-          {
-            text: "An IT AMC keeps your infrastructure maintained and supported for a predictable monthly fee. Managed IT keeps all of that, then adds the layer most businesses end up trying to build in-house: someone watching every system around the clock, security run as one defence, recovery that is tested rather than assumed, and a plan for what your IT needs next year.",
-          },
-          {
-            text: "The result is fewer incidents, not just faster fixes. Your team stops managing IT and gets back to running the business, whether that is one office or twenty sites across the UAE.",
-          },
-          {
-            text: "As a managed IT service provider in Dubai since 2013, GS IT runs this model for SMEs and enterprises across finance, healthcare, hospitality, retail and logistics.",
-          },
+      type: "issues",
+      data: {
+        heading: "Familiar \n Challenges?",
+        highlightLast: 1,
+        ctaText: "Solve them with Managed IT",
+        ctaHref: "#get-started",
+        issues: [
+          { icon: "CalendarClock", text: "Weekend server incidents leading up to weekday downtime." },
+          { icon: "DatabaseBackup", text: "Unmanaged backup protocols risking years of critical data." },
+          { icon: "ChartNoAxesCombined", text: "Rising in-house IT expenses without any visible progress." },
+          { icon: "CircleDollarSign", text: "Constantly fluctuating IT costs that disrupt monthly cash flow." },
+          { icon: "CalendarSync", text: "Lack of vigilance during UAE holidays and after-hour windows." },
         ],
       },
     },
@@ -183,7 +213,7 @@ export const managedItServicesDubai: ManagedItPage = {
           id,
           coverageArea,
           typicalITAMC: { status: "count", text: amc },
-          gsIt360: { status: "covered", text: managed },
+          gsIt360: { status: "covered", text: managed, links: ROW_LINKS[id] },
         })),
       },
     },
@@ -196,7 +226,7 @@ export const managedItServicesDubai: ManagedItPage = {
         highlightLast: 3,
         subhead: "One agreement, one point of contact and one team accountable for four service domains, all run proactively.",
       },
-      items: DOMAINS.flatMap((d) => d.items.map(([title, description]) => ({ tag: d.tag, title, description }))),
+      items: DOMAINS.flatMap((d) => d.items.map(([title, description]) => ({ tag: d.tag, title, description, links: CARD_LINKS[title], titleLinks: CARD_TITLE_LINKS[title] }))),
       cta: {
         title: "Need support beyond this list?",
         text: "If it involves your technology, we can scope it into the same contract.",
@@ -238,6 +268,7 @@ export const managedItServicesDubai: ManagedItPage = {
         subhead: "Managed IT suits businesses whose IT has grown past what a support contract alone can carry.",
       },
       fit: {
+        itemHeading: "h3",
         business: {
           title: "Who it's for",
           items: [
@@ -274,6 +305,7 @@ export const managedItServicesDubai: ManagedItPage = {
           subhead: "Every plan includes 24/7 monitoring, a written SLA and monthly reporting. Your fixed monthly fee is set after a free IT assessment.",
         },
         labels: { metric: "", approach: "" },
+        alignBottom: true, // "Fixed monthly fee" on one line across the three cards
         priorityLevels: [
           {
             id: "essentials",
@@ -371,7 +403,8 @@ export const managedItServicesDubai: ManagedItPage = {
             features: [{ label: "Coverage", value: "24/7" }],
             onsiteSupportTime: "2 hours",
             resolutionApproachTitle: "4 hours",
-            resolutionApproachDesc: "Next morning for after-hours calls",
+            resolutionApproachDesc: "",
+            // resolutionApproachDesc: "Next morning for after-hours calls",
           },
           {
             id: "medium-priority",
@@ -406,7 +439,7 @@ export const managedItServicesDubai: ManagedItPage = {
         ],
         disclaimer: "",
         escalationLevels: [
-          { id: "level-1", level: "Level 01", role: "First contact", title: "Your dedicated engineer", description: "Diagnoses and resolves, reachable through every SLA-defined channel." },
+          { id: "level-1", level: "Level 01", role: "First contact", title: "Your dedicated engineer", titleLinks: [{ text: "dedicated engineer", href: "/resident-onsite-engineers-dubai" }], description: "Diagnoses and resolves, reachable through every SLA-defined channel." },
           { id: "level-2", level: "Level 02", role: "Escalation", title: "IT team lead", description: "A senior engineer takes over if an issue stays open or an SLA deadline nears." },
           { id: "level-3", level: "Level 03", role: "Management", title: "Department head", description: "GS IT management steps in on critical, complex or persistent issues." },
         ],

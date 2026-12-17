@@ -7,6 +7,7 @@ export type BusinessFitData = {
   business: FitList;
   challenges: FitList & { type?: "check" | "alert" }; // right column: alert icons by default
   note: { title: string; description: string };
+  itemHeading?: "h3" | "h4"; // heading level of the list items (default h4)
 };
 
 export default function BusinessFitGrid({ data = businessFitData }: { data?: BusinessFitData }) {
@@ -23,7 +24,7 @@ export default function BusinessFitGrid({ data = businessFitData }: { data?: Bus
           </h2>
           <div className="flex flex-col lg:px-6">
             {businessFit.business.items.map((item, i) => (
-              <BusinessFitItem key={i} {...item} type="check" />
+              <BusinessFitItem key={i} {...item} as={businessFit.itemHeading} type="check" />
             ))}
           </div>
         </div>
@@ -35,7 +36,7 @@ export default function BusinessFitGrid({ data = businessFitData }: { data?: Bus
           </h2>
           <div className="flex flex-col lg:px-6">
             {businessFit.challenges.items.map((item, i) => (
-              <BusinessFitItem key={i} {...item} type={businessFit.challenges.type ?? "alert"} />
+              <BusinessFitItem key={i} {...item} as={businessFit.itemHeading} type={businessFit.challenges.type ?? "alert"} />
             ))}
           </div>
         </div>

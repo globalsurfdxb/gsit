@@ -1,7 +1,8 @@
 import { managedItJsonLd } from "@/app/components/ManagedIt/seo";
 import { section } from "@/app/components/ManagedIt/sections/pick";
 import Hero from "@/app/components/ManagedIt/sections/Hero";
-import IntroSection from "@/app/components/ManagedIt/sections/IntroSection";
+// import IntroSection from "@/app/components/ManagedIt/sections/IntroSection"; // hidden, see below
+import StrugglingIssuesSection from "@/app/components/ItInfrastructure/Sections/StrugglingIssuesSection";
 import ComparisonSection from "@/app/components/ManagedIt/sections/ComparisonSection";
 import TagCardsSection from "@/app/components/ManagedIt/sections/TagCardsSection";
 import TeamSection from "@/app/components/ManagedIt/sections/TeamSection";
@@ -21,7 +22,8 @@ const Index = () => (
   <>
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: managedItJsonLd(page) }} />
     <Hero page={page} />
-    <IntroSection s={section(page, 0, "intro")} /> {/* #understanding */}
+    {/* Hidden: <IntroSection s={section(page, 0, "intro")} /> #understanding */}
+    <StrugglingIssuesSection data={section(page, 0, "issues").data} />
     <ComparisonSection s={section(page, 1, "comparison")} /> {/* #amc-vs-managed */}
     <TagCardsSection s={section(page, 2, "tagCards")} /> {/* #whats-included */}
     <TeamSection s={section(page, 3, "team")} /> {/* #team */}

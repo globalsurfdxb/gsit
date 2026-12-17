@@ -3,12 +3,14 @@ import Link from "next/link";
 import { ArrowRight, CircleAlert, Headset } from "lucide-react";
 import SectionHeader from "../../common/Heading/SectionHeader";
 import LucideIcon from "@/app/components/common/LucideIcon";
+import { Linked, type TextWithLinks } from "@/app/components/common/TextLinks";
 
 type SlaEscalationSectionProps = {
   data: {
     header: { tag: string; heading: string; subhead: string; highlightLast: number };
     topBanner?: { icon?: string; time: string; description: string }; // icon: Lucide name or SVG markup (default headset)
     labels?: { metric: string; approach: string }; // default "On-site support" / "Target Resolution approach"
+    alignBottom?: boolean; // pin the last block of each card to the bottom, so it lines up across cards of different length
     priorityLevels: {
       id: string; // high-priority | medium-priority | low-priority sets the card colour
       priorityLabel: string;
@@ -23,7 +25,8 @@ type SlaEscalationSectionProps = {
     disclaimerLink?: { text: string; href: string }; // appended to the disclaimer
     disclaimerLinks?: { text: string; href: string; after?: string }[]; // more links after disclaimerLink, each followed by its "after" text
     escalationHeader?: { tag: string; heading: string; subhead: string }; // optional: levels can show without it
-    escalationLevels?: { id: string; level: string; role: string; title: string; description: string }[];
+    // titleLinks: phrases in the title that link to another page, styled as plain heading text (SEO links)
+    escalationLevels?: { id: string; level: string; role: string; title: string; description: string; titleLinks?: TextWithLinks["links"] }[];
   };
   id?: string;
   children?: React.ReactNode; // extra blocks after the disclaimer, inside the same section
@@ -150,7 +153,7 @@ export const SlaEscalationSection: React.FC<SlaEscalationSectionProps> = ({
                   </div>
                   )}
 
-                  <div>
+                  <div className={data.alignBottom ? "mt-auto" : undefined}>
                     {labels.approach && (
                       <div className="mb-2 text-[14px] leading-[1.2] text-paragraph">
                         {labels.approach}
@@ -233,7 +236,7 @@ export const SlaEscalationSection: React.FC<SlaEscalationSectionProps> = ({
                       {item.role}
                     </div>
                     <h3 className="text-24-medium leading-[1.5] text-primary">
-                      {item.title}
+                      <Linked value={{ text: item.title, links: item.titleLinks }} className="" />
                     </h3>
                   </div>
 

@@ -1,6 +1,7 @@
 import React from "react";
 import Link from "next/link";
 import SectionHeader from "../../common/Heading/SectionHeader";
+import { Linked, type TextWithLinks } from "@/app/components/common/TextLinks";
 
 type CoverageModelsSectionProps = {
   data: {
@@ -17,6 +18,8 @@ export interface CoverageModelItem {
   title: string;
   description: string;
   isDarkTag?: boolean;
+  links?: TextWithLinks["links"]; // phrases in the description that link to another page (not on cards with href: the whole card is the link)
+  titleLinks?: TextWithLinks["links"]; // same for the title, but styled as plain heading text (SEO links)
 }
 
 const splitHeading = (heading: string, highlightLast: number) => {
@@ -52,11 +55,11 @@ const CardBody: React.FC<{ item: CoverageModelItem; linked: boolean }> = ({
       </span>
 
       <h3 className="mb-4 text-24 font-medium leading-[1.5] tracking-[-0.03em] text-primary ">
-        {item.title}
+        {linked ? item.title : <Linked value={{ text: item.title, links: item.titleLinks }} className="" />}
       </h3>
 
       <p className="m-0 text-18 leading-[1.4444] text-paragraph ">
-        {match ? match[1] : item.description}
+        {match ? match[1] : linked ? item.description : <Linked value={{ text: item.description, links: item.links }} />}
       </p>
 
       {match && (
