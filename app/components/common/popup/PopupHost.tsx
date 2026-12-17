@@ -4,6 +4,7 @@ import { useEffect, useRef, useState, type FormEvent } from "react";
 import { ArrowRight, X } from "lucide-react";
 import { popups, type PopupField } from "./popupConfig";
 import { submitFormElement } from "@/app/lib/form-submissions";
+import FormSelect from "@/app/components/common/forms/FormSelect";
 import RecaptchaCheckbox from "@/app/components/common/forms/RecaptchaCheckbox";
 import FieldError from "@/app/components/common/forms/FieldError";
 import { contactFieldForName, fieldErrorsFrom, type FormFieldErrors } from "@/app/lib/form-validation";
@@ -37,11 +38,17 @@ function Field({ f, preset, errors, onChange }: {
         {required && "*"}
       </label>
       {f.type === "select" ? (
-        <select id={id} name={f.name} defaultValue={preset} required={required} aria-invalid={Boolean(errorField && errors[errorField])} aria-describedby={errorField ? errorId : undefined} onChange={() => errorField && onChange(errorField)} className={`${fieldCls} h-[50px]`}>
-          {f.options?.map((o) => (
-            <option key={o} value={o}>{o}</option>
-          ))}
-        </select>
+        <FormSelect
+          id={id}
+          name={f.name}
+          required={required}
+          options={f.options ?? []}
+          defaultValue={preset && f.options?.includes(preset) ? preset : f.options?.[0]}
+          onChange={() => errorField && onChange(errorField)}
+          invalid={Boolean(errorField && errors[errorField])}
+          describedBy={errorField ? errorId : undefined}
+          className={`${fieldCls} h-[50px]`}
+        />
       ) : f.type === "textarea" ? (
         <textarea id={id} name={f.name} defaultValue={preset} required={required} placeholder={f.placeholder} rows={4} className={`${fieldCls} py-3`} />
       ) : (
@@ -118,7 +125,7 @@ export default function PopupHost() {
       d.show();
       setIsOpen(true);
       document.documentElement.style.overflow = "hidden";
-      d.querySelector<HTMLElement>("input, select, textarea")?.focus();
+      d.querySelector<HTMLElement>('input, [role="combobox"], textarea')?.focus();
     }
   }, [active]);
 
@@ -134,7 +141,7 @@ export default function PopupHost() {
   useEffect(() => {
     if (!isOpen) return;
     const onKey = (e: KeyboardEvent) => {
-      if (e.key === "Escape") close();
+      if (e.key === "Escape" && !e.defaultPrevented) close(); // an open dropdown handles Esc itself
     };
     document.addEventListener("keydown", onKey);
     const site = document.getElementById("site-content");

@@ -9,8 +9,8 @@ import { motion, useReducedMotion, type Variants } from "framer-motion";
 import SectionTag from "@/app/components/common/SectionTag";
 import HeadingTag from "@/app/components/common/HeadingTag";
 import CustomButton from "../CustomButton";
-import { ChevronDown } from "lucide-react";
 import { submitFormSubmission } from "@/app/lib/form-submissions";
+import FormSelect from "@/app/components/common/forms/FormSelect";
 import RecaptchaCheckbox from "@/app/components/common/forms/RecaptchaCheckbox";
 import FieldError from "@/app/components/common/forms/FieldError";
 import { contactFieldForName, fieldErrorsFrom, type ContactField, type FormFieldErrors } from "@/app/lib/form-validation";
@@ -133,17 +133,17 @@ export default function FooterCtaWithForm({
     return () => window.removeEventListener("resize", check);
   }, []);
 
-  const handleChange =
-    (key: string) =>
-    (e: React.ChangeEvent<HTMLInputElement | HTMLSelectElement | HTMLTextAreaElement>) => {
-      setValues((prev) => ({ ...prev, [key]: e.target.value }));
-      const contactField = contactFieldForName(key);
-      if (contactField && contactField !== "company") {
-        setFieldErrors((current) => ({ ...current, [contactField]: undefined }));
-      }
-      setSubmitMessage("");
-      setSubmitError(false);
-    };
+  const changeValue = (key: string, value: string) => {
+    setValues((prev) => ({ ...prev, [key]: value }));
+    const contactField = contactFieldForName(key);
+    if (contactField && contactField !== "company") {
+      setFieldErrors((current) => ({ ...current, [contactField]: undefined }));
+    }
+    setSubmitMessage("");
+    setSubmitError(false);
+  };
+
+  const handleChange = (key: string) => (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => changeValue(key, e.target.value);
 
   const handleSubmit = async (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();
@@ -340,33 +340,19 @@ export default function FooterCtaWithForm({
                       </label>
 
                       {field.type === "select" ? (
-                        <div className="relative">
-                          <select
-                            id={id}
-                            name={field.name}
-                            required={required}
-                            value={value}
-                            onChange={handleChange(field.name)}
-                            aria-invalid={Boolean(errorField && fieldErrors[errorField])}
-                            aria-describedby={errorField ? errorId : undefined}
-                            className={`${fieldClass} appearance-none pr-10 cursor-pointer ${
-                              value ? "" : "text-paragraph"
-                            }`}
-                          >
-                            <option value="" disabled={required}>
-                              {field.placeholder ?? "Select an option"}
-                            </option>
-                            {(field.options ?? []).map((opt) => (
-                              <option key={opt} value={opt}>
-                                {opt}
-                              </option>
-                            ))}
-                          </select>
-                          <ChevronDown
-                            className="pointer-events-none absolute right-3 top-1/2 h-4 w-4 -translate-y-1/2 text-heading"
-                            strokeWidth={1.5}
-                          />
-                        </div>
+                        <FormSelect
+                          id={id}
+                          name={field.name}
+                          required={required}
+                          clearable={!required}
+                          placeholder={field.placeholder ?? "Select an option"}
+                          options={field.options ?? []}
+                          value={value}
+                          onChange={(v) => changeValue(field.name, v)}
+                          invalid={Boolean(errorField && fieldErrors[errorField])}
+                          describedBy={errorField ? errorId : undefined}
+                          className={fieldClass}
+                        />
                       ) : field.type === "textarea" ? (
                         <textarea
                           id={id}

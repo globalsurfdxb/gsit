@@ -3,11 +3,11 @@
 import { FormEvent, useState } from "react";
 import Image from "next/image";
 import { motion, useReducedMotion, type Variants } from "framer-motion";
-import { ChevronDown } from "lucide-react";
 import CustomButton from "@/app/components/common/CustomButton";
 import SectionTag from "@/app/components/common/SectionTag";
 import HeadingTag from "@/app/components/common/HeadingTag";
 import { submitFormSubmission } from "@/app/lib/form-submissions";
+import FormSelect from "@/app/components/common/forms/FormSelect";
 import RecaptchaCheckbox from "@/app/components/common/forms/RecaptchaCheckbox";
 import FieldError from "@/app/components/common/forms/FieldError";
 import { fieldErrorsFrom, type FormFieldErrors } from "@/app/lib/form-validation";
@@ -111,16 +111,16 @@ export default function BannerWithForm({
   const [fieldErrors, setFieldErrors] = useState<FormFieldErrors>({});
   const reduceMotion = useReducedMotion();
 
-  const handleChange =
-    (key: keyof FormValues) =>
-    (e: React.ChangeEvent<HTMLInputElement | HTMLSelectElement>) => {
-      setValues((prev) => ({ ...prev, [key]: e.target.value }));
-      if (key === "name" || key === "email" || key === "phone") {
-        setFieldErrors((current) => ({ ...current, [key]: undefined }));
-      }
-      setSubmitMessage("");
-      setSubmitError(false);
-    };
+  const changeValue = (key: keyof FormValues, value: string) => {
+    setValues((prev) => ({ ...prev, [key]: value }));
+    if (key === "name" || key === "email" || key === "phone") {
+      setFieldErrors((current) => ({ ...current, [key]: undefined }));
+    }
+    setSubmitMessage("");
+    setSubmitError(false);
+  };
+
+  const handleChange = (key: keyof FormValues) => (e: React.ChangeEvent<HTMLInputElement>) => changeValue(key, e.target.value);
 
   const handleSubmit = async (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();
@@ -322,30 +322,15 @@ export default function BannerWithForm({
                 <label htmlFor="cb-users" className={labelClass}>
                   Number of users
                 </label>
-                <div className="relative">
-                  <select
-                    id="cb-users"
-                    required
-                    value={values.users}
-                    onChange={handleChange("users")}
-                    className={`${fieldClass} appearance-none pr-10 cursor-pointer ${
-                      values.users ? "" : "text-paragraph/80"
-                    }`}
-                  >
-                    <option value="" disabled>
-                      Select number of users
-                    </option>
-                    {form.userOptions.map((opt) => (
-                      <option key={opt} value={opt}>
-                        {opt}
-                      </option>
-                    ))}
-                  </select>
-                  <ChevronDown
-                    className="pointer-events-none absolute right-3 top-1/2 h-5 w-5 -translate-y-1/2 text-paragraph"
-                    strokeWidth={1.5}
-                  />
-                </div>
+                <FormSelect
+                  id="cb-users"
+                  required
+                  placeholder="Select number of users"
+                  options={form.userOptions}
+                  value={values.users}
+                  onChange={(v) => changeValue("users", v)}
+                  className={fieldClass}
+                />
               </div>
 
               <RecaptchaCheckbox />

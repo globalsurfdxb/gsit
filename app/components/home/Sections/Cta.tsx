@@ -7,6 +7,7 @@ import FieldError from "@/app/components/common/forms/FieldError";
 import RecaptchaCheckbox from "@/app/components/common/forms/RecaptchaCheckbox";
 import { contactData } from "@/app/components/common/data";
 import { submitFormElement } from "@/app/lib/form-submissions";
+import FormSelect from "@/app/components/common/forms/FormSelect";
 import { fieldErrorsFrom, type FormFieldErrors } from "@/app/lib/form-validation";
 
 export interface CtaData {
@@ -146,23 +147,15 @@ export default function Cta({ data }: { data: CtaData }) {
                     <label htmlFor="hc-service" className={label}>
                       {form.serviceLabel}*
                     </label>
-                    <select
+                    <FormSelect
                       id="hc-service"
                       name="Service"
                       required
-                      defaultValue=""
-                      aria-describedby="hc-service-help"
-                      className={`${input} appearance-none bg-[url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%20fill='none'%20stroke='%23114a9f'%20stroke-width='1.5'%3E%3Cpath%20d='m6%209%206%206%206-6'/%3E%3C/svg%3E")] bg-[length:22px] bg-[position:right_12px_center] bg-no-repeat pr-10`}
-                    >
-                      <option value="" disabled>
-                        {form.servicePlaceholder}
-                      </option>
-                      {form.services.map((s) => (
-                        <option key={s} value={s}>
-                          {s}
-                        </option>
-                      ))}
-                    </select>
+                      placeholder={form.servicePlaceholder}
+                      options={form.services}
+                      describedBy="hc-service-help"
+                      className={input}
+                    />
                     <p id="hc-service-help" className="text-[14px] leading-[1.4] text-paragraph">
                       {form.serviceHelp}
                     </p>

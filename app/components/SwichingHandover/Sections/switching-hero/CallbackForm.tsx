@@ -1,8 +1,8 @@
 "use client";
 
 import { useState } from "react";
-import { ChevronDown } from "lucide-react"; 
 import { submitFormElement } from "@/app/lib/form-submissions";
+import FormSelect from "@/app/components/common/forms/FormSelect";
 import RecaptchaCheckbox from "@/app/components/common/forms/RecaptchaCheckbox";
 import FieldError from "@/app/components/common/forms/FieldError";
 import { fieldErrorsFrom, type FormFieldErrors } from "@/app/lib/form-validation";
@@ -94,22 +94,14 @@ export default function CallbackForm({ data }: { data: CallbackFormData }) {
         </Field>
 
         <Field label={labels.users} htmlFor="cb-users">
-          <div className="relative">
-            <select
-              id="cb-users"
-              name="Employees"
-              defaultValue=""
-              className={`${inputClass} appearance-none pr-9`}
-            >
-              <option value="">{labels.usersPlaceholder}</option>
-              {data.userRanges.map((r) => (
-                <option key={r.value} value={r.value}>
-                  {r.label}
-                </option>
-              ))}
-            </select>
-            <ChevronDown className="pointer-events-none absolute top-1/2 right-2.5 size-6 -translate-y-1/2 text-black" strokeWidth={1} />
-          </div>
+          <FormSelect
+            id="cb-users"
+            name="Employees"
+            clearable
+            placeholder={labels.usersPlaceholder}
+            options={data.userRanges}
+            className={inputClass}
+          />
         </Field>
 
         <div className="sm:col-span-2">

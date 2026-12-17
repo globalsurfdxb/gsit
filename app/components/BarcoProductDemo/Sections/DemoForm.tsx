@@ -1,8 +1,9 @@
 "use client";
 
 import { useEffect, useRef, useState, type FormEvent } from "react";
-import { CalendarDays, ChevronDown, ChevronLeft, ChevronRight } from "lucide-react";
+import { CalendarDays, ChevronLeft, ChevronRight } from "lucide-react";
 import { submitFormElement } from "@/app/lib/form-submissions";
+import FormSelect, { focusFirstInvalid } from "@/app/components/common/forms/FormSelect";
 import RecaptchaCheckbox from "@/app/components/common/forms/RecaptchaCheckbox";
 import FieldError from "@/app/components/common/forms/FieldError";
 import { fieldErrorsFrom, type FormFieldErrors } from "@/app/lib/form-validation";
@@ -30,7 +31,7 @@ type Status = "idle" | "sending" | "done" | "error";
 
 const fieldCls =
   "w-full rounded-[10px] border border-[#e3eff6] bg-white px-[14px] py-3 text-[15.5px] text-[#111] outline-none transition-[border-color,box-shadow] duration-300 placeholder:text-[#8a8a8a] focus:border-primary focus:shadow-[0_0_0_3px_rgb(17_74_159/0.15)]";
-const invalidCls = "[&_:invalid]:border-[#c41a1a]";
+const invalidCls = "[&_:invalid]:border-[#c41a1a] [&_button:has(~select:invalid)]:border-[#c41a1a]";
 const legendCls = "mb-3 p-0 text-[17px] font-medium tracking-[-0.02em] text-[#111]";
 const errCls = "m-0 text-[14px] text-[#c41a1a]";
 
@@ -51,25 +52,6 @@ function Field({ id, label, children, required = true }: { id: string; label: st
         {label} {required && <i className="not-italic text-[#c41a1a]">*</i>}
       </label>
       {children}
-    </div>
-  );
-}
-
-function Select({ id, name, options }: { id: string; name: string; options: string[] }) {
-  return (
-    <div className="relative">
-      <select id={id} name={name} required defaultValue="" className={`${fieldCls} appearance-none pr-10`}>
-        <option value="" disabled>
-          Select
-        </option>
-        {options.map((o) => (
-          <option key={o}>{o}</option>
-        ))}
-      </select>
-      <ChevronDown
-        strokeWidth={1}
-        className="pointer-events-none absolute right-3 top-1/2 size-5 -translate-y-1/2 text-paragraph"
-      />
     </div>
   );
 }
@@ -178,9 +160,7 @@ export default function DemoForm({ data }: { data: DemoFormData }) {
     setDateErr(!dv);
     if (!ok || !prod || !dv) {
       setMessage(data.invalidText);
-      const invalidControl = form.querySelector<HTMLElement>(":invalid");
-      if (invalidControl) invalidControl.focus();
-      else if (!dv) document.getElementById("date-picker-trigger")?.focus();
+      if (!focusFirstInvalid(form) && !dv) document.getElementById("date-picker-trigger")?.focus();
       return;
     }
 
@@ -263,7 +243,7 @@ export default function DemoForm({ data }: { data: DemoFormData }) {
                 <FieldError id="phone-error" message={fieldErrors.phone} floating />
               </Field>
               <Field id="emirate" label="Location">
-                <Select id="emirate" name="emirate" options={data.locations} />
+                <FormSelect id="emirate" name="emirate" required options={data.locations} className={fieldCls} />
               </Field>
             </div>
           </fieldset>
@@ -390,7 +370,7 @@ export default function DemoForm({ data }: { data: DemoFormData }) {
                 </div>
               </Field>
               <Field id="time" label="Preferred time">
-                <Select id="time" name="time" options={data.times} />
+                <FormSelect id="time" name="time" required options={data.times} className={fieldCls} />
               </Field>
             </div>
             <p className="m-0 text-[13.5px] text-paragraph">{data.hint}</p>
