@@ -29,7 +29,7 @@ export default function RelatedCards({ data, variant, subtitleClass, gridClass =
             <Link
               key={item.title}
               href={item.href}
-              className="group flex flex-col rounded-2xl bg-[#F6F6F6] p-6 transition-[background,box-shadow] duration-300 hover:bg-white hover:shadow-[inset_0_0_0_1px_#114A9F]"
+              className="group flex flex-col rounded-2xl bg-[#F6F6F6] p-4 lg:p-6 transition-[background,box-shadow] duration-300 hover:bg-white hover:shadow-[inset_0_0_0_1px_#114A9F]"
             >
               {item.image && (
                 <div className="mb-5 aspect-video overflow-hidden rounded-xl bg-[#F6F6F6]">

@@ -335,20 +335,7 @@
    ]
   }
  ],
- "hero": {
-  "crumbs": [
-   {
-    "label": "Home",
-    "href": "/"
-   },
-   {
-    "label": "Cybersecurity",
-    "href": "/cyber-security"
-   },
-   {
-    "label": "XDR Solutions"
-   }
-  ],
+ "hero": { 
   "tag": "Extended Detection & Response · Dubai, UAE",
   "heading": "XDR Solutions for Connected\nThreat Detection",
   "highlightLast": 2,
@@ -356,7 +343,7 @@
   "description": "Extended Detection and Response (XDR) helps security teams detect and investigate threats that span endpoints, identities, email, networks or cloud services. For organizations in Dubai and across the UAE, platform selection should account for existing security tools, supported integrations, licensing and response requirements.",
   "backgroundImage": "/assets/images/cybersecurity/security-pages/xdr-hero-data-hub.webp",
   "backgroundImageAlt": "XDR hub connecting endpoint, identity, email, network and cloud security signals",
-  "mobbanner": "/assets/images/cybersecurity/security-pages/xdr-hero-data-hub.webp",
+  "mobbanner": "/assets/images/cybersecurity/security-pages/mob-xdr-hero-data-hub.webp",
   "mobbannerAlt": "XDR hub connecting endpoint, identity, email, network and cloud security signals",
   "keypoints": [
    "Compare Sophos, Microsoft, CrowdStrike & Cortex XDR",
