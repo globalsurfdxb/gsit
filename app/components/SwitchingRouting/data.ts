@@ -26,7 +26,7 @@ export const bannerData = {
 };   
 export const overviewData = {
     backgroundImage: "/assets/images/switching-routing/main.jpeg", 
-  mobbanner: "/assets/images/switching-routing/main.jpeg", 
+  mobbanner: "/assets/images/switching-routing/mob-overview.jpg", 
   tag: "Overview",
   heading: "Resilient Architectures for \n UAE Enterprises",
   highlightLast: 2,
@@ -170,7 +170,7 @@ export const partnersHeaderData = {
 
 export const recomData = {
     backgroundImage: "/assets/images/switching-routing/ctabanner.jpeg", 
-  mobbanner: "/assets/images/switching-routing/ctabanner.jpeg", 
+  mobbanner: "/assets/images/switching-routing/mob-ctabanner.jpg", 
   tag: "",
   heading: "Is your network from edge to core \n architected for the future? ",
     highlightLast: 12,

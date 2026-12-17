@@ -19,8 +19,8 @@ export const bannerData = {
   highlightLast: 4,
   description:
     "GS IT is an Authorized Yeastar Partner in Dubai. We plan, supply and set up Yeastar phone systems for UAE organisations, along with the Linkus apps that staff use on their computers and phones.",
-  backgroundImage: `${IMG}/banner.webp`,
-  mobbanner: `${IMG}/banner.webp`,
+  backgroundImage: `${IMG}/banner-wide-v2.webp`,
+  mobbanner: `${IMG}/mob-banner.webp`,
   buttons: [
     { text: "Browse the range", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#range" },
     { text: "Book a consultation", icon: "", bgButton: "bg-white", dark: false, href: CONTACT_URL },

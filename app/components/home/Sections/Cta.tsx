@@ -6,6 +6,7 @@ import HeadingTag from "@/app/components/common/Heading/HeadingTag";
 import FieldError from "@/app/components/common/forms/FieldError";
 import RecaptchaCheckbox from "@/app/components/common/forms/RecaptchaCheckbox";
 import { contactData } from "@/app/components/common/data";
+import CustomButton from "@/app/components/common/CustomButton";
 import { submitFormElement } from "@/app/lib/form-submissions";
 import { fieldErrorsFrom, type FormFieldErrors } from "@/app/lib/form-validation";
 
@@ -16,6 +17,7 @@ export interface CtaData {
   text: string;
   steps: string[];
   image: string;
+  contacts?: { text: string; href: string; icon: string }[]; // phone / email buttons under the steps
   form: {
     title: string;
     sub: string;
@@ -94,9 +96,9 @@ export default function Cta({ data }: { data: CtaData }) {
 
   return (
     <section id="contact" aria-labelledby="hc-heading" className="relative scroll-mt-4 overflow-hidden rounded-2xl bg-white">
-      <img src={data.image} alt="" loading="lazy" className="absolute inset-0 h-full w-full object-cover object-right" />
+      <img src={data.image} alt="" loading="lazy" className="absolute inset-0 hidden h-full w-full object-cover object-right lg:block" />
       {/* white fade: solid under the copy, clear towards the photo on the right */}
-      <div className="absolute inset-0 bg-white/70 lg:bg-transparent  lg:bg-[linear-gradient(90deg,#fff_0%,#fff_38%,rgba(255,255,255,0.6)_58%,rgba(255,255,255,0)_80%)]" />
+      <div className="absolute inset-0 hidden lg:block lg:bg-[linear-gradient(90deg,#fff_0%,#fff_38%,rgba(255,255,255,0.6)_58%,rgba(255,255,255,0)_80%)]" />
 
       <div className="container relative py-82">
         <div className="grid items-start gap-10 lg:grid-cols-[minmax(0,1fr)_minmax(0,520px)] xl:grid-cols-[minmax(0,1fr)_600px] xl:gap-[72px]">
@@ -108,14 +110,21 @@ export default function Cta({ data }: { data: CtaData }) {
             <p className="mt-4 max-w-[60ch] text-18 text-paragraph lg:mt-6">{data.text}</p>
             <ol className="mt-6 grid list-none gap-5 p-0 lg:mt-8">
               {data.steps.map((s, i) => (
-                <li key={s} className="flex items-baseline gap-4 text-[18px] leading-[1.4] tracking-[-0.02em] text-primary lg:text-[20px]">
-                  <span aria-hidden="true" className="text-[22px] lg:text-[24px]">
+                <li key={s} className="flex items-baseline gap-4 text-18 leading-[1.4] tracking-[-0.02em] text-primary lg:text-[20px]">
+                  <span aria-hidden="true" className="text-18 lg:text-[24px]">
                     {String(i + 1).padStart(2, "0")}
                   </span>
                   {s}
                 </li>
               ))}
             </ol>
+            {data.contacts && (
+              <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
+                {data.contacts.map((c, i) => (
+                  <CustomButton key={c.href} text={c.text} href={c.href} leadingIcon={c.icon} icon="" keepCase dark={i === 0} bgButton={i === 0 ? "bg-primary" : "bg-white"} />
+                ))}
+              </div>
+            )}
           </div>
 
           <form

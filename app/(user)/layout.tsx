@@ -5,6 +5,7 @@ import Header from "../components/common/Layout/Header";
 import LenisProvider from "../components/common/Layout/LenisProvider";
 import "../globals.css";
 import PopupHost from "@/app/components/common/popup/PopupHost";
+import ScrollToTop from "../components/common/Layout/ScrollToTop";
 const geistSans = Geist({
   variable: "--font-geist-sans",
   subsets: ["latin"],
@@ -45,6 +46,7 @@ export default function RootLayout({
             </div>
               <Footer />
             </div>
+              <ScrollToTop />
               <PopupHost />
               </LenisProvider> 
 

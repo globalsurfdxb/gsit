@@ -43,7 +43,7 @@ export const whatIsCablingData = {
         { text: "switching and routing", href: "/switching-routing" },
         { text: "Wi-Fi", href: "/wi-fi-solutions" },
         { text: "CCTV", href: "/cctv-installation-and-maintenance" },
-        { text: "access control", href: "/elv" },
+        { text: "access control", href: "/elv-company-in-dubai" },
       ],
     },
   ],
