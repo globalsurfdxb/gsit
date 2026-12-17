@@ -74,7 +74,7 @@ export type FormUpload = { field: string; label: string; file: File };
 export async function submitFormElement(
   form: HTMLFormElement,
   metadata: { category: FormCategory; formKey: FormKey },
-) {
+): Promise<never> {
   const grouped: Record<string, string[]> = {};
   const uploads: FormUpload[] = [];
   for (const [key, value] of new FormData(form).entries()) {
@@ -98,15 +98,26 @@ export async function submitFormElement(
   };
   if (Object.keys(fieldErrors).length > 0) throw new FormValidationError(fieldErrors);
 
-  const result = await submitFormSubmission({
+  return submitFormSubmission({
     ...metadata,
     pageUrl: window.location.href,
     contact,
     answers,
   }, uploads, form);
-  // Empty the fields, so the browser does not refill them when the visitor comes back.
+}
+
+/** Empties the fields, so the browser does not refill them when the visitor comes back. */
+function clearForm(form: HTMLFormElement) {
   form.reset();
-  return result;
+  // reset() keeps the text of fields whose value is held in React state.
+  for (const el of Array.from(form.elements)) {
+    if (
+      el instanceof HTMLTextAreaElement ||
+      (el instanceof HTMLInputElement && ["text", "email", "tel", "number"].includes(el.type))
+    ) {
+      el.value = "";
+    }
+  }
 }
 
 /**
@@ -125,12 +136,18 @@ function goToThankYouPage() {
   window.location.assign("/thank-you");
 }
 
+/**
+ * Saves the form, then opens the thank-you page. On success the promise never
+ * settles: the form keeps its "Sending" state until the new page loads, so no
+ * success message shows in between. Code after `await` does not run; only errors
+ * come back to the form.
+ */
 export async function submitFormSubmission(
   payload: CreateFormSubmissionInput,
   uploads: FormUpload[] = [],
   /** The form holding the reCAPTCHA checkbox. */
   form?: HTMLFormElement | null,
-) {
+): Promise<never> {
   const fieldErrors = {
     ...validateContact(payload.contact ?? {}, {
       phoneRequired: !OPTIONAL_PHONE_FORM_KEYS.has(payload.formKey),
@@ -185,7 +202,7 @@ export async function submitFormSubmission(
     throw new Error(result?.message || "Unable to submit this form");
   }
 
-  const result = await response.json();
+  if (form) clearForm(form);
   goToThankYouPage();
-  return result;
+  return new Promise<never>(() => {});
 }

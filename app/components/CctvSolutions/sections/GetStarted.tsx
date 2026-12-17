@@ -7,6 +7,7 @@ import HeadingTag from "@/app/components/common/Heading/HeadingTag";
 import CustomButton from "@/app/components/common/CustomButton";
 import FieldError from "@/app/components/common/forms/FieldError";
 import { submitFormElement } from "@/app/lib/form-submissions";
+import SendingText from "@/app/components/common/forms/SendingText";
 import RecaptchaCheckbox from "@/app/components/common/forms/RecaptchaCheckbox";
 import { fieldErrorsFrom, type FormFieldErrors } from "@/app/lib/form-validation";
 
@@ -193,7 +194,7 @@ export default function GetStarted({ data, id }: { data: GetStartedData; id?: st
             disabled={status === "sending"}
             className="mt-6 w-full cursor-pointer rounded-[12px] bg-primary px-8 py-3 text-16 text-white transition-opacity hover:opacity-90 disabled:opacity-60"
           >
-            {status === "sending" ? form.sendingText : form.submitText}
+            {status === "sending" ? <SendingText text={form.sendingText} /> : form.submitText}
           </button>
 
           <p aria-live="polite" className="text-sm">

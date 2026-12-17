@@ -3,6 +3,7 @@
 import { useId, useState, type FormEvent } from "react";
 import { FileUp } from "lucide-react";
 import { submitFormElement } from "@/app/lib/form-submissions";
+import SendingText from "@/app/components/common/forms/SendingText";
 import RecaptchaCheckbox from "@/app/components/common/forms/RecaptchaCheckbox";
 import { fieldErrorsFrom, formErrorMessage, type FormFieldErrors } from "@/app/lib/form-validation";
 import { uploadExtensionsFor } from "@/app/types/formSubmission";
@@ -128,7 +129,7 @@ export default function ApplyForm({ role }: { role: string }) {
         aria-busy={sending}
         className="mt-6 flex h-[52px] w-full items-center justify-center rounded-2xl bg-primary text-[18px] leading-none text-white transition-colors hover:bg-[#152d7a] disabled:cursor-not-allowed disabled:opacity-70"
       >
-        {sending ? "Sending…" : applyData.submitText}
+        {sending ? <SendingText /> : applyData.submitText}
       </button>
       {message && <p role="alert" className="mt-3 text-[14px] leading-5 text-red-700">{message}</p>}
       <p className="mt-3 text-center text-[14px] leading-5 text-paragraph">{applyData.afterText}</p>

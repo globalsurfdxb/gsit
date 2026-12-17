@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState, type FormEvent } from "react";
 import { CalendarDays, ChevronLeft, ChevronRight } from "lucide-react";
 import { submitFormElement } from "@/app/lib/form-submissions";
+import SendingText from "@/app/components/common/forms/SendingText";
 import FormSelect, { focusFirstInvalid } from "@/app/components/common/forms/FormSelect";
 import RecaptchaCheckbox from "@/app/components/common/forms/RecaptchaCheckbox";
 import FieldError from "@/app/components/common/forms/FieldError";
@@ -383,7 +384,7 @@ export default function DemoForm({ data }: { data: DemoFormData }) {
             disabled={status === "sending"}
             className="w-full cursor-pointer rounded-[15px] bg-linear-to-r from-[#114a9f] to-[#032c69] px-7 py-4 text-[16px] font-medium text-white shadow-[0_0_2px_0_#0000000a,0_8px_8px_0_#00000014] hover:brightness-110 disabled:cursor-not-allowed disabled:opacity-60 sm:w-auto sm:justify-self-start"
           >
-            {status === "sending" ? data.sendingText : data.submitText}
+            {status === "sending" ? <SendingText text={data.sendingText} /> : data.submitText}
           </button>
 
           {message && (

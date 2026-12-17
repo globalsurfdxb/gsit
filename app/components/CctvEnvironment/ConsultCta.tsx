@@ -7,6 +7,7 @@ import FieldError from "@/app/components/common/forms/FieldError";
 import { contactData } from "@/app/components/common/data";
 import { Linked } from "@/app/components/common/TextLinks";
 import { submitFormElement } from "@/app/lib/form-submissions";
+import SendingText from "@/app/components/common/forms/SendingText";
 import RecaptchaCheckbox from "@/app/components/common/forms/RecaptchaCheckbox";
 import { fieldErrorsFrom, type FormFieldErrors } from "@/app/lib/form-validation";
 import FormSelect from "@/app/components/common/forms/FormSelect";
@@ -287,7 +288,7 @@ export default function ConsultCta({ data }: { data: ConsultData }) {
                     disabled={status === "sending"}
                     className="w-full cursor-pointer rounded-[15px] bg-[linear-gradient(90deg,#114a9f_0%,#032c69_100%)] px-6 py-[11px] text-[16px] leading-[1.25] text-white focus-visible:outline-2 focus-visible:outline-offset-[3px] focus-visible:outline-primary disabled:opacity-70"
                   >
-                    {status === "sending" ? "Sending…" : form.submitText}
+                    {status === "sending" ? <SendingText /> : form.submitText}
                   </button>
                   {status === "error" && !Object.keys(errors).length && (
                     <p role="alert" className="text-[14px] text-[#c41a1a]">

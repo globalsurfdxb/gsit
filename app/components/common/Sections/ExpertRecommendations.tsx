@@ -5,6 +5,7 @@ import { useState } from "react";
 import Image from "next/image";
 import SectionHeader from "@/app/components/common/Heading/SectionHeader";
 import { submitFormElement } from "@/app/lib/form-submissions";
+import SendingText from "@/app/components/common/forms/SendingText";
 import FormSelect from "@/app/components/common/forms/FormSelect";
 import { FORM_KEY_CATEGORIES } from "@/app/types/formSubmission";
 import RecaptchaCheckbox from "@/app/components/common/forms/RecaptchaCheckbox";
@@ -266,7 +267,7 @@ export default function ConsultationSection({
                   className="w-full h-[45px] 3xl:h-[50px] rounded-full text-white text-[14px] lg:text-16 font-medium cursor-pointer transition-opacity hover:opacity-90 disabled:opacity-60"
                   style={{ backgroundImage: "linear-gradient(90deg, #114A9F 0%, #0A3274 100%)" }}
                 >
-                  {submitStatus === "sending" ? "Sending..." : data.form.button}
+                  {submitStatus === "sending" ? <SendingText /> : data.form.button}
                 </button>
               </div>
               {submitStatus === "success" && <p role="status" className="sm:col-span-2 text-sm text-green-700">Thanks, your request has been received.</p>}

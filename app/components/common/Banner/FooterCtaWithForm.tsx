@@ -10,6 +10,7 @@ import SectionTag from "@/app/components/common/SectionTag";
 import HeadingTag from "@/app/components/common/HeadingTag";
 import CustomButton from "../CustomButton";
 import { submitFormSubmission } from "@/app/lib/form-submissions";
+import SendingText from "@/app/components/common/forms/SendingText";
 import FormSelect from "@/app/components/common/forms/FormSelect";
 import RecaptchaCheckbox from "@/app/components/common/forms/RecaptchaCheckbox";
 import FieldError from "@/app/components/common/forms/FieldError";
@@ -398,7 +399,7 @@ export default function FooterCtaWithForm({
   hover:bg-[#0d3a7d]
   disabled:opacity-60 disabled:cursor-not-allowed"
                 >
-                  {submitting ? "Sending..." : form.submitText}
+                  {submitting ? <SendingText /> : form.submitText}
                 </motion.button>
                 {submitMessage && (
                   <p role={submitError ? "alert" : "status"} className={`sm:col-span-2 text-sm ${submitError ? "text-red-600" : "text-green-700"}`}>

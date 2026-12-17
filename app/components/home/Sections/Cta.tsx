@@ -7,6 +7,7 @@ import FieldError from "@/app/components/common/forms/FieldError";
 import RecaptchaCheckbox from "@/app/components/common/forms/RecaptchaCheckbox";
 import { contactData } from "@/app/components/common/data";
 import { submitFormElement } from "@/app/lib/form-submissions";
+import SendingText from "@/app/components/common/forms/SendingText";
 import FormSelect from "@/app/components/common/forms/FormSelect";
 import { fieldErrorsFrom, type FormFieldErrors } from "@/app/lib/form-validation";
 
@@ -183,7 +184,7 @@ export default function Cta({ data }: { data: CtaData }) {
                   disabled={status === "sending"}
                   className="w-full cursor-pointer rounded-[15px] bg-primary px-6 py-3 text-[16px] leading-[1.25] text-white transition-colors hover:bg-[#032c69] focus-visible:outline-2 focus-visible:outline-offset-[3px] focus-visible:outline-primary disabled:cursor-wait disabled:opacity-70"
                 >
-                  {status === "sending" ? "Sending…" : form.submitText}
+                  {status === "sending" ? <SendingText /> : form.submitText}
                 </button>
 
                 {status === "error" && !Object.keys(errors).length && (

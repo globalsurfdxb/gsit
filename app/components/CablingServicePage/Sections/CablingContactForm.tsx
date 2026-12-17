@@ -3,6 +3,7 @@
 import { useId, useState, type FormEvent } from "react";
 import { Upload } from "lucide-react";
 import { submitFormElement } from "@/app/lib/form-submissions";
+import SendingText from "@/app/components/common/forms/SendingText";
 import RecaptchaCheckbox from "@/app/components/common/forms/RecaptchaCheckbox";
 import { contactFieldForName, fieldErrorsFrom, formErrorMessage, type FormFieldErrors } from "@/app/lib/form-validation";
 import { FORM_UPLOAD_EXTENSIONS } from "@/app/types/formSubmission";
@@ -155,7 +156,7 @@ export default function CablingContactForm({ data }: { data: ContactSectionData 
         aria-busy={sending}
         className="mt-6 flex h-[52px] w-full items-center justify-center rounded-2xl bg-primary text-[18px] leading-none text-white disabled:cursor-not-allowed disabled:opacity-70"
       >
-        {sending ? "Sending…" : data.submitText}
+        {sending ? <SendingText /> : data.submitText}
       </button>
       {message && <p role="alert" className="mt-3 text-[14px] leading-5 text-red-700">{message}</p>}
     </form>

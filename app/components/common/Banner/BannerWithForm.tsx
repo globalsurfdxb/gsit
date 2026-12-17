@@ -7,6 +7,7 @@ import CustomButton from "@/app/components/common/CustomButton";
 import SectionTag from "@/app/components/common/SectionTag";
 import HeadingTag from "@/app/components/common/HeadingTag";
 import { submitFormSubmission } from "@/app/lib/form-submissions";
+import SendingText from "@/app/components/common/forms/SendingText";
 import FormSelect from "@/app/components/common/forms/FormSelect";
 import RecaptchaCheckbox from "@/app/components/common/forms/RecaptchaCheckbox";
 import FieldError from "@/app/components/common/forms/FieldError";
@@ -341,7 +342,7 @@ export default function BannerWithForm({
                 whileTap={reduceMotion ? undefined : { scale: 0.98 }}
                 className="mt-1 h-[45px] w-full rounded-lg bg-primary text-white text-[14px] lg:text-[16px] font-medium shadow-[0_6px_16px_rgba(17,74,159,0.25)] transition-colors duration-300 hover:bg-[#0d3a7d] disabled:opacity-60 disabled:cursor-not-allowed"
               >
-                {submitting ? "Sending..." : form.submitText}
+                {submitting ? <SendingText /> : form.submitText}
               </motion.button>
               {submitMessage && (
                 <p role={submitError ? "alert" : "status"} className={`text-sm ${submitError ? "text-red-600" : "text-green-700"}`}>

@@ -4,6 +4,7 @@ import { useEffect, useState, type FormEvent } from "react";
 import { useRouter } from "next/navigation";
 import { ArrowRight } from "lucide-react";
 import { submitFormElement } from "@/app/lib/form-submissions";
+import SendingText from "@/app/components/common/forms/SendingText";
 import FormSelect, { focusFirstInvalid } from "@/app/components/common/forms/FormSelect";
 import RecaptchaCheckbox from "@/app/components/common/forms/RecaptchaCheckbox";
 import FieldError from "@/app/components/common/forms/FieldError";
@@ -326,7 +327,7 @@ export default function RequestForm({ data }: { data: RequestFormData }) {
           disabled={status === "sending"}
           className="inline-flex w-full cursor-pointer items-center justify-center gap-2 rounded-[50px] bg-primary px-8 py-4 text-[16px] font-medium text-white shadow-[0_0_2px_0_#0000000a,0_8px_8px_0_#00000014] transition-colors hover:bg-[#152d7a] disabled:cursor-not-allowed disabled:opacity-60 sm:w-auto sm:justify-self-start"
         >
-          {status === "sending" ? data.sendingText : data.submitText}
+          {status === "sending" ? <SendingText text={data.sendingText} /> : data.submitText}
           <ArrowRight strokeWidth={1.6} aria-hidden className="size-5" />
         </button>
         {message && (

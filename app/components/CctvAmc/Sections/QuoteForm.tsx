@@ -6,6 +6,7 @@ import HeadingTag from "@/app/components/common/Heading/HeadingTag";
 import SvgIcon from "@/app/components/common/Sections/SvgIcon";
 import FieldError from "@/app/components/common/forms/FieldError";
 import { submitFormElement } from "@/app/lib/form-submissions";
+import SendingText from "@/app/components/common/forms/SendingText";
 import FormSelect from "@/app/components/common/forms/FormSelect";
 import RecaptchaCheckbox from "@/app/components/common/forms/RecaptchaCheckbox";
 import { fieldErrorsFrom, type FormFieldErrors } from "@/app/lib/form-validation";
@@ -166,7 +167,7 @@ export default function QuoteForm({ data, id }: { data: QuoteData; id?: string }
                 disabled={status === "sending"}
                 className="w-full cursor-pointer rounded-[15px] bg-[linear-gradient(90deg,#114a9f_0%,#032c69_100%)] px-[30px] py-3 text-[16px] leading-[1.25] text-white disabled:opacity-70"
               >
-                {status === "sending" ? form.sendingText : form.submitText}
+                {status === "sending" ? <SendingText text={form.sendingText} /> : form.submitText}
               </button>
               {status === "error" && !Object.keys(errors).length && (
                 <p role="alert" className="text-[14px] text-[#c41a1a]">

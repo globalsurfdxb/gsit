@@ -4,6 +4,7 @@ import { useEffect, useRef, useState, type FormEvent } from "react";
 import { ArrowRight, X } from "lucide-react";
 import { popups, type PopupField } from "./popupConfig";
 import { submitFormElement } from "@/app/lib/form-submissions";
+import SendingText from "@/app/components/common/forms/SendingText";
 import FormSelect from "@/app/components/common/forms/FormSelect";
 import RecaptchaCheckbox from "@/app/components/common/forms/RecaptchaCheckbox";
 import FieldError from "@/app/components/common/forms/FieldError";
@@ -237,7 +238,7 @@ export default function PopupHost() {
                 disabled={status === "sending"}
                 className="sm:col-span-2 flex h-[58px] w-full items-center justify-center gap-2 rounded-full bg-primary text-white text-[16px] transition-opacity hover:opacity-90 disabled:opacity-60"
               >
-                {status === "sending" ? "Sending…" : config.submitLabel}
+                {status === "sending" ? <SendingText /> : config.submitLabel}
                 <ArrowRight className="h-5 w-5" />
               </button>
 

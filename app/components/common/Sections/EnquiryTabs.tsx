@@ -7,6 +7,7 @@ import HeadingTag from "@/app/components/common/HeadingTag";
 import CustomButton from "@/app/components/common/CustomButton";
 import { useLenis, type LenisContextType } from "@/app/components/common/Layout/LenisProvider";
 import { submitFormElement } from "@/app/lib/form-submissions";
+import SendingText from "@/app/components/common/forms/SendingText";
 import { FORM_KEY_CATEGORIES } from "@/app/types/formSubmission";
 import RecaptchaCheckbox from "@/app/components/common/forms/RecaptchaCheckbox";
 import FieldError from "@/app/components/common/forms/FieldError";
@@ -613,7 +614,7 @@ export default function EnquiryTabs({ data, id = "start" }: { data: EnquiryTabsD
                     photo ? "" : "sm:w-auto"
                   }`}
                 >
-                  {status === "sending" ? data.sendingText : (current.submitText ?? data.submitText)}
+                  {status === "sending" ? <SendingText text={data.sendingText} /> : (current.submitText ?? data.submitText)}
                   {!photo && <ArrowRight strokeWidth={1} className="size-5" aria-hidden="true" />}
                 </button>
                 <p className="text-[13px] text-paragraph">{data.smallText}</p>
