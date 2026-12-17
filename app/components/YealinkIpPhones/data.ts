@@ -10,7 +10,6 @@ const CONTACT_URL = "/contact-it-services-dubai";
 
 export const bannerData = {
   badge: yealinkBadge,
-  crumbs: [{ label: "Yealink", href: "/yealink-partner-dubai" }, { label: "IP phones" }],
   tag: "Authorized Yealink partner in the UAE",
   heading: "Yealink IP Phones\nin Dubai",
   highlightLast: 2,

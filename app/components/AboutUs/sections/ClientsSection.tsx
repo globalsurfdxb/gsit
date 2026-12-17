@@ -1,5 +1,6 @@
 import Image from "next/image";
 import SectionHeader from "@/app/components/common/Heading/SectionHeader";
+import LogoSlider from "@/app/components/common/LogoSlider";
 
 export interface ClientStat {
   value: string;
@@ -50,18 +51,9 @@ export default function ClientsSection({ data, variant = "subtitle" }: ClientsSe
           ))}
         </div>
 
-        <div className="mt-10 lg:mt-14 grid grid-cols-2 gap-x-6 gap-3 xl:gap-y-8 sm:grid-cols-3 lg:flex lg:items-center lg:justify-between  ">
-          {data.logos.map((logo) => (
-            <div key={logo.alt} className="flex w-full   items-center justify-center">
-              <Image
-                src={logo.src}
-                alt={logo.alt}
-                width={logo.width}
-                height={logo.height}
-                className="w-full object-contain"
-              />
-            </div>
-          ))}
+        {/* Client logo slider, same as the home page clients section */}
+        <div className="mt-10 lg:mt-14">
+          <LogoSlider partnersData={data.logos} slidecount={5} imgheight="h-[72px] lg:h-[96px] 2xl:h-[124px]" />
         </div>
       </div>
     </section>
