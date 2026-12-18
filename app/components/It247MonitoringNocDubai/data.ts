@@ -517,7 +517,7 @@ export const it247MonitoringNocDubai: ManagedItPage = {
       heading: "Know About Problems\nBefore Your Users Do.",
       highlightLast: 7,
       text: "Short review of your environment · Written proposal with scope and priorities · Standalone service or part of your IT AMC",
-      button: { text: "Get a monitoring proposal", href: "#cb-name" },
+      // button: { text: "Get a monitoring proposal", href: "#cb-name" }, // Hidden: the form beside this section is the only action
       form: {
         title: "Request a Call Back",
         subtitle: "Tell us about your sites, servers and network. We will suggest what to monitor.",

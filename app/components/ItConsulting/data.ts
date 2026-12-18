@@ -493,7 +493,7 @@ export const itConsulting: ManagedItPage = {
       heading: "Make Your Next IT Decision\nWith a Clear Plan.",
       highlightLast: 4,
       text: "Free 30-minute discovery call · Senior consultant · Written, prioritised recommendations",
-      button: { text: "Book a free strategy session", href: "#cb-name" },
+      // button: { text: "Book a free strategy session", href: "#cb-name" }, // Hidden: the form beside this section is the only action
       form: {
         title: "Request a Call Back",
         subtitle: "Tell us about your business and the IT decision you are facing.",

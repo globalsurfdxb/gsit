@@ -15,8 +15,8 @@ export default function CallbackSection({ s }: { s: SectionOf<"callback"> }) {
           heading: s.heading,
           highlightLast: s.highlightLast,
           description: s.text,
-          cta: s.plain ? undefined : s.button.text,
-          ctaHref: s.button.href,
+          cta: s.plain ? undefined : s.button?.text,
+          ctaHref: s.button?.href,
           points: s.points,
         }}
         plain={s.plain}

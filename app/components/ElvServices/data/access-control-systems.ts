@@ -302,10 +302,11 @@ export const accessControlSystems: ElvPage = {
       highlightLast: 5,
       text: "Tell us about your layout, doorways, and vehicle gates. Our team will prepare a clear security proposal customized to your operational needs.",
       ticks: ["No-Cost Site Assessment", "One Provider, End to End", "As-Built Records at Handover", "Long-Term AMC Support"],
-      buttons: [
-        { text: "Book a Site Survey", href: "#quote" },
-        { text: "See How We Deploy", href: "#ac-steps" },
-      ],
+      // Hidden: the form beside this section is the only action
+      // buttons: [
+      //   { text: "Book a Site Survey", href: "#quote" },
+      //   { text: "See How We Deploy", href: "#ac-steps" },
+      // ],
       form: {
         title: "Request a Call Back",
         subtitle: "Tell us about your doors, floors and vehicle gates, and an engineer will plan your site survey.",

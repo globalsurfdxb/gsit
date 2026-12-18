@@ -94,7 +94,7 @@ export type Section =
       highlightLast: number;
       text: string;
       ticks: string[];
-      buttons: [Link, Link];
+      buttons?: [Link, Link?]; // optional: first is the filled main button, the second the white one; omit when the form is the only action
       form: CallbackFormData;
     }
   | (Base & { type: "faq"; items: { question: string; answer: string; links?: { text: string; href?: string }[] }[] });

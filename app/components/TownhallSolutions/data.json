@@ -853,10 +853,13 @@
       "Itemized System Scope",
       "Staff Training at Handover"
     ],
-    "cta": "Book a consultation",
-    "ctaHref": "mailto:hello@gs-it.ae",
-    "secondaryCta": "{phone}",
-    "secondaryCtaHref": "{phone_href}",
+    "//": "Book a consultation button hidden, the form beside this section is the only action; the phone button takes its place. Original values kept under the // keys below.",
+    "//cta": "Book a consultation",
+    "//ctaHref": "mailto:hello@gs-it.ae",
+    "//secondaryCta": "{phone}",
+    "//secondaryCtaHref": "{phone_href}",
+    "cta": "{phone}",
+    "ctaHref": "{phone_href}",
     "form": {
       "title": "Request a Call Back",
       "subtitle": "Let's discuss your townhall AV project",
