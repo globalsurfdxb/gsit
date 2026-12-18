@@ -2,7 +2,7 @@ import type { Metadata, Viewport } from "next";
 import Index from "@/app/components/CyberServices/Index";
 import { cyberMetadata, cyberJsonLd } from "@/app/components/CyberServices/metadata";
 import { fillPortfolio } from "@/app/components/common/fillPortfolio";
-import { SITE } from "@/app/components/common/site";
+import { SITE, canonicalUrl } from "@/app/components/common/site";
 import type { CyberPageData } from "@/app/components/CyberServices/types";
 import json from "@/app/components/CyberServices/data/privileged-access-management-dubai.json";
 
@@ -13,6 +13,7 @@ const s = data.seo;
 
 // The shared head tags, with the handoff's robots, og:locale, og:image:type, twitter:site and theme-color
 export const metadata: Metadata = {
+  alternates: { canonical: canonicalUrl("/privileged-access-management-dubai") },
   ...base,
   robots: "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
   openGraph: {

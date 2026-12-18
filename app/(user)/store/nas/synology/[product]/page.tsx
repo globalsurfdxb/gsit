@@ -3,7 +3,7 @@ import { notFound } from "next/navigation";
 import Index from "@/app/components/SynologyProduct/Index";
 import ProductJsonLd from "@/app/components/YealinkProduct/ProductJsonLd";
 import { synologyProducts } from "@/app/components/SynologyProduct/products";
-import { SITE } from "@/app/components/common/site";
+import { SITE, canonicalUrl } from "@/app/components/common/site";
 
 const BASE = `${SITE}/store/nas/synology`;
 
@@ -29,7 +29,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     return {
         title,
         description,
-        alternates: { canonical: url },
+        alternates: { canonical: canonicalUrl(url) },
         robots: { index: true, follow: true, "max-image-preview": "large" },
         openGraph: { type: "website", siteName: "GS IT", locale: "en_AE", url, title, description, images: [{ url: image, alt: data.name }] },
         twitter: { card: "summary_large_image", title, description, images: [image] },

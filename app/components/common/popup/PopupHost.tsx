@@ -81,7 +81,7 @@ export default function PopupHost() {
 
     const onClick = (e: MouseEvent) => {
       const el = (e.target as HTMLElement).closest<HTMLElement>(
-        '[data-popup], [data-enquiry], a[href="#enquire"]'
+        '[data-popup], [data-enquiry], a[href="#enquire"], a[href^="#popup-"]'
       );
       if (!el) return;
       e.preventDefault();
@@ -96,7 +96,8 @@ export default function PopupHost() {
           preset[name.charAt(0).toLowerCase() + name.slice(1)] = v;
         }
       }
-      open(el.dataset.popup ?? "enquiry", preset);
+      const hash = el.getAttribute("href")?.match(/^#popup-(.+)$/)?.[1];
+      open(el.dataset.popup ?? hash ?? "enquiry", preset);
     };
 
     const onEvent = (e: Event) => {

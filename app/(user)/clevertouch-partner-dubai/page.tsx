@@ -1,14 +1,14 @@
 import type { Metadata } from "next";
 import Index from "@/app/components/ClevertouchPartnerDubai/Index";
 import { seo, faqHeaderData } from "@/app/components/ClevertouchPartnerDubai/data";
-import { SITE } from "@/app/components/common/site";
+import { SITE, canonicalUrl } from "@/app/components/common/site";
 
 const URL = `${SITE}/clevertouch-partner-dubai`;
 
 export const metadata: Metadata = {
     title: seo.title,
     description: seo.description,
-    alternates: { canonical: URL },
+    alternates: { canonical: canonicalUrl(URL) },
     robots: { index: true, follow: true },
     openGraph: {
         type: "website",

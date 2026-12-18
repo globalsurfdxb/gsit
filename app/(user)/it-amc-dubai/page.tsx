@@ -7,7 +7,7 @@ import {
     seeITData,
     videoData,
 } from "../../components/ItAmcDubai/data";
-import { SITE } from "../../components/common/site";
+import { SITE, canonicalUrl } from "../../components/common/site";
 import { footerData } from "@/public/data/data";
 
 const pageUrl = `${SITE}/it-amc-dubai`;
@@ -17,6 +17,7 @@ const socialImage = {
 };
 
 export const metadata: Metadata = {
+    alternates: { canonical: canonicalUrl("/it-amc-dubai") },
     metadataBase: new URL(SITE),
     title: "IT AMC Services in Dubai | IT Annual Maintenance Contract | GS IT",
     description:

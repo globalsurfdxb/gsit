@@ -2,14 +2,14 @@ import type { Metadata } from "next";
 import Index from "@/app/components/ContactUs/Index";
 import { seo, PAGE_PATH, socials } from "@/app/components/ContactUs/data";
 import { contactData } from "@/app/components/common/data";
-import { SITE } from "@/app/components/common/site";
+import { SITE, canonicalUrl } from "@/app/components/common/site";
 
 const URL = `${SITE}${PAGE_PATH}`;
 
 export const metadata: Metadata = {
     title: seo.title,
     description: seo.description,
-    alternates: { canonical: URL },
+    alternates: { canonical: canonicalUrl(URL) },
     openGraph: { type: "website", siteName: "GS IT", locale: "en_AE", url: URL, title: seo.title, description: seo.description },
 };
 

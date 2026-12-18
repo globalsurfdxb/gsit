@@ -2,11 +2,12 @@ import type { Metadata } from "next";
 import Index from "@/app/components/SynchronizedDataStorage/Index";
 import { faqData, seo } from "@/app/components/SynchronizedDataStorage/data";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
+import { canonicalUrl } from "@/app/components/common/site";
 
 export const metadata: Metadata = {
   title: seo.title,
   description: seo.description,
-  alternates: { canonical: seo.url },
+  alternates: { canonical: canonicalUrl(seo.url) },
   openGraph: { type: "website", siteName: "GS IT", url: seo.url, title: seo.ogTitle, description: seo.ogDescription, images: [seo.image] },
   twitter: { card: "summary_large_image" },
 };

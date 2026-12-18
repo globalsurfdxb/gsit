@@ -3,7 +3,7 @@ import { notFound } from "next/navigation";
 import Index from "@/app/components/CiscoProduct/Index";
 import ProductJsonLd from "@/app/components/YealinkProduct/ProductJsonLd";
 import { maxhubInteractiveProducts } from "@/app/components/MaxhubProduct/products/interactive-display-index";
-import { SITE } from "@/app/components/common/site";
+import { SITE, canonicalUrl } from "@/app/components/common/site";
 
 const BASE = `${SITE}/store/interactive-displays/maxhub`;
 
@@ -26,7 +26,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     return {
         title: data.seo.title,
         description: data.seo.description,
-        alternates: { canonical: url },
+        alternates: { canonical: canonicalUrl(url) },
         openGraph: {
             type: "website",
             siteName: "GS IT",

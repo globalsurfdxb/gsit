@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { SITE } from "@/app/components/common/site";
+import { SITE, canonicalUrl } from "@/app/components/common/site";
 import type { CyberSolutionPage } from "./types";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
 
@@ -12,7 +12,7 @@ export const solutionMetadata = (page: CyberSolutionPage): Metadata => {
     title: s.title,
     description: s.description,
     robots: s.robots,
-    alternates: { canonical: url },
+    alternates: { canonical: canonicalUrl(url) },
     openGraph: {
       type: "website",
       siteName: s.ogSiteName,
