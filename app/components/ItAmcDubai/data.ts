@@ -1127,13 +1127,13 @@ export const relatedServicesHeaderData = {
     {
       icon: "ShieldCheck",
       title: "Cybersecurity Solutions",
-      href: "/cyber-security-solutions-dubai",
+      href: "/cyber-security",
       featured: false,
     },
     {
       icon: "LaptopMinimalCheck",
       title: "IT Infrastructure",
-      href: "/services/it-infrastructure",
+      href: "/it-infrastructure",
       featured: false,
     },
     {
