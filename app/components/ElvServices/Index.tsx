@@ -65,10 +65,10 @@ function Block({ s }: { s: Section }) {
               highlightLast: s.highlightLast,
               description: s.text,
               points: s.ticks,
-              cta: s.buttons[0].text,
-              ctaHref: s.buttons[0].href,
-              secondaryCta: s.buttons[1].text,
-              secondaryCtaHref: s.buttons[1].href,
+              cta: s.buttons?.[0].text,
+              ctaHref: s.buttons?.[0].href,
+              secondaryCta: s.buttons?.[1]?.text,
+              secondaryCtaHref: s.buttons?.[1]?.href,
             }}
             form={s.form}
             formKey="elv_callback"

@@ -264,10 +264,11 @@ export const aiVideoAnalyticsAnpr: ElvPage = {
       highlightLast: 4,
       text: "Tell us about your gates, perimeter and existing cameras, and we’ll test analytics on your own footage first.",
       ticks: ["Footage Test Before Any Quote", "Cameras Placed for Real Read Rates", "Rules Tuned on Your Site", "AMC Support After Handover"],
-      buttons: [
-        { text: "Book a Site Survey", href: "#quote" },
-        { text: "See How We Deploy", href: "#ac-steps" },
-      ],
+      // Hidden: the form beside this section is the only action
+      // buttons: [
+      //   { text: "Book a Site Survey", href: "#quote" },
+      //   { text: "See How We Deploy", href: "#ac-steps" },
+      // ],
       form: {
         title: "Request a Call Back",
         subtitle: "Share a few details about your site and cameras, and an engineer will plan your footage test.",
