@@ -137,6 +137,15 @@ export default function Header() {
       const currentY = window.scrollY;
       setScrolled(currentY > 10);
 
+      // Near the top the header is always shown — checked before the pinned
+      // state so a programmatic scroll to the top (back-to-top button) ends
+      // with the header visible instead of stuck hidden.
+      if (currentY < REVEAL_AFTER) {
+        setHidden(false);
+        lastScrollY.current = currentY;
+        return;
+      }
+
       // An anchor/CTA-triggered scroll is in flight — force the header
       // out of view so the target lands flush at the top, unobstructed.
       if (isHeaderPinned.current) {
@@ -145,7 +154,7 @@ export default function Header() {
         return;
       }
 
-      if (mobileOpen || menu || currentY < REVEAL_AFTER) {
+      if (mobileOpen || menu) {
         setHidden(false);
         lastScrollY.current = currentY;
         return;
