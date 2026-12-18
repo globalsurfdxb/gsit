@@ -391,7 +391,7 @@ export const data: EnvPageData = {
             "text": "Cameras must record at least 1080p. Footage is kept 31 days at 10 fps or more, 90 days for gold & jewelry, and 75 days for ATMs."
           },
           "button": {
-            "text": "Explore SIRA CCTV Services",
+            "text": "Explore  <uppercase>SIRA CCTV</uppercase> Services",
             "href": "/cctv-solutions"
           }
         },
@@ -410,7 +410,7 @@ export const data: EnvPageData = {
             "text": "Our CCTV maintenance contract covers scheduled visits, recording and storage checks and repairs, with 24/7 remote support and on-demand site visits."
           },
           "button": {
-            "text": "Explore CCTV Maintenance",
+            "text": "Explore <uppercase>CCTV</uppercase> Maintenance",
             "href": "/cctv-amc-services-dubai"
           },
           "dark": true

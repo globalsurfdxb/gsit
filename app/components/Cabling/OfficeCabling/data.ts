@@ -326,7 +326,7 @@ const testimonials: TestimonialItem[] = [
 const whyChoose: WhyChooseSectionData = {
   header: {
     tag: "Why GS IT",
-    heading: "Trusted by\n1,500+ Dubai Businesses",
+    heading: "Trusted by\n1,500+ UAE Businesses",
     highlightLast: 3,
     subhead:
       "Offices across Dubai use GS IT for cabling, networks and ongoing IT support.",

@@ -265,10 +265,11 @@ export const visitorManagementSystem: ElvPage = {
       highlightLast: 3,
       text: "Tell us how many visitors, couriers and contractors arrive each day, and we’ll plan the check-in flow with you.",
       ticks: ["Reception Walkthrough Before Any Quote", "Software Matched to Your Visitor Volume", "Tested With Your Access Control", "AMC Support After Handover"],
-      buttons: [
-        { text: "Book a Site Survey", href: "#quote" },
-        { text: "See How We Deploy", href: "#ac-steps" },
-      ],
+      // Hidden: the form beside this section is the only action
+      // buttons: [
+      //   { text: "Book a Site Survey", href: "#quote" },
+      //   { text: "See How We Deploy", href: "#ac-steps" },
+      // ],
       form: {
         title: "Request a Call Back",
         subtitle: "Share a few details about your reception, and an engineer will plan your walkthrough.",

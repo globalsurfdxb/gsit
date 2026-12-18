@@ -1,4 +1,4 @@
-import Link from "next/link";
+import CustomButton from "@/app/components/common/CustomButton";
 import LogoSlider from "@/app/components/common/LogoSlider";
 import SectionHeader from "@/app/components/common/Heading/SectionHeader";
 import SectionTag from "@/app/components/common/SectionTag";
@@ -50,13 +50,15 @@ export default function ApproachSection({
               <SectionHeader data={data} variant={variant} subtitleClass={subtitleClass} />
             </div>
 
-            <Link
-              href={data.button.href}
-              className="mt-52 flex w-full md:w-fit h-[58px] items-center justify-center gap-3 rounded-full bg-primary px-8 text-[16px] lg:text-[18px] text-white shadow-[0px_8px_16px_0px_#0000001a] transition-opacity hover:opacity-90"
-            >
-              {data.button.text}
-              <LucideIcon name="ArrowRight" className="w-5 h-5" strokeWidth={1.5} />
-            </Link>
+            <div className="mt-52">
+              <CustomButton
+                text={data.button.text}
+                href={data.button.href}
+                icon="/assets/images/icons/fullarrow.svg"
+                bgButton="bg-primary"
+                dark
+              />
+            </div>
           </div>
 
           {/* Right: approach points */}

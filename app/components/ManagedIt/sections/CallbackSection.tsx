@@ -1,10 +1,8 @@
 import FooterCtaWithForm from "@/app/components/common/Banner/FooterCtaWithForm";
-import { footerData } from "@/public/data/data";
+import TalkFirstLine from "@/app/components/common/Banner/TalkFirstLine";
 import type { SectionOf } from "./pick";
 
 export default function CallbackSection({ s }: { s: SectionOf<"callback"> }) {
-  const phone = footerData.contact.phone;
-  const email = footerData.contact.email;
   return (
     <div id={s.id} className="scroll-mt-8" style={{ "--cta-ratio": s.mobileImage ? (s.mobileImageRatio ?? s.imageRatio) : s.imageRatio } as React.CSSProperties}>
       <FooterCtaWithForm
@@ -15,24 +13,12 @@ export default function CallbackSection({ s }: { s: SectionOf<"callback"> }) {
           heading: s.heading,
           highlightLast: s.highlightLast,
           description: s.text,
-          cta: s.plain ? undefined : s.button.text,
-          ctaHref: s.button.href,
+          cta: s.plain ? undefined : s.button?.text,
+          ctaHref: s.button?.href,
           points: s.points,
         }}
         plain={s.plain}
-        extra={s.plain ? undefined : (
-          <p>
-            Prefer to talk first? Call{" "}
-            <a href={`tel:${phone.replace(/\s/g, "")}`} className="text-primary hover:underline">
-              {phone}
-            </a>{" "}
-            or email{" "}
-            <a href={`mailto:${email}`} className="text-primary hover:underline">
-              {email}
-            </a>
-            .
-          </p>
-        )}
+        extra={s.plain ? undefined : <TalkFirstLine />}
         form={s.form}
         formKey="managed_it_callback"
         descclass="max-w-[60ch]"

@@ -8,7 +8,7 @@
     "mobbanner": "/assets/images/ballroom/22.jpeg",
     "buttons": [
       { "text": "Plan your room layouts", "icon": "ArrowRight", "hoverScroll": true, "bgButton": "bg-primary", "dark": true, "href": "#combine" },
-      { "text": "Talk to AV experts", "icon": "ArrowRight", "bgButton": "bg-white", "dark": false, "href": "#contact" }
+      { "text": "Talk to <uppercase>AV</uppercase> experts", "icon": "ArrowRight", "bgButton": "bg-white", "dark": false, "href": "#contact" }
     ], 
      "points": [
        { "value": "{years}+ years", "desc": "Delivering AV & IT solutions in the UAE" },

@@ -455,7 +455,7 @@ export const onCallItSupport: ManagedItPage = {
       heading: "Need IT Help Now? Raise a Request.",
       highlightLast: 7,
       text: "Issue reviewed by an engineer · Cost approved before work · After-hours help on request · Written cause and fix summary",
-      button: { text: "Raise a request", href: "#cb-name" },
+      // button: { text: "Raise a request", href: "#cb-name" }, // Hidden: the form beside this section is the only action
       form: {
         title: "Request a Call Back",
         subtitle: "Tell us what stopped working and who is affected",

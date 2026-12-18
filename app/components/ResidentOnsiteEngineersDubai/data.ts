@@ -495,7 +495,7 @@ export const residentOnsiteEngineers: ManagedItPage = {
       heading: "Need an Engineer On Site? Let's Scope It.",
       highlightLast: 3,
       text: "Tell us about your environment and business days. We will scope the right engineer and model, and get them on site backed by the full team from day one.",
-      button: { text: "Get a proposal", href: "#get-a-quote" },
+      // button: { text: "Get a proposal", href: "#get-a-quote" }, // Hidden: the form beside this section is the only action
       form: {
         title: "Request a Call Back",
         subtitle: "Tell us about your sites, users and business days",

@@ -434,7 +434,7 @@ export const data: EnvPageData = {
             "text": "The Preventive Systems Manual sets the minimum standard, and a SIRA NOC is needed before the building completion certificate is issued."
           },
           "button": {
-            "text": "Explore SIRA CCTV Services",
+            "text": "Explore  <uppercase>SIRA CCTV</uppercase> Services",
             "href": "/cctv-solutions"
           }
         },
@@ -453,7 +453,7 @@ export const data: EnvPageData = {
             "text": "SIRA requires an active maintenance contract. Ours covers scheduled visits, recording checks and repairs, with 24/7 support from our Dubai team."
           },
           "button": {
-            "text": "Explore CCTV Maintenance",
+            "text": "Explore <uppercase>CCTV</uppercase> Maintenance",
             "href": "/cctv-amc-services-dubai"
           },
           "dark": true

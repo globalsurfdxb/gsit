@@ -475,7 +475,7 @@ export const itOutsourcingDubai: ManagedItPage = {
       heading: "Hand Over the IT.\nKeep Full Visibility.",
       highlightLast: 3,
       text: "IT assessment · Written proposal with scope, service levels and transition plan · Fully managed, co-managed or project-based",
-      button: { text: "Get an outsourcing proposal", href: "#cb-name" },
+      // button: { text: "Get an outsourcing proposal", href: "#cb-name" }, // Hidden: the form beside this section is the only action
       form: {
         title: "Request a Call Back",
         subtitle: "Tell us about your users, sites and current IT setup.",

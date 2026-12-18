@@ -37,7 +37,7 @@ export const office = {
   heading: "Visit our",
   highlight: "Dubai office",
    
-  mapEmbed: `https://www.google.com/maps?q=${encodeURIComponent(MAP_QUERY)}&output=embed`,
+  mapEmbed: `https://www.google.com/maps?q=${encodeURIComponent(MAP_QUERY)}&z=18&output=embed`,
   address: ["901, SIT Tower, Dubai Silicon Oasis", "P.O. Box 13653, Dubai, UAE. Visiting? Call ahead so the right specialist is free to meet you."],
   stats: [
     { value: `${portfolioData.google_score}/5`, label: "Google rating", google: true },

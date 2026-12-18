@@ -92,7 +92,7 @@ export type Section =
         heading: string;
         highlightLast: number;
         text: string;
-        button: Link;
+        button?: Link; // omit when the form beside it is the only action
         form: CallbackFormData;
       }
     >;

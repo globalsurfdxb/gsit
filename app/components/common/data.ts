@@ -103,7 +103,7 @@ export const ClienteleData = [
 export const testimonialsData = {
   Header: {
     tag: "Client Reviews",
-    heading: "Trusted by \n 1,500+ Dubai Businesses",
+    heading: "Trusted by \n 1,500+ UAE Businesses",
     highlightLast: 3,
   },
   review: [

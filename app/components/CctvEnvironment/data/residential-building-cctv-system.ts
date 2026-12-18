@@ -436,7 +436,7 @@ export const data: EnvPageData = {
             "text": "Recorders must restart automatically after a power cut, and wireless links need SIRA’s prior approval."
           },
           "button": {
-            "text": "Explore SIRA CCTV Services",
+            "text": "Explore  <uppercase>SIRA CCTV</uppercase> Services",
             "href": "/cctv-solutions"
           }
         },
@@ -455,7 +455,7 @@ export const data: EnvPageData = {
             "text": "SIRA requires an annual maintenance contract with at least four preventive visits a year by SIRA-licensed technicians. Our CCTV AMC covers them, plus repairs and 24/7 remote support."
           },
           "button": {
-            "text": "Explore CCTV Maintenance",
+            "text": "Explore <uppercase>CCTV</uppercase> Maintenance",
             "href": "/cctv-amc-services-dubai"
           },
           "dark": true
