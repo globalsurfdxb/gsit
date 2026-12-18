@@ -19,7 +19,7 @@ const Index = () => (
   <>
     <Banner bannerData={bannerData} descstyle="max-w-[56ch]" padding={'pt-[280px]   pb-4 md:py-[82px]  lg:py-[80px] 2xl:py-[128px]  3xl:py-[145.5px]'} />
    <TechPartner headerData={partnersHeaderData} variant={'subtitle'} logo={TechnologyAlliancesData} />
-   <WhatweOffer data={offerData} gridcount='4' variant={'subtitleBorder'} subtitleClass='max-w-[120ch]' />
+   <WhatweOffer sectionId="what-we-offer" data={offerData} gridcount='4' variant={'subtitleBorder'} subtitleClass='max-w-[120ch]' />
     <OverviewGrid data={elvOverviewData as OverviewData} variant={'subtitle'} subtitleClass="max-w-[133ch]" />
     <TheDifference competitorData={differenceData} variant={'subtitleBorder'} subtitleClass='' />
     <BusinessImpact sectionData={BusinessImpactData} variant={'subtitleBorder'} subtitleClass='max-w-[128ch]' classheight="min-h-[196px] lg:min-h-[251px]" />

@@ -172,7 +172,7 @@ export const pageData: BrandPartnerPageData = {
     ],
     related: {
       text: "Planning a wider AV project? See our audio video solutions in Dubai.",
-      links: [{ text: "audio video solutions in Dubai", href: "/av-solutions" }],
+      links: [{ text: "audio video solutions in Dubai", href: "/audio-video-solutions" }],
     },
   },
 

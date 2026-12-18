@@ -6,7 +6,7 @@ export const ROBOTS = "index, follow, max-image-preview:large, max-snippet:-1, m
 export const SITE_NAME = "GS IT - IT Solutions Company Dubai";
 
 // Home › Cybersecurity › page
-export const CRUMBS = (page: string): CrumbItem[] => [{ label: "Home", href: "/" }, { label: "Cybersecurity", href: "/cyber-security" }, { label: page }];
+export const CRUMBS = (page: string): CrumbItem[] => [{ label: "Home", href: "/" }, { label: "Cybersecurity", href: "/cyber-security-solutions-dubai" }, { label: page }];
 
 // "Trusted By" strip
 export const CLIENT_LOGOS = [

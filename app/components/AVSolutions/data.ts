@@ -20,7 +20,7 @@ export const bannerData = {
       icon: "/assets/images/icons/fullarrow.svg",
       bgButton: "bg-primary",
       dark: true,
-      href: "/",
+      href: "#our-av-solutions",
     },
     {
       text: "Get a consultation",
@@ -102,7 +102,7 @@ export const solutionstitleData = {
         titleLine2: "",
         description: "Panels and software to book and manage meeting spaces.",
         image: "/assets/images/avsolution/meeting-room6.jpeg",
-        url: "/yealink-room-scheduling",
+        url: "/room-booking-scheduling-solutions-dubai",
         highlighted: false,
       },
     ],
@@ -364,7 +364,7 @@ export const AvProfessionalSolutionsData = {
   tag: "AV Professional Services",
   heading: "AV Professional Solutions that \n Elevate Engagement",
   subhead:
-    "Expert <a href='/av-consulting-design' class='font-medium no-underline text-primary transition-colors duration-200 hover:text-[#4578FF]'>AV consulting</a> and professional services to assess requirements, design customized solutions, manage implementation, and provide ongoing support for reliable, high-performing commercial audio visual solutions.",
+    "Expert AV consulting and professional services to assess requirements, design customized solutions, manage implementation, and provide ongoing support for reliable, high-performing commercial audio visual solutions.",
   highlightLast: 2,
   items: [
     {
@@ -404,8 +404,8 @@ export const AvProfessionalSolutionsData = {
 export const CompetitorData = {
   tag: "Competitor Comparison",
   heading: "Why GS IT vs Other AV \n Companies in Dubai? ",
-  highlightLast: 7, 
-  highlight_first:true,
+  highlightLast: 3, 
+  highlight_first:false,
   subhead: "When evaluating audio visual companies in Dubai, GS IT stands apart with a structured, space-specific and fully integrated approach. We go beyond a general solutions listing and design each environment around how it will be used.",
   headers : {
     scenario: "Scenario",

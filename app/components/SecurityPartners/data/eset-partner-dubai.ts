@@ -16,7 +16,7 @@ export const esetPartnerDubai: SecurityPartnerData = {
   },
   bannerData: {
     crumbs: [
-      { label: "Cyber Security", href: "/cyber-security" },
+      { label: "Cyber Security", href: "/cyber-security-solutions-dubai" },
       { label: "ESET Partner" },
     ],
     tag: "ESET Partner in Dubai",
@@ -219,7 +219,7 @@ export const esetPartnerDubai: SecurityPartnerData = {
     related: {
       text: "Need more than ESET? See our cyber security services in Dubai.",
       links: [
-        { text: "cyber security services in Dubai", href: "/cyber-security" },
+        { text: "cyber security services in Dubai", href: "/cyber-security-solutions-dubai" },
       ],
     },
   },

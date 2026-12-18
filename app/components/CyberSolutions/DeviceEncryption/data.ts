@@ -606,7 +606,7 @@ export const deviceEncryption: CyberSolutionPage = {
           "@type": "ListItem",
           position: 2,
           name: "Cybersecurity",
-          item: `${SITE}/cyber-security`,
+          item: `${SITE}/cyber-security-solutions-dubai`,
         },
         { "@type": "ListItem", position: 3, name: NAME, item: URL },
       ],

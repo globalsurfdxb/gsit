@@ -1,5 +1,6 @@
 import { portfolioFormatted } from "@/app/components/common/data";
   import { portfolioData } from "../common/data";
+import { li } from "framer-motion/client";
 export const bannerData = {
   tag: "PHYSICAL SECURITY & ELV SOLUTIONS DUBAI, UAE · SINCE 2013  ",
   heading: "Safeguard Your Business with  \n Advanced ELV & Security Systems ",
@@ -14,14 +15,14 @@ export const bannerData = {
       icon: "/assets/images/icons/fullarrow.svg",
       bgButton: "bg-primary",
       dark: true,
-      href: "/",
+      href: "#what-we-offer",
     },
     { 
       text: "Book an <uppercase> ELV </uppercase> consultation",
       icon: "/assets/images/icons/fullarrow.svg",
       bgButton: "bg-white",
       dark: false,
-      href: "/",
+      href: "/contact-it-services-dubai",
     },
   ],
 };   
@@ -271,6 +272,7 @@ cta:{
   description:`Trusted by ${portfolioFormatted.clients}+ clients, our team adapts systems to the requirements of your industry.`,
   button:"Let's Connect",
   background:"bg-[#F5F9FC]",
+  href:"/contact-it-services-dubai"
   
 }
 };
@@ -322,7 +324,7 @@ export const partnersHeaderData = {
   {
     "title": "AMC & Preventive Maintenance",
     "description": "Scheduled inspections, software updates, fault diagnosis, and emergency callouts keep your ELV systems reliable and compliant long after handover.",
-   "url":"#"}
+   "url":"/it-amc-dubai"}
 ]
 }; 
  export const techlogoData = [
@@ -584,7 +586,7 @@ export const workData = {
     "number": "06",
     "title": "Ongoing AMC Support ",
     "description": "Annual contracts cover routine system updates, device testing, and hardware care. ",
-    "url":"#"
+    "url":"/it-amc-dubai"
   }, 
 ], 
 };
@@ -595,6 +597,7 @@ export const recomData = {
   heading: "Need help choosing the right ELV and \n security systems in Dubai? ",
   highlightLast: 4,
   cta: "Book a site survey",
+  ctaHref: "/contact-it-services-dubai",
   points:['Free Initial Consultation','Clear Recommendation','Transparent Pricing','Fast Turnaround'  ]
 }; 
 // data/faqData.ts

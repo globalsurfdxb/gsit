@@ -5,7 +5,7 @@ import { seo } from "@/app/components/AVSolutions/seo";
 import { canonicalUrl } from "@/app/components/common/site";
 
 export const metadata: Metadata = {
-    alternates: { canonical: canonicalUrl("/av-solutions") },
+    alternates: { canonical: canonicalUrl("/audio-video-solutions") },
     title: seo.title,
     description: seo.description,
     openGraph: {

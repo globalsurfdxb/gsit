@@ -108,6 +108,8 @@ const nextConfig: NextConfig = {
         ["/structured-handover-it-amc", "/switching-it-amc-provider-dubai"],
 
         ["/acronis-data-backup", "/acronis-advanced-backup"],
+        ["/cyber-security", "/cyber-security-solutions-dubai"],
+        ["/av-solutions", "/audio-video-solutions"],
 
 
       ].map(([source, destination]) => ({
