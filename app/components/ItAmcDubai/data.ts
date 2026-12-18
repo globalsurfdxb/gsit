@@ -1298,8 +1298,7 @@ export const teamAccreditationData = {
     {
       id: "av-engineers",
       title: "AV Engineers",
-      description:
-        "<a href='/meeting-room-solutions' class='font-medium text-primary hover:opacity-80'>Meeting rooms</a>, displays and <a href='/video-conferencing-solutions' class='font-medium text-primary underline underline-offset-2 hover:opacity-80'>conferencing</a>",
+      description:"Meeting rooms, displays and conferencing",
       icon:"/assets/images/itamc/engineers/av-engineer.svg"
     },
     {
