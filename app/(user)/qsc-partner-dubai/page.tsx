@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Index from "@/app/components/QscPartnerDubai/Index";
 import { seo, faqHeaderData } from "@/app/components/QscPartnerDubai/data";
 import { contactData } from "@/app/components/common/data";
-import { SITE } from "@/app/components/common/site";
+import { SITE, canonicalUrl } from "@/app/components/common/site";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
 
 const URL = `${SITE}${seo.url}`;
@@ -11,7 +11,7 @@ const ogImage = { url: `${SITE}${seo.image}`, width: 2700, height: 1000, alt: se
 export const metadata: Metadata = {
     title: seo.title,
     description: seo.description,
-    alternates: { canonical: URL },
+    alternates: { canonical: canonicalUrl(URL) },
     robots: { index: true, follow: true, "max-image-preview": "large" },
     openGraph: {
         type: "website",

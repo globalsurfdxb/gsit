@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { resolveSlug } from "./resolveSlug";
 import SectionRenderer from "./SectionRenderer";
+import { canonicalUrl } from "@/app/components/common/site";
 
 interface PageProps {
   params: Promise<{ slug: string }>;
@@ -17,6 +18,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   return {
     title: seo.metaTitle || service.name,
     description: seo.metaDescription,
+    alternates: { canonical: canonicalUrl(`/${slug}`) },
     openGraph: {
       title: seo.ogTitle || seo.metaTitle || service.name,
       description: seo.ogDescription || seo.metaDescription,

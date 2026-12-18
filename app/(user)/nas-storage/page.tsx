@@ -1,4 +1,10 @@
+import type { Metadata } from "next";
 import Index from "../../components/NasStorage/Index";
+import { canonicalUrl } from "@/app/components/common/site";
+
+export const metadata: Metadata = {
+  alternates: { canonical: canonicalUrl("/nas-storage") },
+};
 
 const page = async () => {
     return <Index />;

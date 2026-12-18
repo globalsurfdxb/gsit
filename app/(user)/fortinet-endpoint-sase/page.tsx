@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Index from "@/app/components/FortinetEndpointSase/Index";
 import { seo, faqHeaderData } from "@/app/components/FortinetEndpointSase/data";
-import { SITE } from "@/app/components/common/site";
+import { SITE, canonicalUrl } from "@/app/components/common/site";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
 
 const URL = `${SITE}/fortinet-endpoint-sase`;
@@ -9,7 +9,7 @@ const URL = `${SITE}/fortinet-endpoint-sase`;
 export const metadata: Metadata = {
     title: seo.title,
     description: seo.description,
-    alternates: { canonical: URL },
+    alternates: { canonical: canonicalUrl(URL) },
     openGraph: {
         type: "website",
         siteName: "GS IT",

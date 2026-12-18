@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Index from "@/app/components/BoseProfessionalPartnerDubai/Index";
 import { seo, faqHeaderData } from "@/app/components/BoseProfessionalPartnerDubai/data";
-import { SITE } from "@/app/components/common/site";
+import { SITE, canonicalUrl } from "@/app/components/common/site";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
 
 const URL = `${SITE}/bose-professional-partner-dubai`;
@@ -9,7 +9,7 @@ const URL = `${SITE}/bose-professional-partner-dubai`;
 export const metadata: Metadata = {
     title: seo.title,
     description: seo.description,
-    alternates: { canonical: URL },
+    alternates: { canonical: canonicalUrl(URL) },
     openGraph: {
         type: "website",
         siteName: "GS IT",

@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import Index from "@/app/components/YealinkProduct/Index";
 import ProductJsonLd from "@/app/components/YealinkProduct/ProductJsonLd";
 import { presentationProducts } from "@/app/components/YealinkProduct/products/wireless-presentation";
+import { canonicalUrl } from "@/app/components/common/site";
 
 interface PageProps {
     params: Promise<{ product: string }>;
@@ -19,7 +20,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     const { product } = await params;
     const data = presentationProducts[product];
     if (!data) return {};
-    return { title: data.seo.title, description: data.seo.description };
+    return { title: data.seo.title, description: data.seo.description, alternates: { canonical: canonicalUrl(`/store/yealink-wireless-presentation-system/${product}`) } };
 }
 
 const page = async ({ params }: PageProps) => {

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Index from "@/app/components/HpPolyPhones/Index";
 import { seo, faqHeaderData, itemList, PAGE_PATH } from "@/app/components/HpPolyPhones/data";
-import { SITE } from "@/app/components/common/site";
+import { SITE, canonicalUrl } from "@/app/components/common/site";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
 
 const URL = `${SITE}${PAGE_PATH}`;
@@ -10,7 +10,7 @@ const IMAGE = `${SITE}${seo.image}`;
 export const metadata: Metadata = {
     title: seo.title,
     description: seo.description,
-    alternates: { canonical: URL },
+    alternates: { canonical: canonicalUrl(URL) },
     openGraph: {
         type: "website",
         siteName: "GS IT",

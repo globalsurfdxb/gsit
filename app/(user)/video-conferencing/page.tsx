@@ -1,8 +1,10 @@
 import type { Metadata } from "next";
 import Index from "../../components/VideoConferencing/Index";
 import { faqHeaderData, seo } from "@/app/components/VideoConferencing/data";
+import { canonicalUrl } from "@/app/components/common/site";
 
 export const metadata: Metadata = {
+    alternates: { canonical: canonicalUrl("/video-conferencing") },
     title: seo.title,
     description: seo.description,
     openGraph: {

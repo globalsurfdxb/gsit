@@ -1,7 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import Index from "@/app/components/CyberSolutions/DeviceEncryption/Index";
 import { solutionMetadata } from "@/app/components/CyberSolutions/seo";
-import { SITE } from "@/app/components/common/site";
+import { SITE, canonicalUrl } from "@/app/components/common/site";
 import { deviceEncryption as data } from "@/app/components/CyberSolutions/DeviceEncryption/data";
 
 const base = solutionMetadata(data);
@@ -9,6 +9,7 @@ const s = data.seo;
 
 // The shared head tags plus three from the handoff's <head>: og:image:type, twitter:site and theme-color
 export const metadata: Metadata = {
+  alternates: { canonical: canonicalUrl("/device-encryption") },
   ...base,
   openGraph: {
     ...base.openGraph,

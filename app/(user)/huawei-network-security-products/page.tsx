@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Index from "@/app/components/HuaweiSecurity/Index";
 import { seo, faqHeaderData } from "@/app/components/HuaweiSecurity/data";
-import { SITE } from "@/app/components/common/site";
+import { SITE, canonicalUrl } from "@/app/components/common/site";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
 
 const URL = `${SITE}/huawei-network-security-products`;
@@ -10,7 +10,7 @@ const ogImage = { url: `${SITE}${seo.image}`, width: 1200, height: 630, alt: seo
 export const metadata: Metadata = {
     title: seo.title,
     description: seo.description,
-    alternates: { canonical: URL },
+    alternates: { canonical: canonicalUrl(URL) },
     robots: { index: true, follow: true, "max-image-preview": "large" },
     openGraph: {
         type: "website",

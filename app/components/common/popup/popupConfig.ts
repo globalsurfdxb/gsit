@@ -17,31 +17,37 @@ export type PopupConfig = {
   fields: PopupField[];
 };
 
+const enquiry: PopupConfig = {
+  title: "Let’s talk",
+  description: "Please provide your details below, and we will get in touch with you shortly.",
+  submitLabel: "Submit",
+  submitUrl: "/api/lets-talk", // TODO: your existing form handler
+  successMessage: "Thank you. We have received your details and will be in touch shortly.",
+  fields: [
+    {
+      name: "interest",
+      label: "I’m interested in",
+      type: "select",
+      options: [
+        "Acronis Advanced Email Security",
+        "Fully managed Acronis",
+        "Acronis licensing / co-managed",
+        "Backup health review",
+      ],
+    },
+    { name: "name", label: "Name", type: "text", required: true, half: true },
+    { name: "email", label: "Email", type: "email", required: true, half: true },
+    { name: "phone", label: "Phone", type: "tel", required: true, half: true },
+    { name: "company", label: "Company name", type: "text", half: true },
+  ],
+};
+
+// Open one with a link to "#enquire" (the enquiry popup) or "#popup-<id>", e.g. "#popup-quote".
 export const popups: Record<string, PopupConfig> = {
-  enquiry: {
-    title: "Let’s talk",
-    description: "Please provide your details below, and we will get in touch with you shortly.",
-    submitLabel: "Submit",
-    submitUrl: "/api/lets-talk", // TODO: your existing form handler
-    successMessage: "Thank you. We have received your details and will be in touch shortly.",
-    fields: [
-      {
-        name: "interest",
-        label: "I’m interested in",
-        type: "select",
-        options: [
-          "Acronis Advanced Email Security",
-          "Fully managed Acronis",
-          "Acronis licensing / co-managed",
-          "Backup health review",
-        ],
-      },
-      { name: "name", label: "Name", type: "text", required: true, half: true },
-      { name: "email", label: "Email", type: "email", required: true, half: true },
-      { name: "phone", label: "Phone", type: "tel", required: true, half: true },
-      { name: "company", label: "Company name", type: "text", half: true },
-    ],
-  },
+  enquiry,
+
+  // Same as the enquiry popup without the "I'm interested in" (Acronis) field: IT AMC plan buttons
+  quote: { ...enquiry, fields: enquiry.fields.filter((f) => f.name !== "interest") },
 
   // Example of a second popup with different inputs:
   // brochure: {

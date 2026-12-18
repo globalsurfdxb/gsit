@@ -2,13 +2,14 @@ import { contactData, portfolioData } from "@/app/components/common/data";
 import type { Metadata } from "next";
 import Index from "@/app/components/ImmersiveRoomSolutions/Index";
 import immersiveRoomData from "@/app/components/ImmersiveRoomSolutions/data.json";
-import { SITE } from "@/app/components/common/site";
+import { SITE, canonicalUrl } from "@/app/components/common/site";
 
 const pageUrl = `${SITE}/immersive-room-solutions`;
 const ogImage =
     "/assets/images/immersive-room/20.jpeg";
 
 export const metadata: Metadata = {
+    alternates: { canonical: canonicalUrl("/immersive-room-solutions") },
     title: "Immersive Room Solutions in Dubai | GS IT",
     description:
         "GS IT designs and delivers immersive room solutions in Dubai, integrating advanced displays, audio-visual systems and interactive technologies. Transform your space. Get a quote.",

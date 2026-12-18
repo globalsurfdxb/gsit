@@ -280,7 +280,7 @@ export default function BannerMain({
             height={900}
             sizes="(max-width: 767px) 100vw, 1px"
             quality={75}
-            alt=""
+            alt={bannerData.backgroundImageAlt ?? ""}
             className="w-full rounded-t-2xl min-h-[340px] object-cover"
           />
 

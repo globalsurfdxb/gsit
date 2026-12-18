@@ -2,12 +2,13 @@ import { contactData, portfolioData } from "@/app/components/common/data";
 import type { Metadata } from "next";
 import Index from "../../components/NewOfficeITSetup/Index";
 import { faqHeaderData } from "@/app/components/NewOfficeITSetup/data";
-import { SITE } from "@/app/components/common/site";
+import { SITE, canonicalUrl } from "@/app/components/common/site";
 
 const pageUrl = `${SITE}/new-office-it-setup-dubai`;
 const ogImage = `${SITE}/assets/images/new-office-it-setup/new-office-mob.jpg`;
 
 export const metadata: Metadata = {
+    alternates: { canonical: canonicalUrl("/new-office-it-setup") },
     title: "New Office IT Infrastructure Setup Solutions in Dubai | GS IT",
     description: "Equip your new office in Dubai with professional IT setup solutions. Get our new office IT infrastructure solutions for expert support and services. Contact now!",
     openGraph: {

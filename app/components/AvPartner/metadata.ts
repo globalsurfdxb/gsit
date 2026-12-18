@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { contactData } from "@/app/components/common/data";
-import { SITE } from "@/app/components/common/site";
+import { SITE, canonicalUrl } from "@/app/components/common/site";
 import type { AvPartnerData } from "./types";
 
 // Page metadata and structured data shared by the AV brand partner pages
@@ -11,7 +11,7 @@ export const avPartnerMetadata = (data: AvPartnerData): Metadata => {
   return {
     title: data.seo.title,
     description: data.seo.description,
-    alternates: { canonical: url },
+    alternates: { canonical: canonicalUrl(url) },
     robots: { index: true, follow: true, "max-image-preview": "large" },
     openGraph: {
       type: "website",
