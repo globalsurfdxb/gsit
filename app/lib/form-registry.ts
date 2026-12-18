@@ -59,7 +59,7 @@ function tabbedEnquiryTitle(path: string) {
   if (path.includes("commercial-tvs")) return "Commercial TV quote";
   if (path.includes("av-annual-maintenance-contract")) return "AV AMC enquiry";
   if (path.includes("av-consulting-design")) return "AV consulting and design enquiry";
-  if (path.includes("av-installation-integration")) return "AV installation enquiry";
+  if (path.includes("av-installation-and-integration")) return "AV installation enquiry";
   if (path.includes("av-programming")) return "AV programming enquiry";
   if (path.includes("av-control-room-automation")) return "AV control & room automation enquiry";
   if (path.includes("professional-audio")) return "Professional audio & PA enquiry";

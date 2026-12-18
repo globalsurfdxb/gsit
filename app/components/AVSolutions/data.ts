@@ -381,7 +381,7 @@ export const AvProfessionalSolutionsData = {
       description:
         "We integrate AV equipment and handle professional installation, connecting displays, audio, conferencing, and control systems for dependable day-to-day operation.",
       image: "/assets/images/avsolution/ser2.jpeg",
-      href: "/av-installation-integration",
+      href: "/av-installation-and-integration",
     },
     {
       title: "AV Programming",

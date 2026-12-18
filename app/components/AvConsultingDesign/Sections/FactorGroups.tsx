@@ -19,10 +19,11 @@ interface Props {
   data: FactorGroupsData;
   variant: "default" | "defaultBorder" | "subtitle" | "subtitleBorder";
   subtitleClass?: string;
+  hideUrls?: boolean; // same-page note button target ("#…") as a button, so no address shows on hover (see CustomButton)
 }
 
 // Design factors in columns: a group label chip, then each factor's title and one line
-export default function FactorGroups({ id, data, variant, subtitleClass }: Props) {
+export default function FactorGroups({ id, data, variant, subtitleClass, hideUrls = false }: Props) {
   return (
     <section id={id} className="scroll-mt-4 rounded-2xl bg-white py-82">
       <div className="container">
@@ -76,7 +77,7 @@ export default function FactorGroups({ id, data, variant, subtitleClass }: Props
               <p className="text-18 text-paragraph">{data.note.text}</p>
             </div>
             {data.note.button && (
-              <CustomButton text={data.note.button.text} icon="ArrowRight" bgButton="bg-primary" dark href={data.note.button.href} className="shrink-0" />
+              <CustomButton text={data.note.button.text} icon="ArrowRight" bgButton="bg-primary" dark href={data.note.button.href} className="shrink-0" hideUrl={hideUrls} />
             )}
           </div>
         )}

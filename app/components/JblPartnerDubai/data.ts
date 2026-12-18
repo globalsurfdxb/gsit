@@ -150,7 +150,7 @@ export const servicesData: ServicesDataType = {
       title: "Installation and tuning",
       description:
         "Dedicated AV installers fit the system. Specialist engineers programme processors, set levels and test each zone. See our AV installation service.",
-      links: [{ text: "AV installation service", href: "/av-installation-integration" }],
+      links: [{ text: "AV installation service", href: "/av-installation-and-integration" }],
     },
     {
       icon: "Headphones",

@@ -164,7 +164,7 @@ export const servicesData: ServicesDataType = {
       title: "Installation and programming",
       description:
         "Dedicated AV installers mount and cable the system. Specialist programmers build the Q-SYS design, user controls and room tuning. See our AV installation and integration service.",
-      links: [{ text: "AV installation and integration", href: "/av-installation-integration" }],
+      links: [{ text: "AV installation and integration", href: "/av-installation-and-integration" }],
     },
     {
       icon: "Headphones",

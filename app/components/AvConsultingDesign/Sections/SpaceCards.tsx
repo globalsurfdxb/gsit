@@ -19,15 +19,16 @@ interface Props {
   // Cards whose href is on the same page ("#…") use a button instead of a link, so no address shows on hover.
   // The button covers the whole card, so the card stays clickable everywhere. Left off: link cards as before.
   hideUrls?: boolean;
+  id?: string; // optional anchor for in-page links, e.g. a hero button
 }
 
 // Room types as link cards: title, a short line and a "Plan this space" link; the card tints on hover
 const cardClass =
   "group flex min-w-0 flex-col gap-4 rounded-[10px] border border-[#e3e3e3] bg-white p-4 md:p-6 transition-colors duration-300 hover:border-primary hover:bg-[#eef4fd]";
 
-export default function SpaceCards({ data, variant, subtitleClass, hideUrls = false }: Props) {
+export default function SpaceCards({ data, variant, subtitleClass, hideUrls = false, id }: Props) {
   return (
-    <section className="rounded-2xl bg-white py-82">
+    <section id={id} className="rounded-2xl bg-white py-82">
       <div className="container">
         <SectionHeader data={data} variant={variant} subtitleClass={subtitleClass} />
 
