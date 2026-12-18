@@ -9,6 +9,7 @@ import DeliveryProcessSection from './Sections/DeliveryProcessSection';
 import TrustedBy from "@/app/components/common/TrustedBy";  
 import Testimonials from "../common/Testimonials";
 import FooterCtaWithForm from "../common/Banner/FooterCtaWithForm";
+import TalkFirstLine from "../common/Banner/TalkFirstLine";
 import FaqSection from '@/app/components/common/Faq/FaqSection';
 import ComparisonPartnerSection from"./Sections/ComparisonPartnerSection";
 import HandoverCardsSection from"./Sections/HandoverCardsSection";
@@ -53,6 +54,8 @@ const Index = () => {
       {/* Callback form (moved here from the banner); keeps the same form key so submissions stay grouped in admin */}
       <FooterCtaWithForm
         data={recomData}
+        extra={<TalkFirstLine />}
+        extraAfterPoints
         form={recomData.form}
         formKey="new_office_hero_callback"
         descclass="max-w-[63ch]"
