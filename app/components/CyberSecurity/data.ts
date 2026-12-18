@@ -373,10 +373,10 @@ export const servicesData = {
       title: "Keep It In. Get It Back.",
       description: "Stop sensitive data leaking out, keep it unreadable if a device goes missing, and restore quickly when something fails.",
       services: [
-        { icon: "dlp", title: "Data Loss Prevention (DLP)", href: "", text: "Helps stop sensitive data from leaving your business through email, cloud apps, or USB drives. It covers both accidental and deliberate leaks." },
-        { icon: "encryption", title: "Device & Data Encryption", href: "", text: "Secures sensitive data on devices and in storage, so it can’t be read if a device is lost or stolen." },
+        { icon: "dlp", title: "Data Loss Prevention (DLP)", href: "/dlp-solutions", text: "Helps stop sensitive data from leaving your business through email, cloud apps, or USB drives. It covers both accidental and deliberate leaks." },
+        { icon: "encryption", title: "Device & Data Encryption", href: "/device-encryption", text: "Secures sensitive data on devices and in storage, so it can’t be read if a device is lost or stolen." },
         { icon: "backup", title: "Backup as a Service", href: "/backup-as-a-service", text: "Safeguards critical business data with automated, monitored backups we manage and test for you." },
-        { icon: "dr", title: "Disaster Recovery & Business Continuity", href: "", text: "Restores your systems and data quickly after an outage or attack, with defined recovery targets and a plan your team can follow." },
+        { icon: "dr", title: "Disaster Recovery & Business Continuity", href: "/business-continuity-disaster-recovery-dubai", text: "Restores your systems and data quickly after an outage or attack, with defined recovery targets and a plan your team can follow." },
       ],
     },
     // {
