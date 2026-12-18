@@ -13,14 +13,16 @@
         "icon": "ArrowRight",
         "bgButton": "bg-primary",
         "dark": true,
-        "href": "#services"
+        "href": "#services",
+        "hideUrl": true
       },
       {
         "text": "Talk to an expert",
         "icon": "ArrowRight",
         "bgButton": "bg-white",
         "dark": false,
-        "href": "#enq=expert&src=Hero%3A+Talk+to+an+expert"
+        "href": "#enq=expert&src=Hero%3A+Talk+to+an+expert",
+        "hideUrl": true
       }
     ],
     "points": [
@@ -192,7 +194,7 @@
         ],
         "button": {
           "text": "Ask about an assessment",
-          "href": "#enq=upgrade&src=Services%3A+Assess"
+          "href": "#popup-quote"
         }
       },
       {
@@ -218,7 +220,7 @@
         ],
         "button": {
           "text": "Ask about a design",
-          "href": "#enq=new&src=Services%3A+Design"
+          "href": "#popup-quote"
         }
       },
       {
@@ -240,7 +242,7 @@
         ],
         "button": {
           "text": "Ask about planning",
-          "href": "#enq=new&src=Services%3A+Prepare"
+          "href": "#popup-quote"
         }
       }
     ]
