@@ -2,7 +2,7 @@ import type { EnquiryTabsData } from "@/app/components/common/Sections/enquiry";
 import { portfolioData } from "../common/data";
 export const bannerData = {
   tag: "AV COMPANY IN DUBAI DELIVERING ACROSS UAE SINCE 2013",
-  heading: "Audio Video Solutions \n Company in Dubai.  ",
+  heading: "Audio Video Solutions \n Company in Dubai",
   highlightLast: 3,
   description: "GS IT delivers advanced AV solutions in Dubai and the UAE designed for modern workspaces, meeting rooms, learning environments, and enterprise communication.",
  bannercta:"Total Ownership from Design to Delivery",

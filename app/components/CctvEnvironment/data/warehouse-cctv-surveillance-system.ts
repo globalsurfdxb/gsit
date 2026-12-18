@@ -406,7 +406,7 @@ export const data: EnvPageData = {
             "text": "Regulated sites keep recordings for at least 31 days. A small storeroom inside an office or shop follows the main premises."
           },
           "button": {
-            "text": "Explore SIRA CCTV Services",
+            "text": "Explore  <uppercase>SIRA CCTV</uppercase> Services",
             "href": "/cctv-solutions"
           }
         },
@@ -422,7 +422,7 @@ export const data: EnvPageData = {
             "text": "Dust, heat and forklifts take their toll on cameras. Our CCTV annual maintenance contract covers preventive visits, cleaning, recording checks and repairs."
           },
           "button": {
-            "text": "Explore CCTV Maintenance",
+            "text": "Explore <uppercase>CCTV</uppercase> Maintenance",
             "href": "/cctv-amc-services-dubai"
           },
           "dark": true

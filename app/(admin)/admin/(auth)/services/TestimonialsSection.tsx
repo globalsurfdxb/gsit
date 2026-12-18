@@ -57,7 +57,7 @@ const TestimonialsSection = ({ register, control, index, type, onRemove }: Testi
 
         <div className="flex flex-col gap-2">
           <Label className="font-bold">Title</Label>
-          <Textarea placeholder="Trusted by 1,500+ Dubai Businesses" {...register(`sections.${index}.title`)} />
+          <Textarea placeholder="Trusted by 1,500+ UAE Businesses" {...register(`sections.${index}.title`)} />
         </div>
 
         <div className="flex flex-col gap-2 max-w-xs">
