@@ -361,3 +361,51 @@ export const recomData = {
     "Admin Training at Handover ",
   ],
 };
+
+export const faqHeaderData = {
+  tag: "FAQs",
+  heading: "Frequently Asked Questions",
+  highlightLast: 3,
+  faqData: [
+    {
+      question: "Can we keep our existing meeting room calendars when panels are installed?",
+      answer: "Yes, installing a conference room scheduling display keeps your existing calendar platform as the primary record. Rooms map as bookable resources inside your current tenant without rebuilding schedules. Staff continue reserving spaces using their familiar calendar client while the hardware reflects updates in real time.",
+    },
+    {
+      question: "How long does a rollout across twenty meeting rooms usually take?",
+      answer: "Deploying a meeting room booking system across twenty rooms typically takes two to three weeks after hardware arrives. Initial surveys and calendar configuration take a few days, followed by floor-by-floor hardware setup to minimize disruption. Regional projects, such as a meeting room scheduling solution in Dubai, may require extra time for network cabling.",
+    },
+    {
+      question: "Do the panels still work if the internet connection drops?",
+      answer: "Yes, a digital meeting room booking system continues displaying the last synced schedule during network drops. On-screen room status stays visible, and new bookings made at the unit queue locally until connectivity returns. Local calendar deployments maintain sync paths internally, helping an office meeting room booking system run smoothly during internet outages.",
+    },
+    {
+      question: "Can we restrict who is allowed to book certain rooms?",
+      answer: "Yes, access controls are configured individually for every conference room reservation system. Executive boardrooms can require named access or approval steps, while standard spaces remain open to all staff. Permission rules reside in your primary calendar service, so restrictions apply equally to desktop tools and the meeting room scheduler at the door.",
+    },
+    {
+      question: "Do the room panels support Arabic display?",
+      answer: "Yes, select models within a conference room booking system offer full Arabic interface support. Language availability depends on hardware firmware, which we verify during the design phase. Room names pull directly from your calendar entries in their original script, and sample units are available to demonstrate language options before deployment.",
+    },
+    {
+      question: "What happens when someone books a room and does not turn up?",
+      answer: "Unused spaces automatically release after a set grace period. Requiring check-in on the meeting room booking management system frees unconfirmed reservations back into the availability pool. Integrating occupancy sensors provides additional verification by tracking physical presence, with grace periods tailored during initial setup.",
+    },
+    {
+      question: "Do we need a power socket at each meeting room door?",
+      answer: "No power outlet is required at the door for a conference room management system. Displays run on Power over Ethernet (PoE), using a single network cable to deliver data and power. Our pre-installation survey checks switch capacity and PoE budgets to confirm network readiness before finalizing the hardware quote.",
+    },
+    {
+      question: "Can desks be booked through the same platform as meeting rooms?",
+      answer: "Yes, multi-resource software allows desk booking alongside a meeting room scheduling system. Staff view desk availability and room schedules through an online meeting room booking system interface or mobile app. Expanding the platform to cover parking spots or shared amenities requires no separate management tools.",
+    },
+    {
+      question: "Which manufacturers does GS IT supply for room scheduling hardware?",
+      answer: "We supply hardware from Crestron, Logitech, Yealink, Biamp, and Onelan. Hardware selection matches your calendar platform and room dimensions, as panel features and mounting formats vary. Operating across multiple vendor partnerships ensures your meeting room management system uses certified devices suited to your physical space.",
+    },
+    {
+      question: "What happens once the installation is complete?",
+      answer: "Project completion includes full room testing and admin console training. Manufacturer warranties cover panel hardware, while trained internal admins can push future firmware updates directly from the portal. Ongoing maintenance for meeting room management solutions can be managed through our team via separate support agreements.",
+    },
+  ],
+};

@@ -9,6 +9,7 @@ import WhyChooseUs from "@/app/components/common/WhyChooseUsSection";
 import Testimonials from "@/app/components/common/Testimonials";
 import TechPartners from "@/app/components/common/PartnersSlider";
 import FooterCta from "@/app/components/common/Banner/FooterCta";
+import FaqSection from "@/app/components/common/Faq/FaqSection";
 
 import { TrustedbyData, testimonialsData } from "@/app/components/common/data";
 import {
@@ -22,6 +23,7 @@ import {
   partnersHeaderData,
   partnerslogoData,
   recomData,
+  faqHeaderData,
 } from "./data";
 
 const Index = () => {
@@ -48,6 +50,7 @@ const Index = () => {
       <Testimonials data={testimonialsData.review} header={testimonialsData.Header} />
       <TechPartners headerData={partnersHeaderData} variant={"default"} logo={partnerslogoData} />
       <FooterCta data={recomData} descclass="max-w-[65ch]" />
+      <FaqSection faqHeaderData={faqHeaderData} faqData={faqHeaderData.faqData} variant={"default"} />
     </>
   );
 };
