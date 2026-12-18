@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { contactData } from "@/app/components/common/data";
-import { SITE } from "@/app/components/common/site";
+import { SITE, canonicalUrl } from "@/app/components/common/site";
 import type { EnvPageData } from "./types";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
 
@@ -13,7 +13,7 @@ export function envMetadata(data: EnvPageData): Metadata {
   return {
     title: seo.title,
     description: seo.description,
-    alternates: { canonical: url },
+    alternates: { canonical: canonicalUrl(url) },
     robots: { index: true, follow: true, "max-image-preview": "large" },
     openGraph: { type: "website", siteName: "GS IT", locale: "en_AE", url, title: seo.title, description: seo.description, images: [image] },
     twitter: { card: "summary_large_image", title: seo.title, description: seo.description, images: [image.url] },

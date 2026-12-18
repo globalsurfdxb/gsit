@@ -4,7 +4,7 @@ import Index from "@/app/components/YeastarProduct/Index";
 import ProductJsonLd from "@/app/components/YealinkProduct/ProductJsonLd";
 import { yeastarProducts } from "@/app/components/YeastarProduct/products";
 import { STORE } from "@/app/components/YeastarProduct/shared";
-import { SITE } from "@/app/components/common/site";
+import { SITE, canonicalUrl } from "@/app/components/common/site";
 
 interface PageProps {
     params: Promise<{ product: string }>;
@@ -25,7 +25,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     return {
         title: data.seo.title,
         description: data.seo.description,
-        alternates: { canonical: url },
+        alternates: { canonical: canonicalUrl(url) },
         openGraph: {
             type: "website",
             siteName: "GS IT",

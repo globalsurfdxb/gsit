@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import Index from "@/app/components/CiscoProduct/Index";
 import ProductJsonLd from "@/app/components/YealinkProduct/ProductJsonLd";
 import { logitechProducts } from "@/app/components/CiscoProduct/products";
+import { canonicalUrl } from "@/app/components/common/site";
 
 interface PageProps {
     params: Promise<{ product: string }>;
@@ -19,7 +20,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     const { product } = await params;
     const data = logitechProducts[product];
     if (!data) return {};
-    return { title: data.seo.title, description: data.seo.description };
+    return { title: data.seo.title, description: data.seo.description, alternates: { canonical: canonicalUrl(`/store/next-generation-firewall-products/cisco/${product}`) } };
 }
 
 const page = async ({ params }: PageProps) => {

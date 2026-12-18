@@ -4,7 +4,7 @@ import Index from "@/app/components/UbiquitiProduct/Index";
 import ProductJsonLd from "@/app/components/YealinkProduct/ProductJsonLd";
 import { ubiquitiSwitchProducts } from "@/app/components/UbiquitiProduct/products";
 import { KINDS } from "@/app/components/UbiquitiProduct/shared";
-import { SITE } from "@/app/components/common/site";
+import { SITE, canonicalUrl } from "@/app/components/common/site";
 
 const BASE = `${SITE}${KINDS.switch.store}`;
 
@@ -30,7 +30,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     return {
         title: data.seo.title,
         description: data.seo.description,
-        alternates: { canonical: url },
+        alternates: { canonical: canonicalUrl(url) },
         openGraph: {
             type: "website",
             siteName: "GS IT",

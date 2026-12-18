@@ -4,7 +4,7 @@ import Index from "@/app/components/CiscoProduct/Index";
 import ProductJsonLd from "@/app/components/YealinkProduct/ProductJsonLd";
 import { clevertouchProducts } from "@/app/components/ClevertouchProduct/products";
 import { CT_STORE } from "@/app/components/ClevertouchProduct/products/shared";
-import { SITE } from "@/app/components/common/site";
+import { SITE, canonicalUrl } from "@/app/components/common/site";
 
 const BASE = `${SITE}${CT_STORE}`;
 
@@ -27,7 +27,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     return {
         title: data.seo.title,
         description: data.seo.description,
-        alternates: { canonical: url },
+        alternates: { canonical: canonicalUrl(url) },
         openGraph: {
             type: "website",
             siteName: "GS IT",

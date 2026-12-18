@@ -1,4 +1,10 @@
+import type { Metadata } from "next";
 import Index from "../../components/InteractiveDisplay/Index";
+import { canonicalUrl } from "@/app/components/common/site";
+
+export const metadata: Metadata = {
+  alternates: { canonical: canonicalUrl("/interactive-display") },
+};
 
 const page = async () => {
     return <Index />;

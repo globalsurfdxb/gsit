@@ -3,7 +3,7 @@ import { notFound } from "next/navigation";
 import Index from "@/app/components/SophosProduct/Index";
 import SophosJsonLd from "@/app/components/SophosProduct/JsonLd";
 import { sophosApProducts } from "@/app/components/SophosProduct/products/ap-index";
-import { SITE } from "@/app/components/common/site";
+import { SITE, canonicalUrl } from "@/app/components/common/site";
 
 const BASE = `${SITE}/store/wireless-access-points/sophos`;
 
@@ -26,7 +26,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     return {
         title: data.seo.title,
         description: data.seo.description,
-        alternates: { canonical: url },
+        alternates: { canonical: canonicalUrl(url) },
         openGraph: {
             type: "website",
             siteName: "GS IT",

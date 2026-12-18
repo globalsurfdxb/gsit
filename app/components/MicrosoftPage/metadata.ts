@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { SITE } from "@/app/components/common/site";
+import { SITE, canonicalUrl } from "@/app/components/common/site";
 import type { MicrosoftPageData } from "./types";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
 
@@ -11,7 +11,7 @@ export const microsoftMetadata = (data: MicrosoftPageData): Metadata => {
   return {
     title: data.seo.title,
     description: data.seo.description,
-    alternates: { canonical: url },
+    alternates: { canonical: canonicalUrl(url) },
     robots: { index: true, follow: true },
     openGraph: { type: "website", siteName: "GS IT", url, title: data.seo.ogTitle, description: data.seo.ogDescription, images: [image] },
     twitter: { card: "summary_large_image", title: data.seo.ogTitle, description: data.seo.ogDescription, images: [image] },

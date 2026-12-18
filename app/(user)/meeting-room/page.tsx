@@ -2,8 +2,10 @@ import type { Metadata } from "next";
 import Index from "../../components/MeetingRoom/Index";
 import { faqHeaderData } from "@/app/components/MeetingRoom/data";
 import { seo } from "@/app/components/MeetingRoom/seo";
+import { canonicalUrl } from "@/app/components/common/site";
 
 export const metadata: Metadata = {
+    alternates: { canonical: canonicalUrl("/meeting-room") },
     title: seo.title,
     description: seo.description,
     openGraph: {

@@ -134,18 +134,18 @@ export const testimonialsData = {
   ],
 };
 export const TrustedbyData = [
-  { src: "/assets/images/itamc/client1.svg", alt: "" },
-  { src: "/assets/images/itamc/client2.svg", alt: "" },
-  { src: "/assets/images/itamc/client3.svg", alt: "" },
-  { src: "/assets/images/itamc/client4.svg", alt: "" },
-  { src: "/assets/images/itamc/client5.svg", alt: "" },
-  { src: "/assets/images/itamc/client6.svg", alt: "" },
-  { src: "/assets/images/itamc/client7.svg", alt: "" },
-  { src: "/assets/images/itamc/client8.svg", alt: "" },
-  { src: "/assets/images/itamc/client9.svg", alt: "" },
-  { src: "/assets/images/itamc/client10.svg", alt: "" },
-  { src: "/assets/images/itamc/client11.svg", alt: "" },
-  { src: "/assets/images/itamc/client12.svg", alt: "" },
+  { src: "/assets/images/itamc/client1.svg", alt: "INB" },
+  { src: "/assets/images/itamc/client2.svg", alt: "American School" },
+  { src: "/assets/images/itamc/client3.svg", alt: "MultiBank Group" },
+  { src: "/assets/images/itamc/client4.svg", alt: "Bayara" },
+  { src: "/assets/images/itamc/client5.svg", alt: "Emaar" },
+  { src: "/assets/images/itamc/client6.svg", alt: "Dubai Holding" },
+  { src: "/assets/images/itamc/client7.svg", alt: "Dubai Municipality" },
+  { src: "/assets/images/itamc/client8.svg", alt: "Pullman Hotels and Resorts" },
+  { src: "/assets/images/itamc/client9.svg", alt: "Swiss International" },
+  { src: "/assets/images/itamc/client10.svg", alt: "Dubai Health Authority" },
+  { src: "/assets/images/itamc/client11.svg", alt: "Thumbay" },
+  { src: "/assets/images/itamc/client12.svg", alt: "Sobha Construction" },
 ];
 
 export const partnersData = [

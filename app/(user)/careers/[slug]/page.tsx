@@ -4,6 +4,7 @@ import { connection } from "next/server";
 import Detail from "@/app/components/Careers/Detail";
 import { seo as careersSeo } from "@/app/components/Careers/data";
 import { getCareerPage, jobTypeParts } from "@/app/lib/careers";
+import { canonicalUrl } from "@/app/components/common/site";
 
 type PageProps = { params: Promise<{ slug: string }> };
 
@@ -21,7 +22,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   return {
     title,
     description,
-    alternates: { canonical: url },
+    alternates: { canonical: canonicalUrl(url) },
     // A closed role keeps its page for old links, but drops out of search results.
     robots: job.closed ? { index: false, follow: true } : undefined,
     openGraph: {
