@@ -462,7 +462,7 @@ export const data: EnvPageData = {
             "text": "Compliant CCTV must run for the whole event period. Other temporary sites may need approval depending on the risk."
           },
           "button": {
-            "text": "Explore SIRA CCTV Services",
+            "text": "Explore  <uppercase>SIRA CCTV</uppercase> Services",
             "href": "/cctv-solutions"
           }
         },
@@ -481,7 +481,7 @@ export const data: EnvPageData = {
             "text": "Dust, heat and moving work take their toll. We check, clean, repair and reposition cameras while your site is live, with 24/7 remote support."
           },
           "button": {
-            "text": "Explore CCTV Maintenance",
+            "text": "Explore <uppercase>CCTV</uppercase> Maintenance",
             "href": "/cctv-amc-services-dubai"
           },
           "dark": true

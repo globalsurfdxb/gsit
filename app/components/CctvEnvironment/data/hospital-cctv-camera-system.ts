@@ -441,7 +441,7 @@ export const data: EnvPageData = {
             "text": "Footage must be available if authorities need to review it, and the design must be approved before installation."
           },
           "button": {
-            "text": "Explore SIRA CCTV Services",
+            "text": "Explore  <uppercase>SIRA CCTV</uppercase> Services",
             "href": "/cctv-solutions"
           }
         },
@@ -460,7 +460,7 @@ export const data: EnvPageData = {
             "text": "Our CCTV maintenance contract covers routine inspections, recording quality and storage checks, and repairs, with 24/7 remote support."
           },
           "button": {
-            "text": "Explore CCTV Maintenance",
+            "text": "Explore <uppercase>CCTV</uppercase> Maintenance",
             "href": "/cctv-amc-services-dubai"
           },
           "dark": true

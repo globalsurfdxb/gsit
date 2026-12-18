@@ -256,7 +256,7 @@ export const problemsData: ProblemsData = {
           "You want scheduled preventive visits and reports",
           "Your facility is regulated by SIRA, which requires an AMC",
         ],
-        button: { text: "Request a CCTV AMC quote", href: QUOTE },
+        button: { text: "Request a <uppercase>CCTV AMC</uppercase> quote", href: QUOTE },
       },
     ],
   },

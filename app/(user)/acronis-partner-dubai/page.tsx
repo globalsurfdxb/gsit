@@ -2,14 +2,14 @@ import type { Metadata } from "next";
 import Index from "@/app/components/AcronisPartnerDubai/Index";
 import { seo, faqHeaderData } from "@/app/components/AcronisPartnerDubai/data";
 import { acronisJsonLd } from "@/app/components/common/acronics/shared";
-import { SITE } from "@/app/components/common/site";
+import { SITE, canonicalUrl } from "@/app/components/common/site";
 
 const URL = `${SITE}/acronis-partner-dubai`;
 
 export const metadata: Metadata = {
     title: seo.title,
     description: seo.description,
-    alternates: { canonical: URL },
+    alternates: { canonical: canonicalUrl(URL) },
     openGraph: {
         type: "website",
         siteName: "GS IT",

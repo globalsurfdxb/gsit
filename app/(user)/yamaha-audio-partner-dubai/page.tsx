@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Index from "@/app/components/YamahaAudioPartnerDubai/Index";
 import { seo, faqHeaderData } from "@/app/components/YamahaAudioPartnerDubai/data";
 import { contactData } from "@/app/components/common/data";
-import { SITE } from "@/app/components/common/site";
+import { SITE, canonicalUrl } from "@/app/components/common/site";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
 
 const URL = `${SITE}${seo.url}`;
@@ -11,7 +11,7 @@ const ogImage = { url: `${SITE}${seo.image}`, width: 1983, height: 665, alt: seo
 export const metadata: Metadata = {
     title: seo.title,
     description: seo.description,
-    alternates: { canonical: URL },
+    alternates: { canonical: canonicalUrl(URL) },
     robots: { index: true, follow: true, "max-image-preview": "large" },
     openGraph: {
         type: "website",

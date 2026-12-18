@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Index from "@/app/components/JblPartnerDubai/Index";
 import { seo, faqHeaderData } from "@/app/components/JblPartnerDubai/data";
 import { contactData } from "@/app/components/common/data";
-import { SITE } from "@/app/components/common/site";
+import { SITE, canonicalUrl } from "@/app/components/common/site";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
 
 const URL = `${SITE}${seo.url}`;
@@ -11,7 +11,7 @@ const ogImage = { url: `${SITE}${seo.image}`, width: 1915, height: 821, alt: seo
 export const metadata: Metadata = {
     title: seo.title,
     description: seo.description,
-    alternates: { canonical: URL },
+    alternates: { canonical: canonicalUrl(URL) },
     robots: { index: true, follow: true, "max-image-preview": "large" },
     openGraph: {
         type: "website",

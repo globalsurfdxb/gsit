@@ -33,7 +33,7 @@ const Index = () => {
       <BusinessImpact sectionData={CoreFeaturesData} variant={'defaultBorder'}  subtitleClass="lg:max-w-[30ch] xl:max-w-[60ch]"  classheight="min-h-[196px] lg:min-h-[251px]" />
       <WhoWeServe  data={IndustriesHeaderData} variant={'subtitleBorder'} subtitleClass="max-w-[85ch]"/>
       <WhyGsit data={whyGsitData}  variant={'defaultBorder'} subtitleClass="lg:max-w-[35ch] xl:max-w-[50ch] 2xl:max-w-[66ch]" />
-      <TechPartner headerData={partnersHeaderData} variant={'subtitle'} logo={TechnologyAlliancesData} />
+      {/* <TechPartner headerData={partnersHeaderData} variant={'subtitle'} logo={TechnologyAlliancesData} /> */}
       <Testimonials data={testimonialsData.review} header={testimonialsData.Header} />
       <div id="assessment" className="scroll-mt-24"><ExpertRecommendations data={recomData} descclass="max-w-[48ch]" sectionspace="pt-[393px] pb-4 md:py-82 2xl:py-[100px]  3xl:py-[123.5px]" /></div>
       <FaqSection faqHeaderData={faqHeaderData} faqData={faqHeaderData.faqData} variant={'default'} />

@@ -2,7 +2,7 @@ import { portfolioData } from "@/app/components/common/data";
 import type { Metadata } from "next";
 import Index from "../components/home/Index";
 import { whatGsitData, faqHeaderData } from "../components/home/data";
-import { SITE } from "../components/common/site";
+import { SITE, canonicalUrl } from "../components/common/site";
 import { footerData } from "@/public/data/data";
 
 const title = "IT Solutions Company in Dubai | Complete IT Services | GS IT";
@@ -17,6 +17,7 @@ const socialImage = {
 };
 
 export const metadata: Metadata = {
+    alternates: { canonical: canonicalUrl("/") },
     metadataBase: new URL(SITE),
     title,
     description,

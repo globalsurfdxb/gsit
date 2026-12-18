@@ -12,14 +12,14 @@ export const bannerData = {
   buttons: [
    
     {
-      text: "Talk to an IT Consultant",
+      text: "Talk to an <uppercase>IT</uppercase> Consultant",
       icon: "/assets/images/icons/fullarrow.svg",
       bgButton: "bg-primary",
       dark: true,
       href: "/",
     }, 
     {
-      text: "View Our IT Solutions",
+      text: "View Our <uppercase>IT</uppercase> Solutions",
       icon: "/assets/images/icons/fullarrow.svg",
       hoverScroll: true,
       bgButton: "bg-white",
@@ -248,7 +248,7 @@ export const gsitApproachData = {
   highlightLast: 2,
   subhead:
     "Good technology starts with understanding your business. We bring the right expertise to the table and stay involved beyond installation.",
-  button: { text: "Get To Know GS IT", href: "/about-us" },
+  button: { text: "Get To Know <uppercase>GS IT</uppercase>", href: "/about-us" },
   items: [
     {
       icon: "MessageSquare",

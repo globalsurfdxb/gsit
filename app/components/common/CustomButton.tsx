@@ -110,7 +110,7 @@ export default function CustomButton({
   const [isPressed, setIsPressed] = useState(false);
   const { linkRef, labelRef, measureRef, useShort, measured } = useFitsOneLine(!!shortText);
   // type only (size, weight, leading): shared by the label and its invisible measuring copy
-  const labelType = `${keepCase ? "" : "first-letter:uppercase"} btntext text-18 !leading-[1] lg:!leading-[1.445] font-[500] lg:font-light`;
+  const labelType = `${keepCase ? "" : "lowercase first-letter:uppercase"} btntext text-18 !leading-[1] lg:!leading-[1.445] font-[500] lg:font-light`;
   const labelText = `${labelType} relative z-10 transition-colors duration-300`;
   const { scrollTo }: LenisContextType = useLenis();
   const IncomingIcon = hoverScroll ? CornerRightDown : ArrowRight;

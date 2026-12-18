@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import Index from "@/app/components/YealinkProduct/Index";
 import ProductJsonLd from "@/app/components/YealinkProduct/ProductJsonLd";
 import { touchConsoleProducts } from "@/app/components/YealinkProduct/products/touch-consoles";
+import { canonicalUrl } from "@/app/components/common/site";
 
 interface PageProps {
     params: Promise<{ product: string }>;
@@ -19,7 +20,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     const { product } = await params;
     const data = touchConsoleProducts[product];
     if (!data) return {};
-    return { title: data.seo.title, description: data.seo.description };
+    return { title: data.seo.title, description: data.seo.description, alternates: { canonical: canonicalUrl(`/store/yealink-touch-consoles/${product}`) } };
 }
 
 const page = async ({ params }: PageProps) => {
