@@ -28,7 +28,7 @@ export const emailSecurity: CyberSolutionPage = {
    },
    {
     label: "Cybersecurity",
-    href: "/cyber-security"
+    href: "/cyber-security-solutions-dubai"
    },
    {
     label: "Email Security"
@@ -680,7 +680,7 @@ export const emailSecurity: CyberSolutionPage = {
           "@type": "ListItem",
           position: 2,
           name: "Cybersecurity",
-          item: `${SITE}/cyber-security`,
+          item: `${SITE}/cyber-security-solutions-dubai`,
         },
         {
           "@type": "ListItem",

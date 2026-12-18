@@ -80,7 +80,7 @@ export const emailEnquiry = (o: { page: string; plan: string; heading: string; s
       { text: "Part of our range as a " },
       { text: "Sophos Gold Partner in Dubai", href: "/sophos-partner-dubai" },
       { text: ". See also our " },
-      { text: "cyber security services in Dubai", href: "/cyber-security" },
+      { text: "cyber security services in Dubai", href: "/cyber-security-solutions-dubai" },
       { text: "." },
     ],
     art: `${SOPHOS_IMG}/sophos-quote-art-email.webp`,

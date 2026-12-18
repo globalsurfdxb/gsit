@@ -70,14 +70,14 @@ export const whatGsitData = {
     {
       icon: "Computer",
       title: "AV Solutions",
-      link: "/av-solutions",
+      link: "/audio-video-solutions",
       description:
         "We design smart meeting rooms and hybrid workspaces that make collaboration effortless for your team.",
     },
     {
       icon: "ShieldCheck",
       title: "Cyber Security",
-      link: "/cyber-security",
+      link: "/cyber-security-solutions-dubai",
       description:
         "Our next-gen firewalls and 24/7 SOC monitoring stop threats before they ever affect your business.",
     },

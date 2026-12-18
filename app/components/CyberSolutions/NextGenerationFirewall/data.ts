@@ -417,7 +417,7 @@ export const nextGenerationFirewall: CyberSolutionPage = {
           title: "Related IT & security services",
           columns: 3,
           items: [
-            { title: "Cyber security solutions", text: "Our full security portfolio", href: "/cyber-security" },
+            { title: "Cyber security solutions", text: "Our full security portfolio", href: "/cyber-security-solutions-dubai" },
             { title: "VPN solutions", text: "Secure remote access for staff", href: "/fortinet-zero-trust-access" },
             { title: "Endpoint security", text: "Protection on every PC & laptop", href: "/endpoint-security" },
             { title: "SOC as a service", text: "Monitoring & threat detection", href: "/soc-as-a-service" },
@@ -515,7 +515,7 @@ export const nextGenerationFirewall: CyberSolutionPage = {
           { text: "Sophos firewall products", href: "/sophos-firewall-products" },
           { text: "Cisco firewall products", href: "/cisco-firewall-products" },
           { text: "VPN solutions", href: "/fortinet-zero-trust-access" },
-          { text: "Cyber security solutions", href: "/cyber-security" },
+          { text: "Cyber security solutions", href: "/cyber-security-solutions-dubai" },
         ],
       },
     },
@@ -665,7 +665,7 @@ export const nextGenerationFirewall: CyberSolutionPage = {
           "@type": "ListItem",
           position: 2,
           name: "Cybersecurity",
-          item: `${SITE}/cyber-security`
+          item: `${SITE}/cyber-security-solutions-dubai`
         },
         {
           "@type": "ListItem",

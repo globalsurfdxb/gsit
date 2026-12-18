@@ -404,7 +404,7 @@ export const sophosEndpointCategory: SophosCategoryData = {
     },
     {
       "text": "cyber security services in Dubai",
-      "href": "/cyber-security"
+      "href": "/cyber-security-solutions-dubai"
     },
     {
       "text": "."

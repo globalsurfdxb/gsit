@@ -48,9 +48,10 @@ interface dataProps {
   subtitleClass?: string;
   variant: "default" | "defaultBorder" | "subtitle" | "subtitleBorder";
   classdesc?:string;
+  sectionId?: string;
 }
 
-export default function Index({ data, gridcount, variant, subtitleClass,classdesc }: dataProps) {
+export default function Index({ data, gridcount, variant, subtitleClass, classdesc, sectionId }: dataProps) {
   const [activeTab, setActiveTab] = useState(data.cardData[0].id);
   const [canScrollPrev, setCanScrollPrev] = useState(false);
   const [canScrollNext, setCanScrollNext] = useState(false);
@@ -137,7 +138,7 @@ export default function Index({ data, gridcount, variant, subtitleClass,classdes
   };
 
   return (
-    <section className="bg-white py-82 rounded-2xl">
+    <section id={sectionId} className="bg-white py-82 rounded-2xl scroll-mt-24">
       <div className="container">
         <SectionHeader data={data} variant={variant} subtitleClass={subtitleClass} />
 

@@ -474,7 +474,7 @@ export const aiApplicationSecurity: CyberSolutionPage = {
             { title: "Next-Generation Firewall", text: "Protects your office and data centre edge with application control, intrusion prevention and VPN.", href: "/next-generation-firewall", more: "Explore NGFW" },
             { title: "Cloud Firewall", text: "Network security for workloads and traffic in Microsoft Azure.", href: "/cloud-firewall", more: "Explore cloud firewall" },
             { title: "Web Application Firewall", text: "Protection for websites, portals and APIs against web attacks and bad bots.", href: "/web-application-firewall-dubai", more: "Explore WAF" },
-            { title: "Cybersecurity Services", text: "GS IT’s wider security services for your business.", href: "/cyber-security", more: "Explore cybersecurity" },
+            { title: "Cybersecurity Services", text: "GS IT’s wider security services for your business.", href: "/cyber-security-solutions-dubai", more: "Explore cybersecurity" },
           ],
           foot: { text: "Need ongoing help across your wider IT? See our IT AMC services in Dubai.", links: [{ text: "IT AMC services in Dubai", href: "/it-amc-dubai" }] },
         },
@@ -513,7 +513,7 @@ export const aiApplicationSecurity: CyberSolutionPage = {
           { text: "Next-generation firewall solutions", href: "/next-generation-firewall" },
           { text: "Cloud firewall solutions", href: "/cloud-firewall" },
           { text: "Web application firewall services", href: "/web-application-firewall-dubai" },
-          { text: "Cybersecurity services", href: "/cyber-security" },
+          { text: "Cybersecurity services", href: "/cyber-security-solutions-dubai" },
         ],
       },
     },
@@ -656,7 +656,7 @@ export const aiApplicationSecurity: CyberSolutionPage = {
           "@type": "ListItem",
           position: 2,
           name: "Cybersecurity",
-          item: `${SITE}/cyber-security`
+          item: `${SITE}/cyber-security-solutions-dubai`
         },
         {
           "@type": "ListItem",
@@ -714,7 +714,7 @@ export const aiApplicationSecurity: CyberSolutionPage = {
         {
           "@type": "Service",
           name: "Cybersecurity services",
-          url: `${SITE}/cyber-security`
+          url: `${SITE}/cyber-security-solutions-dubai`
         }
       ],
       hasOfferCatalog: {

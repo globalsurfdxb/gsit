@@ -16,7 +16,7 @@ export const crowdstrikePartnerDubai: SecurityPartnerData = {
   },
   bannerData: {
     crumbs: [
-      { label: "Cyber Security", href: "/cyber-security" },
+      { label: "Cyber Security", href: "/cyber-security-solutions-dubai" },
       { label: "CrowdStrike Partner" },
     ],
     tag: "CrowdStrike Partner in Dubai",
@@ -239,7 +239,7 @@ export const crowdstrikePartnerDubai: SecurityPartnerData = {
     related: {
       text: "Need more than CrowdStrike? See our cyber security services in Dubai.",
       links: [
-        { text: "cyber security services in Dubai", href: "/cyber-security" },
+        { text: "cyber security services in Dubai", href: "/cyber-security-solutions-dubai" },
       ],
     },
   },

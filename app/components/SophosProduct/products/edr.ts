@@ -288,7 +288,7 @@ export const edr: SophosProductData = {
       { text: "Part of our range as a " },
       { text: "Sophos Gold Partner in Dubai", href: "/sophos-partner-dubai" },
       { text: ". See also our " },
-      { text: "cyber security services in Dubai", href: "/cyber-security" },
+      { text: "cyber security services in Dubai", href: "/cyber-security-solutions-dubai" },
       { text: "." },
     ],
     art: "/assets/images/sophos/sophos-quote-art-endpoint.webp",

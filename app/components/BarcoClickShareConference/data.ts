@@ -13,8 +13,8 @@ export const bannerData = {
   highlightLast: 3,
   description:
     "ClickShare Conference lets anyone start a Teams, Zoom or Webex call on their own laptop and run it through the room camera, microphones and display. GS IT supplies, installs and supports the CX-20, CX-30 and CX-50.",
-  backgroundImage: `${CDN}/wcs.jpg`,
-  mobbanner: `${CDN}/wcs.jpg`,
+  backgroundImage: `${CDN}/banner.jpeg`,
+  mobbanner: `${CDN}/mob-banner.jpeg`,
   buttons: [
     { text: "Book demo", icon: "ArrowRight", bgButton: "bg-primary", dark: true, href: DEMO_URL },
     { text: "Contact us", icon: "", bgButton: "bg-white", dark: false, href: "/contact-it-services-dubai" },
@@ -208,7 +208,7 @@ export const ctaData = {
   tag: "Get started",
   heading: "Book a ClickShare demo\nin your own meeting room",
   highlightLast: 5,
-  image: `${CDN}/wcs.jpg`,
+  image: `${CDN}/cta-banner.jpeg`,
   steps: [
     "Tell us how many rooms and how they are used.",
     "We bring a working unit and demo it on your laptops.",

@@ -3,7 +3,7 @@ import Index from "../../components/CyberSecurity/Index";
 import { canonicalUrl } from "@/app/components/common/site";
 
 export const metadata: Metadata = {
-  alternates: { canonical: canonicalUrl("/cyber-security") },
+  alternates: { canonical: canonicalUrl("/cyber-security-solutions-dubai") },
 };
 
 const page = async () => {

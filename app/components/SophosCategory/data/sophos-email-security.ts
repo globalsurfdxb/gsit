@@ -320,7 +320,7 @@ export const sophosEmailCategory: SophosCategoryData = {
     },
     {
       "text": "cyber security services in Dubai",
-      "href": "/cyber-security"
+      "href": "/cyber-security-solutions-dubai"
     },
     {
       "text": "."

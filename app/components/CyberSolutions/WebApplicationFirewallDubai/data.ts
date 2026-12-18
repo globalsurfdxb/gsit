@@ -657,7 +657,7 @@ export const webApplicationFirewall: CyberSolutionPage = {
           "@type": "ListItem",
           position: 2,
           name: "Cybersecurity",
-          item: `${SITE}/cyber-security`
+          item: `${SITE}/cyber-security-solutions-dubai`
         },
         {
           "@type": "ListItem",

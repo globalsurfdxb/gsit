@@ -229,7 +229,7 @@ export const sentinelonePartnerDubai: SecurityPartnerData = {
     related: {
       text: "Need more than SentinelOne? See our cyber security services in Dubai.",
       links: [
-        { text: "cyber security services in Dubai", href: "/cyber-security" },
+        { text: "cyber security services in Dubai", href: "/cyber-security-solutions-dubai" },
       ],
     },
   },
