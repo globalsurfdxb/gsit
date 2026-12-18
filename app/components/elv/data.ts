@@ -17,7 +17,7 @@ export const bannerData = {
       href: "/",
     },
     { 
-      text: "Get a free <uppercase> ELV </uppercase> consultation",
+      text: "Book an <uppercase> ELV </uppercase> consultation",
       icon: "/assets/images/icons/fullarrow.svg",
       bgButton: "bg-white",
       dark: false,
@@ -62,7 +62,7 @@ export const differenceData = {
   tag: "The GS IT Difference",
   heading: "Businesses With GS IT's ELV vs. Without",
   highlightLast: 5, 
-  subhead: "When GS IT takes over ELV security system installation and optimization, you can see the difference in how quickly threats are caught, how smoothly operations run, and whether your building passes a Dubai regulatory inspection on the first try.",
+  subhead: "With GS IT handling your ELV security system installation and optimization, threats are caught sooner, operations run more smoothly, and your building is better prepared for Dubai regulatory inspections.",
   headers : {
     scenario: "Scenario",
     without: "Without GS IT's ELV",
@@ -72,7 +72,7 @@ export const differenceData = {
   {
     scenario: "Security Incident",
     without: "Issues are noticed only after checking footage later, with no support for immediate action",
-    with: "ELV CCTV capture events instantly, with anomaly alerts that support quick and informed response"
+    with: "ELV CCTV systems capture events instantly, with anomaly alerts that support quick and informed response"
   }, 
   {
     scenario: "Unauthorized Access Attempts",
@@ -82,7 +82,7 @@ export const differenceData = {
   {
     scenario: "Compliance Inspection",
     without: "Gaps surface during inspection, which leads to delays and extra work",
-    with: "Health checks ensure compliance, and documentation is kept ready for approvals."
+    with: "Regular health checks support compliance, and documentation stays ready for approvals."
   },
   {
     scenario: "Remote Monitoring",
@@ -96,7 +96,7 @@ export const differenceData = {
   },
   {
     scenario: "Workforce Tracking",
-    without: "Manual tracking creates inconsistencies that affects reporting and payroll accuracy",
+    without: "Manual tracking creates inconsistencies that affect reporting and payroll accuracy",
     with: "Biometric attendance records stay accurate with direct and real-time system updates"
   },
   {
@@ -126,13 +126,13 @@ export const BusinessImpactData = {
   {
     icon: "Timer",
     title: "Faster Incident Response",
-    description: "When an event occurs, actions follow immediately. This reduces delay and helps contain situations before they escalate.",
+    description: "When an event occurs, teams are alerted right away, which helps contain situations before they escalate.",
     href: "",
   },
   {
     icon: "CircleDollarSign",
-    title: "AV Lower Long-Term Costs",
-    description: "Operational expenses stay controlled as fewer manual interventions are needed, and system failures are minimal.",
+    title: "Lower Long-Term Costs",
+    description: "Operational expenses stay controlled as fewer manual interventions are needed, and system failures become less frequent.",
     href: "",
   },
   {
@@ -144,7 +144,7 @@ export const BusinessImpactData = {
   {
     icon: "CircleCheckBig",
     title: "Workforce Accountability",
-    description: "Precise attendance data and activity footage reduces misuse and makes internal tracking easier across teams.",
+    description: "Precise attendance data and activity footage reduce misuse and make internal tracking easier across teams.",
     href: "",
   },
   {
@@ -154,9 +154,9 @@ export const BusinessImpactData = {
     href: "",
   },
   {
-    icon: "BatteryCharging",
-    title: "Optimized Energy Efficiency",
-    description: "Energy use adjusts based on ongoing activities, helping reduce wastage while maintaining stable operations.",
+    icon: "Users",
+    title: "Smoother Visitor Flow",
+    description: "Visitor management and queue systems keep reception areas organized and waiting times visible.",
     href: "",
   },
   {
@@ -179,7 +179,7 @@ export const businessData = {
   tag: "Standards & Compliance",
   heading: "ELV Security Compliance in Dubai & UAE",
   highlightLast: 3, 
-  subhead: "Physical security and ELV installation in Dubai should sometimes meet specific authority requirements. GS IT's team is fully versed in UAE regulatory frameworks and cater to the compliance needs of every ELV system for buildings. ",
+  subhead: "Depending on the site and its use, an ELV installation in Dubai may need SIRA, Dubai Municipality or DEWA approval. GS IT's team works within UAE regulatory frameworks and caters to the compliance needs of every ELV system for buildings. ",
   table: [
    {
     icon: "",
@@ -189,8 +189,8 @@ export const businessData = {
   }, 
    {
     icon: "",
-    title: "TIA-568 & ISO 11801 Cabling Standards",
-    description: "Cabling done to standard ensures warranty eligibility and supports future upgrades.   ",
+    title: "ANSI/TIA-568 & ISO/IEC 11801 Cabling Standards",
+    description: "Cabling done to UAE standards supports warranty eligibility and future upgrades.",
     href: "",
   }, 
    
@@ -268,7 +268,7 @@ export const businessData = {
 ],
 cta:{
   title: "Don’t see your industry? ",
-  description:`Trusted by ${portfolioFormatted.clients}+ clients, our frameworks adapt to any industry requirement.`,
+  description:`Trusted by ${portfolioFormatted.clients}+ clients, our team adapts systems to the requirements of your industry.`,
   button:"Let's Connect",
   background:"bg-[#F5F9FC]",
   
@@ -296,12 +296,12 @@ export const partnersHeaderData = {
   whygs:[
   {
     "title": "SIRA Approved ELV Integrator",
-    "description": "We hold valid SIRA certification and handle all documentation and procedures, so your project passes inspection without any delays or retrofits.",
+    "description": "We hold valid SIRA certification and handle all documentation and procedures, so your project goes to inspection with fewer delays or retrofits.",
    "url":""
   },
   {
     "title": `${portfolioData.years}+ Years of UAE Experience`,
-    "description": `Over ${portfolioData.years} years of delivering ELV and security solutions across UAE means we know local authority needs, common site challenges, and what works`,
+    "description": `Over ${portfolioData.years} years of delivering ELV and security solutions across the UAE means we know local authority needs, common site challenges, and what works.`,
    "url":""
   },
   {
@@ -351,150 +351,72 @@ export const offerData = {
     "Each system we deliver serves a specific function, but none are designed to operate alone. The focus is on how these components fit into a larger working setup.",
   cardData: [
     {
-      id: "cctv-surveillance",
-      label: "CCTV Surveillance",
+      id: "surveillance",
+      label: "Surveillance",
       cards: [
         {
-          id: "cctv-installation-maintenance",
-          titleLine1: "CCTV Installation &",
-          titleLine2: "Maintenance",
+          id: "cctv-installation",
+          titleLine1: "CCTV",
+          titleLine2: "Installation",
           description:
-            "Complete integration and ongoing support to keep your cameras online 24/7.",
+            "IP camera systems designed, cabled and installed around your site's layout.",
           image: "/assets/images/elv/cs1.jpeg",
           highlighted: true,
           url: "",
         },
         {
-          id: "sira-approved-cctv",
-          titleLine1: "SIRA-Approved",
-          titleLine2: "CCTV Solutions",
+          id: "sira-cctv",
+          titleLine1: "SIRA CCTV",
+          titleLine2: "Solutions",
           description:
-            "SIRA-compliant systems with submission and approval handled end to end.",
+            "SIRA-compliant CCTV with submission and approval handled end to end.",
           image: "/assets/images/elv/cs2.jpeg",
           highlighted: false,
           url: "",
         },
         {
-          id: "commercial-building-cctv",
-          titleLine1: "Commercial",
-          titleLine2: "Building CCTV",
+          id: "ai-video-analytics-anpr",
+          titleLine1: "AI Video Analytics",
+          titleLine2: "& ANPR",
           description:
-            "Full perimeter security and lobby monitoring for high-density properties.",
-          image: "/assets/images/elv/cs3.jpeg",
+            "Smart alerts for intrusion and loitering, plus number plate recognition at gates.",
+          image: "/assets/images/elv/ai-video-analytics-anpr.webp",
           highlighted: false,
           url: "",
         },
         {
-          id: "educational-cctv",
-          titleLine1: "Educational",
-          titleLine2: "CCTV Solutions",
+          id: "cctv-amc",
+          titleLine1: "CCTV AMC",
+          titleLine2: "",
           description:
-            "Cable-free screen sharing from any device, no app needed, on a segmented network.",
-          image: "/assets/images/elv/cs4.jpeg",
-          highlighted: false,
-        },
-        {
-          id: "hospital-cctv",
-          titleLine1: "Hospital",
-          titleLine2: "CCTV Solutions",
-          description:
-            "Continuous surveillance built for patient safety and sensitive care zones.",
-          image: "/assets/images/elv/cs5.jpeg",
-          highlighted: false,
-          url: "",
-        },
-        {
-          id: "hotel-cctv",
-          titleLine1: "Hotel",
-          titleLine2: "CCTV Solutions",
-          description:
-            "Discretely record public areas while guarding guest privacy standards.",
-          image: "/assets/images/elv/cs6.jpeg",
-          highlighted: false,
-          url: "",
-        },
-        {
-          id: "office-cctv",
-          titleLine1: "Office",
-          titleLine2: "CCTV Solutions",
-          description:
-            "Compact interior camera systems built to monitor entryways and workspaces.",
-          image: "/assets/images/elv/cs7.jpeg",
-          highlighted: false,
-          url: "",
-        },
-        {
-          id: "residential-cctv",
-          titleLine1: "Residential",
-          titleLine2: "CCTV Solutions",
-          description:
-            "Smart home camera coverage recording gates, yards, and common hallways.",
-          image: "/assets/images/elv/cs8.jpeg",
-          highlighted: false,
-          url: "",
-        },
-        {
-          id: "retail-store-cctv",
-          titleLine1: "Retail Store",
-          titleLine2: "CCTV Solutions",
-          description:
-            "Clear aisle views designed to prevent shoplifting and manage floor risk.",
-          image: "/assets/images/elv/cs9.jpeg",
-          highlighted: false,
-          url: "",
-        },
-        {
-          id: "temporary-site-cctv",
-          titleLine1: "Temporary Site",
-          titleLine2: "CCTV Solutions",
-          description:
-            "Solar or battery units providing off-grid security for builds in progress.",
-          image: "/assets/images/elv/cs10.jpeg",
-          highlighted: false,
-          url: "",
-        },
-        {
-          id: "warehouse-cctv",
-          titleLine1: "Warehouse",
-          titleLine2: "CCTV Solutions",
-          description:
-            "High-angle CCTV systems covering loading bays and storage aisles clearly.",
-          image: "/assets/images/elv/cs11.jpeg",
+            "Scheduled maintenance, health checks and repairs that keep cameras recording.",
+          image: "/assets/images/elv/cctv.webp",
           highlighted: false,
           url: "",
         },
       ],
     },
     {
-      id: "access-control-solutions",
-      label: "Access Control Solutions",
+      id: "access-building-systems",
+      label: "Access & Building Systems",
       cards: [
         {
-          id: "access-control-systems",
-          titleLine1: "Access Control Systems",
+          id: "access-control",
+          titleLine1: "Access Control",
           titleLine2: "",
           description:
-            "Keycards, PINs, or biometrics to control main door permissions easily.",
+            "Keycards, PINs or biometrics manage who can enter each door and when.",
           image: "/assets/images/elv/acs1.jpeg",
           highlighted: true,
-        },
-        {
-          id: "biometric-attendance",
-          titleLine1: "Biometric Attendance",
-          titleLine2: "",
-          description:
-            "Fingerprint and face scans synced with HR tools for fast payroll runs.",
-          image: "/assets/images/elv/acs2.jpeg",
-          highlighted: false,
           url: "",
         },
         {
-          id: "gate-barrier-systems",
-          titleLine1: "Gate Barrier Systems",
-          titleLine2: "",
+          id: "biometric-attendance",
+          titleLine1: "Biometric Time",
+          titleLine2: "& Attendance",
           description:
-            "Automatic boom barriers manage vehicle entry with RFID license tracking.",
-          image: "/assets/images/elv/acs3.jpeg",
+            "Fingerprint and face scans record attendance and feed HR and payroll.",
+          image: "/assets/images/elv/acs2.jpeg",
           highlighted: false,
           url: "",
         },
@@ -503,110 +425,64 @@ export const offerData = {
           titleLine1: "Intercom Systems",
           titleLine2: "",
           description:
-            "Audio/video intercoms let staff allow guest access right from a phone app.",
+            "Audio and video intercoms let staff verify visitors and open doors from a phone.",
           image: "/assets/images/elv/acs4.jpeg",
+          highlighted: false,
+          url: "",
+        },
+        {
+          id: "visitor-management",
+          titleLine1: "Visitor Management",
+          titleLine2: "",
+          description:
+            "Digital check-in, badges and host alerts keep a clear record of every visitor.",
+          image: "/assets/images/elv/acs3.jpeg",
+          highlighted: false,
+          url: "",
+        },
+        {
+          id: "queue-management",
+          titleLine1: "Queue Management",
+          titleLine2: "",
+          description:
+            "Ticketing, display screens and wait-time reports that keep service counters moving.",
+          image: "/assets/images/elv/quee.webp",
           highlighted: false,
           url: "",
         },
       ],
     },
     {
-      id: "enterprise-voice-telephony",
-      label: "Enterprise Voice & Telephony",
+      id: "unified-communications",
+      label: "Unified Communications",
       cards: [
         {
           id: "ip-phone-solutions",
           titleLine1: "IP Phone Solutions",
           titleLine2: "",
           description:
-            "Desk phones and softphones unified under one clear calling ecosystem.",
+            "Desk phones and softphones unified under one business calling system.",
           image: "/assets/images/elv/evt1.jpeg",
           highlighted: true,
           url: "",
         },
         {
-          id: "cloud-telephony-voip",
-          titleLine1: "Cloud Telephony (VoIP)",
-          titleLine2: "",
+          id: "cloud-pbx-telephony",
+          titleLine1: "Cloud PBX &",
+          titleLine2: "Cloud Telephony",
           description:
-            "Host phone lines in the cloud to cut costs and make remote work simple.",
+            "Hosted phone lines and extensions for the office, home or on the move.",
           image: "/assets/images/elv/evt2.jpeg",
           highlighted: false,
           url: "",
         },
         {
-          id: "sip-trunking",
-          titleLine1: "SIP Trunking",
-          titleLine2: "",
-          description:
-            "Direct voice trunks linking existing hardware to reliable digital lines.",
-          image: "/assets/images/elv/evt3.jpeg",
-          highlighted: false,
-          url: "",
-        },
-        {
-          id: "softphones-desktop-mobile",
-          titleLine1: "Softphones",
-          titleLine2: "(Desktop & Mobile)",
-          description:
-            "Turning laptops and smartphones into mobile office extensions anywhere.",
-          image: "/assets/images/elv/evt4.jpeg",
-          highlighted: false,
-          url: "",
-        },
-        {
-          id: "on-prem-cloud-pbx",
-          titleLine1: "On-Prem & Cloud PBX",
-          titleLine2: "",
-          description:
-            "Scalable phone servers configured onsite or in private cloud networks.",
-          image: "/assets/images/elv/evt5.jpeg",
-          highlighted: false,
-          url: "",
-        },
-        {
-          id: "call-center-solutions",
-          titleLine1: "Call Center Solutions",
-          titleLine2: "",
-          description:
-            "Routing tools, live call queues, and metrics to boost agent output fast.",
-          image: "/assets/images/elv/evt6.jpeg",
-          highlighted: false,
-          url: "",
-        },
-      ],
-    },
-    {
-      id: "smart-building-integrated-control",
-      label: "Smart Building & Integrated Control",
-      cards: [
-        {
           id: "pa-systems",
           titleLine1: "PA Systems",
           titleLine2: "",
           description:
-            "Supports both multi-zone, scheduled announcements and emergency voice overrides.",
+            "Multi-zone and scheduled announcements, with emergency voice overrides.",
           image: "/assets/images/elv/sbi1.jpeg",
-          highlighted: true,
-          url: "",
-        },
-        {
-          id: "smart-building-iot-solutions",
-          titleLine1: "Smart Building IoT Solutions",
-          titleLine2: "",
-          description:
-            "Connects HVAC, lighting, and access control systems into one automated platform.",
-          image: "/assets/images/elv/sbi2.jpeg",
-          highlighted: false,
-          url: "",
-        },
-        {
-          id: "command-control-solutions",
-          titleLine1: "Command & Control",
-          titleLine2: "Solutions",
-          description:
-            "Security teams can monitor and respond faster through dashboards and video walls.",
-          image: "/assets/images/elv/sbi3.jpeg",
           highlighted: false,
           url: "",
         },
@@ -619,7 +495,7 @@ export const elvOverviewData = {
   heading: "ELV Company in Dubai: \n Designing Secure & Functional Spaces",
   highlightLast: 5,
   subhead:
-    "Extra Low Voltage (ELV) systems act as the core layer that keeps modern buildings functional and responsive. As leading ELV integrators in Dubai, GS IT delivers practical, fully compliant systems customized to your space and daily operations.",
+    "Extra Low Voltage (ELV) systems act as the core layer that keeps modern buildings functional and responsive. As experienced ELV integrators in Dubai, GS IT delivers practical, compliant systems customized to your space and daily operations.",
   cardsitem: [
     {
       id: "image-cell",
@@ -674,7 +550,7 @@ export const workData = {
   tag: "How We Work ",
   heading: "Our ELV Project Delivery Process ",
   highlightLast: 1, 
-  subhead: "GS IT as a leading ELV system integrator in Dubai, follows a structured, delivery approach that ensures every ELV and physical security project is executed cleanly and handed over with full regulatory documentation. ",
+  subhead: "As an experienced ELV system integrator in Dubai, GS IT follows a structured delivery approach, and every ELV and physical security project is handed over with full regulatory documentation.",
  data: [
   {
     "number": "01",
@@ -691,7 +567,7 @@ export const workData = {
    {
     "number": "03", 
     "title": "SIRA & Authority Approvals",
-    "description": "SIRA and other relevant approvals coordinated alongside project execution.",
+    "description": "SIRA and other authority approvals are coordinated before and during installation.",
     "url":""
   }, 
    {
@@ -703,7 +579,7 @@ export const workData = {
    {
     "number": "05",
     "title": "Handover & User Training ",
-    "description": "Detailed documentation and staff training ensure uninterrupted everyday operations. ",
+    "description": "Detailed documentation and staff training help your team run the systems confidently after handover.",
     "url":""
   }, 
    {
@@ -720,8 +596,8 @@ export const recomData = {
   tag: "Get expert recommendations",
   heading: "Need help choosing the right ELV and \n security systems in Dubai? ",
   highlightLast: 4,
-  cta: "Get Your Free Site Survey",
-  points:['Free Consultation','Clear Recommendation','Transparent Pricing','Fast Turnaround'  ]
+  cta: "Book a site survey",
+  points:['Free Initial Consultation','Clear Recommendation','Transparent Pricing','Fast Turnaround'  ]
 }; 
 // data/faqData.ts
 export const faqHeaderData = {
@@ -731,43 +607,43 @@ export const faqHeaderData = {
  faqData : [
   {
     question: "What is ELV and what systems does it cover?",
-    answer: 'ELV refers to extra low voltage systems operating below 50V AC or 120V DC. ELV systems for buildings cover all security, communication, and safety subsystems, including CCTV, access control, fire alarms, PA, intercom, voice evacuation, structured cabling, IP telephony, and command center infrastructure',
-  }, 
+    answer: "ELV refers to extra low voltage systems operating at up to 50 V AC or 120 V DC. ELV systems for buildings cover security and communication subsystems, including CCTV, access control, PA, intercom, structured cabling, IP telephony, and command center infrastructure.",
+  },
   {
     question: "Why are ELV solutions important?",
-    answer: 'ELV solutions help maintain visibility and control across a facility. They support monitoring, improve response time, and reduce operational gaps. Well-planned physical security solutions also make environments easier to manage without adding complexity.',
-  }, 
+    answer: "ELV solutions help maintain visibility and control across a facility. They support monitoring, improve response time, and reduce operational gaps. Well-planned physical security solutions also make environments easier to manage without adding complexity.",
+  },
   {
-    question: " How long does an ELV system installation typically take?",
-    answer: 'Timelines depend on project scope. A small office setup can be completed within a few days. Larger ELV systems in Dubai take longer, especially when multiple areas are involved, and approvals must be cleared before final handover.',
-  }, 
+    question: "How long does an ELV system installation typically take?",
+    answer: "Timelines depend on project scope. A small office setup can be completed within a few days. Larger ELV systems in Dubai take longer, especially when multiple areas are involved, and approvals must be cleared before final handover.",
+  },
   {
-    question: "What role do ELV systems play in Dubai business?",
-    answer: 'ELV solutions in Dubai support everyday business functions by improving oversight and control. They help manage movement within spaces, strengthen internal coordination, and provide better visibility into everyday operations.',
-  }, 
+    question: "What role do ELV systems play in Dubai businesses?",
+    answer: "ELV solutions in Dubai support everyday business functions by improving oversight and control. They help manage movement within spaces, strengthen internal coordination, and provide better visibility into daily operations.",
+  },
   {
-    question: " What is the cost of an ELV system installation in Dubai?",
-    answer: 'Costs vary based on the size of the facility, specific needs, and the type of ELV solutions required. A small office ELV CCTV setup may start from a few thousand dirhams, while a complete ELV system for buildings with fire alarms and access control may cost more. Most ELV companies in Dubai, including GS IT, provide free site surveys and detailed proposals before final pricing.',
-  }, 
+    question: "What is the cost of an ELV system installation in Dubai?",
+    answer: "Costs vary based on the size of the facility, specific needs, and the type of ELV solutions required. A small office ELV CCTV setup may start from a few thousand dirhams, while a complete ELV system for buildings with access control and telephony may cost more. When comparing ELV companies in Dubai, ask for a site survey and a detailed proposal before final pricing, which GS IT provides as standard.",
+  },
   {
     question: "What kind of support can we expect during the implementation?",
-    answer: 'Support begins with planning and continues through execution. As ELV system integrators in Dubai, our team manages installation, testing, and final validation in compliance with location-specific requirements . Throughout the process, we keep you informed and offer frequent status reports. We also train your staff to properly utilize installed security and ELV systems in Dubai.',
-  }, 
+    answer: "Support begins with planning and continues through execution. As ELV system integrators in Dubai, our team manages installation, testing, and final validation in compliance with location-specific requirements. Throughout the process, we keep you informed and offer frequent status reports. We also train your staff to properly utilize installed security and ELV systems in Dubai.",
+  },
   {
-    question: "What is a SIRA Certified company’s importance when it comes to ELV?",
-    answer: 'Working with certified ELV companies in Dubai, like GS IT, ensures the system meets the required standards. A SIRA-approved provider understands approval processes and avoids common compliance issues, making the ELV security system easier to validate during inspections.',
-  }, 
+    question: "Why does SIRA licensing matter when choosing an ELV company?",
+    answer: "Working with certified ELV companies in Dubai, like GS IT, helps the system meet the required standards. A SIRA-approved provider understands approval processes and avoids common compliance issues, making the ELV security system easier to validate during inspections.",
+  },
   {
     question: "What does an ELV AMC contract typically cover?",
-    answer: 'A standard AMC covers scheduled preventive maintenance, emergency call-outs, fault diagnosis, software updates, and support for SIRA and Civil Defense compliance. A CCTV AMC focuses on surveillance systems, while broader ELV AMC packages extend support to access control, fire alarm, PA, intercom, and structured cabling.',
-  }, 
+    answer: "A standard AMC covers scheduled preventive maintenance, emergency call-outs, fault diagnosis, software updates, and support for SIRA compliance. A CCTV AMC focuses on surveillance systems, while broader ELV AMC packages extend support to access control, PA, intercom, and structured cabling.",
+  },
   {
     question: "What makes GS IT distinctive in the industry?",
-    answer: 'GS IT focuses on practical system design and consistent execution. Instead of overengineering, the team prioritizes reliability and long-term usability. This approach helps position GS IT as one of the trusted ELV system companies in Dubai. We also stand out with our proactive approach to customer service, technical proficiency, and ability to anticipate industry trends and innovations.',
-  }, 
+    answer: "GS IT focuses on practical system design and consistent execution. Instead of overengineering, the team prioritizes reliability and long-term usability. This approach helps position GS IT as one of the trusted ELV system companies in Dubai. We also stand out for proactive customer service and technical depth. Our engineers follow new security technologies and industry trends closely, which keeps the systems we recommend current.",
+  },
   {
     question: "Does GS IT offer post-installation ELV services?",
-    answer: 'Post-installation support focuses on keeping systems reliable. This includes periodic checks, performance tuning, and issue resolution when needed. Ongoing maintenance services support low voltage security systems to operate smoothly even when requirements evolve.',
-  },  
+    answer: "Post-installation support focuses on keeping systems reliable. This includes periodic checks, performance tuning, and issue resolution when needed. Ongoing maintenance services help low voltage security systems operate smoothly even when requirements evolve.",
+  },
 ]
 };

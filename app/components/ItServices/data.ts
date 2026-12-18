@@ -245,7 +245,7 @@ export const partnersData = {
   heading: "Not Sure Which IT Service Fits \nYour Business? ",
   highlightLast: 8,
   description:"Tell us your requirements and get expert recommendations for the right solution within minutes.",
-  cta: "Talk to an IT Consultant",
+  cta: "Talk to an <uppercase>IT</uppercase> Consultant",
 };
 export const faqHeaderData = {
   tag: "QUESTIONS WE GET ASKED",
