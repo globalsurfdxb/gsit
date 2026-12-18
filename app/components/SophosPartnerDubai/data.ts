@@ -273,7 +273,7 @@ export const enquiry: EnquiryTabsData = {
     ],
     links: [
       { text: "Looking beyond Sophos? See our " },
-      { text: "cyber security services in Dubai", href: "/cyber-security" },
+      { text: "cyber security services in Dubai", href: "/cyber-security-solutions-dubai" },
       { text: "." },
     ],
     art: `${SOPHOS_IMG}/sophos-quote-art-endpoint.webp`,

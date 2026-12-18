@@ -619,7 +619,7 @@ export const page: MicrosoftPageData = {
       links: [
         {
           text: "cyber security services",
-          href: "/cyber-security" // the handoff's /cyber-security-solutions-dubai is not on this site
+          href: "/cyber-security-solutions-dubai" // the handoff's /cyber-security-solutions-dubai is not on this site
         },
         {
           text: "Microsoft partner page",

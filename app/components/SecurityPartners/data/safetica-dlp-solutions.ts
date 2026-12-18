@@ -185,7 +185,7 @@ export const safeticaDlpSolutions: SecurityPartnerData = {
     related: {
       text: "Part of our cyber security services in Dubai.",
       links: [
-        { text: "cyber security services in Dubai", href: "/cyber-security" },
+        { text: "cyber security services in Dubai", href: "/cyber-security-solutions-dubai" },
       ],
     },
   },

@@ -7,9 +7,9 @@ import CustomButton from "@/app/components/common/CustomButton";
 // Pages most visitors are looking for, offered as a way back in
 const LINKS = [
   { text: "IT services", href: "/it-services" },
-  { text: "AV solutions", href: "/av-solutions" },
+  { text: "AV solutions", href: "/audio-video-solutions" },
   { text: "IT AMC in Dubai", href: "/it-amc-dubai" },
-  { text: "Cyber security", href: "/cyber-security" },
+  { text: "Cyber security", href: "/cyber-security-solutions-dubai" },
   { text: "Cloud solutions", href: "/cloud-solutions" },
   { text: "Server & storage", href: "/server-and-storage" },
 ];

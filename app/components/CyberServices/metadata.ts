@@ -22,7 +22,7 @@ export const cyberMetadata = (data: CyberPageData): Metadata => {
 // The handoff's JSON-LD with its production URLs pointed at this site
 export const cyberJsonLd = (data: CyberPageData) =>
   JSON.stringify(data.jsonLd, schemaFilter)
-    .replaceAll("https://www.gs-it.ae/cyber-security-solutions-dubai", `${SITE}/cyber-security`)
+    .replaceAll("https://www.gs-it.ae/cyber-security-solutions-dubai", `${SITE}/cyber-security-solutions-dubai`)
     .replaceAll("https://cdn.gs-it.ae/images/security-pages/", `${SITE}/assets/images/cybersecurity/security-pages/`)
     .replaceAll("https://www.gs-it.ae/images/logo.png", `${SITE}/assets/images/logo.svg`)
     .replaceAll("https://www.gs-it.ae", SITE)

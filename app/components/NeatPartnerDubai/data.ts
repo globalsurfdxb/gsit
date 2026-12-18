@@ -191,7 +191,7 @@ export const servicesData: ServicesDataType = {
   related: {
     text: "Planning a wider AV project? See our audio visual solutions and AV support and maintenance pages.",
     links: [
-      { text: "audio visual solutions", href: "/av-solutions" },
+      { text: "audio visual solutions", href: "/audio-video-solutions" },
       { text: "AV support and maintenance", href: "/av-annual-maintenance-contract" },
     ],
   },

@@ -16,7 +16,7 @@ export const mimecastPartnerDubai: SecurityPartnerData = {
   },
   bannerData: {
     crumbs: [
-      { label: "Cyber Security", href: "/cyber-security" },
+      { label: "Cyber Security", href: "/cyber-security-solutions-dubai" },
       { label: "Mimecast Partner" },
     ],
     tag: "Mimecast Partner in Dubai",
@@ -233,7 +233,7 @@ export const mimecastPartnerDubai: SecurityPartnerData = {
     related: {
       text: "Need more than Mimecast? See our cyber security services in Dubai.",
       links: [
-        { text: "cyber security services in Dubai", href: "/cyber-security" },
+        { text: "cyber security services in Dubai", href: "/cyber-security-solutions-dubai" },
       ],
     },
   },

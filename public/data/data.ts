@@ -36,7 +36,7 @@ export const footerData = {
     {
       title: "Solutions By Area ",
       links: [
-        { label: "AV Solutions", href: "/av-solutions" },
+        { label: "AV Solutions", href: "/audio-video-solutions" },
         { label: "ICT Solutions", href: "/" },
         { label: "Cloud Solutions", href: "/cloud-solutions" },
       ],

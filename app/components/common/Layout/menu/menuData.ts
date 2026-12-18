@@ -39,7 +39,7 @@ export const solutionsMenu = {
       label: "Audio Visual",
       icon: "Monitor",
       subtitle: "Rooms, displays and sound, designed and supported",
-      overview: { label: "Audio Visual overview", href: "/av-solutions" },
+      overview: { label: "Audio Visual overview", href: "/audio-video-solutions" },
       groups: [
         {
           label: "By Space",
@@ -121,7 +121,7 @@ export const solutionsMenu = {
       label: "Cybersecurity",
       icon: "ShieldCheck",
       subtitle: "Protect users, devices, data and applications",
-      overview: { label: "Cybersecurity overview", href: "/cyber-security" },
+      overview: { label: "Cybersecurity overview", href: "/cyber-security-solutions-dubai" },
       featured: {
         kicker: "Compliance enquiry",
         title: "Which regulations apply to your business?",

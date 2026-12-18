@@ -231,7 +231,7 @@ export const veeamPartnerDubai: SecurityPartnerData = {
     related: {
       text: "Need more than Veeam? See our cyber security services in Dubai.",
       links: [
-        { text: "cyber security services in Dubai", href: "/cyber-security" },
+        { text: "cyber security services in Dubai", href: "/cyber-security-solutions-dubai" },
       ],
     },
   },

@@ -213,7 +213,7 @@ export const dataResidencyData: ServicesDataType = {
     text: "Related: NAS & server storage · Cyber security solutions",
     links: [
       { text: "NAS & server storage", href: "/nas-storage" },
-      { text: "Cyber security solutions", href: "/cyber-security" },
+      { text: "Cyber security solutions", href: "/cyber-security-solutions-dubai" },
     ],
   },
 };
@@ -244,7 +244,7 @@ export const whyData: WhyDataType = {
     text: "Related: Managed IT services (IT AMC) · Cyber security solutions · NAS & server storage",
     links: [
       { text: "Managed IT services (IT AMC)", href: "/it-amc-dubai" },
-      { text: "Cyber security solutions", href: "/cyber-security" },
+      { text: "Cyber security solutions", href: "/cyber-security-solutions-dubai" },
       { text: "NAS & server storage", href: "/nas-storage" },
     ],
   },

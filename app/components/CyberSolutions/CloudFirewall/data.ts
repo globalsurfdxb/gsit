@@ -476,7 +476,7 @@ export const cloudFirewall: CyberSolutionPage = {
         links: [
           { text: "Next-generation firewall", href: "/next-generation-firewall" },
           { text: "Azure cloud solutions", href: "/azure-cloud-solutions" },
-          { text: "Cyber security solutions", href: "/cyber-security" },
+          { text: "Cyber security solutions", href: "/cyber-security-solutions-dubai" },
         ],
       },
     },
@@ -625,7 +625,7 @@ export const cloudFirewall: CyberSolutionPage = {
           "@type": "ListItem",
           position: 2,
           name: "Cybersecurity",
-          item: `${SITE}/cyber-security`
+          item: `${SITE}/cyber-security-solutions-dubai`
         },
         {
           "@type": "ListItem",

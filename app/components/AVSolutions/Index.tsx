@@ -18,7 +18,7 @@ const Index = () => (
     <TrustedBy TrustedbyData={TrustedbyData} />
     <Understanding data={OverviewData} variant={'subtitle'} subtitleClass='max-w-[140ch]' />
     <AvProfessionalSolutions data={AvProfessionalSolutionsData} variant={'subtitle'} />
-    <OurAv data={solutionstitleData} gridcount='4' variant={'subtitleBorder'} subtitleClass='max-w-[160ch]' />
+    <OurAv sectionId="our-av-solutions" data={solutionstitleData} gridcount='4' variant={'subtitleBorder'} subtitleClass='max-w-[160ch]' />
     <Comparison competitorData={CompetitorData} variant={'subtitleBorder'}subtitleClass="" />
     <HowWeWork approachData={workData} gridclass="grid-cols-1 md:grid-cols-2 lg:grid-cols-4  2xl:!gap-x-7.5   " 
     variant={'subtitleBorder'} subtitleClass="max-w[200ch]"  />

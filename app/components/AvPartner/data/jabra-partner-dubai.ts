@@ -191,7 +191,7 @@ export const jabraPartner: AvPartnerData = {
     related: {
       text: "Planning a wider AV project? See our audio video solutions in Dubai.",
       links: [
-        { text: "audio video solutions in Dubai", href: "/av-solutions" },
+        { text: "audio video solutions in Dubai", href: "/audio-video-solutions" },
       ],
     },
   },

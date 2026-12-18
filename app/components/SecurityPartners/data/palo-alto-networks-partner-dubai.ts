@@ -253,7 +253,7 @@ export const paloAltoNetworksPartnerDubai: SecurityPartnerData = {
     related: {
       text: "Need more than Palo Alto Networks? See our cyber security services in Dubai.",
       links: [
-        { text: "cyber security services in Dubai", href: "/cyber-security" },
+        { text: "cyber security services in Dubai", href: "/cyber-security-solutions-dubai" },
       ],
     },
   },
