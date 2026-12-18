@@ -120,13 +120,14 @@ export default function EnquiryTabs({ data, id = "start" }: { data: EnquiryTabsD
   };
 
   // Links built with enquiryHref() anywhere on the page open the form here
+  // (also buttons carrying the same value in data-href, e.g. CustomButton with hideUrl)
   useEffect(() => {
     const onClick = (e: MouseEvent) => {
-      const a = (e.target as Element | null)?.closest?.('a[href^="#enq="]');
+      const a = (e.target as Element | null)?.closest?.('a[href^="#enq="], [data-href^="#enq="]');
       if (!a) return;
       e.preventDefault();
       e.stopPropagation(); // keep next/link and the smooth-scroll button handler out of it
-      const p = new URLSearchParams(a.getAttribute("href")!.slice(1));
+      const p = new URLSearchParams((a.getAttribute("data-href") ?? a.getAttribute("href"))!.slice(1));
       const type = data.tabs.some((t) => t.value === p.get("enq")) ? p.get("enq")! : data.tabs[0].value;
       const target = data.tabs.find((t) => t.value === type)!.modelField;
       setStatus("idle");

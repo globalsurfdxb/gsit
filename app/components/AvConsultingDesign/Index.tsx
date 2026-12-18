@@ -23,8 +23,8 @@ const Index = () => (
     <TrustedBy TrustedbyData={TrustedbyData} />
     <OverviewBento data={data.whyData as BentoData} variant={"subtitleBorder"} subtitleClass="max-w-[110ch]" />
     <FactorGroups data={data.approachData as FactorGroupsData} variant={"subtitle"} subtitleClass="max-w-[110ch]" />
-    <ServiceStages id="services" data={data.servicesData as ServiceStagesData} variant={"default"} subtitleClass="max-w-[56ch] lg:max-w-[40ch] 3xl:max-w-[60ch]" />
-    <SpaceCards data={data.spacesData as SpaceCardsData} variant={"default"} subtitleClass="max-w-[56ch] lg:max-w-[40ch] 3xl:max-w-[60ch]" />
+    <ServiceStages id="services" data={data.servicesData as ServiceStagesData} variant={"default"} subtitleClass="max-w-[56ch] lg:max-w-[40ch] 3xl:max-w-[60ch]" hideUrls />
+    <SpaceCards data={data.spacesData as SpaceCardsData} variant={"default"} subtitleClass="max-w-[56ch] lg:max-w-[40ch] 3xl:max-w-[60ch]" hideUrls />
     <ProcessOutputs data={data.processData as ProcessOutputsData} variant={"subtitleBorder"} subtitleClass="max-w-[110ch]" />
     <BenefitGrid data={data.benefitsData as BenefitGridData} variant={"default"} subtitleClass="max-w-[56ch] lg:max-w-[40ch] 3xl:max-w-[60ch]" />
     <WhyCertified data={data.whyGsitData as WhyCertifiedData} variant={"default"} subtitleClass="max-w-[56ch] lg:max-w-[40ch] 3xl:max-w-[60ch]" />
