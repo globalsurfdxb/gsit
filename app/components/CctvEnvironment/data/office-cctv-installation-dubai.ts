@@ -433,7 +433,7 @@ export const data: EnvPageData = {
             "text": "Requirements vary with building size, location and the activities carried out. We check before we design."
           },
           "button": {
-            "text": "Explore SIRA CCTV Services",
+            "text": "Explore  <uppercase>SIRA CCTV</uppercase> Services",
             "href": "/cctv-solutions"
           }
         },
@@ -452,7 +452,7 @@ export const data: EnvPageData = {
             "text": "Our CCTV maintenance contract covers performance checks, cleaning, software updates and repairs, with onsite visits and 24/7 remote assistance."
           },
           "button": {
-            "text": "Explore CCTV Maintenance",
+            "text": "Explore <uppercase>CCTV</uppercase> Maintenance",
             "href": "/cctv-amc-services-dubai"
           },
           "dark": true

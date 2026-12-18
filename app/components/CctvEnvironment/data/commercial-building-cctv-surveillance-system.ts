@@ -456,7 +456,7 @@ export const data: EnvPageData = {
             "text": "Recorders must restart automatically after a power cut, and ATMs need a recognition view of the user, cash slot and refilling angle."
           },
           "button": {
-            "text": "Explore SIRA CCTV Services",
+            "text": "Explore  <uppercase>SIRA CCTV</uppercase> Services",
             "href": "/cctv-solutions"
           }
         },
@@ -475,7 +475,7 @@ export const data: EnvPageData = {
             "text": "Our CCTV maintenance contract covers software updates, lens cleaning, connection checks and system health monitoring across the building, with 24/7 support."
           },
           "button": {
-            "text": "Explore CCTV Maintenance",
+            "text": "Explore <uppercase>CCTV</uppercase> Maintenance",
             "href": "/cctv-amc-services-dubai"
           },
           "dark": true

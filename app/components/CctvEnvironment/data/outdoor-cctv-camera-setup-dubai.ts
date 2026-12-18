@@ -427,7 +427,7 @@ export const data: EnvPageData = {
             "text": "Regulated facilities must cover these zones. Wired cameras are recommended, and wireless cameras need SIRA’s prior approval."
           },
           "button": {
-            "text": "Explore SIRA CCTV Services",
+            "text": "Explore  <uppercase>SIRA CCTV</uppercase> Services",
             "href": "/cctv-solutions"
           }
         },
@@ -446,7 +446,7 @@ export const data: EnvPageData = {
             "text": "Beyond installation, GS IT provides scheduled onsite maintenance and 24/7 remote support, so sun, sand and dust never leave a camera blind for long."
           },
           "button": {
-            "text": "Explore CCTV Maintenance",
+            "text": "Explore <uppercase>CCTV</uppercase> Maintenance",
             "href": "/cctv-amc-services-dubai"
           },
           "dark": true

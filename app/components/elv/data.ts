@@ -325,23 +325,21 @@ export const partnersHeaderData = {
    "url":"#"}
 ]
 }; 
-export const TrustedbyData = [
-  { src: "/assets/images/elv/partner2.svg", alt: "" }, 
-  { src: "/assets/images/elv/partner3.svg", alt: "" }, 
-  { src: "/assets/images/elv/partner4.svg", alt: "" }, 
-  { src: "/assets/images/elv/partner5.svg", alt: "" }, 
-  { src: "/assets/images/elv/partner6.svg", alt: "" }, 
-  { src: "/assets/images/elv/partner7.svg", alt: "" }, 
-  { src: "/assets/images/elv/partner8.svg", alt: "" }, 
-  { src: "/assets/images/elv/partner9.svg", alt: "" }, 
-  { src: "/assets/images/elv/partner1.svg", alt: "" }, 
-  { src: "/assets/images/elv/partner10.svg", alt: "" }, 
-  { src: "/assets/images/elv/partner11.svg", alt: "" }, 
-  { src: "/assets/images/elv/partner12.svg", alt: "" }, 
-  { src: "/assets/images/elv/partner13.svg", alt: "" }, 
-  { src: "/assets/images/elv/partner14.svg", alt: "" }, 
-  { src: "/assets/images/elv/partner15.svg", alt: "" }, 
-  
+ export const techlogoData = [
+  { src: "/assets/images/logo/partner1.svg", alt: "" },
+  { src: "/assets/images/logo/partner2.svg", alt: "" },
+  { src: "/assets/images/logo/partner3.svg", alt: "" },
+  { src: "/assets/images/logo/partner4.svg", alt: "" },
+  { src: "/assets/images/logo/partner5.svg", alt: "" },
+  { src: "/assets/images/logo/partner6.svg", alt: "" },
+  { src: "/assets/images/logo/partner7.svg", alt: "" },
+  { src: "/assets/images/logo/partner8.svg", alt: "" },
+  { src: "/assets/images/logo/partner9.svg", alt: "" },
+  { src: "/assets/images/logo/partner10.svg", alt: "" }, 
+  { src: "/assets/images/logo/partner12.svg", alt: "" }, 
+  { src: "/assets/images/logo/partner13.svg", alt: "" }, 
+  { src: "/assets/images/logo/partner14.svg", alt: "" }, 
+  { src: "/assets/images/logo/partner15.svg", alt: "" },  
 ];
 export const offerData = {
   tag: "WHAT WE OFFER ",

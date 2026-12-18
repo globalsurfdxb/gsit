@@ -456,7 +456,7 @@ export const data: EnvPageData = {
             "text": "Schools, universities, colleges and nurseries are covered. Non-compliance can lead to penalties or the license not being renewed."
           },
           "button": {
-            "text": "Explore SIRA CCTV Services",
+            "text": "Explore <uppercase>SIRA CCTV</uppercase> Services",
             "href": "/cctv-solutions"
           }
         },
@@ -475,7 +475,7 @@ export const data: EnvPageData = {
             "text": "Our CCTV maintenance contract covers routine inspections, recording and storage checks, and repairs, with 24/7 remote support."
           },
           "button": {
-            "text": "Explore CCTV Maintenance",
+            "text": "Explore <uppercase>CCTV</uppercase> Maintenance",
             "href": "/cctv-amc-services-dubai"
           },
           "dark": true
