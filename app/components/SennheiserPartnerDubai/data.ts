@@ -151,7 +151,7 @@ export const pageData: BrandPartnerPageData = {
         title: "Installation and tuning",
         description:
           "Dedicated AV installers mount and cable the system. Specialist engineers set beam zones, voice lift and wireless frequencies. See our AV installation service.",
-        links: [{ text: "AV installation service", href: "/av-installation-integration" }],
+        links: [{ text: "AV installation service", href: "/av-installation-and-integration" }],
       },
       {
         icon: "Headphones",

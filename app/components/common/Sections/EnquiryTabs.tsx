@@ -318,7 +318,7 @@ export default function EnquiryTabs({ data, id = "start" }: { data: EnquiryTabsD
       {photo && (
         <>
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src={data.image} alt="" aria-hidden="true" loading="lazy" className="absolute inset-0 -z-10 hidden h-full w-full object-cover lg:block" />
+          <img src={data.image} alt={data.imageAlt ?? ""} aria-hidden={data.imageAlt ? undefined : "true"} loading="lazy" className="absolute inset-0 -z-10 hidden h-full w-full object-cover lg:block" />
           <div aria-hidden="true" className="absolute inset-0 -z-10 hidden bg-linear-to-r from-white from-35% via-white/85 via-50% to-white/0 lg:block" />
         </>
       )}

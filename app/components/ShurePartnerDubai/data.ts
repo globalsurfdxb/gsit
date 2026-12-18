@@ -161,7 +161,7 @@ export const pageData: BrandPartnerPageData = {
         title: "Installation and tuning",
         description:
           "Dedicated AV installers mount and cable the system. Specialist engineers set coverage zones, echo cancellation and camera tracking. See our AV installation service.",
-        links: [{ text: "AV installation service", href: "/av-installation-integration" }],
+        links: [{ text: "AV installation service", href: "/av-installation-and-integration" }],
       },
       {
         icon: "Headphones",

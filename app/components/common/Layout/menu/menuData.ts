@@ -79,7 +79,7 @@ export const solutionsMenu = {
           label: "Services",
           items: [
             { label: "AV Design & Consulting", href: "/av-consulting-design" },
-            { label: "AV Installation & Integration", href: "/av-installation-integration" },
+            { label: "AV Installation & Integration", href: "/av-installation-and-integration" },
             { label: "AV Programming", href: "/av-programming" },
             { label: "AV AMC", href: "/av-annual-maintenance-contract" },
           ],

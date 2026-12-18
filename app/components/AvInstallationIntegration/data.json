@@ -5,6 +5,7 @@
     "highlightLast": 7,
     "description": "GS IT mounts and installs your displays, audio, cameras and control, makes the interior modifications they need, then integrates everything into one system that works with your network and meeting platform. Every room is tested before your team takes it over.",
     "backgroundImage": "/assets/images/av-installation-integration/banner.jpeg",
+    "backgroundImageAlt": "Professional AV installation team working in a modern Dubai office",
     "mobbanner": "/assets/images/av-installation-integration/mob-banner1.jpeg",
     "buttons": [
       {
@@ -12,14 +13,16 @@
         "icon": "ArrowRight",
         "bgButton": "bg-primary",
         "dark": true,
-        "href": "#services"
+        "href": "#use-cases",
+        "hideUrl": true
       },
       {
         "text": "Talk to an expert",
         "icon": "ArrowRight",
         "bgButton": "bg-white",
         "dark": false,
-        "href": "#enq=expert&src=Hero%3A+Talk+to+an+expert"
+        "href": "#enq=expert&src=Hero%3A+Talk+to+an+expert",
+        "hideUrl": true
       }
     ],
     "points": [
@@ -431,7 +434,11 @@
       },
       {
         "question": "What is included in a meeting room AV installation and integration?",
-        "answer": "Usually displays, audio, a video conferencing system, connectivity, cabling and control, installed into the room and integrated so meetings start from one interface."
+        "answer": "Usually displays, audio, a video conferencing system, connectivity, cabling and control, installed into the room and integrated so meetings start from one interface.",
+        "links": [
+          { "text": "video conferencing system", "href": "/video-conferencing-solutions" },
+          { "text": "meetings", "href": "/meeting-room-solutions" }
+        ]
       },
       {
         "question": "How long does AV installation and integration take?",
@@ -452,6 +459,7 @@
     "heading": "Get your AV system\n installed & integrated",
     "highlightLast": 7,
     "image": "/assets/images/av-installation-integration/ctabanner.jpeg",
+    "imageAlt": "AV control panel in a Dubai meeting room with integrated technology",
     "steps": [
       "Tell us about your spaces, equipment, fit-out stage and timeline.",
       "Our AV team reviews your requirements and, where needed, your drawings or site.",

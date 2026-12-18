@@ -185,7 +185,7 @@ export const includedData: FactorGroupsData = {
       { text: "Townhall AV", href: "/townhall-solutions" },
       { text: "Meeting Room Solutions", href: "/meeting-room" },
       { text: "AV Control & Room Automation", href: "/av-control-room-automation" },
-      { text: "AV Installation & Integration", href: "/av-installation-integration" },
+      { text: "AV Installation & Integration", href: "/av-installation-and-integration" },
       { text: "AV Programming", href: "/av-programming" },
     ],
   },
@@ -307,7 +307,7 @@ export const processData: ProcessOutputsData = {
   note: {
     text: "Support after handover is available under our {link}.",
     link: { text: "AV annual maintenance contracts", href: "/av-annual-maintenance-contract" },
-    button: { text: "See our AV installation & integration", href: "/av-installation-integration" },
+    button: { text: "See our AV installation & integration", href: "/av-installation-and-integration" },
   },
 };
 

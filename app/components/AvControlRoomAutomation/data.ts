@@ -178,7 +178,7 @@ export const includedData: FactorGroupsData = {
       { text: "Meeting room solutions", href: "/meeting-room" },
       { text: "Video conferencing", href: "/video-conferencing" },
       { text: "AV programming", href: "/av-programming" },
-      { text: "AV installation & integration", href: "/av-installation-integration" },
+      { text: "AV installation & integration", href: "/av-installation-and-integration" },
     ],
   },
 };

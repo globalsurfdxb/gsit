@@ -8,5 +8,5 @@ export const CANONICAL_SITE = "https://www.gs-it.ae";
 export const canonicalUrl = (urlOrPath: string): string => {
   const path = urlOrPath.startsWith(SITE) ? urlOrPath.slice(SITE.length) : urlOrPath;
   if (/^https?:\/\//.test(path)) return path;
-  return `${CANONICAL_SITE}${path.startsWith("/") ? path : `/${path}`}`;
+  return `${SITE}${path.startsWith("/") ? path : `/${path}`}`;
 };

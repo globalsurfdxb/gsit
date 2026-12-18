@@ -393,7 +393,7 @@ export const procedureData = {
 
 // Internal links shown under the steps (from the handoff, mapped to this site's routes)
 export const serviceLinks = {
-  installation: "/av-installation-integration",
+  installation: "/av-installation-and-integration",
   amc: "/av-annual-maintenance-contract",
   signage: "/digital-signage-solutions",
   iptv: "/iptv-solutions",

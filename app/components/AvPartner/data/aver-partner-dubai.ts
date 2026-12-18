@@ -165,7 +165,7 @@ export const averPartner: AvPartnerData = {
         title: "Installation and tuning",
         description: "AV installers mount cameras and speakerphones. Engineers set presets, tracking zones and voice tracking. See our AV installation service.",
         links: [
-          { text: "AV installation service", href: "/av-installation-integration" },
+          { text: "AV installation service", href: "/av-installation-and-integration" },
         ],
       },
       {
