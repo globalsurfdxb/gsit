@@ -778,7 +778,10 @@ export const TrustedbyData = [
   { src: "/assets/images/itamc/partner3.svg", alt: "Alef Education" },
   { src: "/assets/images/itamc/partner4.svg", alt: "noon Minutes" },
   { src: "/assets/images/itamc/partner5.svg", alt: "Marriott International" },
-  { src: "/assets/images/itamc/partner6.svg", alt: "Tasleeh Facilities Management" },
+  {
+    src: "/assets/images/itamc/partner6.svg",
+    alt: "Tasleeh Facilities Management",
+  },
   { src: "/assets/images/itamc/partner7.svg", alt: "SEW Eurodrive" },
   { src: "/assets/images/itamc/partner8.svg", alt: "Innovo" },
   { src: "/assets/images/itamc/partner9.svg", alt: "Al-Futtaim" },
@@ -788,6 +791,7 @@ export const TrustedbyData = [
   { src: "/assets/images/itamc/partner14.svg", alt: "SAIC" },
   { src: "/assets/images/itamc/partner15.svg", alt: "ICBC" },
   { src: "/assets/images/itamc/partner16.svg", alt: "Dubai Holding" },
+  { src: "/assets/images/itamc/tavira.svg", alt: "Tavira" },
 ];
 export const costScopeData = {
   title: "Why your final cost is scoped",
