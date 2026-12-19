@@ -22,9 +22,9 @@ const Index = () => (
     <BannerMain bannerData={data.bannerData as BannerData} descstyle="max-w-[62ch]" desktopOverlay />
     <TrustedBy TrustedbyData={TrustedbyData} />
     <OverviewBento data={data.overviewData as BentoData} variant={"subtitleBorder"} subtitleClass="max-w-[110ch]" />
-    <FactorGroups id="programming" data={data.installationData as FactorGroupsData} variant={"subtitle"} subtitleClass="max-w-[110ch]" />
+    <FactorGroups id="programming" data={data.installationData as FactorGroupsData} variant={"subtitle"} subtitleClass="max-w-[110ch]" groupHeadings hideUrls />
     <BenefitGrid data={data.principlesData as BenefitGridData} variant={"default"} subtitleClass="max-w-[56ch] lg:max-w-[40ch] 3xl:max-w-[60ch]" />
-     <SpaceCards data={data.useCasesData as SpaceCardsData} variant={"default"} subtitleClass="max-w-[60ch]" />
+     <SpaceCards data={data.useCasesData as SpaceCardsData} variant={"default"} subtitleClass="max-w-[60ch]" hideUrls />
     <ProcessOutputs data={data.processData as ProcessOutputsData} variant={"subtitleBorder"} subtitleClass="max-w-[110ch]" />
     <WhyCertified data={data.whyGsitData as WhyCertifiedData} variant={"default"} subtitleClass="max-w-[60ch]" />
     <FaqSection faqHeaderData={data.faqHeaderData} faqData={data.faqHeaderData.faqData} variant={"default"} numberOfListLeft={5} />

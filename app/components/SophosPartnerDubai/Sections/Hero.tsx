@@ -1,5 +1,6 @@
 /* eslint-disable @next/next/no-img-element */
 import PillLink from "./PillLink";
+import { keepCaseWords } from "@/app/components/common/KeepCase";
 
 export interface PartnerHeroData {
   art: string; // product art on the right, faded at the edges
@@ -72,7 +73,7 @@ export default function PartnerHero({ data }: { data: PartnerHeroData }) {
           )}
           <div className="flex gap-2">
             <span aria-hidden="true" className="relative top-2 size-2.5 min-w-2.5 bg-[#7fb2ff]" />
-            <span className="text-[12px] uppercase leading-[2.167] text-[#c9d5ee] md:text-18 md:leading-[1.6255] lg:leading-[1.625] 3xl:leading-[1.445]">{data.tag}</span>
+            <span className="text-[12px] uppercase leading-[2.167] text-[#c9d5ee] md:text-18 md:leading-[1.6255] lg:leading-[1.625] 3xl:leading-[1.445]">{keepCaseWords(data.tag)}</span>
           </div>
           <h1 className="mt-4 text-[30px] font-normal leading-[1.067] tracking-[-0.01em] text-balance md:mt-[26px] lg:text-[46px] lg:leading-[1.3045] 3xl:text-[56px] 3xl:leading-[1.0715]">
             <span className="block">{data.heading[0]}</span> <span className="block text-[#7fb2ff]">{data.heading[1]}</span>
