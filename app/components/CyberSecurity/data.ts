@@ -315,7 +315,7 @@ export const faqHeaderData = {
 export const servicesData = {
   tag: "Core Cybersecurity Services",
   heading: "Cyber Risk Coverage\n for Businesses",
-  highlightLast: '',
+  highlightLast: 0,
   subhead:
     "22 services across six areas, each one closing a specific gap in your organization. Start with the area that worries you most, or let us cover all six under one accountable team.",
   note: { text: "Not sure where to start?", link: "Talk to our team", href: "/contact-it-services-dubai", after: "and we will map your gaps first." },
