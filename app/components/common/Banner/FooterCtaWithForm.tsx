@@ -9,6 +9,7 @@ import { motion, useReducedMotion, type Variants } from "framer-motion";
 import SectionTag from "@/app/components/common/SectionTag";
 import HeadingTag from "@/app/components/common/HeadingTag";
 import CustomButton from "../CustomButton";
+import { contactData } from "@/app/components/common/data";
 import { submitFormSubmission } from "@/app/lib/form-submissions";
 import SendingText from "@/app/components/common/forms/SendingText";
 import FormSelect from "@/app/components/common/forms/FormSelect";
@@ -340,7 +341,7 @@ export default function FooterCtaWithForm({
               </ul>
             )}
             {extra && extraAfterPoints && <div className={`text-18 text-paragraph ${descclass ?? ""} mt-7`}>{extra}</div>}
-            {data.cta && (
+            {/* {data.cta && (
               <div className="mt-8 flex flex-col gap-4 md:flex-row md:items-center">
                 <CustomButton
                   text={data.cta}
@@ -361,7 +362,28 @@ export default function FooterCtaWithForm({
                   />
                 )}
               </div>
-            )}
+            )} */}
+            <div className="mt-8 flex flex-col gap-4 md:flex-row md:items-center">
+                <CustomButton
+                  text={`Call ${contactData.phone}`}
+                  dark={!data.ctaOutline}
+                  bgButton={data.ctaOutline ? "bg-white" : undefined}
+                  href={contactData.phoneHref}
+                  leadingIcon="Phone"
+                  icon="/assets/images/icons/fullarrow.svg"
+                />
+                <CustomButton
+                  text={contactData.email}
+                  dark={false}
+                  bgButton="bg-white"
+                  href={contactData.emailHref}
+                  leadingIcon="Mail"
+                  icon="/assets/images/icons/fullarrow.svg"
+                />
+              </div>
+  
+
+                
           </div>
           {formEl}
         </div>

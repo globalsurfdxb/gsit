@@ -22,7 +22,7 @@ export const bannerData = {
       icon: "/assets/images/icons/fullarrow.svg",
       bgButton: "bg-white",
       dark: false,
-      href: "#assessment",
+      href: "/contact-it-services-dubai",
     },
   ],
 };
@@ -99,56 +99,64 @@ export const OurSolutionsData = {
     "icon": "ShieldPlus",
     "title": "Microsoft 365",
     "description": "We license, set up and migrate email, files and Teams with security policies configured for your organization.",
-    "href": "/microsoft-365"
+    "href": "/microsoft-365",
+    "category": "Microsoft"
   },
   // Microsoft
   {
     "icon": "ShieldCheck",
     "title": "Microsoft Security",
     "description": "Identity protection, device compliance checks and threat detection guard your users and cloud apps.",
-    "href": "/microsoft-365-security"
+    "href": "/microsoft-365-security",
+    "category": "Microsoft"
   },
   // Microsoft
   {
     "icon": "Cloud",
     "title": "Azure Cloud",
     "description": "Your workloads run on Azure virtual machines and platform services that our engineers deploy and monitor.",
-    "href": "/azure-cloud-solutions"
+    "href": "/azure-cloud-solutions",
+    "category": "Microsoft"
   },
   // AI & Automation
   {
     "icon": "Sparkles",
     "title": "Microsoft Copilot",
     "description": "We handle Copilot licensing and readiness checks, then support the rollout as teams start drafting and summarizing in Microsoft 365.",
-    "href": "/microsoft-copilot"
+    "href": "/microsoft-copilot",
+    "category": "AI & Automation"
   },
   // AI & Automation
   {
     "icon": "Bot",
     "title": "AI Agents & Automation",
     "description": "Routine work like approvals, requests and data entry moves to custom AI agents and automated workflows.",
-    "href": "/ai-agents-automation"
+    "href": "/ai-agents-automation",
+    "category": "AI & Automation"
   },
   // Infrastructure & Hosting
   {
     "icon": "RefreshCw",
     "title": "Cloud Migration",
     "description": "Servers, files and applications move to the cloud in phases after a readiness assessment, keeping disruption low.",
-    "href": "/cloud-migration"
+    "href": "/cloud-migration",
+    "category": "Infrastructure & Hosting"
   },
   // Infrastructure & Hosting
   {
     "icon": "MonitorSmartphone",
     "title": "Desktop as a Service (DaaS)",
     "description": "Your staff opens secure cloud desktops from any device, hosted in UAE regions and managed by our team.",
-    "href": "/desktop-as-a-service"
+    "href": "/desktop-as-a-service",
+    "category": "Infrastructure & Hosting"
   },
   // Infrastructure & Hosting
   {
     "icon": "GlobeCheck",
     "title": "Web Hosting",
     "description": "Business website hosting across shared, VPS, dedicated or cloud servers with migration and support.",
-    "href": "#"
+    "href": "#",
+    "category": "Infrastructure & Hosting"
   },
 ]
 };

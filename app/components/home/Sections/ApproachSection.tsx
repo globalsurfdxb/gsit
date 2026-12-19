@@ -46,7 +46,7 @@ export default function ApproachSection({
           {/* Left: heading + CTA */}
           <div>
             {/* the design has no line under the left header, so the variant's border is reset here */}
-            <div className="[&>div]:border-b-0 [&>div]:pb-0">
+            <div className="[&>div]:border-b-0 [&>div]:pb-0 max-w-[70ch]">
               <SectionHeader data={data} variant={variant} subtitleClass={subtitleClass} />
             </div>
 
