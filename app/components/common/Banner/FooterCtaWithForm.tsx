@@ -29,6 +29,8 @@ export interface FeatureItem {
   ctaOutline?: boolean; // outlined main button instead of the filled one
   secondaryCta?: string;
   secondaryCtaHref?: string;
+  ctaIcon?: string; // lucide icon name shown before the primary button text, e.g. "Phone"
+  secondaryCtaIcon?: string; // lucide icon name shown before the text, e.g. "Mail"
   points?: string[];
 }
 
@@ -304,7 +306,7 @@ export default function FooterCtaWithForm({
   if (plain) {
     return (
       <section className="relative overflow-hidden rounded-2xl bg-white">
-        <div className="container relative z-[1] grid gap-8 py-10 lg:grid-cols-[1fr_520px] lg:items-center lg:gap-16 lg:py-[72px] 3xl:py-82">
+        <div className="container relative z-[1] grid gap-8 py-10 xl:grid-cols-[1fr_520px] lg:items-center lg:gap-16 lg:py-[72px] 3xl:py-82">
           <div>
             {data.tag && <SectionTag text={data.tag} />}
             <div className={data.tag ? "mt-4" : ""}>
@@ -334,6 +336,28 @@ export default function FooterCtaWithForm({
               </ul>
             )}
             {extra && extraAfterPoints && <div className={`text-18 text-paragraph ${descclass ?? ""} mt-7`}>{extra}</div>}
+            {data.cta && (
+              <div className="mt-8 flex flex-col gap-4 md:flex-row md:items-center">
+                <CustomButton
+                  text={data.cta}
+                  dark={!data.ctaOutline}
+                  bgButton={data.ctaOutline ? "bg-white" : undefined}
+                  href={data.ctaHref}
+                  leadingIcon={data.ctaIcon}
+                  icon="/assets/images/icons/fullarrow.svg"
+                />
+                {data.secondaryCta && (
+                  <CustomButton
+                    text={data.secondaryCta}
+                    dark={false}
+                    bgButton="bg-white"
+                    href={data.secondaryCtaHref}
+                    leadingIcon={data.secondaryCtaIcon}
+                    icon="/assets/images/icons/fullarrow.svg"
+                  />
+                )}
+              </div>
+            )}
           </div>
           {formEl}
         </div>
@@ -441,6 +465,7 @@ export default function FooterCtaWithForm({
                 dark={!data.ctaOutline}
                 bgButton={data.ctaOutline ? "bg-white" : undefined}
                 href={data.ctaHref}
+                leadingIcon={data.ctaIcon}
                 icon="/assets/images/icons/fullarrow.svg"
               />
               {data.secondaryCta && (
@@ -449,6 +474,7 @@ export default function FooterCtaWithForm({
                   dark={false}
                   bgButton="bg-white"
                   href={data.secondaryCtaHref}
+                  leadingIcon={data.secondaryCtaIcon}
                   icon="/assets/images/icons/fullarrow.svg"
                 />
               )}

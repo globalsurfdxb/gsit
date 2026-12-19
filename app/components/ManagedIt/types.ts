@@ -93,6 +93,7 @@ export type Section =
         highlightLast: number;
         text: string;
         button?: Link; // omit when the form beside it is the only action
+        contactButtons?: boolean; // Call + Email buttons under the points
         form: CallbackFormData;
       }
     >;

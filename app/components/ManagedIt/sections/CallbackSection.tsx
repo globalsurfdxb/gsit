@@ -1,6 +1,7 @@
 import FooterCtaWithForm from "@/app/components/common/Banner/FooterCtaWithForm";
 import TalkFirstLine from "@/app/components/common/Banner/TalkFirstLine";
 import type { SectionOf } from "./pick";
+import { contactData } from "@/app/components/common/data";
 
 export default function CallbackSection({ s }: { s: SectionOf<"callback"> }) {
   return (
@@ -13,8 +14,16 @@ export default function CallbackSection({ s }: { s: SectionOf<"callback"> }) {
           heading: s.heading,
           highlightLast: s.highlightLast,
           description: s.text,
-          cta: s.plain ? undefined : s.button?.text,
-          ctaHref: s.button?.href,
+          ...(s.contactButtons
+            ? {
+                cta: `Call ${contactData.phone}`,
+                ctaHref: contactData.phoneHref,
+                ctaIcon: "Phone",
+                secondaryCta: contactData.email,
+                secondaryCtaHref: contactData.emailHref,
+                secondaryCtaIcon: "Mail",
+              }
+            : { cta: s.plain ? undefined : s.button?.text, ctaHref: s.button?.href }),
           points: s.points,
         }}
         plain={s.plain}

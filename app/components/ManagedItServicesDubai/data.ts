@@ -15,7 +15,7 @@ const FAQS = [
   {
     question: "What is the difference between managed IT and IT AMC?",
     answer:
-      "An IT AMC keeps your systems maintained and supported within an agreed SLA. Managed IT builds on that foundation. It includes everything in the AMC and adds 24/7 monitoring, managed security, cloud and identity administration, tested backup and recovery, and a vCIO. An AMC supports your IT; managed IT runs it for you.",
+      "An IT AMC keeps your systems maintained and supported within an agreed SLA. Managed IT builds on that foundation. It includes everything in the AMC and adds 24/7 monitoring, managed security, cloud and identity administration, tested backup and recovery, and a vCIO.",
   },
   {
     question: "Is managed IT better than hiring an in-house IT engineer in Dubai?",
@@ -25,7 +25,7 @@ const FAQS = [
   {
     question: "How long does onboarding take, and is it disruptive?",
     answer:
-      "Onboarding is planned around your working hours, with monitoring agents, backups and access controls deployed after hours. Most clients move from first consultation to fully managed IT within five business days, depending on users, devices and sites. Known issues are cleared before steady-state service begins.",
+      "Most clients are fully managed within two to three weeks of sign-off, depending on users, devices and sites. Onboarding is planned around your working hours, with monitoring agents, backups and access controls deployed after hours. Known issues are cleared before steady-state service begins.",
   },
   {
     question: "What does a managed IT service contract include?",
@@ -35,17 +35,17 @@ const FAQS = [
   {
     question: "How quickly are IT issues handled under managed IT?",
     answer:
-      "Remote response begins within 10 minutes on every priority. Critical outages carry a 2-hour remote and 4-hour on-site resolution target with 24/7 coverage. High-priority issues are resolved on-site the same business day when reported before 2:00 PM. Every target is written into your SLA.",
+      "Remote response begins within 10 minutes on every priority. Critical outages carry a 2-hour remote and 4-hour on-site resolution target, with 24/7 coverage depending on your plan. High-priority issues have a same-business-day on-site resolution target when reported before 2:00 PM. Every target is written into your SLA.",
   },
   {
     question: "Can managed IT support multi-location businesses in the UAE?",
     answer:
-      "Yes. We monitor and manage networks, devices and users across every office, branch and warehouse to one support standard. You get a single point of contact and one monthly report covering all sites, and the number of locations is factored into your scope and fixed monthly fee.",
+      "Yes. We monitor and manage networks, devices and users across your offices, branches and warehouses to one support standard. You get a single point of contact and one monthly report covering all sites, and the number of locations is factored into your scope and fixed monthly fee.",
   },
   {
     question: "Will managed IT help with compliance in Dubai and the UAE?",
     answer:
-      "Managed IT gives you the controls and records auditors ask for: access policies, patch history, backup test results, security reports and documented changes. Your vCIO reviews your setup against the requirements that apply to your sector, so gaps are found and fixed before an audit, not during one.",
+      "Managed IT gives you the controls and records auditors ask for: access policies, patch history, backup test results, security reports and documented changes. Your vCIO reviews your setup against the requirements that apply to your sector, so gaps can be addressed ahead of an audit.",
   },
   {
     question: "How much do managed IT services cost in Dubai?",
@@ -71,15 +71,15 @@ const DOMAINS: { tag: string; items: [string, string][] }[] = [
   {
     tag: "Operations & Support",
     items: [
-      ["24/7 Monitoring", "System health checked continuously, so issues are fixed before users notice."],
+      ["24/7 Monitoring", "System health checked continuously, so most issues are caught before users notice."],
       ["Patching & Maintenance", "Updates applied after hours to close gaps without disrupting work."],
-      ["Helpdesk & On-Site", "Real engineers on every request, remote first and on-site when needed."],
+      ["Helpdesk & On-Site", "Qualified engineers handle requests, remote first and on-site when needed."],
     ],
   },
   {
     tag: "Security & Network",
     items: [
-      ["Cybersecurity Management", "Firewalls, endpoints and email run together to detect and resolve risk fast."],
+      ["Cybersecurity Management", "Firewalls, endpoints and email run together to detect and contain threats early."],
       ["Vulnerability Management", "Weak points found and closed on a schedule, not after an incident."],
       ["Network & Connectivity", "Stable connectivity across users, floors and branches."],
     ],
@@ -88,7 +88,7 @@ const DOMAINS: { tag: string; items: [string, string][] }[] = [
     tag: "Cloud, Identity & Data",
     items: [
       ["Microsoft 365 & Azure", "Tenants set up, secured and managed for stable cost and performance."],
-      ["Identity & Access", "Staff get what they need on day one, and lose it on their last."],
+      ["Identity & Access", "Access is granted on a new hire's first day and removed on their last."],
       ["Backup & Disaster Recovery", "Backups verified daily and recovery tested, so restoring is routine."],
     ],
   },
@@ -124,12 +124,13 @@ export const managedItServicesDubai: ManagedItPage = {
     description:
       "Managed IT services in Dubai from GS IT go beyond support and maintenance. We take ownership of running your IT: 24/7 monitoring, managed security, Microsoft cloud, tested recovery and a dedicated vCIO, under one SLA and one fixed monthly fee.",
     buttons: [
-      { text: "Get a managed IT quote", href: "#get-started", outline: false },
-      {
+       {
         text: "See what full management adds",
         href: "#amc-vs-managed",
-        outline: true,
+        outline: false,
       },
+      { text: "Get a managed <uppercase>IT</uppercase> quote", href: "#get-started", outline: true } 
+     
     ],
     points: [
       { value: "24/7", desc: "Proactive monitoring" },
@@ -191,14 +192,14 @@ export const managedItServicesDubai: ManagedItPage = {
     {
       type: "issues",
       data: {
-        heading: "Familiar \n Challenges?",
+        heading: "Familiar\nChallenges?",
         highlightLast: 1,
-        ctaText: "Solve them with Managed IT",
+        ctaText: "Solve them with managed <uppercase>IT</uppercase>",
         ctaHref: "#get-started",
         issues: [
           {
             icon: "CalendarClock",
-            text: "Weekend server incidents leading up to weekday downtime.",
+            text: "Weekend server incidents leading to weekday downtime.",
           },
           {
             icon: "DatabaseBackup",
@@ -214,7 +215,11 @@ export const managedItServicesDubai: ManagedItPage = {
           },
           {
             icon: "CalendarSync",
-            text: "Lack of vigilance during UAE holidays and after-hour windows.",
+            text: "No coverage during UAE holidays and after-hours windows.",
+          },
+          {
+            icon: "Timer",
+            text: "Slow response times causing prolonged delays in operations.",
           },
         ],
       },
@@ -225,13 +230,13 @@ export const managedItServicesDubai: ManagedItPage = {
       data: {
         header: {
           tag: "IT AMC vs managed IT",
-          heading: "Same Partner.\nA Higher Level of Care.",
+          heading: "Same Partner,\nA Higher Level of Care",
           highlightLast: 5,
           subhead:
             "Both are GS IT contracts with written SLAs. The difference is ownership: an AMC supports your IT, managed IT runs it for you.",
         },
         columns: ["Area", "GS IT 360° IT AMC", "GS IT Managed IT"],
-        badge: "Full ownership",
+        badge: "Full Ownership",
         highlight: { title: "GS IT Managed IT", sub: "" },
         ariaLabel: "GS IT 360° IT AMC compared with GS IT Managed IT",
         rows: [
@@ -257,7 +262,7 @@ export const managedItServicesDubai: ManagedItPage = {
             "security",
             "Cybersecurity",
             "Security devices supported and maintained",
-            "Firewall, endpoint and email run as one defence layer, with SOC on Enterprise",
+            "Firewall, endpoint and email run as one defense layer, with scope set by plan and SOC on Enterprise",
           ],
           [
             "backup",
@@ -269,7 +274,7 @@ export const managedItServicesDubai: ManagedItPage = {
             "m365",
             "Microsoft 365 & Azure",
             "User and platform support",
-            "Tenants administered, secured and licence-optimised",
+            "Tenants administered, secured and license-optimized",
           ],
           [
             "identity",
@@ -308,7 +313,7 @@ export const managedItServicesDubai: ManagedItPage = {
       id: "whats-included",
       head: {
         tag: "What's included",
-        heading: "One Contract.\nEvery Layer Covered.",
+        heading: "One Contract,\nEvery Layer Covered",
         highlightLast: 3,
         subhead:
           "One agreement, one point of contact and one team accountable for four service domains, all run proactively.",
@@ -336,7 +341,7 @@ export const managedItServicesDubai: ManagedItPage = {
       id: "team",
       head: {
         tag: "Your team",
-        heading: "A Full IT Department.\nUnder One Contract.",
+        heading: "A Full IT Department\nUnder One Contract",
         highlightLast: 3,
         subhead:
           "Hiring this range of skills in-house is slow and costly. Managed IT gives you named specialists in each discipline for one monthly fee.",
@@ -354,7 +359,7 @@ export const managedItServicesDubai: ManagedItPage = {
           id: "security",
           title: "Cybersecurity Analyst",
           description:
-            "Security tools monitored and threats handled early, before they become incidents.",
+            "Security tools monitored and threats investigated quickly to limit their impact.",
           icon: "ShieldCheck",
         },
         {
@@ -368,14 +373,14 @@ export const managedItServicesDubai: ManagedItPage = {
           id: "cloud",
           title: "Cloud & M365 Specialist",
           description:
-            "Azure environments and Microsoft 365 licences run securely and efficiently.",
+            "Azure environments and Microsoft 365 licenses run securely and efficiently.",
           icon: "Cloud",
         },
         {
           id: "backup",
           title: "Backup & DR Specialist",
           description:
-            "Backups checked daily and recovery tested, so restoration is proven, not assumed.",
+            "Owns backup policy, restore tests and the DR plan.",
           icon: "History",
         },
         {
@@ -401,9 +406,9 @@ export const managedItServicesDubai: ManagedItPage = {
         },
       ],
       accreditation: {
-        title: "Our team's certifications",
+        title: "Certifications & Partner Accreditations",
         subtitle:
-          "Individual certifications held by GS IT engineers across the cloud, security and networking platforms we manage for you.",
+          "Engineer certifications and GS IT partner accreditations across the cloud, security and networking platforms we manage for you.",
       },
     },
     {
@@ -419,10 +424,10 @@ export const managedItServicesDubai: ManagedItPage = {
       fit: {
         itemHeading: "h3",
         business: {
-          title: "Who it's for",
+          title: "Who It's For",
           items: [
             {
-              title: "Growing SMEs and enterprises",
+              title: "Growing SMEs & enterprises",
               description: "Coverage that scales with users and sites",
             },
             {
@@ -441,30 +446,30 @@ export const managedItServicesDubai: ManagedItPage = {
           ],
         },
         challenges: {
-          title: "Signs you need more than support",
+          title: "Signs You Need More Than Support",
           items: [
             {
-              title: "Weekend incidents become Monday downtime",
-              description: "No one is watching out of hours",
+              title: "Monday backlogs from weekend issues",
+              description: "Alerts outside office hours go unanswered",
             },
             {
               title: "Security handled device by device",
               description: "No single view of your risk",
             },
             {
-              title: "Backups nobody has tested",
-              description: "Years of data resting on an assumption",
+              title: "Backups with no restore test",
+              description: "Recovery time stays unknown until something fails",
             },
             {
-              title: "IT spend with no plan behind it",
-              description: "Costs rise without visible progress",
+              title: "Budgets without a roadmap",
+              description: "Spending follows problems as they appear",
             },
           ],
         },
         note: {
-          title: "How we scope it",
+          title: "How We Scope It",
           description:
-            "Every contract starts with a free IT assessment of your network, servers, endpoints and risks. We size the service to your users, devices, sites and compliance needs, and agree the SLA in writing before anything starts. You get one fixed monthly fee and a documented scope, so nothing changes unexpectedly during delivery.",
+            "Every contract starts with a free IT assessment of your network, servers, endpoints and risks. We size the service to your users, devices, sites and compliance needs and agree on the SLA in writing before work begins. You get one fixed monthly fee and a documented scope, so any change needs your approval first.",
         },
       },
     },
@@ -474,7 +479,7 @@ export const managedItServicesDubai: ManagedItPage = {
       data: {
         header: {
           tag: "Managed IT plans",
-          heading: "Three Plans.\nScoped to Your Business.",
+          heading: "Three Plans\nScoped to Your Business",
           highlightLast: 4,
           subhead:
             "Every plan includes 24/7 monitoring, a written SLA and monthly reporting. Your fixed monthly fee is set after a free IT assessment.",
@@ -489,10 +494,10 @@ export const managedItServicesDubai: ManagedItPage = {
             description: "Small teams, up to 20 users",
             features: [
               { label: "24/7 remote monitoring", value: "Included" },
-              { label: "Helpdesk support", value: "8×5" },
+              { label: "Helpdesk support", value: "8/5" },
               { label: "Patch management", value: "Monthly" },
               { label: "Backup monitoring", value: "Included" },
-              { label: "Preventive on-site visit", value: "1 / month" },
+              { label: "On-site visits", value: "1 / month" },
               { label: "Monthly IT report", value: "Included" },
             ],
             onsiteSupportTime: "",
@@ -503,10 +508,10 @@ export const managedItServicesDubai: ManagedItPage = {
             id: "professional",
             priorityLabel: "Managed IT",
             title: "Professional",
-            description: "Growing teams, 20 to 60 users",
+            description: "Growing teams, 21 to 60 users",
             features: [
               { label: "24/7 remote monitoring", value: "Included" },
-              { label: "Helpdesk support", value: "24×5" },
+              { label: "Helpdesk support", value: "24/5" },
               { label: "Patch management", value: "Weekly" },
               { label: "Dedicated IT engineer", value: "Included" },
               { label: "On-site visits", value: "2 / month" },
@@ -522,10 +527,10 @@ export const managedItServicesDubai: ManagedItPage = {
             id: "enterprise",
             priorityLabel: "Full managed stack",
             title: "Enterprise",
-            description: "Complex or multi-site, 60+ users",
+            description: "Complex or multi-site, 61+ users",
             features: [
               { label: "24/7 monitoring + SOC", value: "Included" },
-              { label: "Helpdesk support", value: "24×7" },
+              { label: "Helpdesk support", value: "24/7" },
               { label: "Patch management", value: "Automated" },
               { label: "Dedicated engineer + team lead", value: "Included" },
               { label: "On-site visits", value: "Unlimited" },
@@ -542,7 +547,7 @@ export const managedItServicesDubai: ManagedItPage = {
       },
       box: {
         title: "What shapes your monthly fee",
-        text: "We quote against your real environment, not a generic tier. The assessment is free and comes with a documented scope.",
+        text: "We quote against your real environment, using your plan as a starting point. The assessment is free and comes with a documented scope.",
         checks: [
           "Number of users and devices",
           "On-site vs remote support ratio",
@@ -560,10 +565,10 @@ export const managedItServicesDubai: ManagedItPage = {
       data: {
         header: {
           tag: "Our commitment",
-          heading: "Clear Targets.\nWritten Into Your SLA.",
+          heading: "Clear Targets\nWritten Into Your SLA",
           highlightLast: 4,
           subhead:
-            "Response and resolution targets are written into your contract, with no conditional clauses or hidden limits.",
+            "Response and resolution targets are written into your contract.",
         },
         topBanner: {
           time: "0–10 min",
@@ -581,7 +586,7 @@ export const managedItServicesDubai: ManagedItPage = {
             title: "Total outage",
             description:
               "Network, server or core service down, with all users affected.",
-            features: [{ label: "Coverage", value: "24/7" }],
+            features: [{ label: "Coverage", value: "24/7 (by plan)" }],
             onsiteSupportTime: "2 hours",
             resolutionApproachTitle: "4 hours",
             resolutionApproachDesc: "",
@@ -626,10 +631,10 @@ export const managedItServicesDubai: ManagedItPage = {
             id: "level-1",
             level: "Level 01",
             role: "First contact",
-            title: "Your dedicated engineer",
+            title: "Your Assigned Engineer",
             titleLinks: [
               {
-                text: "dedicated engineer",
+                text: "Assigned Engineer",
                 href: "/resident-onsite-engineers-dubai",
               },
             ],
@@ -640,7 +645,7 @@ export const managedItServicesDubai: ManagedItPage = {
             id: "level-2",
             level: "Level 02",
             role: "Escalation",
-            title: "IT team lead",
+            title: "IT Team Lead",
             description:
               "A senior engineer takes over if an issue stays open or an SLA deadline nears.",
           },
@@ -648,7 +653,7 @@ export const managedItServicesDubai: ManagedItPage = {
             id: "level-3",
             level: "Level 03",
             role: "Management",
-            title: "Department head",
+            title: "Department Head",
             description:
               "GS IT management steps in on critical, complex or persistent issues.",
           },
@@ -660,7 +665,7 @@ export const managedItServicesDubai: ManagedItPage = {
       id: "reviews",
       head: {
         tag: "Client reviews",
-        heading: "Trusted by\n1,500+ Dubai Businesses",
+        heading: "Trusted by\n1,500+ UAE Businesses",
         highlightLast: 3,
         subhead: "",
       },
@@ -669,11 +674,11 @@ export const managedItServicesDubai: ManagedItPage = {
       type: "ctaBar",
       id: "discovery-call",
       cta: {
-        kicker: "Free discovery call",
-        title: "Find Out What Your IT Is Missing",
+        kicker: "FREE IT ASSESSMENT",
+        title: "Find out what your IT is missing",
         text: "Talk to our specialists. We review your environment and show you what full management would change, before you commit to anything.",
         button: {
-          text: "Get a consultation",
+          text: "Book your IT assessment",
           href: "/contact-it-services-dubai",
         },
       },
@@ -693,7 +698,7 @@ export const managedItServicesDubai: ManagedItPage = {
       items: [
         {
           icon: '<rect width="20" height="12" x="2" y="6" rx="2"></rect> <circle cx="12" cy="12" r="2"></circle> <path d="M6 12h.01M18 12h.01"></path>',
-          title: "Financial services",
+          title: "Financial Services",
           text: "Secure, compliance-ready infrastructure and audit evidence.",
         },
         {
@@ -703,7 +708,7 @@ export const managedItServicesDubai: ManagedItPage = {
         },
         {
           icon: '<path d="M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18Z"></path> <path d="M6 12H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2"></path> <path d="M18 9h2a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-2"></path> <path d="M10 6h4"></path> <path d="M10 10h4"></path> <path d="M10 14h4"></path> <path d="M10 18h4"></path>',
-          title: "Construction & real estate",
+          title: "Construction & Real Estate",
           text: "Site-to-office connectivity and secure project data.",
         },
         {
@@ -723,13 +728,13 @@ export const managedItServicesDubai: ManagedItPage = {
         },
         {
           icon: '<path d="M2 20a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V8l-7 5V8l-7 5V4a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2Z"></path> <path d="M17 18h1"></path> <path d="M12 18h1"></path> <path d="M7 18h1"></path>',
-          title: "Manufacturing & logistics",
+          title: "Manufacturing & Logistics",
           text: "ERP, warehouse networks and industrial IoT.",
         },
       ],
       last: {
-        title: "Your industry",
-        text: "1,500+ clients across every sector. Let's talk",
+        title: "Your Industry",
+        text: "1,500+ UAE clients across many sectors. Let's talk.",
         href: "/contact-it-services-dubai",
       },
     },
@@ -741,7 +746,7 @@ export const managedItServicesDubai: ManagedItPage = {
         heading: "Fully Managed\nin Six Steps",
         highlightLast: 3,
         subhead:
-          "Onboarding is planned for zero disruption. Most clients go from first call to fully managed IT within five business days.",
+          "With each step scheduled to limit disruption, most clients are fully managed within two to three weeks of sign-off.",
         variant: "stackRule",
       },
       items: [
@@ -762,7 +767,7 @@ export const managedItServicesDubai: ManagedItPage = {
           text: "Monitoring agents, backups and access controls deployed after hours.",
         },
         {
-          title: "Stabilisation",
+          title: "Stabilization",
           text: "Known issues and open tickets cleared before steady-state service.",
         },
         {
@@ -786,9 +791,10 @@ export const managedItServicesDubai: ManagedItPage = {
       id: "related",
       head: {
         tag: "Related services",
-        heading: "Explore Related Services",
+        heading: "Explore\nRelated Services",
         highlightLast: 2,
-        subhead: "",
+        subhead:
+          "Compare support options or go deeper into the security, infrastructure and cloud services that connect with managed IT.",
       },
       items: [
         {
@@ -804,7 +810,7 @@ export const managedItServicesDubai: ManagedItPage = {
         {
           icon: '<rect height="8" rx="2" ry="2" width="20" x="2" y="2"></rect> <rect height="8" rx="2" ry="2" width="20" x="2" y="14"></rect> <line x1="6" x2="6.01" y1="6" y2="6"></line> <line x1="6" x2="6.01" y1="18" y2="18"></line>',
           title: "IT Infrastructure",
-          href: "/network-solutions",
+          href: "/it-infrastructure",
         },
         {
           icon: '<path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"></path>',
@@ -839,6 +845,7 @@ export const managedItServicesDubai: ManagedItPage = {
         "One fixed monthly fee",
         "Reply within one business day",
       ],
+      contactButtons: true,
       form: {
         title: "Request a managed IT quote",
         subtitle: "We reply within one business day.",
@@ -883,7 +890,7 @@ export const managedItServicesDubai: ManagedItPage = {
             required: true,
             half: true,
             placeholder: "Select",
-            options: ["1 to 20", "21 to 60", "61 to 150", "150+"],
+            options: ["1 to 20", "21 to 60", "61+"],
           },
           {
             name: "current_support",
