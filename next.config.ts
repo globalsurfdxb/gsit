@@ -144,7 +144,7 @@ const nextConfig: NextConfig = {
         ["/iot-solutions-dubai", "/iot-services"],
         ["/structured-cabling", "/structured-cabling-company"],
         // Old pages kept as noindex copies under /backup/; their old slugs go to the newer live pages
-        ["/switching-routing", "/switching-and-routing-solutions"],
+        // ["/switching-routing", "/switching-and-routing-solutions"],
         ["/managed-wi-fi-solutions", "/managed-wifi-solutions-dubai"],
         ["/integrated-call-center-solutions", "/call-center-solutions"],
 
