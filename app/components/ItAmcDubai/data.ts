@@ -1168,8 +1168,13 @@ export const recomData = {
   heading: "Ready for Reliable,\nHassle-Free IT?",
   highlightLast: 7,
   cta: `Call ${contactData.phone}`,
-  ctaHref: contactData.phoneHref,
-  ctaOutline: true,
+  ctaHref: contactData.phoneHref, 
+  secondaryCta: contactData.email,
+  secondaryCtaHref: contactData.emailHref,
+  secondaryCtaIcon: "Mail",
+
+
+  ctaOutline: false,
   description:
     "Free infrastructure audit · Custom proposal in 24hrs · No lock-in on renewal",
 };

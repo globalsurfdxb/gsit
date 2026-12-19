@@ -129,7 +129,7 @@ export const managedItServicesDubai: ManagedItPage = {
         href: "#amc-vs-managed",
         outline: false,
       },
-      { text: "Get a managed IT quote", href: "#get-started", outline: true } 
+      { text: "Get a managed <uppercase>IT</uppercase> quote", href: "#get-started", outline: true } 
      
     ],
     points: [
@@ -674,7 +674,7 @@ export const managedItServicesDubai: ManagedItPage = {
       type: "ctaBar",
       id: "discovery-call",
       cta: {
-        kicker: "Free IT assessment",
+        kicker: "FREE IT ASSESSMENT",
         title: "Find out what your IT is missing",
         text: "Talk to our specialists. We review your environment and show you what full management would change, before you commit to anything.",
         button: {
@@ -810,7 +810,7 @@ export const managedItServicesDubai: ManagedItPage = {
         {
           icon: '<rect height="8" rx="2" ry="2" width="20" x="2" y="2"></rect> <rect height="8" rx="2" ry="2" width="20" x="2" y="14"></rect> <line x1="6" x2="6.01" y1="6" y2="6"></line> <line x1="6" x2="6.01" y1="18" y2="18"></line>',
           title: "IT Infrastructure",
-          href: "/network-solutions",
+          href: "/it-infrastructure",
         },
         {
           icon: '<path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"></path>',
@@ -845,6 +845,7 @@ export const managedItServicesDubai: ManagedItPage = {
         "One fixed monthly fee",
         "Reply within one business day",
       ],
+      contactButtons: true,
       form: {
         title: "Request a managed IT quote",
         subtitle: "We reply within one business day.",

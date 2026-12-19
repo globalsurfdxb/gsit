@@ -318,8 +318,8 @@
       "Hands-On Staff Training",
       "AMC Support Plans Available"
     ],
-    "cta": "Book a consultation call",
-    "ctaHref": "mailto:hello@gs-it.ae",
+    "cta": "{email}",
+    "ctaHref": "{email_href}",
     "secondaryCta": "{phone}",
     "secondaryCtaHref": "{phone_href}"
   },
