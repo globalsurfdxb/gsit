@@ -36,7 +36,7 @@ export default function FaqSection({
   related,
   subtitleClass,
 }: FaqProps) {
-  const [openIndex, setOpenIndex] = useState<number | null>(0);
+  const [openIndex, setOpenIndex] = useState<number | null>(null);
   const [showAll, setShowAll] = useState(false);
 
   const MOBILE_LIMIT = 5;
