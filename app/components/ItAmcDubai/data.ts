@@ -29,32 +29,32 @@ export const BannerFormItem = {
   mobbanner: "/assets/images/itamc/banner-mob1.jpeg",
   buttons: [
     {
-      text: "Get a Quote",
+      text: "Explore 360° <uppercase>IT AMC</uppercase>",
       icon: "ArrowRight",
       bgButton: "bg-primary",
       dark: true,
-      href: "#get-a-quote",
-    },
-    {
-      // text: "30 Minutes IT consultation",
-      text: "Explore 360° IT AMC",
-      icon: "ArrowRight",
-      bgButton: "bg-transparent",
-      dark: false,
       href: "#amc-scope",
       hoverScroll: true,
     },
+    {
+      // text: "30 Minutes IT consultation",
+      text: "Get a quote",
+      icon: "ArrowRight",
+      bgButton: "bg-transparent",
+      dark: false,
+      href: "#get-a-quote",
+    },
   ],
   points: [
-    { value: "24/7", desc: "Remote Support" },
-    { value: "0–10 Min", desc: "Remote Response" },
-    { value: "1–4 Hours", desc: "Critical On-Site Support" },
-    { value: "360°", desc: "Service Coverage" },
+    { value: "24/7", desc: "Remote support" },
+    { value: "0–10 Min", desc: "Remote response" },
+    { value: "1–4 Hours", desc: "Critical on-site support" },
+    { value: "360°", desc: "Service coverage" },
   ],
   form: {
     title: "Request a Call Back",
     subtitle: "Let's discuss your IT support needs",
-    submitText: "Request Call Back",
+    submitText: "Request call back",
     userOptions: ["1 - 10", "11 - 25", "26 - 50", "51 - 100", "100+"],
   },
 };
@@ -267,7 +267,7 @@ export const AMC_DOMAINS_DATA = {
 
 export const comparisonData = {
   header: {
-    tag: "THE REAL COMPARISON",
+    tag: "The Real Comparison",
     heading: "One 360° AMC Provider.\nOr Separate IT, AV & ELV Contractors.",
     highlightLast: 6,
     subhead:
@@ -932,7 +932,7 @@ export const seeITData = {
   mobthumbnail: "/assets/images/itamc/itamcthumb2mob.jpg",
   mobthumbnailAlt: "IT AMC engineer inspecting server and network equipment",
   videoUrl: "https://www.youtube.com/embed/2kVbUEsn8uk",
-  label: "See Our IT AMC in Action",
+  label: "See our IT AMC in action",
 };
 
 // data/escalationData.ts
@@ -1116,11 +1116,11 @@ export const faqHeaderData = {
 };
 
 export const relatedServicesHeaderData = {
-  tag: "SERVICE LEVEL AGREEMENT",
+  tag: "Explore More",
   heading: "Related Services",
   highlightLast: 1,
   subhead:
-    "Every IT AMC solutions comes with a formal SLA. When something breaks, you know exactly how fast we respond, in writing, not promises.",
+    "Explore the GS IT services that complement our IT AMC solutions.",
   relatedServicesData: [
     {
       icon: "BriefcaseBusiness",
@@ -1179,7 +1179,7 @@ export const itAmcFooterForm: CallbackFormData = {
   title: "Request a Call Back",
   titleAs: "p",
   subtitle: "Let's discuss your IT support needs",
-  submitText: "Request Call Back",
+  submitText: "Request call back",
   fields: [
     { name: "name", label: "Name", type: "text", required: true, autoComplete: "name", half: true },
     { name: "company", label: "Company", type: "text", autoComplete: "organization", half: true },
@@ -1275,7 +1275,7 @@ export const ClientOutcomesData = {
 
 export const teamAccreditationData = {
   header: {
-    tag: "OUR TEAM & ACCREDITATION",
+    tag: "Our Team & Accreditation",
     heading: "100+ Certified Engineers.\nEvery Layer of Your Technology.",
     highlightLast: 5,
     subhead:
@@ -1433,8 +1433,8 @@ export const teamAccreditationData = {
 
 export const coverageModelsData = {
   header: {
-    tag: "OUR COVERAGE TYPES",
-    heading: "The Right Model for \nYour Business",
+    tag: "Our Coverage Types",
+    heading: "The Right Model for\nYour Business",
     highlightLast: 2, // Highlights "Your Business" or as per your pattern
     subhead:
       "Not every business needs the same support structure. Choose the coverage model that fits your team, budget, and operational requirements.",
@@ -1442,14 +1442,14 @@ export const coverageModelsData = {
   models: [
     {
       id: "comprehensive-amc",
-      tag: "Most comprehensive",
+      tag: "MOST COMPREHENSIVE",
       title: "Comprehensive AMC",
       description:
         "Covers hardware, labor and parts under one fixed monthly cost. Software licensing is billed separately.",
     },
     {
       id: "non-comprehensive-amc",
-      tag: "Good for newer setups",
+      tag: "GOOD FOR NEWER SETUPS",
       title: "Non-Comprehensive AMC",
       description:
         "Covers labor and preventive maintenance at a fixed monthly cost. Parts and hardware are replaced at cost, which suits newer environments.",
@@ -1458,7 +1458,7 @@ export const coverageModelsData = {
       id: "demand-support",
       href: "/on-call-it-support-dubai",
       cue: "Learn more",
-      tag: "Pay per incident",
+      tag: "PAY PER INCIDENT",
       title: "Demand & Issue-Based Support",
       description:
         "Pay only when you need support. On-call assistance is billed per incident or visit, with no contract commitment.",
@@ -1467,7 +1467,7 @@ export const coverageModelsData = {
       id: "resident-engineer",
       href: "/resident-It-engineer-amc", // capital "I": matches the page's URL
       cue: "Learn more",
-      tag: "On-premise",
+      tag: "ON-PREMISE",
       title: "Resident Engineer AMC",
       description:
         "A dedicated GS IT engineer is stationed at your premises full time, giving you an in-house IT resource without the hiring cost.",
@@ -1483,7 +1483,7 @@ export const coverageModelsData = {
     },
     {
       id: "structured-handover",
-      tag: "Switching provider?",
+      tag: "SWITCHING PROVIDER?",
       title: "Structured Handover",
       description:
         "Already under AMC elsewhere? Switch to GS IT through a planned 3-day handover.",
@@ -1514,7 +1514,7 @@ export interface EscalationLevelItem {
 
 export const slaEscalationData = {
   header: {
-    tag: "OUR COMMITMENT",
+    tag: "Our Commitment",
     heading: "IT AMC Service Level Agreement",
     subhead: "Clear priorities. Defined response. Accountable support.",
     highlightLast: 2,
@@ -1527,7 +1527,7 @@ export const slaEscalationData = {
   priorityLevels: [
     {
       id: "high-priority",
-      priorityLabel: "High Priority",
+      priorityLabel: "HIGH PRIORITY",
       title: "Total outage",
       description:
         "Core network, server or firewall failure. A business-critical system is offline.",
@@ -1538,7 +1538,7 @@ export const slaEscalationData = {
     },
     {
       id: "medium-priority",
-      priorityLabel: "Medium Priority",
+      priorityLabel: "MEDIUM PRIORITY",
       title: "Partial outage",
       description:
         "A shared device, team or department is affected, or performance is degraded.",
@@ -1549,7 +1549,7 @@ export const slaEscalationData = {
     },
     {
       id: "low-priority",
-      priorityLabel: "Low Priority",
+      priorityLabel: "LOW PRIORITY",
       title: "Minor / single-user issue",
       description:
         "A non-critical application, email or peripheral issue affecting one or two users.",
@@ -1562,7 +1562,7 @@ export const slaEscalationData = {
   disclaimer:
     "Support timings apply within the hours and locations covered by your AMC. Resolution targets depend on issue complexity, parts availability, vendor or ISP support, access and client approvals.",
   escalationHeader: {
-    tag: "ESCALATION MATRIX",
+    tag: "Escalation Matrix",
     heading: "A Clear Path to Every Fix",
     subhead:
       "Every issue is triaged, assigned and escalated by priority.",
@@ -1596,7 +1596,7 @@ export const slaEscalationData = {
 };
 
 export const pricingPlansData = {
-  tag: "OUR IT AMC PLANS",
+  tag: "Our IT AMC Plans",
   heading: "How Much Does IT AMC \nCost in Dubai? (2026)",
   highlightLast: 2,
   subhead:
@@ -1611,8 +1611,8 @@ export const pricingPlansData = {
       tagline: "For Small Offices",
       isPopular: false,
       features: [
-        { label: "Remote support", value: "8x5 to 24x7" },
-        { label: "Onsite Support", value: "As Required" },
+        { label: "Remote Support", value: "8×5 to 24×7" },
+        { label: "On-Site Support", value: "As Required" },
         { label: "Preventive Maintenance", value: "As Required" },
         { label: "Standard Monitoring", value: "Standard" },
         { label: "Assigned Technical Lead", value: "Included" },
@@ -1623,7 +1623,7 @@ export const pricingPlansData = {
           value: "IT / Cloud / Cybersecurity / AV / ELV / SIRA.",
         },
       ],
-      buttonText: "Get Custom Quote",
+      buttonText: "Get custom quote",
       buttonHref: "#popup-quote",
     },
     {
@@ -1632,8 +1632,8 @@ export const pricingPlansData = {
       tagline: "For Small to Medium Offices",
       isPopular: true,
       features: [
-        { label: "Remote support", value: "8x5 to 24x7" },
-        { label: "Onsite Support", value: "As Required" },
+        { label: "Remote Support", value: "8×5 to 24×7" },
+        { label: "On-Site Support", value: "As Required" },
         { label: "Preventive Maintenance", value: "As Required" },
         { label: "Proactive Monitoring", value: "Proactive" },
         { label: "Assigned Technical Lead", value: "Included" },
@@ -1644,7 +1644,7 @@ export const pricingPlansData = {
           value: "IT / Cloud / Cybersecurity / AV / ELV / SIRA.",
         },
       ],
-      buttonText: "Get Custom Quote",
+      buttonText: "Get custom quote",
       buttonHref: "#popup-quote",
     },
     {
@@ -1653,8 +1653,8 @@ export const pricingPlansData = {
       tagline: "For Large & Multi-Site Organizations",
       isPopular: false,
       features: [
-        { label: "Remote support", value: "8x5 to 24x7" },
-        { label: "Onsite Support", value: "As Required" },
+        { label: "Remote Support", value: "8×5 to 24×7" },
+        { label: "On-Site Support", value: "As Required" },
         { label: "Preventive Maintenance", value: "As Required" },
         { label: "Advanced / Multi-Site Monitoring", value: "Advanced" },
         { label: "Senior Technical Oversight", value: "Included" },
@@ -1665,7 +1665,7 @@ export const pricingPlansData = {
           value: "IT / Cloud / Cybersecurity / AV / ELV / SIRA.",
         },
       ],
-      buttonText: "Get Custom Quote",
+      buttonText: "Get custom quote",
       buttonHref: "#popup-quote",
     },
   ],
@@ -1687,7 +1687,7 @@ export const pricingPlansData = {
     title: "Not sure which plan fits your business?",
     description:
       "Tell us your team size and we'll scope a clear monthly cost for free, with no commitment and a reply within 30 minutes.",
-    buttonText: "Get a Consultation",
+    buttonText: "Get a consultation",
     buttonHref: "#get-a-quote",
   },
 };
@@ -1702,7 +1702,7 @@ export interface StepItem {
 
 export const gettingStartedData = {
   header: {
-    tag: "GETTING STARTED",
+    tag: "Getting Started",
     heading: "Start Your IT AMC in 3 Simple Steps",
     highlightLast: 3, // Highlights "3 Simple Steps"
     subhead:
@@ -1736,7 +1736,7 @@ export const gettingStartedData = {
     title: "Already have an AMC?",
     description:
       "Changing providers shouldn't put your daily operations at risk. Our team plans the handover with you and runs it alongside your current support, so your users stay covered during the move.",
-    buttonText: "Switching IT AMC Provider",
+    buttonText: "Switching <uppercase> IT AMC</uppercase> provider",
     buttonHref: "/switching-it-amc-provider-dubai",
     benefits: [
       "The audit is free, before you commit to anything.",

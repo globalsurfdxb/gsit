@@ -173,18 +173,18 @@ export const IndustriesHeaderData = {
   heading: "IT That Understands {{Your Sector}}",
   highlightLast: 4,
   subhead:
-    "As an active presence on the ground, we know the IT realities of Dubai's key industries including compliance pressures, operational demands, and the things that can't go wrong.",
+    "As an active presence on the ground, we know the IT realities of the UAE's key industries including compliance pressures, operational demands, and the things that can't go wrong.",
   data: [
     {
       icon: "Landmark",
       title: "Government & Public Sector",
-      description: "Secure infrastructure built to UAE compliance standards.",
+      description: "Secure infrastructure designed for UAE compliance standards.",
       href: "",
     },
     {
       icon: "Hospital",
       title: "Healthcare",
-      description: "Continuous connectivity and strict data residency.",
+      description: "Reliable connectivity and patient data residency support.",
       href: "",
     },
     {
@@ -196,7 +196,7 @@ export const IndustriesHeaderData = {
     {
       icon: "Handshake",
       title: "Hospitality",
-      description: "Secure guest Wi-Fi and SIRA-compliant CCTV solutions.",
+      description: "Secure guest Wi-Fi and CCTV systems, with SIRA compliance for Dubai properties.",
       href: "",
     },
     {
@@ -208,7 +208,7 @@ export const IndustriesHeaderData = {
     {
       icon: "Van",
       title: "Logistics",
-      description: "High availability networks for 24/7 operations centers.",
+      description: "High-availability networks for 24/7 operations centers.",
       href: "",
     },
     {
@@ -220,7 +220,7 @@ export const IndustriesHeaderData = {
   ],
   industryCTA: {
     title: "Your Industry",
-    description: `Don't you see yours ? ${portfolioData.clients}+ clients across every sector. Let's talk`,
+    description: `Don't see yours? ${portfolioData.clients}+ clients across every sector. Let's talk.`,
     href: "/contact-it-services-dubai",
   },
 };
