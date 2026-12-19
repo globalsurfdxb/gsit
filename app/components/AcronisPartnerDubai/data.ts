@@ -109,7 +109,7 @@ export const capabilitiesData: ServicesDataType = {
       title: "Flexible storage",
       description: "Send backups to Acronis Cloud, a public cloud such as Azure or AWS, local NAS and SAN storage, or a combination of them.",
       cost: { label: "", text: "Storage follows your compliance rules, not the vendor's." },
-      moreLinks: [{ text: "NAS solutions", href: "/nas-storage" }],
+      moreLinks: [{ text: "NAS solutions", href: "/nas-solutions" }],
     },
     {
       icon: "ShieldCheck",
@@ -212,7 +212,7 @@ export const dataResidencyData: ServicesDataType = {
   related: {
     text: "Related: NAS & server storage · Cyber security solutions",
     links: [
-      { text: "NAS & server storage", href: "/nas-storage" },
+      { text: "NAS & server storage", href: "/nas-solutions" },
       { text: "Cyber security solutions", href: "/cyber-security-solutions-dubai" },
     ],
   },
@@ -245,7 +245,7 @@ export const whyData: WhyDataType = {
     links: [
       { text: "Managed IT services (IT AMC)", href: "/it-amc-dubai" },
       { text: "Cyber security solutions", href: "/cyber-security-solutions-dubai" },
-      { text: "NAS & server storage", href: "/nas-storage" },
+      { text: "NAS & server storage", href: "/nas-solutions" },
     ],
   },
 };

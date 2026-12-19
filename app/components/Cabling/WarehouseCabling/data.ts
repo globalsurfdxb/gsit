@@ -148,14 +148,14 @@ const relatedServicesData: RelatedServicesData = {
   intro: {
     beforeLink: "Warehouse cabling is part of our",
     linkText: "structured cabling services",
-    linkHref: "/structured-cabling",
+    linkHref: "/structured-cabling-company",
     afterLink: ". These services are often planned alongside it.",
   },
   services: [
     // [category, title, description, page link]
     ["Wireless", "Wi-Fi cabling", "Cabling and PoE for every access point.", "/wifi-cabling"],
     ["Security", "CCTV cabling", "Camera runs cabled to SIRA rules.", "/cctv-cabling"],
-    ["Backbone", "Optic fiber splicing", "Fiber links between zones and buildings.", "/fiber-optic-splicing"],
+    ["Backbone", "Optic fiber splicing", "Fiber links between zones and buildings.", "/optic-fiber-splicing"],
     ["Warehouse office", "Office cabling", "Desks, meeting rooms and the comms room.", "/office-cabling"],
   ],
 };

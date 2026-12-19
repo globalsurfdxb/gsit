@@ -84,14 +84,14 @@ export const whatGsitData = {
     {
       icon: "Cpu",
       title: "IT Services",
-      link: "/it-services",
+      link: "/it-services-dubai",
       description:
         "Think of us as your dedicated, 24/7 tech team, handling daily user tickets and system upkeep proactively.",
     },
     {
       icon: "Cloudy",
       title: "Cloud & AI",
-      link: "/cloud-solutions",
+      link: "/cloud-and-ai-solutions",
       description:
         "Scalable, secure cloud deployed and managed by certified engineers so your team can work from anywhere.",
     },
@@ -106,7 +106,7 @@ export const whatGsitData = {
     {
       icon: "Globe",
       title: "Network & IT Infrastructure",
-      link: "/network-infrastructure",
+      link: "/network-solutions",
       description:
         "The connectivity your business runs on, designed right from day one and built to carry you as you grow.",
     },

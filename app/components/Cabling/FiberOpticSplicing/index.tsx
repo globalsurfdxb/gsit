@@ -59,7 +59,7 @@ const config: CablingServicePageConfig = {
         intro: {
           beforeLink: "Fiber splicing is part of our",
           linkText: "structured cabling services",
-          linkHref: "/structured-cabling",
+          linkHref: "/structured-cabling-company",
           afterLink: ". These projects usually include fiber links.",
         },
       },

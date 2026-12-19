@@ -35,10 +35,10 @@ const arrowIcon = "/assets/images/icons/fullarrow.svg";
 
 // Confirm these routes before going live.
 const links = {
-  ipPhoneSolutions: "/ip-phone",
+  ipPhoneSolutions: "/ip-telephone-solutions-dubai",
   officeCabling: "/office-cabling",
-  cableRearrangement: "/cable-rearrangement",
-  structuredCabling: "/structured-cabling",
+  cableRearrangement: "/cable-rearrangement-issue-fixing-and-maintenance",
+  structuredCabling: "/structured-cabling-company",
 };
 
 /* ───────────── Hero ───────────── */
@@ -463,7 +463,7 @@ const relatedServices = {
       title: "Telephone cabling",
       description: "Every extension, from the operator line to the desk",
       image: telephoneCablingAssets.relatedServices,
-      href: "/telephone-cabling",
+      href: "/telephonic-cabling",
     },
     {
       category: "Changes",

@@ -399,10 +399,10 @@ export const relatedData = {
   linkLabel: "Explore",
   items: [
     { image: `${C}/usecase2.jpeg`, title: "Crisis Room AV Solutions", text: "Video walls, conferencing and control for response teams.", href: "/crisis-room-av-solutions" },
-    { image: `${C}/usecase6.jpeg`, title: "Boardroom AV", text: "Executive rooms with large-format displays and one-touch control.", href: "/boardroom-av" },
-    { image: `${C}/usecase4.jpeg`, title: "Meeting Room Solutions", text: "The same simple control across your meeting rooms.", href: "/meeting-room" },
-    { image: `${C}/usecase1.jpeg`, title: "Video Conferencing", text: "Reliable calls in every room that has a screen.", href: "/video-conferencing" },
-    { image: `${C}/usecase5.jpeg`, title: "Structured Cabling", text: "TIA/EIA-standard, Fluke-tested cabling to the rack.", href: "/structured-cabling" },
+    { image: `${C}/usecase6.jpeg`, title: "Boardroom AV", text: "Executive rooms with large-format displays and one-touch control.", href: "/boardroom-av-solutions" },
+    { image: `${C}/usecase4.jpeg`, title: "Meeting Room Solutions", text: "The same simple control across your meeting rooms.", href: "/meeting-room-solutions" },
+    { image: `${C}/usecase1.jpeg`, title: "Video Conferencing", text: "Reliable calls in every room that has a screen.", href: "/video-conferencing-solutions" },
+    { image: `${C}/usecase5.jpeg`, title: "Structured Cabling", text: "TIA/EIA-standard, Fluke-tested cabling to the rack.", href: "/structured-cabling-company" },
     { image: `${C}/usecase3.jpeg`, title: "IT AMC", text: "SLA-backed support for the network the wall depends on.", href: "/it-amc-dubai" },
   ],
 };

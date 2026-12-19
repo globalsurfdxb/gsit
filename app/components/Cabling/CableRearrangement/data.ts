@@ -274,7 +274,7 @@ export const relatedHeader = {
 
 export const relatedServices = [
   // [category, title, description, page link]
-  ["Fiber", "Optic fiber splicing", "New fiber spliced, terminated and tested.", "/fiber-optic-splicing"],
+  ["Fiber", "Optic fiber splicing", "New fiber spliced, terminated and tested.", "/optic-fiber-splicing"],
   ["Offices", "Office cabling", "New data points for desks, rooms and floors.", "/office-cabling"],
   ["Racks", "Data center cabling", "New links between racks and rows.", "/data-center-cabling"],
   ["Wireless", "Wi-Fi cabling", "Cabling for new access points.", "/wifi-cabling"],
@@ -396,7 +396,7 @@ export const cableRearrangementData = {
     intro: {
       beforeLink: "Sometimes the best fix is new cabling. These services are part of our",
       linkText: "structured cabling services",
-      linkHref: "/structured-cabling",
+      linkHref: "/structured-cabling-company",
       afterLink: ".",
     },
   },

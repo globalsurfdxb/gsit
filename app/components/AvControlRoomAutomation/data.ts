@@ -175,8 +175,8 @@ export const includedData: FactorGroupsData = {
   related: {
     label: "Related services",
     links: [
-      { text: "Meeting room solutions", href: "/meeting-room" },
-      { text: "Video conferencing", href: "/video-conferencing" },
+      { text: "Meeting room solutions", href: "/meeting-room-solutions" },
+      { text: "Video conferencing", href: "/video-conferencing-solutions" },
       { text: "AV programming", href: "/av-programming" },
       { text: "AV installation & integration", href: "/av-installation-and-integration" },
     ],

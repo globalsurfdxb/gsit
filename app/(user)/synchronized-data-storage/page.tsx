@@ -39,7 +39,7 @@ const jsonLd = {
       "@type": "BreadcrumbList",
       itemListElement: [
         { "@type": "ListItem", position: 1, name: "Home", item: "https://www.gs-it.ae/" },
-        { "@type": "ListItem", position: 2, name: "IT Infrastructure", item: "https://www.gs-it.ae/network-infrastructure" },
+        { "@type": "ListItem", position: 2, name: "IT Infrastructure", item: "https://www.gs-it.ae/network-solutions" },
         { "@type": "ListItem", position: 3, name: "Synchronized Data Storage", item: seo.url },
       ],
     },

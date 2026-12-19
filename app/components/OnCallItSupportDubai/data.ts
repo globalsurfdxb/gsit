@@ -19,7 +19,7 @@ const G = {
 };
 
 export const onCallItSupport: ManagedItPage = {
-  slug: "on-call-it-support-dubai",
+  slug: "oncall-it-support-dubai",
   seo: {
     title: TITLE,
     description: DESCRIPTION,
@@ -544,8 +544,8 @@ export const onCallItSupport: ManagedItPage = {
     {
       "@context": "https://schema.org",
       "@type": "WebPage",
-      "@id": `${SITE}/on-call-it-support-dubai#webpage`,
-      url: `${SITE}/on-call-it-support-dubai`,
+      "@id": `${SITE}/oncall-it-support-dubai#webpage`,
+      url: `${SITE}/oncall-it-support-dubai`,
       name: "On-Call & 24/7 IT Support in Dubai | GS IT",
       description: "On-call and 24/7 IT support in Dubai. Pay per request, approve the cost before work starts, and get fixes across devices, network, email and security.",
       inLanguage: "en",
@@ -562,17 +562,17 @@ export const onCallItSupport: ManagedItPage = {
         "@id": `${SITE}/#organization`
       },
       about: {
-        "@id": `${SITE}/on-call-it-support-dubai#service`
+        "@id": `${SITE}/oncall-it-support-dubai#service`
       },
       breadcrumb: {
-        "@id": `${SITE}/on-call-it-support-dubai#breadcrumb`
+        "@id": `${SITE}/oncall-it-support-dubai#breadcrumb`
       },
       mainEntity: {
-        "@id": `${SITE}/on-call-it-support-dubai#service`
+        "@id": `${SITE}/oncall-it-support-dubai#service`
       },
       primaryImageOfPage: {
         "@type": "ImageObject",
-        "@id": `${SITE}/on-call-it-support-dubai#primaryimage`,
+        "@id": `${SITE}/oncall-it-support-dubai#primaryimage`,
         url: `${SITE}/assets/images/on-call-it-support/on-call-it-support-dubai-og.jpg`,
         width: 1200,
         height: 630,
@@ -582,7 +582,7 @@ export const onCallItSupport: ManagedItPage = {
     {
       "@context": "https://schema.org",
       "@type": "BreadcrumbList",
-      "@id": `${SITE}/on-call-it-support-dubai#breadcrumb`,
+      "@id": `${SITE}/oncall-it-support-dubai#breadcrumb`,
       itemListElement: [
         {
           "@type": "ListItem",
@@ -600,14 +600,14 @@ export const onCallItSupport: ManagedItPage = {
           "@type": "ListItem",
           position: 3,
           name: "On-Call & 24/7 IT Support",
-          item: `${SITE}/on-call-it-support-dubai`
+          item: `${SITE}/oncall-it-support-dubai`
         }
       ]
     },
     {
       "@context": "https://schema.org",
       "@type": "Service",
-      "@id": `${SITE}/on-call-it-support-dubai#service`,
+      "@id": `${SITE}/oncall-it-support-dubai#service`,
       name: "On-Call & 24/7 IT Support in Dubai",
       serviceType: [
         "On-call IT support",
@@ -616,10 +616,10 @@ export const onCallItSupport: ManagedItPage = {
         "Pay-per-request IT support"
       ],
       description: "Pay-per-request IT support in Dubai, available 24/7. GS IT engineers triage each request, agree scope and cost before work starts, and resolve faults across devices, networks, servers, email, security and meeting rooms.",
-      url: `${SITE}/on-call-it-support-dubai`,
+      url: `${SITE}/oncall-it-support-dubai`,
       image: `${SITE}/assets/images/on-call-it-support/on-call-it-support-dubai-og.jpg`,
       mainEntityOfPage: {
-        "@id": `${SITE}/on-call-it-support-dubai#webpage`
+        "@id": `${SITE}/oncall-it-support-dubai#webpage`
       },
       provider: {
         "@id": `${SITE}/#organization`
@@ -655,9 +655,9 @@ export const onCallItSupport: ManagedItPage = {
     {
       "@context": "https://schema.org",
       "@type": "FAQPage",
-      "@id": `${SITE}/on-call-it-support-dubai#faq`,
+      "@id": `${SITE}/oncall-it-support-dubai#faq`,
       isPartOf: {
-        "@id": `${SITE}/on-call-it-support-dubai#webpage`
+        "@id": `${SITE}/oncall-it-support-dubai#webpage`
       },
       mainEntity: [
         {

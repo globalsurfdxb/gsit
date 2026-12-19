@@ -183,7 +183,7 @@ export const infrastructureData = {
           description: "Cat6A and fiber built to ANSI/TIA-568 and ISO/IEC 11801 standards, Fluke tested and fully documented at handover.",
           image: "/assets/images/it-infrastructure/cabling1.jpeg",
           highlighted: true,
-          url: "/structured-cabling",
+          url: "/structured-cabling-company",
         },
         {
           id: "switching-routing",
@@ -219,7 +219,7 @@ export const infrastructureData = {
           description: "Segmented networks that connect sensors, smart meters and building systems, kept separate from core business systems.",
           image: "/assets/images/it-infrastructure/physical04.jpeg",
           highlighted: true,
-          url: "/iot-solutions-dubai",
+          url: "/iot-services",
         },
       ],
     },
@@ -243,7 +243,7 @@ export const infrastructureData = {
           description: "Centralized storage with synchronized access, simpler backups and room to scale.",
           image: "/assets/images/it-infrastructure/server1.jpeg",
           highlighted: true,
-          url: "/nas-storage",
+          url: "/nas-solutions",
         },
         {
           id: "virtualization",

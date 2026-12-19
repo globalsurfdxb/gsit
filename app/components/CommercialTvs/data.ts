@@ -396,7 +396,7 @@ export const serviceLinks = {
   installation: "/av-installation-and-integration",
   amc: "/av-annual-maintenance-contract",
   signage: "/digital-signage-solutions",
-  iptv: "/iptv-solutions",
+  iptv: "/iptv-dubai",
 };
 
 export const faqHeaderData = {

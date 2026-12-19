@@ -363,7 +363,7 @@ export const relatedLinks = {
   links: [
     { text: "CCTV company in Dubai", href: "/cctv-solutions" },
     { text: "CCTV installation and maintenance services", href: "/cctv-installation-and-maintenance" },
-    { text: "CCTV cabling", href: "/structured-cabling" },
+    { text: "CCTV cabling", href: "/structured-cabling-company" },
     { text: "IT AMC", href: "/it-amc-dubai" },
   ],
 };

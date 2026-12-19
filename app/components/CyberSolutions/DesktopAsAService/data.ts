@@ -407,7 +407,7 @@ export const desktopAsAService: CyberSolutionPage = {
       "@type": "BreadcrumbList",
       itemListElement: [
         { "@type": "ListItem", position: 1, name: "Home", item: `${SITE}/` },
-        { "@type": "ListItem", position: 2, name: "Cloud & AI", item: `${SITE}/cloud-solutions` },
+        { "@type": "ListItem", position: 2, name: "Cloud & AI", item: `${SITE}/cloud-and-ai-solutions` },
         { "@type": "ListItem", position: 3, name: "Desktop as a Service", item: `${SITE}/${SLUG}` },
       ],
     },

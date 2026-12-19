@@ -19,10 +19,10 @@ export const ROUTES = {
   ipPhone: "/ip-phone-solutions",
   cloudPbx: "/cloud-pbx-dubai",
   callCenter: "/integrated-call-center-solutions", // new design; the older page stays at /call-center-solutions
-  networkSolutions: "/network-infrastructure", // live /network-solutions
-  wifi: "/wi-fi-solutions", // live /wifi-solutions
-  cabling: "/structured-cabling", // live /structured-cabling-company
-  videoConferencing: "/video-conferencing", // live /video-conferencing-solutions
+  networkSolutions: "/network-solutions", // live /network-solutions
+  wifi: "/wifi-solutions", // live /wifi-solutions
+  cabling: "/structured-cabling-company", // live /structured-cabling-company
+  videoConferencing: "/video-conferencing-solutions", // live /video-conferencing-solutions
   yeastarPbx: "/yeastar-partner-dubai", // live /yeastar-p-series-pbx-system (redirects there)
   itAmc: "/it-amc-dubai",
   ngfw: "/next-generation-firewall",
