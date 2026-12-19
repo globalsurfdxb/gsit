@@ -10,7 +10,7 @@ import WhyGsit from "../common/IconCardGrid";
 import Testimonials from "../common/Testimonials";
 import FaqSection from '@/app/components/common/Faq/FaqSection';
 import ExpertRecommendations from "../common/Banner/FooterCta";
-import OurSolutions from './Sections/OurSolutions';
+import OurSolutions from './Sections/SolutionTabs';
 import OurApproach from '@/app/components/common/GridNumber';
 import CloudSolutions from './Sections/CloudSolutions';
 import { testimonialsData, TrustedbyData } from "@/app/components/common/data";
@@ -25,7 +25,7 @@ const Index = () => {
       <TrustedBy TrustedbyData={TrustedbyData} />
       <Overview data={issuesData} variant={'default'}/>
       <Theproblem data={SectionHeaderData} variant={'subtitleBorder'} subtitleClass="max-w-[120ch]"  redtheme={true} />
-      <div id="solutions" className="scroll-mt-24"><OurSolutions data={OurSolutionsData} variant={'subtitleBorder'} /></div>
+      <div id="solutions" className="scroll-mt-24"><OurSolutions data={OurSolutionsData} variant={'subtitle'} /></div>
       <CloudSolutions data={cloudSolutionsData} variant={'defaultBorder'} subtitleClass="max-w-[66ch] lg:max-w-[40ch] xl:max-w-[66ch]"/>
       <CloudOnPremises competitorData={networkData} variant={'defaultBorder'} subtitleClass='lg:max-w-[35ch] xl:max-w-[40ch] 2xl:max-w-[60ch]' />
       <OurApproach data={approachData} gridclass="grid-cols-1 md:grid-cols-2 lg:grid-cols-4  " 
