@@ -4,6 +4,7 @@ import { forwardRef, useState, Fragment } from "react";
 import Link from "next/link";
 import { ArrowRight, CornerRightDown, Loader2 } from "lucide-react";
 import { useLenis, type LenisContextType } from "@/app/components/common/Layout/LenisProvider";
+import { keepCaseWords } from "@/app/components/common/KeepCase";
 
 interface ButtonProps extends Omit<React.ButtonHTMLAttributes<HTMLButtonElement>, "type" | "onClick"> {
     text?: string;
@@ -33,7 +34,7 @@ function parseUppercaseTags(text: string) {
                 </span>
             );
         }
-        return <Fragment key={i}>{part}</Fragment>;
+        return <Fragment key={i}>{keepCaseWords(part)}</Fragment>; // words from caseWords.ts keep their case
     });
 }
 

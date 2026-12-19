@@ -1,10 +1,11 @@
 {
   "bannerData": {
     "tag": "AV services · Dubai",
-    "heading": "AV annual maintenance contract in Dubai \n so your rooms keep working like day one",
-    "highlightLast": 8,
+    "heading": "AV annual maintenance\n contract in Dubai",
+    "highlightLast": 3,
     "description": "Your AV worked perfectly at handover. An AV AMC from GS IT keeps it that way: a dedicated AV engineer who knows your rooms, scheduled preventive maintenance, helpdesk support and onsite fixes, all under one annual contract.",
     "backgroundImage": "/assets/images/av-annual-maintenance/banner.jpeg",
+    "backgroundImageAlt": "Technician reviewing maintenance documentation beside electrical equipment",
     "mobbanner": "/assets/images/av-annual-maintenance/mob-banner.jpeg",
     "buttons": [
       {
@@ -92,7 +93,7 @@
   },
   "coverageData": {
     "tag": "What's covered",
-    "heading": "One contract.\n Everything your rooms need.",
+    "heading": "What's Included in\n Our AV AMC Contract",
     "highlightLast": 4,
     "subhead": "Every AV AMC covers the approved devices in your rooms, confirmed during an onboarding site audit. These are the services that come with it.",
     "tabs": [
@@ -201,10 +202,10 @@
     }
   },
   "plansData": {
-    "tag": "AMC plans",
+    "tag": "AV AMC plans",
     "heading": "Three plans.\n Pick the cover your rooms need.",
     "highlightLast": 6,
-    "subhead": "Every plan includes a dedicated AV engineer, helpdesk and remote support, AV inventory and monthly reporting. They differ in how often we visit and how much onsite cover you get.",
+    "subhead": "Every plan includes an assigned AV engineer, helpdesk and remote support, asset labeling and monthly ticket reporting. Higher plans include additional inventory management, preventive visits, onsite support and reporting capabilities.",
     "plans": [
       {
         "title": "Basic",
@@ -352,7 +353,7 @@
         {
           "label": "Team lead escalation",
           "values": [
-            "–",
+            "✓",
             "✓",
             "✓"
           ]
@@ -508,9 +509,9 @@
   },
   "serviceLevelsData": {
     "tag": "Service levels",
-    "heading": "10 minutes to respond.\n Onsite by priority.",
+    "heading": "10-Minute Remote Response.\n Onsite by priority.",
     "highlightLast": 3,
-    "subhead": "Every ticket gets a remote response within 10 minutes. When a fix needs hands on the equipment, onsite attendance follows the priority of the issue.",
+    "subhead": "AV AMC tickets receive a remote response within 10 minutes during the agreed support hours. When a fix needs hands on the equipment, onsite attendance follows the priority of the issue.",
     "sla": {
       "title": "Response targets",
       "columns": [
@@ -657,8 +658,8 @@
   },
   "whyGsitData": {
     "tag": "Why GS IT",
-    "heading": "One partner.\n Every layer of your IT.",
-    "highlightLast": 5,
+    "heading": "Why Choose GS IT\n for AV Maintenance?",
+    "highlightLast": 3,
     "subhead": "Your AV AMC is delivered by GS IT's in-house AV team, with network, cybersecurity, cloud and ELV specialists on hand when your AV depends on them. {years}+ years in the UAE, one accountable partner.",
     "points": [
       {
@@ -715,7 +716,12 @@
     "faqData": [
       {
         "question": "What is an AV annual maintenance contract?",
-        "answer": "An AV AMC is a 12-month service agreement covering preventive maintenance, helpdesk support, onsite issue fixing and reporting for your audio-visual systems. It keeps meeting rooms, boardrooms, auditoriums and display systems working the way they did at handover."
+        "answer": "An AV AMC is a 12-month service agreement covering preventive maintenance, helpdesk support, onsite issue fixing and reporting for your audio-visual systems. It keeps meeting rooms, boardrooms, auditoriums and display systems working the way they did at handover.",
+        "links": [
+          { "text": "meeting rooms", "href": "/meeting-room-solutions" },
+          { "text": "boardrooms", "href": "/video-conferencing-solutions" },
+          { "text": "auditoriums", "href": "/auditorium-solutions" }
+        ]
       },
       {
         "question": "Is an AV AMC mandatory after my project?",
@@ -727,11 +733,15 @@
       },
       {
         "question": "How fast do you respond to AV issues?",
-        "answer": "Every ticket gets a remote response within 10 minutes. Onsite attendance targets are 4 hours when the whole AV system is down, 8 hours when several devices are affected, and 1 day for issues affecting one or two devices."
+        "answer": "AV AMC tickets receive a remote response within 10 minutes during the agreed support hours. Onsite attendance targets are 4 hours when the whole AV system is down, 8 hours when several devices are affected, and 1 day for issues affecting one or two devices."
       },
       {
         "question": "What is not included in the AMC?",
-        "answer": "Electrical works and cabling, new AV installations, upgrades or room expansions, devices not listed in the approved scope, and third-party software licences or subscriptions. These are quoted separately when you need them."
+        "answer": "Electrical works and cabling, new AV installations, upgrades or room expansions, devices not listed in the approved scope, and third-party software licences or subscriptions. These are quoted separately when you need them.",
+        "links": [
+          { "text": "cabling", "href": "/audio-video-cabling" },
+          { "text": "AV installations", "href": "/av-installation-and-integration" }
+        ]
       },
       {
         "question": "Can you maintain AV systems another company installed?",
@@ -760,6 +770,7 @@
     "heading": "Keep your AV rooms\n working like day one",
     "highlightLast": 4,
     "image": "/assets/images/av-annual-maintenance/ctabanner.jpeg",
+    "imageAlt": "Maintenance technician completing a service inspection checklist",
     "steps": [
       "Tell us about your rooms, equipment and how critical they are.",
       "Our AV team reviews your setup and recommends the right plan.",
