@@ -6,6 +6,7 @@ import "swiper/css/pagination";
 import SectionHeader from "@/app/components/common/Heading/SectionHeader"; 
 import Cta from "@/app/components/common/Cta";
 import DomainsSection from "./GsitDiff/DomainsSection"; 
+import { toTitleCase } from "@/app/components/common/titleCase";
 interface auditDatatype {
      business: {
         title: string;
@@ -73,7 +74,7 @@ export default function GsitDifference({ data ,auditData,variant,subtitleClass}:
  
         <div className="bg-[#FEF2F2] rounded-2xl p-4 3xl:p-6">
           <h2 className="text-[#933300] text-32 font-medium   lg:p-4 mb-4 2xl:mb-8 tracking-[-3%]">
-            {auditData.business.title}
+            {toTitleCase(auditData.business.title)}
           </h2>
           <div className="flex flex-col lg:px-3 2xl:px-6 gap-4 lg:gap-6">
             {auditData.business.items.map((item, i) => (
@@ -125,7 +126,7 @@ export default function GsitDifference({ data ,auditData,variant,subtitleClass}:
         {/* Operational Challenges */}
         <div className="bg-[#ECF7E7] rounded-2xl p-4 lg:p-6">
           <h2 className="text-[#33580E] text-32 font-medium  p-2 lg:p-4 mb-3 2xl:mb-8 tracking-[-3%]">
-            {auditData.challenges.title}
+            {toTitleCase(auditData.challenges.title)}
           </h2>
 
           <div className="flex flex-col lg:px-3 2xl:px-6 gap-4 lg:gap-6">

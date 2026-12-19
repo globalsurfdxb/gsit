@@ -682,7 +682,7 @@ export const auditData = {
     ],
   },
   challenges: {
-    title: "GS-IT 360° AMC",
+    title: "GS IT 360° AMC",
     items: [
       { title: "Core IT (desktops, network)", active: true },
       {
@@ -958,7 +958,7 @@ export const escalationHeaderData = {
       level: "Level 3 — Management",
       title: "Department Head",
       description:
-        "GS-IT management engaged directly for critical or unresolved cases.",
+        "GS IT management engaged directly for critical or unresolved cases.",
     },
   ],
 };

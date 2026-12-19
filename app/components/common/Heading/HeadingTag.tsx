@@ -1,6 +1,7 @@
 "use client";
 
 import { useLayoutEffect, useRef, useState } from "react";
+import { toTitleCase } from "../titleCase";
 
 interface HeadingTagProps {
   text: string;
@@ -20,12 +21,13 @@ interface HeadingTagProps {
  * - 3+ lines: last line if it has more than 2 words, else the last two lines.
  */
 export default function HeadingTag({
-  text,
+  text: rawText,
   as: Tag = "h2",
   highlightLast = 2,
   highlight_first = false,
   highlightColorClass = "text-primary",
 }: HeadingTagProps) {
+  const text = Tag === "h2" ? toTitleCase(rawText) : rawText; // section headings are title case (see ../titleCase)
   const hasLineBreak = text.includes("\n");
   const lineBreakClass = hasLineBreak ? " md:whitespace-pre-line" : "";
   const className = `${Tag === "h1" ? "home-banner-heading" : "text-heading"}${lineBreakClass}`;

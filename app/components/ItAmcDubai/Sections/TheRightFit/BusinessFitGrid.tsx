@@ -2,6 +2,7 @@
 import BusinessFitItem from "./BusinessFitItem";
 import { businessFitData } from "../../data";
 
+import { toTitleCase } from "@/app/components/common/titleCase";
 type FitList = { title: string; items: { title: string; description?: string }[] };
 export type BusinessFitData = {
   business: FitList;
@@ -20,7 +21,7 @@ export default function BusinessFitGrid({ data = businessFitData }: { data?: Bus
         {/* Business Fit */}
         <div className="flex flex-col gap-[24px] lg:gap-[32px] bg-white rounded-2xl p-4 lg:p-6">
           <h2 className="text-primary text-24 leading-[1.5] font-medium p-2 lg:p-4 ">
-            {businessFit.business.title}
+            {toTitleCase(businessFit.business.title)}
           </h2>
           <div className="flex flex-col lg:px-6">
             {businessFit.business.items.map((item, i) => (
@@ -32,7 +33,7 @@ export default function BusinessFitGrid({ data = businessFitData }: { data?: Bus
         {/* Operational Challenges */}
         <div className="flex flex-col gap-[24px] lg:gap-[32px] bg-white rounded-2xl p-4 lg:p-6">
           <h2 className="text-primary text-24 font-medium  leading-[1.5] p-2 lg:p-4">
-            {businessFit.challenges.title}
+            {toTitleCase(businessFit.challenges.title)}
           </h2>
           <div className="flex flex-col lg:px-6">
             {businessFit.challenges.items.map((item, i) => (

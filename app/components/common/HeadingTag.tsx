@@ -1,3 +1,5 @@
+import { toTitleCase } from "./titleCase";
+
 interface HeadingTagProps {
   text: string;
   highlightLast?: number;
@@ -8,13 +10,14 @@ interface HeadingTagProps {
 }
 
 export default function HeadingTag({
-  text,
+  text: rawText,
   as: Tag = "h2",
   className = "home-banner-heading",
   highlightLast = 2,
   highlight_first = false,
   titlebrake = "lg:hidden",
 }: HeadingTagProps) {
+  const text = Tag === "h2" ? toTitleCase(rawText) : rawText; // section headings are title case (see ./titleCase)
   const hasCustomMarkers = /\{\{.*?\}\}/.test(text);
 
   if (hasCustomMarkers) {

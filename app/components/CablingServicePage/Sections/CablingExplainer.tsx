@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import type { SectionHeaderData } from "@/app/components/common/Heading/SectionHeader";
+import { toTitleCase } from "@/app/components/common/titleCase";
 
 interface CablingExplainerCopy {
   header: SectionHeaderData;
@@ -153,7 +154,7 @@ function CopyContent({
               : "text-[56px] leading-[60px] tracking-[-0.56px]"
           }`}
         >
-          {data.header.heading.split("\n").map((line, index, lines) => (
+          {toTitleCase(data.header.heading).split("\n").map((line, index, lines) => (
             <span
               key={`${index}-${line}`}
               className={

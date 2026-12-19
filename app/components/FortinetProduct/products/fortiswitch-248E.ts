@@ -168,7 +168,7 @@ export const fortiswitch248E: LogitechProductData = {
       },
       {
         question: "Which FortiSwitch 248E version should we choose?",
-        answer: "The 248E-POE: poE+ on 24 ports, 370 W budget. The 248E-FPOE: poE+ on all 48 ports, 740 W budget. We match the version to the devices you need to power.",
+        answer: "The 248E-POE: PoE+ on 24 ports, 370 W budget. The 248E-FPOE: PoE+ on all 48 ports, 740 W budget. We match the version to the devices you need to power.",
       },
       {
         question: "Does the FortiSwitch 248E need a FortiGate?",

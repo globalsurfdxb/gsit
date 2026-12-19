@@ -10,6 +10,7 @@ import RecaptchaCheckbox from "@/app/components/common/forms/RecaptchaCheckbox";
 import FieldError from "@/app/components/common/forms/FieldError";
 import { contactFieldForName, fieldErrorsFrom, type FormFieldErrors } from "@/app/lib/form-validation";
 
+import { toTitleCase } from "@/app/components/common/titleCase";
 const OPEN_EVENT = "popup:open";
 
 /** Open a popup from any code: openPopup("enquiry", { interest: "Backup health review" }) */
@@ -204,7 +205,7 @@ export default function PopupHost() {
           </button>
 
           <h2 id="popup-title" className="text-primary text-[28px] leading-[1.2] tracking-[-3%]">
-            {config.title}
+            {toTitleCase(config.title)}
           </h2>
           {config.description && (
             <p className="mt-2 pr-10 text-paragraph text-17">{config.description}</p>

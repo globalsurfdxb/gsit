@@ -471,7 +471,7 @@ const contact: ContactSectionData = {
   phone: contactData.phone,
   phoneHref: contactData.phoneHref,
   formTitle: "What do you need?",
-  formSubtitle: "Lets discuss your IT support needs",
+  formSubtitle: "Let's discuss your IT support needs",
   messageLabel: "Tell us more",
   messagePlaceholder: "",
   uploadLabel: "Villa floor plan",

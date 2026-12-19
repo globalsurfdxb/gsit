@@ -105,7 +105,7 @@ export const pa20: YealinkProductData = {
         },
         {
           title: "Device Compatibility",
-          rows: [{ value: "Windows 7/8/10/11 (firmware 270.357.0.5 and later does not support Windows 7 and 8)" }, { value: "MacOS 10.10 or later" }],
+          rows: [{ value: "Windows 7/8/10/11 (firmware 270.357.0.5 and later does not support Windows 7 and 8)" }, { value: "macOS 10.10 or later" }],
         },
         {
           title: "Advanced Features",

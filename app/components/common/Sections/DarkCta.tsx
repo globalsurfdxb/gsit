@@ -2,6 +2,7 @@
 import { Mail, Phone } from "lucide-react";
 import CustomButton from "@/app/components/common/CustomButton";
 import { keepCaseWords } from "@/app/components/common/KeepCase";
+import { toTitleCase } from "@/app/components/common/titleCase";
 
 export interface DarkCtaData {
   tag: string;
@@ -20,7 +21,7 @@ export interface DarkCtaData {
 // optional numbered steps, a main button, and call and email tiles
 // overlay: an extra even black layer over the whole photo (Shure / Sennheiser partner pages)
 export default function DarkCta({ data, id, overlay }: { data: DarkCtaData; id?: string; overlay?: boolean }) {
-  const words = data.heading.trim().split(/(\s+)/);
+  const words = toTitleCase(data.heading).trim().split(/(\s+)/); // title case first, then the highlight split
   const wordIdx = words.map((w, i) => (i % 2 === 0 ? i : -1)).filter((i) => i >= 0);
   const cut = wordIdx[Math.max(0, wordIdx.length - data.highlightLast)];
   const lead = words.slice(0, cut).join("");

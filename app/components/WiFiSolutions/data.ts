@@ -486,7 +486,7 @@ export const postdevelopmentData = {
   heading: "The Professional \n Wi-Fi Implementation Process in Dubai",
   highlightLast: 5,
   subhead:
-    "At GS-IT, we follow a structured and locally informed process that guarantees every Wi-Fi installation in Dubai meets the performance requirements of the specific industry.",
+    "At GS IT, we follow a structured and locally informed process that guarantees every Wi-Fi installation in Dubai meets the performance requirements of the specific industry.",
 data: [
   {
     number: "01",

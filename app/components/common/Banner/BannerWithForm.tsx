@@ -14,6 +14,7 @@ import FieldError from "@/app/components/common/forms/FieldError";
 import { fieldErrorsFrom, type FormFieldErrors } from "@/app/lib/form-validation";
 import type { FormKey } from "@/app/types/formSubmission";
 
+import { toTitleCase } from "@/app/components/common/titleCase";
 /* ----------------------------- types ----------------------------- */
 
 export interface ButtonItem {
@@ -259,7 +260,7 @@ export default function BannerWithForm({
             className="w-full lg:w-[42%] lg:max-w-[540px] 3xl:max-w-[540px] rounded-2xl border border-white/50 bg-white/55 p-5 lg:p-6 shadow-[0_8px_32px_0_rgba(17,74,159,0.10)] backdrop-blur-xl"
           >
             <h2 className="text-primary text-[22px] lg:text-[24px] font-medium leading-[1.2] tracking-[-3%]">
-              {form.title}
+              {toTitleCase(form.title)}
             </h2>
             <p className="mt-1 text-paragraph text-[14px] lg:text-[16px]">{form.subtitle}</p>
 

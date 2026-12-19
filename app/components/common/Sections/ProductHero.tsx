@@ -12,6 +12,7 @@ import HeadingTag from "@/app/components/common/HeadingTag";
 import CustomButton from "@/app/components/common/CustomButton";
 import { useSyncedModel } from "./ModelSync";
 
+import { toTitleCase } from "@/app/components/common/titleCase";
 export interface ProductHeroData {
   crumbs: { label: string; href?: string }[];
   gallery: { src: string; alt: string }[];
@@ -319,7 +320,7 @@ export default function ProductHero({ data }: { data: ProductHeroData }) {
             {data.about && (
               <div className="mt-[22px]">
                 <h2 className="text-[17px] font-medium tracking-[-0.02em] text-[#111]">
-                  {data.aboutTitle}
+                  {toTitleCase(data.aboutTitle)}
                 </h2>
                 <ul className="mt-3 grid list-none gap-2.5 p-0 text-16 text-paragraph">
                   {data.about.map((a) => (
