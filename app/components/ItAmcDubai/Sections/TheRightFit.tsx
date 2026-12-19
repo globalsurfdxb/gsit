@@ -28,7 +28,7 @@ export default function TheRightFit({ data,variant,subtitleClass,fit }: SliderKn
   return (
     <section className="bg-white rounded-2xl py-82">
       <div className="container">
-        <SectionHeader data={data} variant={variant} subtitleClass={'subtitleClass'} />
+        <SectionHeader data={data} variant={variant} subtitleClass={subtitleClass} />
 
         <BusinessFitGrid data={fit} />
         

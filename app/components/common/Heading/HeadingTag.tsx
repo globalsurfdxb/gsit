@@ -1,11 +1,24 @@
+"use client";
+
+import { useLayoutEffect, useRef, useState } from "react";
+
 interface HeadingTagProps {
   text: string;
+  /** Single-line headings only: number of trailing words to highlight. */
   highlightLast?: number;
+  /** Single-line headings only: highlight the leading words instead. */
   highlight_first?: boolean;
   as?: "h1" | "h2" | "h3" | "h4";
   highlightColorClass?: string; // e.g. "text-primary", "text-red-600", "text-[#E5484D]"
 }
 
+/**
+ * Colouring depends on how many lines the heading renders on (re-measured
+ * whenever its size changes):
+ * - 1 line: legacy rule ({{...}} markers, else highlightLast / highlight_first).
+ * - 2 lines: second line is highlighted.
+ * - 3+ lines: last line if it has more than 2 words, else the last two lines.
+ */
 export default function HeadingTag({
   text,
   as: Tag = "h2",
@@ -13,61 +26,109 @@ export default function HeadingTag({
   highlight_first = false,
   highlightColorClass = "text-primary",
 }: HeadingTagProps) {
-  const hasCustomMarkers = /\{\{.*?\}\}/.test(text);
   const hasLineBreak = text.includes("\n");
   const lineBreakClass = hasLineBreak ? " md:whitespace-pre-line" : "";
+  const className = `${Tag === "h1" ? "home-banner-heading" : "text-heading"}${lineBreakClass}`;
 
-  if (hasCustomMarkers) {
-    const parts = text.split(/(\{\{.*?\}\})/g);
-    return (
-      <Tag className={`${Tag === "h1" ? "home-banner-heading" : "text-heading"}${lineBreakClass}`}>
-        {parts.map((part, i) => {
-          const match = part.match(/^\{\{(.*?)\}\}$/);
-          return match ? (
-            <span key={i} className={highlightColorClass}>
-              {match[1]}
-            </span>
-          ) : (
-            <span key={i} className="text-paragraph">
-              {part}
-            </span>
-          );
-        })}
-      </Tag>
-    );
+  // Alternating [word, whitespace, word, ...]; whitespace (incl. "\n") kept.
+  // `marked` records which words sat inside {{...}} markers.
+  const segments: string[] = [];
+  const marked: boolean[] = [];
+  const hasCustomMarkers = /\{\{.*?\}\}/.test(text);
+  for (const part of text.trim().split(/(\{\{.*?\}\})/g)) {
+    const m = part.match(/^\{\{(.*?)\}\}$/);
+    for (const tok of (m ? m[1] : part).split(/(\s+)/)) {
+      if (tok === "") continue;
+      const isSpace = /^\s+$/.test(tok);
+      const wantWord = segments.length % 2 === 0;
+      if (isSpace === wantWord) {
+        // keep word/space alternation
+        segments.push("");
+        marked.push(false);
+      }
+      segments.push(tok);
+      marked.push(!!m);
+    }
   }
 
-  // Split into alternating [word, whitespace, word, whitespace, ...] segments
-  // (capturing group keeps the whitespace, including any literal line break
-  // the author typed) instead of collapsing straight to `.split(" ")`. Word
-  // count is taken only from the word segments, so an embedded "\n" no
-  // longer glues two words into one token and throws highlightLast off —
-  // while the newline itself stays exactly where it was written, in
-  // whichever half it lands in, since we rejoin with "" rather than " ".
-  const segments = text.trim().split(/(\s+)/);
-  const wordSegmentIndices = segments
-    .map((segment, i) => (i % 2 === 0 && segment !== "" ? i : -1))
+  // Legacy single-line highlight per word segment.
+  const wordIdx = segments
+    .map((s, i) => (i % 2 === 0 && s !== "" ? i : -1))
     .filter((i) => i !== -1);
-  const totalWords = wordSegmentIndices.length;
-  const safeHighlightCount = Math.min(highlightLast, totalWords);
-  const splitSegmentIndex =
-    safeHighlightCount === 0
-      ? segments.length
-      : wordSegmentIndices[totalWords - safeHighlightCount];
-  const normalWords = segments.slice(0, splitSegmentIndex).join("");
-  const highlightWords = segments.slice(splitSegmentIndex).join("");
+  const count = Math.min(highlightLast, wordIdx.length);
+  const legacySplit =
+    count === 0 ? Infinity : wordIdx[wordIdx.length - count] ?? Infinity;
+  const legacyHighlight = (i: number) =>
+    hasCustomMarkers
+      ? marked[i]
+      : highlight_first
+        ? i < legacySplit
+        : i >= legacySplit;
+
+  const headingRef = useRef<HTMLHeadingElement>(null);
+  const wordRefs = useRef<(HTMLSpanElement | null)[]>([]);
+  // Segment index where highlighting starts; null = single line (legacy rule).
+  const [splitIndex, setSplitIndex] = useState<number | null>(null);
+
+  useLayoutEffect(() => {
+    const el = headingRef.current;
+    if (!el) return;
+
+    const measure = () => {
+      // Group word segment indices into rendered lines.
+      const lines: number[][] = [];
+      let lastTop: number | null = null;
+      for (let i = 0; i < segments.length; i += 2) {
+        const w = wordRefs.current[i];
+        if (!w || segments[i] === "") continue;
+        if (lastTop === null || w.offsetTop > lastTop + 2) {
+          lines.push([]);
+          lastTop = w.offsetTop;
+        }
+        lines[lines.length - 1].push(i);
+      }
+
+      let found: number | null = null;
+      if (lines.length === 2) {
+        // Two lines: second line is primary.
+        found = lines[1][0];
+      } else if (lines.length > 2) {
+        // 3+ lines: last line alone if it has more than 2 words,
+        // otherwise the last two lines.
+        const last = lines[lines.length - 1];
+        found = last.length > 2 ? last[0] : lines[lines.length - 2][0];
+      }
+      setSplitIndex(found);
+    };
+
+    measure();
+    const ro = new ResizeObserver(measure);
+    ro.observe(el);
+    return () => ro.disconnect();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [text, segments.length]);
 
   return (
-    <Tag className={`${Tag === "h1" ? "home-banner-heading" : "text-heading"}${lineBreakClass}`}>
-      {normalWords && (
-        <span className={highlight_first ? highlightColorClass : "text-paragraph"}>
-          {normalWords}{" "}
-        </span>
+    <Tag ref={headingRef} className={className}>
+      {segments.map((seg, i) =>
+        i % 2 === 0 ? (
+          <span
+            key={i}
+            ref={(node) => {
+              wordRefs.current[i] = node;
+            }}
+            className={
+              (splitIndex === null ? legacyHighlight(i) : i >= splitIndex)
+                ? highlightColorClass
+                : "text-paragraph"
+            }
+          >
+            {seg}
+          </span>
+        ) : (
+          seg
+        ),
       )}
-
-      <span className={highlight_first ? "text-paragraph" : highlightColorClass}>
-        {highlightWords}
-      </span>
     </Tag>
   );
 }
