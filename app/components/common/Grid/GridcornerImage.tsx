@@ -5,6 +5,7 @@ export interface ChecklistImageItem {
   id: string;
   type: "image";
   image: string;
+  alt?: string; // left off: decorative (alt=""), as before
 }
 
 export interface ChecklistTextItem {
@@ -34,7 +35,7 @@ function ChecklistCell({ item, compact = false }: { item: ChecklistItem; compact
   if (item.type === "image") {
     return (
       <div className="relative w-full h-full min-h-[280px] overflow-hidden">
-        <Image src={item.image} alt="" fill className="object-cover" />
+        <Image src={item.image} alt={item.alt ?? ""} fill className="object-cover" />
       </div>
     );
   }

@@ -1,14 +1,16 @@
- import { portfolioData } from "../common/data";
+ import { contactData, portfolioData } from "../common/data";
 
 export const bannerData = {
   tag: "WIRELESS PRESENTATION SYSTEM DUBAI, UAE · SINCE 2013",
-  heading: "Wireless Presentation Systems in Dubai",
+  heading: "Wireless Presentation System for Interactive Meetings in Dubai",
   highlightLast: 2,
   description:
     "GS IT plans and installs wireless presentation systems for meeting rooms across Dubai and the UAE, so any laptop or phone connects to the display in a single step.",
   backgroundImage: "/assets/images/wireless-presetation/Modern-meeting.png",
+  backgroundImageAlt: "Wireless presentation system with laptop and meeting room display",
   mobbanner:
     "/assets/images/wireless-presetation/wireless-presentationmob1.jpeg",
+  mobbannerAlt: "Wireless screen sharing system in a modern meeting room",
   points: [
     {
       value: `${portfolioData.years}+ Years`,
@@ -24,13 +26,15 @@ export const bannerData = {
       icon: "/assets/images/icons/fullarrow.svg",
       bgButton: "bg-primary",
       dark: true,
-      href: "/",
+      href: "#contact", // the enquiry form section near the end of the page
     },
   ],
 };
 export const overviewData = {
     backgroundImage: "/assets/images/wireless-presetation/main.jpeg",
   mobbanner: "/assets/images/wireless-presetation/mobmain.jpg",
+  // Same scene in both photos, so one alt for desktop and phone
+  backgroundImageAlt: "Laptop and wireless presentation button connected to a meeting room display",
   tag: "Overview",
   heading: "Wireless Video Presentations: \n Simplifying Boardroom Collaborations ",
   highlightLast: 3,
@@ -224,12 +228,12 @@ export const partnersHeaderData = {
   highlightLast: 3 ,
 }
   export const partnerslogoData= [
-  { src: "/assets/images/wireless-presetation/partner1.svg", alt: "" },
-  { src: "/assets/images/wireless-presetation/partner2.svg", alt: "" },
-  { src: "/assets/images/wireless-presetation/partner3.svg", alt: "" },
-  { src: "/assets/images/wireless-presetation/partner4.svg", alt: "" },
-  { src: "/assets/images/wireless-presetation/partner5.svg", alt: "" },
-  { src: "/assets/images/wireless-presetation/partner6.svg", alt: "" },
+  { src: "/assets/images/wireless-presetation/partner1.svg", alt: "Barco" },
+  { src: "/assets/images/wireless-presetation/partner2.svg", alt: "Crestron" },
+  { src: "/assets/images/wireless-presetation/partner3.svg", alt: "Yealink" },
+  { src: "/assets/images/wireless-presetation/partner4.svg", alt: "Kramer" },
+  { src: "/assets/images/wireless-presetation/partner5.svg", alt: "BenQ" },
+  { src: "/assets/images/wireless-presetation/partner6.svg", alt: "WolfVision" },
 ]  ;
 
 export const whygsData = {
@@ -280,7 +284,9 @@ export const recomData = {
     highlightLast: 7,
   description: "Connect with us to design and configure a reliable wireless presentation setup for your workplace.",
 
-  cta: "Get a free site assessment",
+  cta: `Call ${contactData.phone}`,
+  ctaHref: contactData.phoneHref,
+  ctaOutline: true, // white button
   points:['Free Room Walkthrough','Room-Specific System','Clear Scope Before Installation','Fast Deployment Timeline'  ],
   // General enquiry form beside this section
   form: {
@@ -304,45 +310,45 @@ export const faqHeaderData = {
  faqData : [
   {
     question: "Does a wireless presentation system for conference room use need its own dedicated network? ",
-    answer: "A dedicated network is not always required, though many offices choose to isolate wireless presentation traffic for stability and security. GS IT confirms this during the network configuration stage of each install.",
-    links: [{ text: "network configuration", href: "/network-infrastructure" }],
+    answer: "A dedicated network is not always required, though many offices choose to isolate wireless presentation traffic for stability and security. GS IT confirms this during the network configuration stage of each installation.",
+    links: [{ text: "network configuration", href: "/network-solutions" }],
   },
   {
-    question: "What is the difference between a wireless presentation device and a standard HDMI dongle? ",
-    answer: "A wireless presentation device pairs with a receiver on the display and casts over Wi-Fi, while a standard HDMI dongle still needs a physical cable to the source. The wireless version also supports encryption and multi-user switching that a basic dongle does not. ",
+    question: "How does a wireless presentation system differ from a wired HDMI adapter?",
+    answer: "A wired HDMI adapter connects a device to a display through a physical cable. A wireless presentation system shares content wirelessly through a compatible receiver, casting protocol or presentation button. Guest access, encryption and multi-user sharing depend on the selected system.",
   },
   {
     question: "How many presenters can connect to a meeting room wireless presentation system at once? ",
-    answer: "Most meeting room wireless presentation systems support anywhere from four to eight connected devices, with two to four able to share the screen at the same time. The exact limit depends on the hardware GS IT recommends for the room. ",
+    answer: "The number of connected and simultaneously presenting devices depends on the selected hardware, software and configuration. GS IT assesses presenter count during site assessment and recommends a system that meets your requirements.",
   },
   {
     question: "Is a 4K wireless presentation system necessary for a small huddle room?",
-    answer: "A 4K wireless presentation system is not essential for a small huddle room with a modest display, though it becomes more valuable as screen size and viewing distance increase. Full HD is usually sufficient for rooms seating under six people. ",
+    answer: "4K is not always necessary for a small huddle room. GS IT recommends the resolution based on screen size, viewing distance, content type and the capabilities of the display and presentation system.",
   },
   {
     question: "What is a wireless interactive presentation solution and when would a training room need one? ",
-    answer: "A wireless interactive presentation solution adds touchback and annotation on top of standard screen casting. Training rooms and design teams benefit most, since trainers can mark up shared content directly from the room display. ",
-    links: [{ text: "display", href: "/interactive-display" }],
+    answer: "A wireless interactive presentation solution adds touchback and annotation to standard screen casting on supported systems. Training rooms and design teams benefit from compatible interactive displays that allow presenters to annotate shared content directly.",
+    links: [{ text: "interactive displays", href: "/interactive-display-solutions" }],
   },
   {
     question: "Will conference room presentation systems work without replacing our existing display? ",
-    answer: "In most cases, conference room presentation systems can be added to an existing screen or projector using the current HDMI input. A full display replacement is only needed if the current screen cannot support the resolution required. ",
+    answer: "In most cases, a compatible receiver can be added to an existing display or projector using an available HDMI input. GS IT checks input compatibility, supported resolution and system requirements before recommending replacement.",
   },
   {
     question: "Can a wireless presentation system handle wireless video presentation from a laptop?",
-    answer: "Yes, wireless video presentation is supported by most modern systems so full-motion video plays smoothly rather than just static slides. Performance still depends on the network and how the hardware manages compression. ",
+    answer: "Yes, supported wireless presentation systems can share full-motion video from compatible laptops. Video quality and performance depend on the selected hardware, network conditions and compression capabilities.",
   },
   {
-    question: "Is a wireless presentation display necessary or can our current screen be reused? ",
-    answer: "A dedicated wireless presentation display is not required in every case, since a receiver can usually be added to an existing screen or panel. GS IT checks input compatibility during the site assessment before recommending new hardware. ",
+    question: "Can guests share content without joining our corporate network?",
+    answer: "Yes, guest presentation can be configured on supported systems through a guest network, a presentation button or another approved sharing method. GS IT checks your security requirements and network setup before installation.",
   },
   {
     question: "How do I know which is the best wireless presentation system for my office? ",
-    answer: "The best wireless presentation system for your office depends on room size, presenter count and the platforms your team already relies on for calls. GS IT recommends a specific setup only after reviewing these details on site. ",
+    answer: "The best wireless presentation system for your office depends on room size, presenter count and the video conferencing platforms your team already uses. GS IT recommends a specific setup after reviewing these requirements during a site assessment.",
   },
   {
     question: "Do you provide wireless presentation solutions in Dubai for older office buildings?",
-    answer: "Yes, GS IT provides wireless presentation solutions in Dubai for buildings of any age including those with older network infrastructure. Older sites sometimes need a network upgrade alongside the casting system to run reliably. ",
+    answer: "Yes, GS IT provides wireless presentation solutions in Dubai for buildings of any age, including those with older network infrastructure. Older sites sometimes need a network upgrade alongside the casting system to run reliably.",
   }
 
 ]
@@ -363,6 +369,7 @@ export const checklistData = {
           id: "image-1",
           type: "image",
           image: "/assets/images/wireless-presetation/check01.jpeg",
+          alt: "Wireless presentation buttons and charging dock",
         },
         {
           id: "room-size",
@@ -416,6 +423,7 @@ export const checklistData = {
           id: "image-2",
           type: "image",
           image: "/assets/images/wireless-presetation/check02.jpeg",
+          alt: "Meeting participants sharing content on a wireless presentation display",
         },
       ]
       };

@@ -97,6 +97,9 @@ interface BannerProps {
   // With productShot: the image fills a rounded, shadowed frame at its own shape (screenshots, photos,
   // illustrations) instead of sitting small on a grey panel. Uses backgroundImageAlt as its alt text.
   framed?: boolean;
+  // Phones: the mobile photo takes bannerData.mobbannerAlt as its alt (falls back to backgroundImageAlt).
+  // Left off: the mobile photo uses backgroundImageAlt, as before.
+  useMobbannerAlt?: boolean;
   contentClass?: string;
   // Inline illustration (e.g. an animated SVG) in place of the photos: on top on phones, in the right half from 768px.
   // The element fills its box; give it its own background. backgroundImage / mobbanner are not shown when it is set.
@@ -196,6 +199,7 @@ export default function BannerMain({
   descriptionClassName = "",
   productShot = false,
   framed = false,
+  useMobbannerAlt = false,
   subtitleClassName = "",
   contentClass = "",
   art,
@@ -281,7 +285,7 @@ export default function BannerMain({
             height={900}
             sizes="(max-width: 767px) 100vw, 1px"
             quality={75}
-            alt={bannerData.backgroundImageAlt ?? ""}
+            alt={(useMobbannerAlt ? bannerData.mobbannerAlt : undefined) ?? bannerData.backgroundImageAlt ?? ""}
             className="w-full rounded-t-2xl min-h-[340px] object-cover"
           />
 

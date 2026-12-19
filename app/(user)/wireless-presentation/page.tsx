@@ -1,6 +1,11 @@
 import type { Metadata } from "next";
 import Index from "../../components/WirelessPresentation/Index";
-import { canonicalUrl } from "@/app/components/common/site";
+import { faqHeaderData, overviewData } from "../../components/WirelessPresentation/data";
+import { SITE, canonicalUrl } from "@/app/components/common/site";
+import { businessSchema, businessRef } from "@/app/components/common/businessSchema";
+import { schemaFilter } from "@/app/components/common/schemaFilter";
+
+const URL = `${SITE}/wireless-presentation`;
 
 const socialTitle = "Wireless Screen Sharing for Dubai Meeting Rooms | GS IT";
 const socialDescription =
@@ -36,8 +41,55 @@ export const metadata: Metadata = {
   },
 };
 
+// ProfessionalService, Service and FAQPage, as in the SEO handoff.
+// The FAQ comes from the visible FAQ, so the two cannot drift.
+const jsonLd = [
+  businessSchema("ProfessionalService", {
+    extra: {
+      hasOfferCatalog: {
+        "@type": "OfferCatalog",
+        name: "GS IT Wireless Presentation Solutions",
+        itemListElement: [{ "@type": "Offer", itemOffered: { "@id": `${URL}#service` } }],
+      },
+    },
+  }),
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "@id": `${URL}#service`,
+    name: "Wireless Presentation Systems",
+    serviceType: "Wireless Presentation System Design, Installation and Support",
+    url: URL,
+    description:
+      "GS IT designs, supplies, installs and supports wireless presentation systems for meeting rooms, boardrooms and training rooms across Dubai and the UAE.",
+    provider: businessRef,
+    areaServed: [
+      { "@type": "City", name: "Dubai" },
+      { "@type": "Country", name: "United Arab Emirates" },
+    ],
+    image: `${SITE}${overviewData.backgroundImage}`,
+    mainEntityOfPage: { "@type": "WebPage", "@id": URL },
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "@id": `${URL}#faq`,
+    url: URL,
+    mainEntity: faqHeaderData.faqData.map((f) => ({
+      "@type": "Question",
+      name: f.question.trim(),
+      acceptedAnswer: { "@type": "Answer", text: f.answer.trim() },
+    })),
+  },
+];
+
 const page = async () => {
-    return <Index />;
+    return (
+      <>
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd, schemaFilter).replace(/</g, "\\u003c") }} />
+        <Index />
+      </>
+    );
 };
 
 export default page;
