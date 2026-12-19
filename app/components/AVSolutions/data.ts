@@ -11,7 +11,7 @@ export const bannerData = {
    points:[
    { value: `${portfolioData.years}+`, desc:"Years in UAE",icon:""},
    { value:`500+`, desc:"AV Projects completed",icon:""},
-   { value:`25+`, desc:"Certified AV engineers",icon:""},
+   { value:`15+`, desc:"Certified AV engineers",icon:""},
    { value:`${portfolioData.google_score}`, desc:"Google rating",icon:"/assets/images/icons/stars.svg"}
   ],
   buttons: [
@@ -27,7 +27,7 @@ export const bannerData = {
       icon: "/assets/images/icons/fullarrow.svg",
       bgButton: "bg-white",
       dark: false,
-      href: "/contact-it-services-dubai",
+      href: "#contact",
     },
   ],
 };  
@@ -529,8 +529,7 @@ export const partnersHeaderData = {
   heading: "Trusted Technology Alliances",
   highlightLast: 1 ,
   };
-   export const TechnologyAlliancesData = [
-  { src: "/assets/images/avsolution/partner1.svg", alt: "" },  
+   export const TechnologyAlliancesData = [ 
   { src: "/assets/images/avsolution/partner2.svg", alt: "" },  
   { src: "/assets/images/avsolution/partner3.svg", alt: "" },  
   { src: "/assets/images/avsolution/partner4.svg", alt: "" },  

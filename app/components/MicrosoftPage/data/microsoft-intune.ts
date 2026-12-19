@@ -98,7 +98,7 @@ export const page: MicrosoftPageData = {
   ],
   hero: {
      
-    tag: "Microsoft partner in Dubai",
+    tag: "Microsoft Intune",
     heading: "Microsoft Intune in Dubai\ndevice management from the cloud",
     highlightLast: 5,
     description: "Microsoft Intune enrols, configures, secures and updates company laptops and phones from the cloud, with no management server in your office. GS IT sets up Intune, moves your devices onto it and manages them after go-live.",
@@ -521,7 +521,7 @@ export const page: MicrosoftPageData = {
       {
         value: "review",
         label: "Review",
-        title: "Request a Intune review",
+        title: "Request an Intune review",
         pickName: "Review",
         doneName: "review",
         modelField: "product"

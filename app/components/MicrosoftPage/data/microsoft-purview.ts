@@ -97,7 +97,7 @@ export const page: MicrosoftPageData = {
     }
   ],
   hero: { 
-    tag: "Microsoft partner in Dubai",
+    tag: "Microsoft Purview",
     heading: "Microsoft Purview in Dubai\ndata protection and compliance",
     highlightLast: 4,
     description: "Microsoft Purview finds sensitive data in mail, files, Teams and Copilot, labels it, stops it leaving the company and keeps the records auditors ask for. GS IT designs your labels and policies and rolls them out without blocking everyday work.",

@@ -105,7 +105,7 @@ export const page: MicrosoftPageData = {
     }
   ],
   hero: { 
-    tag: "Microsoft partner in Dubai",
+    tag: "Microsoft Sentinel",
     heading: "Microsoft Sentinel in Dubai\ncloud SIEM and security operations",
     highlightLast: 5,
     description: "Microsoft Sentinel collects security logs from Microsoft and third-party systems, finds threats in them and automates the response. It now runs inside the Microsoft Defender portal. GS IT designs the log sources, rules and retention, and keeps the cost under control.",

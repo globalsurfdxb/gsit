@@ -1,5 +1,6 @@
 "use client";
 
+import TalkFirstLine from "@/app/components/common/Banner/TalkFirstLine";
 import { Fragment, useEffect, useRef, useState, type FormEvent } from "react";
 import { ArrowRight, Check, CheckCircle2 } from "lucide-react";
 import SectionTag from "@/app/components/common/SectionTag";
@@ -58,7 +59,15 @@ function glanceText(g: NonNullable<EnquiryTabsData["glance"]>) {
   return out;
 }
 
-export default function EnquiryTabs({ data, id = "start" }: { data: EnquiryTabsData; id?: string }) {
+export default function EnquiryTabs({
+  data,
+  id = "start",
+  afterIntro = <TalkFirstLine />,
+}: {
+  data: EnquiryTabsData;
+  id?: string;
+  afterIntro?: React.ReactNode; // shown on the left after the intro; defaults to the "Prefer to talk first?" line, pass null to hide
+}) {
   const { scrollTo }: LenisContextType = useLenis();
   const startTab = data.noDefaultTab ? "" : data.tabs[0].value;
   const [tab, setTab] = useState(startTab);
@@ -344,6 +353,7 @@ export default function EnquiryTabs({ data, id = "start" }: { data: EnquiryTabsD
               ))}
             </h2>
             {dark.sub && <p className="text-18 !leading-[1.45] text-[#d3dcf0]">{dark.sub}</p>}
+            {data.steps.length > 0 && (
             <ol className="mt-2 grid list-none gap-2.5 p-0">
               {data.steps.map((step, i) => (
                 <li key={i} className="grid grid-cols-[28px_1fr] items-start gap-3 text-[15.5px] leading-[1.45] text-[#d3dcf0]">
@@ -352,6 +362,7 @@ export default function EnquiryTabs({ data, id = "start" }: { data: EnquiryTabsD
                 </li>
               ))}
             </ol>
+            )}
             {data.note && <p className="text-16 text-[#d3dcf0]">{data.note}</p>}
             {dark.links && (
               <p className="mt-1 text-[14px] leading-[21px] text-white/70">
@@ -401,6 +412,7 @@ export default function EnquiryTabs({ data, id = "start" }: { data: EnquiryTabsD
           {photo ? (
             <>
               {/* Large step numbers, then the note above a rule and a plain glance line */}
+              {data.steps.length > 0 && (
               <ol className="mt-4 grid max-w-[46ch] list-none gap-5 p-0">
                 {data.steps.map((step, i) => (
                   <li key={i} className={`grid grid-cols-[auto_1fr] gap-3 text-18 text-primary ${typeof step === "string" ? "items-center" : "items-start"}`}>
@@ -416,6 +428,7 @@ export default function EnquiryTabs({ data, id = "start" }: { data: EnquiryTabsD
                   </li>
                 ))}
               </ol>
+              )}
               {data.note && <p className="mt-2 border-b border-[#d3d3d3] pb-4 text-18 text-primary">{data.note}</p>}
               {data.contacts && (
                 // Call / email buttons: the first filled, the rest outlined; icon from the link type
@@ -461,6 +474,7 @@ export default function EnquiryTabs({ data, id = "start" }: { data: EnquiryTabsD
                 </>
               )}
               {data.stepsTitle && <h3 className="mt-2 text-16 font-medium text-[#111]">{data.stepsTitle}</h3>}
+              {data.steps.length > 0 && (
               <ol className="mt-2 grid list-none gap-2.5 p-0">
                 {data.steps.map((step, i) => (
                   <li key={i} className="grid grid-cols-[28px_1fr] items-start gap-3 text-[15.5px] text-paragraph">
@@ -469,6 +483,7 @@ export default function EnquiryTabs({ data, id = "start" }: { data: EnquiryTabsD
                   </li>
                 ))}
               </ol>
+              )}
               {data.ticks && data.ticksAfterSteps && (
                 <ul className="mt-1.5 flex list-none flex-wrap gap-x-6 gap-y-2.5 border-t border-[#e3e8f0] p-0 pt-4">
                   {data.ticks.map((t) => (
@@ -489,6 +504,7 @@ export default function EnquiryTabs({ data, id = "start" }: { data: EnquiryTabsD
               )}
             </>
           )}
+          {afterIntro && !data.contacts && <div className="max-w-[60ch] text-18 text-paragraph">{afterIntro}</div>}
         </div>
         )}
 

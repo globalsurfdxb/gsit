@@ -201,6 +201,7 @@ export const page: MicrosoftPageData = {
         subhead: "For companies with up to 300 users per plan. Business Premium adds device and identity security for staff who work outside the office.",
         data: [],
         table: {
+          style: "compare",
           columns: [
             "Feature",
             "Business Basic",
@@ -295,6 +296,7 @@ export const page: MicrosoftPageData = {
         subhead: "For organisations over 300 users, or smaller ones with stricter security and compliance needs. Available with or without Teams.",
         data: [],
         table: {
+          style: "compareRows",
           columns: [
             "Feature",
             "Microsoft 365 E3",

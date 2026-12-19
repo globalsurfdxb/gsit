@@ -101,7 +101,7 @@ export const page: MicrosoftPageData = {
     }
   ],
   hero: { 
-    tag: "Microsoft partner in Dubai",
+    tag: "Microsoft SharePoint Consultancy",
     heading: "SharePoint consulting in Dubai\nintranets, documents and governance",
     highlightLast: 4,
     description: "If you use Microsoft 365, you already pay for SharePoint. In many companies it is still little more than a shared drive. GS IT designs SharePoint around how your teams work: an intranet people open, document libraries they can search, and permissions you can explain to an auditor.",
@@ -204,7 +204,7 @@ export const page: MicrosoftPageData = {
             },
             enquire: {
               text: "Ask about it",
-              href: "#enq=quote&model=Intranet+design&src=Product%3A+Intranet+design"
+              href: "#enq=quote&model=Intranet&src=Product%3A+Intranet+design"
             }
           },
           {
@@ -425,8 +425,8 @@ export const page: MicrosoftPageData = {
   },
   enquiry: {
     tag: "Get started",
-    heading: "Plan your SharePoint project\nwith a SharePoint consultant",
-    highlightLast: 4,
+    heading: "Plan your SharePoint project with a SharePoint consultant",
+    highlightLast: 5,
     steps: [
       "Tell us what you are moving and how much.",
       "We assess it and recommend the method and timeline.",
