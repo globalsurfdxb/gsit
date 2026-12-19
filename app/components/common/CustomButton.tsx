@@ -93,7 +93,7 @@ function parseUppercaseTags(text: string) {
         </span>
       );
     }
-    return <Fragment key={i}>{keepCaseWords(part)}</Fragment>; // words from caseWords.ts keep their case
+    return <Fragment key={i}>{keepCaseWords(part, { names: true })}</Fragment>; // words and names from caseWords.ts keep their case
   });
 }
 

@@ -428,7 +428,7 @@ const contactData: ContactSectionData = {
   phone: siteContact.phone,
   phoneHref: siteContact.phoneHref,
   formTitle: "What do you need?",
-  formSubtitle: "Lets discuss your IT support needs",
+  formSubtitle: "Let's discuss your IT support needs",
   messageLabel: "Tell us more",
   messagePlaceholder: "Timeline, rack count, room type",
   uploadLabel: "Rack layout",

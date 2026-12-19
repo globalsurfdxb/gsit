@@ -8,6 +8,7 @@ import { JobMeta } from "./Index";
 import ApplyForm from "./ApplyForm";
 import { applyData, CAREERS_EMAIL, closedData, detailData } from "./data";
 
+import { toTitleCase } from "@/app/components/common/titleCase";
 const blockCls = "border-b border-[#D3D3D3] py-6 lg:py-8";
 const headingCls = "text-24-medium text-primary";
 
@@ -46,21 +47,21 @@ const Detail = ({ job }: { job: PublicCareer }) => {
 
           {job.description && (
             <div className={blockCls}>
-              <h2 className={headingCls}>{detailData.descriptionHeading}</h2>
+              <h2 className={headingCls}>{toTitleCase(detailData.descriptionHeading)}</h2>
               <p className="mt-4 text-18 text-paragraph whitespace-pre-line">{job.description}</p>
             </div>
           )}
 
           {job.summary && (
             <div className={blockCls}>
-              <h2 className={headingCls}>{detailData.summaryHeading}</h2>
+              <h2 className={headingCls}>{toTitleCase(detailData.summaryHeading)}</h2>
               <p className="mt-4 text-18 text-paragraph whitespace-pre-line">{job.summary}</p>
             </div>
           )}
 
           {job.responsibilities.length > 0 && (
             <div className="py-6 lg:py-8">
-              <h2 className={headingCls}>{detailData.responsibilitiesHeading}</h2>
+              <h2 className={headingCls}>{toTitleCase(detailData.responsibilitiesHeading)}</h2>
               <ul className="mt-5 flex flex-col gap-4">
                 {job.responsibilities.map((item, index) => (
                   <li key={`${index}-${item}`} className="flex gap-4 text-18 text-paragraph">
@@ -90,7 +91,7 @@ const Detail = ({ job }: { job: PublicCareer }) => {
             </dl>
             {job.closed ? (
               <>
-                <h2 className="mt-5 text-24-medium text-primary">{closedData.heading}</h2>
+                <h2 className="mt-5 text-24-medium text-primary">{toTitleCase(closedData.heading)}</h2>
                 <p className="mt-1 text-18 text-paragraph">{closedData.description}</p>
                 <div className="mt-6 flex flex-col gap-3">
                   <CustomButton text={closedData.openRolesText} href={closedData.openRolesHref} dark />
@@ -106,7 +107,7 @@ const Detail = ({ job }: { job: PublicCareer }) => {
               </>
             ) : (
               <>
-                <h2 className="mt-5 text-24-medium text-primary">{applyData.heading}</h2>
+                <h2 className="mt-5 text-24-medium text-primary">{toTitleCase(applyData.heading)}</h2>
                 <p className="mt-1 text-18 text-paragraph">{applyData.subhead}</p>
                 <ApplyForm role={job.title} />
               </>

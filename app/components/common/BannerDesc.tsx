@@ -4,11 +4,16 @@
 import CustomButton from "@/app/components/common/CustomButton"; 
 import { useEffect, useRef, useState } from "react"; 
 import SectionTag from "@/app/components/common/SectionTag";
-import HeadingTag from "@/app/components/common/HeadingTag"; 
+import HeadingTag from "@/app/components/common/HeadingTag";
+import Image from "next/image";
 
 export interface FeatureItem {
   backgroundImage: string;
     mobbanner: string;
+    // Set: the photos become real images with alt text (same crop and position as the background).
+    // Left off: CSS background photos with no alt, as before.
+    backgroundImageAlt?: string;
+    mobbannerAlt?: string; // phone photo's alt; defaults to backgroundImageAlt
     tag: string;
     heading: string;
     highlightLast: number;
@@ -25,9 +30,10 @@ interface WhatWeOfferProps {
   spacey?:string;
   maxw?:string;
   mobileFit?: boolean; // phones: photo across the top at full width (not zoomed to cover the section), white below
+  headingAs?: "h1" | "h2"; // tag of the heading (default h1)
 }
 
-export default function BannerDesc({ data, spacey="py-82 2xl:py-[152px]",maxw="max-w-[61ch]", mobileFit = false }: WhatWeOfferProps) {  
+export default function BannerDesc({ data, spacey="py-82 2xl:py-[152px]",maxw="max-w-[61ch]", mobileFit = false, headingAs = "h1" }: WhatWeOfferProps) {
  
  
 
@@ -43,15 +49,24 @@ export default function BannerDesc({ data, spacey="py-82 2xl:py-[152px]",maxw="m
   }, []);
   
 
+  const imageAlt = data.backgroundImageAlt;
+
   return (
     <section
-      className={`w-full bg-cover  rounded-2xl relative  overflow-hidden ${isMobile ? (mobileFit ? "bg-top bg-white bg-no-repeat" : "bg-top") : "bg-right"}`}
-    style={{
+      className={`w-full bg-cover  rounded-2xl relative  overflow-hidden ${isMobile ? (mobileFit ? "bg-top bg-white bg-no-repeat" : "bg-top") : "bg-right"} ${imageAlt ? "isolate" : ""}`}
+    style={imageAlt ? undefined : {
         backgroundImage: `url('${isMobile ? data.mobbanner : data.backgroundImage}')`,
         ...(isMobile && mobileFit ? { backgroundSize: "100% auto" } : {}),
       }}
-    >   
- 
+    >
+      {/* With alt text: the photos as images behind everything (isolate keeps -z-10 inside this section) */}
+      {imageAlt && (
+        <>
+          <Image src={data.backgroundImage} alt={imageAlt} fill sizes="100vw" className="-z-10 hidden md:block object-cover object-right" />
+          <Image src={data.mobbanner} alt={data.mobbannerAlt ?? imageAlt} fill sizes="100vw" className={`-z-10 md:hidden object-top ${mobileFit ? "object-contain" : "object-cover"}`} />
+        </>
+      )}
+
          <div className="hidden rounded-2xl md:block 3xl:hidden -left-13 md:left-0 absolute inset-0 md:max-w-[90%] 2xl:max-w-[75%] 3xl:max-w-[1222px] bg-[linear-gradient(270.05deg,rgba(227,226,228,0)_0.04%,rgba(255,255,255,0.8)_23.62%,#FFFFFF_55.84%,#FFFFFF_93.96%)]  " />
           <div className="md:hidden absolute rounded-2xl bottom-[-1px] h-[70%] w-full bg-[linear-gradient(0deg,#fff_0%,#ffffffc7_50.61%,#ffffffc9_39.61%,#fff0_88.38%)]"
      ></div>  
@@ -63,7 +78,7 @@ export default function BannerDesc({ data, spacey="py-82 2xl:py-[152px]",maxw="m
                 <SectionTag text={data.tag} />
             <div className="mt-4 md:mt-[26px]">
               <HeadingTag
-                as="h1"
+                as={headingAs}
                 highlightLast={data.highlightLast}
                 className="text-heading lg:!whitespace-normal  "
                 text={data.heading}

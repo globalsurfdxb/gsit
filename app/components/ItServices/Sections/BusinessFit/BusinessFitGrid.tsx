@@ -1,5 +1,6 @@
 import BusinessFitItem from "./BusinessFitItem";
 
+import { toTitleCase } from "@/app/components/common/titleCase";
 export interface FitItem {
   description: string;
   type?: "check" | "alert";
@@ -22,7 +23,7 @@ export default function BusinessFitGrid({ columns }: BusinessFitGridProps) {
           {columns.map((column, i) => (
             <div key={i} className="bg-white rounded-2xl p-4 lg:p-6">
               <h2 className="text-primary text-32 font-medium  3xl:mb-2 p-2 lg:p-4 ">
-                {column.title}
+                {toTitleCase(column.title)}
               </h2>
               <div className="flex flex-col lg:ps-6">
                 {column.items.map((item, j) => (

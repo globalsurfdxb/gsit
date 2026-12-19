@@ -8,6 +8,7 @@ import { AnimatePresence, motion } from "framer-motion";
 import { Collapse } from "@/app/components/common/Layout/menu/MenuPanels";
 import { formatArticleDate, type BlogArticle, type BlogCategory } from "../data";
 
+import { toTitleCase } from "@/app/components/common/titleCase";
 interface ArticleListProps {
   data: {
     heading: string;
@@ -46,7 +47,7 @@ export default function ArticleList({ data, categories, articles }: ArticleListP
             {/* Sidebar */}
           <aside className="lg:sticky lg:top-28 lg:self-start">
             <div className="border-b border-[#f3f3f3] pb-4 ">
-              <h2 className="text-24-medium text-primary">{data.heading}</h2>
+              <h2 className="text-24-medium text-primary">{toTitleCase(data.heading)}</h2>
               <p className="text-18 text-paragraph">{data.subhead}</p>
             </div>
 

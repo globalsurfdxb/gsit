@@ -175,7 +175,7 @@ export const fortiswitch124F: LogitechProductData = {
       },
       {
         question: "Which FortiSwitch 124F version should we choose?",
-        answer: "The 124F: data only. Fanless. The 124F-POE: poE+ on 12 ports, 185 W budget. The 124F-FPOE: poE+ on all 24 ports, 370 W budget. We match the version to the devices you need to power.",
+        answer: "The 124F: data only. Fanless. The 124F-POE: PoE+ on 12 ports, 185 W budget. The 124F-FPOE: PoE+ on all 24 ports, 370 W budget. We match the version to the devices you need to power.",
       },
       {
         question: "Does the FortiSwitch 124F need a FortiGate?",

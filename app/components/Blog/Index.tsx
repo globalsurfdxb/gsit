@@ -15,6 +15,7 @@ import {
   listData,
 } from "./data";
 
+import { toTitleCase } from "@/app/components/common/titleCase";
 const ARROW = "/assets/images/icons/fullarrow.svg";
 
 // Blog listing: intro, featured article, filterable article grid, then a CTA.
@@ -39,7 +40,7 @@ const Index = () => (
             <p className="mt-4 2xl:mt-6.5 text-16 !leading-[1.375] uppercase tracking-[6%] text-primary">
               {featuredArticle.category} . <time dateTime={featuredArticle.date}>{formatArticleDate(featuredArticle.date)}</time>
             </p>
-            <h2 className="mt-4 2xl:mt-6 text-32 font-medium tracking-[-3%] text-primary lg:max-w-[32ch]">{featuredArticle.title}</h2>
+            <h2 className="mt-4 2xl:mt-6 text-32 font-medium tracking-[-3%] text-primary lg:max-w-[32ch]">{toTitleCase(featuredArticle.title)}</h2>
             <p className="mt-4 2xl:mt-6 text-18 text-paragraph lg:max-w-[52ch]">{featuredArticle.excerpt}</p>
             <div className="pt-6 lg:mt-auto">
               <CustomButton text={featuredData.cta} href={featuredArticle.href} dark icon={ARROW} />
@@ -69,7 +70,7 @@ const Index = () => (
         <div className="relative flex flex-col overflow-hidden rounded-2xl bg-[#F9F5F2] lg:min-h-[420px] lg:flex-row lg:items-center">
           <div className="relative z-[1] p-6 md:p-10 lg:w-[62%] lg:px-10.5 lg:py-[110px]">
             <SectionTag text={ctaData.tag} />
-            <h2 className="mt-4 md:mt-6.5 text-heading text-primary md:whitespace-pre-line">{ctaData.heading}</h2>
+            <h2 className="mt-4 md:mt-6.5 text-heading text-primary md:whitespace-pre-line">{toTitleCase(ctaData.heading)}</h2>
             <p className="mt-4 2xl:mt-6 text-18 text-paragraph ">{ctaData.description}</p>
             <div className="pt-6 md:pt-8">
               <CustomButton text={ctaData.cta} href={ctaData.ctaHref} dark icon={ARROW} />

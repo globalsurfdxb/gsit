@@ -91,7 +91,7 @@ const jsonLd = [
                         name: "Chesterton",
                     },
                 },
-                reviewBody: "GS-IT has proven to be an invaluable partner, far beyond the role of a mere vendor. They proactively address potential issues before they escalate, and swiftly manage any arising problems with remarkable efficiency. Special recognition goes to Ajmal (onsite support), Ajay, Jibino, Vishal, Saheer, Sandeep and Nidheesh and the entire support engineering team for their outstanding responsiveness and meticulous attention to detail. Their unwavering dedication ensures smooth operations and exceptional service. Highly recommended.",
+                reviewBody: "GS IT has proven to be an invaluable partner, far beyond the role of a mere vendor. They proactively address potential issues before they escalate, and swiftly manage any arising problems with remarkable efficiency. Special recognition goes to Ajmal (onsite support), Ajay, Jibino, Vishal, Saheer, Sandeep and Nidheesh and the entire support engineering team for their outstanding responsiveness and meticulous attention to detail. Their unwavering dedication ensures smooth operations and exceptional service. Highly recommended.",
                 reviewRating: {
                     "@type": "Rating",
                     bestRating: 5,

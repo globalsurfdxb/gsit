@@ -3,7 +3,7 @@ import Index from "@/app/components/AvInstallationIntegration/Index";
 import rawData from "@/app/components/AvInstallationIntegration/data.json";
 import { fillPortfolio } from "@/app/components/common/fillPortfolio";
 import { SITE, canonicalUrl } from "@/app/components/common/site";
-import { contactData } from "@/app/components/common/data";
+import { businessSchema, businessRef } from "@/app/components/common/businessSchema";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
 
 // Same data the page renders ({years}-style tokens filled), so the schema matches what visitors see
@@ -41,38 +41,12 @@ export const metadata: Metadata = {
 };
 
 // LocalBusiness, Service and FAQPage, as in the SEO handoff. The FAQ comes from the visible FAQ, so the two cannot drift.
-const orgId = `${SITE}/#organization`;
 const areaServed = [
     { "@type": "City", name: "Dubai" },
     { "@type": "Country", name: "United Arab Emirates" },
 ];
 const jsonLd = [
-    {
-        "@context": "https://schema.org",
-        "@type": "LocalBusiness",
-        "@id": orgId,
-        name: "GS IT",
-        legalName: "Global Surf IT Infrastructure",
-        url: `${SITE}/`,
-        logo: `${SITE}/assets/images/gs-it.svg`,
-        telephone: contactData.phone,
-        email: contactData.email,
-        address: {
-            "@type": "PostalAddress",
-            streetAddress: "901, SIT Tower, Dubai Silicon Oasis",
-            addressLocality: "Dubai",
-            addressRegion: "Dubai",
-            postOfficeBoxNumber: "13653",
-            addressCountry: "AE",
-        },
-        areaServed,
-        sameAs: [
-            "https://twitter.com/gsituae",
-            "https://www.facebook.com/gsituae/",
-            "https://www.linkedin.com/company/gsituae/",
-            "https://www.instagram.com/gsituae/",
-        ],
-    },
+    businessSchema("LocalBusiness"),
     {
         "@context": "https://schema.org",
         "@type": "Service",
@@ -84,13 +58,7 @@ const jsonLd = [
         url: URL,
         description:
             "GS IT provides professional AV installation and integration services in Dubai, covering equipment mounting, interior modifications, structured cabling, device connectivity, signal routing, audio processing, control system programming, meeting platform integration, testing and handover.",
-        provider: {
-            "@type": "LocalBusiness",
-            "@id": orgId,
-            name: "GS IT",
-            legalName: "Global Surf IT Infrastructure",
-            url: `${SITE}/`,
-        },
+        provider: businessRef,
         areaServed,
     },
     {

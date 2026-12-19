@@ -5,6 +5,7 @@ import SectionHeader from "@/app/components/common/Heading/SectionHeader";
 import Cta from "@/app/components/common/Cta";
 import TechMediumTable, { type ColumnWidth, type TableColumn, type TableRow } from "./Table";
 
+import { toTitleCase } from "@/app/components/common/titleCase";
 export interface ctatype {
   title?: string;
   description?: string;
@@ -53,7 +54,7 @@ export default function TechMediumSection({
         {data.roomreading && (
           <div className="pt-6 lg:pt-10.5">
             <h2 className="text-primary text-27 font-medium tracking-[-3%] pb-6 border-b border-[#D3D3D3]">
-              {data.roomreading.title}
+              {toTitleCase(data.roomreading.title)}
             </h2>
 
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-10 lg:gap-x-7.5 gap-y-6 lg:gap-y-8 mt-4 lg:mt-6 2xl:mt-10.5">

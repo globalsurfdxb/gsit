@@ -2,6 +2,7 @@ import Image from "next/image";
 import SectionHeader from "@/app/components/common/Heading/SectionHeader";
 import LucideIcon from "@/app/components/common/LucideIcon";
 
+import { toTitleCase } from "@/app/components/common/titleCase";
 export interface CapabilityItem {
   icon: string; // Lucide icon name in PascalCase, e.g. "MonitorUp"
   title: string;
@@ -80,7 +81,7 @@ export default function CapabilitiesSection({
         <div className="mt-52">
           <div className="flex items-center justify-between gap-[clamp(24px,3vw,48px)] rounded-2xl bg-[linear-gradient(90deg,#EEF4FD_0%,#EAF1FC_100%)] p-4 max-[1420px]:flex-col max-[1420px]:items-start">
             <h2 className="text-24-medium   text-primary">
-              {platformStrip.title}
+              {toTitleCase(platformStrip.title)}
             </h2>
 
             <ul className="grid w-full grid-cols-2 items-center gap-4 min-[576px]:flex min-[576px]:w-auto min-[576px]:flex-wrap min-[576px]:justify-end min-[576px]:gap-x-[clamp(24px,4vw,56px)] max-[1420px]:min-[576px]:w-full max-[1420px]:min-[576px]:justify-start">

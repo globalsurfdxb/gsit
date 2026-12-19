@@ -3,6 +3,10 @@ import { ArrowUpRight, Mail, MapPin, Phone } from "lucide-react";
 import SvgIcon from "@/app/components/common/Sections/SvgIcon";
 import ContactForm from "./ContactForm";
 import { intro, office, socials } from "./data";
+import { toTitleCaseParts } from "@/app/components/common/titleCase";
+
+// "Visit our" + "Dubai office" are one heading in two styled parts: cased together
+const [officeLead, officeHighlight] = toTitleCaseParts([office.heading, office.highlight]);
 
 // Blue heading gradient used on this page ("Contact Us", "Social")
 const gradient = "bg-linear-to-r from-[#114a9f] to-[#6d9be3] bg-clip-text pe-[1px] text-transparent";
@@ -87,8 +91,8 @@ const Index = () => (
       <div className="mt-6 grid gap-10 border-t border-[#d3d3d3] pt-6 lg:pt-10.5 lg:mt-20 lg:grid-cols-2 lg:gap-12">
         <div className="min-w-0">
           <h2 className={heading}>
-            <span className="bg-linear-to-r from-[#114a9f] to-[#6d9be3] bg-clip-text text-transparent">{office.heading} </span><br></br>
-            <span className="bg-linear-to-r from-[#114a9f] to-[#6d9be3] bg-clip-text text-transparent">{office.highlight}</span>
+            <span className="bg-linear-to-r from-[#114a9f] to-[#6d9be3] bg-clip-text text-transparent">{officeLead} </span><br></br>
+            <span className="bg-linear-to-r from-[#114a9f] to-[#6d9be3] bg-clip-text text-transparent">{officeHighlight}</span>
           </h2> 
           
 

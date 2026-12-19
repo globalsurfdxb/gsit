@@ -104,7 +104,7 @@ export const linkusDesktopClient: YeastarProductData = {
           open: true,
           rows: [
             { label: "Windows", value: "Windows 7 or later" },
-            { label: "macOS", value: "MacOS OS X 10.11 El Capitan or later" },
+            { label: "macOS", value: "macOS OS X 10.11 El Capitan or later" },
             { label: "Processor", value: "Minimum 2 GHz (32-bit or 64-bit) processor" },
             { label: "Memory", value: "Minimum of 4 GB of memory" },
             { label: "Hard Drive", value: "300 MB of free hard drive space" },

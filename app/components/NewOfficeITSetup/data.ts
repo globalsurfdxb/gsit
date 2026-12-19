@@ -307,7 +307,7 @@ export const recomData = {
   // Callback form shown on the right of this section (moved from the banner)
   form: {
     title: "Request a Call Back",
-    subtitle: "Lets discuss your IT support needs",
+    subtitle: "Let's discuss your IT support needs",
     submitText: "Request Call Back",
     userOptions: ["1 - 10", "11 - 25", "26 - 50", "51 - 100", "100+"],
   },

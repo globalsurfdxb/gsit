@@ -23,7 +23,7 @@ export const bannerData = {
 export const issuesData = {
 title:'Struggling with these issues?',
 highlightLast:2,
-cta:'Lets Fix Your Network',
+cta:"Let's Fix Your Network",
 href:'/contact-it-services-dubai',
 items:[
   { id: "outages", text: "Network outages your users discover before the IT team does" },

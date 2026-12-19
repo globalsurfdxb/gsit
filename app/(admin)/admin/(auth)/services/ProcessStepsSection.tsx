@@ -64,7 +64,7 @@ const ProcessStepsSection = ({ register, control, index, type, onRemove }: Proce
         <div className="flex flex-col gap-2">
           <Label className="font-bold">Description</Label>
           <Textarea
-            placeholder="At GS-IT, we follow a structured and locally informed process..."
+            placeholder="At GS IT, we follow a structured and locally informed process..."
             {...register(`sections.${index}.description`)}
           />
         </div>
