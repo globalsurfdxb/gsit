@@ -1,7 +1,7 @@
 {
   "bannerData": {
     "tag": "AV services · Dubai",
-    "heading": "AV programming in Dubai\n so every room starts with one touch",
+    "heading": "AV programming Services in Dubai\n so every room starts with one touch",
     "highlightLast": 7,
     "description": "Installed equipment only becomes a working room once it is programmed. GS IT's AV programming team writes the control, audio and video logic behind your touch panels, so your people start meetings, share content and switch rooms without calling IT.",
     "backgroundImage": "/assets/images/av-programming/banner.jpeg",
@@ -12,14 +12,16 @@
         "icon": "ArrowRight",
         "bgButton": "bg-primary",
         "dark": true,
-        "href": "#programming"
+        "href": "#programming",
+        "hideUrl": true
       },
       {
-        "text": "Talk to an AV programmer",
+        "text": "Talk to an <uppercase>AV</uppercase> programmer",
         "icon": "ArrowRight",
         "bgButton": "bg-white",
         "dark": false,
-        "href": "#enq=expert&src=Hero%3A+Talk+to+a+programmer"
+        "href": "#enq=expert&src=Hero%3A+Talk+to+a+programmer",
+        "hideUrl": true
       }
     ],
     "points": [
@@ -191,6 +193,7 @@
       "text": "We can review and reprogram an existing setup: fix unreliable sequences, simplify a confusing panel, add video conferencing or bring older rooms onto your current standard.",
       "button": {
         "text": "Ask about reprogramming",
+        "shortText": "Get <uppercase>AV</uppercase> reprogramming",
         "href": "#enq=reprogram&src=Programming%3A+reprogram+existing"
       }
     }
@@ -319,7 +322,8 @@
         "href": "/av-design-and-consulting"
       },
       "button": {
-        "text": "Need installation too? See AV installation & integration",
+        "text": "Need installation too? See <uppercase>AV</uppercase> installation & integration",
+        "shortText": "Get <uppercase>AV</uppercase> installation",
         "href": "/av-installation-and-integration"
       }
     }

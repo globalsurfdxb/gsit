@@ -926,7 +926,7 @@ export const switchingAndRoutingSolutions: CyberSolutionPage = {
         {
           question: "Which switching and routing brands does GS IT work with?",
           answer:
-            "We work with Cisco Catalyst switches and Cisco ISR and Catalyst 8000 routers, Fortinet FortiSwitch with FortiGate, Sophos Switch with Sophos Firewall, Huawei CloudEngine and eKit switches, and Ubiquiti UniFi. Cisco suits Cisco-standardised networks, FortiSwitch suits Fortinet Security Fabric deployments, Sophos suits businesses already running Sophos Firewall, and UniFi suits cost-conscious SMB and distributed sites. We recommend a brand after reviewing your port counts, PoE budget, WAN availability, security policy and support needs.",
+            "We work with Cisco Catalyst switches and Cisco ISR and Catalyst 8000 routers, Fortinet FortiSwitch with FortiGate, Sophos Switch with Sophos Firewall, Huawei CloudEngine and eKit switches, and Ubiquiti UniFi. Cisco suits Cisco-standardised networks, FortiSwitch suits Fortinet Security Fabric deployments, Sophos suits businesses already running Sophos Firewall, and UniFi suits cost-conscious SMB and distributed sites. We recommend a brand after reviewing your port counts, PoE budget, WAN availability, security policy and support.",
         },
       ],
     },

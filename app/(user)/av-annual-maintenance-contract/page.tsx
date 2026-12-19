@@ -1,16 +1,15 @@
-import type { Metadata } from "next";
 import Index from "@/app/components/AvAnnualMaintenanceContract/Index";
-import { canonicalUrl } from "@/app/components/common/site";
+import { avAmcMetadata, avAmcJsonLd } from "@/app/components/AvAnnualMaintenanceContract/seo";
 
-export const metadata: Metadata = {
-    alternates: { canonical: canonicalUrl("/av-annual-maintenance-contract") },
-    title: "AV Annual Maintenance Contract in Dubai | GS IT",
-    description:
-        "GS IT provides comprehensive AV annual maintenance services in Dubai, ensuring seamless integration of audio, video, and control systems for all your meeting and presentation needs. Every room is tested before handover.",
-};
+export const metadata = avAmcMetadata;
 
 const page = async () => {
-    return <Index />;
+    return (
+        <>
+            <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: avAmcJsonLd() }} />
+            <Index />
+        </>
+    );
 };
 
 export default page;

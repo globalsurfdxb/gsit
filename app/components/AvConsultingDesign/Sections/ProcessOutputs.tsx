@@ -10,7 +10,7 @@ export interface ProcessOutputsData {
   outputLabel: string; // e.g. "Output"
   steps: { title: string; text: string; output: string }[];
   // Tinted band under the steps. An optional inline link replaces "{link}" in the text.
-  note?: { text: string; link?: { text: string; href: string }; button?: { text: string; href: string } };
+  note?: { text: string; link?: { text: string; href: string }; button?: { text: string; href: string; shortText?: string } }; // shortText: shown instead when the text would wrap
 }
 
 interface Props {
@@ -58,7 +58,7 @@ export default function ProcessOutputs({ data, variant, subtitleClass }: Props) 
               )}
             </p>
             {data.note.button && (
-              <CustomButton text={data.note.button.text} icon="ArrowRight" bgButton="bg-primary" dark href={data.note.button.href} className="shrink-0" />
+              <CustomButton text={data.note.button.text} shortText={data.note.button.shortText} icon="ArrowRight" bgButton="bg-primary" dark href={data.note.button.href} className="shrink-0" />
             )}
           </div>
         )}

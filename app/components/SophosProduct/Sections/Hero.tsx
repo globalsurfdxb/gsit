@@ -3,6 +3,7 @@
 // import Link from "next/link"; // only used by the hidden breadcrumb
 import { Download } from "lucide-react";
 import CustomButton from "@/app/components/common/CustomButton";
+import { keepCaseWords } from "@/app/components/common/KeepCase";
 import Gallery, { type GalleryImage } from "./Gallery";
 
 export interface SophosHeroData {
@@ -64,7 +65,7 @@ export default function SophosHero({ data }: { data: SophosHeroData }) {
           <div>
             <div className="mb-3 flex gap-2">
               <span aria-hidden="true" className="relative top-2 size-2.5 min-w-2.5 bg-primary" />
-              <span className="text-[12px] uppercase leading-[2.167] text-paragraph md:text-18 md:leading-[1.6255] lg:leading-[1.625] 3xl:leading-[1.445]">{data.tag}</span>
+              <span className="text-[12px] uppercase leading-[2.167] text-paragraph md:text-18 md:leading-[1.6255] lg:leading-[1.625] 3xl:leading-[1.445]">{keepCaseWords(data.tag)}</span>
             </div>
             <h1 className="text-[clamp(28px,2.4vw_+_8px,44px)] font-normal leading-[1.15] tracking-[-0.01em]">
               <span className="text-paragraph">{data.heading[0]}</span> <span className="text-primary">{data.heading[1]}</span>

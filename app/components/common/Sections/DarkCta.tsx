@@ -1,6 +1,7 @@
 /* eslint-disable @next/next/no-img-element */
 import { Mail, Phone } from "lucide-react";
 import CustomButton from "@/app/components/common/CustomButton";
+import { keepCaseWords } from "@/app/components/common/KeepCase";
 
 export interface DarkCtaData {
   tag: string;
@@ -49,7 +50,7 @@ export default function DarkCta({ data, id, overlay }: { data: DarkCtaData; id?:
       <div className="container relative py-82 2xl:py-[100px]">
         <div className="flex gap-2">
           <span className="relative top-2 size-2.5 min-w-2.5 bg-white" />
-          <span className="text-[12px] uppercase text-white/80 md:text-18">{data.tag}</span>
+          <span className="text-[12px] uppercase text-white/80 md:text-18">{keepCaseWords(data.tag)}</span>
         </div>
         <h2 className="text-heading mt-4 md:mt-6.5 md:whitespace-pre-line">
           <span className="text-white">{lead}</span>

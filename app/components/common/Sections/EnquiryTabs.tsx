@@ -3,6 +3,7 @@
 import { Fragment, useEffect, useRef, useState, type FormEvent } from "react";
 import { ArrowRight, Check, CheckCircle2 } from "lucide-react";
 import SectionTag from "@/app/components/common/SectionTag";
+import { keepCaseWords } from "@/app/components/common/KeepCase";
 import HeadingTag from "@/app/components/common/HeadingTag";
 import CustomButton from "@/app/components/common/CustomButton";
 import { useLenis, type LenisContextType } from "@/app/components/common/Layout/LenisProvider";
@@ -332,7 +333,7 @@ export default function EnquiryTabs({ data, id = "start" }: { data: EnquiryTabsD
           <div className="flex flex-col gap-4 lg:sticky lg:top-8">
             <div className="flex gap-2">
               <span aria-hidden="true" className="relative top-2 size-2.5 min-w-2.5 bg-[#7fb2ff]" />
-              <span className="text-[12px] uppercase leading-[2.167] text-[#c9d5ee] md:text-18 md:leading-[1.6255] lg:leading-[1.625] 3xl:leading-[1.445]">{data.tag}</span>
+              <span className="text-[12px] uppercase leading-[2.167] text-[#c9d5ee] md:text-18 md:leading-[1.6255] lg:leading-[1.625] 3xl:leading-[1.445]">{keepCaseWords(data.tag)}</span>
             </div>
             <h2 id={`${id}-heading`} className="home-banner-heading">
               {data.heading.split("\n").map((line, i) => (

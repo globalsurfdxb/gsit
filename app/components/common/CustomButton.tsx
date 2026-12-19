@@ -5,6 +5,7 @@ import Link from "next/link";
 import { ArrowRight, CornerRightDown } from "lucide-react";  
 import { useLenis, type LenisContextType } from "@/app/components/common/Layout/LenisProvider";
 import LucideIcon from "@/app/components/common/LucideIcon";
+import { keepCaseWords } from "@/app/components/common/KeepCase";
 
 interface ButtonProps {
   text?: string;
@@ -92,7 +93,7 @@ function parseUppercaseTags(text: string) {
         </span>
       );
     }
-    return <Fragment key={i}>{part}</Fragment>;
+    return <Fragment key={i}>{keepCaseWords(part)}</Fragment>; // words from caseWords.ts keep their case
   });
 }
 
