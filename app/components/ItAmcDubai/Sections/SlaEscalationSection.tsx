@@ -61,7 +61,7 @@ export const SlaEscalationSection: React.FC<SlaEscalationSectionProps> = ({
     escalationHeader,
     escalationLevels,
   } = data;
-  const labels = data.labels ?? { metric: "On-site support", approach: "Target Resolution approach" };
+  const labels = data.labels ?? { metric: "On-site support", approach: "Target resolution approach" };
 
   return (
     <section id={id} className="w-full scroll-mt-8 bg-white rounded-2xl py-82">
