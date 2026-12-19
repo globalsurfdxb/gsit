@@ -33,7 +33,7 @@ export const bannerData = {
 export const UnderstandingData = {
   tag: "Understanding Cybersecurity",
   heading: "Layered Cyber Defense.\n One Trusted Partner.",
-  highlightLast: 3,
+  highlightLast: 6,
   subhead: "The UAE is one of the most targeted regions in the Middle East for cyberattacks. Small and mid-sized businesses are frequent targets because they are often easier to breach.",
 StatCard : [
   {
@@ -315,7 +315,7 @@ export const faqHeaderData = {
 export const servicesData = {
   tag: "Core Cybersecurity Services",
   heading: "Cyber Risk Coverage\n for Businesses",
-  highlightLast: 2,
+  highlightLast: '',
   subhead:
     "22 services across six areas, each one closing a specific gap in your organization. Start with the area that worries you most, or let us cover all six under one accountable team.",
   note: { text: "Not sure where to start?", link: "Talk to our team", href: "/contact-it-services-dubai", after: "and we will map your gaps first." },

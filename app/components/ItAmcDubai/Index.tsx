@@ -99,7 +99,7 @@ const Index = () => {
       <TheRightFit
         data={rightFitData}
         variant={"defaultBorder"}
-        subtitleClass="lg:max-w-[36ch] xl:max-w-[45ch] 2xl:max-w-[50ch]"
+        subtitleClass="lg:max-w-[26ch] xl:max-w-[35ch] 3xl:max-w-[50ch]"
       />
       {/* section 9 */}
       <CoverageModelsSection data={coverageModelsData} />
