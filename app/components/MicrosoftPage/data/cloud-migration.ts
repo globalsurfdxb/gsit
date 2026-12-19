@@ -139,7 +139,7 @@ export const page: MicrosoftPageData = {
       "@type": "BreadcrumbList",
       itemListElement: [
         { "@type": "ListItem", position: 1, name: "Home", item: "https://www.gs-it.ae/" },
-        { "@type": "ListItem", position: 2, name: "Cloud & AI", item: "https://www.gs-it.ae/cloud-solutions" },
+        { "@type": "ListItem", position: 2, name: "Cloud & AI", item: "https://www.gs-it.ae/cloud-and-ai-solutions" },
         { "@type": "ListItem", position: 3, name: "Cloud Migration", item: "https://www.gs-it.ae/cloud-migration" },
       ],
     },
@@ -155,7 +155,7 @@ export const page: MicrosoftPageData = {
   ],
   heroPhoto: true,
   hero: {
-    crumbs: [{ label: "Home", href: "/" }, { label: "Cloud & AI", href: "/cloud-solutions" }, { label: "Cloud Migration" }],
+    crumbs: [{ label: "Home", href: "/" }, { label: "Cloud & AI", href: "/cloud-and-ai-solutions" }, { label: "Cloud Migration" }],
     tag: "Cloud migration in Dubai & the UAE",
     heading: "Cloud Migration Services in the UAE,\nTested Before Your Users Switch",
     highlightLast: 5,

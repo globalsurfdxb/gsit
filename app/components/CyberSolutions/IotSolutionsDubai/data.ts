@@ -7,7 +7,7 @@ import { CONTACTS, ROBOTS } from "../shared/it-infrastructure-shared";
 
 const START = "#enquiry";
 const IMG = "/assets/images/iot-solutions-dubai";
-const SLUG = "iot-solutions-dubai";
+const SLUG = "iot-services";
 const TITLE = "IoT Smart Building Solutions in Dubai, UAE | GS IT";
 const OG_TITLE = "IoT Smart Building Solutions in Dubai | GS IT";
 const DESCRIPTION =
@@ -321,8 +321,8 @@ export const iotSolutionsDubai: CyberSolutionPage = {
     {
       "@context": "https://schema.org",
       "@type": "WebPage",
-      "@id": `${SITE}/iot-solutions-dubai#webpage`,
-      "url": `${SITE}/iot-solutions-dubai`,
+      "@id": `${SITE}/iot-services#webpage`,
+      "url": `${SITE}/iot-services`,
       "name": "IoT Smart Building Solutions in Dubai, UAE | GS IT",
       "description": "GS IT designs and integrates IoT systems in Dubai that bring HVAC, lighting, access control and fire monitoring onto one connected building platform.",
       "inLanguage": "en",
@@ -339,17 +339,17 @@ export const iotSolutionsDubai: CyberSolutionPage = {
         "@id": `${SITE}/#organization`
       },
       "about": {
-        "@id": `${SITE}/iot-solutions-dubai#service`
+        "@id": `${SITE}/iot-services#service`
       },
       "breadcrumb": {
-        "@id": `${SITE}/iot-solutions-dubai#breadcrumb`
+        "@id": `${SITE}/iot-services#breadcrumb`
       },
       "mainEntity": {
-        "@id": `${SITE}/iot-solutions-dubai#service`
+        "@id": `${SITE}/iot-services#service`
       },
       "primaryImageOfPage": {
         "@type": "ImageObject",
-        "@id": `${SITE}/iot-solutions-dubai#primaryimage`,
+        "@id": `${SITE}/iot-services#primaryimage`,
         "url": `${SITE}/assets/images/iot-solutions-dubai/iot-solutions-dubai-og.jpg`,
         "width": 1200,
         "height": 630,
@@ -359,7 +359,7 @@ export const iotSolutionsDubai: CyberSolutionPage = {
     {
       "@context": "https://schema.org",
       "@type": "BreadcrumbList",
-      "@id": `${SITE}/iot-solutions-dubai#breadcrumb`,
+      "@id": `${SITE}/iot-services#breadcrumb`,
       "itemListElement": [
         {
           "@type": "ListItem",
@@ -377,21 +377,21 @@ export const iotSolutionsDubai: CyberSolutionPage = {
           "@type": "ListItem",
           "position": 3,
           "name": "IoT Solutions",
-          "item": `${SITE}/iot-solutions-dubai`
+          "item": `${SITE}/iot-services`
         }
       ]
     },
     {
       "@context": "https://schema.org",
       "@type": "Service",
-      "@id": `${SITE}/iot-solutions-dubai#service`,
+      "@id": `${SITE}/iot-services#service`,
       "name": "IoT Smart Building Solutions",
       "serviceType": "IoT smart building integration and building management",
       "description": "GS IT designs and integrates IoT systems in Dubai that bring HVAC, lighting, access control and fire monitoring onto one connected building platform.",
-      "url": `${SITE}/iot-solutions-dubai`,
+      "url": `${SITE}/iot-services`,
       "image": `${SITE}/assets/images/iot-solutions-dubai/iot-solutions-dubai-og.jpg`,
       "mainEntityOfPage": {
-        "@id": `${SITE}/iot-solutions-dubai#webpage`
+        "@id": `${SITE}/iot-services#webpage`
       },
       "provider": {
         "@id": `${SITE}/#organization`
@@ -410,7 +410,7 @@ export const iotSolutionsDubai: CyberSolutionPage = {
         {
           "@type": "Service",
           "name": "Structured Cabling",
-          "url": `${SITE}/structured-cabling`
+          "url": `${SITE}/structured-cabling-company`
         },
         {
           "@type": "Service",
@@ -432,9 +432,9 @@ export const iotSolutionsDubai: CyberSolutionPage = {
     {
       "@context": "https://schema.org",
       "@type": "FAQPage",
-      "@id": `${SITE}/iot-solutions-dubai#faq`,
+      "@id": `${SITE}/iot-services#faq`,
       "isPartOf": {
-        "@id": `${SITE}/iot-solutions-dubai#webpage`
+        "@id": `${SITE}/iot-services#webpage`
       },
       "mainEntity": []
     }

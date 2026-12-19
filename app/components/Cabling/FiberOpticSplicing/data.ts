@@ -240,7 +240,7 @@ export const reasons = [
     icon: "Layers",
     title: "Fiber and copper together",
     description: "The same team handles your structured cabling.",
-    link: { text: "structured cabling", href: "/structured-cabling" },
+    link: { text: "structured cabling", href: "/structured-cabling-company" },
   },
   {
     icon: "FileText",
@@ -263,7 +263,7 @@ export const relatedServices = [
   ["Racks", "Data center cabling", "Fiber between racks, rows and rooms.", "/data-center-cabling"],
   ["Sites", "Warehouse cabling", "Fiber to zone cabinets across large sites.", "/warehouse-cabling"],
   ["Floors", "Office cabling", "Fiber backbones between floors and comms rooms.", "/office-cabling"],
-  ["Repairs", "Cable repair and rearrangement", "Damaged or untidy cabling fixed and re-labeled.", "/cable-rearrangement"],
+  ["Repairs", "Cable repair and rearrangement", "Damaged or untidy cabling fixed and re-labeled.", "/cable-rearrangement-issue-fixing-and-maintenance"],
 ];
 
 /* ───────────── FAQs (answers from html/optic-fiber-splicing_4.html) ───────────── */

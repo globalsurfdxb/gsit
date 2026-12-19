@@ -422,7 +422,7 @@ export const nextGenerationFirewall: CyberSolutionPage = {
             { title: "Endpoint security", text: "Protection on every PC & laptop", href: "/endpoint-security" },
             { title: "SOC as a service", text: "Monitoring & threat detection", href: "/soc-as-a-service" },
             { title: "Switching & routing", text: "The network behind the firewall", href: "/switching-routing" },
-            { title: "Network solutions", text: "Design & build of business networks", href: "/network-infrastructure" },
+            { title: "Network solutions", text: "Design & build of business networks", href: "/network-solutions" },
           ],
         },
       ],
@@ -454,8 +454,8 @@ export const nextGenerationFirewall: CyberSolutionPage = {
           text: ["Our team also works on switching & routing, structured cabling and Wi-Fi, so the firewall fits your wider network."],
           links: [
             { text: "switching & routing", href: "/switching-routing" },
-            { text: "structured cabling", href: "/structured-cabling" },
-            { text: "Wi-Fi", href: "/wi-fi-solutions" },
+            { text: "structured cabling", href: "/structured-cabling-company" },
+            { text: "Wi-Fi", href: "/wifi-solutions" },
           ],
         },
         {

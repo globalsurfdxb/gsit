@@ -92,7 +92,7 @@ export const rangeData: FamilyGroupsData = {
         { title: "Enterprise storage", text: "All-flash, dual-controller and scale-out systems for heavy workloads." },
         { title: "Expansion units", text: "Add capacity to an existing NAS without migrating data." },
       ],
-      link: { text: "See how we plan and deploy NAS storage solutions in Dubai", href: "/nas-storage" },
+      link: { text: "See how we plan and deploy NAS storage solutions in Dubai", href: "/nas-solutions" },
     },
     {
       id: "qnap-cloud",

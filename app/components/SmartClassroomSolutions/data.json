@@ -329,7 +329,7 @@
     "highlightLast": 4,
     "subhead": "Beyond classroom AV, GS IT handles a broad range of educational technology needs with a few services listed below.",
     "servicesData": [
-      { "icon": "Cable", "title": "Structured Cabling", "description": "Certified copper and fiber to each room.", "featured": false, "href": "/structured-cabling" },
+      { "icon": "Cable", "title": "Structured Cabling", "description": "Certified copper and fiber to each room.", "featured": false, "href": "/structured-cabling-company" },
       { "icon": "Wifi", "title": "Managed Wi-Fi", "description": "Wireless coverage for student devices.", "featured": false, "href": "/managed-wi-fi-solutions" },
       { "icon": "Cctv", "title": "Campus Surveillance", "description": "Meets SIRA in Dubai and local emirate rules.", "featured": false, "href": "/cctv-installation-and-maintenance" },
       { "icon": "Speaker", "title": "Auditorium AV", "description": "Sound and visuals for halls and events.", "featured": false, "href": "/auditorium-solutions" }

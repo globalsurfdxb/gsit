@@ -41,7 +41,7 @@ export const whatIsCablingData = {
       text: "GS IT designs and installs structured cabling systems compliant with ANSI/TIA-568 and ISO/IEC 11801 standards for offices, warehouses and commercial facilities in Dubai and across the UAE. Our team plans layouts to support connected systems, including switching and routing, Wi-Fi, CCTV and access control.",
       links: [
         { text: "switching and routing", href: "/switching-routing" },
-        { text: "Wi-Fi", href: "/wi-fi-solutions" },
+        { text: "Wi-Fi", href: "/wifi-solutions" },
         { text: "CCTV", href: "/cctv-installation-and-maintenance" },
         { text: "access control", href: "/elv-company-in-dubai" },
       ],
@@ -253,15 +253,15 @@ export const cablingTypesData = {
       cards: [
         { image: `${SC_IMG}/wifi-cabling.jpeg`,href:"/wifi-cabling", title: "Wi-Fi Cabling", text: "PoE cabling to every access point" },
         { image: `${SC_IMG}/cctv-cabling.jpeg`,href:"/cctv-cabling", title: "CCTV Cabling", text: "PoE cabling for IP cameras" },
-        { image: `${SC_IMG}/telephone-cabling.jpeg`,href:"/telephone-cabling", title: "Telephone Cabling", text: "IP, digital and analogue phone systems" },
+        { image: `${SC_IMG}/telephone-cabling.jpeg`,href:"/telephonic-cabling", title: "Telephone Cabling", text: "IP, digital and analogue phone systems" },
         { image: `${SC_IMG}/av-cabling.jpeg`,href:"/audio-video-cabling", title: "Audio/Video Cabling", text: "HDMI, speaker and AV-over-IP links" },
       ],
     },
     {
       title: "Fiber and existing cabling",
       cards: [
-        { image: `${SC_IMG}/opticfibresplicing.jpeg`,href:"/fiber-optic-splicing", title: "Optic Fibre Splicing", text: "Fusion splicing, termination and loss testing" },
-        { image: `${SC_IMG}/cable-rearrangement-repair.jpeg`,href:"/cable-rearrangement", title: "Cable Rearrangement & Repair", text: "Fault fixing, re-labelling and rack tidy-ups" },
+        { image: `${SC_IMG}/opticfibresplicing.jpeg`,href:"/optic-fiber-splicing", title: "Optic Fibre Splicing", text: "Fusion splicing, termination and loss testing" },
+        { image: `${SC_IMG}/cable-rearrangement-repair.jpeg`,href:"/cable-rearrangement-issue-fixing-and-maintenance", title: "Cable Rearrangement & Repair", text: "Fault fixing, re-labelling and rack tidy-ups" },
       ],
     },
   ],

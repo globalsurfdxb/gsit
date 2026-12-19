@@ -307,7 +307,7 @@ const relatedServicesData: RelatedServicesData = {
   intro: {
     beforeLink: "Data center cabling is part of our",
     linkText: "structured cabling services",
-    linkHref: "/structured-cabling",
+    linkHref: "/structured-cabling-company",
     afterLink: ". These services are often planned alongside it.",
   },
   // [category, title, description, page link]. A card without a link goes to
@@ -323,7 +323,7 @@ const relatedServicesData: RelatedServicesData = {
       "Backbone",
       "Optic fiber splicing",
       "Fiber links spliced and tested between rooms.",
-      "/fiber-optic-splicing",
+      "/optic-fiber-splicing",
     ],
     [
       "Moves",
@@ -334,7 +334,7 @@ const relatedServicesData: RelatedServicesData = {
       "Clean-ups",
       "Cable rearrangement",
       "Untidy racks re-dressed, labeled and documented.",
-      "/cable-rearrangement",
+      "/cable-rearrangement-issue-fixing-and-maintenance",
     ],
   ],
 };

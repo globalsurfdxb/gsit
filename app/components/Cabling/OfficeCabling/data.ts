@@ -221,7 +221,7 @@ const standards = {
     firstHref: "/it-relocation",
     betweenLinks: ". Need repairs or a rack tidy-up? See ",
     secondLabel: "cable rearrangement",
-    secondHref: "/cable-rearrangement",
+    secondHref: "/cable-rearrangement-issue-fixing-and-maintenance",
     after: ".",
   },
   image: officeAssets.standards,
@@ -374,7 +374,7 @@ const relatedServices: RelatedServicesSectionData = {
   intro: {
     beforeLink: "Office cabling is part of our",
     linkText: "structured cabling services",
-    linkHref: "/structured-cabling",
+    linkHref: "/structured-cabling-company",
     afterLink: ". These services are often planned alongside it.",
   },
   services: [
@@ -382,7 +382,7 @@ const relatedServices: RelatedServicesSectionData = {
       "Moving in",
       "New office IT setup",
       "Network, Wi-Fi, phones and IT ready for your first day.",
-      "/new-office-it-setup",
+      "/new-office-it-setup-dubai",
     ],
     ["Wireless", "Wi-Fi cabling", "Cabling and PoE for every access point.", "/wifi-cabling"],
     ["Security", "CCTV cabling", "Camera runs cabled to SIRA rules.", "/cctv-cabling"],

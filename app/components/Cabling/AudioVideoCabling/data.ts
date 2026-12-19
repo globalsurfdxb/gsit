@@ -88,7 +88,7 @@ const explainer = {
   links: {
     structuredCabling: {
       text: "structured cabling services",
-      href: "/structured-cabling",
+      href: "/structured-cabling-company",
     },
   },
   callout: {
@@ -112,7 +112,7 @@ const explainer = {
     links: {
       structuredCabling: {
         text: "structured cabling services",
-        href: "/structured-cabling",
+        href: "/structured-cabling-company",
       },
     },
     callout: {
@@ -442,13 +442,13 @@ const relatedServices = {
       category: "Rooms",
       title: "Meeting room solutions",
       description: "Displays, cameras and audio for video meeting rooms.",
-      href: "/meeting-room",
+      href: "/meeting-room-solutions",
     },
     {
       category: "Boardrooms",
       title: "Boardroom AV solutions",
       description: "Larger rooms, dual displays and voice reinforcement.",
-      href: "/boardroom-av",
+      href: "/boardroom-av-solutions",
     },
     {
       category: "AV cabling",
@@ -461,13 +461,13 @@ const relatedServices = {
       category: "Screens",
       title: "Video wall solutions",
       description: "Video walls and large-format displays.",
-      href: "/videowall-solutions",
+      href: "/video-wall-solutions",
     },
     {
       category: "Infrastructure",
       title: "Structured cabling",
       description: "Data, voice and fibre for the whole building.",
-      href: "/structured-cabling",
+      href: "/structured-cabling-company",
     },
   ],
 };

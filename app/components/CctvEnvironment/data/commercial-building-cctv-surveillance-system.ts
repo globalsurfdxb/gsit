@@ -141,7 +141,7 @@ export const data: EnvPageData = {
             "links": [
               {
                 "text": "cabling",
-                "href": "/structured-cabling"
+                "href": "/structured-cabling-company"
               }
             ]
           }

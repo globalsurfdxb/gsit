@@ -424,7 +424,7 @@ export const aiAgentsAutomation: CyberSolutionPage = {
           "@type": "ListItem",
           "position": 2,
           "name": "Cloud Solutions",
-          "item": `${SITE}/cloud-solutions`
+          "item": `${SITE}/cloud-and-ai-solutions`
         },
         {
           "@type": "ListItem",

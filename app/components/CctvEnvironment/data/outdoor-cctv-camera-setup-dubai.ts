@@ -32,7 +32,7 @@ export const data: EnvPageData = {
       },
       {
         "name": "CCTV cabling",
-        "url": "/structured-cabling"
+        "url": "/structured-cabling-company"
       }
     ],
     "offers": [
@@ -387,7 +387,7 @@ export const data: EnvPageData = {
             "links": [
               {
                 "text": "CCTV cabling",
-                "href": "/structured-cabling"
+                "href": "/structured-cabling-company"
               }
             ]
           }
@@ -682,7 +682,7 @@ export const data: EnvPageData = {
           "alt": "Network cabinet with blue patch cables",
           "title": "CCTV cabling",
           "text": "Long cable runs to gates, poles and fence lines.",
-          "href": "/structured-cabling"
+          "href": "/structured-cabling-company"
         }
       ]
     }

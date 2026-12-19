@@ -221,7 +221,7 @@
             "titleLine2": "",
             "description": "Fine-pitch walls for story and arrival zones.",
             "image": "/assets/images/experience-center/display-visuals1.jpg",
-            "url": "/videowall-solutions"
+            "url": "/video-wall-solutions"
           },
           {
             "titleLine1": "Model Projection",
@@ -235,7 +235,7 @@
             "titleLine2": "",
             "description": "Transparent, curved and stretched screens.",
             "image": "/assets/images/experience-center/display-visuals3.jpg",
-            "url": "/interactive-display"
+            "url": "/interactive-display-solutions"
           },
           {
             "titleLine1": "Digital Signage",
@@ -255,7 +255,7 @@
             "titleLine2": "",
             "description": "Multi-user surfaces for self-guided exploring.",
             "image": "/assets/images/experience-center/interaction-sound1.jpg",
-            "url": "/digital-kiosk-solutions"
+            "url": "/digital-kiosks"
           },
           {
             "titleLine1": "RFID & Object Triggers",
@@ -269,7 +269,7 @@
             "titleLine2": "",
             "description": "Sound beamed to a spot, not the whole floor.",
             "image": "/assets/images/experience-center/interaction-sound3.jpg",
-            "url": "/av-consulting-design"
+            "url": "/av-design-and-consulting"
           },
           {
             "titleLine1": "Zoned Sound",
@@ -303,14 +303,14 @@
             "titleLine2": "",
             "description": "Teams or Zoom for remote stakeholders.",
             "image": "/assets/images/experience-center/control-infrastructure3.jpg",
-            "url": "/video-conferencing"
+            "url": "/video-conferencing-solutions"
           },
           {
             "titleLine1": "Cabling, Network & Power",
             "titleLine2": "",
             "description": "Fluke-tested cabling, segmented AV, UPS-backed.",
             "image": "/assets/images/experience-center/control-infrastructure4.jpg",
-            "url": "/structured-cabling"
+            "url": "/structured-cabling-company"
           }
         ]
       }
@@ -825,7 +825,7 @@
       {
         "title": "Immersive Room AV",
         "description": "Projection and LED rooms for the tour's high point.",
-        "href": "/immersive-room-solutions"
+        "href": "/immersive-room-av-solutions"
       },
       {
         "title": "Digital Signage",
@@ -835,12 +835,12 @@
       {
         "title": "Video Conferencing",
         "description": "Briefing rooms that connect remote decision-makers.",
-        "href": "/video-conferencing"
+        "href": "/video-conferencing-solutions"
       },
       {
         "title": "Network Infrastructure",
         "description": "Switching sized for heavy video traffic.",
-        "href": "/network-infrastructure"
+        "href": "/network-solutions"
       }
     ]
   }

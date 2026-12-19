@@ -32,7 +32,7 @@ export const data: EnvPageData = {
       },
       {
         "name": "Warehouse cabling",
-        "url": "/structured-cabling"
+        "url": "/structured-cabling-company"
       }
     ],
     "offers": [
@@ -139,7 +139,7 @@ export const data: EnvPageData = {
             "links": [
               {
                 "text": "warehouse cabling",
-                "href": "/structured-cabling"
+                "href": "/structured-cabling-company"
               }
             ]
           }
@@ -323,7 +323,7 @@ export const data: EnvPageData = {
           "links": [
             {
               "text": "warehouse cabling",
-              "href": "/structured-cabling"
+              "href": "/structured-cabling-company"
             }
           ]
         }
@@ -602,7 +602,7 @@ export const data: EnvPageData = {
             "links": [
               {
                 "text": "warehouse cabling",
-                "href": "/structured-cabling"
+                "href": "/structured-cabling-company"
               },
               {
                 "text": "access control",
@@ -649,7 +649,7 @@ export const data: EnvPageData = {
           "alt": "Network cabinet with blue patch cables",
           "title": "Warehouse cabling",
           "text": "Long cable runs, zone cabinets and fiber links.",
-          "href": "/structured-cabling"
+          "href": "/structured-cabling-company"
         },
         {
           "image": "/assets/images/cctv-env/cctv-install-new-page-ss20.jpg",
