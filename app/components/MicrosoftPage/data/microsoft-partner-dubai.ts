@@ -203,7 +203,7 @@ export const page: MicrosoftPageData = {
           {
             id: "m365",
             jumpLabel: "Microsoft 365",
-            image: "/assets/images/microsoft/microsoft-365-copilot-excel.webp",
+            image: "/assets/images/microsoft/microsoft-365-copilot-excel.jpeg",
             alt: "Microsoft 365 Copilot analysing data in Excel",
             tag: "Productivity",
             title: "Microsoft 365",
@@ -258,7 +258,7 @@ export const page: MicrosoftPageData = {
           {
             id: "security",
             jumpLabel: "Microsoft security",
-            image: "/assets/images/microsoft/microsoft-365-security-devices.webp",
+            image: "/assets/images/microsoft/microsoft-365-security-devices.jpeg",
             alt: "Microsoft Defender protection on a Windows laptop and a phone",
             tag: "Security",
             title: "Microsoft security",
@@ -321,7 +321,7 @@ export const page: MicrosoftPageData = {
           {
             id: "azure",
             jumpLabel: "Microsoft Azure",
-            image: "/assets/images/microsoft/microsoft-partner-dubai-azure.svg",
+            image: "/assets/images/microsoft/microsoft-partner-dubai-azure.jpeg",
             alt: "Azure services hosted in the UAE",
             contain: true,
             tag: "Cloud",
@@ -363,7 +363,7 @@ export const page: MicrosoftPageData = {
           {
             id: "copilot",
             jumpLabel: "Copilot and AI",
-            image: "/assets/images/microsoft/microsoft-copilot-icons.webp",
+            image: "/assets/images/microsoft/microsoft-copilot-icons.jpeg",
             alt: "Microsoft 365 Copilot working across Word, PowerPoint and Outlook",
             tag: "AI",
             title: "Copilot and AI",

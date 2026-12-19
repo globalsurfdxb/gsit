@@ -101,7 +101,7 @@ export const page: MicrosoftPageData = {
     }
   ],
   hero: { 
-    tag: "Microsoft partner in Dubai",
+    tag: "Microsoft Migration Services",
     heading: "Microsoft 365 migration in Dubai\nmail, files and whole tenants",
     highlightLast: 5,
     description: "GS IT moves businesses onto Microsoft 365 from Google Workspace, on-premises Exchange, file servers and other Microsoft 365 tenants. We copy your data in the background, switch over outside working hours, and stay on to support your users after the move.",
@@ -127,7 +127,7 @@ export const page: MicrosoftPageData = {
     points: [
       {
         value: "5",
-        desc: "migration types we run"
+        desc: "End-to-End Migration Services"
       },
       {
         value: "Background",
@@ -236,6 +236,11 @@ export const page: MicrosoftPageData = {
             icon: "<rect x=\"4\" y=\"4\" width=\"16\" height=\"7\" rx=\"1.5\"></rect><rect x=\"4\" y=\"13\" width=\"16\" height=\"7\" rx=\"1.5\"></rect><path d=\"M8 7.5h.01M8 16.5h.01\"></path>",
             title: "Servers to Azure",
             description: "Servers and applications moved to Microsoft Azure.",
+              
+              link: {
+              text: "Learn more",
+              href: "/cloud-migration"
+            }
             
           }
         ]
@@ -344,10 +349,10 @@ export const page: MicrosoftPageData = {
             icon: "<rect x=\"4\" y=\"4\" width=\"16\" height=\"7\" rx=\"1.5\"></rect><rect x=\"4\" y=\"13\" width=\"16\" height=\"7\" rx=\"1.5\"></rect><path d=\"M8 7.5h.01M8 16.5h.01\"></path>",
             title: "Cloud migration to Azure",
             description: "Move servers and applications to Azure.",
-            // link: {
-            //   text: "Learn more",
-            //   href: "/cloud-migration"
-            // }
+            link: {
+              text: "Learn more",
+              href: "/cloud-migration"
+            }
           }
         ]
       }

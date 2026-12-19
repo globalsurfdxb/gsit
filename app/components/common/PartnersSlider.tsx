@@ -19,7 +19,7 @@ interface BlogCardProps {
   headerData: BlogCard;
   logo: headerData[];
   border?: boolean;
-  variant: "default" | "defaultBorder" | "subtitle" |"subtitleBorder"; 
+  variant: "default" | "defaultBorder" | "subtitle" |"subtitleBorder "| "sidesubmenu"; 
   subtitleClass?:string;
   imgheight?:string;
   parnerpoints?:blogkey[];
@@ -30,7 +30,7 @@ export default function TechPartners({ logo, headerData,subtitleClass, variant,b
   return (
     <section className="bg-white py-82 rounded-2xl">
       <div className="container ">
-        <SectionHeader data={headerData}  variant={variant} subtitleClass={subtitleClass} />
+        <SectionHeader data={headerData}  variant={'sidesubmenu'} subtitleClass={subtitleClass} />
         <div className={`mt-4  ${border ? 'lg:mt-8' : 'md:mt-10.5 3xl:mt-[66px]'}`}>
           <LogoSlider partnersData={logo} slidecount={5} imgheight={imgheight} />
         </div>

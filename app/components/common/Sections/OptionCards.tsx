@@ -2,6 +2,8 @@ import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import SectionHeader from "@/app/components/common/Heading/SectionHeader";
 import CustomButton from "@/app/components/common/CustomButton";
+import PlanCompareTable, { PlanCompareRows } from "@/app/components/common/Sections/PlanCompareTable";
+import Cta from "@/app/components/common/Cta";
 
 type Button = { text: string; icon: string; bgButton: string; dark: boolean; href: string };
 
@@ -22,6 +24,8 @@ export interface OptionTable {
   note?: string;
   intro?: string; // line under the title
   pill?: number; // index of a column shown as small tags, e.g. a migration path
+  style?: "compare" | "compareRows"; // compare: column cards + CTA box (PlanCompareTable); compareRows: striped rows (PlanCompareRows)
+  highlight?: number; // with style "compare": column to feature (default: last)
 }
 
 export interface OptionCardsData {
@@ -108,6 +112,8 @@ export function OptionTableBlock({ table, first }: { table: OptionTable; first?:
 // with an optional comparison table and buttons underneath
 export default function OptionCards({ data, variant, subtitleClass, id }: Props) {
   const { table, buttons } = data;
+  // Compare-style tables: the note and first button sit together in a CTA box, as under the site's compare tables
+  const compare = table?.style === "compare" || table?.style === "compareRows";
 
   return (
     <section id={id} className="scroll-mt-4 rounded-2xl bg-white py-82">
@@ -151,9 +157,26 @@ export default function OptionCards({ data, variant, subtitleClass, id }: Props)
         </div>
         )}
 
-        {table && <OptionTableBlock table={table} first={!data.data.length} />}
+        {table &&
+          (compare ? (
+            <>
+              {table.style === "compareRows" ? (
+                <PlanCompareRows table={{ ...table, note: undefined }} className={data.data.length ? "mt-10" : "mt-6 md:mt-52"} />
+              ) : (
+                <PlanCompareTable table={{ ...table, note: undefined }} className={data.data.length ? "mt-10" : "mt-6 md:mt-52"} />
+              )}
+              {(table.note || buttons?.[0]) && (
+                <Cta
+                  items={{ description: table.note, button: buttons?.[0]?.text ?? "", href: buttons?.[0]?.href, background: "bg-[#F5F9FC]" }}
+                  classcta="mt-6 md:mt-8"
+                />
+              )}
+            </>
+          ) : (
+            <OptionTableBlock table={table} first={!data.data.length} />
+          ))}
 
-        {buttons && (
+        {buttons && !compare && (
           <div className="mt-5 flex flex-wrap gap-4">
             {buttons.map((b) => (
               <CustomButton key={b.text} text={b.text} icon={b.icon} bgButton={b.bgButton} dark={b.dark} href={b.href} />

@@ -124,9 +124,9 @@ export const page: MicrosoftPageData = {
         label: "Google Workspace"
       }
     ],
-    tag: "Microsoft partner in Dubai",
-    heading: "Google Workspace to Microsoft 365 migration\nGmail, calendars and Drive",
-    highlightLast: 4,
+    tag: "G Suite to M365 Migration",
+    heading: "Google Workspace to Microsoft 365 migration Gmail, calendars and Drive",
+    highlightLast: 5,
     description: "GS IT moves businesses in Dubai and across the UAE from Google Workspace, formerly G Suite, to Microsoft 365. Gmail, calendars, contacts and Google Drive move with Microsoft's own migration tools, Google files convert to Word, Excel and PowerPoint, and the final switch happens outside working hours.",
     backgroundImage: "/assets/images/microsoft/gsuite-microsoft365-migration-hero.svg",
     backgroundImageAlt: "Google Workspace to Microsoft 365: Gmail, Calendar, Contacts, Google Drive, Shared drives, Permissions",

@@ -232,11 +232,39 @@ export const partnersData = {
   subhead: "Technology partners whose solutions have proven themselves in real deployments and continue to earn our trust.Each accreditation means the technology leader behind it has formally assessed our teams and confirmed they meet the standard.",
  };
  export const logoData =[
-  { src: "/assets/images/elv/pa1.svg", alt: "" },
-  { src: "/assets/images/elv/pa2.svg", alt: "" },
-  { src: "/assets/images/elv/pa3.svg", alt: "" },
-  { src: "/assets/images/elv/pa4.svg", alt: "" },
-  { src: "/assets/images/elv/pa5.svg", alt: "" },
+ {  src: "/assets/images/home/partners/client01.svg", alt: "Sophos MSP Partner", width: 88, height: 80 }, 
+  { src: "/assets/images/home/partners/client2.svg", alt: "Mimecast",width: 88, height: 80  },
+  {
+    src: "/assets/images/home/partners/client03.svg",alt: "Gold Microsoft Partner",width: 88, height: 80 },  
+  {
+    src: "/assets/images/home/partners/client04.svg",alt: "Dell Technologies Partner",width: 88, height: 80
+  },
+  { src: "/assets/images/home/partners/client5.svg", alt: "CrowdStrike", width: 88, height: 80 },
+  { src: "/assets/images/home/partners/client6.svg", alt: "Logitech", width: 88, height: 80 },
+  { src: "/assets/images/home/partners/client7.svg", alt: "Yealink", width: 88, height: 80 },
+  { src: "/assets/images/home/partners/client8.svg", alt: "Pelco", width: 88, height: 80 },
+  {
+    src: "/assets/images/home/partners/client009.svg",alt: "Fortinet Engage Partner Specialization: Secure Networking Firewall", width: 88,   height: 80
+  },
+  { src: "/assets/images/home/partners/client10.svg", alt: "Bose", width: 88, height: 80 },
+  { src: "/assets/images/home/partners/client12.svg", alt: "Barco", width: 88, height: 80 },
+  {
+    src: "/assets/images/home/partners/client013.svg",
+    alt: "Hewlett Packard Enterprise",    width: 88,    height: 80
+  },
+  { src: "/assets/images/home/partners/client14.svg", alt: "Proofpoint", width: 88, height: 80 },
+  {
+    src: "/assets/images/home/partners/client15.svg",    alt: "Ubiquiti Networks",    width: 88,    height: 80
+  },
+  {
+    src: "/assets/images/home/partners/client016.svg", alt: "Acronis Gold Service Provider",width: 88,height: 80
+  },
+  {
+    src: "/assets/images/home/partners/client017.svg", alt: "Huawei Authorized Enterprise Partner",width: 88,height: 80
+  },
+  { src: "/assets/images/home/partners/client18.svg", alt: "Hikvision", width: 88, height: 80 },
+  { src: "/assets/images/home/partners/client19.svg", alt: "Cisco", width: 88, height: 80 },
+
 ];
   export const ctabannermData = {
     backgroundImage: "/assets/images/itservice/ctabanner.jpeg",

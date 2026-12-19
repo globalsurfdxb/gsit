@@ -15,7 +15,8 @@ type SectionHeaderVariant =
   | "default"
   | "defaultBorder"
   | "subtitle"
-  | "subtitleBorder";
+  | "subtitleBorder"
+  | "sidesubmenu";
 
 interface VariantConfig {
   headingAs: "h1" | "h2" | "h3";
@@ -47,7 +48,8 @@ const variants: Record<SectionHeaderVariant, VariantConfig> = {
   //   subtitleClass: "max-w-[76ch]",
   //   highlightColorClass: "text-primary",
   // },
- default: {
+
+  default: {
    headingAs: "h2",
     border: false,
     subtitle: true,
@@ -73,6 +75,15 @@ const variants: Record<SectionHeaderVariant, VariantConfig> = {
     border: false,
     subtitle: true,
     subtitleClass: "!max-w-[86ch]",
+    highlightColorClass: "text-primary",
+  },
+
+  
+sidesubmenu: {
+    headingAs: "h2",
+    border: false,
+    subtitle: false,
+    subtitleClass: "max-w-[76ch]",
     highlightColorClass: "text-primary",
   },
 };
@@ -102,6 +113,8 @@ export default function SectionHeader({
   // variant, props or CMS is ignored (other classes are kept).
   const mwClass = mw.rest;
   const mwStyle: React.CSSProperties = { maxWidth: "86ch" };
+  // Side subhead (beside the heading, default / defaultBorder variants) is narrower.
+  const sideMwStyle: React.CSSProperties = { maxWidth: "50ch" };
 
   return (
     <div
@@ -128,7 +141,7 @@ export default function SectionHeader({
         {!config.subtitle && (
           <p
             className={`text-18 text-paragraph xl:text-right ${mwClass}`}
-            style={mwStyle}
+            style={sideMwStyle}
           >
             {data.subhead}
           </p>

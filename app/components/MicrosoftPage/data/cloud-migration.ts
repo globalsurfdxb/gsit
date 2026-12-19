@@ -694,8 +694,8 @@ export const page: MicrosoftPageData = {
   },
   enquiry: {
     tag: "Get started",
-    heading: "Which of your business workloads\nshould move to the cloud first?",
-    highlightLast: 6,
+    heading: "Which of your business workloads should move to the cloud first?",
+    highlightLast: 7,
     intro:
       "Send us a list of your servers and core business applications. We will return an assessment with a migration path set for each one.",
     ticks: [
