@@ -32,7 +32,7 @@ export default function ServiceStages({ data, variant, subtitleClass, id, hideUr
         <div className="mt-52 grid gap-6 lg:grid-cols-3 lg:gap-10">
           {data.stages.map((s) => (
             <div key={s.label} className="flex min-w-0 flex-col rounded-2xl bg-linear-to-b from-white to-[#fafafa] p-4">
-              <span className="self-start rounded-sm bg-[#eef5ff] px-2 py-1 text-[15px] text-primary">{s.label}</span>
+              <span className="self-start uppercase rounded-sm bg-[#eef5ff] px-2 py-1 text-[15px] text-primary">{s.label}</span>
               <h3 className="mt-3 border-b border-[#e3e3e3] pb-4 text-[22px] font-normal leading-[1.3] tracking-[-0.02em] text-primary">{s.title}</h3>
               <div className="mt-9 mb-10 grid content-start gap-7">
                 {s.services.map((it) => (

@@ -813,7 +813,7 @@
         "you": "Review and approve the drawings. Nothing is ordered until you sign off.",
         "out": "Approved design pack and draft bill of materials",
         "time": "Layout issues are resolved before anything is ordered",
-        "gate": "Your sign-off"
+        "gate": "Your Approval"
       },
       {
         "title": "Product Demo",
