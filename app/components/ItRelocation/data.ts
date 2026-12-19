@@ -547,7 +547,7 @@ export const itRelocation: ManagedItPage = {
       heading: "Shifting Offices in the UAE?\nPlan the IT Side With Us.",
       highlightLast: 6,
       text: "Planning and site survey · Secure transport · Reconnection and testing · Handover with updated records",
-      button: { text: "Get a relocation quote", href: "#cb-name" },
+      // button: { text: "Get a relocation quote", href: "#cb-name" }, // Hidden: the form beside this section is the only action
       form: {
         title: "Request a Call Back",
         subtitle: "Tell us about your current office and the new address",

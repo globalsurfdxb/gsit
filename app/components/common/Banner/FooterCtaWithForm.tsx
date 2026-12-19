@@ -66,6 +66,8 @@ interface ctaProps {
   onSubmit?: (values: FormValues) => void | Promise<void>;
   /** Extra copy under the description, e.g. a line with phone and email links */
   extra?: React.ReactNode;
+  /** Show `extra` after the points instead of under the description */
+  extraAfterPoints?: boolean;
   /** White section, no photo: copy and a two-column checklist on the left, a bordered form card on the right */
   plain?: boolean;
 }
@@ -121,6 +123,7 @@ export default function FooterCtaWithForm({
   formKey = "it_amc_footer_callback",
   onSubmit,
   extra,
+  extraAfterPoints = false,
   plain = false,
 }: ctaProps) {
   const [isMobile, setIsMobile] = useState(false);
@@ -316,7 +319,7 @@ export default function FooterCtaWithForm({
             {data.description && (
               <p className={`text-18 text-paragraph ${descclass ?? ""} mt-4`}>{data.description}</p>
             )}
-            {extra && <div className={`text-18 text-paragraph ${descclass ?? ""} mt-4`}>{extra}</div>}
+            {extra && !extraAfterPoints && <div className={`text-18 text-paragraph ${descclass ?? ""} mt-4`}>{extra}</div>}
             {data.points && data.points.length > 0 && (
               <ul className="mt-7 grid max-w-[640px] grid-cols-1 gap-x-8 gap-y-6 md:grid-cols-2">
                 {data.points.map((item) => (
@@ -330,6 +333,7 @@ export default function FooterCtaWithForm({
                 ))}
               </ul>
             )}
+            {extra && extraAfterPoints && <div className={`text-18 text-paragraph ${descclass ?? ""} mt-7`}>{extra}</div>}
           </div>
           {formEl}
         </div>
@@ -393,7 +397,7 @@ export default function FooterCtaWithForm({
                     {data.description}
                   </p>
                 )}
-                {extra && (
+                {extra && !extraAfterPoints && (
                   <div className={`text-18 text-paragraph ${descclass ?? ""} mt-4`}>{extra}</div>
                 )}
               </div>
@@ -423,6 +427,10 @@ export default function FooterCtaWithForm({
                     </div>
                   ))}
                 </div>
+              )}
+
+              {extra && extraAfterPoints && (
+                <div className={`text-18 text-paragraph ${descclass ?? ""}`}>{extra}</div>
               )}
             </div>
 

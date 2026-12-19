@@ -265,10 +265,11 @@ export const queueManagementSystem: ElvPage = {
       highlightLast: 4,
       text: "Tell us about your services, counters and daily footfall, and we’ll map the queue before you buy anything.",
       ticks: ["Waiting-Area Survey Before Any Quote", "Routing Rules Built From Your Data", "Mock Queue Before Go-Live", "AMC Support After Handover"],
-      buttons: [
-        { text: "Book a Site Survey", href: "#quote" },
-        { text: "See How We Deploy", href: "#ac-steps" },
-      ],
+      // Hidden: the form beside this section is the only action
+      // buttons: [
+      //   { text: "Book a Site Survey", href: "#quote" },
+      //   { text: "See How We Deploy", href: "#ac-steps" },
+      // ],
       form: {
         title: "Request a Call Back",
         subtitle: "Share a few details about your service hall, and an engineer will plan your waiting-area survey.",

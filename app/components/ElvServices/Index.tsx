@@ -2,6 +2,7 @@ import BannerMain from "@/app/components/common/Banner/BannerMain";
 import IconCardGrid from "@/app/components/common/IconCardGrid";
 import ContrastTable from "@/app/components/common/Sections/ContrastTable";
 import FooterCtaWithForm from "@/app/components/common/Banner/FooterCtaWithForm";
+import TalkFirstLine from "@/app/components/common/Banner/TalkFirstLine";
 import FaqSection from "@/app/components/common/Faq/FaqSection";
 import { Amc, Compliance, Coverage, Features, Fundamentals, Industries, Overview, Partners, Related, Risks, Solutions, Steps, Why } from "./Sections";
 import type { ElvPage, Section } from "./types";
@@ -65,11 +66,13 @@ function Block({ s }: { s: Section }) {
               highlightLast: s.highlightLast,
               description: s.text,
               points: s.ticks,
-              cta: s.buttons[0].text,
-              ctaHref: s.buttons[0].href,
-              secondaryCta: s.buttons[1].text,
-              secondaryCtaHref: s.buttons[1].href,
+              cta: s.buttons?.[0].text,
+              ctaHref: s.buttons?.[0].href,
+              secondaryCta: s.buttons?.[1]?.text,
+              secondaryCtaHref: s.buttons?.[1]?.href,
             }}
+            extra={<TalkFirstLine />}
+            extraAfterPoints
             form={s.form}
             formKey="elv_callback"
             descclass="max-w-[63ch]"

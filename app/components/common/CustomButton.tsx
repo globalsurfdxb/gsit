@@ -22,12 +22,15 @@ interface ButtonProps {
   // (measured on the real width, so it works at any screen size). Left off: the button behaves as before.
   // Measures against the button's parent, so give the button a wrapper of its own (not a row shared with other buttons).
   shortText?: string;
+  // Same-page links only ("#section", "#enq=…", "#popup-…"): render a <button> that does the same thing, so the browser
+  // shows no address at the bottom of the window on hover. The target goes in data-href. Left off: a normal link.
+  hideUrl?: boolean;
 }
 
 // Decides whether the full label fits on one line in the button; re-checks when the button resizes or the font loads.
 // Returns false (full text) on the server, so the HTML and crawlers always get the full label.
 function useFitsOneLine(enabled: boolean) {
-  const linkRef = useRef<HTMLAnchorElement>(null);
+  const linkRef = useRef<HTMLAnchorElement & HTMLButtonElement>(null);
   const labelRef = useRef<HTMLSpanElement>(null);
   const measureRef = useRef<HTMLSpanElement>(null);
   const [useShort, setUseShort] = useState(false);
@@ -106,6 +109,7 @@ export default function CustomButton({
   className,
   boxShadow,
   shortText,
+  hideUrl = false,
 }: ButtonProps) {
   const [isPressed, setIsPressed] = useState(false);
   const { linkRef, labelRef, measureRef, useShort, measured } = useFitsOneLine(!!shortText);
@@ -115,7 +119,7 @@ export default function CustomButton({
   const { scrollTo }: LenisContextType = useLenis();
   const IncomingIcon = hoverScroll ? CornerRightDown : ArrowRight;
 
-  const handleClick = (e: React.MouseEvent<HTMLAnchorElement>) => {
+  const handleClick = (e: React.MouseEvent<HTMLElement>) => {
     // Only intercept same-page hash links, e.g. "#whatwedo".
     // Any normal route or external URL falls through to next/link as usual.
     if (href.startsWith("#") && href.length > 1) {
@@ -129,27 +133,30 @@ export default function CustomButton({
     }
   };
 
-  return (
-    <Link
-      ref={linkRef}
-      href={href}
-      onClick={handleClick}
-      onTouchStart={() => setIsPressed(true)}
-      onTouchEnd={() => setIsPressed(false)}
-      onTouchCancel={() => setIsPressed(false)}
-      className={`group w-full md:w-fit justify-center inline-flex items-center gap-2 border border-primary ${bgButton} ${
-        dark ? "text-white" : "text-primary"
-      } px-5 xl:px-8 py-3 md:py-[16px] lg:py-4 rounded-[50px] overflow-hidden relative transition-transform duration-150 ease-out ${
-        isPressed ? "scale-95" : "scale-100"
-      } ${className}`}
-      style={
-        boxShadow
-          ? { boxShadow }
-          : dark
-            ? { boxShadow: "0px 0px 4px 0px #0000000A" }
-            : { boxShadow: "none" }
-      }
-    >
+  const asButton = hideUrl && href.startsWith("#") && href.length > 1;
+  // Props shared by the link and the button form
+  const shared = {
+    ref: linkRef,
+    onClick: handleClick,
+    onTouchStart: () => setIsPressed(true),
+    onTouchEnd: () => setIsPressed(false),
+    onTouchCancel: () => setIsPressed(false),
+    className: `group w-full md:w-fit justify-center inline-flex items-center gap-2 border border-primary ${bgButton} ${
+      dark ? "text-white" : "text-primary"
+    } px-5 xl:px-8 py-3 md:py-[16px] lg:py-4 rounded-[50px] overflow-hidden relative transition-transform duration-150 ease-out ${
+      isPressed ? "scale-95" : "scale-100"
+    } ${asButton ? "cursor-pointer" : ""} ${className}`,
+    style: (
+      boxShadow
+        ? { boxShadow }
+        : dark
+          ? { boxShadow: "0px 0px 4px 0px #0000000A" }
+          : { boxShadow: "none" }
+    ),
+  };
+
+  const content = (
+    <>
       {/* Desktop hover bg — slides in from left */}
       <span
         className={`absolute inset-0 -translate-x-full group-hover:translate-x-0 transition-transform duration-500 ease-in-out rounded-full ${
@@ -219,6 +226,17 @@ export default function CustomButton({
           />
         </span>
       )}
+    </>
+  );
+
+  // A button needs no href (no address shown on hover); the page-wide enquiry and popup handlers read data-href instead
+  return asButton ? (
+    <button type="button" data-href={href} {...shared}>
+      {content}
+    </button>
+  ) : (
+    <Link href={href} {...shared}>
+      {content}
     </Link>
   );
 }

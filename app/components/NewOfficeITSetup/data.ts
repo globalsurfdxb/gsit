@@ -299,10 +299,11 @@ export const recomData = {
   highlightLast: 21,
   description:"Share your floor plan, headcount and move-in date. We will review the space and come back with a scoped plan for the whole technology environment.",
   points:["Floor plan or drawings","Target move-in date","Headcount and growth plan","Equipment you want to reuse"],
-  cta: "Plan My office IT setup",
-  ctaHref:"#",
-  secondaryCta:"See how we Deliver",
-  secondaryCtaHref:"#",
+  // Hidden: the form beside this section is the only action
+  // cta: "Plan My office IT setup",
+  // ctaHref:"#",
+  // secondaryCta:"See how we Deliver",
+  // secondaryCtaHref:"#",
   // Callback form shown on the right of this section (moved from the banner)
   form: {
     title: "Request a Call Back",

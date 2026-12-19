@@ -176,7 +176,7 @@ export const jabraPartner: AvPartnerData = {
         title: "Installation and setup",
         description: "AV installers mount the bar and display. Our engineers provision Teams or Zoom and set up framing. See our AV installation service.",
         links: [
-          { text: "AV installation service", href: "/av-installation-integration" },
+          { text: "AV installation service", href: "/av-installation-and-integration" },
         ],
       },
       {

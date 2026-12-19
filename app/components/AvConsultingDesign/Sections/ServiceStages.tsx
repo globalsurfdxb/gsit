@@ -19,10 +19,11 @@ interface Props {
   variant: "default" | "defaultBorder" | "subtitle" | "subtitleBorder";
   subtitleClass?: string;
   id?: string;
+  hideUrls?: boolean; // same-page button targets ("#…") as buttons, so no address shows on hover (see CustomButton)
 }
 
 // Services grouped by project stage: a column per stage with its services and an enquiry button at the bottom
-export default function ServiceStages({ data, variant, subtitleClass, id }: Props) {
+export default function ServiceStages({ data, variant, subtitleClass, id, hideUrls = false }: Props) {
   return (
     <section id={id} className="scroll-mt-8 rounded-2xl bg-white py-82">
       <div className="container">
@@ -42,7 +43,7 @@ export default function ServiceStages({ data, variant, subtitleClass, id }: Prop
                 ))}
               </div>
               <div className="mt-auto">
-                <CustomButton text={s.button.text} icon="ArrowRight" bgButton="bg-white" dark={false} href={s.button.href} className="md:!w-full" />
+                <CustomButton text={s.button.text} icon="ArrowRight" bgButton="bg-white" dark={false} href={s.button.href} className="md:!w-full" hideUrl={hideUrls} />
               </div>
             </div>
           ))}

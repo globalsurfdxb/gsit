@@ -190,7 +190,7 @@ export const servicesData: ServicesDataType = {
       title: "Installation and programming",
       description:
         "Dedicated AV installers mount and cable the system. Specialist engineers programme processing, zones and Dante routing. See our AV installation service.",
-      links: [{ text: "AV installation service", href: "/av-installation-integration" }],
+      links: [{ text: "AV installation service", href: "/av-installation-and-integration" }],
     },
     {
       icon: "Headphones",

@@ -175,7 +175,7 @@ export const extronPartner: AvPartnerData = {
         title: "Supply and installation",
         description: "We supply current Extron products. AV installers rack, mount and cable the system. See our AV installation service.",
         links: [
-          { text: "AV installation service", href: "/av-installation-integration" },
+          { text: "AV installation service", href: "/av-installation-and-integration" },
         ],
       },
       {
