@@ -37,8 +37,8 @@ const arrowIcon = "/assets/images/icons/fullarrow.svg";
 
 // Confirm these routes before going live.
 const links = {
-  structuredCabling: "/structured-cabling",
-  wifiSolutions: "/wi-fi-solutions",
+  structuredCabling: "/structured-cabling-company",
+  wifiSolutions: "/wifi-solutions",
   officeCabling: "/office-cabling",
   wifiSupport: "/managed-wi-fi-solutions",
 };

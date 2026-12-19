@@ -55,7 +55,7 @@ export const SectionHeaderData = {
     icon: "Headset",
     title: "IT Support - On-Call & 24/7",
     description: "Get help with urgent IT issues through on-call support or 24/7 coverage.",
-    href: "/on-call-it-support-dubai",
+    href: "/oncall-it-support-dubai",
     featured: false,
   }, 
   {
@@ -87,7 +87,7 @@ export const SectionHeaderData = {
     icon: "MonitorSmartphone",
     title: "New Office IT Setup",
     description: "Launch your new office with a fully ready and reliable IT environment.",
-    href: "/new-office-it-setup",
+    href: "/new-office-it-setup-dubai",
     featured: false,
   }, 
   {

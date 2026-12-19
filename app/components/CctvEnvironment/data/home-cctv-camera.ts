@@ -156,7 +156,7 @@ export const data: EnvPageData = {
             "links": [
               {
                 "text": "cabling",
-                "href": "/structured-cabling"
+                "href": "/structured-cabling-company"
               }
             ]
           },
@@ -554,7 +554,7 @@ export const data: EnvPageData = {
           "alt": "Network cabinet with blue patch cables",
           "title": "CCTV cabling",
           "text": "Neat, reliable cabling for wired cameras.",
-          "href": "/structured-cabling"
+          "href": "/structured-cabling-company"
         }
       ]
     }

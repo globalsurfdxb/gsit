@@ -357,7 +357,7 @@ const relatedServices: RelatedServicesSectionData = {
   intro: {
     beforeLink: "Villa cabling is part of our",
     linkText: "structured cabling services",
-    linkHref: "/structured-cabling",
+    linkHref: "/structured-cabling-company",
     afterLink: ". These services are often planned alongside it.",
   },
   services: [
@@ -378,7 +378,7 @@ const relatedServices: RelatedServicesSectionData = {
       "Clean-ups",
       "Cable rearrangement",
       "Messy cabinets re-dressed, labeled and fixed.",
-      "/cable-rearrangement",
+      "/cable-rearrangement-issue-fixing-and-maintenance",
     ],
   ],
 };

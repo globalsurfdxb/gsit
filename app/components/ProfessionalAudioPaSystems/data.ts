@@ -182,8 +182,8 @@ export const includedData: FactorGroupsData = {
   related: {
     label: "Related Services",
     links: [
-      { text: "Townhall AV", href: "/townhall-solutions" },
-      { text: "Meeting Room Solutions", href: "/meeting-room" },
+      { text: "Townhall AV", href: "/townhall-av-solutions" },
+      { text: "Meeting Room Solutions", href: "/meeting-room-solutions" },
       { text: "AV Control & Room Automation", href: "/av-control-room-automation" },
       { text: "AV Installation & Integration", href: "/av-installation-and-integration" },
       { text: "AV Programming", href: "/av-programming" },

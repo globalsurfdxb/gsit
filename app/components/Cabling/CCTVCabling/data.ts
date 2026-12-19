@@ -37,7 +37,7 @@ const links = {
   cctvInstallation: "/cctv-installation-and-maintenance",
   siraApproval: "#",
   cctvAmc: "/cctv-amc-services-dubai",
-  structuredCabling: "/structured-cabling",
+  structuredCabling: "/structured-cabling-company",
 };
 
 /* ───────────── Hero ───────────── */

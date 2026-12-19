@@ -31,7 +31,7 @@ export const seo = {
   title: "Technology Insights for UAE Businesses | GS IT Blog",
   description:
     "Clear analysis of IT infrastructure, cyber security, cloud, audio-visual and ELV decisions for UAE businesses, written by the GS IT team.",
-  url: "https://www.gs-it.ae/blog",
+  url: "https://www.gs-it.ae/blogs",
   image: `${IMG}/featured-voip-lan.webp`,
 };
 

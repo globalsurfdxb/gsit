@@ -34,7 +34,7 @@ export const seo = {
 export const bannerData: FeatureItem = {
   // crumbs: [
   //   { label: "Home", href: "/" },
-  //   { label: "IT Infrastructure", href: "/network-infrastructure" },
+  //   { label: "IT Infrastructure", href: "/network-solutions" },
   //   { label: "Synchronized Data Storage" },
   // ],
   tag: "Synchronized Storage Solutions · Dubai & UAE",

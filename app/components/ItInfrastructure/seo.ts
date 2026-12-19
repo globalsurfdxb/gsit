@@ -183,7 +183,7 @@ const blocks: Record<string, unknown>[] =
               "itemOffered": {
                 "@type": "Service",
                 "name": "Structured Cabling",
-                "url": `${SITE}/structured-cabling`
+                "url": `${SITE}/structured-cabling-company`
               }
             },
             {
@@ -215,7 +215,7 @@ const blocks: Record<string, unknown>[] =
               "itemOffered": {
                 "@type": "Service",
                 "name": "IoT Solutions",
-                "url": `${SITE}/iot-solutions-dubai`
+                "url": `${SITE}/iot-services`
               }
             }
           ]
@@ -237,7 +237,7 @@ const blocks: Record<string, unknown>[] =
               "itemOffered": {
                 "@type": "Service",
                 "name": "NAS & SAN Storage",
-                "url": `${SITE}/nas-storage`
+                "url": `${SITE}/nas-solutions`
               }
             },
             {

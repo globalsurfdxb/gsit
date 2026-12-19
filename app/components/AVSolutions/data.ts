@@ -57,7 +57,7 @@ export const solutionstitleData = {
         titleLine2: "",
         description: "Modern meeting spaces for smarter teamwork and better communication.",
         image: "/assets/images/avsolution/meeting-room1.jpeg",
-        url: "/meeting-room",
+        url: "/meeting-room-solutions",
         highlighted: true,
       },
       {
@@ -66,7 +66,7 @@ export const solutionstitleData = {
         titleLine2: "",
         description: "Integrated AV for meetings, presentations and decisions.",
         image: "/assets/images/avsolution/meeting-room2.jpeg",
-        url: "/boardroom-av",
+        url: "/boardroom-av-solutions",
         highlighted: false,
       },
       {
@@ -75,7 +75,7 @@ export const solutionstitleData = {
         titleLine2: "",
         description: "Cameras, audio and platforms for connected hybrid meetings.",
         image: "/assets/images/avsolution/meeting-room3.jpeg",
-        url: "/video-conferencing",
+        url: "/video-conferencing-solutions",
         highlighted: false,
       },
       {
@@ -93,7 +93,7 @@ export const solutionstitleData = {
         titleLine2: "",
         description: "Touch displays for collaboration, teaching and presentations.",
         image: "/assets/images/avsolution/meeting-room5.jpeg",
-        url: "/interactive-display",
+        url: "/interactive-display-solutions",
         highlighted: false,
       },
       {
@@ -117,7 +117,7 @@ export const solutionstitleData = {
         titleLine2: "",
         description: "Large-format LED and LCD displays for high-impact visuals and live data.",
         image: "/assets/images/avsolution/displays-audio-control1.jpeg",
-        url: "/videowall-solutions",
+        url: "/video-wall-solutions",
         highlighted: true,
       },
       {
@@ -135,7 +135,7 @@ export const solutionstitleData = {
         titleLine2: "",
         description: "Self-service touch kiosks for wayfinding and information.",
         image: "/assets/images/avsolution/displays-audio-control3.jpeg",
-        url: "/digital-kiosk-solutions",
+        url: "/digital-kiosks",
         highlighted: false,
       },
       {
@@ -144,7 +144,7 @@ export const solutionstitleData = {
         titleLine2: "",
         description: "Live TV and video channels delivered over your network.",
         image: "/assets/images/avsolution/displays-audio-control4.jpeg",
-        url: "/iptv-solutions",
+        url: "/iptv-dubai",
         highlighted: false,
       },
       {
@@ -204,7 +204,7 @@ export const solutionstitleData = {
         titleLine2: "",
         description: "Clear audio, displays and streaming for all-hands meetings.",
         image: "/assets/images/avsolution/venue-events3.jpeg",
-        url: "/townhall-solutions",
+        url: "/townhall-av-solutions",
         highlighted: false,
       },
       {
@@ -213,7 +213,7 @@ export const solutionstitleData = {
         titleLine2: "",
         description: "Technology-driven classrooms for interactive learning.",
         image: "/assets/images/avsolution/venue-events4.jpeg",
-        url: "/smart-classroom-solutions",
+        url: "/smart-classroom-av-solutions",
         highlighted: false,
       },
       {
@@ -222,7 +222,7 @@ export const solutionstitleData = {
         titleLine2: "",
         description: "Recording, mixing and camera setups for audio and video podcasts.",
         image: "/assets/images/avsolution/venue-events5.jpeg",
-        url: "/podcast-room-solutions",
+        url: "/podcast-room-av-solutions",
         highlighted: false,
       },
     ],
@@ -264,7 +264,7 @@ export const solutionstitleData = {
         titleLine2: "",
         description: "Wraparound visuals and audio for immersive experiences.",
         image: "/assets/images/avsolution/specialistimmersive4.jpeg",
-        url: "/immersive-room-solutions",
+        url: "/immersive-room-av-solutions",
         highlighted: false,
       },
       {
@@ -282,7 +282,7 @@ export const solutionstitleData = {
         titleLine2: "",
         description: "Private cinema rooms with projection and surround sound.",
         image: "/assets/images/avsolution/specialistimmersive6.jpeg",
-        url: "/home-cinema-solutions",
+        url: "/home-cinema-solution",
         highlighted: false,
       },
     ],
@@ -373,7 +373,7 @@ export const AvProfessionalSolutionsData = {
       description:
         "We assess your space, usage, and equipment needs to create practical AV designs that support communication, collaboration, and daily operations.",
       image: "/assets/images/avsolution/ser1.jpeg",
-      href: "/av-consulting-design",
+      href: "/av-design-and-consulting",
     },
     {
       title: "AV Integration & Installation",

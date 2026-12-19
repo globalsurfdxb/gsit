@@ -48,14 +48,14 @@ export const solutionsMenu = {
             { label: "Ballrooms", href: "/ballroom-av-solutions" },
             { label: "Command & Control Centres", href: "/command-and-control-center-solutions" },
             { label: "Crisis Rooms", href: "/crisis-room-av-solutions" },
-            { label: "Executive Boardrooms", href: "/boardroom-av" },
+            { label: "Executive Boardrooms", href: "/boardroom-av-solutions" },
             { label: "Experience Centres", href: "/experience-centre-av-solutions" },
-            { label: "Home Cinemas", href: "/home-cinema-solutions" },
-            { label: "Immersive Rooms", href: "/immersive-room-solutions" },
-            { label: "Meeting Rooms", href: "/meeting-room" },
-            { label: "Podcast Studios", href: "/podcast-room-solutions" },
-            { label: "Smart Classrooms", href: "/smart-classroom-solutions" },
-            { label: "Town Halls", href: "/townhall-solutions" },
+            { label: "Home Cinemas", href: "/home-cinema-solution" },
+            { label: "Immersive Rooms", href: "/immersive-room-av-solutions" },
+            { label: "Meeting Rooms", href: "/meeting-room-solutions" },
+            { label: "Podcast Studios", href: "/podcast-room-av-solutions" },
+            { label: "Smart Classrooms", href: "/smart-classroom-av-solutions" },
+            { label: "Town Halls", href: "/townhall-av-solutions" },
           ],
         },
         {
@@ -63,22 +63,22 @@ export const solutionsMenu = {
           items: [
             { label: "AV Control & Room Automation", href: "/av-control-room-automation" },
             { label: "Background Music (BGM)", href: "/bgm-solutions" },
-            { label: "Digital Kiosks", href: "/digital-kiosk-solutions" },
+            { label: "Digital Kiosks", href: "/digital-kiosks" },
             { label: "Digital Signage", href: "/digital-signage-solutions" },
-            { label: "Interactive Displays", href: "/interactive-display" },
-            { label: "IPTV", href: "/iptv-solutions" },
-            { label: "LED & LCD Video Walls", href: "/videowall-solutions" },
+            { label: "Interactive Displays", href: "/interactive-display-solutions" },
+            { label: "IPTV", href: "/iptv-dubai" },
+            { label: "LED & LCD Video Walls", href: "/video-wall-solutions" },
             { label: "Professional Audio & PA Systems", href: "/professional-audio-pa-systems" },
             { label: "Projection Mapping", href: "/projection-mapping" },
             { label: "Room Booking & Scheduling", href: "/yealink-room-scheduling" },
-            { label: "Video Conferencing", href: "/video-conferencing" },
+            { label: "Video Conferencing", href: "/video-conferencing-solutions" },
             { label: "Wireless Presentation", href: "/wireless-presentation" },
           ],
         },
         {
           label: "Services",
           items: [
-            { label: "AV Design & Consulting", href: "/av-consulting-design" },
+            { label: "AV Design & Consulting", href: "/av-design-and-consulting" },
             { label: "AV Installation & Integration", href: "/av-installation-and-integration" },
             { label: "AV Programming", href: "/av-programming" },
             { label: "AV AMC", href: "/av-annual-maintenance-contract" },
@@ -90,7 +90,7 @@ export const solutionsMenu = {
       label: "Cloud & AI",
       icon: "Cloud",
       subtitle: "Microsoft 365, Azure and AI for modern work",
-      overview: { label: "Cloud & AI overview", href: "/cloud-solutions" },
+      overview: { label: "Cloud & AI overview", href: "/cloud-and-ai-solutions" },
       groups: [
         {
           label: "Microsoft",
@@ -219,7 +219,7 @@ export const solutionsMenu = {
         {
           label: "Network & Connectivity",
           items: [
-            { label: "Structured Cabling", href: "/structured-cabling" },
+            { label: "Structured Cabling", href: "/structured-cabling-company" },
             { label: "Switching & Routing", href: "/switching-routing" },
             { label: "Business & Managed Wi-Fi", href: "/managed-wi-fi-solutions" },
             { label: "SD-WAN & Branch Connectivity", href: "/sd-wan-branch-connectivity-dubai" },
@@ -230,7 +230,7 @@ export const solutionsMenu = {
           label: "Servers & Storage",
           items: [
             { label: "Server Solutions", href: "/server-and-storage" },
-            { label: "NAS & SAN Storage", href: "/nas-storage" },
+            { label: "NAS & SAN Storage", href: "/nas-solutions" },
             { label: "Virtualization" },
           ],
         },
@@ -248,7 +248,7 @@ export const solutionsMenu = {
       label: "Managed IT",
       icon: "Headphones",
       subtitle: "Support, maintenance and IT projects",
-      overview: { label: "Managed IT overview", href: "/it-services" },
+      overview: { label: "Managed IT overview", href: "/it-services-dubai" },
       featured: {
         kicker: "Featured package",
         title: "Combined AMC - IT + AV + CCTV",
@@ -259,9 +259,9 @@ export const solutionsMenu = {
         {
           label: "Support & Maintenance",
           items: [
-            { label: "Managed IT Services", href: "/it-services" },
+            { label: "Managed IT Services", href: "/it-services-dubai" },
             { label: "IT AMC", href: "/it-amc-dubai" },
-            { label: "IT Support - On-Call & 24/7", href: "/on-call-it-support-dubai" },
+            { label: "IT Support - On-Call & 24/7", href: "/oncall-it-support-dubai" },
             { label: "24/7 IT Monitoring (NOC)" },
             { label: "IT Outsourcing" },
             { label: "Resident & On-Site Engineers", href: "/resident-onsite-engineers-dubai" },
@@ -270,7 +270,7 @@ export const solutionsMenu = {
         {
           label: "Projects & Advisory",
           items: [
-            { label: "New Office IT Setup", href: "/new-office-it-setup" },
+            { label: "New Office IT Setup", href: "/new-office-it-setup-dubai" },
             { label: "IT Relocation", href: "/it-relocation" },
             { label: "IT Consulting" },
           ],
@@ -375,7 +375,7 @@ export const productsMenu = {
           },
           {
             label: "Wireless Access Points",
-            href: "/wi-fi-solutions",
+            href: "/wifi-solutions",
             description: "Extend consistent Wi-Fi coverage, guaranteeing reliable connectivity across all devices and locations.",
             brands: [
               { label: "Cisco", href: "/cisco-wireless-access-points" },
@@ -396,7 +396,7 @@ export const productsMenu = {
           },
           {
             label: "NAS",
-            href: "/nas-storage",
+            href: "/nas-solutions",
             description: "Provides centralized storage accessible by multiple users and devices within a network.",
             brands: [
               { label: "Synology", href: "/synology-partner-dubai" },
@@ -412,7 +412,7 @@ export const productsMenu = {
         types: [
           {
             label: "IP Phones",
-            href: "/ip-phone",
+            href: "/ip-telephone-solutions-dubai",
             description: "Enable voice communication over the internet, providing a reliable and cost-effective alternative to traditional phones.",
             brands: [
               { label: "Yealink", href: "/yealink-ip-phones" },
@@ -446,7 +446,7 @@ export const productsMenu = {
         types: [
           {
             label: "Video Conferencing Systems",
-            href: "/video-conferencing",
+            href: "/video-conferencing-solutions",
             description: "Facilitate face-to-face communication and collaboration through high-definition video calls.",
             brands: [
               { label: "Yealink", href: "/yealink-video-conferencing-systems" },
@@ -482,7 +482,7 @@ export const productsMenu = {
             description: "Manages the booking and usage of meeting spaces efficiently.",
             brands: [
               { label: "Yealink", href: "/yealink-room-scheduling" },
-              { label: "Yeastar", href: "/meeting-room" },
+              { label: "Yeastar", href: "/meeting-room-solutions" },
             ],
           },
           {
@@ -497,7 +497,7 @@ export const productsMenu = {
           },
           {
             label: "Display Interactive Panels",
-            href: "/interactive-display",
+            href: "/interactive-display-solutions",
             description: "Offer touchscreen interfaces for dynamic presentations and interactive collaboration.",
             brands: [
               { label: "Huawei", href: "/huawei-ideahub-interactive-display-products" },
@@ -573,7 +573,7 @@ export const companyMenu = {
     { label: "About us", href: "/about-us" },
     { label: "Technology partners", partners: true },
     { label: "Careers", href: "/careers" },
-    { label: "Blog", href: "/blog" },
+    { label: "Blog", href: "/blogs" },
   ] as CompanyLink[],
 };
 

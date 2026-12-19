@@ -3,8 +3,8 @@ import { SITE, canonicalUrl } from "@/app/components/common/site";
 import { faqHeaderData } from "./data";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
 
-// Head tags and JSON-LD for /cloud-solutions, from the handoff's <head> (ai50 Cloud & AI handoff)
-const PATH = "/cloud-solutions";
+// Head tags and JSON-LD for /cloud-and-ai-solutions, from the handoff's <head> (ai50 Cloud & AI handoff)
+const PATH = "/cloud-and-ai-solutions";
 const TITLE = "Cloud Solutions in Dubai | Microsoft 365, Azure & AI | GS IT";
 const DESCRIPTION =
   "Cloud solutions in Dubai from GS IT: Microsoft 365, Azure, Copilot, AI agents, cloud migration, desktop as a service and web hosting, managed by certified engineers.";
@@ -91,8 +91,8 @@ const blocks: Record<string, unknown>[] =
   {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    "@id": `${SITE}/cloud-solutions#webpage`,
-    "url": `${SITE}/cloud-solutions`,
+    "@id": `${SITE}/cloud-and-ai-solutions#webpage`,
+    "url": `${SITE}/cloud-and-ai-solutions`,
     "name": "Cloud Solutions in Dubai | Microsoft 365, Azure & AI | GS IT",
     "description": "Cloud solutions in Dubai from GS IT: Microsoft 365, Azure, Copilot, AI agents, cloud migration, desktop as a service and web hosting, managed by certified engineers.",
     "inLanguage": "en",
@@ -109,17 +109,17 @@ const blocks: Record<string, unknown>[] =
       "@id": `${SITE}/#organization`
     },
     "about": {
-      "@id": `${SITE}/cloud-solutions#service`
+      "@id": `${SITE}/cloud-and-ai-solutions#service`
     },
     "breadcrumb": {
-      "@id": `${SITE}/cloud-solutions#breadcrumb`
+      "@id": `${SITE}/cloud-and-ai-solutions#breadcrumb`
     },
     "mainEntity": {
-      "@id": `${SITE}/cloud-solutions#service`
+      "@id": `${SITE}/cloud-and-ai-solutions#service`
     },
     "primaryImageOfPage": {
       "@type": "ImageObject",
-      "@id": `${SITE}/cloud-solutions#primaryimage`,
+      "@id": `${SITE}/cloud-and-ai-solutions#primaryimage`,
       "url": `${SITE}/assets/images/cloud-solutions/cloud-solutions-og.jpg`,
       "width": 1200,
       "height": 630,
@@ -129,7 +129,7 @@ const blocks: Record<string, unknown>[] =
   {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
-    "@id": `${SITE}/cloud-solutions#breadcrumb`,
+    "@id": `${SITE}/cloud-and-ai-solutions#breadcrumb`,
     "itemListElement": [
       {
         "@type": "ListItem",
@@ -141,21 +141,21 @@ const blocks: Record<string, unknown>[] =
         "@type": "ListItem",
         "position": 2,
         "name": "Cloud Solutions",
-        "item": `${SITE}/cloud-solutions`
+        "item": `${SITE}/cloud-and-ai-solutions`
       }
     ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Service",
-    "@id": `${SITE}/cloud-solutions#service`,
+    "@id": `${SITE}/cloud-and-ai-solutions#service`,
     "name": "Cloud Solutions",
     "serviceType": "Managed cloud services, Microsoft 365, Azure, AI and hosting",
     "description": "Cloud solutions in Dubai from GS IT: Microsoft 365, Azure, Copilot, AI agents, cloud migration, desktop as a service and web hosting, managed by certified engineers.",
-    "url": `${SITE}/cloud-solutions`,
+    "url": `${SITE}/cloud-and-ai-solutions`,
     "image": `${SITE}/assets/images/cloud-solutions/cloud-solutions-og.jpg`,
     "mainEntityOfPage": {
-      "@id": `${SITE}/cloud-solutions#webpage`
+      "@id": `${SITE}/cloud-and-ai-solutions#webpage`
     },
     "provider": {
       "@id": `${SITE}/#organization`
@@ -299,9 +299,9 @@ const blocks: Record<string, unknown>[] =
   {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    "@id": `${SITE}/cloud-solutions#faq`,
+    "@id": `${SITE}/cloud-and-ai-solutions#faq`,
     "isPartOf": {
-      "@id": `${SITE}/cloud-solutions#webpage`
+      "@id": `${SITE}/cloud-and-ai-solutions#webpage`
     },
     "mainEntity": []
   }

@@ -1131,7 +1131,7 @@ export const relatedServicesHeaderData = {
     {
       icon: "ShieldCheck",
       title: "Cybersecurity Solutions",
-      href: "/cyber-security",
+      href: "/cyber-security-solutions-dubai",
       featured: false,
     },
     {
@@ -1456,7 +1456,7 @@ export const coverageModelsData = {
     },
     {
       id: "demand-support",
-      href: "/on-call-it-support-dubai",
+      href: "/oncall-it-support-dubai",
       cue: "Learn more",
       tag: "Pay per incident",
       title: "Demand & Issue-Based Support",
@@ -1465,7 +1465,7 @@ export const coverageModelsData = {
     },
     {
       id: "resident-engineer",
-      href: "/resident-It-engineer-amc", // capital "I": matches the page's URL
+      href: "/resident-it-engineer-amc", // capital "I": matches the page's URL
       cue: "Learn more",
       tag: "On-premise",
       title: "Resident Engineer AMC",
@@ -1474,7 +1474,7 @@ export const coverageModelsData = {
     },
     {
       id: "remote-only",
-      href: "/remote-it-support-amc",
+      href: "/remote-it-support-dubai",
       cue: "Learn more",
       tag: "24/7 HELP DESK",
       title: "Remote-Only Support",
