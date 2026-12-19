@@ -24,7 +24,7 @@ export const BannerFormItem = {
   heading: "IT AMC Services in Dubai",
   highlightLast: 3, // "Setup in Dubai" highlighted
   description:
-    "GS IT delivers a 360° IT AMC covering IT infrastructure, cybersecurity, cloud platforms, AV systems, and SIRA-approved ELV solutions under one accountable support framework, helping businesses across Dubai and the UAE maintain secure, reliable, and high-performing technology environments through fixed monthly pricing and SLA-backed support.",
+    "GS IT delivers a 360° IT AMC across the UAE that brings IT infrastructure, cybersecurity, cloud, AV and ELV under one accountable support framework. We help businesses get secure and reliable technology with fixed monthly pricing and SLA-backed support, including SIRA compliance for CCTV in Dubai.",
   backgroundImage: "/assets/images/itamc/banner.jpeg",
   mobbanner: "/assets/images/itamc/banner-mob1.jpeg",
   buttons: [
@@ -37,7 +37,7 @@ export const BannerFormItem = {
     },
     {
       // text: "30 Minutes IT consultation",
-      text: "Explore our 360° IT AMC infrastructure",
+      text: "Explore 360° IT AMC",
       icon: "ArrowRight",
       bgButton: "bg-transparent",
       dark: false,
@@ -47,28 +47,28 @@ export const BannerFormItem = {
   ],
   points: [
     { value: "24/7", desc: "Remote Support" },
-    { value: "0-10 Min", desc: "Remote Response" },
-    { value: "1-4 Hours", desc: "Critical Onsite Support" },
+    { value: "0–10 Min", desc: "Remote Response" },
+    { value: "1–4 Hours", desc: "Critical On-Site Support" },
     { value: "360°", desc: "Service Coverage" },
   ],
   form: {
     title: "Request a Call Back",
-    subtitle: "Lets discuss your IT support needs",
+    subtitle: "Let's discuss your IT support needs",
     submitText: "Request Call Back",
     userOptions: ["1 - 10", "11 - 25", "26 - 50", "51 - 100", "100+"],
   },
 };
 export const sectionthreeData = {
   tag: "Understanding 360° IT AMC Dubai",
-  heading: "One Contract One Partner.\n Complete Peace of Mind.",
+  heading: "One Contract, One Partner.\nComplete Peace of Mind.",
   highlightLast: 4,
   description: {
     beforeLink:
-      "An IT Annual Maintenance Contract (AMC) is a structured support agreement that keeps your entire IT infrastructure running smoothly. Servers, networking, end-user devices, ",
+      "An IT Annual Maintenance Contract (AMC) is a structured support agreement that keeps your entire IT infrastructure running smoothly. Your servers, networks, end-user devices, ",
     linkText: "firewalls",
     linkHref: "/next-generation-firewall",
     afterLink:
-      ", and cloud platforms are maintained, monitored, and supported year around for a single predictable monthly fee. No surprise invoices, no chasing vendors, no gaps in coverage.",
+      " and cloud platforms get year-round maintenance and monitoring for a single predictable monthly fee. Fewer surprise invoices, no chasing vendors and one partner to call.",
   },
   image: "/assets/images/itamc/uit.jpg",
   imageAlt: "GS IT team member at work",
@@ -83,12 +83,12 @@ export const sectionthreeData = {
       id: 2,
       type: "stat" as const,
       value: `${portfolioData.years}+`,
-      label: "Years Serving the UAE businesses",
+      label: "Years serving UAE businesses",
     },
     {
       id: 3,
       type: "stat" as const,
-      value: "99.9%",
+      value: "98%",
       label: "Success rate",
     },
     {
@@ -100,8 +100,8 @@ export const sectionthreeData = {
     {
       id: 5,
       type: "stat" as const,
-      value: "30+",
-      label: "Dedicated IT AMC Engineers",
+      value: "20+",
+      label: "Dedicated IT AMC engineers",
     },
     {
       id: 6,
@@ -115,7 +115,7 @@ export const sectionthreeData = {
 export const AMC_DOMAINS_DATA = {
   tag: "   Beyond Basic IT.\nA Complete 360° AMC.",
   heading:
-    "GS IT's 360° IT AMC covers four domains under one contract — core IT infrastructure, ELV and physical security, AV, and managed cloud platforms.",
+    "GS IT's 360° IT AMC brings core IT with cybersecurity and cloud, ELV and physical security, and AV systems under one contract.",
   highlightLast: 4,
   description: "",
   data: [
@@ -124,30 +124,30 @@ export const AMC_DOMAINS_DATA = {
       number: "01",
       title: "Service Delivery & Support",
       description:
-        "The operational layer of your AMC — covering support access, onsite service delivery and structured service management.",
+        "The operational layer of your AMC, covering support access, on-site service delivery and structured service management.",
       cards: [
         {
-          title: "Remote Helpdesk Support",
+          title: "Remote Help Desk Support",
           description:
-            "Fast day-to-day technical support for users, devices and common IT issues through a central helpdesk.",
+            "Fast day-to-day technical support for users, devices and common IT issues through a central help desk.",
           features: [
-            "8x5 to 24x7 Support Coverage",
+            "8×5 to 24×7 Support Coverage",
             "Remote Troubleshooting & Resolution",
             "User Assistance",
             "Issue Escalation",
           ],
         },
         {
-          title: "Onsite & Preventive Support",
+          title: "On-Site & Preventive Support",
           description:
-            "Scheduled and as-required onsite support combined with preventive maintenance to identify issues early and keep systems stable and operational.",
+            "Scheduled and as-required on-site support combined with preventive maintenance to identify issues early and keep systems stable and operational.",
           features: [
             "Preventive Maintenance",
             "System Health Checks",
-            "Planned Onsite Visits",
+            "Planned On-Site Visits",
             "Device & Infrastructure Checks",
             "Patch & Update Coordination",
-            "Onsite Troubleshooting",
+            "On-Site Troubleshooting",
           ],
         },
         {
@@ -268,8 +268,8 @@ export const AMC_DOMAINS_DATA = {
 export const comparisonData = {
   header: {
     tag: "THE REAL COMPARISON",
-    heading: "One Contract,\n or Four Vendors and a Phone Tree.",
-    highlightLast: 4, // e.g., highlights "Phone Tree." or adjust as needed
+    heading: "One 360° AMC Provider.\nOr Separate IT, AV & ELV Contractors.",
+    highlightLast: 6,
     subhead:
       "What most Dubai businesses actually run today, next to what a 360° AMC replaces.",
   },
@@ -352,20 +352,20 @@ export const comparisonData = {
     {
       id: "escalation",
       coverageArea: "Escalation when it is not fixed",
-      typicalITAMC: { status: "queue", text: "Helpdesk queue" },
+      typicalITAMC: { status: "queue", text: "Help desk queue" },
       specialistAVELV: { status: "queue", text: "Project manager" },
       gsIt360: {
         status: "head",
-        text: "Named engineer, account manager, department head",
+        text: "Named engineer, team lead, department head",
       },
     },
   ] as ComparisonRow[],
   footers: {
     left: {
       value: "",
-      title: "The multi-vendor reality",
+      title: "The Multi-Vendor Reality",
       description:
-        "Separate contracts & invoices - gaps between vendors coordination fall on you.",
+        "Separate contracts and invoices - coordination gaps between vendors fall on you.",
     },
     right: {
       value: "",
@@ -381,15 +381,15 @@ export const onePartnerData = {
     tag: "",
     heading: "How the\nOne-Partner Concept Works",
     highlightLast: 3, // Highlights "Concept Works" or matching your heading highlight rules
-    subhead: `Four specialist companies <strong class="text-black font-normal">— GS.IT, GS.AV, GS.IT Security and GS.Digital — </strong> work as a single team. Managed IT, enterprise AV, cybersecurity and SIRA-approved ELV all come together under <strong class="text-black font-normal">one AMC — one contract, one SLA, one point of contact</strong> for every layer of your technology.`,
+    subhead: `Four specialist companies work as a single team: <strong class="text-black font-normal">GS IT, GS AV, GS IT Security and GS Digital</strong>. Managed IT and cybersecurity, enterprise AV, ELV (including SIRA-approved CCTV) and AI all come together under one AMC. You get <strong class="text-black font-normal">one contract, one SLA and one point of contact</strong> for every layer of your technology.`,
   },
   cards: [
     {
       id: "gs-it",
       logo: "/assets/images/gs-logos/gs-it.svg",
       alt: "GS IT Logo",
-      title: "Managed IT Services",
-      description: "Helpdesk, infrastructure, servers and day-to-day support",
+      title: "Core IT Services & Solutions",
+      description: "Managed IT, IT infrastructure, cloud and cybersecurity",
       gradient:
         "linear-gradient(179.92deg, rgba(17, 73, 158, 0.1) 0.07%, rgba(255, 255, 255, 0.1) 109.21%)",
     },
@@ -407,7 +407,7 @@ export const onePartnerData = {
       logo: "/assets/images/gs-logos/gs-it-security.svg",
       alt: "GS IT Security Logo",
       title: "ELV & Physical Security",
-      description: "Network security and SIRA-approved ELV systems.",
+      description: "CCTV, access control, intercoms and SIRA-approved CCTV in Dubai",
       gradient:
         "linear-gradient(179.93deg, rgba(156, 203, 59, 0.1) 0.06%, rgba(255, 255, 255, 0.1) 116.15%)",
     },
@@ -416,7 +416,7 @@ export const onePartnerData = {
       logo: "/assets/images/gs-logos/gs-digital.svg",
       alt: "GS Digital Logo",
       title: "Digital Transformation",
-      description: "Digital assets, business application and AI",
+      description: "Digital assets, business applications and AI",
       gradient:
         "linear-gradient(179.93deg, rgba(230, 62, 49, 0.1) 0.06%, rgba(255, 255, 255, 0.1) 110.4%)",
     },
@@ -426,7 +426,7 @@ export const onePartnerData = {
     title: "360° IT AMC",
     description:
       "Every layer of your technology, covered by one accountable partner",
-    badges: ["One contract", "One SLA", "One Point of contract"],
+    badges: ["One contract", "One SLA", "One point of contact"],
   },
 };
 export const videoData = {
@@ -434,7 +434,7 @@ export const videoData = {
   mobthumbnail: "/assets/images/itamc/mob-video-thumb.jpg",
   mobthumbnailAlt: "IT AMC engineer monitoring business server infrastructure",
   videoUrl: "https://www.youtube.com/embed/g7nOktN0Jas",
-  label: "Watch The IT AMC Overview",
+  label: "Watch the IT AMC overview",
 };
 export const rightFitData = {
   tag: "The right fit",
@@ -483,7 +483,7 @@ export const businessFitData = {
         description: "No clarity on monthly spend or support scope",
       },
       {
-        title: "Mixed Environments (ICT, ELV, AV, Cloud)",
+        title: "Mixed environments (ICT, ELV, AV, cloud)",
         description: "With fragmented management and no unified control",
       },
     ],
@@ -913,14 +913,14 @@ export const sectionEightData = {
 
 export const SectionNineData = {
   tag: "See it in action",
-  heading: "Watch How GS-IT AMC \n Works in Practice",
+  heading: "Watch How GS IT AMC\nWorks in Practice",
   highlightLast: 3,
   description:
-    "See the GS IT platform, how we manage your IT infrastructure, and what your team experiences from day one of your IT AMC Dubai contract.",
+    "See the GS IT platform, how we manage your IT infrastructure, and what your team experiences under an IT AMC Dubai contract.",
 
   items: [
-    { icon: "Headset", value: "Live helpdesk portal and ticket management" },
-    { icon: "CalendarCheck2", value: "Monthly IT health and asset reporting" },
+    { icon: "Headset", value: "Live help desk portal and ticket management" },
+    { icon: "CalendarCheck2", value: "Monthly service and IT health reporting" },
     {
       icon: "ShieldCheck",
       value: "Security monitoring and backup verification",
@@ -992,7 +992,7 @@ export const gettingStartedHeaderData = {
 };
 export const amcTestimonialsHeader = {
   tag: "Client Reviews",
-  heading: `Trusted by \n ${portfolioFormatted.clients}+ Dubai Businesses`,
+  heading: `Trusted by\n${portfolioFormatted.clients}+ UAE Businesses`,
   highlightLast: 3,
 };
 
@@ -1044,12 +1044,12 @@ export const faqHeaderData = {
     {
       question: "What is included in GS IT's IT AMC support?",
       answer:
-        "GS IT AMC support can cover remote helpdesk assistance, onsite support, ticketing portal access, user support, desktop and laptop support, network and infrastructure support, escalation, reporting, and account coordination. The services provided depend on the AMC plan you choose and the systems included in the agreed scope.",
+        "GS IT AMC support can cover remote help desk assistance, on-site support, ticketing portal access, user support, desktop and laptop support, network and infrastructure support, escalation, reporting, and account coordination. The services provided depend on the AMC plan you choose and the systems included in the agreed scope.",
     },
     {
       question: "What does 360° AMC support mean?",
       answer:
-        "In this context, 360° AMC support means covering almost all technology areas under one AMC. GS IT's 360° AMC can cover core IT infrastructure, ELV and physical security, AV and meeting room systems, and managed cloud platforms. The exact coverage depends on the contract terms. With 360° AMC, businesses can manage their technology through one support partner instead of coordinating with multiple contractors.",
+        "In this context, 360° AMC support means covering almost all technology areas under one AMC. GS IT's 360° AMC can cover core IT infrastructure, cybersecurity, cloud, ELV and physical security, and AV and meeting room systems. The exact coverage depends on the contract terms. With 360° AMC, businesses can manage their technology through one support partner, with no need to coordinate multiple contractors.",
     },
     {
       question: "Can AV, ELV, CCTV, and SIRA systems be included in AMC?",
@@ -1059,17 +1059,17 @@ export const faqHeaderData = {
     {
       question: "What remote and on-site support options are available?",
       answer:
-        "Remote support tiers include 8/5, 8/7, or 24/7 coverage for critical incidents, based on your selected plan. Onsite visits are scheduled according to your contract level and facility locations. For organizations needing dedicated on-premises assistance, we offer a Resident Engineer option.",
+        "Remote support ranges from 8×5 to 24×7 coverage, based on your selected plan. On-site visits are scheduled according to your contract level and facility locations. For organizations needing dedicated on-premises assistance, we offer a Resident Engineer option.",
     },
     {
       question: "What happens when I report an IT issue?",
       answer:
-        "Submitting a ticket through your designated channel logs the request and assigns an initial priority level. Engineers immediately start troubleshooting to resolve the matter remotely, schedule an onsite technician, or escalate the case as needed.",
+        "Submitting a ticket through your designated channel logs the request and assigns an initial priority level. An engineer then begins troubleshooting to resolve the matter remotely, schedule an on-site technician or escalate the case as needed.",
     },
     {
       question: "What is the IT AMC response and resolution SLA?",
       answer:
-        "GS IT provides a 0–10 minute remote response time across all priority levels for ticket acknowledgement and initial troubleshooting. Onsite support targets are 1–4 hours for high-priority outages, 4–8 hours for medium-priority issues, and 8–36 hours for low-priority requests. Resolution targets are defined separately, with same-day restoration for high-priority outages, same-day or next-business-day resolution for medium-priority issues, and queue-based resolution for low-priority requests. Actual resolution times depend on issue complexity, site access, approvals, parts availability, third-party dependencies, support availability and the agreed AMC scope.",
+        "GS IT provides a 0–10 minute remote response time across all priority levels for ticket acknowledgement and initial troubleshooting. On-site support targets are 1–4 hours for high-priority outages, 4–8 hours for medium-priority issues, and 8–36 hours for low-priority requests. Resolution targets are defined separately, with same-day restoration for high-priority outages, same-day or next-business-day resolution for medium-priority issues, and queue-based resolution for low-priority requests. Actual resolution times depend on issue complexity, site access, approvals, parts availability, third-party dependencies, support availability and the agreed AMC scope.",
     },
     {
       question: "Does GS IT provide a ticketing portal and support reports?",
@@ -1085,7 +1085,7 @@ export const faqHeaderData = {
       question:
         "Is IT AMC better than hiring an in-house IT engineer in Dubai?",
       answer:
-        "An IT AMC provides broader technical coverage at lower operational costs compared to a single full-time hire. While an internal employee offers dedicated on-site availability, an AMC grants access to a full team of certified specialists, SLA-backed responses, and continuous operational coverage without recruitment or management overhead.",
+        "An IT AMC provides broader technical coverage, often at a lower cost than a single full-time hire. While an internal employee offers dedicated on-site availability, an AMC gives you a full team of certified specialists and SLA-backed coverage without recruitment or management overhead.",
     },
     {
       question: "What is not included in an IT AMC contract?",
@@ -1105,12 +1105,12 @@ export const faqHeaderData = {
     {
       question: "Does GS IT keep our information private?",
       answer:
-        "Client privacy and security are prioritized in all our IT support AMC services. As part of our IT AMC agreement, we prepare and sign confidentiality forms to guarantee the safety of your critical data and assets.",
+        "Client privacy and security are prioritized in all our IT support AMC services. As part of our IT AMC agreement, we prepare and sign confidentiality forms to protect your critical data and assets.",
     },
     {
       question: "Can we switch to GS IT if we already have an IT provider?",
       answer:
-        "Yes. We handle the transition through a structured 3-day handover with no gap in coverage. Our team audits your setup, transfers credentials and documentation, configures administrative access, and runs a parallel support period to execute a seamless switch.",
+        "Yes. We handle the transition through a structured 3-day handover. Our team audits your setup and transfers credentials and documentation. We also configure administrative access and run a parallel support period so your users stay covered during the switch.",
     },
   ],
 };
@@ -1171,14 +1171,14 @@ export const recomData = {
   ctaHref: contactData.phoneHref,
   ctaOutline: true,
   description:
-    "Free infrastructure audit · Custom proposal in 24hrs · No lock-in commitment",
+    "Free infrastructure audit · Custom proposal in 24hrs · No lock-in on renewal",
 };
 
 // Footer callback form: Name | Company, Phone | Email, then Number of users.
 export const itAmcFooterForm: CallbackFormData = {
   title: "Request a Call Back",
   titleAs: "p",
-  subtitle: "Lets discuss your IT support needs",
+  subtitle: "Let's discuss your IT support needs",
   submitText: "Request Call Back",
   fields: [
     { name: "name", label: "Name", type: "text", required: true, autoComplete: "name", half: true },
@@ -1275,36 +1275,35 @@ export const ClientOutcomesData = {
 
 export const teamAccreditationData = {
   header: {
-    tag: "OUR TEAM AND ACCREDITATION",
-    heading:
-      "75+ engineers and a 25+ remote desk,\nacross every layer of your tech.",
-    highlightLast: 6, // Or adjust based on your heading highlight rules
+    tag: "OUR TEAM & ACCREDITATION",
+    heading: "100+ Certified Engineers.\nEvery Layer of Your Technology.",
+    highlightLast: 5,
     subhead:
-      "One accountable partner, staffed by named specialists in IT, networking, AV, cybersecurity, SIRA-approved security and AI, backed by a 25+ remote support team.",
+      "One accountable partner, staffed by named specialists in IT, networking, AV, cybersecurity, ELV (including SIRA-approved CCTV) and AI, backed by a 20+ remote support team.",
   },
   teams: [
     {
       id: "it-engineers",
       title: "IT Engineers",
-      description: "Infrastructure, servers, networks and endpoints",
+      description: "Infrastructure, servers, networks and endpoints.",
       icon:"/assets/images/itamc/engineers/it-engineer.svg"
     },
     {
       id: "network-engineers",
       title: "Network Engineers",
-      description: "Switching, routing, Wi-Fi and connectivity",
+      description: "Switching, routing, Wi-Fi and connectivity.",
       icon:"/assets/images/itamc/engineers/network-engineer.svg"
     },
     {
       id: "av-engineers",
       title: "AV Engineers",
-      description:"Meeting rooms, displays and conferencing",
+      description: "Meeting rooms, displays and conferencing.",
       icon:"/assets/images/itamc/engineers/av-engineer.svg"
     },
     {
       id: "av-programmers",
       title: "AV Programmers",
-      description: "Control systems and AV automation",
+      description: "Control systems and AV automation.",
       icon:"/assets/images/itamc/engineers/av-programmer.svg"
     },
     {
@@ -1316,27 +1315,27 @@ export const teamAccreditationData = {
     },
     {
       id: "sira-engineers",
-      title: "SIRA-Approved Engineers",
-      description: "CCTV and ELV compliance",
+      title: "ELV Engineers",
+      description: "ELV systems, with SIRA-approved engineers for CCTV in Dubai.",
       icon:"/assets/images/itamc/engineers/sira-engineer.svg"
     },
     {
       id: "ai-engineers",
       title: "AI Engineers",
-      description: "Automation and intelligent workflows",
+      description: "Automation and intelligent workflows.",
       icon:"/assets/images/itamc/engineers/ai-engineer.svg"
     },
     {
       id: "remote-support",
       title: "Remote Support Team",
-      description: "24/7 helpdesk & proactive monitoring",
+      description: "24/7 help desk & proactive monitoring.",
       icon:"/assets/images/itamc/engineers/remote-support.svg"
     },
   ],
   accreditationSection: {
-    title: "Key accreditation",
+    title: "Key Accreditation",
     subtitle:
-      "Authorised partner and certified across the platforms we maintain for you.",
+      "GS IT is an authorized partner with certified engineers across the platforms we maintain.",
     partners: [
       {
         id: "p-1",
@@ -1446,23 +1445,23 @@ export const coverageModelsData = {
       tag: "Most comprehensive",
       title: "Comprehensive AMC",
       description:
-        "Full coverage including hardware, software, labor, and parts, with one flat monthly cost and zero surprise bills.",
+        "Covers hardware, labor and parts under one fixed monthly cost. Software licensing is billed separately.",
     },
     {
       id: "non-comprehensive-amc",
       tag: "Good for newer setups",
       title: "Non-Comprehensive AMC",
       description:
-        "Covers labor and preventive maintenance, while parts and hardware are replaced at cost, ideal for newer environments.",
+        "Covers labor and preventive maintenance at a fixed monthly cost. Parts and hardware are replaced at cost, which suits newer environments.",
     },
     {
       id: "demand-support",
       href: "/on-call-it-support-dubai",
       cue: "Learn more",
       tag: "Pay per incident",
-      title: "Demand / Issue Based Support",
+      title: "Demand & Issue-Based Support",
       description:
-        "Pay only when you need support, with no contract commitment, and on call assistance billed per incident or visit.",
+        "Pay only when you need support. On-call assistance is billed per incident or visit, with no contract commitment.",
     },
     {
       id: "resident-engineer",
@@ -1471,23 +1470,23 @@ export const coverageModelsData = {
       tag: "On-premise",
       title: "Resident Engineer AMC",
       description:
-        "A dedicated GS IT engineer is stationed at your premises full time, giving your own IT department without the hiring cost.",
+        "A dedicated GS IT engineer is stationed at your premises full time, giving you an in-house IT resource without the hiring cost.",
     },
     {
       id: "remote-only",
       href: "/remote-it-support-amc",
       cue: "Learn more",
       tag: "24/7 HELP DESK",
-      title: "Remote Only Support",
+      title: "Remote-Only Support",
       description:
-        "Reliable off-site technical assistance with expert IT engineers available around the clock for support.",
+        "Reliable off-site technical assistance with expert IT engineers available within your agreed support hours, up to 24/7.",
     },
     {
       id: "structured-handover",
       tag: "Switching provider?",
       title: "Structured Handover",
       description:
-        "Already under AMC elsewhere? Upgrade to GS IT in 3 days with no service gaps. Learn more.",
+        "Already under AMC elsewhere? Switch to GS IT through a planned 3-day handover.",
         href: "/switching-it-amc-provider-dubai", // Optional: Add a link if needed
       isDarkTag: true, // Matches the dark blue tag badge style in the design
       defaultActive: true, // looks hovered until another linked card is hovered
@@ -1566,7 +1565,7 @@ export const slaEscalationData = {
     tag: "ESCALATION MATRIX",
     heading: "A Clear Path to Every Fix",
     subhead:
-      "Every issue you raise is automatically triaged, assigned, and escalated",
+      "Every issue is triaged, assigned and escalated by priority.",
   },
   escalationLevels: [
     {
@@ -1575,7 +1574,7 @@ export const slaEscalationData = {
       role: "First Contact",
       title: "Technical Support Team / Assigned Engineer",
       description:
-        "Assigned engineer handles initial diagnosis. Available via all channels",
+        "Assigned engineer handles initial diagnosis. Available via all channels.",
     },
     {
       id: "level-2",
@@ -1591,7 +1590,7 @@ export const slaEscalationData = {
       role: "Management",
       title: "Department Head / Management",
       description:
-        "GS IT management engage directly for critical or unresolved cases",
+        "GS IT management engages directly for critical or unresolved cases.",
     },
   ],
 };
@@ -1601,9 +1600,9 @@ export const pricingPlansData = {
   heading: "How Much Does IT AMC \nCost in Dubai? (2026)",
   highlightLast: 2,
   subhead:
-    "IT AMC pricing depends on your team size, device count, SLA tier, and compliance needs. Here's what to expect — and what to watch out for.",
+    "IT AMC pricing depends on your team size, device count, SLA tier, and compliance needs. Here's what to expect.",
   bannerText:
-    "Every plan: priority-based SLA (0–10 minutes Remote support for all priorities) · support hours & AV / ELV / SIRA scoped to your needs",
+    "Every plan includes a priority-based SLA with 0–10 minute remote response. Support hours and AV, ELV and SIRA coverage are scoped to your needs.",
 
   plans: [
     {
@@ -1651,7 +1650,7 @@ export const pricingPlansData = {
     {
       id: "enterprise-360",
       name: "Enterprise 360 AMC",
-      tagline: "For large & multi-site organisations",
+      tagline: "For Large & Multi-Site Organizations",
       isPopular: false,
       features: [
         { label: "Remote support", value: "8x5 to 24x7" },
@@ -1673,22 +1672,22 @@ export const pricingPlansData = {
   scopedCostSection: {
     title: "Why your final cost is scoped",
     description:
-      "We don't publish fixed list prices — every estate is different. After a free device audit, your monthly cost is shaped by:",
+      "Every IT environment is different, so we don't publish fixed list prices. After a free device audit, your monthly cost is shaped by:",
     costFactors: [
       "Number of users & devices",
+      "On-Site Support Requirements",
       "Support Hours Required",
-      "Industry & Compliance Requirements",
-      "Number of Office Locations",
-      "Onsite Support Requirements",
       "Infrastructure Size & Complexity",
+      "Industry & Compliance Requirements",
       "360° Service Coverage Required",
+      "Number of Office Locations",
     ],
   },
   bottomBanner: {
     title: "Not sure which plan fits your business?",
     description:
-      "Tell us your team size and we'll scope an exact monthly cost — free, no commitment, reply within 30 minutes.",
-    buttonText: "Get A Free consultation",
+      "Tell us your team size and we'll scope a clear monthly cost for free, with no commitment and a reply within 30 minutes.",
+    buttonText: "Get a Consultation",
     buttonHref: "#get-a-quote",
   },
 };
@@ -1707,7 +1706,7 @@ export const gettingStartedData = {
     heading: "Start Your IT AMC in 3 Simple Steps",
     highlightLast: 3, // Highlights "3 Simple Steps"
     subhead:
-      "No long process. Most clients go from first call to active IT AMC in Dubai within 48 hours.",
+      "No long process. Most clients have an active IT AMC in Dubai within days of signing.",
   },
   steps: [
     {
@@ -1730,20 +1729,20 @@ export const gettingStartedData = {
       number: "03",
       title: "Start IT AMC",
       description:
-        "Sign, onboard, and our dedicated engineer begins supporting your business. Portal access from day one.",
+        "Once you sign and get on board, an assigned engineer starts supporting your business with portal access from the start.",
     },
   ] as StepItem[],
   switchBanner: {
     title: "Already have an AMC?",
     description:
-      "Most of our clients switched from another provider. We plan the move so your business is never without support.",
+      "Changing providers shouldn't put your daily operations at risk. Our team plans the handover with you and runs it alongside your current support, so your users stay covered during the move.",
     buttonText: "Switching IT AMC Provider",
     buttonHref: "/switching-it-amc-provider-dubai",
     benefits: [
       "The audit is free, before you commit to anything.",
-      "Go-live aligned to your existing contract's end date.",
       "We collect documentation from your current provider.",
-      "Single point of contact throughout your onboarding",
+      "Go-live aligned to your existing contract's end date.",
+      "Single point of contact throughout your onboarding.",
     ],
   },
 };
@@ -1809,7 +1808,7 @@ export const latestInsightsData = {
 export const itAmcCtaForm = {
   form: {
     title: "Request a Call Back",
-    subtitle: "Lets discuss your IT support needs",
+    subtitle: "Let's discuss your IT support needs",
     submitLabel: "Request Call Back",
     action: "/api/callback",
     fields: [
