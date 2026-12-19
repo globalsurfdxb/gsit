@@ -269,7 +269,7 @@
       },
       {
         "title": "Design & Drawings",
-        "gate": "Your sign-off",
+        "gate": "Your Approval",
         "summary": "Layouts and signal flow",
         "lead": "Detailed drawings show how the room will look and how each incident will appear on the wall before you approve the design.",
         "list": ["Wall size and pixel pitch set from seating", "Layouts drafted for each incident type", "We issue signal flow drawings and schematics", "Redundancy and security agreed with IT", "Power and cooling needs shared with fit-out", "Draft bill of materials prepared for review"],

@@ -680,7 +680,7 @@
       },
       {
         "title": "Design & Drawings",
-        "gate": "Your sign-off",
+        "gate": "Your Approval",
         "summary": "Coverage maps and signal flow",
         "lead": "Scaled drawings show where each speaker and screen will go. You approve the layout before anything is ordered.",
         "list": [
