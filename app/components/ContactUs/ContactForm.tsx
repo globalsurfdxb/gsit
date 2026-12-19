@@ -50,7 +50,7 @@ export default function ContactForm() {
     return (
       <div className="flex flex-col items-start gap-3 py-6" role="status">
         <CheckCircle2 strokeWidth={1.25} className="size-11 text-[#1e7b34]" aria-hidden />
-        <h2 className="text-24 font-medium text-[#111]">Thank you. Your enquiry is in.</h2>
+        <h2 className="text-24 font-medium text-[#111]">Thank You. Your Enquiry Is In.</h2>
         <p className="text-16 text-paragraph lg:text-18">A GS IT specialist will call you back shortly.</p>
         <button type="button" onClick={() => setStatus("idle")} className="mt-2 cursor-pointer text-16 text-primary underline underline-offset-4">
           Send another enquiry

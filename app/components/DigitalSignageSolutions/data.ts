@@ -476,7 +476,7 @@ export const recomData = {
     highlightLast: 10,
   description: "Connect with the GS IT team to design and deploy the right digital signage solution for your business. From selecting the ideal display technology to seamless installation and support, we help you create engaging digital experiences that improve communication and customer engagement.",
 
-  cta: "Get a free Consultatrion",
+  cta: "Get a free Consultation",
 }; 
 
 export const faqHeaderData = {

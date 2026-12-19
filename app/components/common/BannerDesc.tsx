@@ -25,9 +25,10 @@ interface WhatWeOfferProps {
   spacey?:string;
   maxw?:string;
   mobileFit?: boolean; // phones: photo across the top at full width (not zoomed to cover the section), white below
+  headingAs?: "h1" | "h2"; // tag of the heading (default h1)
 }
 
-export default function BannerDesc({ data, spacey="py-82 2xl:py-[152px]",maxw="max-w-[61ch]", mobileFit = false }: WhatWeOfferProps) {  
+export default function BannerDesc({ data, spacey="py-82 2xl:py-[152px]",maxw="max-w-[61ch]", mobileFit = false, headingAs = "h1" }: WhatWeOfferProps) {
  
  
 
@@ -63,7 +64,7 @@ export default function BannerDesc({ data, spacey="py-82 2xl:py-[152px]",maxw="m
                 <SectionTag text={data.tag} />
             <div className="mt-4 md:mt-[26px]">
               <HeadingTag
-                as="h1"
+                as={headingAs}
                 highlightLast={data.highlightLast}
                 className="text-heading lg:!whitespace-normal  "
                 text={data.heading}

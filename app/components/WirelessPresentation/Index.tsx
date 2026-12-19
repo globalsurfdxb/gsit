@@ -2,7 +2,7 @@
 import BannerMain from "@/app/components/common/Banner/BannerMain";
 import TrustedBy from "@/app/components/common/TrustedBy";
 import Testimonials from "../common/Testimonials";
-import FooterCta from "../common/Banner/FooterCta";
+import FooterCtaWithForm from "../common/Banner/FooterCtaWithForm";
 import FaqSection from '@/app/components/common/Faq/FaqSection';
 import Overview from "@/app/components/common/BannerDesc";
 import OurServices from '@/app/components/common/IconCardGrid';
@@ -17,18 +17,18 @@ import { bannerData, recomData, faqHeaderData, overviewData, servicesData, insta
 const Index = () => {
   return (
     <>
-      <BannerMain bannerData={bannerData} classpointdes="lg:max-w-[210px] 2xl:max-w-[216px]" descstyle="max-w-[59ch]" padding={'pt-[336px]   pb-4 md:py-[82px]  lg:py-[80px] 2xl:py-[128px]  3xl:py-[136.5px]'} />
+      <BannerMain bannerData={bannerData} desktopOverlay classpointdes="lg:max-w-[210px] 2xl:max-w-[216px]" descstyle="max-w-[59ch]" padding={'pt-[336px]   pb-4 md:py-[82px]  lg:py-[80px] 2xl:py-[128px]  3xl:py-[136.5px]'} />
       <TrustedBy TrustedbyData={TrustedbyData} />
-      <Overview data={overviewData} spacey="pt-[333px] pb-4 md:py-82 2xl:py-[152px] 3xl:py-[165px]" maxw="max-w-[64.3ch]" />
+      <Overview data={overviewData} headingAs="h2" spacey="pt-[333px] pb-4 md:py-82 2xl:py-[152px] 3xl:py-[165px]" maxw="max-w-[64.3ch]" />
       <OurServices data={servicesData} gridcount={3} variant={'subtitleBorder'} subtitleClass="lg:max-w-full" />
-      <PreInstallationChecklist data={checklistData as ChecklistData} variant={'defaultBorder'} subtitleClass="max-w-[30ch]" />
+      <PreInstallationChecklist data={checklistData as ChecklistData} compact variant={'defaultBorder'} subtitleClass="max-w-[30ch]" />
       <InstallationWorkflow approachData={installationData} variant={'subtitleBorder'} subtitleClass="max-w[200ch]" />
       <Features data={featuresData} variant={'subtitleBorder'} />
       <Makingtheswitch competitorData={makingswichData} variant={'subtitleBorder'} subtitleClass="" />
       <TechPartners headerData={partnersHeaderData} variant={'subtitle'} logo={partnerslogoData} />
-      <WhyGsit data={whygsData} variant={'subtitleBorder'} subtitleClass="max-w[200ch]" />
+      <WhyGsit data={whygsData} minheight="sm:min-h-[225px] 2xl:min-h-[275px] 3xl:min-h-[325px]" variant={'subtitleBorder'} subtitleClass="max-w[200ch]" />
       <Testimonials data={testimonialsData.review} header={testimonialsData.Header} />
-      <FooterCta data={recomData} descclass="max-w-[74ch]" sectionspace="pt-[393px] pb-4 md:py-82 2xl:py-[100px]  3xl:py-[171.5px]" />
+      <FooterCtaWithForm data={recomData} form={recomData.form} formKey="it_amc_footer_callback" floatingErrors descclass="max-w-[74ch]" sectionspace="pt-[393px] pb-4 md:py-82 2xl:py-[100px]  3xl:py-[171.5px]" />
       <FaqSection faqHeaderData={faqHeaderData} faqData={faqHeaderData.faqData} variant={'default'} />
     </>
   );

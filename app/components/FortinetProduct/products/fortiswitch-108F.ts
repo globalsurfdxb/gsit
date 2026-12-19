@@ -175,7 +175,7 @@ export const fortiswitch108F: LogitechProductData = {
       },
       {
         question: "Which FortiSwitch 108F version should we choose?",
-        answer: "The 108F: data only. Can be powered by PoE from another switch. The 108F-POE: poE+ on all 8 ports, 65 W budget. The 108F-FPOE: poE+ on all 8 ports, 130 W budget. We match the version to the devices you need to power.",
+        answer: "The 108F: data only. Can be powered by PoE from another switch. The 108F-POE: PoE+ on all 8 ports, 65 W budget. The 108F-FPOE: PoE+ on all 8 ports, 130 W budget. We match the version to the devices you need to power.",
       },
       {
         question: "Does the FortiSwitch 108F need a FortiGate?",

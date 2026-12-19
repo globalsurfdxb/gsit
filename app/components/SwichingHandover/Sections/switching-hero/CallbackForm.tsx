@@ -8,6 +8,7 @@ import RecaptchaCheckbox from "@/app/components/common/forms/RecaptchaCheckbox";
 import FieldError from "@/app/components/common/forms/FieldError";
 import { fieldErrorsFrom, type FormFieldErrors } from "@/app/lib/form-validation";
 
+import { toTitleCase } from "@/app/components/common/titleCase";
 const inputClass =
   "w-full rounded-[10px] border border-[#E5E5E5] bg-white px-3 py-[5px] text-sm text-gray-800 outline-none transition-colors placeholder:text-gray-400 focus:border-blue-600 focus:ring-2 focus:ring-blue-600/15";
 
@@ -67,7 +68,7 @@ export default function CallbackForm({ data }: { data: CallbackFormData }) {
     <form
       onSubmit={onSubmit}
       className="rounded-2xl bg-white p-5 shadow-[0px_8px_12px_0px_#114A9F1A] sm:p-6">
-      <h2 className="text-24 font-semibold leading-[1.458] tracking-[-0.03em] text-primary">{data.title}</h2>
+      <h2 className="text-24 font-semibold leading-[1.458] tracking-[-0.03em] text-primary">{toTitleCase(data.title)}</h2>
       <p className="  mb-6 text-16 text-pharagraph !leading-[1.4]">{data.subtitle}</p>
 
       <div className="grid grid-cols-1 gap-x-4 gap-y-5 sm:grid-cols-2">

@@ -175,7 +175,7 @@ export const fortiswitch148F: LogitechProductData = {
       },
       {
         question: "Which FortiSwitch 148F version should we choose?",
-        answer: "The 148F: data only. The 148F-POE: poE+ on 24 ports, 370 W budget. The 148F-FPOE: poE+ on all 48 ports, 740 W budget. We match the version to the devices you need to power.",
+        answer: "The 148F: data only. The 148F-POE: PoE+ on 24 ports, 370 W budget. The 148F-FPOE: PoE+ on all 48 ports, 740 W budget. We match the version to the devices you need to power.",
       },
       {
         question: "Does the FortiSwitch 148F need a FortiGate?",

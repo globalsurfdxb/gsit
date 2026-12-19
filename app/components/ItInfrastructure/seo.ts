@@ -5,7 +5,7 @@ import { schemaFilter } from "@/app/components/common/schemaFilter";
 
 // Head tags and JSON-LD for /it-infrastructure, from the handoff's <head> (ai49 IT infrastructure handoff)
 const PATH = "/it-infrastructure";
-const TITLE = "Best IT Solutions Company in Dubai for Growth & Efficiency | GSIT";
+const TITLE = "Best IT Solutions Company in Dubai for Growth & Efficiency | GS IT";
 const DESCRIPTION =
   "IT infrastructure services in Dubai from GS IT: structured cabling, switching, Wi-Fi, servers, storage and unified communications, designed, installed and supported across the UAE.";
 const OG_TITLE = "IT Infrastructure Services in Dubai | GS IT";
@@ -93,7 +93,7 @@ const blocks: Record<string, unknown>[] =
     "@type": "WebPage",
     "@id": `${SITE}/it-infrastructure#webpage`,
     "url": `${SITE}/it-infrastructure`,
-    "name": "Best IT Solutions Company in Dubai for Growth & Efficiency | GSIT",
+    "name": "Best IT Solutions Company in Dubai for Growth & Efficiency | GS IT",
     "description": "IT infrastructure services in Dubai from GS IT: structured cabling, switching, Wi-Fi, servers, storage and unified communications, designed, installed and supported across the UAE.",
     "inLanguage": "en",
     "isPartOf": {

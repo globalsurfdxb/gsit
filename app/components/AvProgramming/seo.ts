@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { SITE, canonicalUrl } from "@/app/components/common/site";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
+import { businessSchema, businessRef } from "@/app/components/common/businessSchema";
 import data from "./data.json";
 
 // Head tags and JSON-LD for /av-programming, from the SEO handoff
@@ -29,37 +30,13 @@ export const avProgrammingMetadata: Metadata = {
   twitter: { card: "summary_large_image", title: OG_TITLE, description: OG_DESCRIPTION, images: [{ url: IMAGE.url, alt: IMAGE.alt }] },
 };
 
-const orgId = `${SITE}/#organization`;
 const areaServed = [
   { "@type": "City", name: "Dubai" },
   { "@type": "Country", name: "United Arab Emirates" },
 ];
 
 const blocks = [
-  {
-    "@context": "https://schema.org",
-    "@type": "ProfessionalService",
-    "@id": orgId,
-    name: "GS IT",
-    legalName: "Global Surf IT Infrastructure",
-    url: `${SITE}/`,
-    telephone: "+971 4 578 6518",
-    email: "hello@gs-it.ae",
-    address: {
-      "@type": "PostalAddress",
-      streetAddress: "901, SIT Tower, Dubai Silicon Oasis",
-      addressLocality: "Dubai",
-      addressRegion: "Dubai",
-      addressCountry: "AE",
-    },
-    areaServed,
-    sameAs: [
-      "https://www.linkedin.com/company/gsituae/",
-      "https://www.facebook.com/gsituae/",
-      "https://x.com/gsituae",
-      "https://www.youtube.com/channel/UCu6xx446e6CV8QnIcLX-Ewg",
-    ],
-  },
+  businessSchema("ProfessionalService"),
   {
     "@context": "https://schema.org",
     "@type": "Service",
@@ -69,7 +46,7 @@ const blocks = [
     url: URL,
     description:
       "Professional AV programming services covering control system programming, DSP configuration, custom touch panel interfaces, audio and video signal routing, meeting platform integration and existing AV system reprogramming.",
-    provider: { "@id": orgId },
+    provider: businessRef,
     areaServed,
     hasOfferCatalog: {
       "@type": "OfferCatalog",

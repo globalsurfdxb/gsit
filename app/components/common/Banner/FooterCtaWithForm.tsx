@@ -16,6 +16,7 @@ import RecaptchaCheckbox from "@/app/components/common/forms/RecaptchaCheckbox";
 import FieldError from "@/app/components/common/forms/FieldError";
 import { contactFieldForName, fieldErrorsFrom, type ContactField, type FormFieldErrors } from "@/app/lib/form-validation";
 import type { FormKey } from "@/app/types/formSubmission";
+import { toTitleCase } from "@/app/components/common/titleCase";
 
 export interface FeatureItem {
   backgroundImage: string;
@@ -72,6 +73,8 @@ interface ctaProps {
   extraAfterPoints?: boolean;
   /** White section, no photo: copy and a two-column checklist on the left, a bordered form card on the right */
   plain?: boolean;
+  /** Error messages float below the field instead of reserving a line under every field */
+  floatingErrors?: boolean;
 }
 
 const defaultUserOptions = ["1 - 10", "11 - 25", "26 - 50", "51 - 100", "100+"];
@@ -92,7 +95,7 @@ const defaultFields = (userOptions = defaultUserOptions): FormField[] => [
 
 const defaultForm: CallbackFormData = {
   title: "Request a Call Back",
-  subtitle: "Lets discuss your IT support needs",
+  subtitle: "Let's discuss your IT support needs",
   submitText: "Request Call Back",
 };
 
@@ -127,6 +130,7 @@ export default function FooterCtaWithForm({
   extra,
   extraAfterPoints = false,
   plain = false,
+  floatingErrors = false,
 }: ctaProps) {
   const [isMobile, setIsMobile] = useState(false);
   const fields = form ? form.fields ?? defaultFields(form.userOptions) : [];
@@ -211,14 +215,14 @@ export default function FooterCtaWithForm({
             >
               <div>
                 <FormTitle className="text-primary text-24  leading-[1.333] tracking-[-0.03em]">
-                  {form.title}
+                  {FormTitle === "h2" ? toTitleCase(form.title) : form.title}
                 </FormTitle>
                 <p className="mt-1 text-paragraph text-18 leading-[1.444]">
                   {form.subtitle}
                 </p>
               </div>
 
-              <div className="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-x-3 gap-y-4">
+              <div className={`mt-6 grid grid-cols-1 sm:grid-cols-2 gap-x-3 ${floatingErrors ? "gap-y-5" : "gap-y-4"}`}>
                 {fields.map((field) => {
                   const id = `cb-${field.name}`;
                   const value = values[field.name] ?? "";
@@ -228,7 +232,7 @@ export default function FooterCtaWithForm({
                   const errorField = mappedField && mappedField !== "company" ? mappedField as ContactField : null;
                   const errorId = `${id}-error`;
                   return (
-                    <div key={field.name} className={field.half ? "" : "sm:col-span-2"}>
+                    <div key={field.name} className={`${field.half ? "" : "sm:col-span-2"} ${floatingErrors ? "relative" : ""}`}>
                       <label htmlFor={id} className={labelClass}>
                         {label}
                       </label>
@@ -275,7 +279,7 @@ export default function FooterCtaWithForm({
                           className={fieldClass}
                         />
                       )}
-                      {errorField && <FieldError id={errorId} message={fieldErrors[errorField]} />}
+                      {errorField && <FieldError id={errorId} message={fieldErrors[errorField]} floating={floatingErrors} />}
                     </div>
                   );
                 })}

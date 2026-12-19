@@ -9,6 +9,7 @@ import RecaptchaCheckbox from "@/app/components/common/forms/RecaptchaCheckbox";
 import FieldError from "@/app/components/common/forms/FieldError";
 import { fieldErrorsFrom, type FormFieldErrors } from "@/app/lib/form-validation";
 
+import { toTitleCase } from "@/app/components/common/titleCase";
 export interface DemoFormData {
   endpoint: string;
   detailsLegend: string;
@@ -186,7 +187,7 @@ export default function DemoForm({ data }: { data: DemoFormData }) {
     <div className="grid min-w-0 grid-cols-1 gap-3 rounded-2xl border border-[#e3e8f0] bg-white p-[clamp(20px,3vw,36px)]">
       {status === "done" ? (
         <div ref={doneRef} tabIndex={-1} className="grid gap-2 px-2 py-6 outline-none">
-          <h2 className="text-[28px] font-normal text-primary">{data.successTitle}</h2>
+          <h2 className="text-[28px] font-normal text-primary">{toTitleCase(data.successTitle)}</h2>
           <p className="text-paragraph">{data.successText}</p>
         </div>
       ) : (

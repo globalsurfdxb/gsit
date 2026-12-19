@@ -190,6 +190,7 @@ export const FORM_REGISTRY: Record<FormKey, FormDefinition> = {
       if (path.includes("it-amc-dubai")) return "IT AMC callback (end of page)";
       if (path.includes("immersive-room")) return "Immersive room enquiry";
       if (path.includes("townhall")) return "Townhall enquiry";
+      if (path.includes("wireless-presentation")) return "Wireless presentation enquiry";
       return undefined;
     },
     summary: ["users", "roomType", "Timeline", "audience"],

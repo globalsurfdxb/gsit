@@ -168,7 +168,7 @@ export const fortiswitch224E: LogitechProductData = {
       },
       {
         question: "Which FortiSwitch 224E version should we choose?",
-        answer: "The 224E: data only. Fanless. The 224E-POE: poE+ on 12 ports, 180 W budget. We match the version to the devices you need to power.",
+        answer: "The 224E: data only. Fanless. The 224E-POE: PoE+ on 12 ports, 180 W budget. We match the version to the devices you need to power.",
       },
       {
         question: "Does the FortiSwitch 224E need a FortiGate?",

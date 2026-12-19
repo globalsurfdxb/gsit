@@ -28,8 +28,9 @@ interface CorebenefitsProps {
   data: ChecklistData;
   variant: "default" | "defaultBorder" | "subtitle" |"subtitleBorder"; 
   subtitleClass?:string;
+  compact?: boolean; // below lg: text cards fit their content instead of a fixed 280px height
 }
-function ChecklistCell({ item }: { item: ChecklistItem }) {
+function ChecklistCell({ item, compact = false }: { item: ChecklistItem; compact?: boolean }) {
   if (item.type === "image") {
     return (
       <div className="relative w-full h-full min-h-[280px] overflow-hidden">
@@ -39,7 +40,7 @@ function ChecklistCell({ item }: { item: ChecklistItem }) {
   }
 
   return (
-    <div className="p-4 lg:p-6 flex flex-col justify-between min-h-[280px] 2xl:min-h-[394px]">
+    <div className={`p-4 lg:p-6 flex flex-col justify-between ${compact ? "gap-6 lg:gap-0 lg:min-h-[280px]" : "min-h-[280px]"} 2xl:min-h-[394px]`}>
       <div className="flex justify-end">
         <LucideIcon
           name={item.icon}
@@ -58,7 +59,7 @@ function ChecklistCell({ item }: { item: ChecklistItem }) {
   );
 }
 
-export default function Corebenefits({ data,variant,subtitleClass }: CorebenefitsProps) {
+export default function Corebenefits({ data,variant,subtitleClass, compact = false }: CorebenefitsProps) {
   return (
     <section className="py-82 bg-white rounded-2xl">
       <div className="container">
@@ -80,7 +81,7 @@ export default function Corebenefits({ data,variant,subtitleClass }: Corebenefit
                 ${i < 4 ? "lg:border-b border-[#e2e2e2]" : ""}
               `}
             >
-              <ChecklistCell item={item} />
+              <ChecklistCell item={item} compact={compact} />
             </div>
           ))}
         </div>

@@ -3,7 +3,7 @@ import Index from "@/app/components/AvConsultingDesign/Index";
 import rawData from "@/app/components/AvConsultingDesign/data.json";
 import { fillPortfolio } from "@/app/components/common/fillPortfolio";
 import { SITE, canonicalUrl } from "@/app/components/common/site";
-import { contactData } from "@/app/components/common/data";
+import { businessSchema, businessRef } from "@/app/components/common/businessSchema";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
 
 // Same data the page renders ({years}-style tokens filled), so the schema matches what visitors see
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
     alternates: { canonical: canonicalUrl("/av-design-and-consulting") },
     title,
     description:
-        "GS IT delivers AV design and consulting for your AV environment in Dubai, with one accountable team from survey to handover. Get a free consultation.",
+        "GS IT provides AV design and consulting in Dubai, planning each AV environment around your spaces, users and existing IT. Book an AV consultation today.",
     openGraph: {
         type: "website",
         siteName: "GS IT",
@@ -40,37 +40,12 @@ export const metadata: Metadata = {
 };
 
 // LocalBusiness, Service and FAQPage, as in the SEO handoff. The FAQ comes from the visible FAQ, so the two cannot drift.
-const orgId = `${SITE}/#organization`;
 const areaServed = [
     { "@type": "City", name: "Dubai" },
     { "@type": "Country", name: "United Arab Emirates" },
 ];
 const jsonLd = [
-    {
-        "@context": "https://schema.org",
-        "@type": "LocalBusiness",
-        "@id": orgId,
-        name: "GS IT",
-        legalName: "Global Surf IT Infrastructure",
-        url: `${SITE}/`,
-        logo: `${SITE}/assets/images/logo.svg`,
-        telephone: contactData.phone,
-        email: contactData.email,
-        address: {
-            "@type": "PostalAddress",
-            streetAddress: "SIT Tower, Dubai Silicon Oasis",
-            addressLocality: "Dubai",
-            postalCode: "13653",
-            addressCountry: "AE",
-        },
-        areaServed,
-        sameAs: [
-            "https://twitter.com/gsituae",
-            "https://www.facebook.com/gsituae/",
-            "https://www.linkedin.com/company/gsituae/",
-            "https://www.instagram.com/gsituae/",
-        ],
-    },
+    businessSchema("LocalBusiness"),
     {
         "@context": "https://schema.org",
         "@type": "Service",
@@ -82,13 +57,7 @@ const jsonLd = [
         url: URL,
         description:
             "GS IT provides professional AV consulting and design services in Dubai, covering needs assessment, space evaluation, technology selection, AV system design, audio and video planning, control system planning, infrastructure and IT compatibility, and design documentation for implementation.",
-        provider: {
-            "@type": "LocalBusiness",
-            "@id": orgId,
-            name: "GS IT",
-            legalName: "Global Surf IT Infrastructure",
-            url: `${SITE}/`,
-        },
+        provider: businessRef,
         areaServed,
     },
     {

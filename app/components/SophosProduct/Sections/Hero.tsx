@@ -6,6 +6,7 @@ import CustomButton from "@/app/components/common/CustomButton";
 import { keepCaseWords } from "@/app/components/common/KeepCase";
 import Gallery, { type GalleryImage } from "./Gallery";
 
+import { toTitleCase } from "@/app/components/common/titleCase";
 export interface SophosHeroData {
   // brand: the blue vendor crumb; href only where the page exists
   crumbs: { label: string; href?: string; brand?: boolean }[];
@@ -96,7 +97,7 @@ export default function SophosHero({ data }: { data: SophosHeroData }) {
             </dl>
 
             <div className="mt-[22px]">
-              <h2 className="text-[17px] font-medium leading-[25.5px] text-[#111]">{data.summaryTitle}</h2>
+              <h2 className="text-[17px] font-medium leading-[25.5px] text-[#111]">{toTitleCase(data.summaryTitle)}</h2>
               <ul className="mt-3 grid list-none gap-2.5 p-0">
                 {data.summary.map((s) => (
                   <li key={s.label} className="grid grid-cols-[14px_1fr] gap-2.5 text-16 !leading-[1.35] text-paragraph">
