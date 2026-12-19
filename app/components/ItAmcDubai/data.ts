@@ -268,7 +268,7 @@ export const AMC_DOMAINS_DATA = {
 export const comparisonData = {
   header: {
     tag: "THE REAL COMPARISON",
-    heading: "One Contract,\nor Four Vendors and a Phone Tree.",
+    heading: "One Contract,\n or Four Vendors and a Phone Tree.",
     highlightLast: 4, // e.g., highlights "Phone Tree." or adjust as needed
     subhead:
       "What most Dubai businesses actually run today, next to what a 360° AMC replaces.",
@@ -362,7 +362,7 @@ export const comparisonData = {
   ] as ComparisonRow[],
   footers: {
     left: {
-      value: "2–3",
+      value: "",
       title: "The multi-vendor reality",
       description:
         "Separate contracts & invoices - gaps between vendors coordination fall on you.",
@@ -438,7 +438,7 @@ export const videoData = {
 };
 export const rightFitData = {
   tag: "The right fit",
-  heading: "Is This IT AMC Right for You?",
+  heading: "Is This IT AMC {{Right for You?}}",
   highlightLast: 3,
   subhead:
     "Our IT AMC support in Dubai is designed for specific business types and pain points. See if your situation matches before getting in touch. ",
