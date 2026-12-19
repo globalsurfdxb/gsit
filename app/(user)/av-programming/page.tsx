@@ -1,16 +1,15 @@
-import type { Metadata } from "next";
 import Index from "@/app/components/AvProgramming/Index";
-import { canonicalUrl } from "@/app/components/common/site";
+import { avProgrammingMetadata, avProgrammingJsonLd } from "@/app/components/AvProgramming/seo";
 
-export const metadata: Metadata = {
-    alternates: { canonical: canonicalUrl("/av-programming") },
-    title: "AV Programming in Dubai | GS IT",
-    description:
-        "GS IT provides comprehensive AV programming services in Dubai, ensuring seamless integration of audio, video, and control systems for all your meeting and presentation needs. Every room is tested before handover.",
-};
+export const metadata = avProgrammingMetadata;
 
 const page = async () => {
-    return <Index />;
+    return (
+        <>
+            <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: avProgrammingJsonLd() }} />
+            <Index />
+        </>
+    );
 };
 
 export default page;
