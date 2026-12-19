@@ -535,7 +535,7 @@ export const residentOnsiteEngineers: ManagedItPage = {
       },
       image: `${SITE}/assets/images/logo.svg`,
       telephone: contactData.phone,
-      email: "hello@gs-it.ae",
+      email: contactData.email,
       address: {
         "@type": "PostalAddress",
         streetAddress: "901, SIT Tower, Dubai Silicon Oasis",

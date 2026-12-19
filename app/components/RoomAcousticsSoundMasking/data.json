@@ -20,7 +20,7 @@
         "hoverScroll": true,
         "bgButton": "bg-white",
         "dark": false,
-        "href": "#contact"
+        "href": "/contact-it-services-dubai"
       }
     ],
     "points": [
@@ -326,9 +326,9 @@
     "tag": "",
     "heading": "Ready to Create a\nQuieter, More\nProductive Workspace?",
     "highlightLast": 8,
-    "description": "Get the right room acoustic and sound masking solution for your business with GS IT.",
-    "cta": "Get Consultation",
-    "ctaHref": "mailto:hello@gs-it.ae"
+    "description": "Get the right room acoustic and sound masking solution for your business with GS IT.", 
+     "cta": "{email}",
+    "ctaHref": "{email_href}"
   },
   "faqHeaderData": {
     "tag": "FAQs",
