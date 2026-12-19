@@ -58,7 +58,7 @@ const Banner = ({ text }: { text: string }) => {
   return (
     <>
       {before}
-      <span className="font-medium text-primary">priority-based SLA</span>
+      <span>priority-based SLA</span>
       {after}
     </>
   );
