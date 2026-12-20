@@ -331,7 +331,7 @@ export default function FooterCtaWithForm({
               <ul className="mt-7 grid max-w-[640px] grid-cols-1 gap-x-8 gap-y-6 md:grid-cols-2">
                 {data.points.map((item) => (
                   <li key={item} className="flex gap-4 text-18 text-paragraph">
-                    <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" strokeWidth="1.6" aria-hidden="true" className="h-8 w-8 shrink-0 text-primary">
+                    <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" strokeWidth="1.6" aria-hidden="true" className="h-6 w-6 lg:h-8 lg:w-8 shrink-0 text-primary">
                       <circle cx="16" cy="16" r="13" />
                       <path d="M10.5 16.5l3.5 3.5 7.5-8" />
                     </svg>

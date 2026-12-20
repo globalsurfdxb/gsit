@@ -125,8 +125,8 @@ export const managedItServicesDubai: ManagedItPage = {
       "Managed IT services in Dubai from GS IT go beyond support and maintenance. We take ownership of running your IT: 24/7 monitoring, managed security, Microsoft cloud, tested recovery and a dedicated vCIO, under one SLA and one fixed monthly fee.",
     buttons: [
        {
-        text: "See what full management adds",
-        href: "#amc-vs-managed",
+        text: "See what we cover", 
+        href: "#whats-included",
         outline: false,
       },
       { text: "Get a managed <uppercase>IT</uppercase> quote", href: "#get-started", outline: true } 

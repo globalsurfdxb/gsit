@@ -118,7 +118,7 @@ export interface ManagedItPage {
     heading: string;
     highlightLast: number;
     description: string;
-    buttons: (Link & { outline: boolean })[];
+    buttons: (Link & { outline: boolean; shortText?: string })[]; // shortText: shown when the full label would wrap
     points: { value: string; desc: string }[];
     image: Img; // desktop background
     mobileImage: Img;

@@ -15,7 +15,7 @@ export default function Footer() {
           {/* Left — logo, address, contact, social */}
           <div className="flex flex-col md:flex-row 2xl:flex-col md:justify-between   lg:gap-10.5  ">
             <div className="flex flex-col md:gap-8 ">
-            <Link href="/">
+            <Link href="/" className="w-fit">
               <Image
                 src={footerData.logo}
                 alt="GS.IT"
