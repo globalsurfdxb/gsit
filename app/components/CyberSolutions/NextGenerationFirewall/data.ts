@@ -17,9 +17,9 @@ export const nextGenerationFirewall: CyberSolutionPage = {
     ogLocale: "en_AE",
     ogTitle: "Next-Generation Firewall Solutions in Dubai | GS IT",
     ogDescription: "NGFW sizing, supply, configuration and rule migration for businesses in Dubai, including replacement of end-of-life firewalls.",
-    image: "/assets/images/cyber-security/next-generation-firewall-dubai-og.jpg",
-    imageWidth: 1200,
-    imageHeight: 630,
+    image: "/assets/images/cyber-security/next-generation-firewall-dubai-hero-mobile.jpeg",
+    imageWidth: 990,
+    imageHeight: 741,
     imageAlt: "Next-generation firewall solutions from GS IT in Dubai",
     twitterTitle: "Next-Generation Firewall Solutions in Dubai | GS IT",
     twitterDescription: "NGFW sizing, supply, configuration and rule migration for businesses in Dubai, including replacement of end-of-life firewalls.",
@@ -30,7 +30,7 @@ export const nextGenerationFirewall: CyberSolutionPage = {
     highlightLast: 3,
     description:
       "Protect your business network, users and connected systems with next-generation firewall solutions from GS IT. We assess your network, recommend the right firewall for it, and handle supply, licensing, installation, configuration and migration.",
-    keypoints: ["Firewall capacity matched to your users & internet speed", "Leading NGFW brands compared for your network", "Installation, migration & ongoing support"],
+    // keypoints: ["Firewall capacity matched to your users & internet speed", "Leading NGFW brands compared for your network", "Installation, migration & ongoing support"],
     buttons: [
       { text: "Request a Firewall Consultation", shortText: "Get a Consultation", href: QUOTE, outline: false },
       { text: `Call ${contactData.phone}`, href: contactData.phoneHref, outline: true, icon: "Phone" },
@@ -42,11 +42,12 @@ export const nextGenerationFirewall: CyberSolutionPage = {
       { value: "Planned Cutover", desc: "Old firewall on standby" },
     ],
     image: {
-      src: "/assets/images/cyber-security/next-generation-firewall-dubai-hero.webp",
+      src: "/assets/images/cyber-security/next-generation-firewall-dubai-hero.jpeg",
       alt: "Next-generation firewall shield protecting a Dubai business network",
       width: 1500,
       height: 934,
     },
+    mobileImage: "/assets/images/cyber-security/next-generation-firewall-dubai-hero-mobile.jpeg",
   },
   sections: [
     { type: "logos", label: "Trusted By", logos: CLIENT_LOGOS, small: true },
@@ -61,7 +62,7 @@ export const nextGenerationFirewall: CyberSolutionPage = {
       },
       layout: "five",
       tiles: [
-        { variant: "photo", image: "/assets/images/cyber-security/next-generation-firewall-services.webp", alt: "Next-gen firewall shield with AI threat prevention and data protection", title: "", dim: "", text: [] },
+        { variant: "photo", image: "/assets/images/cyber-security/next-generation-firewall-services.jpeg", alt: "Next-gen firewall shield with AI threat prevention and data protection", title: "", dim: "", text: [] },
         {
           variant: "light",
           icon: "Gauge",
@@ -334,7 +335,8 @@ export const nextGenerationFirewall: CyberSolutionPage = {
                 { label: "Forms", text: "PA-Series appliance, VM-Series virtual, CN-Series container & Cloud NGFW" },
                 { label: "Security subscriptions", text: "Cloud-Delivered Security Services added by subscription, such as Advanced Threat Prevention, Advanced URL Filtering and Advanced WildFire" },
                 { label: "Often a fit when", text: "Offices, data centre and cloud firewalls managed from one platform", blue: true },
-              ],
+              ], 
+              button: { text: "Palo Alto Partner", href: "/palo-alto-networks-partner-dubai" },
             },
             {
               logo: partnerLogo("cisco-logo.svg", "Cisco logo"),
@@ -404,12 +406,12 @@ export const nextGenerationFirewall: CyberSolutionPage = {
         subhead: "An NGFW protects your offices and users. Cloud workloads, web apps and AI apps each have a dedicated page.",
       },
       label: "Which type of firewall protects what",
-      columns: ["Firewall type", "Protects", "You might say"],
+      columns: ["Firewall type", "Protects", "Choose this if"],
       rows: [
-        { label: "Next-generation firewall", cells: ["Office networks, users & the internet edge", "“We need to protect our offices and staff.”"] },
-        { label: "Cloud firewall", href: "/cloud-firewall", cells: ["Cloud networks & workloads", "“Our servers moved to the cloud.”"] },
-        { label: "Web application firewall", href: "/web-application-firewall-dubai", cells: ["Websites, web apps & APIs", "“We host a portal or online store.”"] },
-        { label: "AI application security", href: "/ai-application-security-dubai", cells: ["AI apps, chatbots & agents", "“We are launching an AI assistant.”"] },
+        { label: "Next-generation firewall", cells: ["Office networks, users & the internet edge", "“You need to protect your offices and staff”"] },
+        { label: "Cloud firewall", href: "/cloud-firewall", cells: ["Cloud networks & workloads", "“Your servers have moved to the cloud”"] },
+        { label: "Web application firewall", href: "/web-application-firewall-dubai", cells: ["Websites, web apps & APIs", "“You run a portal, online store or public API”"] },
+        { label: "AI application security", href: "/ai-application-security-dubai", cells: ["AI apps, chatbots & agents", "“You're launching an AI assistant or agent”"] },
       ],
       after: [
         {
@@ -639,9 +641,9 @@ export const nextGenerationFirewall: CyberSolutionPage = {
       },
       primaryImageOfPage: {
         "@type": "ImageObject",
-        url: `${SITE}/assets/images/cyber-security/next-generation-firewall-dubai-og.jpg`,
-        width: 1200,
-        height: 630
+        url: `${SITE}/assets/images/cyber-security/next-generation-firewall-dubai-hero-mobile.jpeg`,
+        width: 990,
+        height: 741
       },
       breadcrumb: {
         "@id": `${SITE}/next-generation-firewall#breadcrumb`
@@ -683,7 +685,7 @@ export const nextGenerationFirewall: CyberSolutionPage = {
       serviceType: "Next-generation firewall (NGFW) sizing, supply, configuration, migration and support",
       description: "Assessment and sizing, supply and licensing, installation, configuration and rule migration, and ongoing support for next-generation firewalls for businesses in Dubai.",
       url: `${SITE}/next-generation-firewall`,
-      image: `${SITE}/assets/images/cyber-security/next-generation-firewall-dubai-og.jpg`,
+      image: `${SITE}/assets/images/cyber-security/next-generation-firewall-dubai-hero-mobile.jpeg`,
       provider: {
         "@id": `${SITE}/#organization`
       },

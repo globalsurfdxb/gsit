@@ -173,7 +173,7 @@ export const page: MicrosoftPageData = {
             },
             enquire: {
               text: "Ask about it",
-              href: "#enq=quote&model=File+servers+and+NAS&src=Product%3A+File+servers+and+NAS"
+              href: "#enq=migrate&model=File+server+or+NAS&src=Product%3A+File+servers+and+NAS"
             }
           },
           {
@@ -194,7 +194,7 @@ export const page: MicrosoftPageData = {
             },
             enquire: {
               text: "Ask about it",
-              href: "#enq=quote&model=Box%2C+Dropbox%2C+Google+Drive+and+Egnyte&src=Product%3A+Box%2C+Dropbox%2C+Google+Drive+and+Egnyte"
+              href: "#enq=migrate&model=Box%2C+Dropbox%2C+Google+Drive+and+Egnyte&src=Product%3A+Box%2C+Dropbox%2C+Google+Drive+and+Egnyte"
             }
           },
           {
@@ -214,7 +214,7 @@ export const page: MicrosoftPageData = {
             },
             enquire: {
               text: "Ask about it",
-              href: "#enq=quote&model=SharePoint+Server&src=Product%3A+SharePoint+Server"
+              href: "#enq=migrate&model=SharePoint+Server&src=Product%3A+SharePoint+Server"
             }
           },
           {
@@ -235,7 +235,7 @@ export const page: MicrosoftPageData = {
             },
             enquire: {
               text: "Ask about it",
-              href: "#enq=quote&model=Information+architecture&src=Product%3A+Information+architecture"
+              href: "#enq=migrate&model=Information+architecture&src=Product%3A+Information+architecture"
             }
           }
         ]
@@ -401,14 +401,6 @@ export const page: MicrosoftPageData = {
         modelField: "source"
       },
       {
-        value: "quote",
-        label: "Quote",
-        title: "Request a migration quote",
-        pickName: "Quote",
-        doneName: "quote",
-        modelField: "source"
-      },
-      {
         value: "review",
         label: "Assessment",
         title: "Request a migration assessment",
@@ -424,7 +416,6 @@ export const page: MicrosoftPageData = {
         type: "select",
         show: [
           "migrate",
-          "quote",
           "review"
         ],
         full: true,
@@ -445,7 +436,6 @@ export const page: MicrosoftPageData = {
         type: "select",
         show: [
           "migrate",
-          "quote",
           "review"
         ],
         empty: "Select",
@@ -463,7 +453,6 @@ export const page: MicrosoftPageData = {
         type: "select",
         show: [
           "migrate",
-          "quote",
           "review"
         ],
         empty: "Select",
@@ -480,8 +469,7 @@ export const page: MicrosoftPageData = {
         label: "Target completion date",
         type: "month",
         show: [
-          "migrate",
-          "quote"
+          "migrate"
         ]
       }
     ],

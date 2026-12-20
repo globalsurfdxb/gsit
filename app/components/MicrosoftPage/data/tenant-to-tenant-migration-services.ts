@@ -172,7 +172,7 @@ export const page: MicrosoftPageData = {
             },
             enquire: {
               text: "Ask about it",
-              href: "#enq=quote&model=Mailboxes&src=Product%3A+Mailboxes"
+              href: "#enq=migrate&model=Mailboxes&src=Product%3A+Mailboxes"
             }
           },
           {
@@ -192,7 +192,7 @@ export const page: MicrosoftPageData = {
             },
             enquire: {
               text: "Ask about it",
-              href: "#enq=quote&model=OneDrive&src=Product%3A+OneDrive"
+              href: "#enq=migrate&model=OneDrive&src=Product%3A+OneDrive"
             }
           },
           {
@@ -213,7 +213,7 @@ export const page: MicrosoftPageData = {
             },
             enquire: {
               text: "Ask about it",
-              href: "#enq=quote&model=Teams+and+SharePoint+sites&src=Product%3A+Teams+and+SharePoint+sites"
+              href: "#enq=migrate&model=Teams+and+SharePoint+sites&src=Product%3A+Teams+and+SharePoint+sites"
             }
           },
           {
@@ -233,7 +233,7 @@ export const page: MicrosoftPageData = {
             },
             enquire: {
               text: "Ask about it",
-              href: "#enq=quote&model=Domains+and+identities&src=Product%3A+Domains+and+identities"
+              href: "#enq=migrate&model=Domains+and+identities&src=Product%3A+Domains+and+identities"
             }
           },
           {
@@ -253,7 +253,7 @@ export const page: MicrosoftPageData = {
             },
             enquire: {
               text: "Ask about it",
-              href: "#enq=quote&model=Devices+and+apps&src=Product%3A+Devices+and+apps"
+              href: "#enq=migrate&model=Devices+and+apps&src=Product%3A+Devices+and+apps"
             }
           }
         ]
@@ -435,14 +435,6 @@ export const page: MicrosoftPageData = {
         modelField: "source"
       },
       {
-        value: "quote",
-        label: "Quote",
-        title: "Request a migration quote",
-        pickName: "Quote",
-        doneName: "quote",
-        modelField: "source"
-      },
-      {
         value: "review",
         label: "Assessment",
         title: "Request a migration assessment",
@@ -458,7 +450,6 @@ export const page: MicrosoftPageData = {
         type: "select",
         show: [
           "migrate",
-          "quote",
           "review"
         ],
         full: true,
@@ -475,7 +466,6 @@ export const page: MicrosoftPageData = {
         type: "select",
         show: [
           "migrate",
-          "quote",
           "review"
         ],
         empty: "Select",
@@ -493,7 +483,6 @@ export const page: MicrosoftPageData = {
         type: "select",
         show: [
           "migrate",
-          "quote",
           "review"
         ],
         empty: "Select",
@@ -510,8 +499,7 @@ export const page: MicrosoftPageData = {
         label: "Target completion date",
         type: "month",
         show: [
-          "migrate",
-          "quote"
+          "migrate"
         ]
       }
     ],

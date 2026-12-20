@@ -46,9 +46,9 @@
   },
   "overviewData": {
     "tag": "Installation & Integration",
-    "heading": "Physical Setup & Programming\nDelivered as One AV Project",
+    "heading": "Physical Setup & Configuration\nDelivered as One AV Project",
     "highlightLast": 5,
-    "subhead": "Reliable meeting spaces depend on careful fitting and accurate programming of the equipment. GS IT delivers both, so your rooms are ready for everyday use at handover.",
+    "subhead": "Reliable meeting spaces depend on careful fitting and accurate integration of the equipment. GS IT delivers both, so your rooms are ready for everyday use at handover.",
     "layout": "five",
     "data": [
       {
@@ -56,7 +56,7 @@
         "title": "One Partner for Both",
         "dim": "From Wall Backing to One-Touch Meetings",
         "text": [
-          "Our installation and AV programming teams work on one project plan, so responsibility stays with GS IT from mounting the screen to configuring it."
+          "Our installation and AV integration teams work on one project plan, so responsibility stays with GS IT from mounting the screen to configuring it."
         ]
       },
       {
@@ -95,7 +95,7 @@
   },
   "installationData": {
     "tag": "AV Installation",
-    "heading": "Equipment, Mounts & Cabling\nFitted Into Your Interior",
+    "heading": "Equipment, Mounts & Cabling\nFitted into Your Interior",
     "highlightLast": 3,
     "subhead": "Well-installed AV blends into the room, with the right mounts and structural backing, accurate ceiling and joinery cutouts, concealed cable routes and a clean finish, coordinated with your interior and fit-out teams.",
     "groups": [
@@ -180,7 +180,7 @@
     "tag": "AV Integration",
     "heading": "Connecting Every Device\nas One System",
     "highlightLast": 4,
-    "subhead": "Once equipment is in place, our AV programming team connects and configures it, covering signal routing, audio processing, touch panel control and the way the room joins your meetings and network.",
+    "subhead": "Once equipment is in place, our AV integration team connects and configures it, covering signal routing, audio processing, touch panel control and the way the room joins your meetings and network.",
     "groups": [
       {
         "label": "Signal Routing & Switching",
@@ -220,8 +220,8 @@
         "label": "Control & User Experience",
         "items": [
           {
-            "title": "Control System Programming",
-            "text": "Touch panels and keypads programmed to manage displays, sources, audio and meetings."
+            "title": "Control System Setup",
+            "text": "Touch panels and keypads configured to manage displays, sources, audio and meetings."
           },
           {
             "title": "One-Touch Meetings",
@@ -253,7 +253,7 @@
     ],
     "note": {
       "title": "Already have equipment installed?",
-      "text": "We can integrate or reprogram an existing setup: add video conferencing, replace a failing control system or bring several rooms onto one consistent interface.",
+      "text": "We can integrate or reconfigure an existing setup: add video conferencing, replace a failing control system or bring several rooms onto one consistent interface.",
       "button": {
         "text": "Ask about integrating existing AV",
         "href": "#enq=upgrade&src=Integration%3A+existing+equipment"
@@ -261,7 +261,7 @@
     }
   },
   "useCasesData": {
-    "tag": "PLAN YOUR SPACE",
+    "tag": "Plan Your Space",
     "heading": "AV Installation & Integration\nfor Different Environments",
     "highlightLast": 3,
     "subhead": "Each space is installed and integrated around its size, equipment, connectivity and the way teams use it. Pick a space to start your request.",
@@ -302,7 +302,7 @@
   },
   "processData": {
     "tag": "How We Work",
-    "heading": "AV Installation & Integration\nFrom Site to Handover",
+    "heading": "AV Installation & Integration\nfrom Site to Handover",
     "highlightLast": 4,
     "subhead": "Work is sequenced with your fit-out so rooms stay on track and disruption to your staff stays low. You can review the output of each stage before the next one begins.",
     "outputLabel": "Output",
@@ -328,8 +328,8 @@
         "output": "Tested cabling"
       },
       {
-        "title": "Integration & Programming",
-        "text": "Programming brings routing, audio processing, control and platform settings together, configured by our AV team for the whole room.",
+        "title": "System Integration",
+        "text": "Integration brings routing, audio processing, control and platform settings together, configured by our AV team for the whole room.",
         "output": "One working system"
       },
       {
@@ -360,7 +360,7 @@
       {
         "title": "Start to Finish",
         "kicker": "Dedicated Teams for Each Stage",
-        "text": "Installation, AV programming and audio work handled by specialist teams, managed as one project from site survey to handover."
+        "text": "Installation, AV integration and audio work handled by specialist teams, managed as one project from site survey to handover."
       },
       {
         "title": "After Handover",
@@ -370,7 +370,7 @@
     ],
     "certs": {
       "title": "Certifications & Partnerships",
-      "text": "Credentials held across our AV installation, programming and audio teams.",
+      "text": "Credentials held by our engineers across AV installation, programming and audio systems.",
       "logos": [
         {
           "src": "/assets/images/av-consulting-design/partner5.svg",
@@ -406,7 +406,7 @@
     "faqData": [
       {
         "question": "What is the difference between AV installation and AV integration?",
-        "answer": "AV installation is the physical side of the project, and AV integration is the programming that makes the equipment work together. Installers mount displays, speakers, cameras and microphones, carry out the interior modifications they need, and run and terminate the cabling. Our integration team configures signal routing, audio processing, control and the connection to your meeting platform and network."
+        "answer": "AV installation is the physical side of the project, and AV integration is the setup that makes the equipment work together. Installers mount displays, speakers, cameras and microphones, carry out the interior modifications they need, and run and terminate the cabling. Our integration team configures signal routing, audio processing, control and the connection to your meeting platform and network."
       },
       {
         "question": "What does AV installation include?",
@@ -422,11 +422,11 @@
       },
       {
         "question": "What does AV integration include?",
-        "answer": "AV integration includes signal routing and switching, audio processing and microphone tuning, and control system programming, so the room runs as one system. Room scheduling panels are linked to your calendar, and meeting platform and network settings are configured with your IT team."
+        "answer": "AV integration includes signal routing and switching, audio processing and microphone tuning, and control system setup, so the room runs as one system. Room scheduling panels are linked to your calendar, and meeting platform and network settings are configured with your IT team."
       },
       {
         "question": "Can you integrate our existing AV equipment?",
-        "answer": "Yes, where device compatibility, connections and infrastructure support it. We review what you have, then integrate, reprogram or replace only what is needed."
+        "answer": "Yes, where device compatibility, connections and infrastructure support it. We review what you have, then integrate, reconfigure or replace only what is needed."
       },
       {
         "question": "Will the AV system work with our network and IT policies?",
@@ -456,7 +456,7 @@
       },
       {
         "question": "What affects the cost of AV installation and integration?",
-        "answer": "Cost depends on equipment selection, room size, mounting and interior modification requirements, cabling, system complexity, programming and overall scope. When comparing audiovisual integration companies in Dubai, check what each proposal covers as well as their experience with the rooms and systems you need. Share your requirements to receive a detailed proposal."
+        "answer": "Cost depends on equipment selection, room size, mounting and interior modification requirements, cabling, system complexity, integration and overall scope. When comparing audiovisual integration companies in Dubai, check what each proposal covers as well as their experience with the rooms and systems you need. Share your requirements to receive a detailed proposal."
       }
     ]
   },

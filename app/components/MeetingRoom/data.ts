@@ -605,9 +605,9 @@ export const offersData = {
     },
     {
       image: "/assets/images/meetingroom/mr6.jpeg",
-      titleLine1: "Projectors &",
-      titleLine2: "Large-Format Displays",
-      description: "Short-throw and standard projection with motorized screens for training rooms.",
+      titleLine1: "Room Acoustics & ",
+      titleLine2: "Sound Masking Solutions",
+      description: "Acoustic treatment and speech-privacy masking tuned for clearer calls and confidential meetings.",
       highlighted: false,
       href: "",
       

@@ -1,5 +1,5 @@
 {
-  "bannerData": { 
+  "bannerData": {
     "tag": "CCTV solutions provider · Dubai",
     "heading": "CCTV Company in Dubai\n Designed around your site.",
     "highlightLast": 4,
@@ -390,27 +390,39 @@
     "types": [
       {
         "title": "Bullet",
-        "description": "Entrances, facades, car parks"
+        "description": "Entrances, facades, car parks",
+        "image": "/assets/images/cctv-solutions/bullet.webp",
+        "width": 86
       },
       {
         "title": "Dome",
-        "description": "Lobbies, corridors, offices"
+        "description": "Lobbies, corridors, offices",
+        "image": "/assets/images/cctv-solutions/dome.webp",
+        "width": 74
       },
       {
         "title": "PTZ",
-        "description": "Yards and large open areas"
+        "description": "Yards and large open areas",
+        "image": "/assets/images/cctv-solutions/ptz.webp",
+        "width": 65
       },
       {
         "title": "ANPR",
-        "description": "Gates, barriers, basements"
+        "description": "Gates, barriers, basements",
+        "image": "/assets/images/cctv-solutions/anpr.webp",
+        "width": 116
       },
       {
         "title": "Thermal",
-        "description": "Perimeters and unlit areas"
+        "description": "Perimeters and unlit areas",
+        "image": "/assets/images/cctv-solutions/thermal.webp",
+        "width": 120
       },
       {
         "title": "Fisheye & multi-sensor",
-        "description": "Retail floors, halls, junctions"
+        "description": "Retail floors, halls, junctions",
+        "image": "/assets/images/cctv-solutions/fisheye.webp",
+        "width": 96
       }
     ],
     "detail": {
@@ -520,7 +532,7 @@
         {
           "name": "Axis Communications",
           "logo": "/assets/images/cctv-solutions/partners/partner-axis.svg"
-        }, 
+        },
         {
           "name": "Bosch",
           "logo": "/assets/images/cctv-solutions/partners/partner-bosch.svg"

@@ -7,7 +7,7 @@ import FaqSection from "@/app/components/common/Faq/FaqSection";
 import { TrustedbyData, testimonialsData } from "@/app/components/common/data";
 import { fillPortfolio } from "@/app/components/common/fillPortfolio";
 import EnvironmentTabs, { type EnvironmentData } from "./sections/EnvironmentTabs";
-import CameraRange, { type CameraRangeData } from "./sections/CameraRange";
+import CameraRow, { type CameraRowData } from "./sections/CameraRow";
 import BeyondCamera, { type BeyondCameraData } from "./sections/BeyondCamera";
 import SecurityPrivacy, { type SecurityPrivacyData } from "./sections/SecurityPrivacy";
 import SiraBand, { type SiraBandData } from "./sections/SiraBand";
@@ -54,7 +54,7 @@ const Index = () => (
       </div>
     </SixFeaturesGrid>
     <EnvironmentTabs data={data.environmentData as EnvironmentData} />
-    <CameraRange data={data.cameraRange as CameraRangeData} />
+    <CameraRow data={data.cameraRange as CameraRowData} />
     <BeyondCamera data={data.beyondCamera as BeyondCameraData} />
     <SecurityPrivacy data={data.securityPrivacy as SecurityPrivacyData} />
     <SiraBand data={data.siraBand as SiraBandData} />
