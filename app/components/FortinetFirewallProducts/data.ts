@@ -9,6 +9,7 @@ import { enquiryHref as enq, type EnquiryTabsData } from "@/app/components/commo
 // Generated from 01-FortiGate-Firewalls/fortinet-firewall-products.html (Fortinet pages pack)
 
 const BANNER = `${FG_IMG}/fortigate-category-hero.webp`;
+const MOB_BANNER = `${FG_IMG}/fortinet-firewall-products-mob-banner.jpeg`;
 export const CONTACT_URL = "/contact-it-services-dubai";
 
 const store = (slug: string) => `${FG_STORE}/${slug}`;
@@ -24,7 +25,7 @@ export const seo = {
   ogTitle: "Fortinet FortiGate Firewalls in Dubai | GS IT",
   ogDescription:
     "Compare current FortiGate firewall models from branch to data centre, supplied, installed and supported by GS IT in Dubai.",
-  image: BANNER,
+  image: MOB_BANNER, // Share image: the page's mobile banner
 };
 
 export const bannerData = {
@@ -40,7 +41,7 @@ export const bannerData = {
   description:
     "Current FortiGate next-generation firewalls, from a small office to a data centre. GS IT sizes each model to the traffic you need to inspect, then installs, licenses and supports it.",
   backgroundImage: BANNER,
-  mobbanner: BANNER,
+  mobbanner: MOB_BANNER,
   buttons: [
     { text: "Explore firewalls", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#catalogue" },
     outline("Get a quote", enq("quote", { src: "Hero: Get a quote" })),

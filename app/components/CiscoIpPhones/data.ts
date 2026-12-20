@@ -5,6 +5,8 @@ import { IP_PHONE_IMG, IP_PHONE_STORE } from "@/app/components/CiscoProduct/prod
 // Generated from cisco-ip-phones.html (Cisco pages dev pack)
 
 const BANNER = `${IP_PHONE_IMG}/cisco-desk-phone-9871-with-its-action-button.webp`;
+const MOB_BANNER = `${IP_PHONE_IMG}/cisco-ip-phones-mob-banner.jpeg`;
+const CTA_BANNER = `${IP_PHONE_IMG}/cisco-ip-phones-cta-banner.webp`;
 export const CONTACT_URL = "/contact-it-services-dubai";
 
 export const seo = {
@@ -13,7 +15,7 @@ export const seo = {
   ogTitle: "Cisco IP Phones in Dubai | GS IT",
   ogDescription:
     "Cisco desk, wireless and DECT phones for Webex Calling and CUCM, supplied, configured and supported by GS IT across the UAE.",
-  image: BANNER,
+  image: MOB_BANNER, // Share image: the page's mobile banner
 };
 
 export const bannerData = {
@@ -28,7 +30,7 @@ export const bannerData = {
   description:
     "Cisco desk, wireless and DECT phones for Webex Calling and Cisco Unified Communications Manager. GS IT supplies, configures and supports them, so every desk, ward and shop floor is ready to call.",
   backgroundImage: BANNER,
-  mobbanner: BANNER,
+  mobbanner: MOB_BANNER,
   buttons: [
     { text: "Explore phones", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#catalogue" },
     { text: "Get a quote", icon: "", bgButton: "bg-white", dark: false, href: CONTACT_URL },
@@ -279,7 +281,7 @@ export const ctaData = {
   tag: "Get started",
   heading: "Plan your phone system\n with a collaboration specialist",
   highlightLast: 4,
-  image: BANNER,
+  image: CTA_BANNER,
   steps: [
     "Tell us your users, sites and current phone system.",
     "We review your network and call platform, then recommend phones and licences.",

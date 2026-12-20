@@ -28,7 +28,7 @@ export const bannerData = {
   description:
     "HP Poly video conferencing systems for every room size in Dubai and across the UAE: Studio X and Studio V video bars, modular systems for boardrooms, and the cameras, microphones and controllers around them. GS IT supplies, installs and supports the full range, and demos it in your own room before you buy.",
   backgroundImage: `${IMG}/hp-poly-video-conferencing-hero.webp`,
-  mobbanner: `${IMG}/hp-poly-video-conferencing-hero.webp`,
+  mobbanner: `${IMG}/hp-poly-video-conferencing-mob-banner.jpeg`,
   buttons: [
     { text: "Explore products", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#catalogue" },
     { text: "Contact us", icon: "", bgButton: "bg-white", dark: false, href: CONTACT_URL },
@@ -214,6 +214,7 @@ export const ctaData = {
   tag: "Get started",
   heading: "Book an HP Poly demo\n in your own meeting room",
   highlightLast: 5,
+  image: `${IMG}/hp-poly-video-conferencing-cta-banner.webp`,
   steps: [
     "Tell us how many rooms you have and how they are used.",
     "We bring a working system and demo it on your Teams or Zoom account.",

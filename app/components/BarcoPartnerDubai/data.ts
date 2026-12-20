@@ -19,7 +19,7 @@ export const bannerData = {
   description:
     "GS IT supplies, installs and supports Barco ClickShare wireless meeting room solutions across the UAE. We demonstrate the system in your own meeting room, recommend the right model for each space, and supply units only after you approve.",
   backgroundImage: `${CDN}/barco.jpg`,
-  mobbanner: `${CDN}/barco.jpg`,
+  mobbanner: `${CDN}/barco-mob-banner.jpeg`,
   buttons: [
     { text: "Book demo", icon: "ArrowRight", bgButton: "bg-primary", dark: true, href: DEMO_URL },
     { text: "Contact us", icon: "", bgButton: "bg-white", dark: false, href: "/contact-it-services-dubai" },
@@ -301,7 +301,7 @@ export const ctaData = {
   tag: "Get started",
   heading: "Book a ClickShare Demo\nin Your Own Meeting Room",
   highlightLast: 5,
-  image: `${CDN}/conf1.jpeg`,
+  image: `${CDN}/barco-cta-banner.jpeg`,
   steps: [
     "Tell us how many rooms you have and how they are used.",
     "We bring a working unit and demo it on your laptops.",

@@ -16,7 +16,16 @@ export const metadata: Metadata = {
         url: URL,
         title: seo.title,
         description: seo.description,
-        images: [`${SITE}${seo.image}`],
+        images: [
+            {
+                url: `${SITE}${seo.ogImage}`,
+                secureUrl: `${SITE}${seo.ogImage}`,
+                type: "image/jpeg",
+                width: 920,
+                height: 765,
+                alt: "Team meeting in front of a wall-mounted Clevertouch interactive display",
+            },
+        ],
     },
     twitter: { card: "summary_large_image" },
 };

@@ -18,8 +18,8 @@ export const cx50Data: BarcoProductData = {
     highlightLast: 4,
     description:
       "The CX-50 Gen 2 is Barco's top ClickShare Conference model. It drives two displays, adds a wired room dock, and switches between an installed Teams or Zoom Room system and bring-your-own-meeting.",
-    backgroundImage: `${CDN}/cx-50.jpg`,
-    mobbanner: `${CDN}/cx-50.jpg`,
+    backgroundImage: `${CDN}/cx-50-banner.jpeg`,
+    mobbanner: `${CDN}/cx-50-mob-banner.jpeg`,
     buttons: [
       { text: "Book demo", icon: "ArrowRight", bgButton: "bg-primary", dark: true, href: '' },
       { text: "Contact us", icon: "", bgButton: "bg-white", dark: false, href: "/contact-it-services-dubai" },
@@ -158,7 +158,7 @@ export const cx50Data: BarcoProductData = {
     tag: "Get started",
     heading: "Book a CX-50 Gen 2 demo\nin your own meeting room",
     highlightLast: 5,
-    image: `${CDN}/cx-50.jpg`,
+    image: `${CDN}/cx-50-cta.jpeg`,
     steps: [
       "Tell us how many rooms and how they are used.",
       "We bring a working unit and demo it on your laptops.",

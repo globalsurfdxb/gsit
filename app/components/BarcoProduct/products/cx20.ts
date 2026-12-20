@@ -18,8 +18,8 @@ export const cx20Data: BarcoProductData = {
     highlightLast: 5,
     description:
       "The CX-20 turns a huddle space or small room into a video meeting room. Plug in the Button, and your laptop's Teams, Zoom or Webex call runs on the room camera, microphones and display.",
-    backgroundImage: `${CDN}/cx-20.jpg`,
-    mobbanner: `${CDN}/cx-20.jpg`,
+    backgroundImage: `${CDN}/cx-20-banner.jpeg`,
+    mobbanner: `${CDN}/cx-20-mob-banner.jpeg`,
     buttons: [
       { text: "Book demo", icon: "ArrowRight", bgButton: "bg-primary", dark: true, href: '' },
       { text: "Contact us", icon: "", bgButton: "bg-white", dark: false, href: "/contact-it-services-dubai" },
@@ -157,7 +157,7 @@ export const cx20Data: BarcoProductData = {
     tag: "Get started",
     heading: "Book a CX-20 demo\nin your own meeting room",
     highlightLast: 5,
-    image: `${CDN}/cx-20.jpg`,
+    image: `${CDN}/cx-20-cta.jpeg`,
     steps: [
       "Tell us how many rooms and how they are used.",
       "We bring a working unit and demo it on your laptops.",
