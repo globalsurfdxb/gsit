@@ -533,7 +533,7 @@ export default function BannerMain({
 
                   {bannerData.points && bannerData.points.length > 1 && (
                     <div className="mt-52">
-                      <div className="w-full grid grid-cols-2  lg:flex gap-4  xl:gap-7  3xl:gap-10.5">
+                      <div className="w-full grid grid-cols-2  xl:flex gap-4  xl:gap-7  3xl:gap-10.5">
                         {bannerData.points?.map((point, i) => (
                           <div key={i} className={`${classpointdes} lg:flex-1`}>
                             <p

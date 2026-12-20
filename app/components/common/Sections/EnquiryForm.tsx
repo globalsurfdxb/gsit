@@ -9,6 +9,7 @@ import { submitFormElement } from "@/app/lib/form-submissions";
 import SendingText from "@/app/components/common/forms/SendingText";
 import RecaptchaCheckbox from "@/app/components/common/forms/RecaptchaCheckbox";
 import FieldError from "@/app/components/common/forms/FieldError";
+import { inputFilterFor } from "@/app/components/common/forms/inputFilters";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import {
   contactFieldForName,
@@ -155,6 +156,7 @@ export default function EnquiryForm({ data }: { data: EnquiryDataType }) {
                         required={required}
                         aria-invalid={Boolean(errorKey && fieldErrors[errorKey])}
                         aria-describedby={errorKey ? fieldErrorId : undefined}
+                        onInput={inputFilterFor(f.name, f.type)}
                         onChange={() => {
                           if (errorKey) setFieldErrors((current) => ({ ...current, [errorKey]: undefined }));
                           setStatus("idle");

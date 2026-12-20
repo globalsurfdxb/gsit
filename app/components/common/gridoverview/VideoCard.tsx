@@ -6,8 +6,9 @@ import Image from "next/image";
 interface VideoCardProps {
   thumbnail: string;
   mobthumbnail?: string;
-  videoUrl: string;
+  videoUrl: string; // video file, or a https://www.youtube.com/embed/<id> link for the YouTube player
   label?: string;
+  alt?: string; // thumbnail alt text (default: the label, or "Meeting room walkthrough")
   className?: string;
 }
 
@@ -16,16 +17,28 @@ export default function VideoCard({
   mobthumbnail,
   videoUrl,
   label,
+  alt,
   className = "",
 }: VideoCardProps) {
   const [isPlaying, setIsPlaying] = useState(false);
   const [muted, setMuted] = useState(true);
+  const isYouTube = videoUrl.startsWith("https://www.youtube.com/embed/");
+  const thumbAlt = alt ?? label ?? "Meeting room walkthrough";
 
   return (
     <div
   className={`relative overflow-hidden rounded-2xl bg-black aspect-video md:aspect-auto md:min-h-[280px] md:min-h-[380px] border-6 border-[#E6E6E6] lg:shadow-[0px_16px_24px_0px_#114A9F24] ${className}`}
 >
-     {isPlaying ? (
+     {isPlaying && isYouTube ? (
+  <iframe
+    src={`${videoUrl}?autoplay=1&playsinline=1&rel=0`}
+    title={label ?? thumbAlt}
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    referrerPolicy="strict-origin-when-cross-origin"
+    allowFullScreen
+    className="absolute inset-0 w-full h-full border-0 bg-black"
+  />
+) : isPlaying ? (
   <video
     src={videoUrl}
     controls
@@ -45,7 +58,7 @@ export default function VideoCard({
           {/* Desktop thumbnail */}
           <Image
             src={thumbnail}
-            alt={label ?? "Meeting room walkthrough"}
+            alt={thumbAlt}
             fill
             sizes="(max-width: 640px) 0px, (min-width: 1024px) 33vw, 100vw"
             className={`object-cover ${mobthumbnail ? "hidden sm:block" : ""}`}
@@ -56,7 +69,7 @@ export default function VideoCard({
           {mobthumbnail && (
             <Image
               src={mobthumbnail}
-              alt={label ?? "Meeting room walkthrough"}
+              alt={thumbAlt}
               fill
               sizes="(max-width: 640px) 100vw, 0px"
               className="object-cover sm:hidden"

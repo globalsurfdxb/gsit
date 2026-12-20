@@ -8,6 +8,7 @@ import SendingText from "@/app/components/common/forms/SendingText";
 import FormSelect, { focusFirstInvalid } from "@/app/components/common/forms/FormSelect";
 import RecaptchaCheckbox from "@/app/components/common/forms/RecaptchaCheckbox";
 import FieldError from "@/app/components/common/forms/FieldError";
+import { inputFilterFor } from "@/app/components/common/forms/inputFilters";
 import { fieldErrorsFrom, validateNumberControls, type FormFieldErrors } from "@/app/lib/form-validation";
 import type { RequestFormData } from "./data";
 
@@ -287,6 +288,7 @@ export default function RequestForm({ data }: { data: RequestFormData }) {
                 placeholder={"placeholder" in f ? f.placeholder : undefined}
                 aria-invalid={Boolean(fieldErrors[f.name])}
                 aria-describedby={`r-${f.name}-error`}
+                onInput={inputFilterFor(f.name, f.type)}
                 onChange={() => clearError(f.name)}
                 className={fieldCls}
               />

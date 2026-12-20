@@ -16,7 +16,7 @@ export interface frdata {
   subhead?: string;
   description?: string;
   features: fe[];
-  video: { thumbnail: string; videoUrl: string };
+  video: { thumbnail: string; videoUrl: string; alt?: string };
 }
 
 interface IconbgCardGridProps {
@@ -45,6 +45,7 @@ export default function FeatureGrid({ rightFitData }: IconbgCardGridProps) {
         <VideoCard
           thumbnail={video.thumbnail}
           videoUrl={video.videoUrl}
+          alt={video.alt}
           className="md:col-span-2 lg:col-span-1 lg:col-start-3 lg:row-start-2 lg:row-span-2"
         />
 

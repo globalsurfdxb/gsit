@@ -15,3 +15,12 @@ Words with a fixed spelling look the same everywhere on the site, through one sh
 5. **Don't change the text itself to fix its case.** The list changes only how words display, so the HTML and SEO text stay as written.
 6. **When unsure** whether a word belongs in a list, ask instead of guessing.
 7. **Merging branches:** `caseWords.ts` is one plain list shared by every page. In a conflict, keep the words from both sides.
+
+# Share image: OG and Twitter
+
+When you set a page's `og:image` and `twitter:image`, follow this on any branch.
+
+1. **Use the page's mobile banner image** (`mobbanner` in the banner data), even when the SEO handoff gives the desktop banner.
+2. **If the page has no mobile banner, use the desktop banner** (`backgroundImage`) instead.
+3. **Give the image's real pixel `width` and `height`**, read from the file itself, plus `type` (for example `image/jpeg`) and the `alt` text from the handoff.
+4. **Use the same image and alt for both** `openGraph.images` and `twitter.images`.

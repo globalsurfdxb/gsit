@@ -7,6 +7,7 @@ import SendingText from "@/app/components/common/forms/SendingText";
 import FormSelect, { focusFirstInvalid } from "@/app/components/common/forms/FormSelect";
 import RecaptchaCheckbox from "@/app/components/common/forms/RecaptchaCheckbox";
 import FieldError from "@/app/components/common/forms/FieldError";
+import { keepNameChars, keepPhoneChars } from "@/app/components/common/forms/inputFilters";
 import { fieldErrorsFrom, type FormFieldErrors } from "@/app/lib/form-validation";
 
 import { toTitleCase } from "@/app/components/common/titleCase";
@@ -197,7 +198,7 @@ export default function DemoForm({ data }: { data: DemoFormData }) {
             {/* gap-y-5 (20px): room for the floating error under each field, nothing reserved */}
             <div className="grid grid-cols-1 gap-x-3.5 gap-y-5 sm:grid-cols-2">
               <Field id="name" label="Full name">
-                <input id="name" name="name" type="text" required aria-invalid={Boolean(fieldErrors.name)} aria-describedby="name-error" onChange={() => setFieldErrors((current) => ({ ...current, name: undefined }))} autoComplete="name" className={fieldCls} />
+                <input id="name" name="name" type="text" required onInput={keepNameChars} aria-invalid={Boolean(fieldErrors.name)} aria-describedby="name-error" onChange={() => setFieldErrors((current) => ({ ...current, name: undefined }))} autoComplete="name" className={fieldCls} />
                 <FieldError id="name-error" message={fieldErrors.name} floating />
               </Field>
               <Field id="job" label="Job title">
@@ -239,6 +240,7 @@ export default function DemoForm({ data }: { data: DemoFormData }) {
                   autoComplete="tel"
                   aria-invalid={Boolean(fieldErrors.phone)}
                   aria-describedby="phone-error"
+                  onInput={keepPhoneChars}
                   onChange={() => setFieldErrors((current) => ({ ...current, phone: undefined }))}
                   className={fieldCls}
                 />

@@ -6,6 +6,8 @@ import { submitFormElement } from "@/app/lib/form-submissions";
 import SendingText from "@/app/components/common/forms/SendingText";
 import RecaptchaCheckbox from "@/app/components/common/forms/RecaptchaCheckbox";
 import FieldError from "@/app/components/common/forms/FieldError";
+import { inputFilterFor } from "@/app/components/common/forms/inputFilters";
+import RequiredMark from "@/app/components/common/forms/RequiredMark";
 import { fieldErrorsFrom, formErrorMessage, type FormFieldErrors } from "@/app/lib/form-validation";
 import { formCopy } from "./data";
 
@@ -65,6 +67,7 @@ export default function ContactForm() {
         <div key={f.name} className="grid gap-1">
           <label htmlFor={`contact-${f.name}`} className={label}>
             {f.label}
+            {f.name !== "company" && <RequiredMark />}
           </label>
           <input
             id={`contact-${f.name}`}
@@ -73,6 +76,7 @@ export default function ContactForm() {
             placeholder={f.placeholder}
             autoComplete={f.autoComplete}
             required={f.name !== "company"}
+            onInput={inputFilterFor(f.name, f.type)}
             aria-invalid={errors[f.name] ? true : undefined}
             aria-describedby={`contact-${f.name}-error`}
             className={input}

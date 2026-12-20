@@ -58,11 +58,16 @@ export default function TechMediumTable({
     `.${scopeClass}{--col-w:${baseWidth};}`,
     ...(Object.keys(BREAKPOINTS) as Breakpoint[])
       .filter((bp) => widths[bp])
-      .map((bp) => `@media (min-width:${BREAKPOINTS[bp]}){.${scopeClass}{--col-w:${widths[bp]};}}`),
+      .map(
+        (bp) =>
+          `@media (min-width:${BREAKPOINTS[bp]}){.${scopeClass}{--col-w:${widths[bp]};}}`,
+      ),
   ].join("\n");
 
   return (
-    <div className={`rounded-3xl bg-[#F5F9FC] p-2 md:p-6 mt-6 md:mt-12 overflow-x-auto ${scopeClass}`}>
+    <div
+      className={`rounded-3xl bg-[#F5F9FC] p-2 md:p-6 mt-6 md:mt-12 overflow-x-auto ${scopeClass}`}
+    >
       <style>{style}</style>
       <div
         className="min-w-[720px] md:min-w-0 grid"
@@ -72,17 +77,24 @@ export default function TechMediumTable({
       >
         {/* First column header — sits on the outer light-gray bg, not the white card */}
         <div className="flex  px-4 py-6 border-b border-[#D3D3D3] mr-4 3xl:mr-[54px] ms-4 3xl:ms-4">
-          <h3 className="text-18 font-medium 3xl:!leading-[1.778] text-paragraph">{firstCol?.label}</h3>
+          <h3 className="text-18 font-medium 3xl:!leading-[1.778] text-paragraph">
+            {firstCol?.label}
+          </h3>
         </div>
 
         {/* Remaining headers sit on the white rounded card */}
         <div
           className="grid bg-white rounded-t-2xl"
-          style={{ gridColumn: `span ${restCount} / span ${restCount}`, gridTemplateColumns: `repeat(${restCount}, 1fr)` }}
+          style={{
+            gridColumn: `span ${restCount} / span ${restCount}`,
+            gridTemplateColumns: `repeat(${restCount}, 1fr)`,
+          }}
         >
           {restCols.map((col) => (
             <div key={col.key} className="px-4 py-6 border-b border-[#D3D3D3]">
-              <h3 className="text-18 font-medium 3xl:!leading-[1.778] text-paragraph">{col.label}</h3>
+              <h3 className="text-18 font-medium 3xl:!leading-[1.778] text-paragraph">
+                {col.label}
+              </h3>
             </div>
           ))}
         </div>
@@ -104,7 +116,10 @@ export default function TechMediumTable({
 
               <div
                 className={`grid bg-white ${isLast ? "rounded-b-2xl" : ""}`}
-                style={{ gridColumn: `span ${restCount} / span ${restCount}`, gridTemplateColumns: `repeat(${restCount}, 1fr)` }}
+                style={{
+                  gridColumn: `span ${restCount} / span ${restCount}`,
+                  gridTemplateColumns: `repeat(${restCount}, 1fr)`,
+                }}
               >
                 {restCols.map((col) => (
                   <div
