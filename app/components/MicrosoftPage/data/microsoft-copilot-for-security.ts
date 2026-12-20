@@ -97,7 +97,7 @@ export const page: MicrosoftPageData = {
     }
   ],
   hero: { 
-    tag: "Microsoft partner in Dubai",
+    tag: "Microsoft Copilot for Security",
     heading: "Microsoft Security Copilot in Dubai\nAI for security and IT teams",
     highlightLast: 6,
     description: "Microsoft Security Copilot, formerly Copilot for Security, brings AI assistance and agents into Defender, Entra, Intune and Purview. It summarises incidents, writes hunting queries and triages alerts. If you have Microsoft 365 E5 or E7, it is included. GS IT switches it on, connects it to your tools and trains your team to use it.",
@@ -122,16 +122,16 @@ export const page: MicrosoftPageData = {
     ],
     points: [
       {
-        value: "E5 and E7",
-        desc: "include it at no extra cost"
+        value: "AI-Powered",
+        desc: "Threat detection"
       },
       {
-        value: "4",
-        desc: "products with built-in agents"
+        value: "Automated",
+        desc: "Security alerts"
       },
       {
-        value: "Hourly",
-        desc: "capacity billing for other customers"
+        value: "Faster",
+        desc: "investigation and response"
       }
     ]
   },

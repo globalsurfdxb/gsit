@@ -150,7 +150,7 @@ export const page: MicrosoftPageData = {
     }
   ],
   hero: { 
-    tag: "Microsoft partner in Dubai",
+    tag: "Microsoft 365 Products & Licensing",
     heading: "Microsoft 365 in Dubai\nplans, licensing and setup",
     highlightLast: 4,
     description: "Business, enterprise and frontline Microsoft 365 plans for UAE teams, matched to how each person works. GS IT licenses them, moves your mail and files across, and supports your users after go-live.",

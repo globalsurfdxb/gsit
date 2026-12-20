@@ -120,7 +120,7 @@ export const page: MicrosoftPageData = {
         label: "Pricing and plans"
       }
     ],
-    tag: "Microsoft partner in Dubai",
+    tag: "Microsoft 365 Plans & Pricing",
     heading: "Microsoft 365 pricing and plans\ncompared for UAE businesses",
     highlightLast: 4,
     description: "Microsoft 365 is priced per user, per month, and the plan you choose decides which apps, storage and security each person gets. This page compares the plans side by side and explains how pricing works, so you can see what fits before you ask for a quote.",
@@ -296,7 +296,7 @@ export const page: MicrosoftPageData = {
         subhead: "For organisations over 300 users, or smaller ones with stricter security and compliance needs. Available with or without Teams.",
         data: [],
         table: {
-          style: "compareRows",
+          style: "compare",
           columns: [
             "Feature",
             "Microsoft 365 E3",
