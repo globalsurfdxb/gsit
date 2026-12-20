@@ -35,8 +35,8 @@
         "desc": "clients served"
       },
       {
-        "value": "{employees}+",
-        "desc": "in-house specialists"
+        "value": "{av_engineers}+",
+        "desc": "Certified AV engineers"
       },
       {
         "value": "Tested",

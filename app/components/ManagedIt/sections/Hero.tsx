@@ -22,6 +22,7 @@ export default function Hero({ page }: { page: ManagedItPage }) {
         tabletImage: h.tabletImage,
         buttons: h.buttons.map((b) => ({
           text: b.text,
+          shortText: b.shortText,
           href: b.href,
           icon: ARROW,
           bgButton: b.outline ? "bg-white" : "bg-primary",
