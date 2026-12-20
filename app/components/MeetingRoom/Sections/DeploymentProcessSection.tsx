@@ -81,7 +81,7 @@ export default function DeploymentProcessSection({
         </ol>
 
         {/* What you receive */}
-        <div className="mt-52">
+        <div className="border-t border-[#ececec] pt-6 mt-6 lg:pt-10 lg:mt-10">
           <p className="text-18 text-primary">{receive.label}</p>
           <h3 className="mt-3 text-32 font-medium tracking-[-3%] text-paragraph lg:mt-4">
             {receive.title}

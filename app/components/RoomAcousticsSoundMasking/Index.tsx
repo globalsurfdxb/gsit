@@ -31,7 +31,7 @@ const Index = () => (
     <IndustriesWeServe data={data.useCasesData} variant={"subtitle"} subtitleClass="max-w-[110ch]" />
     <WhyChooseUsSection data={data.whyData as WhyData} variant={"subtitle"} subtitleClass="max-w-[80ch]" />
     <Testimonials data={testimonialsData.review} header={data.reviewsHeader} />
-    <TechPartners headerData={data.partnersHeader} variant={"subtitle"} logo={data.partnersLogos} />
+    {/* <TechPartners headerData={data.partnersHeader} variant={"subtitle"} logo={data.partnersLogos} /> */}
     <div id="contact" className="scroll-mt-8">
       <ContactCta data={data.ctaData as CtaData} mobileBgSize="auto" descclass="max-w-[65ch] md:max-w-[38ch]" sectionspace="pt-[393px] pb-4 md:py-82 2xl:py-[100px] 3xl:py-[135.5px]" />
     </div>
