@@ -225,3 +225,39 @@ export const IndustriesHeaderData = {
     href: "/contact-it-services-dubai",
   },
 };
+
+// Client success slider (New office IT setup, Switching handover and IT AMC pages)
+export const clientSuccessData = {
+  bgImage: `/assets/images/structured-handover/slider-banner.jpeg`,
+  quoteIcon: `/assets/images/structured-handover/invertedcomma.svg`,
+  slides: [
+    {
+      tags: ["Client Success", "Food Industry", "UAE"],
+      number: "360°",
+      numberLabel: "FULL-SCOPE COVERAGE",
+      title: "One Partner.\nFull 360° Service",
+      desc: "An established international food company has trusted GS IT for over 7 years, with a dedicated team delivering full 360° coverage across their Dubai offices and warehouse. This spans IT infrastructure, AV, ELV and SIRA-approved CCTV under one accountable AMC.",
+    },
+    {
+      tags: ["Client Success", "Government", "UAE"],
+      number: "24/7",
+      numberLabel: "COMMAND & CONTROL AV",
+      title: "Mission-Critical AV.\nAlways Operational.",
+      desc: "For a UAE government client, GS IT maintains a complete, mission-critical AV environment. This includes a full command-and-control center kept operational around the clock.",
+    },
+    {
+      tags: ["Client Success", "Real estate", "UAE"],
+      number: `${portfolioData.years}`,
+      numberLabel: "Years | IT AMC Partner",
+      title: `${portfolioData.years} Years of IT AMC.\nStable Operations Across Sites.`,
+      desc: `A leading UAE real-estate company has trusted GS IT with their IT AMC for ${portfolioData.years} consecutive years. GS IT keeps their IT environment stable and supported across every site.`,
+    },
+    {
+      tags: ["Client Success", "Retail outlet", "UAE"],
+      number: "20+",
+      numberLabel: "Outlets Managed",
+      title: "20+ Outlets.\nOne IT & ELV Partner",
+      desc: "For 5 years, GS IT has run the complete IT and ELV stack for a well-known UAE bakery-retail brand. A dedicated AMC engineer supports IT infrastructure and ELV systems across the head office and 20+ outlets in the UAE. Outlets in Dubai also run SIRA-approved CCTV.",
+    },
+  ],
+};

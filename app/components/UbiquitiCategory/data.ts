@@ -106,5 +106,4 @@ export const enquiryData = wifiEnquiry({
   page: "ubiquiti-scalable-wi-fi",
   heading: "Plan your UniFi Wi-Fi\n with a wireless engineer",
   highlightLast: 3,
-  note: "Clicked a button elsewhere on this page? The form is already filled in with what you picked.",
 });

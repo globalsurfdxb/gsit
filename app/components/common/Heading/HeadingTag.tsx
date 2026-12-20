@@ -11,6 +11,8 @@ interface HeadingTagProps {
   highlight_first?: boolean;
   as?: "h1" | "h2" | "h3" | "h4";
   highlightColorClass?: string; // e.g. "text-primary", "text-red-600", "text-[#E5484D]"
+  /** Replaces the default size class (home-banner-heading / text-heading). */
+  className?: string;
 }
 
 /**
@@ -26,11 +28,12 @@ export default function HeadingTag({
   highlightLast = 2,
   highlight_first = false,
   highlightColorClass = "text-primary",
+  className: customClass,
 }: HeadingTagProps) {
   const text = Tag === "h2" ? toTitleCase(rawText) : rawText; // section headings are title case (see ../titleCase)
   const hasLineBreak = text.includes("\n");
   const lineBreakClass = hasLineBreak ? " md:whitespace-pre-line" : "";
-  const className = `${Tag === "h1" ? "home-banner-heading" : "text-heading"}${lineBreakClass}`;
+  const className = `${customClass ?? (Tag === "h1" ? "home-banner-heading" : "text-heading")}${lineBreakClass}`;
 
   // Alternating [word, whitespace, word, ...]; whitespace (incl. "\n") kept.
   // `marked` records which words sat inside {{...}} markers.

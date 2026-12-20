@@ -12,18 +12,18 @@ export const bannerData = {
   keypoints: [""],
   buttons: [
     {
-      text: "View Plans",
+      text: "See what we offer",
       icon: "/assets/images/icons/fullarrow.svg",
       bgButton: "bg-primary",
       dark: true,
-      href: "/",
+      href: "#what-we-offer",
     },
     {
-      text: "Get a Free Quote",
+      text: "talk to an IT consultant",
       icon: "/assets/images/icons/fullarrow.svg",
       bgButton: "bg-white",
       dark: false,
-      href: "/",
+      href: "/contact-it-services-dubai",
     },
   ],
 };
@@ -38,7 +38,7 @@ export const SectionHeaderData = {
     icon: "Toolbox",
     title: "Managed IT Services",
     description: "Complete management of your IT infrastructure by certified experts.",
-    href: "",
+    href: "/managed-it-services-dubai",
     featured: true,
   },
   {
@@ -63,7 +63,7 @@ export const SectionHeaderData = {
     icon: "Waypoints",
     title: "24/7 IT Monitoring (NOC)",
     description: "Monitor networks and servers around the clock and flag issues early.",
-    href: "",
+    href: "/24-7-it-monitoring-noc-dubai",
     featured: false,
   }, 
   {
@@ -71,7 +71,7 @@ export const SectionHeaderData = {
     icon: "UserPlus",
     title: "IT Outsourcing",
     description: "Let our specialists manage your IT while you focus on growing your business.",
-    href: "",
+    href: "/it-outsourcing-dubai",
     featured: false,
   },
   {
@@ -103,7 +103,7 @@ export const SectionHeaderData = {
     icon: "UserStar",
     title: "IT Consulting",
     description: "Strategic guidance to align technology with your business goals.",
-    href: "",
+    href: "/it-consulting",
     featured: false,
   }, 
 ]
@@ -229,7 +229,7 @@ export const partnersData = {
   tag: " Trusted Technology Alliances",
   heading: "Technology Partners",
   highlightLast: 1 ,
-  subhead: "Technology partners whose solutions have proven themselves in real deployments and continue to earn our trust.Each accreditation means the technology leader behind it has formally assessed our teams and confirmed they meet the standard.",
+  subhead: "The vendors whose technology we deploy, and who certify our engineers to deploy it.",
  };
  export const logoData =[
  {  src: "/assets/images/home/partners/client01.svg", alt: "Sophos MSP Partner", width: 88, height: 80 }, 
@@ -274,6 +274,7 @@ export const partnersData = {
   highlightLast: 8,
   description:"Tell us your requirements and get expert recommendations for the right solution within minutes.",
   cta: "Talk to an <uppercase>IT</uppercase> Consultant",
+  ctaHref: "/contact-it-services-dubai",
 };
 export const faqHeaderData = {
   tag: "QUESTIONS WE GET ASKED",

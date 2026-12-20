@@ -258,7 +258,6 @@ export const microsoftTeamsDirectRouting: CyberSolutionPage = {
       { title: "We review your network, PBX, Microsoft 365 setup and e&/du lines.", text: "" },
       { title: "You receive a proposal covering the SBC, SIP trunk, number moves, licensing and timeline.", text: "" },
     ],
-    note: "Clicked a button elsewhere on this page? The form is already filled in with what you picked.",
     links: [
       { text: "Prefer to talk? Call " },
       { text: contactData.phone, href: contactData.phoneHref },

@@ -252,7 +252,6 @@ export const enquiryData: EnquiryTabsData = {
     "We survey your site and size the right products.",
     "You get a proposal with the design, bill of materials, timeline and quote.",
   ],
-  note: "Clicked a button elsewhere on this page? The form is already filled in with what you picked.",
   glance: { strong: "Huawei partner in Dubai", text: `· ${portfolioData.clients}+ UAE clients · ${portfolioData.years}+ years. Supply, design, deployment and support from one accountable team.` },
   legend: "What do you need?",
   tabs: [

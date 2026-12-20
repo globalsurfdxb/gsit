@@ -10,7 +10,7 @@ import { businessNode, businessRef } from "../../components/common/businessSchem
 
 const pageUrl = `${SITE}/it-amc-dubai`;
 const socialImage = {
-    url: "/assets/images/itamc/banner.jpeg",
+    url: "/assets/images/itamc/banner-mob1.jpeg",
     alt: "GS IT Managed IT AMC Services and Technical Support in Dubai",
 };
 

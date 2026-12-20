@@ -40,7 +40,7 @@ export interface EnquiryTabsData {
   heading: string;
   highlightLast: number;
   steps: (string | { title: string; text: string })[]; // a step with a title shows it bold above its text
-  note: string;
+  note?: string;
   legend: string; // "What do you need?"
   tabs: EnquiryTab[];
   noDefaultTab?: boolean; // optional: no tab is picked until the visitor or a link picks one (BCDR page)

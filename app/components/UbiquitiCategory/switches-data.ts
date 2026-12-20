@@ -107,5 +107,4 @@ export const enquiryData = switchEnquiry({
   page: "ubiquiti-switches",
   heading: "Plan your UniFi switching\n with a network engineer",
   highlightLast: 4,
-  note: "Clicked a button elsewhere on this page? The form is already filled in with what you picked.",
 });

@@ -132,6 +132,7 @@ const nextConfig: NextConfig = {
         ["/new-office-it-setup", "/new-office-it-setup-dubai"],
         ["/podcast-room-solutions", "/podcast-room-av-solutions"],
         ["/remote-it-support-amc", "/remote-it-support-dubai"],
+        ["/cctv-installation-and-maintenance", "/cctv-solutions"],
         ["/resident-onsite-engineers-dubai", "/resident-it-engineer-amc"],
         ["/smart-classroom-solutions", "/smart-classroom-av-solutions"],
         ["/telephone-cabling", "/telephonic-cabling"],

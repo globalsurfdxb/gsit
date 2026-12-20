@@ -444,7 +444,6 @@ export const ctaData: EnquiryTabsData = {
   ],
   ticks: ["On-site survey", "Zone-by-zone plan", "Clear scope before installation"],
   ticksAfterSteps: true,
-  note: "Clicked a button elsewhere on this page? The form is already filled in with what you picked.",
   glance: {
     strong: "Professional audio and PA systems in Dubai",
     text: `· ${clients}+ UAE clients · ${years}+ years. Design, supply, installation and support from one accountable partner.`,

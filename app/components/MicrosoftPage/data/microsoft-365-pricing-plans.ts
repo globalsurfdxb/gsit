@@ -502,7 +502,6 @@ export const page: MicrosoftPageData = {
       "We recommend the plan mix and terms that fit.",
       "You get a quote with every licence itemised."
     ],
-    note: "Clicked a button elsewhere on this page? The form is already filled in with what you picked.",
     glance: {
       strong: "Microsoft partner in Dubai",
       text: `· ${portfolioFormatted.clients}+ UAE clients · ${portfolioData.years}+ years. See every plan on our Microsoft 365 page.`,

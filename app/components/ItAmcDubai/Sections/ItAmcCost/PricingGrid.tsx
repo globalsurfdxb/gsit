@@ -175,7 +175,7 @@ export default function PricingGrid({
 
         {/* Why your final cost is scoped */}
         <div className="   pt-52 ">
-          <div className=" flex flex-col lg:flex-row  max-md:gap-y-5 justify-between p-4 md:p-6">
+          <div className=" flex flex-col xl:flex-row  max-xl:gap-y-5 justify-between  gap-4 ">
             <div className="max-w-[803px]">
               <h3 className="mb-4 text-24-medium  tracking-[-3%] text-primary">
                 {scoped.title}

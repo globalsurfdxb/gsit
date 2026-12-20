@@ -24,7 +24,7 @@ export default function VideoPlayer({ thumbnail, videoUrl, label, mobthumbnail, 
       {!playing ? (
         <button
           onClick={() => setPlaying(true)}
-          className="group relative w-full h-full"
+          className="group absolute inset-0 block w-full h-full overflow-hidden"
           aria-label={label}
         >
           {/* Desktop thumbnail */}

@@ -352,7 +352,6 @@ export const enquiryData: EnquiryTabsData = {
     "We assess your network and size the right models and licences.",
     "You get a proposal with the design, bill of materials, timeline and quote.",
   ],
-  note: "Clicked a button elsewhere on this page? The form is already filled in with what you picked.",
   glance: { strong: "Fortinet Authorized Partner", text: `· ${portfolioData.clients}+ UAE clients · ${portfolioData.years}+ years. Supply, design, deployment and support from one accountable team.` },
   legend: "What do you need?",
   tabs: [
