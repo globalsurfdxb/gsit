@@ -26,7 +26,7 @@ export const bannerData = {
   description:
     "HP Poly phones for every desk and meeting room in Dubai and the UAE: Edge V, Edge E and CCX desk phones, Trio conference phones, Sync speakerphones and Rove DECT handsets. GS IT supplies them, checks them against your phone system, and provisions every phone before it reaches the desk.",
   backgroundImage: `${IMG}/hp-poly-phones-hero.webp`,
-  mobbanner: `${IMG}/hp-poly-phones-hero.webp`,
+  mobbanner: `${IMG}/hp-poly-phones-mob-banner.jpeg`,
   buttons: [
     { text: "Explore products", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#catalogue" },
     { text: "Contact us", icon: "", bgButton: "bg-white", dark: false, href: CONTACT_URL },
@@ -215,6 +215,7 @@ export const ctaData = {
   tag: "Get started",
   heading: "Get the right HP Poly phone\n for every desk and room",
   highlightLast: 5,
+  image: `${IMG}/hp-poly-phones-cta-banner.webp`,
   steps: [
     "Tell us your phone system and how many desks and rooms you need to equip.",
     "We check compatibility and recommend a phone for each role.",

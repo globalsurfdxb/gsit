@@ -30,7 +30,8 @@ const Index = () => (
     <ProcedureSteps data={procedureData as ProcedureDataType} variant={"defaultBorder"} subtitleClass="max-w-[52ch]" />
     <WhyMetrics data={whyData as WhyDataType} variant={"defaultBorder"} subtitleClass="max-w-[52ch]" />
     <FaqSection faqHeaderData={faqHeaderData} faqData={faqHeaderData.faqData} variant={"default"} />
-    <BarcoCta data={ctaData as CtaDataType} imageClass="bg-[#f3f3f3] bg-cover md:bg-contain" />
+    {/* Full-width photo like the Barco CTAs (was a contained product shot on grey: imageClass="bg-[#f3f3f3] bg-cover md:bg-contain") */}
+    <BarcoCta data={ctaData as CtaDataType} />
     <p className="py-2 text-center text-[13px] text-paragraph">{footNote}</p>
   </>
 );

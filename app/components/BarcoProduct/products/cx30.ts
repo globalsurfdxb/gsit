@@ -18,8 +18,8 @@ export const cx30Data: BarcoProductData = {
     highlightLast: 5,
     description:
       "The CX-30 ships with two Buttons and shows two sources side by side, so two people can present in the same call. Touchback, blackboarding and annotation make it a working room, not just a screen.",
-    backgroundImage: `${CDN}/cx-30.jpg`,
-    mobbanner: `${CDN}/cx-30.jpg`,
+    backgroundImage: `${CDN}/cx-30-banner.jpeg`,
+    mobbanner: `${CDN}/cx-30-mob-banner.jpeg`,
     buttons: [
       { text: "Book demo", icon: "ArrowRight", bgButton: "bg-primary", dark: true, href: '' },
       { text: "Contact us", icon: "", bgButton: "bg-white", dark: false, href: "/contact-it-services-dubai" },
@@ -159,7 +159,7 @@ export const cx30Data: BarcoProductData = {
     tag: "Get started",
     heading: "Book a CX-30 demo\nin your own meeting room",
     highlightLast: 5,
-    image: `${CDN}/cx-30.jpg`,
+    image: `${CDN}/cx-30-cta.jpeg`,
     steps: [
       "Tell us how many rooms and how they are used.",
       "We bring a working unit and demo it on your laptops.",

@@ -5,6 +5,8 @@ import { RT_IMG, RT_STORE, rtFootNote } from "@/app/components/CiscoProduct/prod
 // Generated from cisco-network-routers.html (Cisco pages dev pack)
 
 const BANNER = `${RT_IMG}/cisco-catalyst-and-meraki-routers.webp`;
+const MOB_BANNER = `${RT_IMG}/cisco-network-routers-mob-banner.jpeg`;
+const CTA_BANNER = `${RT_IMG}/cisco-network-routers-cta-banner.webp`;
 export const CONTACT_URL = "/contact-it-services-dubai";
 
 const card = (name: string) => `${RT_IMG}/${name}-card.webp`;
@@ -17,7 +19,7 @@ export const seo = {
   ogTitle: "Cisco Catalyst and Meraki Routers in Dubai | GS IT",
   ogDescription:
     "Cisco ISR 1100 and Meraki MX67 to MX95 routers for branch offices across the UAE, supplied, installed and supported by GS IT.",
-  image: BANNER,
+  image: MOB_BANNER, // Share image: the page's mobile banner
 };
 
 export const bannerData = {
@@ -32,7 +34,7 @@ export const bannerData = {
   description:
     "Cisco Catalyst ISR and Meraki MX routers that connect your branches, internet links and cloud applications, with security built in. GS IT designs, installs and supports them, so every site stays connected.",
   backgroundImage: BANNER,
-  mobbanner: BANNER,
+  mobbanner: MOB_BANNER,
   buttons: [
     { text: "Explore routers", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#catalogue" },
     { text: "Get a quote", icon: "", bgButton: "bg-white", dark: false, href: CONTACT_URL },
@@ -268,7 +270,7 @@ export const ctaData = {
   tag: "Get started",
   heading: "Plan your branch network\n with a network engineer",
   highlightLast: 4,
-  image: BANNER,
+  image: CTA_BANNER,
   steps: [
     "Tell us your sites, internet links and the number of users at each.",
     "We review your network and size the routers, failover and licences.",

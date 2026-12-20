@@ -16,7 +16,16 @@ export const metadata: Metadata = {
         url: URL,
         title: seo.ogTitle,
         description: seo.ogDescription,
-        images: [`${SITE}${seo.image}`],
+        images: [
+            {
+                url: `${SITE}${seo.image}`,
+                secureUrl: `${SITE}${seo.image}`,
+                type: "image/jpeg",
+                width: 920,
+                height: 765,
+                alt: "Fortinet FortiGate 60E firewall on top of a FortiSwitch 648F switch",
+            },
+        ],
     },
 };
 

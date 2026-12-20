@@ -5,6 +5,8 @@ import { AP_IMG, AP_STORE, apFootNote } from "@/app/components/CiscoProduct/prod
 // Generated from cisco-wireless-access-points.html (Cisco pages dev pack)
 
 const BANNER = `${AP_IMG}/cisco-wi-fi-access-point-2.webp`;
+const MOB_BANNER = `${AP_IMG}/cisco-wireless-access-points-mob-banner.jpeg`;
+const CTA_BANNER = `${AP_IMG}/cisco-wireless-access-points-cta-banner.webp`;
 export const CONTACT_URL = "/contact-it-services-dubai";
 
 const card = (name: string) => `${AP_IMG}/${name}-card.webp`;
@@ -17,7 +19,7 @@ export const seo = {
   ogTitle: "Cisco Wi-Fi 6, 6E and Wi-Fi 7 Access Points in Dubai | GS IT",
   ogDescription:
     "Catalyst, Cisco Wireless and Meraki access points for offices, campuses and outdoor sites in the UAE, supplied, installed and supported by GS IT.",
-  image: BANNER,
+  image: MOB_BANNER, // Share image: the page's mobile banner
 };
 
 export const bannerData = {
@@ -32,7 +34,7 @@ export const bannerData = {
   description:
     "Wi-Fi 7, Wi-Fi 6E and Wi-Fi 6 access points from Cisco Catalyst and Meraki, for offices, campuses, warehouses and outdoor spaces. GS IT surveys your site, supplies the right models, and installs and supports them.",
   backgroundImage: BANNER,
-  mobbanner: BANNER,
+  mobbanner: MOB_BANNER,
   buttons: [
     { text: "Explore access points", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#catalogue" },
     { text: "Get a quote", icon: "", bgButton: "bg-white", dark: false, href: CONTACT_URL },
@@ -294,7 +296,7 @@ export const ctaData = {
   tag: "Get started",
   heading: "Plan your Wi-Fi\n with a wireless engineer",
   highlightLast: 4,
-  image: BANNER,
+  image: CTA_BANNER,
   steps: [
     "Tell us your sites, floor areas and how many people connect.",
     "We survey the site and design coverage, capacity and placement.",

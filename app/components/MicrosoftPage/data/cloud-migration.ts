@@ -162,7 +162,7 @@ export const page: MicrosoftPageData = {
     description:
       "You need your servers and applications in the cloud without losing working days or data along the way. GS IT moves them one wave at a time, tests each workload in the cloud before your users switch over, and agrees a way back before every cutover.",
     backgroundImage: "/assets/images/cloud-migration/cloud-migration-hero.webp",
-    backgroundImageAlt: "Server stack connected by light trails to a cloud, representing a migration to the cloud",
+    backgroundImageAlt: "IT professional working on a laptop in an office overlooking the city",
     mobbanner: "/assets/images/cloud-migration/cloud-migration-hero-mobile.webp",
     buttons: [
       {

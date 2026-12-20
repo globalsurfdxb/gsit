@@ -17,6 +17,8 @@ export const seo = {
   description:
     "GS IT is an Authorized Clevertouch Partner in Dubai, supplying, installing and configuring Clevertouch interactive displays for schools and businesses.",
   image: `${IMG}/teacher-in-front-of-a-class-with-a-clevertouch-interactive.jpg`,
+  // Share image: the page's mobile banner
+  ogImage: `${IMG}/clevertouch-partner-dubai-mob-banner.jpeg`,
 };
 
 export const bannerData: FeatureItem = {
@@ -27,7 +29,7 @@ export const bannerData: FeatureItem = {
   description:
     "Discover Clevertouch interactive displays with GS IT, an Authorized Clevertouch Partner in Dubai. We supply, install and configure them for educators and business leaders across the UAE.",
   backgroundImage: seo.image,
-  mobbanner: seo.image,
+  mobbanner: seo.ogImage,
   buttons: [
     { text: "Book a free consultation", icon: "ArrowRight", bgButton: "bg-primary", dark: true, href: CONTACT_URL },
     { text: "View the range", icon: "", bgButton: "bg-white", dark: false, href: "#range" },
@@ -269,6 +271,7 @@ export const ctaData: CtaDataType = {
   tag: "Get started",
   heading: "Bring Clevertouch\n Into Your Classrooms & Offices",
   highlightLast: 5,
+  image: `${IMG}/clevertouch-partner-dubai-cta-banner.webp`,
   steps: [
     "Tell us about your rooms and how they are used.",
     "Our engineers assess the site and arrange a demo.",
