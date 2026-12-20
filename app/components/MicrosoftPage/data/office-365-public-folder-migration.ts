@@ -173,7 +173,7 @@ export const page: MicrosoftPageData = {
             },
             enquire: {
               text: "Ask about it",
-              href: "#enq=quote&model=Exchange+Online+public+folders&src=Product%3A+Exchange+Online+public+folders"
+              href: "#enq=migrate&model=Exchange+Online+public+folders&src=Product%3A+Exchange+Online+public+folders"
             }
           },
           {
@@ -194,7 +194,7 @@ export const page: MicrosoftPageData = {
             },
             enquire: {
               text: "Ask about it",
-              href: "#enq=quote&model=Microsoft+365+Groups&src=Product%3A+Microsoft+365+Groups"
+              href: "#enq=migrate&model=Microsoft+365+Groups&src=Product%3A+Microsoft+365+Groups"
             }
           },
           {
@@ -214,7 +214,7 @@ export const page: MicrosoftPageData = {
             },
             enquire: {
               text: "Ask about it",
-              href: "#enq=quote&model=Archive+and+retire&src=Product%3A+Archive+and+retire"
+              href: "#enq=migrate&model=Archive+and+retire&src=Product%3A+Archive+and+retire"
             }
           }
         ]
@@ -380,14 +380,6 @@ export const page: MicrosoftPageData = {
         modelField: "source"
       },
       {
-        value: "quote",
-        label: "Quote",
-        title: "Request a migration quote",
-        pickName: "Quote",
-        doneName: "quote",
-        modelField: "source"
-      },
-      {
         value: "review",
         label: "Assessment",
         title: "Request a migration assessment",
@@ -403,7 +395,6 @@ export const page: MicrosoftPageData = {
         type: "select",
         show: [
           "migrate",
-          "quote",
           "review"
         ],
         full: true,
@@ -422,7 +413,6 @@ export const page: MicrosoftPageData = {
         type: "select",
         show: [
           "migrate",
-          "quote",
           "review"
         ],
         empty: "Select",
@@ -440,7 +430,6 @@ export const page: MicrosoftPageData = {
         type: "select",
         show: [
           "migrate",
-          "quote",
           "review"
         ],
         empty: "Select",
@@ -457,8 +446,7 @@ export const page: MicrosoftPageData = {
         label: "Target completion date",
         type: "month",
         show: [
-          "migrate",
-          "quote"
+          "migrate"
         ]
       }
     ],
