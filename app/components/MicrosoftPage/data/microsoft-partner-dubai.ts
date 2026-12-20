@@ -321,9 +321,8 @@ export const page: MicrosoftPageData = {
           {
             id: "azure",
             jumpLabel: "Microsoft Azure",
-            image: "/assets/images/microsoft/microsoft-partner-dubai-azure.jpeg",
+            image: "/assets/images/microsoft/azure.jpeg",
             alt: "Azure services hosted in the UAE",
-            contain: true,
             tag: "Cloud",
             title: "Microsoft Azure",
             lead: "Servers, virtual desktops, backup and disaster recovery, hosted in Azure regions in the UAE.",
@@ -615,7 +614,6 @@ export const page: MicrosoftPageData = {
       "We review it and recommend the licence mix and the plan.",
       "You get a proposal with licences, scope, timeline and quote."
     ],
-    note: "Clicked a button elsewhere on this page? The form is already filled in with what you picked.",
     glance: {
       strong: "Microsoft partner in Dubai",
       text: `· ${portfolioFormatted.clients}+ UAE clients · ${portfolioData.years}+ years. Licensing, migration, security and support from one accountable team.`

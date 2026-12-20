@@ -15,7 +15,7 @@ export default function HeadingTag({
   className = "home-banner-heading",
   highlightLast = 2,
   highlight_first = false,
-  titlebrake = "lg:hidden",
+  titlebrake = "hidden",
 }: HeadingTagProps) {
   const text = Tag === "h2" ? toTitleCase(rawText) : rawText; // section headings are title case (see ./titleCase)
   const hasCustomMarkers = /\{\{.*?\}\}/.test(text);
@@ -23,7 +23,7 @@ export default function HeadingTag({
   if (hasCustomMarkers) {
     const parts = text.split(/(\{\{.*?\}\})/g);
     return (
-      <Tag className={`${className} lg:whitespace-pre-line`}>
+      <Tag className={`${className} max-lg:whitespace-normal lg:whitespace-pre-line`}>
         {parts.map((part, i) => {
           const match = part.match(/^\{\{(.*?)\}\}$/);
           return match ? (
@@ -31,7 +31,7 @@ export default function HeadingTag({
               {match[1]}
             </span>
           ) : (
-            <span key={i} className="text-paragraph lg:whitespace-pre-line">
+            <span key={i} className="text-paragraph max-lg:whitespace-normal lg:whitespace-pre-line">
               {part}
             </span>
           );
@@ -61,7 +61,7 @@ export default function HeadingTag({
   const highlightWords = segments.slice(splitSegmentIndex).join("");
 
   return (
-    <Tag className={`${className} lg:whitespace-pre-line`}>
+    <Tag className={`${className} max-lg:whitespace-normal lg:whitespace-pre-line`}>
       {normalWords && (
         <span className={highlight_first ? "text-primary" : "text-paragraph"}>
           {normalWords}{" "}

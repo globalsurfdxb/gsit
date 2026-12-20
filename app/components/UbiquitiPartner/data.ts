@@ -312,5 +312,4 @@ export const enquiryData = partnerEnquiry({
   page: "ubiquiti-partner-dubai",
   heading: "Plan your UniFi project\n with a GS IT engineer",
   highlightLast: 4,
-  note: "Clicked a button elsewhere on this page? The form is already filled in with what you picked.",
 });

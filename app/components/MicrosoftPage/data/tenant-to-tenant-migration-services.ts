@@ -107,8 +107,8 @@ export const page: MicrosoftPageData = {
     }
   ],
   hero: { 
-    tag: "Microsoft partner in Dubai",
-    heading: "Tenant-to-tenant migration in Dubai\nfor mergers, acquisitions and divestitures",
+    tag: "Tenant to tenant migration",
+    heading: "Tenant-to-tenant migration in Dubai for mergers, acquisitions and divestitures",
     highlightLast: 5,
     description: "When companies merge, split or rebrand, their Microsoft 365 tenants have to follow. GS IT moves mailboxes, OneDrive, Teams, SharePoint and domains between tenants, keeps the switch short, and reconnects users and devices afterwards.",
     backgroundImage: "/assets/images/microsoft/tenant-to-tenant-migration-services-hero.svg",
@@ -132,8 +132,8 @@ export const page: MicrosoftPageData = {
     ],
     points: [
       {
-        value: "3",
-        desc: "scenarios: merge, split, rebrand"
+        value: "Multiple",
+        desc: "Scenarios handled"
       },
       {
         value: "1 licence",
@@ -414,7 +414,6 @@ export const page: MicrosoftPageData = {
       "We assess it and recommend the method and timeline.",
       "You get a plan with scope, timeline and quote."
     ],
-    note: "Clicked a button elsewhere on this page? The form is already filled in with what you picked.",
     glance: {
       strong: "Microsoft partner in Dubai",
       text: `· ${portfolioFormatted.clients}+ UAE clients · ${portfolioData.years}+ years. See every migration type on our Microsoft 365 migration page.`,
