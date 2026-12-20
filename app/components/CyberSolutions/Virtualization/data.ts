@@ -30,7 +30,6 @@ export const virtualization: CyberSolutionPage = {
     twitterDescription: OG_DESCRIPTION,
   },
   hero: {
-    
     tag: "Server & desktop virtualization · Dubai & UAE · Since 2013",
     heading: "Virtualization Services\nin Dubai",
     highlightLast: 2,
@@ -41,18 +40,21 @@ export const virtualization: CyberSolutionPage = {
       { text: "See what we virtualize", href: "#offer", outline: true },
     ],
     points: [
-      { value: `${portfolioData.years}+ Years`, desc: "Delivering IT in the UAE" },
+      {
+        value: `${portfolioData.years}+ Years`,
+        desc: "Delivering IT in the UAE",
+      },
       { value: "1,500+", desc: "UAE clients" },
       { value: "150+", desc: "IT specialists" },
       { value: "10 min", desc: "AMC critical response" },
     ],
     image: {
-      src: `${IMG}/virtualization-hero.webp`,
+      src: `${IMG}/virtualization-bnr.webp`,
       alt: "Rows of server racks in a data centre",
       width: 1983,
       height: 793,
     },
-    mobileImage: `${IMG}/virtualization-hero-1200.webp`,
+    mobileImage: `${IMG}/virtualization-mobile.webp`,
   },
   sections: [
     {
@@ -67,9 +69,27 @@ export const virtualization: CyberSolutionPage = {
           "GS IT's virtualization services in Dubai move business systems off separate, underused servers onto shared hardware, where they continue to run independently.",
       },
       items: [
-        { kicker: "Step 01", icon: "<rect x=\"3\" y=\"4\" width=\"5\" height=\"16\" rx=\"1\"/><rect x=\"9.5\" y=\"4\" width=\"5\" height=\"16\" rx=\"1\"/><rect x=\"16\" y=\"4\" width=\"5\" height=\"16\" rx=\"1\"/>", title: "Systems Become Virtual Machines", description: "Each business system is moved into a virtual machine. It keeps its own software and settings and behaves like a separate computer." },
-        { kicker: "Step 02", icon: "<rect x=\"3\" y=\"3\" width=\"5\" height=\"6\" rx=\"1\"/><rect x=\"9.5\" y=\"3\" width=\"5\" height=\"6\" rx=\"1\"/><rect x=\"16\" y=\"3\" width=\"5\" height=\"6\" rx=\"1\"/><rect x=\"3\" y=\"12\" width=\"18\" height=\"3\" rx=\"1\"/><rect x=\"3\" y=\"17\" width=\"18\" height=\"4\" rx=\"1\"/>", title: "Several Share One Server", description: "A layer of software called a hypervisor divides the server's processing power and memory among the systems it hosts." },
-        { kicker: "Step 03", icon: "<rect x=\"2\" y=\"4\" width=\"20\" height=\"14\" rx=\"2\"/><path d=\"m6 14 3-3 3 2 3-4 3 2\"/><path d=\"M8 21h8\"/>", title: "Managed From One Screen", description: "Your IT team can add, copy or move systems from one management screen, using spare capacity on existing servers." },
+        {
+          kicker: "Step 01",
+          icon: '<rect x="3" y="4" width="5" height="16" rx="1"/><rect x="9.5" y="4" width="5" height="16" rx="1"/><rect x="16" y="4" width="5" height="16" rx="1"/>',
+          title: "Systems Become Virtual Machines",
+          description:
+            "Each business system is moved into a virtual machine. It keeps its own software and settings and behaves like a separate computer.",
+        },
+        {
+          kicker: "Step 02",
+          icon: '<rect x="3" y="3" width="5" height="6" rx="1"/><rect x="9.5" y="3" width="5" height="6" rx="1"/><rect x="16" y="3" width="5" height="6" rx="1"/><rect x="3" y="12" width="18" height="3" rx="1"/><rect x="3" y="17" width="18" height="4" rx="1"/>',
+          title: "Several Share One Server",
+          description:
+            "A layer of software called a hypervisor divides the server's processing power and memory among the systems it hosts.",
+        },
+        {
+          kicker: "Step 03",
+          icon: '<rect x="2" y="4" width="20" height="14" rx="2"/><path d="m6 14 3-3 3 2 3-4 3 2"/><path d="M8 21h8"/>',
+          title: "Managed From One Screen",
+          description:
+            "Your IT team can add, copy or move systems from one management screen, using spare capacity on existing servers.",
+        },
       ],
     },
     {
@@ -86,20 +106,44 @@ export const virtualization: CyberSolutionPage = {
       solutionLabel: "With Virtualization",
       rows: [
         {
-          problem: { title: "Paying for Idle Hardware", text: "Each server typically runs a single system and uses only a fraction of its capacity, yet still has to be purchased, powered and supported." },
-          solution: { title: "Reduced Hardware Costs", text: "Several systems run on one server, which reduces the hardware you need to buy and maintain." },
+          problem: {
+            title: "Paying for Idle Hardware",
+            text: "Each server typically runs a single system and uses only a fraction of its capacity, yet still has to be purchased, powered and supported.",
+          },
+          solution: {
+            title: "Reduced Hardware Costs",
+            text: "Several systems run on one server, which reduces the hardware you need to buy and maintain.",
+          },
         },
         {
-          problem: { title: "Long Waits for New Systems", text: "Launching a new application usually means buying and configuring a dedicated server first, which can take weeks." },
-          solution: { title: "Setup From Existing Capacity", text: "When spare capacity is available, new systems can be created on existing servers in minutes from ready-made templates." },
+          problem: {
+            title: "Long Waits for New Systems",
+            text: "Launching a new application usually means buying and configuring a dedicated server first, which can take weeks.",
+          },
+          solution: {
+            title: "Setup From Existing Capacity",
+            text: "When spare capacity is available, new systems can be created on existing servers in minutes from ready-made templates.",
+          },
         },
         {
-          problem: { title: "Disruptive Hardware Upgrades", text: "Replacing an old server means reinstalling its operating system and applications, then moving the data across manually." },
-          solution: { title: "Upgrades Without Rebuilds", text: "Virtual machines move to new hardware with their software and data intact, which shortens upgrades and reduces disruption." },
+          problem: {
+            title: "Disruptive Hardware Upgrades",
+            text: "Replacing an old server means reinstalling its operating system and applications, then moving the data across manually.",
+          },
+          solution: {
+            title: "Upgrades Without Rebuilds",
+            text: "Virtual machines move to new hardware with their software and data intact, which shortens upgrades and reduces disruption.",
+          },
         },
         {
-          problem: { title: "Server Room Space & Cooling", text: "Each additional server takes up rack space and adds to the power and cooling load in the server room." },
-          solution: { title: "Freed Rack Space & Energy Savings", text: "Consolidating onto fewer physical servers frees rack space and lowers power and cooling demand." },
+          problem: {
+            title: "Server Room Space & Cooling",
+            text: "Each additional server takes up rack space and adds to the power and cooling load in the server room.",
+          },
+          solution: {
+            title: "Freed Rack Space & Energy Savings",
+            text: "Consolidating onto fewer physical servers frees rack space and lowers power and cooling demand.",
+          },
         },
       ],
     },
@@ -111,15 +155,55 @@ export const virtualization: CyberSolutionPage = {
         tag: "What we offer",
         heading: "Coverage for Servers,\nStorage, Networks & Desktops",
         highlightLast: 4,
-        subhead: "Many projects begin with servers and later extend to storage, desktops or business apps as needs change.",
+        subhead:
+          "Many projects begin with servers and later extend to storage, desktops or business apps as needs change.",
       },
       items: [
-        { icon: "<rect x=\"3\" y=\"3\" width=\"18\" height=\"7\" rx=\"1.5\"/><rect x=\"3\" y=\"14\" width=\"18\" height=\"7\" rx=\"1.5\"/><path d=\"M7 6.5h.01M7 17.5h.01M11 6.5h6M11 17.5h6\"/>", title: "Server Virtualization", description: "Business systems move onto fewer servers and continue to run independently.", cost: { label: "Best for", text: "Ageing server rooms" } },
-        { icon: "<ellipse cx=\"12\" cy=\"5\" rx=\"8\" ry=\"2.5\"/><path d=\"M4 5v6c0 1.4 3.6 2.5 8 2.5s8-1.1 8-2.5V5\"/><path d=\"M4 11v6c0 1.4 3.6 2.5 8 2.5s8-1.1 8-2.5v-6\"/>", title: "Storage Virtualization", description: "Storage virtualization solutions pool several devices into one growing resource.", cost: { label: "Best for", text: "Growing file and data volumes" } },
-        { icon: "<rect x=\"9\" y=\"2\" width=\"6\" height=\"5\" rx=\"1\"/><rect x=\"2\" y=\"17\" width=\"6\" height=\"5\" rx=\"1\"/><rect x=\"16\" y=\"17\" width=\"6\" height=\"5\" rx=\"1\"/><path d=\"M12 7v5M5 17v-2.5h14V17M12 12v2.5\"/>", title: "Network Virtualization", description: "Network rules are set in software, keeping sensitive systems apart without recabling.", cost: { label: "Best for", text: "Separating sensitive systems" } },
-        { icon: "<rect x=\"2\" y=\"4\" width=\"20\" height=\"13\" rx=\"2\"/><path d=\"M8 21h8M12 17v4\"/><path d=\"M6 8h5v5H6z\"/>", title: "Desktop Virtualization", description: "Virtual desktop infrastructure (VDI) runs staff desktops on central servers. See our Desktop as a Service.", links: [{ text: "Desktop as a Service", href: "/desktop-as-a-service" }], cost: { label: "Best for", text: "Hybrid and remote teams" } },
-        { icon: "<rect x=\"3\" y=\"3\" width=\"8\" height=\"8\" rx=\"2\"/><rect x=\"13\" y=\"3\" width=\"8\" height=\"8\" rx=\"2\"/><rect x=\"3\" y=\"13\" width=\"8\" height=\"8\" rx=\"2\"/><path d=\"M17 14v6M14 17h6\"/>", title: "Application Virtualization", description: "Business apps are delivered from one central server and updated in one place.", cost: { label: "Best for", text: "Shared business software" } },
-        { icon: "<rect x=\"2\" y=\"6\" width=\"7\" height=\"12\" rx=\"1.5\"/><rect x=\"15\" y=\"6\" width=\"7\" height=\"12\" rx=\"1.5\" stroke-dasharray=\"2 2\"/><path d=\"M10 12h4M12 10l2 2-2 2\"/>", title: "Moving Existing Servers", description: "Current servers are converted into virtual machines with their data intact.", cost: { label: "Best for", text: "First-time projects" } },
+        {
+          icon: '<rect x="3" y="3" width="18" height="7" rx="1.5"/><rect x="3" y="14" width="18" height="7" rx="1.5"/><path d="M7 6.5h.01M7 17.5h.01M11 6.5h6M11 17.5h6"/>',
+          title: "Server Virtualization",
+          description:
+            "Business systems move onto fewer servers and continue to run independently.",
+          cost: { label: "Best for", text: "Ageing server rooms" },
+        },
+        {
+          icon: '<ellipse cx="12" cy="5" rx="8" ry="2.5"/><path d="M4 5v6c0 1.4 3.6 2.5 8 2.5s8-1.1 8-2.5V5"/><path d="M4 11v6c0 1.4 3.6 2.5 8 2.5s8-1.1 8-2.5v-6"/>',
+          title: "Storage Virtualization",
+          description:
+            "Storage virtualization solutions pool several devices into one growing resource.",
+          cost: { label: "Best for", text: "Growing file and data volumes" },
+        },
+        {
+          icon: '<rect x="9" y="2" width="6" height="5" rx="1"/><rect x="2" y="17" width="6" height="5" rx="1"/><rect x="16" y="17" width="6" height="5" rx="1"/><path d="M12 7v5M5 17v-2.5h14V17M12 12v2.5"/>',
+          title: "Network Virtualization",
+          description:
+            "Network rules are set in software, keeping sensitive systems apart without recabling.",
+          cost: { label: "Best for", text: "Separating sensitive systems" },
+        },
+        {
+          icon: '<rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4"/><path d="M6 8h5v5H6z"/>',
+          title: "Desktop Virtualization",
+          description:
+            "Virtual desktop infrastructure (VDI) runs staff desktops on central servers. See our Desktop as a Service.",
+          links: [
+            { text: "Desktop as a Service", href: "/desktop-as-a-service" },
+          ],
+          cost: { label: "Best for", text: "Hybrid and remote teams" },
+        },
+        {
+          icon: '<rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="3" width="8" height="8" rx="2"/><rect x="3" y="13" width="8" height="8" rx="2"/><path d="M17 14v6M14 17h6"/>',
+          title: "Application Virtualization",
+          description:
+            "Business apps are delivered from one central server and updated in one place.",
+          cost: { label: "Best for", text: "Shared business software" },
+        },
+        {
+          icon: '<rect x="2" y="6" width="7" height="12" rx="1.5"/><rect x="15" y="6" width="7" height="12" rx="1.5" stroke-dasharray="2 2"/><path d="M10 12h4M12 10l2 2-2 2"/>',
+          title: "Moving Existing Servers",
+          description:
+            "Current servers are converted into virtual machines with their data intact.",
+          cost: { label: "Best for", text: "First-time projects" },
+        },
       ],
     },
     {
@@ -137,9 +221,27 @@ export const virtualization: CyberSolutionPage = {
       plainLast: true,
       accentLast: true,
       rows: [
-        { label: "Management Complexity", cells: ["Several business systems now depend on the same servers, which need closer monitoring.", "We set up monitoring with alerts and hand over clear documentation to your IT team."] },
-        { label: "Licensing Costs", cells: ["Some software is priced per server or per processor, which affects the total cost.", "We size servers with licensing in mind and show the cost of each option upfront."] },
-        { label: "Performance Overhead", cells: ["The virtualization layer uses a small share of each server's capacity.", "Servers are sized from real usage data, with spare capacity kept for busy periods."] },
+        {
+          label: "Management Complexity",
+          cells: [
+            "Several business systems now depend on the same servers, which need closer monitoring.",
+            "We set up monitoring with alerts and hand over clear documentation to your IT team.",
+          ],
+        },
+        {
+          label: "Licensing Costs",
+          cells: [
+            "Some software is priced per server or per processor, which affects the total cost.",
+            "We size servers with licensing in mind and show the cost of each option upfront.",
+          ],
+        },
+        {
+          label: "Performance Overhead",
+          cells: [
+            "The virtualization layer uses a small share of each server's capacity.",
+            "Servers are sized from real usage data, with spare capacity kept for busy periods.",
+          ],
+        },
       ],
     },
     {
@@ -150,19 +252,46 @@ export const virtualization: CyberSolutionPage = {
         tag: "Business continuity",
         heading: "Keeping Your Systems Available",
         highlightLast: 1,
-        subhead: "Each design includes a recovery plan for hardware faults, failed updates and site outages, scaled to the level of protection you need.",
+        subhead:
+          "Each design includes a recovery plan for hardware faults, failed updates and site outages, scaled to the level of protection you need.",
       },
       items: [
-        { kicker: "Planned Maintenance", icon: "<path d=\"M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z\"/>", title: "Live Migration", description: "Updates can be applied during business hours, as running systems move to another server first." },
-        { kicker: "Host Failure", icon: "<rect x=\"3\" y=\"3\" width=\"18\" height=\"7\" rx=\"1.5\"/><rect x=\"3\" y=\"14\" width=\"18\" height=\"7\" rx=\"1.5\"/><path d=\"M7 6.5h.01M17 15.5l-3 3M14 15.5l3 3\"/>", title: "Clustered Failover", description: "If a server fails, another server in the cluster restarts the affected systems automatically." },
-        { kicker: "Faulty Update", icon: "<path d=\"M3 12a9 9 0 1 0 3-6.7L3 8\"/><path d=\"M3 3v5h5\"/>", title: "Snapshot Rollback", description: "If an update causes problems, the system returns to its earlier working state, limiting downtime." },
-        { kicker: "Site Outage", icon: "<path d=\"M12 2a7 7 0 0 0-7 7c0 5.3 7 13 7 13s7-7.7 7-13a7 7 0 0 0-7-7z\"/><circle cx=\"12\" cy=\"9\" r=\"2.5\"/>", title: "Replica Start-Up", description: "A replicated copy kept at a second site or in the cloud is brought online to restore service." },
+        {
+          kicker: "Planned Maintenance",
+          icon: '<path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/>',
+          title: "Live Migration",
+          description:
+            "Updates can be applied during business hours, as running systems move to another server first.",
+        },
+        {
+          kicker: "Host Failure",
+          icon: '<rect x="3" y="3" width="18" height="7" rx="1.5"/><rect x="3" y="14" width="18" height="7" rx="1.5"/><path d="M7 6.5h.01M17 15.5l-3 3M14 15.5l3 3"/>',
+          title: "Clustered Failover",
+          description:
+            "If a server fails, another server in the cluster restarts the affected systems automatically.",
+        },
+        {
+          kicker: "Faulty Update",
+          icon: '<path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/>',
+          title: "Snapshot Rollback",
+          description:
+            "If an update causes problems, the system returns to its earlier working state, limiting downtime.",
+        },
+        {
+          kicker: "Site Outage",
+          icon: '<path d="M12 2a7 7 0 0 0-7 7c0 5.3 7 13 7 13s7-7.7 7-13a7 7 0 0 0-7-7z"/><circle cx="12" cy="9" r="2.5"/>',
+          title: "Replica Start-Up",
+          description:
+            "A replicated copy kept at a second site or in the cloud is brought online to restore service.",
+        },
       ],
       after: [
         {
           kind: "note",
           icon: "ShieldAlert",
-          text: { text: "Snapshots and replicas help with recovery but do not replace backup. We pair each design with a backup copy stored outside the virtual environment." },
+          text: {
+            text: "Snapshots and replicas help with recovery but do not replace backup. We pair each design with a backup copy stored outside the virtual environment.",
+          },
         },
       ],
     },
@@ -173,17 +302,59 @@ export const virtualization: CyberSolutionPage = {
         tag: "Hosting options",
         heading: "Deployment Models for Your Data",
         highlightLast: 3,
-        subhead: "Virtual machines can be hosted in your office, in the Azure cloud or across both, depending on your data requirements.",
+        subhead:
+          "Virtual machines can be hosted in your office, in the Azure cloud or across both, depending on your data requirements.",
       },
-      label: "Comparison of on-premises, cloud and hybrid hosting for virtual machines",
-      columns: ["Consideration", "On-Premises Servers", "Cloud Virtual Machines", "Hybrid"],
+      label:
+        "Comparison of on-premises, cloud and hybrid hosting for virtual machines",
+      columns: [
+        "Consideration",
+        "On-Premises Servers",
+        "Cloud Virtual Machines",
+        "Hybrid",
+      ],
       plainLast: true,
       rows: [
-        { label: "Best for", cells: ["Steady workloads and data that must stay on site", "Short projects and workloads with changing demand", "Organisations moving to the cloud in phases"] },
-        { label: "Cost model", cells: ["Hardware purchase, followed by support and power costs", "Monthly usage billing, with discounts for steady long-term use", "Owned hardware for core systems plus cloud usage"] },
-        { label: "Scaling", cells: ["Limited to the servers you have installed", "Capacity added or removed as demand changes", "Core load on site with cloud capacity for peaks"] },
-        { label: "Data location", cells: ["Your own server room or rack space", "The cloud region you select, including regions in the UAE", "Each system placed according to your data policies"] },
-        { label: "Ongoing care", cells: ["Servers monitored and maintained by GS IT under an AMC", "Data centre run by the cloud provider, with your systems managed by GS IT under an AMC", "Both environments managed from one view where the tools allow"] },
+        {
+          label: "Best for",
+          cells: [
+            "Steady workloads and data that must stay on site",
+            "Short projects and workloads with changing demand",
+            "Organisations moving to the cloud in phases",
+          ],
+        },
+        {
+          label: "Cost model",
+          cells: [
+            "Hardware purchase, followed by support and power costs",
+            "Monthly usage billing, with discounts for steady long-term use",
+            "Owned hardware for core systems plus cloud usage",
+          ],
+        },
+        {
+          label: "Scaling",
+          cells: [
+            "Limited to the servers you have installed",
+            "Capacity added or removed as demand changes",
+            "Core load on site with cloud capacity for peaks",
+          ],
+        },
+        {
+          label: "Data location",
+          cells: [
+            "Your own server room or rack space",
+            "The cloud region you select, including regions in the UAE",
+            "Each system placed according to your data policies",
+          ],
+        },
+        {
+          label: "Ongoing care",
+          cells: [
+            "Servers monitored and maintained by GS IT under an AMC",
+            "Data centre run by the cloud provider, with your systems managed by GS IT under an AMC",
+            "Both environments managed from one view where the tools allow",
+          ],
+        },
       ],
     },
     {
@@ -206,7 +377,9 @@ export const virtualization: CyberSolutionPage = {
               checks: [
                 { text: "Unused features removed to reduce weak points" },
                 { text: "Security updates applied on a set schedule" },
-                { text: "Admin access limited to named staff with two-step sign-in" },
+                {
+                  text: "Admin access limited to named staff with two-step sign-in",
+                },
               ],
             },
             {
@@ -239,14 +412,41 @@ export const virtualization: CyberSolutionPage = {
         tag: "Implementation",
         heading: "A Phased Rollout\nWith Sign-Off at Each Stage",
         highlightLast: 5,
-        subhead: "IT virtualization solutions from GS IT are delivered in planned stages, and the next stage begins only after your team approves.",
+        subhead:
+          "IT virtualization solutions from GS IT are delivered in planned stages, and the next stage begins only after your team approves.",
       },
       items: [
-        { number: "01", title: "Discover", description: "We review your servers and how much of their capacity each system uses." },
-        { number: "02", title: "Design", description: "You receive a design covering server sizing, storage and licensing costs." },
-        { number: "03", title: "Build", description: "We install and test the new servers before any business system moves." },
-        { number: "04", title: "Migrate", description: "Systems move in planned groups, with access checked after each move." },
-        { number: "05", title: "Manage", description: "Ongoing care continues under an IT AMC, with updates and regular reviews.", links: [{ text: "IT AMC", href: "/it-amc-dubai" }] },
+        {
+          number: "01",
+          title: "Discover",
+          description:
+            "We review your servers and how much of their capacity each system uses.",
+        },
+        {
+          number: "02",
+          title: "Design",
+          description:
+            "You receive a design covering server sizing, storage and licensing costs.",
+        },
+        {
+          number: "03",
+          title: "Build",
+          description:
+            "We install and test the new servers before any business system moves.",
+        },
+        {
+          number: "04",
+          title: "Migrate",
+          description:
+            "Systems move in planned groups, with access checked after each move.",
+        },
+        {
+          number: "05",
+          title: "Manage",
+          description:
+            "Ongoing care continues under an IT AMC, with updates and regular reviews.",
+          links: [{ text: "IT AMC", href: "/it-amc-dubai" }],
+        },
       ],
     },
     {
@@ -263,10 +463,31 @@ export const virtualization: CyberSolutionPage = {
       groups: [
         {
           items: [
-            { title: "150+", text: { text: "IT specialists covering servers, cloud platforms and security." } },
-            { title: "1,500+", text: { text: "Organisations across the UAE supported with IT infrastructure." } },
-            { title: "98%", text: { text: "Client retention, with support continuing well beyond go-live." } },
-            { title: "10 min", text: { text: "Remote response on critical issues for clients on an AMC." }, dark: true },
+            {
+              title: "150+",
+              text: {
+                text: "IT specialists covering servers, cloud platforms and security.",
+              },
+            },
+            {
+              title: "1,500+",
+              text: {
+                text: "Organisations across the UAE supported with IT infrastructure.",
+              },
+            },
+            {
+              title: "98%",
+              text: {
+                text: "Client retention, with support continuing well beyond go-live.",
+              },
+            },
+            {
+              title: "10 min",
+              text: {
+                text: "Remote response on critical issues for clients on an AMC.",
+              },
+              dark: true,
+            },
           ],
         },
       ],
@@ -281,16 +502,62 @@ export const virtualization: CyberSolutionPage = {
         subhead: "",
       },
       items: [
-        { question: "What should we budget for virtualization services in Dubai?", answer: "Your budget for virtualization services in Dubai depends mainly on how many servers are needed and which licences you already own. The level of backup and redundancy you choose also affects the total. After the assessment, you receive an itemised proposal covering hardware, licensing and labour." },
-        { question: "Can we reuse our existing servers and storage?", answer: "Often, yes, if the servers are still supported by the vendor and powerful enough to run several systems at once. Existing disk arrays can often remain in service. During the assessment, we confirm which equipment can be retained and which is due for replacement." },
-        { question: "Will our business applications work on virtual machines?", answer: "Most business applications run unchanged, since a virtual machine behaves like a standard computer. Programs that depend on a USB licence key or specialist hardware are the usual exceptions. We test these during planning and connect the device to the virtual machine where possible." },
-        { question: "How long does a virtualization project take?", answer: "A single-site project with a few dozen servers often takes several weeks once the design is approved. Hardware delivery times and the availability of after-hours windows determine the overall timeline. Your proposal includes a schedule showing when each system moves." },
-        { question: "Do we need new storage hardware?", answer: "Only if you want systems to move or restart automatically between servers. A single server can run from its own disks, though a hardware fault would then stop all of its systems. For multi-server setups, we either add a shared storage unit or use storage virtualization solutions to pool the drives your servers already have.", links: [{ text: "shared storage unit", href: "/server-storage" }] },
-        { question: "Do you offer VDI solutions for remote and hybrid staff?", answer: "Yes. We design and build VDI infrastructure that runs staff desktops on central servers, and employees open them as a virtual remote desktop from home or while travelling. Company data stays on central servers, and copying it to personal devices can be blocked. For a fully managed cloud option, our Desktop as a Service is also available.", links: [{ text: "Desktop as a Service", href: "/desktop-as-a-service" }] },
-        { question: "How is virtual desktop pricing worked out?", answer: "Virtual desktop pricing depends on the number of users and how much computing power their desktops need. On-site virtual desktop hosting involves a server purchase followed by ongoing support costs. Desktops hosted in the cloud are usually billed monthly, which spreads the cost over time." },
-        { question: "How is storage virtualization different from data virtualization?", answer: "Storage virtualization solutions pool physical disks into one shared resource, whereas data virtualization solutions give applications a single view of information held in separate sources such as databases and business applications. The first makes better use of storage capacity, and the second mainly supports reporting and analytics. Server projects often include storage virtualization, and the assessment shows whether data virtualization would also add value." },
-        { question: "Can you take over from our current VDI provider?", answer: "In most cases, yes. Environments set up by other VDI solution providers can be moved to a new platform in planned groups. We review how the current setup is configured and test the move on a copy first. Users keep working in their current virtual desktop environment until the new one is confirmed." },
-        { question: "Can we reuse the server licences we already own?", answer: "In many cases you can, depending on the licence type and whether your support agreement is still active. Some server licences cover an unlimited number of virtual machines on one licensed server, which can make larger virtualization solutions more economical. Existing licences may also reduce the cost of running virtual machines in the cloud." },
+        {
+          question:
+            "What should we budget for virtualization services in Dubai?",
+          answer:
+            "Your budget for virtualization services in Dubai depends mainly on how many servers are needed and which licences you already own. The level of backup and redundancy you choose also affects the total. After the assessment, you receive an itemised proposal covering hardware, licensing and labour.",
+        },
+        {
+          question: "Can we reuse our existing servers and storage?",
+          answer:
+            "Often, yes, if the servers are still supported by the vendor and powerful enough to run several systems at once. Existing disk arrays can often remain in service. During the assessment, we confirm which equipment can be retained and which is due for replacement.",
+        },
+        {
+          question: "Will our business applications work on virtual machines?",
+          answer:
+            "Most business applications run unchanged, since a virtual machine behaves like a standard computer. Programs that depend on a USB licence key or specialist hardware are the usual exceptions. We test these during planning and connect the device to the virtual machine where possible.",
+        },
+        {
+          question: "How long does a virtualization project take?",
+          answer:
+            "A single-site project with a few dozen servers often takes several weeks once the design is approved. Hardware delivery times and the availability of after-hours windows determine the overall timeline. Your proposal includes a schedule showing when each system moves.",
+        },
+        {
+          question: "Do we need new storage hardware?",
+          answer:
+            "Only if you want systems to move or restart automatically between servers. A single server can run from its own disks, though a hardware fault would then stop all of its systems. For multi-server setups, we either add a shared storage unit or use storage virtualization solutions to pool the drives your servers already have.",
+          links: [{ text: "shared storage unit", href: "/server-storage" }],
+        },
+        {
+          question: "Do you offer VDI solutions for remote and hybrid staff?",
+          answer:
+            "Yes. We design and build VDI infrastructure that runs staff desktops on central servers, and employees open them as a virtual remote desktop from home or while travelling. Company data stays on central servers, and copying it to personal devices can be blocked. For a fully managed cloud option, our Desktop as a Service is also available.",
+          links: [
+            { text: "Desktop as a Service", href: "/desktop-as-a-service" },
+          ],
+        },
+        {
+          question: "How is virtual desktop pricing worked out?",
+          answer:
+            "Virtual desktop pricing depends on the number of users and how much computing power their desktops need. On-site virtual desktop hosting involves a server purchase followed by ongoing support costs. Desktops hosted in the cloud are usually billed monthly, which spreads the cost over time.",
+        },
+        {
+          question:
+            "How is storage virtualization different from data virtualization?",
+          answer:
+            "Storage virtualization solutions pool physical disks into one shared resource, whereas data virtualization solutions give applications a single view of information held in separate sources such as databases and business applications. The first makes better use of storage capacity, and the second mainly supports reporting and analytics. Server projects often include storage virtualization, and the assessment shows whether data virtualization would also add value.",
+        },
+        {
+          question: "Can you take over from our current VDI provider?",
+          answer:
+            "In most cases, yes. Environments set up by other VDI solution providers can be moved to a new platform in planned groups. We review how the current setup is configured and test the move on a copy first. Users keep working in their current virtual desktop environment until the new one is confirmed.",
+        },
+        {
+          question: "Can we reuse the server licences we already own?",
+          answer:
+            "In many cases you can, depending on the licence type and whether your support agreement is still active. Some server licences cover an unlimited number of virtual machines on one licensed server, which can make larger virtualization solutions more economical. Existing licences may also reduce the cost of running virtual machines in the cloud.",
+        },
       ],
     },
   ],
@@ -312,12 +579,18 @@ export const virtualization: CyberSolutionPage = {
       { text: "." },
     ],
     messageLabel: "What do you need to solve?",
-    messagePlaceholder: "For example: our file and accounting servers are out of warranty and running short on storage.",
+    messagePlaceholder:
+      "For example: our file and accounting servers are out of warranty and running short on storage.",
     contacts: CONTACTS,
     formId: "enquiry",
     formTitle: "Request a virtualization assessment",
     formSub: "A GS IT specialist will contact you to arrange it.",
-    select: { name: "servers", label: "Number of servers", empty: "Select", options: ["1 to 3", "4 to 10", "11 to 50", "More than 50"] },
+    select: {
+      name: "servers",
+      label: "Number of servers",
+      empty: "Select",
+      options: ["1 to 3", "4 to 10", "11 to 50", "More than 50"],
+    },
     fields: [
       {
         name: "setup",
@@ -325,7 +598,12 @@ export const virtualization: CyberSolutionPage = {
         type: "select",
         show: ["consultation"],
         empty: "Select",
-        options: ["All physical servers", "Partly virtualized", "Fully virtualized, planning a change", "Not sure yet"],
+        options: [
+          "All physical servers",
+          "Partly virtualized",
+          "Fully virtualized, planning a change",
+          "Not sure yet",
+        ],
       },
     ],
     engineer: "infrastructure engineer",
@@ -355,7 +633,8 @@ export const virtualization: CyberSolutionPage = {
       "@id": `${SITE}/${SLUG}#service`,
       name: "Virtualization Services",
       serviceType: "Server, storage, network and desktop virtualization",
-      description: "Virtualization services planned, built and supported by GS IT for businesses across the UAE.",
+      description:
+        "Virtualization services planned, built and supported by GS IT for businesses across the UAE.",
       url: `${SITE}/${SLUG}`,
       areaServed: { "@type": "Country", name: "United Arab Emirates" },
       provider: { "@id": `${SITE}/#organization` },
@@ -365,8 +644,18 @@ export const virtualization: CyberSolutionPage = {
       "@type": "BreadcrumbList",
       itemListElement: [
         { "@type": "ListItem", position: 1, name: "Home", item: `${SITE}/` },
-        { "@type": "ListItem", position: 2, name: "IT Infrastructure", item: `${SITE}/ict-solutions-dubai` },
-        { "@type": "ListItem", position: 3, name: "Virtualization", item: `${SITE}/${SLUG}` },
+        {
+          "@type": "ListItem",
+          position: 2,
+          name: "IT Infrastructure",
+          item: `${SITE}/ict-solutions-dubai`,
+        },
+        {
+          "@type": "ListItem",
+          position: 3,
+          name: "Virtualization",
+          item: `${SITE}/${SLUG}`,
+        },
       ],
     },
     {

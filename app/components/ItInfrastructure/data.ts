@@ -173,14 +173,14 @@ export const infrastructureData = {
   highlightLast: 5,
   subhead:
     "Networks, servers and business communications: the three layers most business systems depend on. We design, install and support all three as one connected infrastructure.",
-  cta:{
-  title: "Looking for a specific IT infrastructure solution? ",
-  description:"Our scope extends beyond the services featured here. Reach out today to evaluate how we can support your specific infrastructure needs. ",
-  button:'Get in touch',
-  href: "/contact-it-services-dubai",
-  background:"bg-[#F5F9FC]",
-
-} ,
+  cta: {
+    title: "Looking for a specific IT infrastructure solution? ",
+    description:
+      "Our scope extends beyond the services featured here. Reach out today to evaluate how we can support your specific infrastructure needs. ",
+    button: "Get in touch",
+    href: "/contact-it-services-dubai",
+    background: "bg-[#F5F9FC]",
+  },
   cardData: [
     {
       id: "1",
@@ -190,7 +190,8 @@ export const infrastructureData = {
           id: "structured-cabling",
           titleLine1: "Structured Cabling",
           titleLine2: "",
-          description: "Cat6A and fiber built to ANSI/TIA-568 and ISO/IEC 11801 standards, Fluke tested and fully documented at handover.",
+          description:
+            "Cat6A and fiber built to ANSI/TIA-568 and ISO/IEC 11801 standards, Fluke tested and fully documented at handover.",
           image: "/assets/images/it-infrastructure/cabling1.jpeg",
           alt: "Organized network patch panels and Ethernet cabling in an IT rack",
           highlighted: true,
@@ -200,7 +201,8 @@ export const infrastructureData = {
           id: "switching-routing",
           titleLine1: "Switching & Routing",
           titleLine2: "",
-          description: "Core switches and edge routers configured for reliable uptime and consistent speed.",
+          description:
+            "Core switches and edge routers configured for reliable uptime and consistent speed.",
           image: "/assets/images/it-infrastructure/networking2.jpeg",
           alt: "IT technician inspecting network equipment in server racks",
           highlighted: true,
@@ -210,7 +212,8 @@ export const infrastructureData = {
           id: "business-managed-wi-fi",
           titleLine1: "Business & Managed Wi-Fi",
           titleLine2: "",
-          description: "Wi-Fi 6/6E with RF surveys, guest isolation and central management for planned coverage across each floor.",
+          description:
+            "Wi-Fi 6/6E with RF surveys, guest isolation and central management for planned coverage across each floor.",
           image: "/assets/images/it-infrastructure/networking4.jpeg",
           alt: "Technician connecting an Ethernet cable to a wireless router",
           highlighted: true,
@@ -220,7 +223,8 @@ export const infrastructureData = {
           id: "sd-wan-branch-connectivity",
           titleLine1: "SD-WAN & Branch Connectivity",
           titleLine2: "",
-          description: "Intelligent traffic steering and secure links between branches, without costly MPLS dependency.",
+          description:
+            "Intelligent traffic steering and secure links between branches, without costly MPLS dependency.",
           image: "/assets/images/it-infrastructure/networking.jpg",
           alt: "Laptop displaying connected network security concepts",
           highlighted: true,
@@ -230,7 +234,8 @@ export const infrastructureData = {
           id: "iot-solutions",
           titleLine1: "IoT Solutions",
           titleLine2: "",
-          description: "Segmented networks that connect sensors, smart meters and building systems, kept separate from core business systems.",
+          description:
+            "Segmented networks that connect sensors, smart meters and building systems, kept separate from core business systems.",
           image: "/assets/images/it-infrastructure/physical.jpg",
           alt: "Connected smart building devices and IoT control interface",
           highlighted: true,
@@ -246,7 +251,8 @@ export const infrastructureData = {
           id: "server-solutions",
           titleLine1: "Server Solutions",
           titleLine2: "",
-          description: "Rack and tower servers sized to your workloads, with headroom to grow.",
+          description:
+            "Rack and tower servers sized to your workloads, with headroom to grow.",
           image: "/assets/images/it-infrastructure/server3.jpeg",
           highlighted: true,
           url: "/server-and-storage",
@@ -255,7 +261,8 @@ export const infrastructureData = {
           id: "nas-san-storage",
           titleLine1: "NAS & SAN Storage",
           titleLine2: "",
-          description: "Centralized storage with synchronized access, simpler backups and room to scale.",
+          description:
+            "Centralized storage with synchronized access, simpler backups and room to scale.",
           image: "/assets/images/it-infrastructure/server1.jpeg",
           highlighted: true,
           url: "/nas-solutions",
@@ -264,8 +271,9 @@ export const infrastructureData = {
           id: "virtualization",
           titleLine1: "Virtualization",
           titleLine2: "",
-          description: "Run more workloads on fewer servers, with failover that helps keep applications online.",
-          image: "/assets/images/it-infrastructure/server2.jpeg",
+          description:
+            "Run more workloads on fewer servers, with failover that helps keep applications online.",
+          image: "/assets/images/it-infrastructure/virtualization.webp",
           highlighted: true,
           url: "/virtualization",
         },
@@ -279,7 +287,8 @@ export const infrastructureData = {
           id: "ip-telephony-pbx",
           titleLine1: "IP Telephony & PBX",
           titleLine2: "",
-          description: "On-premises IP PBX and desk phones that bring calls, extensions and voicemail into one system.",
+          description:
+            "On-premises IP PBX and desk phones that bring calls, extensions and voicemail into one system.",
           image: "/assets/images/it-infrastructure/physical3.jpeg",
           highlighted: true,
           url: "/ip-phone-solutions",
@@ -288,7 +297,8 @@ export const infrastructureData = {
           id: "cloud-pbx",
           titleLine1: "Cloud PBX",
           titleLine2: "",
-          description: "A hosted phone system your team uses from the office, at home or on mobile.",
+          description:
+            "A hosted phone system your team uses from the office, at home or on mobile.",
           image: "/assets/images/ip-phone/overview1.jpeg",
           highlighted: true,
           url: "/cloud-pbx-dubai",
@@ -297,7 +307,8 @@ export const infrastructureData = {
           id: "call-contact-center-solutions",
           titleLine1: "Call & Contact Center Solutions",
           titleLine2: "",
-          description: "Call queues, IVR, recording and reporting, so customer calls reach the right person.",
+          description:
+            "Call queues, IVR, recording and reporting, so customer calls reach the right person.",
           image: "/assets/images/call-center-solutions/core-capabilities.jpeg",
           highlighted: true,
           url: "/call-center-solutions",

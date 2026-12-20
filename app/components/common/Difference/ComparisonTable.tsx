@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useLayoutEffect, useRef } from "react";
+import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import { Swiper, SwiperSlide } from "swiper/react";
 import "swiper/css";
 
@@ -13,6 +13,8 @@ export interface ComparisonRow {
 interface ComparisonTableProps {
   data: ComparisonRow[];
     gridclass?:string;
+  // Opt-in: on screens up to 430px, show the "with" (GS IT) column right after the scenario column, before "without". Off keeps the old order.
+  withFirstOnMobile?: boolean;
   headers: {
     scenario: string;
     without: string;
@@ -24,6 +26,7 @@ export default function ComparisonTable({
   data,
   headers,
   gridclass,
+  withFirstOnMobile = false,
 }: ComparisonTableProps) {
   // Refs to every `.rowheight` element, grouped by row index across all
   // three desktop columns (scenario / without / with).
@@ -67,6 +70,9 @@ export default function ComparisonTable({
   };
 
   const equalizeAll = () => {
+    // Drop cells from slides that were rebuilt (withFirst swap) and are no longer on the page
+    headerRefs.current = headerRefs.current.filter((el) => el.isConnected);
+    rowRefs.current = rowRefs.current.map((cells) => (cells ?? []).filter((el) => el.isConnected));
     // Headers — a single group of 3, equalized to whichever wraps tallest.
     // min-height (not padding-bottom) is what absorbs the extra space from
     // a wrapped 2nd line, so a wrapped header doesn't ALSO keep its full
@@ -77,10 +83,21 @@ export default function ComparisonTable({
     rowRefs.current.forEach((cells) => equalizeGroup(cells));
   };
 
+  // withFirstOnMobile: true up to 430px. Starts true so small phones get it at first paint; wider screens switch back after mount.
+  const [withFirst, setWithFirst] = useState(withFirstOnMobile);
+  useEffect(() => {
+    if (!withFirstOnMobile) return;
+    const mq = window.matchMedia("(max-width: 430px)");
+    const update = () => setWithFirst(mq.matches);
+    update();
+    mq.addEventListener("change", update);
+    return () => mq.removeEventListener("change", update);
+  }, [withFirstOnMobile]);
+
   useLayoutEffect(() => {
     equalizeAll();
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [data, headers]);
+  }, [data, headers, withFirst]);
 
   useEffect(() => {
     const handleResize = () => equalizeAll();
@@ -93,6 +110,44 @@ export default function ComparisonTable({
     return () => window.removeEventListener("resize", handleResize);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
+
+  // Phone slides: "without" and "with" columns (swiped beside the fixed scenario column)
+  const withoutSlide = (
+    <SwiperSlide key="without" style={{ width: 175, flexShrink: 0 }}>
+      <div className="relative   rounded-2xl bg-[#F7FBFF] bg1">
+        <h3     ref={setHeaderRef} className=" text-[16px] lg:text-27    leading-[1.75] lg:leading-[1.2967] tracking-[-3%]    text-[#909090]  md:font-medium   md:mb-6  px-2 md:px-5 pt-5 pb-5 md:pb-0">
+          {headers.without}
+        </h3>
+        <hr className="mx-2   border-[#D3D3D3]" />
+        <div className="divide-y divide-[#D3D3D3]">
+          {data.map((row, i) => (
+            <div key={i} className="p-2 md:p-4 rowheight" ref={setRowRef(i)}>
+              <p className="text-18 text-[#ABAFB4]">
+                {row.without}
+              </p>
+            </div>
+          ))}
+        </div>
+      </div>
+    </SwiperSlide>
+  );
+  const withSlide = (
+    <SwiperSlide key="with" style={{ width: 197, flexShrink: 0 }}>
+      <div className="relative rounded-2xl bg-[linear-gradient(135deg,#1A2E6E_0%,#1A3FA0_100%)] bg-2">
+        <h3     ref={setHeaderRef} className=" text-[16px] lg:text-27  leading-[1.75] lg:leading-[1.2967] tracking-[-3%]    text-white  md:font-medium  md:mb-6 ps-2 md:px-5 pt-5 pb-5 md:pb-0">
+          {headers.with}
+        </h3>{" "}
+        <hr className="mx-2   border-[#D3D3D3]" />
+        <div className="divide-y divide-[#d3d3d3]">
+          {data.map((row, i) => (
+            <div key={i} className="p-2 md:p-4  rowheight" ref={setRowRef(i)}>
+              <p className="text-18 text-white   ">{row.with}</p>
+            </div>
+          ))}
+        </div>
+      </div>
+    </SwiperSlide>
+  );
 
   return (
     <div className="relative rounded-3xl bg-[#F3F6FB] p-2 md:p-6 mt-6 md:mt-52 overflow-auto">
@@ -117,6 +172,7 @@ export default function ComparisonTable({
           style={{ clipPath: "inset(0 -100vw 0 0)" }}
         >
           <Swiper
+            key={withFirst ? "with-first" : "without-first"}
             slidesPerView={"auto"}
             spaceBetween={8}
             threshold={5}
@@ -125,39 +181,7 @@ export default function ComparisonTable({
             allowTouchMove={true}
             className="!overflow-visible"
           >
-            <SwiperSlide style={{ width: 175, flexShrink: 0 }}>
-              <div className="relative   rounded-2xl bg-[#F7FBFF] bg1">
-                <h3     ref={setHeaderRef} className=" text-[16px] lg:text-27    leading-[1.75] lg:leading-[1.2967] tracking-[-3%]    text-[#909090]  md:font-medium   md:mb-6  px-2 md:px-5 pt-5 pb-5 md:pb-0">
-                  {headers.without}
-                </h3>
-                <hr className="mx-2   border-[#D3D3D3]" />
-                <div className="divide-y divide-[#D3D3D3]">
-                  {data.map((row, i) => (
-                    <div key={i} className="p-2 md:p-4 rowheight" ref={setRowRef(i)}>
-                      <p className="text-18 text-[#ABAFB4]">
-                        {row.without}
-                      </p>
-                    </div>
-                  ))}
-                </div>
-              </div>
-            </SwiperSlide>
-
-            <SwiperSlide style={{ width: 197, flexShrink: 0 }}>
-              <div className="relative rounded-2xl bg-[linear-gradient(135deg,#1A2E6E_0%,#1A3FA0_100%)] bg-2">
-                <h3     ref={setHeaderRef} className=" text-[16px] lg:text-27  leading-[1.75] lg:leading-[1.2967] tracking-[-3%]    text-white  md:font-medium  md:mb-6 ps-2 md:px-5 pt-5 pb-5 md:pb-0">
-                  {headers.with}
-                </h3>{" "}
-                <hr className="mx-2   border-[#D3D3D3]" />
-                <div className="divide-y divide-[#d3d3d3]">
-                  {data.map((row, i) => (
-                    <div key={i} className="p-2 md:p-4  rowheight" ref={setRowRef(i)}>
-                      <p className="text-18 text-white   ">{row.with}</p>
-                    </div>
-                  ))}
-                </div>
-              </div>
-            </SwiperSlide>
+            {withFirst ? [withSlide, withoutSlide] : [withoutSlide, withSlide]}
           </Swiper>
         </div>
       </div>
