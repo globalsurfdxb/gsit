@@ -60,6 +60,7 @@ export const FORM_KEY_CATEGORIES = {
   cctv_consultation: "service_enquiry",
   cctv_quote_request: "service_enquiry",
   cabling_enquiry: "service_enquiry",
+  video_conferencing_enquiry: "service_enquiry",
   managed_it_callback: "service_enquiry",
   // Demo
   barco_demo_request: "demo_request",

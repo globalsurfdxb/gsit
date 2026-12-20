@@ -14,6 +14,7 @@ import SendingText from "@/app/components/common/forms/SendingText";
 import { FORM_KEY_CATEGORIES } from "@/app/types/formSubmission";
 import RecaptchaCheckbox from "@/app/components/common/forms/RecaptchaCheckbox";
 import FieldError from "@/app/components/common/forms/FieldError";
+import { inputFilterFor } from "@/app/components/common/forms/inputFilters";
 import { fieldErrorsFrom, formErrorMessage, validateContact, validateNumberControls } from "@/app/lib/form-validation";
 import { Select, SelectContent, SelectGroup, SelectItem, SelectLabel, SelectTrigger, SelectValue } from "@/components/ui/select";
 
@@ -594,6 +595,7 @@ export default function EnquiryTabs({
                       placeholder={"placeholder" in c ? c.placeholder : undefined}
                       required={c.name !== "company"}
                       value={values[c.name] ?? ""}
+                      onInput={inputFilterFor(c.name, c.type)}
                       onChange={(e) => set(c.name, e.target.value)}
                       aria-invalid={errors[c.name] ? true : undefined}
                       aria-describedby={`${id}-${c.name}-err`}

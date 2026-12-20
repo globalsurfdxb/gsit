@@ -12,7 +12,7 @@ const socialDescription =
   "Share content from compatible laptops and mobile devices without a wired display connection. Explore wireless presentation solutions for your meeting rooms.";
 // The mobile banner (716×724, its real size)
 const ogImage = {
-  url: "https://gsit-pink.vercel.app/assets/images/wireless-presetation/wireless-presentationmob1.jpeg",
+  url: `${SITE}/assets/images/wireless-presetation/wireless-presentationmob1.jpeg`,
   width: 716,
   height: 724,
   type: "image/jpeg",

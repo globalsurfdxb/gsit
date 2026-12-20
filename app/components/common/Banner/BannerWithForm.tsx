@@ -11,6 +11,8 @@ import SendingText from "@/app/components/common/forms/SendingText";
 import FormSelect from "@/app/components/common/forms/FormSelect";
 import RecaptchaCheckbox from "@/app/components/common/forms/RecaptchaCheckbox";
 import FieldError from "@/app/components/common/forms/FieldError";
+import { keepNameChars, keepPhoneChars } from "@/app/components/common/forms/inputFilters";
+import RequiredMark from "@/app/components/common/forms/RequiredMark";
 import { fieldErrorsFrom, type FormFieldErrors } from "@/app/lib/form-validation";
 import type { FormKey } from "@/app/types/formSubmission";
 
@@ -268,9 +270,11 @@ export default function BannerWithForm({
               <div>
                 <label htmlFor="cb-name" className={labelClass}>
                   Name
+                  <RequiredMark />
                 </label>
                 <input
                   id="cb-name"
+                  onInput={keepNameChars}
                   type="text"
                   required
                   autoComplete="name"
@@ -287,6 +291,7 @@ export default function BannerWithForm({
                 <div>
                   <label htmlFor="cb-email" className={labelClass}>
                     Work email
+                    <RequiredMark />
                   </label>
                   <input
                     id="cb-email"
@@ -304,6 +309,7 @@ export default function BannerWithForm({
                 <div>
                   <label htmlFor="cb-phone" className={labelClass}>
                     Phone number
+                    <RequiredMark />
                   </label>
                   <input
                     id="cb-phone"
@@ -311,6 +317,7 @@ export default function BannerWithForm({
                     required
                     autoComplete="tel"
                     value={values.phone}
+                    onInput={keepPhoneChars}
                     onChange={handleChange("phone")}
                     aria-invalid={Boolean(fieldErrors.phone)}
                     aria-describedby="cb-phone-error"
@@ -323,6 +330,7 @@ export default function BannerWithForm({
               <div>
                 <label htmlFor="cb-users" className={labelClass}>
                   Number of users
+                  <RequiredMark />
                 </label>
                 <FormSelect
                   id="cb-users"

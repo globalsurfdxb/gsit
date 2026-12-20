@@ -10,6 +10,8 @@ import FormSelect from "@/app/components/common/forms/FormSelect";
 import { FORM_KEY_CATEGORIES } from "@/app/types/formSubmission";
 import RecaptchaCheckbox from "@/app/components/common/forms/RecaptchaCheckbox";
 import FieldError from "@/app/components/common/forms/FieldError";
+import { inputFilterFor } from "@/app/components/common/forms/inputFilters";
+import RequiredMark, { withoutStar } from "@/app/components/common/forms/RequiredMark";
 import { contactFieldForName, fieldErrorsFrom, type FormFieldErrors } from "@/app/lib/form-validation";
 
 export interface StepItem {
@@ -206,12 +208,15 @@ export default function ConsultationSection({
                 const value = form[field.name] ?? "";
                 const mappedField = contactFieldForName(field.name);
                 const required = mappedField !== "company" && field.required;
-                const label = mappedField === "company" ? field.label.replace(/\s*\*\s*$/, "") : field.label;
+                const label = withoutStar(field.label);
                 const errorField = mappedField && mappedField !== "company" ? mappedField : null;
                 const errorId = `${field.name}-error`;
                 return (
                   <div key={field.name} className={`relative ${field.full ? "sm:col-span-2" : ""}`}>
-                    <label htmlFor={field.name} className={labelClass}>{label}</label>
+                    <label htmlFor={field.name} className={labelClass}>
+                      {label}
+                      {required && <RequiredMark />}
+                    </label>
                     {field.type === "select" ? (
                       <FormSelect
                         id={field.name}
@@ -248,6 +253,7 @@ export default function ConsultationSection({
                         autoComplete={field.autoComplete}
                         placeholder={field.placeholder}
                         value={value}
+                        onInput={inputFilterFor(field.name, field.type)}
                         onChange={handleChange}
                         aria-invalid={Boolean(errorField && fieldErrors[errorField])}
                         aria-describedby={errorField ? errorId : undefined}

@@ -8,6 +8,8 @@ import SendingText from "@/app/components/common/forms/SendingText";
 import FormSelect from "@/app/components/common/forms/FormSelect";
 import RecaptchaCheckbox from "@/app/components/common/forms/RecaptchaCheckbox";
 import FieldError from "@/app/components/common/forms/FieldError";
+import { inputFilterFor } from "@/app/components/common/forms/inputFilters";
+import RequiredMark, { withoutStar } from "@/app/components/common/forms/RequiredMark";
 import { contactFieldForName, fieldErrorsFrom, type FormFieldErrors } from "@/app/lib/form-validation";
 
 import { toTitleCase } from "@/app/components/common/titleCase";
@@ -36,8 +38,8 @@ function Field({ f, preset, errors, onChange }: {
   return (
     <div className={`relative ${f.half ? "" : "sm:col-span-2"}`}>
       <label htmlFor={id} className={labelCls}>
-        {mappedField === "company" ? f.label.replace(/\s*\*\s*$/, "") : f.label}
-        {required && "*"}
+        {withoutStar(f.label)}
+        {required && <RequiredMark />}
       </label>
       {f.type === "select" ? (
         <FormSelect
@@ -54,7 +56,7 @@ function Field({ f, preset, errors, onChange }: {
       ) : f.type === "textarea" ? (
         <textarea id={id} name={f.name} defaultValue={preset} required={required} placeholder={f.placeholder} rows={4} className={`${fieldCls} py-3`} />
       ) : (
-        <input id={id} name={f.name} type={f.type} defaultValue={preset} required={required} placeholder={f.placeholder} aria-invalid={Boolean(errorField && errors[errorField])} aria-describedby={errorField ? errorId : undefined} onChange={() => errorField && onChange(errorField)} className={`${fieldCls} h-[50px]`} />
+        <input id={id} name={f.name} type={f.type} defaultValue={preset} required={required} placeholder={f.placeholder} aria-invalid={Boolean(errorField && errors[errorField])} aria-describedby={errorField ? errorId : undefined} onInput={inputFilterFor(f.name, f.type)} onChange={() => errorField && onChange(errorField)} className={`${fieldCls} h-[50px]`} />
       )}
       {errorField && <FieldError id={errorId} message={errors[errorField]} floating />}
     </div>

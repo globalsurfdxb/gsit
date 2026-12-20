@@ -6,6 +6,8 @@ import SectionTag from "@/app/components/common/Heading/SectionTag";
 import HeadingTag from "@/app/components/common/Heading/HeadingTag";
 import CustomButton from "@/app/components/common/CustomButton";
 import FieldError from "@/app/components/common/forms/FieldError";
+import { inputFilterFor } from "@/app/components/common/forms/inputFilters";
+import RequiredMark, { withoutStar } from "@/app/components/common/forms/RequiredMark";
 import { submitFormElement } from "@/app/lib/form-submissions";
 import SendingText from "@/app/components/common/forms/SendingText";
 import RecaptchaCheckbox from "@/app/components/common/forms/RecaptchaCheckbox";
@@ -159,7 +161,7 @@ export default function GetStarted({ data, id }: { data: GetStartedData; id?: st
               gap-y-5 (20px): room for the floating error under each field, nothing reserved. */}
           <div className="mt-5 grid grid-cols-1 gap-x-4 gap-y-5 sm:grid-cols-2">
             {fields.map((f) => (
-              <Field key={f.key} label={f.label} htmlFor={`cq-${f.key}`}>
+              <Field key={f.key} label={f.label} htmlFor={`cq-${f.key}`} required={f.required}>
                 <input
                   id={`cq-${f.key}`}
                   name={f.name}
@@ -169,6 +171,7 @@ export default function GetStarted({ data, id }: { data: GetStartedData; id?: st
                   placeholder={f.placeholder}
                   aria-invalid={Boolean(fieldErrors[f.key])}
                   aria-describedby={`cq-${f.key}-error`}
+                  onInput={inputFilterFor(f.name, f.type)}
                   onChange={clearError(f.key)}
                   className={inputClass}
                 />
@@ -209,12 +212,13 @@ export default function GetStarted({ data, id }: { data: GetStartedData; id?: st
   );
 }
 
-function Field({ label, htmlFor, children, className = "" }: { label: string; htmlFor: string; children: ReactNode; className?: string }) {
+function Field({ label, htmlFor, children, className = "", required = false }: { label: string; htmlFor: string; children: ReactNode; className?: string; required?: boolean }) {
   return (
     // relative: anchors the floating FieldError just below the input
     <div className={`relative flex min-w-0 flex-col gap-2 ${className}`}>
       <label htmlFor={htmlFor} className="text-16 text-[#333]">
-        {label}
+        {withoutStar(label)}
+        {required && <RequiredMark />}
       </label>
       {children}
     </div>

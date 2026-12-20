@@ -4,6 +4,8 @@ import { useState, type FormEvent } from "react";
 import SectionTag from "@/app/components/common/Heading/SectionTag";
 import HeadingTag from "@/app/components/common/Heading/HeadingTag";
 import FieldError from "@/app/components/common/forms/FieldError";
+import { inputFilterFor } from "@/app/components/common/forms/inputFilters";
+import RequiredMark from "@/app/components/common/forms/RequiredMark";
 import RecaptchaCheckbox from "@/app/components/common/forms/RecaptchaCheckbox";
 import { contactData } from "@/app/components/common/data";
 import CustomButton from "@/app/components/common/CustomButton";
@@ -77,7 +79,8 @@ export default function Cta({ data }: { data: CtaData }) {
   const field = (key: string, name: string, lbl: string, type: string, placeholder: string, autoComplete: string) => (
     <div className="flex flex-col gap-1.5">
       <label htmlFor={`hc-${key}`} className={label}>
-        {lbl}*
+        {lbl}
+        <RequiredMark />
       </label>
       <input
         id={`hc-${key}`}
@@ -89,6 +92,7 @@ export default function Cta({ data }: { data: CtaData }) {
         placeholder={placeholder}
         aria-invalid={Boolean(errors[key])}
         aria-describedby={errors[key] ? `hc-${key}-error` : undefined}
+        onInput={inputFilterFor(name, type)}
         onChange={clear(key)}
         className={input}
       />
@@ -155,7 +159,8 @@ export default function Cta({ data }: { data: CtaData }) {
 
                   <div className="flex flex-col gap-1.5 sm:col-span-2">
                     <label htmlFor="hc-service" className={label}>
-                      {form.serviceLabel}*
+                      {form.serviceLabel}
+                      <RequiredMark />
                     </label>
                     <FormSelect
                       id="hc-service"

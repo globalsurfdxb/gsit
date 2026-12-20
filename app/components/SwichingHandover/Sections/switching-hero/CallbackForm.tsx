@@ -6,6 +6,8 @@ import SendingText from "@/app/components/common/forms/SendingText";
 import FormSelect from "@/app/components/common/forms/FormSelect";
 import RecaptchaCheckbox from "@/app/components/common/forms/RecaptchaCheckbox";
 import FieldError from "@/app/components/common/forms/FieldError";
+import { keepNameChars, keepPhoneChars } from "@/app/components/common/forms/inputFilters";
+import RequiredMark, { withoutStar } from "@/app/components/common/forms/RequiredMark";
 import { fieldErrorsFrom, type FormFieldErrors } from "@/app/lib/form-validation";
 
 import { toTitleCase } from "@/app/components/common/titleCase";
@@ -72,8 +74,8 @@ export default function CallbackForm({ data }: { data: CallbackFormData }) {
       <p className="  mb-6 text-16 text-pharagraph !leading-[1.4]">{data.subtitle}</p>
 
       <div className="grid grid-cols-1 gap-x-4 gap-y-5 sm:grid-cols-2">
-        <Field label={labels.name} htmlFor="cb-name">
-          <input id="cb-name" name="Name" type="text" required aria-invalid={Boolean(fieldErrors.name)} aria-describedby="cb-name-error" onChange={() => { setFieldErrors((current) => ({ ...current, name: undefined })); setStatus("idle"); setErrorMessage(""); }} className={inputClass} />
+        <Field label={labels.name} htmlFor="cb-name" required>
+          <input id="cb-name" name="Name" type="text" required onInput={keepNameChars} aria-invalid={Boolean(fieldErrors.name)} aria-describedby="cb-name-error" onChange={() => { setFieldErrors((current) => ({ ...current, name: undefined })); setStatus("idle"); setErrorMessage(""); }} className={inputClass} />
           <FieldError id="cb-name-error" message={fieldErrors.name} floating />
         </Field>
 
@@ -81,13 +83,13 @@ export default function CallbackForm({ data }: { data: CallbackFormData }) {
           <input id="cb-company" name="Company" type="text" className={inputClass} />
         </Field>
 
-        <Field label={labels.email} htmlFor="cb-email">
+        <Field label={labels.email} htmlFor="cb-email" required>
           <input id="cb-email" name="EmailId" type="email" required aria-invalid={Boolean(fieldErrors.email)} aria-describedby="cb-email-error" onChange={() => { setFieldErrors((current) => ({ ...current, email: undefined })); setStatus("idle"); setErrorMessage(""); }} className={inputClass} />
           <FieldError id="cb-email-error" message={fieldErrors.email} floating />
         </Field>
 
-        <Field label={labels.phone} htmlFor="cb-phone">
-          <input id="cb-phone" name="Phone" type="tel" required aria-invalid={Boolean(fieldErrors.phone)} aria-describedby="cb-phone-error" onChange={() => { setFieldErrors((current) => ({ ...current, phone: undefined })); setStatus("idle"); setErrorMessage(""); }} className={inputClass} />
+        <Field label={labels.phone} htmlFor="cb-phone" required>
+          <input id="cb-phone" name="Phone" type="tel" required aria-invalid={Boolean(fieldErrors.phone)} aria-describedby="cb-phone-error" onInput={keepPhoneChars} onChange={() => { setFieldErrors((current) => ({ ...current, phone: undefined })); setStatus("idle"); setErrorMessage(""); }} className={inputClass} />
           <FieldError id="cb-phone-error" message={fieldErrors.phone} floating />
         </Field>
 
@@ -141,15 +143,18 @@ function Field({
   label,
   htmlFor,
   children,
+  required = false,
 }: {
   label: string;
   htmlFor: string;
   children: React.ReactNode;
+  required?: boolean;
 }) {
   return (
     <div className="relative flex flex-col gap-2">
       <label htmlFor={htmlFor} className="text-sm text-paragraph">
-        {label}
+        {withoutStar(label)}
+        {required && <RequiredMark />}
       </label>
       {children}
     </div>
