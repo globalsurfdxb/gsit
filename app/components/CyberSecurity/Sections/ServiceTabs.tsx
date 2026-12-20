@@ -50,9 +50,10 @@ export default function ServiceTabs({ id, data, variant, subtitleClass }: Props)
           >
             {data.categories.map((c, i) => {
               const on = i === active;
+              // The tab is the category's heading (h3); display: contents keeps the button as the row/column item
               return (
+                <h3 key={c.id} className="contents">
                 <button
-                  key={c.id}
                   ref={(el) => {
                     tabRefs.current[i] = el;
                   }}
@@ -71,6 +72,7 @@ export default function ServiceTabs({ id, data, variant, subtitleClass }: Props)
                   <span className={`hidden text-[14px] tabular-nums transition-colors min-[1100px]:inline ${on ? "text-white" : "text-primary"}`}>{num(i)}</span>
                   <span className={`text-[clamp(17px,1.3vw,20px)] transition-colors ${on ? "text-white" : NAVY}`}>{c.name}</span>
                 </button>
+                </h3>
               );
             })}
             <p className="hidden px-1 pt-3 text-[14px] leading-normal text-paragraph min-[1100px]:block">
@@ -98,7 +100,7 @@ export default function ServiceTabs({ id, data, variant, subtitleClass }: Props)
                 <p className="mb-1.5 text-[13px] uppercase tracking-[0.04em] text-primary">
                   {num(ci)} · {cat.name}
                 </p>
-                <h3 className={`text-[clamp(22px,2vw,30px)] font-normal tracking-[-0.02em] ${NAVY}`}>{cat.title}</h3>
+                <p className={`text-[clamp(22px,2vw,30px)] font-normal tracking-[-0.02em] ${NAVY}`}>{cat.title}</p>
               </div>
               <p className="max-w-[46ch] text-16 leading-[1.55] text-paragraph">{cat.description}</p>
             </div>
