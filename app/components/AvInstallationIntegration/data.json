@@ -9,7 +9,7 @@
     "mobbanner": "/assets/images/av-installation-integration/mob-banner1.jpeg",
     "buttons": [
       {
-        "text": "Explore AV installation",
+        "text": "Spaces we equip",
         "icon": "ArrowRight",
         "bgButton": "bg-primary",
         "dark": true,
@@ -261,7 +261,7 @@
     }
   },
   "useCasesData": {
-    "tag": "Use Cases",
+    "tag": "PLAN YOUR SPACE",
     "heading": "AV Installation & Integration\nfor Different Environments",
     "highlightLast": 3,
     "subhead": "Each space is installed and integrated around its size, equipment, connectivity and the way teams use it. Pick a space to start your request.",
@@ -341,7 +341,7 @@
     "note": {
       "text": "If you need a design, our consultants plan the room and provide 2D drawings, with 3D on request, before installation starts.",
       "button": {
-        "text": "No design yet? Start with AV consulting",
+        "text": "No design yet? <uppercase>S</uppercase>tart with AV consulting",
         "href": "/av-design-and-consulting"
       }
     }

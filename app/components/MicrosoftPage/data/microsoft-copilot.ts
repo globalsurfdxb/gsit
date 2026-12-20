@@ -105,7 +105,7 @@ export const page: MicrosoftPageData = {
     }
   ],
   hero: { 
-    tag: "Microsoft partner in Dubai",
+    tag: "Microsoft Copilot AI",
     heading: "Microsoft 365 Copilot in Dubai\nset up safely, used every day",
     highlightLast: 6,
     description: "Microsoft 365 Copilot works inside Word, Excel, PowerPoint, Outlook and Teams, using your mail, files and meetings to draft, summarise and analyse. GS IT helps businesses in Dubai and across the UAE choose the right Copilot licence, fix file permissions before Copilot can see them, and train teams so the licences get used.",

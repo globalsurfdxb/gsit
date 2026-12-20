@@ -321,9 +321,8 @@ export const page: MicrosoftPageData = {
           {
             id: "azure",
             jumpLabel: "Microsoft Azure",
-            image: "/assets/images/microsoft/microsoft-partner-dubai-azure.jpeg",
+            image: "/assets/images/microsoft/azure.jpeg",
             alt: "Azure services hosted in the UAE",
-            contain: true,
             tag: "Cloud",
             title: "Microsoft Azure",
             lead: "Servers, virtual desktops, backup and disaster recovery, hosted in Azure regions in the UAE.",

@@ -127,7 +127,7 @@ export const page: MicrosoftPageData = {
     points: [
       {
         value: "End-to-End",
-        desc: "Migration Services"
+        desc: "Migration services"
       },
       {
         value: "Background",

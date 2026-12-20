@@ -134,12 +134,12 @@ export const page: MicrosoftPageData = {
         desc: "data connectors and solutions"
       },
       {
-        value: "2 tiers",
-        desc: "analytics and data lake"
+        value: "Intelligent ",
+        desc: "Threat detection"
       },
       {
-        value: "31 Mar 2027",
-        desc: "Azure portal management ends"
+        value: "Unified ",
+        desc: "Security visibility"
       }
     ]
   },
