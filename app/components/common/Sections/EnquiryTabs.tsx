@@ -226,7 +226,7 @@ export default function EnquiryTabs({
         set(f.name, allOptions(f).map(val).filter((o) => next.includes(o)).join(", "));
       };
       return (
-        <fieldset key={f.name} className={`grid min-w-0 content-start gap-2.5 ${f.full ? "sm:col-span-2" : ""}`}>
+        <fieldset key={f.name} className={`grid min-w-0 content-start gap-2.5 ${f.full && !f.halfIn?.includes(tab) ? "sm:col-span-2" : ""}`}>
           <legend className={`${labelCls} mb-2.5`}>{f.label}</legend>
           <input type="hidden" name={f.name} value={value} />
           <div className="flex flex-wrap gap-2">
@@ -249,7 +249,7 @@ export default function EnquiryTabs({
       );
     }
     return (
-      <div key={f.name} className={`relative grid min-w-0 grid-cols-1 content-start gap-1.5 ${f.full ? "sm:col-span-2" : ""}`}>
+      <div key={f.name} className={`relative grid min-w-0 grid-cols-1 content-start gap-1.5 ${f.full && !f.halfIn?.includes(tab) ? "sm:col-span-2" : ""}`}>
         <label htmlFor={fid} className={labelCls}>
           {f.label}
         </label>

@@ -6,6 +6,7 @@ export interface CtaBandButton {
   href: string;
   outline?: boolean; // white button with a blue outline
   icon?: string; // lucide icon before the text (e.g. "Phone"), in place of the arrow after it
+  hideUrl?: boolean; // optional, same-page href ("#…"): a button instead of a link, so no address shows on hover (see CustomButton)
 }
 
 export interface CtaBandData {
@@ -35,6 +36,7 @@ export default function CtaBand({ data, className = "mt-52" }: { data: CtaBandDa
             icon={b.icon ? "" : "ArrowRight"}
             bgButton={b.outline ? "bg-white" : "bg-primary"}
             dark={!b.outline}
+            hideUrl={b.hideUrl}
           />
         ))}
       </div>

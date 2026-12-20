@@ -6,7 +6,7 @@ import { SITE } from "../common/site";
 
 export const bannerData = {
   tag: "Video Conferencing Solutions Dubai, UAE · Since 2013 ",
-  heading: "Video Conferencing Solutions in Dubai ",
+  heading: "Video Conferencing \nSolutions in Dubai ",
   highlightLast: 3,
   description:
     "GS IT installs reliable video conferencing equipment scaled to your space, helping teams collaborate clearly with authorized hardware on your chosen platform. ",
@@ -116,6 +116,7 @@ export const rightFitData = {
     thumbnail: "/assets/images/video-conf/video2.jpg",
     alt: "Video meeting displayed on a conference screen with remote participants",
     videoUrl: "https://www.youtube.com/embed/54vSCMJ7piE",
+    label: "See our video conferencing solutions in action",
     // videoUrl: "https://www.youtube.com/embed/2kVbUEsn8uk?si=wc77rvXdgdY6whzA",
   },
 };
