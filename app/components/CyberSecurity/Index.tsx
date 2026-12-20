@@ -16,7 +16,7 @@ import { faqHeaderData, bannerData, whyGsitData, approachData, businessData, cta
 const Index = () => {
   return (
     <>
-      <BannerMain bannerData={bannerData} classpointdes="lg:max-w-[150px] 2xl:max-w-[170px]" descstyle="max-w-[60ch]" padding={'pt-[277px]   pb-4 md:py-[82px]  lg:py-[80px] 2xl:py-[128px]  3xl:py-[136.5px]'} />
+      <BannerMain bannerData={bannerData} useMobbannerAlt classpointdes="lg:max-w-[150px] 2xl:max-w-[170px]" descstyle="max-w-[60ch]" padding={'pt-[277px]   pb-4 md:py-[82px]  lg:py-[80px] 2xl:py-[128px]  3xl:py-[136.5px]'} />
       <TrustedBy TrustedbyData={TrustedbyData} />
       <UnderstandingCybersecurity data={UnderstandingData} variant={'defaultBorder'} subtitleClass='lg:max-w-[30ch] xl:max-w-[45ch] 2xl:max-w-[66ch]' />
       <ServiceTabs id="services" data={servicesData} variant={'defaultBorder'} subtitleClass="max-w-[58ch]" />
@@ -29,7 +29,7 @@ const Index = () => {
       <div id="contact" className="scroll-mt-4">
         <FooterCta data={ctabannermData} descclass="max-w-[57ch]" sectionspace="pt-[393px] pb-4 md:py-82 2xl:py-[100px]  3xl:py-[186.5px]" />
       </div>
-      <FaqSection faqHeaderData={faqHeaderData} faqData={faqHeaderData.faqData} variant={'default'} />
+      <FaqSection faqHeaderData={faqHeaderData} faqData={faqHeaderData.faqData} variant={'default'} questionHeading />
 
 
     </>

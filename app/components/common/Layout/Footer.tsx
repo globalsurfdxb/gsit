@@ -111,7 +111,7 @@ export default function Footer() {
            <div className="flex gap-4 lg:gap-8 items-center">
             <Image
                     src={'/assets/images/group.svg'}
-                    alt={'group'}
+                    alt={'Global Surf Group'}
                     width={91}
                     height={32}
                     className="h-4 lg:h-6 2xl:h-8 w-auto object-contain  transition-opacity duration-200"
@@ -125,7 +125,7 @@ export default function Footer() {
              <div > 
                   <Image
                     src={'/assets/images/gs-it.svg'}
-                    alt={'gs-it'}
+                    alt={'GS IT'}
                     width={62}
                     height={19}
                     className="h-3 sm:h-4 lg:h-[19px] w-auto object-contain  transition-opacity duration-200"
@@ -133,7 +133,7 @@ export default function Footer() {
                   </div><div > 
                   <Image
                     src={'/assets/images/gs-digital.svg'}
-                    alt={'gs-digital'}
+                    alt={'GS Digital'}
                     width={110}
                     height={24}
                     className="h-3 sm:h-4 lg:h-6 w-auto object-contain  transition-opacity duration-200"
@@ -142,7 +142,7 @@ export default function Footer() {
                  <div>
                   <Image
                     src={'/assets/images/gs-security.svg'}
-                    alt={'gs-it-security'}
+                    alt={'GS IT Security'}
                     width={160}
                     height={22}
                     className="h-3 sm:h-4 lg:h-[22.5px] w-auto object-contain  transition-opacity duration-200"
@@ -151,7 +151,7 @@ export default function Footer() {
                  <div>
                   <Image
                     src={'/assets/images/gs-av.svg'}
-                    alt={'gs-av'}
+                    alt={'GS AV'}
                     width={70}
                     height={19}
                     className="h-3 sm:h-4 lg:h-[19px] w-auto object-contain  transition-opacity duration-200"

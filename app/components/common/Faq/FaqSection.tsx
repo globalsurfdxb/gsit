@@ -25,6 +25,7 @@ interface FaqProps {
   numberOfListLeft?: number;
   related?: { label: string; links: { text: string; href: string }[] }; // row of link chips under the questions
   subtitleClass?: string; // optional width of the description (default: the variant's)
+  questionHeading?: boolean; // opt-in: each question button sits in an <h3> (same look, question text unchanged)
 }
 export default function FaqSection({
   faqHeaderData,
@@ -35,6 +36,7 @@ export default function FaqSection({
   numberOfListLeft,
   related,
   subtitleClass,
+  questionHeading = false,
 }: FaqProps) {
   const [openIndex, setOpenIndex] = useState<number | null>(null);
   const [showAll, setShowAll] = useState(false);
@@ -75,6 +77,7 @@ export default function FaqSection({
                 question={item.question}
                 answer={item.answer}
                 links={item.links}
+                heading={questionHeading}
                 isOpen={openIndex === i}
                 onToggle={() => toggle(i)}
               />
@@ -111,6 +114,7 @@ export default function FaqSection({
                           question={item.question}
                           answer={item.answer}
                 links={item.links}
+                          heading={questionHeading}
                           isOpen={openIndex === globalIndex}
                           onToggle={() => toggle(globalIndex)}
                         />
@@ -157,6 +161,7 @@ export default function FaqSection({
                   question={item.question}
                   answer={item.answer}
                 links={item.links}
+                  heading={questionHeading}
                   isOpen={openIndex === i}
                   onToggle={() => toggle(i)}
                 />
@@ -172,6 +177,7 @@ export default function FaqSection({
                     question={item.question}
                     answer={item.answer}
                 links={item.links}
+                    heading={questionHeading}
                     isOpen={openIndex === globalIndex}
                     onToggle={() => toggle(globalIndex)}
                   />
