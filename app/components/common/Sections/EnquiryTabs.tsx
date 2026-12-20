@@ -6,7 +6,7 @@ import { ArrowRight, Check, CheckCircle2 } from "lucide-react";
 import SectionTag from "@/app/components/common/SectionTag";
 import { keepCaseWords } from "@/app/components/common/KeepCase";
 import { toTitleCase } from "@/app/components/common/titleCase";
-import HeadingTag from "@/app/components/common/HeadingTag";
+import HeadingTag from "@/app/components/common/Heading/HeadingTag";
 import CustomButton from "@/app/components/common/CustomButton";
 import { useLenis, type LenisContextType } from "@/app/components/common/Layout/LenisProvider";
 import { submitFormElement } from "@/app/lib/form-submissions";
@@ -417,8 +417,8 @@ export default function EnquiryTabs({
               {data.steps.length > 0 && (
               <ol className="mt-4 grid max-w-[46ch] list-none gap-5 p-0">
                 {data.steps.map((step, i) => (
-                  <li key={i} className={`grid grid-cols-[auto_1fr] gap-3 text-18 text-primary ${typeof step === "string" ? "items-center" : "items-start"}`}>
-                    <b className="text-[24px] font-normal">{String(i + 1).padStart(2, "0")}</b>
+                  <li key={i} className={`grid grid-cols-[auto_1fr] gap-3 text-18 text-primary ${typeof step === "string" ? "items-start" : "items-start"}`}>
+                    <b className=" font-medium">{String(i + 1).padStart(2, "0")}</b>
                     {typeof step === "string" ? (
                       <span>{step}</span>
                     ) : (
@@ -498,7 +498,7 @@ export default function EnquiryTabs({
                   ))}
                 </ul>
               )}
-              <p className="mt-1 border-t border-[#e3e8f0] pt-4 text-16 text-paragraph">{data.note}</p>
+              {data.note && <p className="mt-1 border-t border-[#e3e8f0] pt-4 text-16 text-paragraph">{data.note}</p>}
               {data.glance && (
                 <p className="rounded-xl bg-bgF5F9FC px-4 py-3 text-16 text-paragraph">
                   <b className="font-medium text-[#111]">{data.glance.strong}</b> {glanceText(data.glance)}

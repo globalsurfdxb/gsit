@@ -14,6 +14,7 @@ import SiraBand, { type SiraBandData } from "./sections/SiraBand";
 import UpgradeSection, { type UpgradeData } from "./sections/UpgradeSection";
 import ProblemSolution, { type ProblemSolutionData } from "./sections/ProblemSolution";
 import NumberedGrid, { type NumberedGridData } from "./sections/NumberedGrid";
+import BusinessImpact, { type ProcessStep } from "@/app/components/common/CardSectionLte";
 import Handover, { type HandoverData } from "./sections/Handover";
 import Projects, { type ProjectsData } from "./sections/Projects";
 import WhyUs, { type WhyUsData } from "./sections/WhyUs";
@@ -59,7 +60,7 @@ const Index = () => (
     <SiraBand data={data.siraBand as SiraBandData} />
     <UpgradeSection data={data.upgrade as UpgradeData} />
     <ProblemSolution data={data.whatWeFix as ProblemSolutionData} />
-    <NumberedGrid data={data.quoteFactors as NumberedGridData} />
+    <BusinessImpact data={data.quoteFactors as ProcessStep} variant="subtitle" />
     <NumberedGrid data={data.delivery as NumberedGridData}>
       {/* What sets your timeline */}
       <div className="mt-10 lg:mt-14">

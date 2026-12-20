@@ -70,7 +70,7 @@ export const acronisEnquiry = (opts: {
   highlightLast: opts.highlightLast,
   intro: opts.intro,
   steps: opts.steps,
-  note: "Pick what you need, add rough device counts and we come back with a scoped proposal. Clicked a button higher up the page? The form is already set to what you chose.",
+  note: "Pick what you need, add rough device counts and we come back with a scoped proposal.",
   ticks: [
     "Acronis Gold Service Provider",
     "20+ Acronis-certified engineers",

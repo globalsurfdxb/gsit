@@ -17,7 +17,7 @@ export const CASE_WORDS: string[] = [
   "GS IT", "UAE", "SIRA", "TDRA", "DIFC", "ADGM", "CBUAE", "NESA", "PDPL",
 
   // Services and business
-  "IT", "AV", "AMC", "ELV", "SLA", "AI", "GenAI", "ML", "LLM", "NLP", "SOC", "NOC", "MSP", "ISP", "SME", "SMB",
+  "IT", "AV", "MEP", "AMC", "ELV", "SLA", "AI", "GenAI", "ML", "LLM", "NLP", "SOC", "NOC", "MSP", "ISP", "SME", "SMB",
   "CEO", "CIO", "vCIO", "HR", "ERP", "CRM", "KPI", "OEM", "RMA", "BYOD", "BYOM", "VAPT", "CapEx", "OpEx", "DevOps",
   "SaaS", "BaaS", "DaaS", "DRaaS", "CCaaS", "FGaaS", "RTO", "RPO", "RMM", "HVAC", "BMS", "PMS", "POS", "ATM", "GIS",
   "SCADA", "CAD", "ISO", "IEEE", "FCC", "CE", "UL", "UKCA", "VCCI", "BSMI", "RCM", "ISED", "SGCC", "KC", "NOM", "OT",
@@ -31,7 +31,7 @@ export const CASE_WORDS: string[] = [
   "RCA", "OPS", "AVC", "MP", "AR", "BSS", "HAC",
 
   // Networking and connectivity
-  "IP", "IPsec", "Wi-Fi", "PoE", "UPOE", "GbE", "LAN", "WAN", "WLAN", "VLAN", "VXLAN", "EVPN", "VRF", "SD-WAN",
+  "IP", "IPsec", "ANSI", "TIA", "Wi-Fi", "PoE", "UPOE", "GbE", "LAN", "WAN", "WLAN", "VLAN", "VXLAN", "EVPN", "VRF", "SD-WAN",
   "SD-RED", "SD-Access", "MPLS", "BGP", "OSPF", "EIGRP", "RIP", "IS-IS", "LACP", "LLDP-MED", "IGMP", "DHCP", "DNS",
   "NAT", "ARP", "TCP", "UDP", "QUIC", "HTTPS", "SNMP", "SNTP", "STUN", "RTSP", "DSCP", "QoS", "ToS", "ACL", "MAC",
   "MACsec", "RadSec", "RADIUS", "SSID", "BSSID", "PPSK", "MIMO", "MU-MIMO", "OFDMA", "DFS", "WPA3", "LTE", "RF",

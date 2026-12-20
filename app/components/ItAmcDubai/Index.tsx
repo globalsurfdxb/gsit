@@ -64,7 +64,7 @@ import TeamAccreditationSection from "./Sections/teamAccreditation";
 import CoverageModelsSection from "./Sections/coverageModels";
 import SlaEscalationSection from "./Sections/SlaEscalationSection";
 import ClientSuccessSlider from "../common/Slider/ClientSuccessSlider";
-import { clientSuccessData } from "../NewOfficeITSetup/data";
+import { clientSuccessData } from "@/app/components/common/data";
 import LatestInsightsSection from "./Sections/ITSecurityKnowledge";
 const Index = () => {
   return (

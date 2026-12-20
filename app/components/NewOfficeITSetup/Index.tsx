@@ -15,7 +15,8 @@ import ComparisonPartnerSection from"./Sections/ComparisonPartnerSection";
 import HandoverCardsSection from"./Sections/HandoverCardsSection";
 
 import { TrustedbyData, testimonialsData } from "@/app/components/common/data";
-import { BannerFormItem,clientSuccessData,handoverCardsData,comparisonPartnerData,whyGsitDeliversData,deliveryProcessData,businessEnvironmentsData,servicesGridData,officeSetupData, faqHeaderData, recomData } from "./data";
+import { clientSuccessData } from "@/app/components/common/data";
+import { BannerFormItem,handoverCardsData,comparisonPartnerData,whyGsitDeliversData,deliveryProcessData,businessEnvironmentsData,servicesGridData,officeSetupData, faqHeaderData, recomData } from "./data";
 const Index = () => {
   return (
     <>

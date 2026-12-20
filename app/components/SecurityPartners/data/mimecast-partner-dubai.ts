@@ -296,7 +296,6 @@ export const mimecastPartnerDubai: SecurityPartnerData = {
       "We review your environment and recommend the right Mimecast products and licences.",
       "You get a clear proposal with scope, licences, timeline and quote.",
     ],
-    note: "Clicked a button elsewhere on this page? The form is already filled in with what you picked.",
     glance: {
       strong: "Mimecast partner in Dubai",
       text: `· ${portfolioData.clients}+ UAE clients · ${portfolioData.years}+ years. Licensing, deployment and support from one accountable team.`,

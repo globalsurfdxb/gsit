@@ -58,7 +58,7 @@ export default function ClientSuccessSlider({
           >
             {data.slides.map((slide) => (
               <SwiperSlide key={slide.title} className="group">
-                <div className="relative flex min-h-[328px] items-stretch   text-white max-lg:min-h-full max-lg:flex-col max-lg:px-4 max-lg:pt-[60px] max-lg:pb-24">
+                <div className="relative flex min-h-[328px] items-stretch   text-white max-lg:min-h-full max-lg:flex-col   max-lg:pt-[60px] max-lg:pb-24">
                   {/* Left */}
                   <div className="relative z-10 flex flex-none basis-[300px] flex-col max-lg:basis-auto lg:min-w-[353px]">
                     <div className="translate-y-4 opacity-0 transition-all delay-300 duration-700 group-[.swiper-slide-active]:translate-y-0 group-[.swiper-slide-active]:opacity-100
@@ -97,7 +97,7 @@ export default function ClientSuccessSlider({
                       src={data.quoteIcon}
                       alt=""
                       loading="lazy"
-                      className="pointer-events-none absolute right-0 w-[65px] select-none lg:hidden"
+                      className="pointer-events-none absolute lg:-top-[53px] right-0 w-[65px] select-none lg:w-25 2xl:w-[152px] max-lg:hidden"
                     />
                     <div className="flex flex-1 flex-col justify-center h-full">
                       <h3 className="mb-[22px] lg:mb-10.5 text-[clamp(36px,2.6vw,56px)] leading-[1.202]  whitespace-pre-line translate-y-4 opacity-0 transition-all delay-200 duration-700 group-[.swiper-slide-active]:translate-y-0 group-[.swiper-slide-active]:opacity-100">
