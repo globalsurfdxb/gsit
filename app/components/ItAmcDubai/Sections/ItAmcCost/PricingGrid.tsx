@@ -187,8 +187,8 @@ export default function PricingGrid({
 
             <ul className="grid grid-cols-1 gap-x-[35px] gap-y-4 lg:gap-y-6  sm:grid-flow-col sm:grid-cols-2 sm:grid-rows-4">
               {scoped.costFactors.map((factor) => (
-                <li key={factor} className="flex items-center gap-4">
-                  <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-[#C9DCFB]">
+                <li key={factor} className="flex lg:items-center gap-4">
+                  <span className="relative  flex h-6 w-6 lg:h-8 lg:w-8 shrink-0 items-center justify-center rounded-full bg-[#C9DCFB]">
                     <svg
                       width="10"
                       height="9"

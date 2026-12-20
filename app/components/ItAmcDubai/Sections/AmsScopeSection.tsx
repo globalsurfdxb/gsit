@@ -96,30 +96,32 @@ const AccordionRow: React.FC<{
     ${
       isOpen
         ? "bg-white px-6 pt-6 pb-4 lg:px-8 lg:pt-8 lg:pb-6"
-        : "bg-gradient-to-b from-[#F5F6F8] via-[#FCFCFD] to-white hover:from-[#EEF3F6] hover:via-[#F5F8FA] hover:to-[#F9FBFC] p-6 lg:p-8"
+        : "bg-gradient-to-b from-[#F5F6F8] via-[#FCFCFD] to-white hover:from-[#EEF3F6] hover:via-[#F5F8FA] hover:to-[#F9FBFC] p-4 lg:p-8"
     }`}
       >
-        <div className="flex max-md:flex-col items-start gap-4 lg:gap-6">
+        <div className="flex w-full max-md:flex-col items-start gap-4 lg:gap-6">
           <span className="self-start text-52 leading-none font-semibold text-[#DAE7F0]">
             {item.number}
           </span>
 
-          <div className="flex flex-col gap-2 lg:gap-4">
-            <h3 className="text-24 font-medium leading-normal text-primary">
-              {item.title}
-            </h3>
+          <div className="flex min-w-0 flex-1 flex-col gap-2 lg:gap-4">
+            {/* Title with the chevron on its right; the description below spans the full width */}
+            <div className="flex items-start justify-between gap-4">
+              <h3 className="text-24 font-medium leading-normal text-primary">
+                {item.title}
+              </h3>
+              <span className="shrink-0 text-primary">
+                <ChevronRight
+                  className={`w-[35px] h-[35px] lg:w-[42px] lg:h-[42px] transition-transform duration-300 ease-in-out ${
+                    isOpen ? "rotate-90" : "rotate-0"
+                  }`}
+                />
+              </span>
+            </div>
             <p className="text-18 leading-[1.444444444] text-paragraph">
               {item.description}
             </p>
           </div>
-        </div>
-
-        <div className="shrink-0 p-1.5 text-primary self-start">
-          <ChevronRight
-            className={`w-[35px] h-[35px] lg:w-[42px] lg:h-[42px] transition-transform duration-300 ease-in-out ${
-              isOpen ? "rotate-90" : "rotate-0"
-            }`}
-          />
         </div>
       </button>
 
@@ -165,7 +167,7 @@ export const AmcScopeSection: React.FC<AmcScopeSectionProps> = ({
   };
 
   return (
-    <section className="w-full py-[42px]  bg-white " id="amc-scope">
+    <section className="w-full lg:py-[42px]  bg-white " id="amc-scope">
       {/* Section Header */}
 
       <SectionHeader

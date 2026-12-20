@@ -120,7 +120,7 @@ export const SlaEscalationSection: React.FC<SlaEscalationSectionProps> = ({
                 >
                   <div>
                     <span
-                      className={`mb-3 py-2 px-3 inline-block rounded-[8px] bg-white  text-[16px] font-medium  ${style.badge}`}
+                      className={`mb-3 py-1 lg:py-2 px-3 inline-block rounded-[8px] bg-white  text-16 lg:font-medium  ${style.badge}`}
                     >
                       {item.priorityLabel}
                     </span>

@@ -33,8 +33,17 @@ const cellBase =
   "border-b border-[#d3d3d3] px-3 py-4 align-middle md:px-4 md:py-5 lg:px-4";
 const cell = `${cellBase} border-r`;
 
+// White mask outside the rounded corner of the pinned first column, so cells and borders
+// scrolling underneath don't show through the cut-away corner (the curve itself stays).
+const cornerTL =
+  "before:pointer-events-none before:absolute before:-left-px before:-top-px before:size-4 " +
+  "before:bg-[radial-gradient(circle_at_100%_100%,transparent_15.5px,#fff_16px)]";
+const cornerBL =
+  "before:pointer-events-none before:absolute before:-left-px before:-bottom-px before:size-4 " +
+  "before:bg-[radial-gradient(circle_at_100%_0%,transparent_15.5px,#fff_16px)]";
+
 const firstCol =
-  "border-b border-r border-[#d3d3d3] px-2.5 py-4 align-middle md:px-4 md:py-5 lg:px-5 " +
+  "border-b border-l border-r border-[#d3d3d3] px-2.5 py-4 align-middle md:px-4 md:py-5 lg:px-5 " +
   "sticky left-0 z-20 bg-white " +
   "max-lg:after:pointer-events-none max-lg:after:absolute max-lg:after:inset-y-0 max-lg:after:left-full max-lg:after:w-3 " +
   "max-lg:after:bg-gradient-to-r max-lg:after:from-black/10 max-lg:after:to-transparent";
@@ -152,7 +161,7 @@ export const ComparisonTableSection: React.FC<ComparisonTableSectionProps> = ({
           role="region"
           aria-label={data.ariaLabel ?? "IT AMC coverage comparison"}
           tabIndex={0}
-          className="overflow-x-auto  pt-[42px] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
+          className="overflow-x-auto mt-3 lg:mt-6 pt-[42px] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
         >
           <div className={`relative w-full ${three ? "min-w-[520px] md:min-w-[680px]" : "min-w-[596px] md:min-w-[720px]"} lg:min-w-[820px]`}>
             {/* Highlighted column background: ONE continuous gradient + shadow */}
@@ -161,7 +170,7 @@ export const ComparisonTableSection: React.FC<ComparisonTableSectionProps> = ({
               className={`absolute -top-6 bottom-0 right-0 z-0 rounded-[16px] bg-[linear-gradient(143.49deg,#1A2E6E_3.29%,#4578FF_94.24%)] shadow-[-16px_16px_24.9px_0px_#00000024] ${W.c4}`}
             />
 
-            <table className="relative z-10 w-full table-fixed border-separate border-spacing-0 rounded-[16px] border border-r-0 border-t-0 border-color-border text-left">
+            <table className="relative z-10 w-full table-fixed border-separate border-spacing-0 rounded-[16px] border-b border-color-border text-left">
               <caption className="sr-only">
                 {data.ariaLabel ?? "Comparison of IT AMC coverage across providers"}
               </caption>
@@ -176,7 +185,7 @@ export const ComparisonTableSection: React.FC<ComparisonTableSectionProps> = ({
                 <tr>
                   <th
                     scope="col"
-                    className={`${firstCol} z-30 rounded-tl-[16px] border-t border-color-border text-[12px] font-medium uppercase text-primary md:text-sm lg:text-base lg:normal-case`}
+                    className={`${firstCol} z-30 rounded-tl-[16px] ${cornerTL} border-t border-color-border text-[12px] font-medium uppercase text-primary md:text-sm lg:text-base lg:normal-case`}
                   >
                     {columns[0]}
                   </th>
@@ -225,7 +234,7 @@ export const ComparisonTableSection: React.FC<ComparisonTableSectionProps> = ({
                       <th
                         scope="row"
                         className={`${firstCol} ${bb} ${
-                          isLast ? "rounded-bl-[16px]" : ""
+                          isLast ? `rounded-bl-[16px] ${cornerBL}` : ""
                         } text-[12px] font-medium leading-[1.35] tracking-[-0.03em] text-[#242E37] md:text-sm lg:text-base`}
                       >
                         {row.coverageArea}

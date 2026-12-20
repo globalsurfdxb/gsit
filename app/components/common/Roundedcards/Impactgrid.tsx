@@ -41,7 +41,7 @@ export default function Impactgrid({
             {...(wrapperProps as any)}
             className={`${classheight}   rounded-2xl flex justify-end flex-col group relative p-4 2xl:p-5 3xl:p-6 overflow-hidden transition-colors duration-300 ${
               isLink
-                ? "bg-transparent cursor-pointer hover:bg-[#F5F9FC]"
+                ? "bg-[#fafafa] cursor-pointer hover:bg-[#F5F9FC]"
                 : "bg-[#F5F9FC]"
             }`}
           >
