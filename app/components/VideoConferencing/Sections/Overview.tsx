@@ -16,7 +16,7 @@ import SectionHeader from "@/app/components/common/Heading/SectionHeader";
   highlightLast: number;
   subhead: string;
   features:fe[];
-  video:{ thumbnail: string; videoUrl: string; alt?: string };
+  video:{ thumbnail: string; videoUrl: string; alt?: string; label?: string };
    
 }
   interface IconbgCardGridProps {

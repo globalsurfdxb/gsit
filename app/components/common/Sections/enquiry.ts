@@ -16,6 +16,7 @@ export interface EnquiryField {
   type: "select" | "text" | "number" | "month" | "textarea" | "checks"; // checks: pill checkboxes, sent as one comma-separated value (set defaults in initial)
   show: string[]; // tabs this field appears on
   full?: boolean; // span both columns
+  halfIn?: string[]; // optional, with full: one column on these tabs, leaving room for a field beside it (AV programming)
   empty?: string; // select: label of the blank first option
   noEmpty?: boolean; // select: no blank first option; the value starts from `initial`
   options?: (string | EnquiryOption)[];
