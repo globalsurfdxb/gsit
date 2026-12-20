@@ -10,6 +10,7 @@ import SectionHeader from "@/app/components/common/Heading/SectionHeader";
 export interface itemtype {
   type: string;
   image?: string;
+  alt?: string; // optional alt text for the image; falls back to the title
   icon?: string;
   label?: string;
   title: string;
@@ -31,6 +32,8 @@ interface ITArchitectureOverviewProps {
   subtitleClass?: string;
   cardType?: string; 
   bgColor?:string;
+  // Opt-in: `sizes` that match the grid (full width below 640px), so phones load a sharp image. Off keeps the old hint.
+  sharpImage?: boolean;
 }
 
 export default function ITArchitectureOverview({
@@ -38,7 +41,8 @@ export default function ITArchitectureOverview({
   subtitleClass,
   variant,
   cardType,
-  bgColor
+  bgColor,
+  sharpImage = false
 }: ITArchitectureOverviewProps) {
   return (
     <section className="bg-white rounded-2xl py-82">
@@ -56,7 +60,7 @@ export default function ITArchitectureOverview({
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 lg:gap-7.5 mt-52">
           {data.items.map((item, i) => (
-            <OverviewCell key={i} item={item} cardType={cardType} bgColor={bgColor} />
+            <OverviewCell key={i} item={item} cardType={cardType} bgColor={bgColor} sharpImage={sharpImage} />
           ))}
         </div>
       </div>
@@ -67,20 +71,22 @@ export default function ITArchitectureOverview({
 function OverviewCell({
   item,
   cardType,
-  bgColor
+  bgColor,
+  sharpImage
 }: {
   item: itemtype;
   cardType?: string;
   bgColor?:string;
+  sharpImage?: boolean;
 }) {
   if (item.image) {
     return (
       <div className="relative rounded-2xl overflow-hidden aspect-4/4 xl:aspect-5.4/4 md:aspect-auto sm:h-full md:min-h-[280px] xl:min-h-[353px]">
         <Image
           src={item.image}
-          alt={item.title || "Office overview"}
+          alt={item.alt || item.title || "Office overview"}
           fill
-          sizes="(min-width: 1024px) 33vw, (min-width: 320px) 50vw, 100vw"
+          sizes={sharpImage ? "(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw" : "(min-width: 1024px) 33vw, (min-width: 320px) 50vw, 100vw"}
           className="object-cover"
         />
       </div>

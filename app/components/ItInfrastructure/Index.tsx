@@ -22,12 +22,12 @@ const Index = () => {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: itInfrastructureJsonLd() }} />
-      <BannerMain bannerData={bannerData} classpointdes="lg:max-w-[195px] 2xl:max-w-[200px]"  descstyle="max-w-[62ch]" padding={'pt-[332px]   pb-4 md:py-[82px]  lg:py-[80px] 2xl:py-[128px]  3xl:py-[136.5px]'} />
+      <BannerMain bannerData={bannerData} useMobbannerAlt classpointdes="lg:max-w-[195px] 2xl:max-w-[200px]"  descstyle="max-w-[62ch]" padding={'pt-[332px]   pb-4 md:py-[82px]  lg:py-[80px] 2xl:py-[128px]  3xl:py-[136.5px]'} />
       <TrustedBy TrustedbyData={TrustedbyData} />
       <StrugglingIssuesSection data={strugglingIssuesData} />
-      <ITArchitectureOverview data={ITArchitectureData} variant={'subtitleBorder'} subtitleClass="lg:max-w-[194ch]" />
+      <ITArchitectureOverview data={ITArchitectureData} sharpImage variant={'subtitleBorder'} subtitleClass="lg:max-w-[194ch]" />
       <TheProblem data={whyGsitData} redtheme={true} variant={'subtitleBorder'} subtitleClass="lg:max-w-[254ch]" />
-      <OurITInfrastructure data={infrastructureData} gridcount='4'  classdesc="max-w-[66ch]" variant={'defaultBorder'} subtitleClass='max-w-[50ch]' />
+      <OurITInfrastructure data={infrastructureData} sectionId="infrastructure-solutions" gridcount='4'  classdesc="max-w-[66ch]" variant={'defaultBorder'} subtitleClass='max-w-[50ch]' />
       <BridgingtheGaps competitorData={BridgingData} variant={'subtitleBorder'} subtitleClass='' />
       <OurApproach approachData={approachData} variant={'defaultBorder'} subtitleClass='lg:max-w-[41ch]' />
       <TrackRecordSection data={trackRecordData} />
