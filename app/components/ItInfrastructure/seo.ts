@@ -5,19 +5,20 @@ import { schemaFilter } from "@/app/components/common/schemaFilter";
 
 // Head tags and JSON-LD for /it-infrastructure, from the handoff's <head> (ai49 IT infrastructure handoff)
 const PATH = "/it-infrastructure";
-const TITLE = "Best IT Solutions Company in Dubai for Growth & Efficiency | GS IT";
+const TITLE = "IT Infrastructure Solutions & Services in Dubai | GS IT";
 const DESCRIPTION =
-  "IT infrastructure services in Dubai from GS IT: structured cabling, switching, Wi-Fi, servers, storage and unified communications, designed, installed and supported across the UAE.";
-const OG_TITLE = "IT Infrastructure Services in Dubai | GS IT";
-const OG_DESCRIPTION = "Cabling, networks, servers and communications designed, installed and supported by GS IT across the UAE.";
-const IMAGE = { url: `${SITE}/assets/images/it-infrastructure/it-infrastructure-og.jpg`, width: 1200, height: 630, alt: "IT infrastructure services in Dubai by GS IT: cabling, networks, servers and communications" };
+  "GS IT delivers IT infrastructure services in Dubai, including cabling, networks, servers, storage and unified communications. Discuss your project today.";
+const OG_TITLE = "Build Reliable IT Infrastructure with GS IT in Dubai";
+const OG_DESCRIPTION = "Build an infrastructure ready for business growth with GS IT's network design, structured cabling, server deployment and communications solutions.";
+// Share image (og:image / twitter:image): the page's mobile banner
+const IMAGE = { url: `${SITE}/assets/images/it-infrastructure/it-infra-mob.jpeg`, width: 716, height: 716, type: "image/jpeg", alt: "Modern business office supported by integrated IT infrastructure" };
 
 export const itInfrastructureMetadata: Metadata = {
   title: TITLE,
   description: DESCRIPTION,
   robots: "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
   alternates: { canonical: canonicalUrl(PATH) },
-  openGraph: { type: "website", siteName: "GS IT", locale: "en_US", url: `${SITE}${PATH}`, title: OG_TITLE, description: OG_DESCRIPTION, images: [IMAGE] },
+  openGraph: { type: "website", siteName: "GS IT", locale: "en_AE", url: `${SITE}${PATH}`, title: OG_TITLE, description: OG_DESCRIPTION, images: [IMAGE] },
   twitter: { card: "summary_large_image", site: "@gsituae", title: OG_TITLE, description: OG_DESCRIPTION, images: [{ url: IMAGE.url, alt: IMAGE.alt }] },
 };
 
@@ -38,7 +39,8 @@ const blocks: Record<string, unknown>[] =
       "@type": "ImageObject",
       "url": `${SITE}/assets/images/logo.svg`,
       "width": 136,
-      "height": 41
+      "height": 41,
+      "caption": "GS IT"
     },
     "image": `${SITE}/assets/images/logo.svg`,
     "telephone": "+971 4 578 6518",
@@ -93,8 +95,8 @@ const blocks: Record<string, unknown>[] =
     "@type": "WebPage",
     "@id": `${SITE}/it-infrastructure#webpage`,
     "url": `${SITE}/it-infrastructure`,
-    "name": "Best IT Solutions Company in Dubai for Growth & Efficiency | GS IT",
-    "description": "IT infrastructure services in Dubai from GS IT: structured cabling, switching, Wi-Fi, servers, storage and unified communications, designed, installed and supported across the UAE.",
+    "name": TITLE,
+    "description": DESCRIPTION,
     "inLanguage": "en",
     "isPartOf": {
       "@type": "WebSite",
@@ -120,10 +122,10 @@ const blocks: Record<string, unknown>[] =
     "primaryImageOfPage": {
       "@type": "ImageObject",
       "@id": `${SITE}/it-infrastructure#primaryimage`,
-      "url": `${SITE}/assets/images/it-infrastructure/it-infrastructure-og.jpg`,
-      "width": 1200,
-      "height": 630,
-      "caption": "IT infrastructure services in Dubai by GS IT: cabling, networks, servers and communications"
+      "url": IMAGE.url,
+      "width": IMAGE.width,
+      "height": IMAGE.height,
+      "caption": "IT infrastructure for a modern business workspace"
     }
   },
   {
@@ -153,7 +155,7 @@ const blocks: Record<string, unknown>[] =
     "serviceType": "Structured cabling, networking, servers, storage and unified communications",
     "description": "IT infrastructure services in Dubai from GS IT: structured cabling, switching, Wi-Fi, servers, storage and unified communications, designed, installed and supported across the UAE.",
     "url": `${SITE}/it-infrastructure`,
-    "image": `${SITE}/assets/images/it-infrastructure/it-infrastructure-og.jpg`,
+    "image": IMAGE.url,
     "mainEntityOfPage": {
       "@id": `${SITE}/it-infrastructure#webpage`
     },

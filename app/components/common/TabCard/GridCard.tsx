@@ -10,6 +10,8 @@ export interface CardItem {
   titleLine2: string;
   description: string;
   image: string;
+  /** Optional alt text for the image; falls back to titleLine1 */
+  alt?: string;
   /** Lucide icon shown in place of the photo when `image` is empty */
   icon?: string;
   /** Fit the whole photo (product shots on a plain background) instead of cropping */

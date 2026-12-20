@@ -78,7 +78,7 @@ export default function Card({ data, cta, gridcount = "3", border = true }: Card
                 {item.image ? (
                   <Image
                     src={item.image}
-                    alt={item.titleLine1}
+                    alt={item.alt || item.titleLine1}
                     fill
                     sizes="(min-width: 1024px) 25vw, (min-width: 640px) 50vw, 100vw"
                     className={`${item.contain ? "object-contain px-2" : "object-cover"} transition-transform duration-300 group-hover:scale-105`}
