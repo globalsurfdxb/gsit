@@ -2,6 +2,7 @@ import { contactData } from "@/app/components/common/data";
 import { DoorClosed, User } from "lucide-react";
 import { portfolioData, TrustedbyData as sharedTrustedbyData } from "../common/data";
 import type { CallbackFormData } from "@/app/components/common/Banner/FooterCtaWithForm";
+import { SITE } from "../common/site";
 
 export const bannerData = {
   tag: "Video Conferencing Solutions Dubai, UAE · Since 2013 ",
@@ -452,7 +453,7 @@ export const approachData = {
         title: "Warranty report",
         description:
           "Warranty details for every device, with model, serial number and cover period",
-      }, 
+      },
       {
         id: "staff-training",
         icon: "/assets/images/video-conf/process/training.svg",
@@ -1107,10 +1108,10 @@ export const seo = {
     description:
       "Connect your teams with integrated cameras, clear room audio and professional video conferencing systems designed for productive hybrid meetings.",
     type: "website" as const,
-    url: "https://gsit-pink.vercel.app/video-conferencing-solutions",
+    url: `${SITE}/video-conferencing-solutions`,
     // The mobile banner (716×686, its real size), not the desktop banner.jpeg
     image: {
-      url: "https://gsit-pink.vercel.app/assets/images/video-conf/video-conf-mob1.jpeg",
+      url: `{SITE}/assets/images/video-conf/video-conf-mob1.jpeg`,
       width: 716,
       height: 686,
       type: "image/jpeg",
