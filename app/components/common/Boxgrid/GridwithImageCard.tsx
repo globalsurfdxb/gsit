@@ -10,6 +10,7 @@ import SectionHeader from "@/app/components/common/Heading/SectionHeader";
 export interface itemtype {
   type: string;
   image?: string;
+  alt?: string; // optional alt text for the image; falls back to the title
   icon?: string;
   label?: string;
   title: string;
@@ -78,9 +79,10 @@ function OverviewCell({
       <div className="relative rounded-2xl overflow-hidden aspect-4/4 xl:aspect-5.4/4 md:aspect-auto sm:h-full md:min-h-[280px] xl:min-h-[353px]">
         <Image
           src={item.image}
-          alt={item.title || "Office overview"}
+          alt={item.alt || item.title || "Office overview"}
           fill
-          sizes="(min-width: 1024px) 33vw, (min-width: 320px) 50vw, 100vw"
+          // Matches the grid: 1 column below 640px, 2 from sm, 3 from lg
+          sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
           className="object-cover"
         />
       </div>

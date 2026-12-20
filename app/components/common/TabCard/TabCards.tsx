@@ -14,6 +14,7 @@ export interface incards {
   titleLine2: string;
   description: string;
   image: string;
+  alt?: string; // optional alt text for the image; falls back to titleLine1
   highlighted?: boolean;
   url?: string;
   href?: string;

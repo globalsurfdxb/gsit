@@ -20,7 +20,7 @@ export const hubCoreData: BarcoProductData = {
     description:
       "Hub Core gives a small meeting room the essentials of a Microsoft Teams Room: one-tap meetings from the Control Panel and wireless 4K sharing with the 5th-gen ClickShare Button.",
     backgroundImage: `${CDN}/barco_hub_core.jpeg`,
-    mobbanner: `${CDN}/barco_hub_core.jpeg`,
+    mobbanner: `${CDN}/barco_hub_core_mob.jpeg`,
     buttons: [
       { text: "Book demo", icon: "ArrowRight", bgButton: "bg-primary", dark: true, href: DEMO_URL },
       { text: "Contact us", icon: "", bgButton: "bg-white", dark: false, href: "/contact-it-services-dubai" },
@@ -234,7 +234,7 @@ export const hubCoreData: BarcoProductData = {
     tag: "Get started",
     heading: "Book a Hub Core demo\nin your own meeting room",
     highlightLast: 5,
-    image: `/assets/images/clickshare-hub-images/room1.webp`,
+    image: `${CDN}/barco_hub_core_cta.jpeg`,
     steps: [
       "Tell us how many rooms and how they are used.",
       "We bring a working unit and demo it on your laptops.",

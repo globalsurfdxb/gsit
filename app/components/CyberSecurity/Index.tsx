@@ -12,7 +12,7 @@ import FaqSection from '@/app/components/common/Faq/FaqSection';
 import BusinessResilience from './Sections/BusinessResilience';
 
 import { testimonialsData, TrustedbyData } from "@/app/components/common/data";
-import { faqHeaderData, bannerData, whyGsitData, approachData, businessData, ctabannermData, servicesData, UnderstandingData, partnersHeaderData, TechnologyAlliancesData } from "./data";
+import { faqHeaderData, bannerData, whyGsitData, approachData, businessData, ctabannermData, servicesData, UnderstandingData, partnersHeaderData, TechnologyAlliancesData, centerPartnerLogos } from "./data";
 const Index = () => {
   return (
     <>
@@ -23,7 +23,7 @@ const Index = () => {
       <BusinessResilience data={businessData} variant={'subtitle'} />
       <OurApproach data={approachData} variant={'subtitle'} subtitleClass='max-w-[128ch]' gridclass="grid-cols-1 md:grid-cols-2 lg:grid-cols-4  " boxheight="pt-14  xl:pt-[95px]" />
       <WhyGsit data={whyGsitData} variant={'defaultBorder'} subtitleClass="lg:max-w-[40ch] xl:max-w-[54ch]" />
-      <TechPartner headerData={partnersHeaderData} variant={'subtitle'} logo={TechnologyAlliancesData} />
+      <TechPartner headerData={partnersHeaderData} variant={'subtitle'} logo={TechnologyAlliancesData} centerLogos={centerPartnerLogos} />
       <Testimonials data={testimonialsData.review} header={testimonialsData.Header} />
       {/* "Book a security assessment" in the services section links here */}
       <div id="contact" className="scroll-mt-4">
