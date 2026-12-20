@@ -6,7 +6,7 @@ import { SITE } from "../common/site";
 
 export const bannerData = {
   tag: "Video Conferencing Solutions Dubai, UAE · Since 2013 ",
-  heading: "Video Conferencing Solutions in Dubai ",
+  heading: "Video Conferencing \nSolutions in Dubai ",
   highlightLast: 3,
   description:
     "GS IT installs reliable video conferencing equipment scaled to your space, helping teams collaborate clearly with authorized hardware on your chosen platform. ",

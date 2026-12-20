@@ -319,6 +319,7 @@ export interface CyberSolutionPage {
     imageWidth: number;
     imageHeight: number;
     imageAlt: string;
+    imageType?: string; // og:image:type, e.g. "image/jpeg" (optional)
     twitterTitle: string;
     twitterDescription: string;
   };
@@ -328,7 +329,7 @@ export interface CyberSolutionPage {
     heading: string;
     highlightLast: number;
     description: string;
-    buttons: (LinkItem & { outline: boolean; icon?: string; shortText?: string })[]; // icon: lucide name before the text, e.g. "Phone"; shortText: shown when the text would wrap
+    buttons: (LinkItem & { outline: boolean; icon?: string; shortText?: string; hideUrl?: boolean })[]; // hideUrl: same-page "#…" target as a button, no address on hover; icon: lucide name before the text, e.g. "Phone"; shortText: shown when the text would wrap
     keypoints?: string[]; // ticked lines under the description
     points: { value: string; desc: string }[];
     image: Img;
