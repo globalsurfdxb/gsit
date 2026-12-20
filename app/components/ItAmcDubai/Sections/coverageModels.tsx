@@ -34,7 +34,7 @@ const splitHeading = (heading: string, highlightLast: number) => {
 };
 
 const cardClass =
-  "relative isolate flex h-full flex-col overflow-hidden rounded-[16px] bg-[linear-gradient(256.69deg,#F6F6F6_-142.56%,#FFFFFF_108.03%)] p-6";
+  "relative isolate flex h-full flex-col overflow-hidden rounded-[16px] bg-[linear-gradient(256.69deg,#F6F6F6_-142.56%,#FFFFFF_108.03%)] p-4 lg:p-6";
 
 // Rest state of a linked card, and of the default active one. The default card gives up its
 // active look while another linked card in the list is hovered, focused or pressed (CSS only).
@@ -71,7 +71,7 @@ const CardBody: React.FC<{
   return (
     <>
       <span
-        className={`mb-4 md:mb-6 inline-flex w-fit items-center rounded-[4px] p-2 text-[16px] leading-[1.625]   ${
+        className={`mb-2 md:mb-6 inline-flex w-fit items-center rounded-[4px] p-2 py-0 lg:p-2 text-[14px]  lg:text-[16px] leading-[1.625]   ${
           activeTag
             ? `relative isolate overflow-hidden bg-[#F1F5FB] transition-colors duration-300 motion-reduce:transition-none ${tagText[activeTag]}`
             : item.isDarkTag

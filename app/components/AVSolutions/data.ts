@@ -11,7 +11,7 @@ export const bannerData = {
    points:[
    { value: `${portfolioData.years}+`, desc:"Years in UAE",icon:""},
    { value:`500+`, desc:"AV Projects completed",icon:""},
-   { value:`15+`, desc:"Certified AV engineers",icon:""},
+   { value:`${portfolioData.av_engineers}+`, desc:"Certified AV engineers",icon:""},
    { value:`${portfolioData.google_score}`, desc:"Google rating",icon:"/assets/images/icons/stars.svg"}
   ],
   buttons: [

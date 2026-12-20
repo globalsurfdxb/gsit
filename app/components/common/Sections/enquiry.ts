@@ -16,6 +16,7 @@ export interface EnquiryField {
   type: "select" | "text" | "number" | "month" | "textarea" | "checks"; // checks: pill checkboxes, sent as one comma-separated value (set defaults in initial)
   show: string[]; // tabs this field appears on
   full?: boolean; // span both columns
+  halfIn?: string[]; // optional, with full: one column on these tabs, leaving room for a field beside it (AV programming)
   empty?: string; // select: label of the blank first option
   noEmpty?: boolean; // select: no blank first option; the value starts from `initial`
   options?: (string | EnquiryOption)[];
@@ -40,7 +41,7 @@ export interface EnquiryTabsData {
   heading: string;
   highlightLast: number;
   steps: (string | { title: string; text: string })[]; // a step with a title shows it bold above its text
-  note: string;
+  note?: string;
   legend: string; // "What do you need?"
   tabs: EnquiryTab[];
   noDefaultTab?: boolean; // optional: no tab is picked until the visitor or a link picks one (BCDR page)

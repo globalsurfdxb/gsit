@@ -5,6 +5,8 @@ import { Upload } from "lucide-react";
 import { submitFormElement } from "@/app/lib/form-submissions";
 import SendingText from "@/app/components/common/forms/SendingText";
 import RecaptchaCheckbox from "@/app/components/common/forms/RecaptchaCheckbox";
+import RequiredMark, { withoutStar } from "@/app/components/common/forms/RequiredMark";
+import { inputFilterFor } from "@/app/components/common/forms/inputFilters";
 import { contactFieldForName, fieldErrorsFrom, formErrorMessage, type FormFieldErrors } from "@/app/lib/form-validation";
 import { FORM_UPLOAD_EXTENSIONS } from "@/app/types/formSubmission";
 import type { ContactSectionData } from "../types";
@@ -29,13 +31,15 @@ const AUTOCOMPLETE: Record<string, string> = {
 };
 
 // "Company*" -> { name: "company", label: "Company", required: false }.
-// Company is always optional, whatever the page data says.
+// Company is always optional, whatever the page data says; name, email and phone
+// are always required. Other fields are required when their label ends in "*".
+// The label keeps no "*": the form shows a red RequiredMark instead.
 function describeField({ label, type }: FieldConfig) {
-  const text = label.replace(/\s*\*\s*$/, "").trim();
+  const text = withoutStar(label).trim();
   const name = text.replace(/[^a-zA-Z0-9]/g, "").toLowerCase() || type;
   const contactField = contactFieldForName(name);
-  const required = contactField !== "company" && /\*\s*$/.test(label);
-  return { name, type, contactField, required, label: contactField === "company" ? text : label };
+  const required = contactField ? contactField !== "company" : /\*\s*$/.test(label);
+  return { name, type, contactField, required, label: text };
 }
 
 // Floating error: positioned just below the field, inside the gap to the next row,
@@ -93,6 +97,7 @@ export default function CablingContactForm({ data }: { data: ContactSectionData 
           return (
             <label key={field.name} htmlFor={inputId} className="relative block text-[16px] leading-6 text-paragraph">
               {field.label}
+              {field.required && <RequiredMark />}
               <input
                 id={inputId}
                 name={field.name}
@@ -101,6 +106,7 @@ export default function CablingContactForm({ data }: { data: ContactSectionData 
                 autoComplete={field.contactField ? AUTOCOMPLETE[field.contactField] : undefined}
                 aria-invalid={Boolean(error)}
                 aria-describedby={error ? `${inputId}-error` : undefined}
+                onInput={inputFilterFor(field.name, field.type)}
                 onChange={() => clearError(errorKey)}
                 className="mt-2 h-12 w-full rounded-xl border border-[#D3D3D3] bg-[#F8F9FB] px-3 text-[16px] outline-none focus:border-primary"
               />

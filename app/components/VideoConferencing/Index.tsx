@@ -5,7 +5,6 @@ import OurCustomizedSolutions from "./Sections/OurCustomizedSolutions";
 import Deplyentprocedure from "@/app/components/common/Numbox/NumberBox";
 import TechnicalCapabilities from "@/app/components/common/IconCardGrid";
 import Testimonials from "../common/Testimonials"; 
-import FooterCta from "../common/Banner/FooterCta";
 // import Theproblem from "../common/IconCardGrid";
 import FaqSection from "@/app/components/common/Faq/FaqSection";
 import TechnicalComponents from "../common/ServicesCard";
@@ -30,7 +29,9 @@ import {
   challengesData,
   amcData,
   videoConferencingTrustedByData,
+  recomForm,
 } from "./data";
+import FooterCtaWithForm from "@/app/components/common/Banner/FooterCtaWithForm";
 import AuthorisedPartners from "@/app/components/common/Sections/AuthorisedPartners";
 import ChallengesSection from "./Sections/Challenges";
 import AVAMCSection from "./Sections/AvAmcSection";
@@ -40,7 +41,9 @@ const Index = () => {
       <BannerMain
         bannerData={bannerData}
         descstyle="max-w-[52ch] lg:max-w-[1045px]"
-        contentMaxWidth={1045}
+        contentWidthLg="60"
+        contentWidth3xl="60"
+        contentClass="md:w-[65%]"
         classpointdes="lg:max-w-[200px] 2xl:max-w-[238px]"
         padding={
           "pt-[320px]   pb-4 md:py-[82px]  lg:py-[80px] 2xl:py-[128px]  3xl:py-[130px]"
@@ -49,11 +52,13 @@ const Index = () => {
       <TrustedBy TrustedbyData={videoConferencingTrustedByData} />
       <Overview rightFitData={rightFitData} variant={"subtitleBorder"} />
 
-      <OurCustomizedSolutions
-        data={videoConferencingItems}
-        variant={"defaultBorder"}
-        subtitleClass="max-w-[66ch]"
-      />
+      <div id="video-conferencing-solutions" className="scroll-mt-8">
+        <OurCustomizedSolutions
+          data={videoConferencingItems}
+          variant={"defaultBorder"}
+          subtitleClass="max-w-[66ch]"
+        />
+      </div>
       <TechnicalComponents data={smarterEquipmentData} variant="subtitle" />
       <AuthorisedPartners
         headerData={partnersData}
@@ -84,6 +89,7 @@ const Index = () => {
         data={whyChooseUsData}
         variant={"subtitle"}
         subtitleClass="max-w-full"
+        linkClassName="font-medium no-underline text-primary transition-colors duration-200 hover:text-[#4578FF]"
       />
 
       {/* <div className="title-primary">
@@ -125,11 +131,16 @@ const Index = () => {
         variant={"default"}
       />
 
-      <FooterCta
-        data={recomData}
-        descclass="max-w-[74ch]"
-        sectionspace="pt-[393px] pb-4 md:py-82 2xl:py-[100px]  3xl:py-[162.5px]"
-      />
+      {/* Final CTA with the enquiry form, phone and email */}
+      <div id="video-conferencing-enquiry" className="scroll-mt-8">
+        <FooterCtaWithForm
+          data={recomData}
+          form={recomForm}
+          formKey="video_conferencing_enquiry"
+          descclass="max-w-[74ch]"
+          sectionspace="pt-[393px] pb-4 md:py-82 2xl:py-[100px]  3xl:py-[162.5px]"
+        />
+      </div>
     </>
   );
 };

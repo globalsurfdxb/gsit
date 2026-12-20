@@ -5,6 +5,8 @@ import SectionTag from "@/app/components/common/Heading/SectionTag";
 import HeadingTag from "@/app/components/common/Heading/HeadingTag";
 import SvgIcon from "@/app/components/common/Sections/SvgIcon";
 import FieldError from "@/app/components/common/forms/FieldError";
+import { inputFilterFor } from "@/app/components/common/forms/inputFilters";
+import RequiredMark, { withoutStar } from "@/app/components/common/forms/RequiredMark";
 import { submitFormElement } from "@/app/lib/form-submissions";
 import SendingText from "@/app/components/common/forms/SendingText";
 import FormSelect from "@/app/components/common/forms/FormSelect";
@@ -75,7 +77,8 @@ export default function QuoteForm({ data, id }: { data: QuoteData; id?: string }
     // an empty line under every field (rows/blocks below must keep gap-y-5 / gap-5).
     <div className="relative">
       <label htmlFor={`am-${key}`} className={label}>
-        {lbl}
+        {withoutStar(lbl)}
+        {required && <RequiredMark />}
       </label>
       <input
         id={`am-${key}`}
@@ -86,6 +89,7 @@ export default function QuoteForm({ data, id }: { data: QuoteData; id?: string }
         placeholder={placeholder}
         aria-invalid={Boolean(errors[key])}
         aria-describedby={`am-${key}-error`}
+        onInput={inputFilterFor(name, type)}
         onChange={clear(key)}
         className={input}
       />
@@ -143,7 +147,8 @@ export default function QuoteForm({ data, id }: { data: QuoteData; id?: string }
             <form onSubmit={onSubmit} noValidate={false} className="flex flex-col gap-5">
               <div>
                 <label htmlFor="am-service" className={label}>
-                  {form.serviceLabel}
+                  {withoutStar(form.serviceLabel)}
+                  <RequiredMark />
                 </label>
                 <FormSelect id="am-service" name="Service" required placeholder={form.servicePlaceholder} options={form.services} className={input} />
               </div>

@@ -28,7 +28,7 @@ function BusinessFitItem({ title, description, type, as: Heading = "h4" }: Busin
         )}
       </div>
       <div className="flex flex-col gap-2">
-        <Heading className="text-paragraph text-18 leading-normal lg:!leading-[1.7777]  font-semibold">{title}</Heading>
+        <Heading className="text-paragraph text-18 leading-normal !leading-[1.4]  lg:!leading-[1.7777]  font-semibold">{title}</Heading>
         <p className="text-paragraph text-18">{description}</p>
       </div>
     </div>

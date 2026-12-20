@@ -20,7 +20,7 @@ const Index = () => {
     <>
       <BannerMain bannerData={bannerData} descstyle="max-w-[42ch]" padding={'pt-[280px]   pb-4 md:py-[82px]  lg:py-[80px] 2xl:py-[128px]  3xl:pt-[165.5px] 3xl:pb-[164.5px]'} />
      <ClientPartner headerData={ClienteleData} variant={'default'} subtitleClass="lg:max-w-[32ch] xl:max-w-[45ch] " logo={logosData} />
-           <WhatWeOffer data={SectionHeaderData} variant={'defaultBorder'} subtitleClass="lg:max-w-[30ch] xl:max-w-[54ch]" arrow={true} />
+           <div id="what-we-offer" className="scroll-mt-24"><WhatWeOffer data={SectionHeaderData} variant={'defaultBorder'} subtitleClass="lg:max-w-[30ch] xl:max-w-[54ch]" arrow={true} /></div>
       <WhoisThisFor
         data={rightFitData}
         variant={'defaultBorder'}

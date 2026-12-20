@@ -1,7 +1,7 @@
 "use client";
 
 import SectionTag from "@/app/components/common/SectionTag";
-import HeadingTag from "@/app/components/common/HeadingTag";
+import HeadingTag from "@/app/components/common/Heading/HeadingTag";
 
 import Link from "next/link";
 import Image, { StaticImageData } from "next/image";
@@ -73,9 +73,7 @@ export default function UnderstandingAmc({
                 <HeadingTag
                   as="h2"
                   highlightLast={data.highlightLast}
-                  className="text-heading"
                   text={data.heading}
-                  titlebrake="lg:hidden"
                 />
               </div>
               <p className="text-paragraph text-18">

@@ -441,7 +441,6 @@ export const ctaData: EnquiryTabsData = {
   ],
   ticks: ["On-site room assessment", "Room-by-room rollout plan", "Clear scope before installation"],
   ticksAfterSteps: true,
-  note: "Clicked a button elsewhere on this page? The form is already filled in with what you picked.",
   glance: {
     strong: "AV control and room automation in Dubai",
     text: `· ${clients}+ UAE clients · ${years}+ years. Design, installation, programming and support from one accountable partner.`,

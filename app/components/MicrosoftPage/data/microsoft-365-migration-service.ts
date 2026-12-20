@@ -126,8 +126,8 @@ export const page: MicrosoftPageData = {
     ],
     points: [
       {
-        value: "5",
-        desc: "End-to-End Migration Services"
+        value: "End-to-End",
+        desc: "Migration services"
       },
       {
         value: "Background",
@@ -394,7 +394,6 @@ export const page: MicrosoftPageData = {
       "We assess it and recommend the method and timeline.",
       "You get a plan with scope, timeline and quote."
     ],
-    note: "Clicked a button elsewhere on this page? The form is already filled in with what you picked.",
     glance: {
       strong: "Microsoft partner in Dubai",
       text: `· ${portfolioFormatted.clients}+ UAE clients · ${portfolioData.years}+ years. See every migration type on our Microsoft 365 migration page.`,

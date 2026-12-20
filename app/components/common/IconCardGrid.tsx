@@ -152,7 +152,8 @@ export default function IconCardGrid({
                     alt={item.name}
                     className="h-[32px] w-auto shrink-0 md:h-[36px] lg:h-[42px]"
                   />
-                  <span className="text-16 whitespace-nowrap lg:text-18">
+                  {/* Logo only below 430px; the name shows from 430px up (the logo's alt carries it) */}
+                  <span className="hidden text-16 whitespace-nowrap min-[430px]:inline lg:text-18" aria-hidden="true">
                     {item.name}
                   </span>
                 </div>

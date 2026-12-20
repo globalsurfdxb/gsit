@@ -1,17 +1,18 @@
 import { contactData } from "@/app/components/common/data";
 import { DoorClosed, User } from "lucide-react";
 import { portfolioData, TrustedbyData as sharedTrustedbyData } from "../common/data";
+import type { CallbackFormData } from "@/app/components/common/Banner/FooterCtaWithForm";
 import { SITE } from "../common/site";
 
 export const bannerData = {
   tag: "Video Conferencing Solutions Dubai, UAE · Since 2013 ",
-  heading: "Video Conferencing Solutions in Dubai ",
+  heading: "Video Conferencing \nSolutions in Dubai ",
   highlightLast: 3,
   description:
     "GS IT installs reliable video conferencing equipment scaled to your space, helping teams collaborate clearly with authorized hardware on your chosen platform. ",
   backgroundImage: "/assets/images/video-conf/banner.jpeg",
   backgroundImageAlt:
-    "Video conferencing solutions in Dubai for modern business meeting rooms",
+    "Business meeting room with presentation display and integrated conference camera",
   mobbanner: "/assets/images/video-conf/video-conf-mob1.jpeg",
   points: [
     { value: `Since 2013`, desc: "Deploying AV solutions in the UAE " },
@@ -25,14 +26,16 @@ export const bannerData = {
       icon: "/assets/images/icons/fullarrow.svg",
       bgButton: "bg-primary",
       dark: true,
-      href: "/",
+      href: "#video-conferencing-solutions",
+      hideUrl: true,
     },
     {
       text: "Get a free consultation",
       icon: "/assets/images/icons/fullarrow.svg",
       bgButton: "bg-white",
       dark: false,
-      href: "/",
+      href: "#video-conferencing-enquiry",
+      hideUrl: true,
     },
   ],
 };
@@ -104,14 +107,16 @@ export const rightFitData = {
       titleLine1: "One Partner from",
       titleLine2: "Survey to Support",
       description:
-        "A single vendor manages site evaluation, hardware installation, and <a href='/it-amc-dubai' class='font-medium no-underline text-primary transition-colors duration-200 hover:text-[#4578FF]'>maintenance</a>. ",
+        "A single vendor manages site evaluation, hardware installation, and <a href='/av-annual-maintenance-contract' class='font-medium no-underline text-primary transition-colors duration-200 hover:text-[#4578FF]'>maintenance</a>. ",
       featured: false,
       pattern: true,
     },
   ],
   video: {
     thumbnail: "/assets/images/video-conf/video2.jpg",
-    videoUrl: "/assets/videos/meeting-room.mp4",
+    alt: "Video meeting displayed on a conference screen with remote participants",
+    videoUrl: "https://www.youtube.com/embed/54vSCMJ7piE",
+    label: "See our video conferencing solutions in action",
     // videoUrl: "https://www.youtube.com/embed/2kVbUEsn8uk?si=wc77rvXdgdY6whzA",
   },
 };
@@ -237,7 +242,7 @@ export const videoConferencingItems = {
       description:
         "Multi-camera systems and distributed audio ensure every participant can be seen and heard across larger spaces.",
       imageAlt:
-        "Large boardroom video conferencing system with integrated audio and video",
+        "Boardroom video conferencing system with dual displays and remote participants",
       tags: [
         "Mic-based speaker tracking",
         "DSP-based audio system",
@@ -449,7 +454,7 @@ export const approachData = {
         title: "Warranty report",
         description:
           "Warranty details for every device, with model, serial number and cover period",
-      }, 
+      },
       {
         id: "staff-training",
         icon: "/assets/images/video-conf/process/training.svg",
@@ -474,7 +479,7 @@ export const amcData = {
     "Rooms installed by another company? We audit them first, document what is there, and then bring them under the same contract.",
   ],
   buttonText: "Explore Our Solutions",
-  buttonHref: "#",
+  buttonHref: "/av-annual-maintenance-contract",
   cardTitle: "WHAT AN AV AMC COVERS",
   features: [
     {
@@ -907,7 +912,8 @@ export const whyChooseUsData = {
     {
       title: "Proactive AMC Coverage",
       description:
-        "Round-the-clock <a href='/remote-it-support-dubai' class='font-medium no-underline text-[#CFE0FF] transition-colors duration-200 hover:text-white'>remote help desk</a> backed by scheduled preventive visits and field response.",
+        "Round-the-clock remote help desk backed by scheduled preventive visits and field response.",
+      links: [{ text: "remote help desk", href: "/remote-it-support-dubai" }],
     },
   ],
 };
@@ -984,7 +990,7 @@ export const challengesData = {
 export const recomData = {
   backgroundImage: "/assets/images/video-conf/ctabanner.jpeg",
   backgroundImageAlt:
-    "Professional using a video conferencing system for a business meeting",
+    "Professional working at a computer and speaking on a phone",
   mobbanner: "/assets/images/video-conf/mobctabanner.jpg",
   tag: "",
   heading: "Ready to upgrade your \n video conferencing setup? ",
@@ -992,12 +998,33 @@ export const recomData = {
   description:
     "Tell us about your rooms and the platform you use. A GS AV engineer will assess them, recommend the right system for each one, and send a clear, itemized quote.",
 
-  cta: "Get a free site assessment",
+  // Phone and email buttons in place of a single CTA; the enquiry form sits on the right
+  cta: `Call ${contactData.phone}`,
+  ctaHref: contactData.phoneHref,
+  ctaIcon: "Phone",
+  secondaryCta: contactData.email,
+  secondaryCtaHref: contactData.emailHref,
+  secondaryCtaIcon: "Mail",
   points: [
     "Authorized Partner Sourcing ",
     "Platform-Certified Hardware ",
     "Multi-Room Project Capability ",
     "UAE-Wide AMC Coverage",
+  ],
+};
+
+// Enquiry form in the final CTA; the hero "Get a free consultation" button scrolls here.
+export const recomForm: CallbackFormData = {
+  title: "Send Us Your Enquiry",
+  titleAs: "p",
+  subtitle: "Share a few details and we'll be in touch.",
+  submitText: "Send enquiry",
+  fields: [
+    { name: "name", label: "Name", type: "text", required: true, autoComplete: "name", half: true },
+    { name: "company", label: "Company", type: "text", autoComplete: "organization", half: true },
+    { name: "phone", label: "Phone number", type: "tel", required: true, autoComplete: "tel", half: true },
+    { name: "email", label: "Work email", type: "email", required: true, autoComplete: "email", half: true },
+    { name: "message", label: "Message", type: "textarea", rows: 3, placeholder: "Your question or room details" },
   ],
 };
 
@@ -1035,11 +1062,13 @@ export const faqHeaderData = {
         "What is a wireless video conference system and is it reliable for business use?",
       answer:
         "Wireless systems use a receiver connected to room display hardware, allowing participants to share content from their own devices without cables. Enterprise-grade wireless conferencing systems are reliable for business use when installed on a stable dedicated network connection. ",
+      links: [{ text: "share content from their own devices", href: "/wireless-presentation" }],
     },
     {
       question: "How long does a video conferencing installation take? ",
       answer:
         "Most single-room installations complete within one business day. Multi-room projects are phased to avoid operational disruption. GS IT schedules cabling and installation work around your business hours where needed, including evening slots for sensitive environments. ",
+      links: [{ text: "cabling and installation work", href: "/av-installation-integration" }],
     },
     {
       question:
@@ -1058,144 +1087,36 @@ export const faqHeaderData = {
         "Can GS IT set up video conferencing in a room that another company originally installed? ",
       answer:
         "Yes. GS IT conducts a technical audit of the existing installation, documents all audio video conferencing systems and configuration, and identifies what is reusable versus what requires replacement. Remediation costs and scope are presented before GS IT assumes ongoing responsibility for the system. ",
+      links: [{ text: "technical audit of the existing installation", href: "/av-consulting-design" }],
     },
     {
       question:
         "What is included in GS IT's AMC for video conferencing systems?",
       answer:
-        "GS IT's AMC covers scheduled maintenance visits, firmware management, remote diagnostics, and priority on-site response for critical faults. Clients in Dubai receive same-day or next-business-morning attendance for failures affecting rooms scheduled for important calls.",
+        "GS ITs AV AMC covers scheduled maintenance visits, firmware management, remote diagnostics, and priority on-site response for critical faults. Clients in Dubai receive same-day or next-business-morning attendance for failures affecting rooms scheduled for important calls.",
+      links: [{ text: "GS ITs AV AMC", href: "/av-annual-maintenance-contract" }],
     },
   ],
 };
 export const seo = {
   title: "Expert Video Conferencing Solutions in Dubai | GS IT",
   description:
-    "We provide top video conferencing solutions, systems, and equipment in Dubai. Elevate your meetings with GS IT's advanced video conferencing technology.",
+    "GS IT supplies and installs video conferencing systems in Dubai for meeting rooms and boardrooms, with Teams, Zoom and Webex integration. Get a quote.",
   openGraph: {
-    siteName: "GS IT - IT Solutions Company Dubai",
-    title: "Video Conferencing Solutions in Dubai | GS IT",
+    siteName: "GS IT",
+    locale: "en_AE",
+    title: "Smarter Video Conferencing for Dubai Businesses | GS IT",
     description:
-      "Enhance business communication with professional video conferencing solutions in Dubai. GS IT provides video conferencing systems, meeting room integration and reliable AV solutions for businesses.",
+      "Connect your teams with integrated cameras, clear room audio and professional video conferencing systems designed for productive hybrid meetings.",
     type: "website" as const,
     url: `${SITE}/video-conferencing-solutions`,
+    // The mobile banner (716×686, its real size), not the desktop banner.jpeg
     image: {
-      url: "https://cdn.gs-it.ae/images/video-conferencing-solutions/banner.jpeg",
-      alt: "GS IT Video Conferencing Solutions for Business Meeting Rooms in Dubai",
-    },
-  },
-  structuredData: {
-    localBusiness: {
-      "@context": "https://schema.org",
-      "@type": "LocalBusiness",
-      name: "GS IT",
-      legalName: "Global Surf IT Infrastructure",
-      slogan: "One Partner. Every Layer of Your IT.",
-      description:
-        "We are a leading professional IT solutions company in Dubai, offering a wide range of IT services and solutions.",
-      image: `${SITE}/images/logo.png`,
-      url: `${SITE}/`,
-      telephone: contactData.phone,
-      email: "hello@gs-it.ae",
-      address: {
-        "@type": "PostalAddress",
-        streetAddress: "SIT Tower, Dubai Silicon Oasis",
-        addressLocality: "Dubai",
-        postalCode: "13653",
-        addressCountry: "UAE",
-      },
-      areaServed: {
-        "@type": "Place",
-        hasMap:
-          "https://www.google.com/maps/place/GS+IT/@25.117789,55.390675,15z/data=!4m6!3m5!1s0x3e5f5cde90620b7d:0xa24385ca7c1fab07!8m2!3d25.1177885!4d55.3906747%22",
-        geo: {
-          "@type": "GeoCoordinates",
-          latitude: 25.117789,
-          longitude: 55.390675,
-        },
-      },
-      openingHoursSpecification: {
-        "@type": "OpeningHoursSpecification",
-        dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
-        opens: "08:30",
-        closes: "17:30",
-      },
-      sameAs: [
-        "https://twitter.com/gsituae",
-        "https://www.facebook.com/gsituae/",
-        "https://www.linkedin.com/company/gsituae/",
-        "https://www.instagram.com/gsituae/",
-      ],
-      aggregateRating: {
-        "@type": "AggregateRating",
-        ratingValue: Number(portfolioData.google_score),
-        ratingCount: 82,
-        reviewCount: 82,
-      },
-      review: [
-        {
-          "@type": "Review",
-          author: {
-            "@type": "Person",
-            name: "Mark Jestony Catolos",
-            jobTitle: "AV & Theatre Technical Team",
-            worksFor: {
-              "@type": "Organization",
-              name: "Raha International School",
-            },
-          },
-          reviewBody:
-            "From the initial site visit to final commissioning, GS IT delivered a flawless audiovisual setup on schedule. Our IB Diploma Drama & Theatre facility at Raha International School is now fully equipped with state-of-the-art lighting and sound infrastructure.",
-        },
-      ],
-    },
-    service: {
-      "@context": "https://schema.org",
-      "@type": "Service",
-      name: "Video Conferencing Solutions Dubai",
-      alternateName: "Professional Video Conferencing and Collaboration Solutions",
-      description:
-        "GS IT provides professional video conferencing solutions in Dubai, delivering customized systems for huddle rooms, small meeting rooms, medium conference rooms, large boardrooms, and training spaces. Solutions include PTZ cameras, video bars, microphone arrays, audio systems, interactive displays, wireless sharing, and integrated room controls, with support for Microsoft Teams, Zoom, and Webex.",
-      url: `${SITE}/video-conferencing-solutions`,
-      image: `${SITE}/images/gsit-logo.svg`,
-      slogan: "Complete IT Solutions",
-      areaServed: {
-        "@type": "City",
-        name: "Dubai",
-        "@id": `${SITE}/contact-it-services-dubai#City`,
-      },
-      provider: {
-        "@type": "Organization",
-        name: "GS IT",
-        "@id": `${SITE}/#Organization`,
-        url: `${SITE}/`,
-        logo: `${SITE}/images/gsit-logo.svg`,
-        description:
-          "GS IT (Global Surf IT Infrastructure) provides IT infrastructure, audio visual, collaboration, and technology solutions for businesses in Dubai.",
-        telephone: contactData.phone,
-        email: "support@gs-it.ae",
-        address: {
-          "@type": "PostalAddress",
-          streetAddress: "SIT Tower, Dubai Silicon Oasis",
-          postOfficeBoxNumber: "13653",
-          addressLocality: "Dubai",
-          addressCountry: "AE",
-        },
-        knowsLanguage: "English",
-        slogan: "Complete IT Solutions",
-        sameAs: [
-          "https://twitter.com/gsituae",
-          "https://www.facebook.com/gsituae/",
-          "https://www.linkedin.com/company/gsituae/",
-        ],
-        contactPoint: {
-          "@type": "ContactPoint",
-          name: "GS IT Support Contact Point",
-          "@id": `${SITE}/contact-it-services-dubai#ContactPoint`,
-          telephone: contactData.phone,
-          email: "support@gs-it.ae",
-          availableLanguage: "English",
-        },
-      },
+      url: `{SITE}/assets/images/video-conf/video-conf-mob1.jpeg`,
+      width: 716,
+      height: 686,
+      type: "image/jpeg",
+      alt: "Modern video conferencing room with dual displays, remote participants and integrated meeting controls",
     },
   },
 };

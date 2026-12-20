@@ -9,7 +9,8 @@ import TechPartners from "@/app/components/common/PartnersSlider";
 import Theproblem from "../common/IconCardGrid";
 import FaqSection from '@/app/components/common/Faq/FaqSection';
 import BannerMain from "@/app/components/common/Banner/BannerMain";
-import { bannerData,freeAssessmentData,handoverData,whyStayData,clientSuccessData,partnersData,timelineData,parnerpoints,assetsData,logoData,SectionHeaderData, faqHeaderData } from "./data";
+import { clientSuccessData } from "@/app/components/common/data";
+import { bannerData,freeAssessmentData,handoverData,whyStayData,partnersData,timelineData,parnerpoints,assetsData,logoData,SectionHeaderData, faqHeaderData } from "./data";
 
 // Each section is its own rounded white card; the (user) layout puts the gap between them.
 const Index = () => {

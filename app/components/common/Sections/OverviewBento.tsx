@@ -2,6 +2,7 @@
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import CustomButton from "@/app/components/common/CustomButton";
+import HashButton from "@/app/components/common/HashButton";
 import { Linked } from "@/app/components/common/TextLinks";
 import SectionHeader from "@/app/components/common/Heading/SectionHeader";
 import LucideIcon from "@/app/components/common/LucideIcon";
@@ -26,6 +27,7 @@ export interface BentoTile {
   button?: { text: string; href: string }; // button at the bottom of the tile
   textAfterList?: boolean; // the text follows the ticked list, e.g. "If you answered yes…" under a quick check
   href?: string; // the whole tile links here (its title is the link), e.g. "Your Industry" → the enquiry form
+  hideUrl?: boolean; // optional, same-page href ("#…"): a button instead of a link, so no address shows on hover
   link?: { text: string; href: string }; // text link with an arrow under the list, e.g. "Compare SD-WAN platforms"
   risk?: boolean; // optional (light tiles): red "Risk 01" tag and red outlined icon, like the risk cards (device encryption)
 }
@@ -165,7 +167,11 @@ export default function OverviewBento({ data, variant, subtitleClass, children }
                       isDark ? "text-white" : "text-[#111]"
                     }`}
                   >
-                    {tile.href ? (
+                    {tile.href && tile.hideUrl && tile.href.startsWith("#") ? (
+                      <HashButton href={tile.href} className="after:absolute after:inset-0 after:rounded-2xl">
+                        {tile.title}
+                      </HashButton>
+                    ) : tile.href ? (
                       <Link href={tile.href} className="after:absolute after:inset-0 after:rounded-2xl">
                         {tile.title}
                       </Link>

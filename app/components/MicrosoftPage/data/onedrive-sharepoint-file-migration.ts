@@ -107,7 +107,7 @@ export const page: MicrosoftPageData = {
     }
   ],
   hero: { 
-    tag: "Microsoft partner in Dubai",
+    tag: "File Server to SharePoint and OneDrive",
     heading: "File server migration to SharePoint\nand OneDrive",
     highlightLast: 2,
     description: "GS IT moves company files from file servers, NAS devices and cloud storage into SharePoint, OneDrive and Teams. We design where files should live, map the permissions, and move content in waves so your team keeps working.",
@@ -132,7 +132,7 @@ export const page: MicrosoftPageData = {
     ],
     points: [
       {
-        value: "5",
+        value: "Multiple",
         desc: "source types supported"
       },
       {
@@ -380,7 +380,6 @@ export const page: MicrosoftPageData = {
       "We assess it and recommend the method and timeline.",
       "You get a plan with scope, timeline and quote."
     ],
-    note: "Clicked a button elsewhere on this page? The form is already filled in with what you picked.",
     glance: {
       strong: "Microsoft partner in Dubai",
       text: `· ${portfolioFormatted.clients}+ UAE clients · ${portfolioData.years}+ years. See every migration type on our Microsoft 365 migration page.`,

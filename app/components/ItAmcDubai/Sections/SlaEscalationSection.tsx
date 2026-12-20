@@ -83,7 +83,7 @@ export const SlaEscalationSection: React.FC<SlaEscalationSectionProps> = ({
         <div className="pt-52">
           {/* Top banner */}
           {topBanner && (
-          <div className="mb-6 flex flex-col gap-2 rounded-[16px] bg-[#EEFAEE] px-6 py-8 md:flex-row md:flex-wrap md:items-center md:gap-[18px]">
+          <div className="mb-6 flex flex-col gap-2 rounded-[16px] bg-[#EEFAEE] p-4 md:p-6 lg:p-[42px] md:flex-row md:flex-wrap md:items-center md:gap-[18px]">
             <div className="flex items-center gap-4 md:gap-6">
               {topBanner.icon ? (
                 <LucideIcon
@@ -116,11 +116,11 @@ export const SlaEscalationSection: React.FC<SlaEscalationSectionProps> = ({
               return (
                 <article
                   key={item.id}
-                  className={`rounded-[16px] p-[26px] flex flex-col gap-4 lg:gap-6  md:p-[32px] lg:p-[42px]  ${style.card}`}
+                  className={`rounded-[16px] p-4 flex flex-col gap-4 lg:gap-6  md:p-6 lg:p-[42px]  ${style.card}`}
                 >
                   <div>
                     <span
-                      className={`mb-3 py-2 px-3 inline-block rounded-[8px] bg-white  text-[16px] font-medium  ${style.badge}`}
+                      className={`mb-3 py-1 lg:py-2 px-3 inline-block rounded-[8px] bg-white  text-16 lg:font-medium  ${style.badge}`}
                     >
                       {item.priorityLabel}
                     </span>

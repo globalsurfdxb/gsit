@@ -139,7 +139,7 @@ export const page: MicrosoftPageData = {
   ],
   hero: {
     
-    tag: "Microsoft partner in Dubai",
+    tag: "Microsoft 365 Security",
     heading: "Microsoft security solutions in Dubai\nfor identities, devices and data",
     highlightLast: 5,
     description: "Defender, Entra, Intune, Purview and Sentinel, set up as one system. If you are on Business Premium or Microsoft 365 E3 or E5, you already own part of this. GS IT switches it on, tunes it to your risk and keeps it current.",
@@ -164,12 +164,12 @@ export const page: MicrosoftPageData = {
     ],
     points: [
       {
-        value: "6",
-        desc: "product families, one portal"
+        value: "All in One ",
+        desc: "Security Platform"
       },
       {
-        value: "E5",
-        desc: "includes Security Copilot"
+        value: "AI",
+        desc: "Integrated Security"
       },
       {
         value: "10 min",
@@ -392,6 +392,7 @@ export const page: MicrosoftPageData = {
         subhead: "The security in Microsoft 365 depends on the plan. This is what the three most common plans include, as Microsoft packages them today.",
         data: [],
         table: {
+          style: "compare",
           columns: [
             "Capability",
             "Business Premium",

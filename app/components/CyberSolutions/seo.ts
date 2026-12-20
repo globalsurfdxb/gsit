@@ -7,7 +7,7 @@ import { schemaFilter } from "@/app/components/common/schemaFilter";
 export const solutionMetadata = (page: CyberSolutionPage): Metadata => {
   const s = page.seo;
   const url = `${SITE}/${page.slug}`;
-  const image = { url: `${SITE}${s.image}`, width: s.imageWidth, height: s.imageHeight, alt: s.imageAlt };
+  const image = { url: `${SITE}${s.image}`, width: s.imageWidth, height: s.imageHeight, alt: s.imageAlt, ...(s.imageType && { type: s.imageType }) };
   return {
     title: s.title,
     description: s.description,

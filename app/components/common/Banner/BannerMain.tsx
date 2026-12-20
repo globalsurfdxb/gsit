@@ -4,7 +4,7 @@ import { /* Fragment, */ useRef, type ReactNode } from "react";
 // import Link from "next/link"; // only used by the hidden breadcrumb
 import CustomButton from "@/app/components/common/CustomButton";
 import SectionTag from "@/app/components/common/SectionTag";
-import HeadingTag from "@/app/components/common/HeadingTag";
+import HeadingTag from "@/app/components/common/Heading/HeadingTag";
 import { parseMaxW } from "@/lib/utils/cmsMaxWidth";
 import Image from "next/image";
 import { Linked } from "@/app/components/common/TextLinks";
@@ -462,7 +462,6 @@ export default function BannerMain({
                     highlightLast={bannerData.highlightLast}
                     className={`${darkMode ? "headingstyle" : ""} text-heading  lg:!whitespace-pre-normal md:!whitespace-pre-line  `}
                     text={bannerData.heading}
-                    titlebrake="hidden "
                   />
                   {bannerData.subheading && (
                     <p
@@ -533,7 +532,7 @@ export default function BannerMain({
 
                   {bannerData.points && bannerData.points.length > 1 && (
                     <div className="mt-52">
-                      <div className="w-full grid grid-cols-2  lg:flex gap-4  xl:gap-7  3xl:gap-10.5">
+                      <div className="w-full grid grid-cols-2  xl:flex gap-4  xl:gap-7  3xl:gap-10.5">
                         {bannerData.points?.map((point, i) => (
                           <div key={i} className={`${classpointdes} lg:flex-1`}>
                             <p

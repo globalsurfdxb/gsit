@@ -714,7 +714,6 @@ export const page: MicrosoftPageData = {
       "We assess your servers and applications, with your agreement on access.",
       "You receive the assessment with a migration path, wave plan and cost forecast. No commitment until you approve the scope.",
     ],
-    note: "Clicked a button elsewhere on this page? The form is already filled in with what you picked.",
     legend: "What do you need?",
     tabs: [
       {

@@ -97,7 +97,7 @@ export const page: MicrosoftPageData = {
     }
   ],
   hero: { 
-    tag: "Microsoft 365 Plans & Pricing",
+    tag: "Microsoft Defender",
     heading: "Microsoft Defender in Dubai\nfor devices, email and identities",
     highlightLast: 5,
     description: "Microsoft Defender protects laptops, servers, phones, email, user accounts and cloud apps, and joins what it finds into one incident in the Defender portal. GS IT licenses it, deploys it and tunes it to your environment.",
@@ -122,12 +122,12 @@ export const page: MicrosoftPageData = {
     ],
     points: [
       {
-        value: "5",
-        desc: "platforms: Windows, Mac, Linux, iOS, Android"
+        value: "Advanced ",
+        desc: "threat prevention"
       },
       {
-        value: "1 portal",
-        desc: "for alerts from every Defender product"
+        value: "AI-Powered ",
+        desc: "Threat intelligence"
       },
       {
         value: "10 min",

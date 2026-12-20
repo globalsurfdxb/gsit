@@ -6,7 +6,7 @@ import { ArrowRight, Check, CheckCircle2 } from "lucide-react";
 import SectionTag from "@/app/components/common/SectionTag";
 import { keepCaseWords } from "@/app/components/common/KeepCase";
 import { toTitleCase } from "@/app/components/common/titleCase";
-import HeadingTag from "@/app/components/common/HeadingTag";
+import HeadingTag from "@/app/components/common/Heading/HeadingTag";
 import CustomButton from "@/app/components/common/CustomButton";
 import { useLenis, type LenisContextType } from "@/app/components/common/Layout/LenisProvider";
 import { submitFormElement } from "@/app/lib/form-submissions";
@@ -14,6 +14,7 @@ import SendingText from "@/app/components/common/forms/SendingText";
 import { FORM_KEY_CATEGORIES } from "@/app/types/formSubmission";
 import RecaptchaCheckbox from "@/app/components/common/forms/RecaptchaCheckbox";
 import FieldError from "@/app/components/common/forms/FieldError";
+import { inputFilterFor } from "@/app/components/common/forms/inputFilters";
 import { fieldErrorsFrom, formErrorMessage, validateContact, validateNumberControls } from "@/app/lib/form-validation";
 import { Select, SelectContent, SelectGroup, SelectItem, SelectLabel, SelectTrigger, SelectValue } from "@/components/ui/select";
 
@@ -225,7 +226,7 @@ export default function EnquiryTabs({
         set(f.name, allOptions(f).map(val).filter((o) => next.includes(o)).join(", "));
       };
       return (
-        <fieldset key={f.name} className={`grid min-w-0 content-start gap-2.5 ${f.full ? "sm:col-span-2" : ""}`}>
+        <fieldset key={f.name} className={`grid min-w-0 content-start gap-2.5 ${f.full && !f.halfIn?.includes(tab) ? "sm:col-span-2" : ""}`}>
           <legend className={`${labelCls} mb-2.5`}>{f.label}</legend>
           <input type="hidden" name={f.name} value={value} />
           <div className="flex flex-wrap gap-2">
@@ -248,7 +249,7 @@ export default function EnquiryTabs({
       );
     }
     return (
-      <div key={f.name} className={`relative grid min-w-0 grid-cols-1 content-start gap-1.5 ${f.full ? "sm:col-span-2" : ""}`}>
+      <div key={f.name} className={`relative grid min-w-0 grid-cols-1 content-start gap-1.5 ${f.full && !f.halfIn?.includes(tab) ? "sm:col-span-2" : ""}`}>
         <label htmlFor={fid} className={labelCls}>
           {f.label}
         </label>
@@ -416,8 +417,8 @@ export default function EnquiryTabs({
               {data.steps.length > 0 && (
               <ol className="mt-4 grid max-w-[46ch] list-none gap-5 p-0">
                 {data.steps.map((step, i) => (
-                  <li key={i} className={`grid grid-cols-[auto_1fr] gap-3 text-18 text-primary ${typeof step === "string" ? "items-center" : "items-start"}`}>
-                    <b className="text-[24px] font-normal">{String(i + 1).padStart(2, "0")}</b>
+                  <li key={i} className={`grid grid-cols-[auto_1fr] gap-3 text-18 text-primary ${typeof step === "string" ? "items-start" : "items-start"}`}>
+                    <b className=" font-medium">{String(i + 1).padStart(2, "0")}</b>
                     {typeof step === "string" ? (
                       <span>{step}</span>
                     ) : (
@@ -497,7 +498,7 @@ export default function EnquiryTabs({
                   ))}
                 </ul>
               )}
-              <p className="mt-1 border-t border-[#e3e8f0] pt-4 text-16 text-paragraph">{data.note}</p>
+              {data.note && <p className="mt-1 border-t border-[#e3e8f0] pt-4 text-16 text-paragraph">{data.note}</p>}
               {data.glance && (
                 <p className="rounded-xl bg-bgF5F9FC px-4 py-3 text-16 text-paragraph">
                   <b className="font-medium text-[#111]">{data.glance.strong}</b> {glanceText(data.glance)}
@@ -594,6 +595,7 @@ export default function EnquiryTabs({
                       placeholder={"placeholder" in c ? c.placeholder : undefined}
                       required={c.name !== "company"}
                       value={values[c.name] ?? ""}
+                      onInput={inputFilterFor(c.name, c.type)}
                       onChange={(e) => set(c.name, e.target.value)}
                       aria-invalid={errors[c.name] ? true : undefined}
                       aria-describedby={`${id}-${c.name}-err`}

@@ -15,6 +15,8 @@ import SendingText from "@/app/components/common/forms/SendingText";
 import FormSelect from "@/app/components/common/forms/FormSelect";
 import RecaptchaCheckbox from "@/app/components/common/forms/RecaptchaCheckbox";
 import FieldError from "@/app/components/common/forms/FieldError";
+import { inputFilterFor } from "@/app/components/common/forms/inputFilters";
+import RequiredMark, { withoutStar } from "@/app/components/common/forms/RequiredMark";
 import { contactFieldForName, fieldErrorsFrom, type ContactField, type FormFieldErrors } from "@/app/lib/form-validation";
 import type { FormKey } from "@/app/types/formSubmission";
 import { toTitleCase } from "@/app/components/common/titleCase";
@@ -229,13 +231,14 @@ export default function FooterCtaWithForm({
                   const value = values[field.name] ?? "";
                   const mappedField = contactFieldForName(field.name);
                   const required = mappedField !== "company" && field.required;
-                  const label = mappedField === "company" ? field.label.replace(/\s*\*\s*$/, "") : field.label;
+                  const label = withoutStar(field.label);
                   const errorField = mappedField && mappedField !== "company" ? mappedField as ContactField : null;
                   const errorId = `${id}-error`;
                   return (
                     <div key={field.name} className={`${field.half ? "" : "sm:col-span-2"} ${floatingErrors ? "relative" : ""}`}>
                       <label htmlFor={id} className={labelClass}>
                         {label}
+                        {required && <RequiredMark />}
                       </label>
 
                       {field.type === "select" ? (
@@ -274,6 +277,7 @@ export default function FooterCtaWithForm({
                           autoComplete={field.autoComplete}
                           placeholder={field.placeholder}
                           value={value}
+                          onInput={inputFilterFor(field.name, field.type)}
                           onChange={handleChange(field.name)}
                           aria-invalid={Boolean(errorField && fieldErrors[errorField])}
                           aria-describedby={errorField ? errorId : undefined}
@@ -331,7 +335,7 @@ export default function FooterCtaWithForm({
               <ul className="mt-7 grid max-w-[640px] grid-cols-1 gap-x-8 gap-y-6 md:grid-cols-2">
                 {data.points.map((item) => (
                   <li key={item} className="flex gap-4 text-18 text-paragraph">
-                    <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" strokeWidth="1.6" aria-hidden="true" className="h-8 w-8 shrink-0 text-primary">
+                    <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" strokeWidth="1.6" aria-hidden="true" className="h-6 w-6 lg:h-8 lg:w-8 shrink-0 text-primary">
                       <circle cx="16" cy="16" r="13" />
                       <path d="M10.5 16.5l3.5 3.5 7.5-8" />
                     </svg>

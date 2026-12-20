@@ -28,6 +28,7 @@ export default function Hero({ page, art }: { page: CyberSolutionPage; art?: Rea
           leadingIcon: b.icon,
           bgButton: b.outline ? "bg-white" : "bg-primary",
           dark: !b.outline,
+          hideUrl: b.hideUrl,
         })),
         points: h.points,
       }}

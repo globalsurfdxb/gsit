@@ -107,9 +107,9 @@ export const page: MicrosoftPageData = {
     }
   ],
   hero: { 
-    tag: "Microsoft partner in Dubai",
-    heading: "Exchange to Exchange Online migration\nfrom on-premises to Microsoft 365",
-    highlightLast: 5,
+    tag: "Exchange to Exchange Online migration",
+    heading: "On-premises Exchange to Exchange Online migration",
+    highlightLast: 4,
     description: "Exchange Server 2016 and 2019 reached end of support on 14 October 2025, so on-premises mail servers no longer receive security updates. GS IT moves your mailboxes to Exchange Online in Microsoft 365 with the method that fits your size and setup, and retires the old server safely.",
     backgroundImage: "/assets/images/microsoft/migrate-to-exchange-hero.svg",
     backgroundImageAlt: "Exchange Server to Exchange Online: Mailboxes, Calendars, Contacts, Shared mailboxes, Public folders, Mail routing",
@@ -132,8 +132,8 @@ export const page: MicrosoftPageData = {
     ],
     points: [
       {
-        value: "14 Oct 2025",
-        desc: "Exchange 2016 and 2019 end of support"
+        value: "Multiple",
+        desc: "Migration Methods"
       },
       {
         value: "100 GB",
@@ -386,14 +386,13 @@ export const page: MicrosoftPageData = {
   },
   enquiry: {
     tag: "Get started",
-    heading: "Plan your Exchange Online migration\nwith a migration specialist",
+    heading: "Plan your Exchange Online migration with a migration specialist",
     highlightLast: 4,
     steps: [
       "Tell us what you are moving and how much.",
       "We assess it and recommend the method and timeline.",
       "You get a plan with scope, timeline and quote."
     ],
-    note: "Clicked a button elsewhere on this page? The form is already filled in with what you picked.",
     glance: {
       strong: "Microsoft partner in Dubai",
       text: `· ${portfolioFormatted.clients}+ UAE clients · ${portfolioData.years}+ years. See every migration type on our Microsoft 365 migration page.`,

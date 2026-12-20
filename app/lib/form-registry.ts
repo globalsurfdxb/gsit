@@ -246,6 +246,7 @@ export const FORM_REGISTRY: Record<FormKey, FormDefinition> = {
   },
   cctv_quote_request: { title: "CCTV quote request" },
   cabling_enquiry: { title: "Structured cabling enquiry" },
+  video_conferencing_enquiry: { title: "Video conferencing enquiry" },
   career_application: {
     title: "Job application",
     summary: ["role"],

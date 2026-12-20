@@ -5,6 +5,8 @@ import { FileUp } from "lucide-react";
 import { submitFormElement } from "@/app/lib/form-submissions";
 import SendingText from "@/app/components/common/forms/SendingText";
 import RecaptchaCheckbox from "@/app/components/common/forms/RecaptchaCheckbox";
+import RequiredMark from "@/app/components/common/forms/RequiredMark";
+import { inputFilterFor } from "@/app/components/common/forms/inputFilters";
 import { fieldErrorsFrom, formErrorMessage, type FormFieldErrors } from "@/app/lib/form-validation";
 import { uploadExtensionsFor } from "@/app/types/formSubmission";
 import { uploadFileError } from "@/app/lib/upload-validation";
@@ -15,9 +17,9 @@ const FILE_FIELD = "cv";
 const ACCEPT = uploadExtensionsFor(FORM_KEY).map((extension) => `.${extension}`).join(",");
 
 const FIELDS = [
-  { name: "name", label: "Full Name*", type: "text", autoComplete: "name" },
-  { name: "email", label: "Email*", type: "email", autoComplete: "email" },
-  { name: "phone", label: "Phone*", type: "tel", autoComplete: "tel", placeholder: "+971" },
+  { name: "name", label: "Full Name", type: "text", autoComplete: "name" },
+  { name: "email", label: "Email", type: "email", autoComplete: "email" },
+  { name: "phone", label: "Phone", type: "tel", autoComplete: "tel", placeholder: "+971" },
 ] as const;
 
 const inputCls =
@@ -71,6 +73,7 @@ export default function ApplyForm({ role }: { role: string }) {
           return (
             <label key={field.name} htmlFor={inputId} className="block text-[16px] leading-6 text-paragraph">
               {field.label}
+              <RequiredMark />
               <input
                 id={inputId}
                 name={field.name}
@@ -80,6 +83,7 @@ export default function ApplyForm({ role }: { role: string }) {
                 placeholder={"placeholder" in field ? field.placeholder : undefined}
                 aria-invalid={Boolean(error)}
                 aria-describedby={error ? `${inputId}-error` : undefined}
+                onInput={inputFilterFor(field.name, field.type)}
                 onChange={() => clearError(field.name)}
                 className={inputCls}
               />
@@ -90,7 +94,7 @@ export default function ApplyForm({ role }: { role: string }) {
 
         <div className="block text-[16px] leading-6 text-paragraph">
           {/* Separate <label> so the saved attachment is labelled "Upload your CV" */}
-          <label htmlFor={`${id}-cv`}>Upload your CV*</label>
+          <label htmlFor={`${id}-cv`}>Upload your CV<RequiredMark /></label>
           <span className="mt-2 flex h-12 items-center justify-between gap-3 rounded-xl border border-[#D3D3D3] bg-white/70 pl-3 pr-1.5 focus-within:border-primary">
             <span className="min-w-0 truncate" title={fileName || undefined}>{fileName || "No file chosen"}</span>
             <span className="relative inline-flex h-9 shrink-0 items-center gap-2 overflow-hidden rounded-lg border border-primary px-4 text-[14px] text-primary">

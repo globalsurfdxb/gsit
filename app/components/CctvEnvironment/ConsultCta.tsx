@@ -4,6 +4,8 @@ import { useState, type FormEvent } from "react";
 import SectionTag from "@/app/components/common/Heading/SectionTag";
 import HeadingTag from "@/app/components/common/Heading/HeadingTag";
 import FieldError from "@/app/components/common/forms/FieldError";
+import { inputFilterFor } from "@/app/components/common/forms/inputFilters";
+import RequiredMark, { withoutStar } from "@/app/components/common/forms/RequiredMark";
 import { contactData } from "@/app/components/common/data";
 import { Linked } from "@/app/components/common/TextLinks";
 import { submitFormElement } from "@/app/lib/form-submissions";
@@ -56,7 +58,8 @@ export default function ConsultCta({ data }: { data: ConsultData }) {
   const field = (key: string, name: string, lbl: string, type: string, placeholder: string, required: boolean, autoComplete: string) => (
     <div className="flex flex-col gap-1.5">
       <label htmlFor={`cc-${key}`} className={label}>
-        {lbl}
+        {withoutStar(lbl)}
+        {required && <RequiredMark />}
       </label>
       <input
         id={`cc-${key}`}
@@ -68,6 +71,7 @@ export default function ConsultCta({ data }: { data: ConsultData }) {
         placeholder={placeholder}
         aria-invalid={Boolean(errors[key])}
         aria-describedby={errors[key] ? `cc-${key}-error` : undefined}
+        onInput={inputFilterFor(name, type)}
         onChange={clear(key)}
         className={input}
       />
@@ -257,7 +261,8 @@ export default function ConsultCta({ data }: { data: ConsultData }) {
                     )}
                     <div className="flex flex-col gap-1.5 sm:col-span-2">
                       <label htmlFor="cc-service" className={label}>
-                        {form.serviceLabel}
+                        {withoutStar(form.serviceLabel)}
+                        <RequiredMark />
                       </label>
                       <FormSelect
                         id="cc-service"

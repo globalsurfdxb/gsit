@@ -123,16 +123,16 @@ export const page: MicrosoftPageData = {
     ],
     points: [
       {
-        value: "5",
-        desc: "platforms: Windows, macOS, iOS, Android, Linux"
+        value: "Cloud-Native ",
+        desc: "Endpoint management"
       },
       {
-        value: "Plan 1",
-        desc: "in Business Premium, E3 and E5"
+        value: "Zero-Touch ",
+        desc: "Device deployment"
       },
       {
-        value: "Zero-touch",
-        desc: "laptop setup with Windows Autopilot"
+        value: "Automated ",
+        desc: "Device provisioning"
       }
     ]
   },

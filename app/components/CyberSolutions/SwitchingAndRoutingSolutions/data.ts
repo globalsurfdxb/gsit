@@ -18,6 +18,11 @@ import {
 const QUOTE = "#switching-quote";
 const PAGE = `${SITE}${ROUTES.switching}`;
 const OG = "/assets/images/network-solutions/switching-routing-dubai-og.jpg";
+// Share image (og:image / twitter:image): the page's mobile banner
+const SHARE = "/assets/images/switching-routing/16.jpg";
+const SHARE_TITLE = "Enterprise Switching & Routing for Dubai Businesses | GS IT";
+const SHARE_DESCRIPTION =
+  "Build resilient business networks with managed switches, enterprise routing, VLAN segmentation, PoE and multi-site connectivity from GS IT.";
 
 export const switchingAndRoutingSolutions: CyberSolutionPage = {
   slug: "switching-and-routing-solutions",
@@ -28,26 +33,25 @@ export const switchingAndRoutingSolutions: CyberSolutionPage = {
     robots: ROBOTS,
     ogSiteName: SITE_NAME,
     ogLocale: "en_AE",
-    ogTitle: "Switching & Routing Solutions in Dubai | GS IT",
-    ogDescription:
-      "Managed switching, enterprise routing, VLAN segmentation, PoE and QoS for offices, campuses and branches across Dubai and the UAE.",
-    image: OG,
-    imageWidth: 1200,
-    imageHeight: 630,
-    imageAlt: "Network cable being connected to a managed switch port",
-    twitterTitle: "Switching & Routing Solutions in Dubai | GS IT",
-    twitterDescription:
-      "Managed switching, enterprise routing, VLAN segmentation, PoE and QoS for offices, campuses and branches across Dubai and the UAE.",
+    ogTitle: SHARE_TITLE,
+    ogDescription: SHARE_DESCRIPTION,
+    image: SHARE,
+    imageWidth: 716,
+    imageHeight: 550,
+    imageType: "image/jpeg",
+    imageAlt: "Ethernet network cable being connected to a laptop",
+    twitterTitle: SHARE_TITLE,
+    twitterDescription: SHARE_DESCRIPTION,
   },
   hero: {
     tag: "Switching & routing · Dubai",
-    heading: "Scale Confidently with Smarter\nSwitching & Routing in Dubai",
-    highlightLast: 5,
+    heading: "Switching and Routing\nSolutions in Dubai",
+    highlightLast: 3,
     description:
       "Managed switching and enterprise routing for offices, campuses and branches across Dubai. GS IT designs, supplies, configures and supports both layers, so your network stays segmented, resilient and ready to grow.",
     buttons: [
-      { text: "See our solutions", href: "#solutions", outline: false },
-      { text: "Book a network assessment", href: QUOTE, outline: true },
+      { text: "See our solutions", href: "#solutions", outline: false, hideUrl: true },
+      { text: "Book a network assessment", href: QUOTE, outline: true, hideUrl: true },
     ],
     points: [
       { value: `${portfolioData.years}+`, desc: "Years Experience" },
@@ -61,6 +65,7 @@ export const switchingAndRoutingSolutions: CyberSolutionPage = {
       width: 1264,
       height: 763,
     },
+    mobileImage: SHARE,
   },
   sections: [
     { type: "logos", label: "Trusted By", logos: CLIENT_LOGOS, small: true },
@@ -252,7 +257,7 @@ export const switchingAndRoutingSolutions: CyberSolutionPage = {
           icon: "Server",
           title: "Core Network Infrastructure",
           description:
-            "High-density switching with resilient uplinks for data centres, campuses and head offices.",
+            "High-density switching with resilient uplinks for data centers, campuses and head offices.",
         },
         {
           icon: "Link",
@@ -262,7 +267,7 @@ export const switchingAndRoutingSolutions: CyberSolutionPage = {
         },
         {
           icon: "Gauge",
-          title: "QoS & Traffic Prioritisation",
+          title: "QoS & Traffic Prioritization",
           description:
             "QoS policies put voice and real-time traffic ahead of background office data.",
         },
@@ -326,9 +331,9 @@ export const switchingAndRoutingSolutions: CyberSolutionPage = {
       after: [
         {
           kind: "band",
-          title: "Recognise two or more of these?",
+          title: "Recognize two or more of these?",
           text: "A network assessment shows where your switching and routing need work, and what to fix first.",
-          buttons: [{ text: "Book a Network Assessment", href: QUOTE }],
+          buttons: [{ text: "Book a Network Assessment", shortText: "Book assessment", href: QUOTE, hideUrl: true }],
         },
       ],
     },
@@ -340,7 +345,7 @@ export const switchingAndRoutingSolutions: CyberSolutionPage = {
         heading: "From Site Survey to Go-Live\nin Four Steps",
         highlightLast: 3,
         subhead:
-          "We assess your traffic needs upfront, then build and customise the switching and routing services around them.",
+          "We assess your traffic needs upfront, then build and customize the switching and routing services around them.",
       },
       layout: "row",
       tiles: [
@@ -544,7 +549,7 @@ export const switchingAndRoutingSolutions: CyberSolutionPage = {
         {
           variant: "light",
           icon: "Server",
-          title: "Data Centres",
+          title: "Data Centers",
           dim: "",
           text: ["High-density switching fabric for heavy workloads."],
         },
@@ -600,6 +605,7 @@ export const switchingAndRoutingSolutions: CyberSolutionPage = {
             `Don’t see yours? ${portfolioFormatted.clients}+ clients across every sector. Let’s talk.`,
           ],
           href: QUOTE,
+          hideUrl: true,
         },
       ],
     },
@@ -695,7 +701,7 @@ export const switchingAndRoutingSolutions: CyberSolutionPage = {
                 },
                 {
                   label: "Often a fit when",
-                  text: "Cisco-standardised networks across head office and branches",
+                  text: "Cisco-standardized networks across head office and branches",
                   blue: true,
                 },
               ],
@@ -724,8 +730,8 @@ export const switchingAndRoutingSolutions: CyberSolutionPage = {
               ],
               buttons: [
                 {
-                  text: "Fortinet partner in Dubai",
-                  href: ROUTES.fortinetPartner,
+                  text: "FortiSwitch switches",
+                  href: "/fortinet-fortiswitch-products",
                 },
               ],
             },
@@ -741,7 +747,7 @@ export const switchingAndRoutingSolutions: CyberSolutionPage = {
             // },
             {
               logo: partnerLogo("sophos-logo-2.svg", "Sophos logo"),
-              badge: "Gold Partner",
+              partner: "Gold Partner",
               title: "Sophos Switching & Routing",
               text: {
                 text: "Sophos Switch access switches with 1 GE or 2.5 GE ports, PoE and SFP/SFP+ uplinks, managed in Sophos Central alongside Sophos Firewall, which handles routing, SD-WAN and security policy at the edge.",
@@ -761,28 +767,30 @@ export const switchingAndRoutingSolutions: CyberSolutionPage = {
             },
             {
               logo: partnerLogo("huawei-logo-2.png", "Huawei logo"),
+              partner: "Partner",
               title: "Huawei Switching & Routing",
               text: {
-                text: "Campus switching and enterprise routing with PoE, VLANs, QoS and centralised management.",
+                text: "Campus switching and enterprise routing with PoE, VLANs, QoS and centralized management.",
               },
               rows: [
                 { label: "Type", text: "Campus switching and branch routing" },
                 {
                   label: "Often a fit when",
-                  text: "Huawei-standardised campus networks and cost-effective SMB sites",
+                  text: "Huawei-standardized campus networks and cost-effective SMB sites",
                   blue: true,
                 },
               ],
-              buttons: [{ text: "Discuss Huawei networking", href: QUOTE }],
+              buttons: [{ text: "Huawei switches", href: "/huawei-network-switches" }],
             },
             {
               logo: partnerLogo(
                 "ubiquiti-unifi-logo-2.png",
                 "Ubiquiti UniFi logo",
               ),
+              partner: "Partner",
               title: "Ubiquiti UniFi Switching & Routing",
               text: {
-                text: "Centralised switching, PoE and gateway routing managed from a single UniFi console.",
+                text: "Centralized switching, PoE and gateway routing managed from a single UniFi console.",
               },
               rows: [
                 { label: "Type", text: "SMB and distributed-site networking" },
@@ -792,7 +800,7 @@ export const switchingAndRoutingSolutions: CyberSolutionPage = {
                   blue: true,
                 },
               ],
-              buttons: [{ text: "Discuss Ubiquiti UniFi", href: QUOTE }],
+              buttons: [{ text: "Ubiquiti switches", href: "/ubiquiti-switches" }],
             },
           ],
         },
@@ -802,7 +810,7 @@ export const switchingAndRoutingSolutions: CyberSolutionPage = {
           kind: "band",
           title: "Not sure which brand fits?",
           text: "We recommend a platform after reviewing your existing network, budget and support needs.",
-          buttons: [{ text: "Request an Assessment", href: QUOTE }],
+          buttons: [{ text: "Request an Assessment", shortText: "Get assessment", href: QUOTE, hideUrl: true }],
         },
       ],
     },
@@ -833,7 +841,7 @@ export const switchingAndRoutingSolutions: CyberSolutionPage = {
           items: [
             {
               title: "Structured Cabling",
-              text: "Copper and fibre cabling that your switches and access points connect to.",
+              text: "Copper and fiber cabling that your switches and access points connect to.",
               href: ROUTES.cabling,
             },
             {
@@ -881,19 +889,20 @@ export const switchingAndRoutingSolutions: CyberSolutionPage = {
           question:
             "Does my business in Dubai need a managed switch or will an unmanaged one work?",
           answer:
-            "Most business networks need managed switches. They support VLANs, QoS, access policies, PoE management and monitoring, which you need to separate traffic, prioritise voice and troubleshoot faults. Unmanaged switches are plug-and-play with no controls, so they are best kept to small, low-risk connections.",
+            "Most business networks need managed switches. Depending on the model, managed switches support VLANs, QoS, access policies, PoE management and monitoring, which help separate traffic, prioritize voice and troubleshoot faults. Unmanaged switches are plug-and-play with no controls, so they are best kept to small, low-risk connections.",
         },
         {
           question:
             "How much does a switching and routing project cost in Dubai?",
           answer:
-            "Cost depends on the number of users, devices and sites, the port and PoE capacity you need, the brand and licences, redundancy, and whether you want ongoing support. After a site survey, GS IT sends an itemised proposal that lists hardware, licences, installation and support separately.",
+            "Cost depends on the number of users, devices and sites, the port and PoE capacity you need, the brand and licenses, redundancy, and whether you want ongoing support. After a site survey, GS IT sends an itemized proposal that lists hardware, licenses, installation and support separately.",
         },
         {
           question:
             "How many switches does a typical office deployment require?",
           answer:
             "It depends on the number of users and devices, floors and comms rooms, cable runs, PoE requirements and the redundancy you need. We confirm port counts and switch hierarchy during the site survey rather than estimating from headcount alone.",
+          links: [{ text: "cable runs", href: "/structured-cabling-company" }],
         },
         {
           question: "What routing protocols does GS IT configure?",
@@ -905,12 +914,13 @@ export const switchingAndRoutingSolutions: CyberSolutionPage = {
             "Can GS IT connect multiple office locations across the UAE?",
           answer:
             "Yes. We design multi-site WAN routing that links branches across the UAE with failover and load balancing. If you need application-aware traffic steering across several internet, MPLS or 4G/5G links, SD-WAN may be the better fit, and we can assess that too.",
+          links: [{ text: "SD-WAN", href: "/sd-wan-branch-connectivity-dubai" }],
         },
         {
           question:
             "What is the difference between a Layer 2 and Layer 3 switch?",
           answer:
-            "A Layer 2 switch forwards traffic within a network or VLAN using MAC addresses. A Layer 3 switch can also route between VLANs using IP addresses, so traffic between departments is handled at the switch instead of passing through the main router.",
+            "A Layer 2 switch forwards traffic within a network or VLAN using MAC addresses. A Layer 3 switch can also route permitted traffic between VLANs using IP addresses, so inter-VLAN traffic can be handled at the switch instead of passing through the main router.",
         },
         {
           question:
@@ -922,11 +932,13 @@ export const switchingAndRoutingSolutions: CyberSolutionPage = {
           question: "Does GS IT offer support after the network is deployed?",
           answer:
             "Yes. After go-live we provide a documentation handover, an engineer walkthrough and monitoring setup, with optional AMC coverage for ongoing support, firmware updates, site visits and periodic network reviews.",
+          links: [{ text: "AMC coverage", href: "/it-amc-dubai" }],
         },
         {
           question: "Which switching and routing brands does GS IT work with?",
           answer:
-            "We work with Cisco Catalyst switches and Cisco ISR and Catalyst 8000 routers, Fortinet FortiSwitch with FortiGate, Sophos Switch with Sophos Firewall, Huawei CloudEngine and eKit switches, and Ubiquiti UniFi. Cisco suits Cisco-standardised networks, FortiSwitch suits Fortinet Security Fabric deployments, Sophos suits businesses already running Sophos Firewall, and UniFi suits cost-conscious SMB and distributed sites. We recommend a brand after reviewing your port counts, PoE budget, WAN availability, security policy and support.",
+            "We work with Cisco Catalyst switches and Cisco ISR and Catalyst 8000 routers, Fortinet FortiSwitch with FortiGate, Sophos Switch with Sophos Firewall, Huawei CloudEngine and eKit switches, and Ubiquiti UniFi. Cisco suits Cisco-standardized networks, FortiSwitch suits Fortinet Security Fabric deployments, Sophos suits businesses already running Sophos Firewall, and UniFi suits cost-conscious SMB and distributed sites. We recommend a brand after reviewing your port counts, PoE budget, WAN availability, security policy and support needs.",
+          links: [{ text: "Fortinet FortiSwitch", href: "/fortinet-fortiswitch-products" }],
         },
       ],
     },
@@ -946,7 +958,7 @@ export const switchingAndRoutingSolutions: CyberSolutionPage = {
         text: "You receive a recommended topology and switch and router models.",
       },
       {
-        title: "You get an itemised proposal",
+        title: "You get an itemized proposal",
         text: "Hardware, installation and support, listed separately.",
       },
     ],
@@ -985,51 +997,34 @@ export const switchingAndRoutingSolutions: CyberSolutionPage = {
       name: "GS IT",
       legalName: "Global Surf IT Infrastructure",
       alternateName: "GS IT (Global Surf IT Infrastructure)",
-      slogan: "One Partner. Every Layer of Your IT.",
-      description:
-        "We are a leading professional IT solutions company in Dubai, offering a wide range of IT services and solutions.",
       url: `${SITE}/`,
+      slogan: "One Partner. Every Layer of Your IT.",
       logo: {
         "@type": "ImageObject",
         url: `${SITE}/assets/images/logo.svg`,
-        width: 136,
-        height: 41,
+        width: 200,
+        height: 61,
       },
       image: `${SITE}/assets/images/logo.svg`,
-      telephone: contactData.phone,
+      telephone: "+971 4 578 6518",
       email: "hello@gs-it.ae",
       address: {
         "@type": "PostalAddress",
         streetAddress: "901, SIT Tower, Dubai Silicon Oasis",
         addressLocality: "Dubai",
         addressRegion: "Dubai",
-        postalCode: "13653",
+        postOfficeBoxNumber: "13653",
         addressCountry: "AE",
       },
-      geo: {
-        "@type": "GeoCoordinates",
-        latitude: 25.117789,
-        longitude: 55.390675,
-      },
-      hasMap:
-        "https://www.google.com/maps/place/GS+IT/@25.117789,55.390675,15z/data=!4m6!3m5!1s0x3e5f5cde90620b7d:0xa24385ca7c1fab07!8m2!3d25.1177885!4d55.3906747",
-      openingHoursSpecification: [
-        {
-          "@type": "OpeningHoursSpecification",
-          dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
-          opens: "08:30",
-          closes: "17:30",
-        },
-      ],
       areaServed: [
         { "@type": "City", name: "Dubai" },
         { "@type": "Country", name: "United Arab Emirates" },
       ],
       sameAs: [
-        "https://twitter.com/gsituae",
+        "https://x.com/gsituae",
         "https://www.facebook.com/gsituae/",
         "https://www.linkedin.com/company/gsituae/",
-        "https://www.instagram.com/gsituae/",
+        "https://www.youtube.com/channel/UCu6xx446e6CV8QnIcLX-Ewg",
       ],
     },
     {
@@ -1083,48 +1078,24 @@ export const switchingAndRoutingSolutions: CyberSolutionPage = {
       "@type": "Service",
       "@id": `${PAGE}#service`,
       name: "Switching and Routing Solutions in Dubai",
-      serviceType:
-        "Network switching and routing design, supply, implementation, migration, configuration, testing and documentation",
+      serviceType: "Enterprise Network Switching and Routing",
       description:
-        "Campus and branch LAN design, Layer 2 and Layer 3 switching, VLANs, inter-VLAN routing, redundancy, QoS, PoE and network segmentation for businesses in Dubai and the UAE.",
+        "GS IT provides enterprise switching and routing solutions for offices, campuses, data centers and distributed businesses in Dubai and the UAE. Services include network design, hardware supply, managed Layer 2 and Layer 3 switching, enterprise routing, VLAN segmentation, PoE, QoS, migration, installation and post-deployment support.",
       url: PAGE,
+      image: `${SITE}/assets/images/network-solutions/switching-routing-cta.webp`,
       provider: { "@id": `${SITE}/#organization` },
-      areaServed: {
-        "@type": "City",
-        name: "Dubai",
-        containedInPlace: { "@type": "Country", name: "United Arab Emirates" },
-      },
+      areaServed: [
+        { "@type": "City", name: "Dubai" },
+        { "@type": "Country", name: "United Arab Emirates" },
+      ],
       brand: [
         { "@type": "Brand", name: "Cisco" },
         { "@type": "Brand", name: "Fortinet" },
-        { "@type": "Brand", name: "HPE Aruba Networking" },
+        { "@type": "Brand", name: "Sophos" },
         { "@type": "Brand", name: "Huawei" },
-        { "@type": "Brand", name: "Ubiquiti" },
+        { "@type": "Brand", name: "Ubiquiti UniFi" },
       ],
-      isRelatedTo: [
-        {
-          "@type": "Service",
-          name: "Structured cabling",
-          url: `${SITE}${ROUTES.cabling}`,
-        },
-        {
-          "@type": "Service",
-          name: "Next-generation firewall",
-          url: `${SITE}${ROUTES.ngfw}`,
-        },
-        {
-          "@type": "Service",
-          name: "Wi-Fi solutions",
-          url: `${SITE}${ROUTES.wifi}`,
-        },
-        {
-          "@type": "Service",
-          name: "Managed Wi-Fi",
-          url: `${SITE}${ROUTES.managedWifi}`,
-        },
-        { "@type": "Service", name: "IT AMC", url: `${SITE}${ROUTES.itAmc}` },
-      ],
-      image: `${SITE}${OG}`,
+      mainEntityOfPage: { "@id": `${PAGE}#webpage` },
     },
     {
       "@context": "https://schema.org",
