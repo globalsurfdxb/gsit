@@ -5,6 +5,8 @@ import { SWITCH_IMG, SWITCH_STORE, switchFootNote } from "@/app/components/Cisco
 // Generated from cisco-network-switches.html (Cisco pages dev pack)
 
 const BANNER = `${SWITCH_IMG}/stack-of-cisco-data-centre-switches.webp`;
+const MOB_BANNER = `${SWITCH_IMG}/cisco-network-switches-mob-banner.jpeg`;
+const CTA_BANNER = `${SWITCH_IMG}/cisco-network-switches-cta-banner.webp`;
 export const CONTACT_URL = "/contact-it-services-dubai";
 
 export const seo = {
@@ -14,7 +16,7 @@ export const seo = {
   ogTitle: "Cisco Catalyst and Meraki Network Switches in Dubai | GS IT",
   ogDescription:
     "Cisco Catalyst 1200 to 9500 and Meraki MS130 and MS150 switches for businesses in the UAE, supplied, installed and supported by GS IT.",
-  image: BANNER,
+  image: MOB_BANNER, // Share image: the page's mobile banner
 };
 
 export const bannerData = {
@@ -29,7 +31,7 @@ export const bannerData = {
   description:
     "Catalyst and Meraki switches for every part of your network, from an 8-port office switch to a campus core. GS IT supplies, configures and supports them, so the switch you buy fits the network you run.",
   backgroundImage: BANNER,
-  mobbanner: BANNER,
+  mobbanner: MOB_BANNER,
   buttons: [
     { text: "Explore switches", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#catalogue" },
     { text: "Get a quote", icon: "", bgButton: "bg-white", dark: false, href: CONTACT_URL },
@@ -327,7 +329,7 @@ export const ctaData = {
   tag: "Get started",
   heading: "Plan your switching\n with a network engineer",
   highlightLast: 4,
-  image: BANNER,
+  image: CTA_BANNER,
   steps: [
     "Tell us your sites, users and the devices you need to connect.",
     "We assess your network and size the switches, PoE and uplinks.",

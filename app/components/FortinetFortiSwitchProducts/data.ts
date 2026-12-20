@@ -8,6 +8,7 @@ import { FS_IMG, FS_STORE } from "@/app/components/FortinetProduct/products/fort
 // Generated from 03-FortiSwitch/fortinet-fortiswitch-products.html (Fortinet pages pack)
 
 const BANNER = `${FS_IMG}/fortiswitch-hero.webp`;
+const MOB_BANNER = `${FS_IMG}/fortinet-fortiswitch-products-mob-banner.jpeg`;
 const store = (slug: string) => `${FS_STORE}/${slug}`;
 const img = (file: string) => `${FS_IMG}/${file}`;
 // Buttons open a tab of the enquiry form at the bottom of the page (src: which button, sent with the form)
@@ -19,7 +20,7 @@ export const seo = {
   description: "FortiSwitch access, campus and data centre switches, with PoE up to 90 W per port and FortiGate management, from GS IT in Dubai.",
   ogTitle: "FortiSwitch Secure Switches | GS IT",
   ogDescription: "Secure access, campus and data centre switches, managed from your FortiGate. Sized, installed and supported by GS IT.",
-  image: BANNER,
+  image: MOB_BANNER, // Share image: the page's mobile banner
 };
 
 export const bannerData = {
@@ -30,7 +31,7 @@ export const bannerData = {
   highlightLast: 2,
   description: "Access, campus and data centre switches that you manage from your FortiGate, so the network and its security run from one console. GS IT designs, installs and supports them.",
   backgroundImage: BANNER,
-  mobbanner: BANNER,
+  mobbanner: MOB_BANNER,
   buttons: [
     { text: "Explore the range", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#range" },
     outline("Get a quote", enq("quote", { src: "Hero: Get a quote" })),

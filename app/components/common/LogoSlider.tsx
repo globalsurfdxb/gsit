@@ -15,6 +15,8 @@ export interface PartnerItem {
 interface LogoSliderProps {
   partnersData: PartnerItem[];
   gridgap?: string;
+  /** Alt texts of logos that only ever appear in the middle slot, taking turns there; the other slots rotate the rest */
+  centerLogos?: string[];
 }
 
 function getVisibleCount(width: number, slidecount: number) {
@@ -24,12 +26,22 @@ function getVisibleCount(width: number, slidecount: number) {
 }
 
 // First `count` logos are shown; the rest wait in a queue, in order.
-function initialState(total: number, count: number) {
+// With center logos, the middle slot shows the first of them and the others wait in their own queue,
+// while the remaining slots take the other logos in order.
+function initialState(total: number, count: number, centerIdx: number[] = []) {
   const n = Math.min(count, total);
-  return {
-    shown: Array.from({ length: n }, (_, i) => i),
-    queue: Array.from({ length: total - n }, (_, i) => n + i),
-  };
+  if (centerIdx.length === 0) {
+    return {
+      shown: Array.from({ length: n }, (_, i) => i),
+      queue: Array.from({ length: total - n }, (_, i) => n + i),
+      centerQueue: [] as number[],
+    };
+  }
+  const others = Array.from({ length: total }, (_, i) => i).filter((i) => !centerIdx.includes(i));
+  const sides = others.slice(0, n - 1);
+  const shown = [...sides];
+  shown.splice(Math.floor(n / 2), 0, centerIdx[0]);
+  return { shown, queue: others.slice(n - 1), centerQueue: centerIdx.slice(1) };
 }
 
 // Shows a few logos at a time. Every few seconds one slot fades out and comes back with the next hidden logo;
@@ -39,13 +51,22 @@ export default function LogoSlider({
   slidecount = 5,
   imgheight = "h-[42px] lg:h-[50px] 2xl:h-[73px]",
   gridgap = "gap-6 md:gap-10",
+  centerLogos,
 }: LogoSliderProps & { slidecount?: number; imgheight?: string }) {
+  // Data indexes of the center-only logos, as a string key so the effects below don't rerun on every render
+  const centerKey = (centerLogos ?? [])
+    .map((alt) => partnersData.findIndex((p) => p.alt === alt))
+    .filter((i) => i >= 0)
+    .join(",");
+  const centerIdx = centerKey ? centerKey.split(",").map(Number) : [];
+
   // SSR-safe start (no window); corrected to the viewport's count right after mount.
   const [slotCount, setSlotCount] = useState(Math.min(slidecount, partnersData.length));
-  const [shown, setShown] = useState(() => initialState(partnersData.length, slotCount).shown);
+  const [shown, setShown] = useState(() => initialState(partnersData.length, slotCount, centerIdx).shown);
 
   const shownRef = useRef<number[]>(shown);
-  const queueRef = useRef<number[]>(initialState(partnersData.length, slotCount).queue);
+  const queueRef = useRef<number[]>(initialState(partnersData.length, slotCount, centerIdx).queue);
+  const centerQueueRef = useRef<number[]>(initialState(partnersData.length, slotCount, centerIdx).centerQueue);
   const itemRefs = useRef<(HTMLDivElement | null)[]>([]);
   const lastSwappedSlotRef = useRef<number | null>(null);
   const isAnimatingRef = useRef(false);
@@ -58,8 +79,9 @@ export default function LogoSlider({
       const count = Math.min(getVisibleCount(window.innerWidth, slidecount), partnersData.length);
       if (count === lastCount) return; // resize within the same breakpoint: keep the rotation going
       lastCount = count;
-      const next = initialState(partnersData.length, count);
+      const next = initialState(partnersData.length, count, centerKey ? centerKey.split(",").map(Number) : []);
       queueRef.current = next.queue;
+      centerQueueRef.current = next.centerQueue;
       shownRef.current = next.shown;
       lastSwappedSlotRef.current = null;
       isAnimatingRef.current = false;
@@ -75,7 +97,7 @@ export default function LogoSlider({
     update();
     window.addEventListener("resize", update);
     return () => window.removeEventListener("resize", update);
-  }, [partnersData.length, slidecount]);
+  }, [partnersData.length, slidecount, centerKey]);
 
   // ─── Pause while tab is hidden ────────────────────────────────────────────
   useEffect(() => {
@@ -89,9 +111,13 @@ export default function LogoSlider({
   // ─── Core swap ────────────────────────────────────────────────────────────
   const runSwap = useCallback(() => {
     if (isAnimatingRef.current || !isVisibleRef.current) return;
-    if (queueRef.current.length === 0) return;
 
-    const slots = Array.from({ length: slotCount }, (_, i) => i).filter((i) => i !== lastSwappedSlotRef.current);
+    // With center logos, the middle slot draws from their queue and every other slot from the main one
+    const centerSlot = centerKey ? Math.floor(slotCount / 2) : -1;
+    const queueFor = (slot: number) => (slot === centerSlot ? centerQueueRef : queueRef);
+    const slots = Array.from({ length: slotCount }, (_, i) => i).filter(
+      (i) => i !== lastSwappedSlotRef.current && queueFor(i).current.length > 0,
+    );
     if (slots.length === 0) return;
     const slotIndex = slots[Math.floor(Math.random() * slots.length)];
 
@@ -107,8 +133,9 @@ export default function LogoSlider({
       ease: "power1.inOut",
       onComplete: () => {
         // Swap through React state (not img.src): next/image sets srcset, which would keep showing the old logo.
-        const nextIndex = queueRef.current.shift()!;
-        queueRef.current.push(shownRef.current[slotIndex]);
+        const queue = queueFor(slotIndex).current;
+        const nextIndex = queue.shift()!;
+        queue.push(shownRef.current[slotIndex]);
         shownRef.current = shownRef.current.map((v, i) => (i === slotIndex ? nextIndex : v));
         setShown(shownRef.current);
         gsap.to(el, {
@@ -122,7 +149,7 @@ export default function LogoSlider({
         });
       },
     });
-  }, [slotCount]);
+  }, [slotCount, centerKey]);
 
   // ─── Interval ─────────────────────────────────────────────────────────────
   useEffect(() => {

@@ -51,8 +51,8 @@ export const managedWifiSolutionsDubai: CyberSolutionPage = {
     ogTitle: "Managed Wi-Fi Solutions in Dubai | GS IT",
     ogDescription: "Secure, consistent business Wi-Fi for employees, guests, voice devices and operational systems, designed, deployed and monitored by GS IT.",
     image: OG_IMAGE,
-    imageWidth: 1200,
-    imageHeight: 630,
+    imageWidth: 920,
+    imageHeight: 765,
     imageAlt: "Business professional working on a laptop over managed office Wi-Fi",
     twitterTitle: "Managed Wi-Fi Solutions in Dubai | GS IT",
     twitterDescription: "Secure, consistent business Wi-Fi for employees, guests, voice devices and operational systems, designed, deployed and monitored by GS IT.",
@@ -82,9 +82,10 @@ export const managedWifiSolutionsDubai: CyberSolutionPage = {
     image: {
       src: "/assets/images/network-solutions/managed-wifi-dubai-hero.webp",
       alt: "Business professional working on a laptop over managed office Wi-Fi in Dubai",
-      width: 735,
-      height: 533,
+      width: 1856,
+      height: 765,
     },
+    mobbanner: "/assets/images/network-solutions/managed-wifi-dubai-mob-banner.jpeg",
   },
   sections: [
     { type: "logos", label: "Trusted By", logos: WIFI_CLIENT_LOGOS, small: true },

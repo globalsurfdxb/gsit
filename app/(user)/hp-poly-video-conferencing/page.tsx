@@ -18,7 +18,7 @@ export const metadata: Metadata = {
         url: URL,
         title: seo.title,
         description: seo.description,
-        images: [{ url: IMAGE, width: 1200, height: 630, alt: "HP Poly video conferencing supplied by GS IT in Dubai" }],
+        images: [{ url: IMAGE, width: 920, height: 765, alt: "Video meeting in a conference room with a Poly video bar and touch controller" }],
     },
     twitter: { card: "summary_large_image", title: seo.title, description: seo.description, images: [IMAGE] },
 };

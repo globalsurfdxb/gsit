@@ -411,4 +411,13 @@ export const TechnologyAlliancesData = [
   { src: "/assets/images/cybersecurity/partner8.svg", alt: "Sophos" },
   { src: "/assets/images/cybersecurity/partner17.svg", alt: "Proofpoint" },
   { src: "/assets/images/cybersecurity/partner7.svg", alt: "Fortinet" },
+  { src: "/assets/images/cybersecurity/partner-eset.svg", alt: "ESET" },
+  { src: "/assets/images/cybersecurity/partner-paloalto.svg", alt: "Palo Alto Networks" },
+  { src: "/assets/images/cybersecurity/partner-crowdstrike.svg", alt: "CrowdStrike" },
+  { src: "/assets/images/cybersecurity/partner-sentinelone.svg", alt: "SentinelOne" },
+  { src: "/assets/images/cybersecurity/partner-mimecast.svg", alt: "Mimecast" },
+  { src: "/assets/images/cybersecurity/partner-safetica.svg", alt: "Safetica" },
 ];
+
+// These logos only appear in the middle slot of the partners row, taking turns there
+export const centerPartnerLogos = ["Cisco", "ESET"];

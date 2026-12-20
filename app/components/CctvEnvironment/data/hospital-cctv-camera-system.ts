@@ -8,9 +8,9 @@ export const data: EnvPageData = {
     "title": "Hospital CCTV Solutions in Dubai | Healthcare & Clinic Surveillance | GS IT",
     "description": "Hospital and clinic CCTV in Dubai: SIRA-compliant design, patient privacy by layout, encrypted storage, access control integration and 24/7 support for healthcare facilities.",
     "image": "/assets/images/cctv-hospital/hospital-cctv-system-dubai-hero.jpg",
-    "imageWidth": 1020,
-    "imageHeight": 430,
-    "imageAlt": "Doctors and nurses walking through a hospital corridor",
+    "imageWidth": 920,
+    "imageHeight": 765,
+    "imageAlt": "Doctor and nurse talking in a hospital reception area with a ceiling CCTV camera",
     "crumb": "Hospital CCTV"
   },
   "service": {
@@ -74,7 +74,7 @@ export const data: EnvPageData = {
       "Installed without disrupting medical activity"
     ],
     "backgroundImage": "/assets/images/cctv-hospital/hospital-cctv-system-dubai-hero.webp",
-    "mobbanner": "/assets/images/cctv-hospital/hospital-cctv-system-dubai-hero.webp",
+    "mobbanner": "/assets/images/cctv-hospital/hospital-cctv-system-dubai-mob-banner.jpeg",
     "buttons": [
       {
         "text": "Get a Free Consultation",
@@ -702,7 +702,7 @@ export const data: EnvPageData = {
     "heading": "Concerned About Weak Spots in\n Hospital Surveillance?",
     "highlightLast": 2,
     "text": "Talk to our healthcare CCTV team. We’ll review your facility and recommend a SIRA-compliant system that protects patients and staff.",
-    "image": "/assets/images/cctv-hospital/hospital-cctv-system-dubai-hero.webp",
+    "image": "/assets/images/cctv-hospital/hospital-cctv-system-dubai-cta-banner.webp",
     "steps": [
       {
         "title": "Tell us about your facility",

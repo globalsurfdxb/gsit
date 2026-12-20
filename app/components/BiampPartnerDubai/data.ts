@@ -11,7 +11,7 @@ export const bannerData = {
   description:
     "GS IT is an authorised Biamp dealer in the UAE. We design, install and support Biamp audio systems across the country, from a single meeting room to a full building. We size each space to the right Biamp system, show it working in your room, and stay accountable after go-live.",
   backgroundImage: `${IMG}/banner.webp`,
-  mobbanner: `${IMG}/banner.webp`,
+  mobbanner: `${IMG}/mob-banner.jpeg`,
   buttons: [
     { text: "Explore products", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#range" },
     { text: "Contact us", icon: "", bgButton: "bg-white", dark: false, href: CONTACT_URL },
@@ -260,7 +260,7 @@ export const ctaData = {
   tag: "Get started",
   heading: "Plan your Biamp room\n with an AV engineer",
   highlightLast: 4,
-  image: `${IMG}/cta.png`,
+  image: `${IMG}/cta.jpeg`,
   steps: [
     "Tell us how many rooms you have and how they are used.",
     "We survey the space and demo Biamp on site.",

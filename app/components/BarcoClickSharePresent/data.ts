@@ -13,7 +13,7 @@ export const bannerData = {
   description:
     "ClickShare Present connects any laptop to the meeting room display without cables, adapters or software installs. GS IT supplies, installs and supports the C-5 and C-10, and demos them in your own room first.",
   backgroundImage: `${CDN}/wps.jpg`,
-  mobbanner: `${CDN}/wps.jpg`,
+  mobbanner: `${CDN}/wps-mob-banner.jpeg`,
   buttons: [
     { text: "Book demo", icon: "ArrowRight", bgButton: "bg-primary", dark: true, href: DEMO_URL },
     { text: "Contact us", icon: "", bgButton: "bg-white", dark: false, href: "/contact-it-services-dubai" },
@@ -188,7 +188,7 @@ export const ctaData = {
   tag: "Get started",
   heading: "Book a ClickShare demo\nin your own meeting room",
   highlightLast: 5,
-  image: `${CDN}/wps.jpg`,
+  image: `${CDN}/wps-cta-banner.jpeg`,
   steps: [
     "Tell us how many rooms and how they are used.",
     "We bring a working unit and demo it on your laptops.",
