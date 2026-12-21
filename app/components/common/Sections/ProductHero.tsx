@@ -40,6 +40,7 @@ export interface ProductHeroData {
     bgButton: string;
     dark: boolean;
     href: string;
+    hideUrl?: boolean; // same-page (#…) targets: render as a <button> so no address shows on hover
   }[];
   datasheet?: { text: string; href: string };
   badge?: { src: string; alt: string; text: string }; // optional partner badge under the gallery
@@ -259,7 +260,7 @@ export default function ProductHero({ data }: { data: ProductHeroData }) {
                     aria-label={o.aria}
                     aria-pressed={o.value === model}
                     onClick={() => setModel(o.value)}
-                    className={`rounded-full border px-4 py-1.5 text-[15px] font-medium transition-colors ${
+                    className={`cursor-pointer rounded-full border px-4 py-1.5 text-[15px] font-medium transition-colors ${
                       o.value === model
                         ? "border-primary bg-primary text-white"
                         : "border-[#e3e8f0] bg-white text-[#111] hover:border-[#c7d9fb]"
@@ -283,7 +284,7 @@ export default function ProductHero({ data }: { data: ProductHeroData }) {
                     </dt>
                     {/* Values like "B1/B3/B5/B7/B8/B20" have no spaces: allow a break after each "/",
                         and break-words as a last resort, so long values never spill out of the card */}
-                    <dd className="mt-1 break-words text-[17px] font-medium tracking-[-0.01em] text-[#111]">
+                    <dd className="mt-1 break-words text-16 lg:text-[17px] font-medium tracking-[-0.01em] text-[#111]">
                       {String(modelKeys[k.label] ?? k.value)
                         .split("/")
                         .map((part, i, all) => (
@@ -351,6 +352,7 @@ export default function ProductHero({ data }: { data: ProductHeroData }) {
                   bgButton={b.bgButton}
                   dark={b.dark}
                   href={b.href}
+                  hideUrl={b.hideUrl}
                 />
               ))}
             </div>

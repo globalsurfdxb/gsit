@@ -302,7 +302,7 @@
       {
         "title": "Corporate Offices",
         "text": "One AV standard across rooms, floors and sites, easier to support.",
-        "href": "#enq=multi&src=Environment%3A+Corporate+offices&f_space_type=Whole+office+or+multiple+sites",
+        "href": "#enq=multi&src=Environment%3A+Corporate+offices",
         "linkText": "Plan a standard"
       }
     ]
@@ -540,6 +540,9 @@
           "multi"
         ],
         "full": true,
+        "halfIn": [
+          "multi"
+        ],
         "empty": "Not sure yet",
         "options": [
           "Huddle spaces",
@@ -550,8 +553,20 @@
           "Training rooms",
           "Classrooms",
           "Auditoriums",
-          "Command and control rooms",
-          "Whole office or multiple sites"
+          "Command and control rooms"
+        ]
+      },
+      {
+        "name": "project_type",
+        "label": "Project type",
+        "type": "select",
+        "show": [
+          "multi"
+        ],
+        "noEmpty": true,
+        "options": [
+          "New space",
+          "Upgrade existing"
         ]
       },
       {
@@ -660,6 +675,9 @@
     "linkFields": [
       "space_type"
     ],
+    "initial": {
+      "project_type": "New space"
+    },
     "detailsTitle": "YOUR DETAILS",
     "messageLabel": "Anything else we should know?",
     "messagePlaceholder": "Location, room sizes, users, existing equipment",

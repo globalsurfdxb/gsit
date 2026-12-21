@@ -15,7 +15,7 @@ import RecaptchaCheckbox from "@/app/components/common/forms/RecaptchaCheckbox";
 import FieldError from "@/app/components/common/forms/FieldError";
 import { inputFilterFor } from "@/app/components/common/forms/inputFilters";
 import { fieldErrorsFrom, formErrorMessage, validateContact, validateNumberControls } from "@/app/lib/form-validation";
-import { Select, SelectContent, SelectGroup, SelectItem, SelectLabel, SelectTrigger, SelectValue } from "@/components/ui/select";
+import FormSelect from "@/app/components/common/forms/FormSelect";
 
 // Types and the enquiryHref() link helper live in ./enquiry (a plain module, so server data files can use them)
 import type { EnquiryField, EnquiryOption, EnquiryTabsData } from "./enquiry";
@@ -36,7 +36,6 @@ const visible = (o: EnquiryOption, tab: string) => !(o.onlyIn && !o.onlyIn.inclu
 const input =
   "w-full rounded-[10px] border border-[#e3eff6] bg-white px-4 py-3 text-[15.5px] text-[#111] placeholder:text-[#9a9a9a] outline-none transition-colors hover:border-[#b9c6dc] focus:border-primary  aria-[invalid=true]:border-[#c41a1a]";
 const LABEL = "text-[14px] font-medium";
-const EMPTY_SELECT_VALUE = "__enquiry_empty__";
 
 type Status = "idle" | "sending" | "done" | "error";
 
@@ -255,40 +254,21 @@ export default function EnquiryTabs({
         {f.type === "select" ? (
           <div className="relative">
             <input type="hidden" name={f.name} value={value} />
-            <Select
-              value={value || EMPTY_SELECT_VALUE}
-              onValueChange={(next) => set(f.name, next === EMPTY_SELECT_VALUE ? "" : next)}
-            >
-              <SelectTrigger
-                id={fid}
-                // The dark layout's section sets text-white: keep the picked option readable on the white field
-                className={`${dark ? "text-[#111]" : ""} h-auto min-h-[48px] min-w-0 rounded-[10px] border-[#e3eff6] bg-white px-4 py-3 text-[15.5px] font-normal shadow-none transition-colors hover:border-[#b9c6dc] focus:border-[#c7d9fb] focus:ring-1 focus:ring-[#ebf2fd] focus:ring-offset-0 [&>span]:min-w-0 [&>span]:truncate [&>svg]:size-4 [&>svg]:text-[#8a97ad] [&>svg]:opacity-100`}
-              >
-                <SelectValue />
-              </SelectTrigger>
-              <SelectContent className="max-h-72 w-[var(--radix-select-trigger-width)] max-w-[calc(100vw-2rem)] rounded-xl border-[#dbe7f5] bg-white p-1.5 text-[#111] shadow-[0_12px_32px_rgb(15_23_42/0.14)]">
-                {!f.noEmpty && (
-                  <SelectItem value={EMPTY_SELECT_VALUE} className="min-h-10 rounded-lg py-2.5 pl-3 pr-9 text-[14px] text-[#111] focus:bg-[#eff6ff] focus:text-primary">
-                    {f.empty ?? "Select"}
-                  </SelectItem>
-                )}
-                {(f.options ?? []).map(opt).filter((o) => visible(o, tab)).map((o) => (
-                  <SelectItem key={o.label} value={val(o)} className="min-h-10 whitespace-normal break-words rounded-lg py-2.5 pl-3 pr-9 text-[14px] text-[#111] focus:bg-[#eff6ff] focus:text-primary">
-                    {o.label}
-                  </SelectItem>
-                ))}
-                {f.groups?.map((g) => (
-                  <SelectGroup key={g.label}>
-                    <SelectLabel className="px-3 py-1.5 text-xs font-medium text-paragraph">{g.label}</SelectLabel>
-                    {g.options.map(opt).filter((o) => visible(o, tab)).map((o) => (
-                      <SelectItem key={`${g.label}-${o.label}`} value={val(o)} className="min-h-10 whitespace-normal break-words rounded-lg py-2.5 pl-3 pr-9 text-[14px] text-[#111] focus:bg-[#eff6ff] focus:text-primary">
-                        {o.label}
-                      </SelectItem>
-                    ))}
-                  </SelectGroup>
-                ))}
-              </SelectContent>
-            </Select>
+            {/* Same dropdown as the home page form: scrolls like the page and never locks it */}
+            <FormSelect
+              id={fid}
+              clearable={!f.noEmpty}
+              placeholder={f.empty ?? "Select"}
+              options={(f.options ?? []).map(opt).filter((o) => visible(o, tab)).map((o) => ({ value: val(o), label: o.label }))}
+              groups={f.groups?.map((g) => ({
+                label: g.label,
+                options: g.options.map(opt).filter((o) => visible(o, tab)).map((o) => ({ value: val(o), label: o.label })),
+              }))}
+              value={value}
+              onChange={(next) => set(f.name, next)}
+              // The dark layout's section sets text-white: keep the picked option readable on the white field
+              className={`${dark ? "text-[#111]" : ""} min-h-[48px] w-full rounded-[10px] border border-[#e3eff6] bg-white px-4 py-3 text-[15.5px] font-normal outline-none transition-colors hover:border-[#b9c6dc] focus:border-[#c7d9fb] focus:ring-1 focus:ring-[#ebf2fd]`}
+            />
           </div>
         ) : f.type === "textarea" ? (
           <textarea
@@ -355,7 +335,7 @@ export default function EnquiryTabs({
             </h2>
             {dark.sub && <p className="text-18 !leading-[1.45] text-[#d3dcf0]">{dark.sub}</p>}
             {data.steps.length > 0 && (
-            <ol className="mt-2 grid list-none gap-2.5 p-0">
+            <ol className="mt-2 grid list-none gap-2.5 p-0 ">
               {data.steps.map((step, i) => (
                 <li key={i} className="grid grid-cols-[28px_1fr] items-start gap-3 text-[15.5px] leading-[1.45] text-[#d3dcf0]">
                   <b className="grid size-7 place-items-center rounded-lg bg-primary text-[13px] font-medium text-white">{i + 1}</b>
@@ -476,7 +456,7 @@ export default function EnquiryTabs({
               )}
               {data.stepsTitle && <h3 className="mt-2 text-16 font-medium text-[#111]">{data.stepsTitle}</h3>}
               {data.steps.length > 0 && (
-              <ol className="mt-2 grid list-none gap-2.5 p-0">
+              <ol className="mt-2 grid list-none gap-2.5 p-0 border-b border-[#ebebeb] pb-4">
                 {data.steps.map((step, i) => (
                   <li key={i} className="grid grid-cols-[28px_1fr] items-start gap-3 text-[15.5px] text-paragraph">
                     <b className="grid size-7 place-items-center rounded-lg bg-primary text-[13px] font-medium text-white">{i + 1}</b>

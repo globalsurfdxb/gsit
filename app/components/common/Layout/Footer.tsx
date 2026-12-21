@@ -18,7 +18,7 @@ export default function Footer() {
             <Link href="/" className="w-fit">
               <Image
                 src={footerData.logo}
-                alt="GS.IT"
+                alt="GS IT"
                 width={120}
                 height={48}
                 className="w-[106px] lg:w-[199px]   object-contain"

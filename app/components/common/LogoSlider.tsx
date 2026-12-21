@@ -10,6 +10,7 @@ const FADE_DURATION = 2.1;
 export interface PartnerItem {
   src: string;
   alt: string;
+  className?: string; // optional: own size classes for this logo (replaces imgheight)
 }
 
 interface LogoSliderProps {
@@ -186,7 +187,7 @@ export default function LogoSlider({
               width={190}
               height={73}
               unoptimized // logos are small files: serve them as-is so their edges stay crisp (no re-compression at quality 75)
-              className={`w-auto pointer-events-none ${imgheight}`}
+              className={`w-auto pointer-events-none ${partner.className ?? imgheight}`}
             />
           </div>
         );

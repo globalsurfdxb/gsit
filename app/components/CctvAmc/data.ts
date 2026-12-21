@@ -185,7 +185,7 @@ export const siraData: SiraTableData = {
         text: "Preventive Systems Manual",
         href: "https://dlp.dubai.gov.ae/Legislation%20Reference/2025/Administrative%20Resolution%20No.%20(13)%20of%202025%20System%20Manual.html",
       },
-      { text: "See SIRA-approved CCTV", href: "/cctv-solutions" },
+      { text: "See SIRA-approved CCTV", href: "/sira-approved-cctv-company-dubai" },
     ],
   },
   propertyLabel: "CCTV AMC by property type",

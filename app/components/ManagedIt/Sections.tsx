@@ -133,6 +133,7 @@ export function Intro({ s }: { s: Of<"intro"> }) {
         <OnePartnerSection
           header={b.head}
           cards={b.cards.map((c, i) => ({ id: String(i), ...c }))}
+          cardHeading={b.cardHeading}
           resultBox={b.outcome}
         />
           </>
@@ -215,7 +216,7 @@ export function GradientCards({ s }: { s: Of<"gradientCards"> }) {
   return (
     <section id={s.id} className="scroll-mt-8 rounded-2xl bg-white py-82">
       <div className="container">
-        <OnePartnerSection header={s.head} cards={s.cards.map((c, i) => ({ id: String(i), ...c }))} columns={3} />
+        <OnePartnerSection header={s.head} cards={s.cards.map((c, i) => ({ id: String(i), ...c }))} columns={3} cardHeading={s.cardHeading} />
         {s.cta && <CtaBarView c={s.cta} />}
       </div>
     </section>

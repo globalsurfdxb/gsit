@@ -19,6 +19,7 @@ import Handover, { type HandoverData } from "./sections/Handover";
 import Projects, { type ProjectsData } from "./sections/Projects";
 import WhyUs, { type WhyUsData } from "./sections/WhyUs";
 import GetStarted, { type GetStartedData } from "./sections/GetStarted";
+import HeadingTag from "@/app/components/common/Heading/HeadingTag";
 import rawData from "./data.json";
 
 const data = fillPortfolio(rawData);
@@ -63,17 +64,23 @@ const Index = () => (
     <BusinessImpact data={data.quoteFactors as ProcessStep} variant="subtitle" />
     <NumberedGrid data={data.delivery as NumberedGridData}>
       {/* What sets your timeline */}
-      <div className="mt-10 lg:mt-14">
-        <h3 className="text-24 font-medium tracking-[-3%] text-primary">{data.delivery.timeline.title}</h3>
-        <ul className="mt-6 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:mt-8 lg:grid-cols-4 2xl:gap-14">
+      {/* Same card + tinted band look as the AV pages' FactorGroups */}
+      <div className="mt-52 border-t border-[#e5e5e5] pt-10 lg:pt-14">
+        <HeadingTag as="h2" text={data.delivery.timeline.title} highlightLast={2} />
+        <ul className="mt-8 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:mt-10 xl:grid-cols-4 2xl:gap-6">
           {data.delivery.timeline.items.map((t) => (
-            <li key={t.title}>
-              <h4 className="text-24 font-medium tracking-[-3%] text-primary">{t.title}</h4>
-              <p className="mt-2 max-w-[40ch] text-18 text-paragraph lg:mt-4">{t.description}</p>
+            <li
+              key={t.title}
+              className="flex flex-col gap-3 rounded-2xl border border-[#eeeeee] bg-[linear-gradient(256.69deg,#F6F6F6_-142.56%,#FFFFFF_108.03%)] p-4 lg:gap-4 lg:p-6"
+            >
+              <h3 className="text-24 font-medium tracking-[-3%] text-primary">{t.title}</h3>
+              <p className="text-18 text-paragraph">{t.description}</p>
             </li>
           ))}
         </ul>
-        <p className="mt-8 text-18 text-primary lg:mt-10">{data.delivery.timeline.note}</p>
+        <p className="mt-6 rounded-2xl border-l-2 border-primary bg-bgF5F9FC p-4 text-18 text-primary md:p-6 lg:mt-8">
+          {data.delivery.timeline.note}
+        </p>
       </div>
     </NumberedGrid>
     <Handover data={data.handover as HandoverData} />

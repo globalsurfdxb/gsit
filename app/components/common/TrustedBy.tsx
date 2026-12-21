@@ -6,6 +6,7 @@ import SectionTag from "@/app/components/common/SectionTag";
 interface BlogCardProps {
   src: string;
   alt: string;
+  className?: string;
 }
 
 interface SliderKnowledgeInsightsProps {

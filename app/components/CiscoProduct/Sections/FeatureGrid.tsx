@@ -32,6 +32,8 @@ export interface FeatureGridData {
   diagram?: { svg: string; label: string }; // inline SVG drawing above the cards; label is its text description
   note?: { title: string; text: string; icon?: string; button?: { text: string; href: string } }; // highlight box under the cards; icon and button optional
   table?: { columns: string[]; rows: string[][] }; // table above the cards; the first cell of each row is bold (Sophos access points: power guide)
+  gradient?: boolean; // icon cards fill white to pale blue (OneScreen "Models by Room Type")
+  plain?: boolean; // icon cards have no fill, just the border (OneScreen "Buying guide")
   hover?: boolean; // icon cards tint and the icon fills blue on hover (Sophos category pages)
 }
 
@@ -116,7 +118,7 @@ export default function FeatureGrid({ data, variant, subtitleClass }: Props) {
                     }
                   />
                 </div>
-                <div className="grid content-start gap-2.5 px-6 pb-6 pt-[22px]">
+                <div className="grid content-start gap-2.5 p-4 lg:px-6 lg:pb-6 lg:pt-[22px]">
                   {item.label && <p className="text-[12px] font-medium uppercase tracking-[0.06em] text-primary">{item.label}</p>}
                   <h3 className="text-20 font-medium leading-[1.35] tracking-[-0.03em] text-[#111]">{item.title}</h3>
                   <p className="text-16 text-paragraph">{item.description}</p>
@@ -139,7 +141,7 @@ export default function FeatureGrid({ data, variant, subtitleClass }: Props) {
             <article
               key={item.title}
               className={`flex min-w-0 flex-col gap-3.5 rounded-2xl border p-6 ${
-                item.highlight ? "border-[#efefef] bg-[#fcfcfc]" : "border-[#efefef] bg-[#fcfcfc]"
+                data.gradient ? "border-[#e8e8e8] bg-linear-to-b from-white to-[#f6f8fd]" : data.plain ? "border-[#efefef] bg-white" : "border-[#efefef] bg-[#fcfcfc]"
               } ${data.hover ? "group transition-[border-color,background] duration-300 hover:border-[#c7d9fb] hover:bg-linear-to-b hover:from-[#f2f2f9] hover:to-[#f3f6ff]" : ""}`}
             >
               <span

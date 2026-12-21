@@ -114,7 +114,7 @@ export default function OverviewBento({ data, variant, subtitleClass, children }
                     src={tile.image}
                     alt={tile.alt ?? ""}
                     loading="lazy"
-                    className={`aspect-[372/300] w-full object-cover ${data.layout === "five" ? "lg:aspect-auto lg:h-full" : ""}`}
+                    className={`aspect-[372/200] lg:aspect-[372/300] w-full object-cover ${data.layout === "five" ? "lg:aspect-auto h-full lg:h-full" : ""}`}
                   />
                 )}
 

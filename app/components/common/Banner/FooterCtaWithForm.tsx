@@ -78,6 +78,8 @@ interface ctaProps {
   plain?: boolean;
   /** Error messages float below the field instead of reserving a line under every field */
   floatingErrors?: boolean;
+  /** Submit with the shared CustomButton instead of the plain full-width button. Left off: the plain button, as before */
+  customSubmit?: boolean;
 }
 
 const defaultUserOptions = ["1 - 10", "11 - 25", "26 - 50", "51 - 100", "100+"];
@@ -134,6 +136,7 @@ export default function FooterCtaWithForm({
   extraAfterPoints = false,
   plain = false,
   floatingErrors = false,
+  customSubmit = false,
 }: ctaProps) {
   const [isMobile, setIsMobile] = useState(false);
   const fields = form ? form.fields ?? defaultFields(form.userOptions) : [];
@@ -290,6 +293,19 @@ export default function FooterCtaWithForm({
                 })}
 
                 <RecaptchaCheckbox />
+                {customSubmit ? (
+                  <div className="sm:col-span-2 mt-2">
+                    <CustomButton
+                      submit
+                      disabled={submitting}
+                      text={submitting ? "Sending…" : form.submitText}
+                      icon="/assets/images/icons/fullarrow.svg"
+                      dark
+                      bgButton="bg-primary"
+                      className="!w-full"
+                    />
+                  </div>
+                ) : (
                 <motion.button
                   type="submit"
                   disabled={submitting}
@@ -303,6 +319,7 @@ export default function FooterCtaWithForm({
                 >
                   {submitting ? <SendingText /> : form.submitText}
                 </motion.button>
+                )}
                 {submitMessage && (
                   <p role={submitError ? "alert" : "status"} className={`sm:col-span-2 text-sm ${submitError ? "text-red-600" : "text-green-700"}`}>
                     {submitMessage}

@@ -10,7 +10,7 @@ import SendingText from "@/app/components/common/forms/SendingText";
 import RecaptchaCheckbox from "@/app/components/common/forms/RecaptchaCheckbox";
 import FieldError from "@/app/components/common/forms/FieldError";
 import { inputFilterFor } from "@/app/components/common/forms/inputFilters";
-import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
+import FormSelect from "@/app/components/common/forms/FormSelect";
 import {
   contactFieldForName,
   fieldErrorsFrom,
@@ -174,29 +174,15 @@ export default function EnquiryForm({ data }: { data: EnquiryDataType }) {
                   <label htmlFor={`enq-${data.select.name}`} className="text-[14px] font-medium text-[#111]">
                     {data.select.label}
                   </label>
-                  <Select
+                  {/* Same dropdown as the home page form: scrolls like the page and never locks it */}
+                  <FormSelect
+                    id={`enq-${data.select.name}`}
                     name={data.select.name}
-                    value={selected}
-                    onValueChange={setSelected}
-                  >
-                    <SelectTrigger
-                      id={`enq-${data.select.name}`}
-                      className="h-auto min-h-[48px] rounded-[10px] border-[#e3eff6] bg-white px-4 py-3 text-[15.5px] font-normal shadow-none transition-colors hover:border-[#b9c6dc] focus:border-[#c7d9fb] focus:ring-1 focus:ring-[#ebf2fd] focus:ring-offset-0 [&>svg]:size-4 [&>svg]:text-[#8a97ad] [&>svg]:opacity-100"
-                    >
-                      <SelectValue />
-                    </SelectTrigger>
-                    <SelectContent className="max-h-72 rounded-xl border-[#dbe7f5] bg-white p-1.5 text-[#111] shadow-[0_12px_32px_rgb(15_23_42/0.14)]">
-                      {options.map((o) => (
-                        <SelectItem
-                          key={o.value}
-                          value={o.value}
-                          className="rounded-lg py-2.5 pl-3 pr-9 text-[15px] text-[#111] focus:bg-[#eff6ff] focus:text-[#114a9f]"
-                        >
-                          {o.label}
-                        </SelectItem>
-                      ))}
-                    </SelectContent>
-                  </Select>
+                    options={options}
+                    value={selected ?? ""}
+                    onChange={setSelected}
+                    className="min-h-[48px] w-full rounded-[10px] border border-[#e3eff6] bg-white px-4 py-3 text-[15.5px] font-normal text-[#111] outline-none transition-colors hover:border-[#b9c6dc] focus:border-[#c7d9fb] focus:ring-1 focus:ring-[#ebf2fd]"
+                  />
                 </div>
               )}
 

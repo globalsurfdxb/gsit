@@ -224,6 +224,7 @@ export const ctaData = {
     sub: "Fields marked * are required.",
     serviceLabel: "Service",
     servicePlaceholder: "Choose an option",
+    serviceDefault: "Not sure yet",
     services: [
       "Managed IT",
       "Cloud & AI",

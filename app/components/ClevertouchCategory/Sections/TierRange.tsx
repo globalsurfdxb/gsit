@@ -21,6 +21,7 @@ export interface TierRangeData {
   highlightLast: number;
   subhead: string;
   tiers: { id: string; tab: string; title: string; text: string; products: TierProduct[] }[];
+  tabs?: boolean; // optional: real tabs that show one group at a time (OneScreen category), in place of jump links that follow the scroll
 }
 
 // Product range grouped by tier. The tabs jump to each group and follow the scroll position.
@@ -31,6 +32,7 @@ export default function TierRange({ data }: { data: TierRangeData }) {
 
   // Highlight the last group whose top has passed 35% of the viewport
   useEffect(() => {
+    if (data.tabs) return;
     let raf = 0;
     const spy = () => {
       raf = 0;
@@ -50,12 +52,33 @@ export default function TierRange({ data }: { data: TierRangeData }) {
       window.removeEventListener("scroll", onScroll);
       cancelAnimationFrame(raf);
     };
-  }, [data.tiers]);
+  }, [data.tiers, data.tabs]);
+
+  // Tabs: a link ending in #tier-<id> (e.g. from the partner page) opens that tab and scrolls to the section
+  useEffect(() => {
+    if (!data.tabs) return;
+    const open = () => {
+      const id = window.location.hash.replace(/^#tier-/, "");
+      if (!data.tiers.some((t) => t.id === id)) return;
+      setActive(id);
+      requestAnimationFrame(() => {
+        const sec = document.getElementById("range");
+        if (sec) scrollTo(sec, { offset: -20 });
+      });
+    };
+    open();
+    window.addEventListener("hashchange", open);
+    return () => window.removeEventListener("hashchange", open);
+  }, [data.tabs, data.tiers, scrollTo]);
 
   const jump = (e: React.MouseEvent, id: string) => {
+    e.preventDefault();
+    if (data.tabs) {
+      setActive(id);
+      return;
+    }
     const el = groupRefs.current[id];
     if (!el) return;
-    e.preventDefault();
     setActive(id);
     scrollTo(el, { offset: -90 });
   };
@@ -68,7 +91,7 @@ export default function TierRange({ data }: { data: TierRangeData }) {
         {/* Tier tabs, kept in view while scrolling the groups */}
         <nav
           aria-label="Display tiers"
-          className="sticky top-0 z-10 -mx-1 mt-6 flex gap-2 overflow-x-auto bg-white px-1 py-3 scrollbar-hide lg:mt-8"
+          className={`${data.tabs ? "" : "sticky top-0"} z-10 -mx-1 mt-6 flex gap-2 overflow-x-auto bg-white px-1 py-3 scrollbar-hide lg:mt-8`}
         >
           {data.tiers.map((t) => {
             const on = t.id === active;
@@ -98,11 +121,12 @@ export default function TierRange({ data }: { data: TierRangeData }) {
               ref={(el) => {
                 groupRefs.current[t.id] = el;
               }}
+              hidden={data.tabs ? t.id !== active : undefined}
               className="scroll-mt-24"
             >
               <div className="mb-5 flex flex-col gap-2 lg:mb-6 lg:flex-row lg:items-end lg:justify-between lg:gap-10">
                 <h3 className="text-24 font-medium tracking-[-3%] text-primary">{t.title}</h3>
-                <p className="max-w-[60ch] text-16 text-paragraph lg:text-right">{t.text}</p>
+                {t.text && <p className="max-w-[60ch] text-16 text-paragraph lg:text-right">{t.text}</p>}
               </div>
 
               <div className={`grid gap-3 md:grid-cols-2 ${t.products.length >= 3 ? "xl:grid-cols-3" : ""}`}>

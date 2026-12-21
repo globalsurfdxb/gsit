@@ -172,7 +172,7 @@
       "brands": [
         {
           "name": "Crestron",
-          "logo": "/assets/images/partners/crestron.webp"
+          "logo": "/assets/images/partners/crestron.svg"
         },
         {
           "name": "AMX",
@@ -493,8 +493,7 @@
           "Training and conference rooms",
           "Huddle and collaboration spaces",
           "Auditoriums and event spaces",
-          "Command and control rooms",
-          "Multiple rooms or sites"
+          "Command and control rooms"
         ]
       },
       {
