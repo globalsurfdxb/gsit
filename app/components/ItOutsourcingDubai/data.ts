@@ -6,6 +6,7 @@ import { contactData, portfolioData, portfolioFormatted } from "@/app/components
 const IMG = "/assets/images/it-outsourcing-dubai";
 const PATH = "/it-outsourcing-dubai";
 const TITLE = "IT Outsourcing Services in Dubai | GS IT";
+const META_TITLE = "IT Outsourcing Services & Company in Dubai, UAE | GS IT";
 const DESCRIPTION =
   "IT outsourcing services in Dubai. GS IT runs your IT end to end or alongside your team: helpdesk, 24/7 monitoring, on-site engineers, security and procurement.";
 const HERO_ALT = "GS IT engineers planning a client’s IT setup with the client in a Dubai meeting room";
@@ -23,6 +24,7 @@ const FAQS = [
     question: "What is IT outsourcing?",
     answer:
       "IT outsourcing means handing some or all of your IT operations to a specialist provider. With GS IT, that can cover helpdesk support, 24/7 monitoring, on-site engineers, maintenance, cybersecurity, cloud administration, procurement and third-party provider management, delivered under one contract.",
+    links: [{ text: "cybersecurity", href: "/cyber-security-solutions-dubai" }],
   },
   {
     question: "Does IT outsourcing include software development?",
@@ -33,11 +35,13 @@ const FAQS = [
     question: "What is the difference between fully managed and co-managed IT?",
     answer:
       "With fully managed IT, GS IT runs your IT end to end and acts as your IT department. With co-managed IT, your in-house team stays in charge, and GS IT takes the areas you choose, such as the helpdesk, monitoring or specialist work, and covers nights, leave and peaks.",
+    links: [{ text: "fully managed IT", href: "/managed-it-services-dubai" }],
   },
   {
     question: "How is IT outsourcing different from an IT AMC?",
     answer:
       "An IT AMC is a maintenance and support contract for your existing setup. IT outsourcing goes further: GS IT takes ownership of running your IT, including users, providers, procurement, security and planning. Many businesses start with an AMC and move to outsourcing as they grow.",
+    links: [{ text: "IT AMC", href: "/it-amc-dubai" }],
   },
   {
     question: "Is IT outsourcing cheaper than hiring an in-house team?",
@@ -52,7 +56,7 @@ const FAQS = [
   {
     question: "How does the transition from our current provider work?",
     answer:
-      "We start with an IT assessment, then collect documentation, credentials and contracts from your team or current provider. Monitoring, ticketing and remote support are set up before we take over, and the first weeks focus on stabilising the service and closing gaps.",
+      "We start with an IT assessment, then collect documentation, credentials and contracts from your team or current provider. Monitoring, ticketing and remote support are set up before we take over, and the first weeks focus on stabilizing the service and closing gaps.",
   },
   {
     question: "How long does the transition take?",
@@ -63,11 +67,13 @@ const FAQS = [
     question: "What service levels do you offer?",
     answer:
       "Service levels are agreed in your contract. They cover support hours, response and resolution targets for each priority, monitoring, on-site visits and reporting. 24/7 monitoring is provided depending on your active contract terms.",
+    links: [{ text: "24/7 monitoring", href: "/24-7-it-monitoring-noc-dubai" }],
   },
   {
     question: "Do you provide on-site support?",
     answer:
       "Yes. Outsourcing contracts can include scheduled on-site visits or a resident engineer at your office, and engineers can be dispatched on site when a fault needs hands-on work.",
+    links: [{ text: "resident engineer", href: "/resident-it-engineer-amc" }],
   },
   {
     question: "Who owns our data, passwords and documentation?",
@@ -94,7 +100,7 @@ const FAQS = [
 export const itOutsourcingDubai: ManagedItPage = {
   slug: "it-outsourcing-dubai",
   seo: {
-    title: TITLE,
+    title: META_TITLE,
     description: DESCRIPTION,
     robots: ROBOTS,
     ogTitle: TITLE,
@@ -161,6 +167,7 @@ export const itOutsourcingDubai: ManagedItPage = {
           highlightLast: 3,
           subhead: "You get the coverage and depth of a full IT department, with one accountable partner and one predictable fee.",
         },
+        cardHeading: "h3",
         cards: [
           {
             icon: "<path d=\"M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1\"></path> <path d=\"M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4\"></path>",
@@ -286,8 +293,8 @@ export const itOutsourcingDubai: ManagedItPage = {
         { tag: "On site", title: "On-Site Engineers", description: "Scheduled visits or a resident engineer for hands-on work." },
         { tag: "Maintenance", title: "Patching and Maintenance", description: "Updates, health checks and preventive maintenance on a schedule." },
         { tag: "Security", title: "Cybersecurity Management", description: "Firewalls, endpoint protection, email security and access reviews." },
-        { tag: "Cloud", title: "Microsoft 365 and Cloud Admin", description: "Users, licences, mailboxes and Azure resources managed for you." },
-        { tag: "Procurement", title: "Hardware and Licence Procurement", description: "Laptops, network equipment and licences sourced, set up and tracked." },
+        { tag: "Cloud", title: "Microsoft 365 and Cloud Admin", description: "Users, licenses, mailboxes and Azure resources managed for you." },
+        { tag: "Procurement", title: "Hardware and License Procurement", description: "Laptops, network equipment and licenses sourced, set up and tracked." },
         { tag: "Providers", title: "ISP and Software Provider Management", description: "One point of contact for your ISP, software and hardware suppliers." },
         {
           tag: "Compare",
@@ -331,7 +338,7 @@ export const itOutsourcingDubai: ManagedItPage = {
         { title: "Proposal and Scope", text: "You receive a written proposal with services, service levels, fees and a transition plan." },
         { title: "Knowledge Transfer", text: "We collect documentation, credentials and contracts from your team or current provider." },
         { title: "Onboarding and Tooling", text: "Monitoring, ticketing and remote support are set up, and your staff learn how to get help." },
-        { title: "Stabilise and Fix", text: "The first weeks focus on open issues, quick wins and closing documentation gaps." },
+        { title: "Stabilize and Fix", text: "The first weeks focus on open issues, quick wins and closing documentation gaps." },
         { title: "Run and Improve", text: "Day-to-day service runs to the agreed levels, with reviews and a plan for improvements." },
       ],
       box: {
@@ -375,6 +382,7 @@ export const itOutsourcingDubai: ManagedItPage = {
           right: { title: "GS IT outsourcing: a full team, one fee", description: "Best when you need complete IT coverage without building the department yourself." },
         },
       },
+      footerHeading: "h3",
     },
     {
       type: "checklists",
@@ -386,11 +394,12 @@ export const itOutsourcingDubai: ManagedItPage = {
         subhead: "Outsourcing only works when you can see the service working.",
       },
       fit: {
+        listHeading: "h3",
         business: {
           title: "Every Day",
           items: [
             { title: "A single point of contact", description: "Someone who knows your business and your setup" },
-            { title: "Tracked tickets", description: "Every request logged, prioritised and followed through" },
+            { title: "Tracked tickets", description: "Every request logged, prioritized and followed through" },
             { title: "Escalation to specialists", description: "L2 and L3 engineers for complex issues" },
           ],
         },
@@ -399,7 +408,7 @@ export const itOutsourcingDubai: ManagedItPage = {
           type: "check",
           items: [
             { title: "Service performance", description: "Tickets and response against the agreed levels" },
-            { title: "Risks and ageing equipment", description: "Security gaps, end-of-life devices and renewals ahead" },
+            { title: "Risks and aging equipment", description: "Security gaps, end-of-life devices and renewals ahead" },
             { title: "IT roadmap and budget", description: "Recommended next steps, ranked by business impact" },
           ],
         },
@@ -430,7 +439,7 @@ export const itOutsourcingDubai: ManagedItPage = {
       ],
       accreditation: {
         title: "Key accreditation",
-        subtitle: "Authorised partner and certified across the platforms we maintain for you.",
+        subtitle: "Authorized partner and certified across the platforms we maintain for you.",
       },
     },
     {
@@ -478,6 +487,7 @@ export const itOutsourcingDubai: ManagedItPage = {
       // button: { text: "Get an outsourcing proposal", href: "#cb-name" }, // Hidden: the form beside this section is the only action
       form: {
         title: "Request a Call Back",
+        titleAs: "p",
         subtitle: "Tell us about your users, sites and current IT setup.",
         submitText: "Request Call Back",
         fields: [
