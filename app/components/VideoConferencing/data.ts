@@ -9,7 +9,7 @@ export const bannerData = {
   heading: "Video Conferencing \nSolutions in Dubai ",
   highlightLast: 3,
   description:
-    "GS IT installs reliable video conferencing equipment scaled to your space, helping teams collaborate clearly with authorized hardware on your chosen platform. ",
+    "GS IT installs reliable video conferencing equipment scaled to your space across the UAE, helping teams collaborate clearly with authorized hardware on your chosen platform. ",
   backgroundImage: "/assets/images/video-conf/banner.jpeg",
   backgroundImageAlt:
     "Business meeting room with presentation display and integrated conference camera",
@@ -30,7 +30,7 @@ export const bannerData = {
       hideUrl: true,
     },
     {
-      text: "Get a free consultation",
+      text: "Book a consultation",
       icon: "/assets/images/icons/fullarrow.svg",
       bgButton: "bg-white",
       dark: false,
@@ -61,13 +61,13 @@ export const rightFitData = {
     "Hybrid Meetings Without the Gap:\nVideo Conferencing Solutions in Dubai",
   highlightLast: 5,
   subhead:
-    "Whether your team is connecting with remote colleagues or presenting to clients overseas, GS IT enables professional and productive interactions through video conference room solutions customized to your spaces. ",
+    "Whether your team is connecting with remote colleagues or presenting to clients overseas, GS IT enables clear and professional interactions through video conference room solutions customized to your spaces. ",
   features: [
     {
       titleLine1: "Built for ",
       titleLine2: "Your Platform ",
       description:
-        "Runs natively on Teams, Zoom, and Webex without setup or complex downloads. ",
+        "Runs natively on Teams, Zoom and Webex, with no extra apps for staff to download.",
       featured: false,
       pattern: false,
     },
@@ -75,7 +75,7 @@ export const rightFitData = {
       titleLine1: "Right Sized",
       titleLine2: "to Each Space",
       description:
-        "Displays, mics, and cameras match the exact room size for optimal audio visuals. ",
+        "Displays, mics and cameras match the exact room size for optimal audio visuals. ",
       featured: false,
       pattern: false,
     },
@@ -83,7 +83,7 @@ export const rightFitData = {
       titleLine1: "No Seat ",
       titleLine2: "Left Off-Screen ",
       description:
-        "Wide-angle lenses adjust dynamically to keep the entire room clearly in view. ",
+        "Auto-framing cameras with wide-angle lenses keep everyone at the table in view.",
       featured: true,
       pattern: true,
     },
@@ -107,7 +107,7 @@ export const rightFitData = {
       titleLine1: "One Partner from",
       titleLine2: "Survey to Support",
       description:
-        "A single vendor manages site evaluation, hardware installation, and <a href='/av-annual-maintenance-contract' class='font-medium no-underline text-primary transition-colors duration-200 hover:text-[#4578FF]'>maintenance</a>. ",
+        "A single vendor manages site evaluation, hardware installation and <a href='/av-annual-maintenance-contract' class='font-medium no-underline text-primary transition-colors duration-200 hover:text-[#4578FF]'>maintenance</a>. ",
       featured: false,
       pattern: true,
     },
@@ -182,7 +182,7 @@ export const videoConferencingItems = {
   tag: "Our Customized Solutions",
   heading: "Video Conferencing \n Designed for Every Workspace",
   subhead:
-    "Different environments require different conferencing approaches. GS IT delivers video conferencing devices that align with room size, user expectations, and collaboration needs.",
+    "Different environments require different conferencing approaches. GS IT delivers video conferencing devices that align with room size, user expectations and collaboration needs.",
   highlightLast: 4,
   items: [
     {
@@ -191,14 +191,14 @@ export const videoConferencingItems = {
       title: "Quick Collaboration Spaces",
       icon: "DoorClosed",
       peopleIcon: "User",
-      people: "2-4 People",
+      people: "2–4 People",
       description:
-        "Purpose-built systems for quick team discussions that deliver a smooth meeting experience for 2-4 people.",
+        "Compact systems that give small teams a smooth meeting experience for short discussions.",
       imageAlt: "Huddle room video conferencing setup for small teams",
       tags: [
-        "All-in-one video bar ",
-        "Echo tuned to the room ",
-        "One-touch join ",
+        "All-in-one video bar",
+        "Room-tuned echo control",
+        "One-touch join",
       ],
       image: "/assets/images/video-conf/custom-solution/huddle-room.jpeg",
     },
@@ -213,7 +213,7 @@ export const videoConferencingItems = {
         "Video conferencing systems that help growing teams connect with clients and remote staff without complexity.",
       imageAlt: "Small meeting room video conferencing system",
       tags: [
-        "Group and speaker framing",
+        "Group & speaker framing",
         "Extension mic for far seats",
         "Split screen",
       ],
@@ -258,10 +258,10 @@ export const videoConferencingItems = {
       peopleIcon: "User",
       people: "21+ People",
       description:
-        "Designed for instructor-led sessions where clear presentation delivery and audience participation matter equally.",
+        "Supports instructor-led sessions where presentation delivery and audience participation matter equally.",
       imageAlt: "Training room video conferencing and presentation setup",
       tags: [
-        "Presenter and audience tracking",
+        "Presenter & audience tracking",
         "Audience microphones",
         "Live streaming & recording",
       ],
@@ -301,42 +301,42 @@ export const smarterEquipmentData = {
       imageAlt: "PTZ and wide-angle cameras for video conferencing rooms",
       title: "PTZ & Wide-Angle Cameras",
       description:
-        "Pan-tilt-zoom and fixed-angle conference cameras matched to the room's seating count and depth.",
+        "Pan-tilt-zoom and wide-angle cameras matched to room seating and depth.",
     },
     {
       image: "/assets/images/video-conf/tech-components/room-audio.jpeg",
       imageAlt: "Conference room audio system and microphone arrays",
       title: "Room Audio & Microphone Arrays",
       description:
-        "Advanced ceiling and table mic systems with DSP processing for clear voice capture across the room. ",
+        "Ceiling and table mics with DSP processing for clear voice capture in the room.",
     },
     {
       image: "/assets/images/video-conf/tech-components/video-bar.jpeg",
       imageAlt: "All-in-one video bars for compact meeting rooms",
       title: "Video Bars for Compact Spaces",
       description:
-        "All-in-one camera, microphone and speaker units that suit huddle and small rooms up to around eight seats.",
+        "All-in-one camera, mic and speaker units sized for huddle and small rooms.",
     },
     {
       image: "/assets/images/video-conf/tech-components/wireless-byod.jpeg",
       imageAlt: "Wireless screen sharing and BYOD video conferencing solution",
       title: "Wireless Sharing & BYOD ",
       description:
-        "Cable-free content sharing from any device on a segmented network without drivers or app installation.",
+        "Cable-free sharing from laptops and phones on a segmented network.",
     },
     {
       image: "/assets/images/video-conf/tech-components/controll-system.jpeg",
       imageAlt: "Integrated video conferencing room control system",
       title: "Control Systems",
       description:
-        "One touch panel runs cameras, displays, audio and lighting, with presets programmed for each room by our in-house team.",
+        "One panel runs cameras, displays, audio and lighting, programmed in-house.",
     },
     {
       image: "/assets/images/video-conf/tech-components/all-in-one-1.jpeg",
       imageAlt: "Interactive display solutions for video conferencing rooms",
       title: "All-in-One Display Solutions",
       description:
-        "Touch-enabled panels for annotation, co-editing and content sharing during video conference sessions. ",
+        "Touch panels for annotation and co-editing during video conferences.",
     },
   ],
 };
@@ -390,82 +390,82 @@ export const approachData = {
       number: "01",
       title: "Site Survey & Video Readiness Check",
       description:
-        "We check camera sightlines, microphone coverage, screen size and network capacity in each room, and confirm which platforms your team uses.",
+        "We check sightlines, microphone coverage, screen size and network capacity, and confirm your platforms.",
     },
     {
       number: "02",
       title: "System Design & Quote",
       description:
-        "Camera positions, microphone coverage, displays and platform are specified room by room in a clear quotation.",
+        "Your quotation specifies camera positions, microphone coverage, displays and platform for each room.",
     },
     {
       number: "03",
       title: "On-Site Device Demo",
       description:
-        "We bring the proposed video bar, camera or audio kit to your room and run a live test call, so you see and hear it before you approve.",
+        "Where practical, we test the proposed video bar, camera or audio kit on a live call in your room before approval.",
     },
     {
       number: "04",
       title: "Authorized Supply",
       description:
-        "Once you approve the demo and quote, we order platform-certified hardware through authorised channels, with full manufacturer warranty.",
+        "Once you approve, we order platform-certified hardware through authorized channels with manufacturer warranty.",
     },
     {
       number: "05",
       title: "Installation & Cabling",
       description:
-        "Cameras, microphones, displays and <a href='/structured-cabling-company' class='font-medium no-underline text-primary transition-colors duration-200 hover:text-[#4578FF]'>cabling</a> installed neatly and coordinated with your fit-out team.",
+        "Our technicians install cameras, microphones, displays and <a href='/structured-cabling-company' class='font-medium no-underline text-primary transition-colors duration-200 hover:text-[#4578FF]'>cabling</a>, coordinating with your fit-out team.",
     },
     {
       number: "06",
       title: "Platform & Network Setup",
       description:
-        "Room accounts, calendars, device management, DSP tuning, quality of service and firewall rules configured.",
+        "Engineers configure room accounts, calendars, device management, DSP tuning, QoS and firewall rules.",
     },
     {
       number: "07",
       title: "Test Calls & Training",
       description:
-        "Every room tested on real calls from every seat. Staff are trained in the room and IT gets admin training.",
+        "Each room is tested on real calls from every seat. Staff are trained in the room and IT gets admin training.",
     },
   ],
   handoverData: {
     tag: "At Handover",
-    heading: "What you receive",
+    heading: "What You Receive",
     subhead:
-      "Every project closes with documentation, tested rooms and trained people, so your team is never dependent on memory.",
+      "Every project closes with documentation, tested rooms and trained people, giving your team a clear record of each room's setup.",
     items: [
       {
         id: "av-schematics",
         icon: "/assets/images/video-conf/process/schematic.svg",
         title: "AV Schematics & Drawings",
         description:
-          "How every room is built, wired and connected",
+          "Drawings of how each room is built, wired and connected to the network.",
       },
       {
         id: "equipment-register",
         icon: "/assets/images/video-conf/process/equipment.svg",
         title: "Equipment & Account Register",
-        description: "Every device, model, firmware version and room account",
+        description: "A full record of each device, model, firmware version and room account.",
       },
       {
         id: "test-call-report",
         icon: "/assets/images/video-conf/process/test-call.svg",
-        title: "Warranty report",
+        title: "Warranty Report",
         description:
-          "Warranty details for every device, with model, serial number and cover period",
+          "Warranty details for every device, with model, serial number and cover period.",
       },
       {
         id: "staff-training",
         icon: "/assets/images/video-conf/process/training.svg",
         title: "Staff & Admin Training",
-        description: "For the people who use the rooms and the IT team that manages them",
+        description: "For the people who use the rooms and the IT team that manages them.",
       },
       {
         id: "amc-contract",
         icon: "/assets/images/video-conf/process/av-amc.svg",
-        title: "AV AMC contract",
-        description: "24/7 remote help desk access and SLA-backed on-site support",
+        title: "AV AMC Options",
+        description: "Maintenance plan options for remote and on-site support from go-live.",
       },
     ],
   },
@@ -475,17 +475,17 @@ export const amcData = {
   tag: "AV AMC",
   heading: "Keep Every Room\nCall-Ready After Go-Live",
   descriptionParagraphs: [
-    "With an AV AMC, your team gets regular checkups and fast technical support when issues pop up. GS IT offers dedicated AV maintenance plans to ensure consistent, hassle-free video conferencing in Dubai.",
-    "Rooms installed by another company? We audit them first, document what is there, and then bring them under the same contract.",
+    "With an AV AMC, your team gets regular checkups and responsive technical support whenever a room faces an issue. GS IT offers dedicated AV maintenance plans for consistent and hassle-free video conferencing in Dubai.",
+    "Rooms installed by another company? We audit them first, document what is there, and maintain them under the same contract.",
   ],
-  buttonText: "Explore Our Solutions",
+  buttonText: "Explore AV AMC plans",
   buttonHref: "/av-annual-maintenance-contract",
-  cardTitle: "WHAT AN AV AMC COVERS",
+  cardTitle: "What an AV AMC Covers",
   features: [
     {
       id: "help-desk",
-      title: "24/7 remote help desk",
-      description: "Remote diagnostics and fixes, around the clock",
+      title: "24/7 Remote Help Desk, by Plan",
+      description: "Remote diagnostics and fixes, around the clock.",
     },
     {
       id: "onsite-support",
@@ -506,13 +506,13 @@ export const amcData = {
     },
     {
       id: "monitoring",
-      title: "Device monitoring",
+      title: "Device Monitoring",
       description: "Real-time status checks flag unresponsive AV units early.",
     },
     {
       id: "training",
-      title: "Refresher training",
-      description: "User guidance for onboarding staff, new rooms, or updates.",
+      title: "Refresher Training",
+      description: "User guidance for onboarding staff, new rooms or updates.",
     },
   ],
 };
@@ -539,7 +539,7 @@ export const techData = {
       description:
         "AI-powered cameras frame the entire group while following active speakers.",
       highlight:
-        "Distributed team members maintain full context during group debates.",
+        "Remote team members follow who is speaking throughout group discussions.",
       href: "",
       featured: true,
     },
@@ -547,9 +547,9 @@ export const techData = {
       icon: "/assets/images/video-conf/capabilities/noise-cancellation.svg",
       title: "Noise Cancellation & Echo Suppression",
       description:
-        "Advanced acoustic filters eliminate background HVAC hums and typing sounds.",
+        "Acoustic filters reduce background HVAC hum and typing sounds.",
       highlight:
-        'Conversations flow without "can you repeat that?" interruptions.',
+        "Remote participants hear the room clearly, with fewer interruptions.",
       href: "",
       featured: true,
     },
@@ -557,9 +557,9 @@ export const techData = {
       icon: "/assets/images/video-conf/capabilities/cross-platform.svg",
       title: "Cross-Platform Joining & BYOD",
       description:
-        "Connect to Teams, Zoom, or Webex meetings through unified room hardware.",
+        "Connect to Teams, Zoom or Webex meetings through unified room hardware.",
       highlight:
-        "Client calls run on the room's camera and audio, whoever sends the invite.",
+        "Most invites join on the room's camera and audio, with BYOD as a tested fallback.",
       href: "",
       featured: true,
     },
@@ -567,9 +567,9 @@ export const techData = {
       icon: "/assets/images/video-conf/capabilities/remote-device.svg",
       title: "Remote Device Management",
       description:
-        "Web portals provide technical teams with full visibility of hardware health metrics.",
+        "Web portals give technical teams visibility of hardware health metrics.",
       highlight:
-        "Technical faults get resolved prior to scheduled calendar appointments.",
+        "Support teams can fix many faults before the next scheduled meeting.",
       href: "",
       featured: true,
     },
@@ -678,12 +678,12 @@ export const serverChoicesData = {
 };
 export const partnersData = {
   tag: "AUTHORISED PARTNERS",
-  heading: "Hardware Backed by \n Direct Manufacturer Partnerships ",
+  heading: "Supported by \n Trusted Brand Networks",
   highlightLast: 3,
   imageSrc: "/assets/images/video-conf/GS.AV.svg",
   imageAlt: "GS AV logo",
   rightDescription:
-    "We choose equipment for the room, not the other way round. Crestron, QSC and Yealink are brands we're authorised dealers for.",
+    "We provide reliable hardware through authorized partnerships to suit your exact needs.",
 };
 export const logoData = [
   { src: "/assets/images/meetingroom/tecpartner1.svg", alt: "" },
@@ -798,44 +798,63 @@ export const techPartnerData = [
 ];
 
 export const AvCertificateData = {
-  title:"AV certifications held by our engineers",
+  title: "Certifications & Accreditations",
   data: [
     {
       id: "crestron",
 
-      src: "/assets/images/video-conf/certificate/crestron.svg",
+      src: "/assets/images/video-conf/certificate/ce1.svg",
       alt: "Crestron Certificate",
     },
 
     {
       id: "q-sys",
 
-      src: "/assets/images/video-conf/certificate/q-sys.svg",
+      src: "/assets/images/video-conf/certificate/ce2.svg",
       alt: "Q-SYS Certificate",
     },
     {
       id: "yealink",
 
-      src: "/assets/images/video-conf/certificate/yealink.svg",
+      src: "/assets/images/video-conf/certificate/ce3.svg",
       alt: "Yealink Certificate",
-    },
-    {
-      id: "microsoft",
-
-      src: "/assets/images/video-conf/certificate/microsoft.svg",
-      alt: "Microsoft Certificate",
-    },
+    }, 
     {
       id: "extron",
 
-      src: "/assets/images/video-conf/certificate/extron.svg",
+      src: "/assets/images/video-conf/certificate/ce4.svg",
       alt: "Extron Certificate",
-    },
+    }, 
     {
-      id: "cisco",
-      src: "/assets/images/video-conf/certificate/cisco.svg",
-      alt: "Cisco Certificate",
-    },
+      id: "ce5",
+
+      src: "/assets/images/video-conf/certificate/ce5.svg",
+      alt: "",
+    }, 
+    {
+      id: "ce6",
+
+      src: "/assets/images/video-conf/certificate/ce6.svg",
+      alt: "",
+    }, 
+    {
+      id: "ce7",
+
+      src: "/assets/images/video-conf/certificate/ce7.svg",
+      alt: "",
+    }, 
+    {
+      id: "ce8",
+
+      src: "/assets/images/video-conf/certificate/ce8.svg",
+      alt: "",
+    }, 
+    {
+      id: "ce9",
+
+      src: "/assets/images/video-conf/certificate/ce9.svg",
+      alt: "",
+    }, 
   ],
 };
 // export const whyChooseUsData = {
@@ -879,15 +898,15 @@ export const AvCertificateData = {
 // };
 export const whyChooseUsData = {
   tag: "WHY GS IT",
-  heading: "What Sets Our Video Conferencing \n Solutions Apart in Dubai",
-  highlightLast: 4,
+  heading: "Expertise That Keeps \n Meeting Rooms Performing",
+  highlightLast: 3,
   subhead:
-    "Selecting a video conferencing supplier in Dubai is not only about hardware pricing. The quality of the installation, the depth of platform knowledge, and the reliability of post-installation support determine whether the investment performs over time.",
+    "Selecting a video conferencing supplier in Dubai is not only about hardware pricing. The quality of the installation, the depth of platform knowledge and the reliability of post-installation support determine whether the investment performs over time.",
   points: [
     {
       title: "Pre-Configured Platform Kits",
       description:
-        "Teams and Zoom Room kits supplied with integrated calendars, accounts, and controls.",
+        "Teams Rooms and Zoom Rooms kits supplied with calendars, accounts and controls.",
     },
     {
       title: "Acoustics Tuned for Clarity",
@@ -897,22 +916,22 @@ export const whyChooseUsData = {
     {
       title: "Single-Vendor AV & Network",
       description:
-        "GS AV handles room systems; GS IT and GS Security configure network rules and firewalls.",
+        "GS AV and GS IT handle room systems, network rules and firewalls under one contract.",
     },
     {
       title: "In-House Control Programming",
       description:
-        "Control code written internally supports one-touch start, camera presets, and controls.",
+        "Control code written internally supports one-touch start, camera presets and controls.",
     },
     {
       title: "High-Availability AV Architecture",
       description:
-        "Redundant power and dual signal routes protect live video conferencing against failures.",
+        "Redundant power and dual signal routes keep live calls running in critical rooms.",
     },
     {
       title: "Proactive AMC Coverage",
       description:
-        "Round-the-clock remote help desk backed by scheduled preventive visits and field response.",
+        "Round-the-clock remote help desk by plan, with preventive visits and field response.",
       links: [{ text: "remote help desk", href: "/remote-it-support-dubai" }],
     },
   ],
@@ -922,7 +941,7 @@ export const challengesData = {
   heading: "Solving Your Frustrating Video Conferencing Issues",
   highlightLast: 3,
   subhead:
-    "Subpar meeting quality usually points to poor audio reach, wrong camera placement, or unoptimized networks. A properly installed video conferencing system avoids these friction points.",
+    "Subpar meeting quality usually points to poor audio reach, wrong camera placement or unoptimized networks. A properly installed video conferencing system avoids these friction points.",
   items: [
     {
       id: "voices-fade",
@@ -930,27 +949,27 @@ export const challengesData = {
       problemTitle: "Voices fade at the far end",
       problemDescription:
         "A central table device fails to capture participants sitting further away, leaving soft voices unheard.",
-      solutionLabel: "Our solution",
+      solutionLabel: "Our Solution",
       solutionDescription:
-        "We map microphone coverage per seat, install ceiling or table units, and verify audio pickup from all positions.",
+        "We map microphone coverage per seat, install ceiling or table units and verify audio pickup from all positions.",
     },
     {
       id: "distant-faces",
       problemLabel: "The Problem",
-      problemTitle: "Distant faces unclear for remote attendees",
+      problemTitle: "Remote attendees struggle to see faces",
       problemDescription:
         "A fixed wide shot shows the whole table, so faces are small, and it is hard to identify the speaker.",
-      solutionLabel: "Our solution",
+      solutionLabel: "Our Solution",
       solutionDescription:
         "AI-powered cameras with auto-framing and speaker tracking automatically highlight whoever is actively speaking.",
     },
     {
       id: "unexpected-platform",
       problemLabel: "The Problem",
-      problemTitle: "Clients invite you on unexpected platform",
+      problemTitle: "Client invites arrive on another platform",
       problemDescription:
         "The room runs Teams, but a client sends a Zoom or Webex link, forcing everyone to crowd around one laptop.",
-      solutionLabel: "Our solution",
+      solutionLabel: "Our Solution",
       solutionDescription:
         "We configure cross-platform joining where the room system supports it, with a tested BYOD connection as fallback.",
     },
@@ -960,9 +979,9 @@ export const challengesData = {
       problemTitle: "Bandwidth lags cause dropped calls",
       problemDescription:
         "Room devices on shared <a href='/wifi-solutions' class='font-medium no-underline text-primary transition-colors duration-200 hover:text-[#4578FF]'>Wi-Fi</a> or an unplanned network segment lose quality whenever office traffic peaks.",
-      solutionLabel: "Our solution",
+      solutionLabel: "Our Solution",
       solutionDescription:
-        "AV hardware receives dedicated network segmentation, prioritized bandwidth, and precise <a href='/next-generation-firewall' class='font-medium no-underline text-primary transition-colors duration-200 hover:text-[#4578FF]'>firewall access</a>.",
+        "AV hardware receives dedicated network segmentation, prioritized bandwidth and precise <a href='/next-generation-firewall' class='font-medium no-underline text-primary transition-colors duration-200 hover:text-[#4578FF]'>firewall access</a>.",
     },
     {
       id: "inconsistent-controls",
@@ -970,17 +989,17 @@ export const challengesData = {
       problemTitle: "Inconsistent controls across rooms",
       problemDescription:
         "Different equipment and controls in every room mean retraining staff and more support tickets.",
-      solutionLabel: "Our solution",
+      solutionLabel: "Our Solution",
       solutionDescription:
-        "Standardized systems, interfaces, and joining methods are deployed per room size and managed centrally.",
+        "We deploy standardized systems, interfaces and joining methods per room size and manage them centrally.",
     },
     {
       id: "inefficient-setup",
       problemLabel: "The Problem",
       problemTitle: "Inefficient setup delays meetings",
       problemDescription:
-        "Tangled cords, missing adapters, and sign-in steps waste the first five minutes of scheduled sessions.",
-      solutionLabel: "Our solution",
+        "Tangled cords, missing adapters and sign-in steps waste the first five minutes of scheduled sessions.",
+      solutionLabel: "Our Solution",
       solutionDescription:
         "Calendar-linked touch controllers enable one-touch joins, while tested wireless and cable options handle screen sharing.",
     },
@@ -992,11 +1011,11 @@ export const recomData = {
   backgroundImageAlt:
     "Professional working at a computer and speaking on a phone",
   mobbanner: "/assets/images/video-conf/mobctabanner.jpg",
-  tag: "",
+  tag: "Get Started",
   heading: "Ready to upgrade your \n video conferencing setup? ",
   highlightLast: 8,
   description:
-    "Tell us about your rooms and the platform you use. A GS AV engineer will assess them, recommend the right system for each one, and send a clear, itemized quote.",
+    "Tell us about your rooms and the platform you use. A GS AV engineer will assess them, recommend the right system for each one and send a clear, itemized quote.",
 
   // Phone and email buttons in place of a single CTA; the enquiry form sits on the right
   cta: `Call ${contactData.phone}`,
@@ -1006,19 +1025,19 @@ export const recomData = {
   secondaryCtaHref: contactData.emailHref,
   secondaryCtaIcon: "Mail",
   points: [
-    "Authorized Partner Sourcing ",
-    "Platform-Certified Hardware ",
-    "Multi-Room Project Capability ",
-    "UAE-Wide AMC Coverage",
+    "Authorized partner sourcing",
+    "Platform-certified hardware",
+    "Multi-room project capability",
+    "UAE-wide AMC coverage",
   ],
 };
 
 // Enquiry form in the final CTA; the hero "Get a free consultation" button scrolls here.
 export const recomForm: CallbackFormData = {
-  title: "Send Us Your Enquiry",
+  title: "Send Us Your Inquiry",
   titleAs: "p",
   subtitle: "Share a few details and we'll be in touch.",
-  submitText: "Send enquiry",
+  submitText: "Send inquiry",
   fields: [
     { name: "name", label: "Name", type: "text", required: true, autoComplete: "name", half: true },
     { name: "company", label: "Company", type: "text", autoComplete: "organization", half: true },
@@ -1037,64 +1056,64 @@ export const faqHeaderData = {
       question:
         "What hardware does GS IT recommend for a small office video conferencing setup?",
       answer:
-        "For rooms seating two to four people, an all-in-one video bar from Logitech or Yealink with an integrated camera, speaker, and microphone is recommended. It connects directly to the room display and requires no dedicated compute hardware beyond a laptop or a compact codec device.",
+        "For rooms seating two to four people, an all-in-one video bar from Logitech or Yealink with an integrated camera, speaker and microphone is recommended. It connects directly to the room display and runs from a laptop over USB or as a standalone Teams or Zoom room device.",
     },
     {
       question:
         "Can GS IT install video conferencing equipment for a large conference room?",
       answer:
-        "Yes. GS IT deploys video conference cameras for large rooms with wide field-of-view optics, distributed microphone arrays, and multi-screen display configurations. Room acoustics and seating layout are evaluated before any hardware is specified. ",
+        "Yes. GS IT deploys video conference cameras for large rooms with wide field-of-view optics, distributed microphone arrays and multi-screen display configurations. Room acoustics and seating layout are evaluated before any hardware is specified.",
     },
     {
       question:
         "How does GS IT size a video conference camera for a large room?",
       answer:
-        "Camera selection for large conference rooms is based on room depth, seating count, and table configuration. Rooms beyond four meters typically need a PTZ camera with optical zoom and auto-framing to ensure remote participants see all seated attendees without a fixed wide-angle lens cutting off the table ends.",
+        "Camera selection for large conference rooms is based on room depth, seating count and table configuration. Rooms beyond four meters typically need a PTZ camera with optical zoom and auto-framing, giving remote participants a clear view of every seated attendee where a fixed wide shot would leave far faces too small.",
     },
     {
       question:
-        "How much does a video conference setup at the office typically cost? ",
+        "How much does a video conference setup at the office typically cost?",
       answer:
-        "Costs vary based on room size, equipment tier, and platform requirements. A small office video conferencing solution starts significantly lower than a large-room system with PTZ cameras and distributed audio. GS IT provides a detailed, itemized quote after the free site assessment. ",
+        "Costs vary based on room size, equipment tier and platform requirements. A small office video conferencing solution starts significantly lower than a large-room system with PTZ cameras and distributed audio. GS IT provides a detailed, itemized quote after the free site survey.",
     },
     {
       question:
         "What is a wireless video conference system and is it reliable for business use?",
       answer:
-        "Wireless systems use a receiver connected to room display hardware, allowing participants to share content from their own devices without cables. Enterprise-grade wireless conferencing systems are reliable for business use when installed on a stable dedicated network connection. ",
+        "A wireless video conference system lets participants join calls and share content from their own devices through the room's camera, microphones and display, with no cables to connect. Enterprise-grade wireless conferencing systems are reliable for business use when installed on a stable, dedicated network segment.",
       links: [{ text: "share content from their own devices", href: "/wireless-presentation" }],
     },
     {
-      question: "How long does a video conferencing installation take? ",
+      question: "How long does a video conferencing installation take?",
       answer:
-        "Most single-room installations complete within one business day. Multi-room projects are phased to avoid operational disruption. GS IT schedules cabling and installation work around your business hours where needed, including evening slots for sensitive environments. ",
+        "Most single-room installations complete within one business day. Multi-room projects are phased to avoid operational disruption. GS IT schedules cabling and installation work around your business hours where needed, including evening slots for sensitive environments.",
       links: [{ text: "cabling and installation work", href: "/av-installation-integration" }],
     },
     {
       question:
-        "Do you offer video conferencing solutions for small offices in Dubai?",
+        "Does GS IT offer video conferencing solutions for small offices in Dubai?",
       answer:
-        "Yes. GS IT configures small office video conferencing solutions using compact all-in-one video bars and USB camera units that are straightforward to use without dedicated IT management. Setups are ready for Teams or Zoom out of the box. ",
+        "Yes. GS IT configures small office video conferencing solutions using compact all-in-one video bars and USB camera units that are straightforward to use without dedicated IT management. Each setup is prepared for Teams or Zoom before handover.",
     },
     {
       question:
-        "What is the difference between a video bar and a traditional camera and speaker setup? ",
+        "What is the difference between a video bar and a traditional camera and speaker setup?",
       answer:
-        "A video bar integrates the camera, microphone array, and speaker into a single unit, reducing cabling complexity and setup time. Traditional setups offer more flexibility for large rooms where a single device cannot provide adequate audio coverage across the full space. ",
+        "A video bar integrates the camera, microphone array and speaker into a single unit, reducing cabling complexity and setup time. Traditional setups offer more flexibility for large rooms where a single device cannot provide adequate audio coverage across the full space.",
     },
     {
       question:
-        "Can GS IT set up video conferencing in a room that another company originally installed? ",
+        "Can GS IT set up video conferencing in a room that another company originally installed?",
       answer:
-        "Yes. GS IT conducts a technical audit of the existing installation, documents all audio video conferencing systems and configuration, and identifies what is reusable versus what requires replacement. Remediation costs and scope are presented before GS IT assumes ongoing responsibility for the system. ",
+        "Yes. GS IT conducts a technical audit of the existing installation, documents all audio video conferencing systems and configuration and identifies what is reusable versus what requires replacement. Remediation costs and scope are presented before GS IT assumes ongoing responsibility for the system.",
       links: [{ text: "technical audit of the existing installation", href: "/av-consulting-design" }],
     },
     {
       question:
-        "What is included in GS IT's AMC for video conferencing systems?",
+        "What is included in GS IT's AV AMC for video conferencing systems?",
       answer:
-        "GS ITs AV AMC covers scheduled maintenance visits, firmware management, remote diagnostics, and priority on-site response for critical faults. Clients in Dubai receive same-day or next-business-morning attendance for failures affecting rooms scheduled for important calls.",
-      links: [{ text: "GS ITs AV AMC", href: "/av-annual-maintenance-contract" }],
+        "GS IT's AV AMC covers scheduled maintenance visits, firmware management, remote diagnostics and priority on-site response for critical faults. On-site response times are set by priority in your SLA, with support available across the UAE.",
+      links: [{ text: "GS IT's AV AMC", href: "/av-annual-maintenance-contract" }],
     },
   ],
 };
