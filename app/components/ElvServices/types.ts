@@ -90,6 +90,8 @@ export type Section =
       id: string;
       image: string;
       imageRatio: number; // photo height ÷ width: sizes the space above the copy on phones, where the photo sits on top
+      mobileImage?: string; // optional phone photo (default: image)
+      mobileImageRatio?: number; // its height ÷ width; used instead of imageRatio when mobileImage is set
       heading: string;
       highlightLast: number;
       text: string;
@@ -123,6 +125,7 @@ export interface ElvPage {
     buttons: (Link & { outline: boolean })[];
     points: { value: string; desc: string }[];
     image: Img;
+    mobileImage?: string; // own crop for phones; omit to reuse image.src
   };
   sections: Section[];
   jsonLd: Record<string, unknown>[];

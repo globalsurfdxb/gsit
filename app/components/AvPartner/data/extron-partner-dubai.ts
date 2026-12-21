@@ -10,9 +10,13 @@ export const extronPartner: AvPartnerData = {
   seo: {
     title: "Extron Partner Dubai | AV Switching and Control | GS IT",
     description: "GS IT is an Extron partner in Dubai. We design, install, program and support Extron switching, control, audio and AV over IP. Talk to an AV engineer.",
-    image: `${IMG}/extron-hero.webp`,
-    imageAlt: "Extron TouchLink Pro 35 Series touchpanels",
+    image: `${IMG}/extron-partner-dubai-mob-banner.jpeg`, // share image = mobile banner (JPEG copy of mob-extron-hero.webp)
+    imageAlt: "Extron room booking touchpanel showing Available on the wall outside a meeting room",
+    imageWidth: 920,
+    imageHeight: 765,
+    imageType: "image/jpeg",
   },
+  bannerOverlay: true, // dark fade behind the white copy: the hero is a full bright room photo
   bannerData: {
     tag: "Extron partner in Dubai",
     heading: "Extron partner in Dubai\n for AV that just works",
@@ -296,7 +300,9 @@ export const extronPartner: AvPartnerData = {
       "We survey the site and design the system, with drawings on request.",
       "You get a clear proposal. Work starts only when you agree.",
     ],
-    button: { text: "Talk to an AV engineer", href: "/contact-it-services-dubai" },
+    backgroundImage: `${IMG}/extron-partner-dubai-cta-banner.webp`, // was a plain dark band
+    imageAlt: "",
+    button: { text: "Talk to an AV engineer", href: "/contact-it-services-dubai" },
     phone: ctaPhone,
     email: ctaEmail,
   },

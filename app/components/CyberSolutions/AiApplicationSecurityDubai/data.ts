@@ -18,9 +18,9 @@ export const aiApplicationSecurity: CyberSolutionPage = {
     ogTitle: "AI Application Security in Dubai: Protect Chatbots, LLM Apps and AI Agents | GS IT",
     ogDescription: "Runtime protection for AI applications in Dubai. GS IT reviews your AI risks, recommends the right AI security platform, then deploys and tunes it.",
     image: "/assets/images/cyber-security/cyber-ai-app-security-og.jpg",
-    imageWidth: 1200,
-    imageHeight: 630,
-    imageAlt: "Company chatbot where an AI guardrail blocks a prompt injection attempt",
+    imageWidth: 920,
+    imageHeight: 765,
+    imageAlt: "Security analyst watching network monitoring and security event dashboards on two screens",
     twitterTitle: "AI Application Security in Dubai: Protect Chatbots, LLM Apps and AI Agents | GS IT",
     twitterDescription: "Runtime protection for AI applications in Dubai. GS IT reviews your AI risks, recommends the right AI security platform, then deploys and tunes it.",
   },
@@ -41,7 +41,8 @@ export const aiApplicationSecurity: CyberSolutionPage = {
       { value: "Runtime Guardrails", desc: "Prompts & responses" },
       { value: "Cloud or Gateway", desc: "Deployment options" },
     ],
-    image: { src: HERO, alt: "Company chatbot where an AI guardrail blocks a prompt injection attempt", width: 1856, height: 630 },
+    image: { src: HERO, alt: "Security analyst watching network monitoring and security event dashboards on two screens", width: 1856, height: 765 },
+    mobbanner: "/assets/images/cyber-security/cyber-ai-app-security-mob-banner.jpeg",
   },
   sections: [
     { type: "logos", label: "Trusted By", logos: CLIENT_LOGOS, small: true },
@@ -631,8 +632,8 @@ export const aiApplicationSecurity: CyberSolutionPage = {
       primaryImageOfPage: {
         "@type": "ImageObject",
         url: `${SITE}/assets/images/cyber-security/cyber-ai-app-security-og.jpg`,
-        width: 1200,
-        height: 630
+        width: 920,
+        height: 765
       },
       breadcrumb: {
         "@id": `${SITE}/ai-application-security-dubai#breadcrumb`

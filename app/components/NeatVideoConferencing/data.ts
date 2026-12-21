@@ -14,8 +14,9 @@ export const seo = {
   title: "Neat Video Conferencing Dubai | Bars, Boards, Pads | GS IT",
   description:
     "Neat video conferencing in Dubai: Neat Bar, Board, Pad and Center for every room size, on Teams, Zoom or Google Meet. Supplied and installed by GS IT.",
-  image: `${IMG}/neat-bar-gen-2-room.webp`,
-  imageAlt: "Meeting room with a Neat Bar Gen 2 under a wall display",
+  // Share image: the page's mobile banner
+  image: `${IMG}/neat-video-conferencing-mob-banner.jpeg`,
+  imageAlt: "Hybrid meeting in a conference room with a Neat Bar under the wall display and a Neat Pad on the table",
 };
 
 export const bannerData: FeatureItem = {
@@ -25,7 +26,7 @@ export const bannerData: FeatureItem = {
   highlightLast: 3,
   description:
     "Neat video conferencing for every room size: video bars, all-in-one boards, touch controllers and the 360° Neat Center. GS IT supplies, installs and supports the full range across the UAE as a Neat partner in Dubai.",
-  backgroundImage: seo.image,
+  backgroundImage: `${IMG}/neat-video-conferencing-banner.webp`,
   mobbanner: seo.image,
   buttons: [
     { text: "Explore products", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#catalogue" },
@@ -271,7 +272,7 @@ export const enquiryData: EnquiryTabsData = {
   page: "neat-video-conferencing",
   hidden: { source: "Neat category page" },
   formKey: "neat_enquiry",
-  image: `${IMG}/neat-board-32-room.webp`,
+  image: `${IMG}/neat-video-conferencing-cta-banner.webp`,
   endpoint: "/api/lets-talk",
   submitText: "Submit enquiry",
   sendingText: "Sending…",

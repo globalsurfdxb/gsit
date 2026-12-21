@@ -9,9 +9,9 @@ export const bannerData = {
   highlightLast: 5,
   description: "Stay ahead of threats with GS IT. As a trusted cybersecurity solutions provider, we secure your UAE business with reliable services customized to your specific risk profiles.",
   backgroundImage: "/assets/images/cybersecurity/banner.jpeg",
-  backgroundImageAlt: "Cybersecurity analyst monitoring security systems in a security operations center",
+  backgroundImageAlt: "Hands typing on a laptop below a glowing shield and padlock icon",
   mobbanner: bannerMobImage.src,
-  mobbannerAlt: "Cybersecurity analyst monitoring threat activity across multiple security screens",
+  mobbannerAlt: "Hands typing on a laptop below a glowing shield and padlock icon",
   points:[
    { value:"100+", desc:"Cybersecurity solutions deployed"},
    { value:"25+", desc:"Certified security engineers"},
@@ -252,8 +252,9 @@ export const partnersHeaderData = {
   subhead: "We are certified partners with established cybersecurity vendors, so your tools are properly configured for your environment."
   };
    export const ctabannermData = {
-    backgroundImage: "/assets/images/cybersecurity/cta.jpeg",
-  mobbanner: "/assets/images/cybersecurity/mobcta.jpg",
+    // Own files: cta.jpeg / mobcta.jpg are also the fallback CTA for the other cyber security pages
+    backgroundImage: "/assets/images/cybersecurity/cyber-security-solutions-cta-banner.webp",
+  mobbanner: "/assets/images/cybersecurity/cyber-security-solutions-cta-mob.jpeg",
   tag: "Get expert recommendations",
   heading: "Secure Your Business with GS IT. \n Talk to a Cybersecurity Expert Today. ",
   highlightLast: 13,

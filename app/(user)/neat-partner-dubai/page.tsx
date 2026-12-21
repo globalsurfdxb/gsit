@@ -6,7 +6,7 @@ import { SITE, canonicalUrl } from "@/app/components/common/site";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
 
 const URL = `${SITE}${seo.url}`;
-const ogImage = { url: `${SITE}${seo.image}`, alt: seo.imageAlt };
+const ogImage = { url: `${SITE}${seo.image}`, width: 920, height: 765, alt: seo.imageAlt };
 
 export const metadata: Metadata = {
     title: seo.title,

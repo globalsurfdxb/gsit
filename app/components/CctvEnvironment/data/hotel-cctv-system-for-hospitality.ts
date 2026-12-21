@@ -8,9 +8,9 @@ export const data: EnvPageData = {
     "title": "Hotel CCTV System in Dubai | Hospitality Security Cameras | GS IT",
     "description": "SIRA-approved hotel CCTV in Dubai: discreet hospitality security cameras for lobbies, restaurants, pools and parking, AI analytics, control room integration and 24/7 support.",
     "image": "/assets/images/cctv-hotel/hotel-cctv-system-dubai-hero.jpg",
-    "imageWidth": 1800,
-    "imageHeight": 764,
-    "imageAlt": "Guests checking in at a hotel reception desk in a bright lobby",
+    "imageWidth": 920,
+    "imageHeight": 765,
+    "imageAlt": "Hotel reception desk in a bright white lobby with a dome security camera on the wall",
     "crumb": "Hotel CCTV"
   },
   "service": {
@@ -690,7 +690,7 @@ export const data: EnvPageData = {
     "heading": "Ready to Secure Your\n Hotel or Resort?",
     "highlightLast": 3,
     "text": "Talk to our hospitality CCTV team. We’ll review your property and recommend a SIRA-ready system that protects guests without intruding.",
-    "image": "/assets/images/cctv-hotel/hotel-cctv-system-dubai-hero.webp",
+    "image": "/assets/images/cctv-hotel/hotel-cctv-system-dubai-cta-banner.webp",
     "steps": [
       {
         "title": "Tell us about your hotel",

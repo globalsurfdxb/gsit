@@ -9,7 +9,8 @@ export const page: MicrosoftPageData = {
     description: "Compare Microsoft 365 plans in Dubai: Business, Enterprise and Frontline features, how pricing works and Copilot options. Quotes from GS IT.",
     ogTitle: "Microsoft 365 Pricing and Plans in Dubai, UAE | GS IT",
     ogDescription: "Compare Microsoft 365 plans in Dubai: Business, Enterprise and Frontline features, how pricing works and Copilot options. Quotes from GS IT.",
-    image: "/assets/images/microsoft/microsoft-365-copilot-app.webp"
+    // Share image: the page's mobile banner
+    image: "/assets/images/microsoft/microsoft-365-pricing-plans-mob-banner.jpeg"
   },
   jsonLd: [
     {
@@ -106,6 +107,7 @@ export const page: MicrosoftPageData = {
       ]
     }
   ],
+  heroPhoto: true, // full-width photo banner (was a framed illustration)
   hero: {
     crumbs: [
       {
@@ -124,9 +126,10 @@ export const page: MicrosoftPageData = {
     heading: "Microsoft 365 pricing and plans\ncompared for UAE businesses",
     highlightLast: 4,
     description: "Microsoft 365 is priced per user, per month, and the plan you choose decides which apps, storage and security each person gets. This page compares the plans side by side and explains how pricing works, so you can see what fits before you ask for a quote.",
-    backgroundImage: "/assets/images/microsoft/microsoft-365-pricing-plans-hero.svg",
-    backgroundImageAlt: "Microsoft 365 plans: Basic, Standard, Premium, E3, E5, Frontline",
-    mobbanner: "/assets/images/microsoft/microsoft-365-pricing-plans-hero.svg",
+    // Previous hero: framed illustration /assets/images/microsoft/microsoft-365-pricing-plans-hero.svg
+    backgroundImage: "/assets/images/microsoft/microsoft-365-pricing-plans-banner.webp",
+    backgroundImageAlt: "Microsoft 365 app icons including Teams, Word, Excel, Outlook, OneDrive and Copilot",
+    mobbanner: "/assets/images/microsoft/microsoft-365-pricing-plans-mob-banner.jpeg",
     buttons: [
       {
         text: "Compare plans",

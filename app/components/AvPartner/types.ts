@@ -10,7 +10,7 @@ import type { DarkCtaData } from "@/app/components/common/Sections/DarkCta";
 // dark hero, why <brand>, range, services, characteristics, why GS IT, FAQs and a dark CTA
 export interface AvPartnerData {
   slug: string; // URL path without the leading slash
-  seo: { title: string; description: string; image: string; imageAlt: string };
+  seo: { title: string; description: string; image: string; imageAlt: string; imageWidth?: number; imageHeight?: number; imageType?: string }; // size and type optional: added to og:image when set
   bannerData: FeatureItem;
   bannerOverlay?: boolean; // black gradient over the hero photo behind the copy (e.g. Jabra, AVer)
   whyData: BentoData;
