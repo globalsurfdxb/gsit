@@ -18,6 +18,8 @@ export interface OverviewData {
   alt?: string;
   facts?: OverviewFact[];
   checks?: string[]; // tick list under the copy (MAXHUB pages); the photo then fills an equal-width column
+  imagePhoto?: boolean; // with imageMaxHeight: the photo fills that panel edge to edge (cropped, centre 30%) instead of sitting whole on it
+  imageMaxHeight?: number; // optional: the photo beside the tick list sits whole on a gradient panel this many px tall at most (62vh on short screens), as in the OneScreen handoff (LED Digital Poster)
   imagePosition?: string; // object-position of that photo, e.g. "45% center"
   factsFirst?: boolean; // stat grid on the left on wide screens, still under the copy on phones (Sophos pages)
 }
@@ -55,10 +57,10 @@ export default function OverviewBlock({ data }: { data: OverviewData }) {
             <ul className="mt-1 grid gap-3">
               {data.checks!.map((c) => (
                 <li key={c} className="grid grid-cols-[28px_minmax(0,1fr)] items-start gap-2.5 text-18 text-[#111]">
-                  <span className="grid size-7 place-items-center rounded-full bg-[#eef5ff] text-primary">
+                  <span className="grid size-5 lg:size-7 place-items-center rounded-full bg-[#eef5ff] text-primary">
                     <Check strokeWidth={1} className="size-4" aria-hidden />
                   </span>
-                  <span className="pt-0.5">{c}</span>
+                  <span >{c}</span>
                 </li>
               ))}
             </ul>
@@ -92,13 +94,24 @@ export default function OverviewBlock({ data }: { data: OverviewData }) {
             ))}
           </div>
         ) : split && data.image ? (
-          <div className="aspect-[4/3] lg:aspect-[6/7] xl:aspect-[7/6]  2xl:aspect-auto overflow-hidden rounded-2xl bg-gradient-to-b from-[#f2f2f9] to-[#f3f6ff]  lg:min-h-[420px]">
+          <div
+            className={`overflow-hidden rounded-2xl bg-gradient-to-b from-[#f2f2f9] to-[#f3f6ff] ${
+              data.imageMaxHeight
+                ? `flex items-center justify-center self-center ${data.imagePhoto ? "w-full" : "p-[clamp(18px,2.4vw,32px)]"}`
+                : "aspect-[4/3] lg:aspect-[6/7] xl:aspect-[7/6]  2xl:aspect-auto  lg:min-h-[420px]"
+            }`}
+            style={data.imageMaxHeight ? { height: `min(${data.imageMaxHeight}px, 62vh)` } : undefined}
+          >
             <img
               src={data.image}
               alt={data.alt ?? ""}
               loading="lazy"
-              className="h-full w-full object-cover"
-              style={{ objectPosition: data.imagePosition ?? "center" }}
+              className={
+                data.imageMaxHeight && !data.imagePhoto
+                  ? "h-auto max-h-full w-auto max-w-full object-contain mix-blend-multiply"
+                  : "h-full w-full object-cover"
+              }
+              style={{ objectPosition: data.imagePosition ?? (data.imagePhoto ? "center 30%" : "center") }}
             />
           </div>
         ) : (

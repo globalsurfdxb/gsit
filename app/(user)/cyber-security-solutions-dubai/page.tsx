@@ -11,7 +11,7 @@ const SHARE_DESCRIPTION =
 
 // Share image (og:image / twitter:image): the banner's mobile image (bannerMobImage in data.ts), so changing it updates these too.
 // Width and height come from the image file at build time.
-const shareImage = { url: `${SITE}${bannerMobImage.src}`, width: bannerMobImage.width, height: bannerMobImage.height, type: "image/jpeg", alt: "Cybersecurity analyst monitoring security systems in a security operations center" };
+const shareImage = { url: `${SITE}${bannerMobImage.src}`, width: bannerMobImage.width, height: bannerMobImage.height, type: "image/jpeg", alt: "Hands typing on a laptop below a glowing shield and padlock icon" };
 
 export const metadata: Metadata = {
   title: "Cybersecurity Solutions in Dubai | Cybersecurity Services | GS IT",

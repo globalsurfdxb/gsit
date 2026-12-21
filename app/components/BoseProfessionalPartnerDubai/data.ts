@@ -7,7 +7,8 @@ export const seo = {
   title: "Bose Professional Partner Dubai | Authorized Bose Reseller UAE | GS IT",
   description:
     "GS IT is an authorized Bose Professional (802 LABS) reseller and certified partner in Dubai. We design, install and support Bose Professional loudspeakers, amplifiers, ControlSpace processing and videobars across the UAE.",
-  image: `${IMG}/banner.jpg`,
+  // Share image: the page's mobile banner
+  image: `${IMG}/mob-banner.jpeg`,
 };
 
 export const bannerData = {
@@ -18,7 +19,7 @@ export const bannerData = {
   description:
     "GS IT is an authorized Bose Professional (802 LABS) reseller and certified partner in the UAE. We design, install and support Bose Professional audio for offices, meeting rooms, hotels, restaurants, retail and venues. We size each space to the right system, let you hear it on site, and stay accountable after go-live.",
   backgroundImage: `${IMG}/banner.jpg`,
-  mobbanner: `${IMG}/banner.jpg`,
+  mobbanner: `${IMG}/mob-banner.jpeg`,
   buttons: [
     { text: "Explore products", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#range" },
     { text: "Contact us", icon: "", bgButton: "bg-white", dark: false, href: CONTACT_URL },

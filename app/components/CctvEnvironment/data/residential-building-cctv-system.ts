@@ -8,9 +8,9 @@ export const data: EnvPageData = {
     "title": "Residential Building CCTV in Dubai | Apartment & Community Surveillance | GS IT",
     "description": "SIRA-compliant CCTV for residential buildings, apartment towers and villa communities in Dubai: shared areas only, 31-day recording, intercom and access control integration, and AMC support.",
     "image": "/assets/images/cctv-residential-building/residential-building-cctv-dubai-hero.jpg",
-    "imageWidth": 840,
-    "imageHeight": 480,
-    "imageAlt": "Modern apartment buildings with balconies around a landscaped courtyard",
+    "imageWidth": 920,
+    "imageHeight": 765,
+    "imageAlt": "Modern white apartment building with balconies and a glazed stairwell",
     "crumb": "Residential Building CCTV"
   },
   "service": {
@@ -61,7 +61,7 @@ export const data: EnvPageData = {
       "Linked with intercoms & access control"
     ],
     "backgroundImage": "/assets/images/cctv-residential-building/residential-building-cctv-dubai-hero.webp",
-    "mobbanner": "/assets/images/cctv-residential-building/residential-building-cctv-dubai-hero.webp",
+    "mobbanner": "/assets/images/cctv-residential-building/residential-building-cctv-dubai-mob-banner.jpeg",
     "buttons": [
       {
         "text": "Get a Free Consultation",
@@ -701,7 +701,7 @@ export const data: EnvPageData = {
     "heading": "Searching for CCTV to\n Safeguard Residents?",
     "highlightLast": 2,
     "text": "Talk to our residential CCTV team. We’ll review your building or community and recommend a SIRA-compliant system for every shared area.",
-    "image": "/assets/images/cctv-residential-building/residential-building-cctv-dubai-hero.webp",
+    "image": "/assets/images/cctv-residential-building/residential-building-cctv-dubai-cta-banner.webp",
     "steps": [
       {
         "title": "Tell us about your property",

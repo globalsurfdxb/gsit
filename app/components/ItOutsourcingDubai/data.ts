@@ -9,7 +9,7 @@ const TITLE = "IT Outsourcing Services in Dubai | GS IT";
 const META_TITLE = "IT Outsourcing Services & Company in Dubai, UAE | GS IT";
 const DESCRIPTION =
   "IT outsourcing services in Dubai. GS IT runs your IT end to end or alongside your team: helpdesk, 24/7 monitoring, on-site engineers, security and procurement.";
-const HERO_ALT = "GS IT engineers planning a client’s IT setup with the client in a Dubai meeting room";
+const HERO_ALT = "Engineer pointing at a screen while a team works at computers in an office";
 const ROBOTS = "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1";
 
 const GRADIENTS = [
@@ -106,8 +106,8 @@ export const itOutsourcingDubai: ManagedItPage = {
     ogTitle: TITLE,
     ogDescription: DESCRIPTION,
     image: `${IMG}/it-outsourcing-dubai-og.jpg`,
-    imageWidth: 1200,
-    imageHeight: 630,
+    imageWidth: 920,
+    imageHeight: 765,
     imageAlt: HERO_ALT,
     twitterTitle: TITLE,
     twitterDescription: DESCRIPTION,
@@ -135,19 +135,21 @@ export const itOutsourcingDubai: ManagedItPage = {
       { value: "Own NOC", desc: "24/7 monitoring, per contract terms" },
       { value: "3 Models", desc: "Fully managed, co-managed or project" },
     ],
+
     image: {
       src: `${IMG}/it-oout-source-hero.jpg`,
       alt: HERO_ALT,
-      width: 2784,
-      height: 1148,
+      width: 1856,
+      height: 765,
     },
     mobileImage: {
       src: `${IMG}/it-out-source-mbl.webp`,
       alt: HERO_ALT,
-      width: 1189,
-      height: 1323,
+      width: 920,
+      height: 765,
     },
     tabletImage: `${IMG}/it-oout-source-hero.jpg`,
+
   },
   trustedBy: [
     {
@@ -818,11 +820,13 @@ export const itOutsourcingDubai: ManagedItPage = {
     {
       type: "callback",
       id: "get-a-quote",
+
       image: `${IMG}/it-out-source-cta.jpg`,
-      imageRatio: 0.412,
+      imageRatio: 765 / 1856,
       mobileImage: `${IMG}/it-out-source-cta-mobile.webp`,
-      mobileImageRatio: 1.113,
+      mobileImageRatio:  765 / 920,
       mobileImageFade: true,
+
       tag: "Get Started",
       heading: "Hand Over the IT.\nKeep Full Visibility.",
       highlightLast: 3,
@@ -962,8 +966,9 @@ export const itOutsourcingDubai: ManagedItPage = {
         "@id": `${SITE}${PATH}#primaryimage`,
         url: `${SITE}${IMG}/it-outsourcing-dubai-og.jpg`,
         contentUrl: `${SITE}${IMG}/it-outsourcing-dubai-og.jpg`,
-        width: 1200,
-        height: 630,
+        width: 920,
+        height: 765,
+
         caption: HERO_ALT,
       },
     },

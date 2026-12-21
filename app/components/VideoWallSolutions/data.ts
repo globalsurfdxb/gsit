@@ -236,7 +236,7 @@ export const partnersData = {
       { name: "Barco", logo: `${C}/partner3.svg` }, { name: "Polywall", logo: `${C}/partner1.svg` }, { name: "VuWall by Panoptec", logo: `${C}/partner5.svg` },
     ] },
     { title: "Control & Signal Distribution", brands: [
-      { name: "Crestron", logo: `${P}/crestron.webp` }, { name: "Extron", logo: `${P}/extron.webp` }, { name: "Q-SYS", logo: `${P}/q-sys.webp` },
+      { name: "Crestron", logo: `${P}/crestron.svg` }, { name: "Extron", logo: `${P}/extron.webp` }, { name: "Q-SYS", logo: `${P}/q-sys.webp` },
       { name: "AMX", logo: `${P}/amx.webp` }, { name: "Kramer", logo: `${P}/kramer.webp` },
     ] },
     { title: "Audio & Conferencing", brands: [

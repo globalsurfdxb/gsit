@@ -8,9 +8,9 @@ export const data: EnvPageData = {
     "title": "Warehouse CCTV Systems in Dubai | Survey, Install & SIRA | GS IT",
     "description": "Warehouse CCTV in Dubai planned for your gate, yard, loading bays and racking aisles. Video surveillance planned, installed and supported by GS IT, with SIRA-approved systems.",
     "image": "/assets/images/cctv-warehouse/warehouse-cctv-systems-dubai-hero.jpg",
-    "imageWidth": 1106,
-    "imageHeight": 617,
-    "imageAlt": "Bullet CCTV camera watching racking aisles in a large warehouse",
+    "imageWidth": 920,
+    "imageHeight": 765,
+    "imageAlt": "Racking aisles stacked with boxed stock in a large warehouse",
     "crumb": "Warehouse CCTV"
   },
   "service": {
@@ -62,7 +62,7 @@ export const data: EnvPageData = {
       "SIRA-certified CCTV partner for regulated warehouses"
     ],
     "backgroundImage": "/assets/images/cctv-warehouse/warehouse-cctv-systems-dubai-hero.webp",
-    "mobbanner": "/assets/images/cctv-warehouse/warehouse-cctv-systems-dubai-hero.webp",
+    "mobbanner": "/assets/images/cctv-warehouse/warehouse-cctv-systems-dubai-mob-banner.jpeg",
     "buttons": [
       {
         "text": "Request a Warehouse Site Survey",
@@ -729,7 +729,7 @@ export const data: EnvPageData = {
     "tag": "Get a quote",
     "heading": "Plan Your\n Warehouse CCTV",
     "highlightLast": 2,
-    "image": "/assets/images/cctv-warehouse/warehouse-cctv-systems-dubai-hero.webp",
+    "image": "/assets/images/cctv-warehouse/warehouse-cctv-systems-dubai-cta-banner.webp",
     "steps": [
       {
         "title": "Send your layout",

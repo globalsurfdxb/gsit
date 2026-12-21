@@ -10,7 +10,7 @@ const DESCRIPTION =
   "Access control systems in Dubai for doors, gates & lifts. GS IT surveys, designs & installs card, biometric & ANPR entry. Book a site survey.";
 const OG_TITLE = "Advanced Access Control Solutions in Dubai";
 const OG_DESCRIPTION = "Ensure authorized entry and enhanced security with access control systems tailored to meet your unique requirements.";
-const HERO_ALT = "Access control systems in Dubai: fingerprint reader, RFID card reader, turnstile and mobile access";
+const HERO_ALT = "Access card tapped on a turnstile reader that lights up green";
 const KICKER = "Access & Building Systems";
 
 export const accessControlSystems: ElvPage = {
@@ -22,8 +22,8 @@ export const accessControlSystems: ElvPage = {
     ogTitle: OG_TITLE,
     ogDescription: OG_DESCRIPTION,
     image: `${IMG}/access-control-systems-og.jpg`,
-    imageWidth: 1200,
-    imageHeight: 630,
+    imageWidth: 920,
+    imageHeight: 765,
     imageAlt: HERO_ALT,
     twitterTitle: OG_TITLE,
     twitterDescription: OG_DESCRIPTION,
@@ -43,7 +43,8 @@ export const accessControlSystems: ElvPage = {
       { value: "1 Team", desc: "Network, CCTV & Access Control" },
       { value: "End-to-End", desc: "Survey, Design & Installation" },
     ],
-    image: { src: `${IMG}/access-control-systems-dubai-hero.webp`, alt: HERO_ALT, width: 1536, height: 1024 },
+    image: { src: `${IMG}/access-control-systems-dubai-hero.webp`, alt: HERO_ALT, width: 1856, height: 765 },
+    mobileImage: `${IMG}/access-control-systems-dubai-mob-banner.jpeg`,
   },
   sections: [
     {
@@ -298,6 +299,8 @@ export const accessControlSystems: ElvPage = {
       type: "callback",
       image: `${IMG}/office-card-reader-access-check.webp`,
       imageRatio: 0.75,
+      mobileImage: `${IMG}/office-card-reader-access-check-mob.webp`,
+      mobileImageRatio: 765 / 920,
       heading: "Map Out the Right\nAccess Setup for Your Property",
       highlightLast: 5,
       text: "Tell us about your layout, doorways, and vehicle gates. Our team will prepare a clear security proposal customized to your operational needs.",
@@ -485,8 +488,8 @@ export const accessControlSystems: ElvPage = {
         "@type": "ImageObject",
         "@id": `${SITE}/access-control-systems#primaryimage`,
         url: `${SITE}/assets/images/access-control-systems/access-control-systems-og.jpg`,
-        width: 1200,
-        height: 630,
+        width: 920,
+        height: 765,
         caption: "Access control systems in Dubai: fingerprint reader, RFID card reader, turnstile and mobile access"
       }
     },

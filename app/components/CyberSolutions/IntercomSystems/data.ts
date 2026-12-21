@@ -29,10 +29,10 @@ export const intercomSystems: CyberSolutionPage = {
     ogLocale: "en_AE",
     ogTitle: TITLE,
     ogDescription: DESCRIPTION,
-    image: `${IMG}/intercom-systems-dubai-hero.webp`,
-    imageWidth: 1800,
-    imageHeight: 1045,
-    imageAlt: "Visitor pressing an apartment button on a multi-tenant intercom panel at a building entrance",
+    image: `${IMG}/intercom-systems-dubai-mob-banner.jpeg`, // share image = mobile banner
+    imageWidth: 920,
+    imageHeight: 765,
+    imageAlt: "Woman smiling at a wall-mounted video intercom and access panel beside a door",
     twitterTitle: TITLE,
     twitterDescription: DESCRIPTION,
   },
@@ -55,10 +55,11 @@ export const intercomSystems: CyberSolutionPage = {
     ],
     image: {
       src: `${IMG}/intercom-systems-dubai-hero.webp`,
-      alt: "Visitor pressing an apartment button on a multi-tenant intercom panel at a building entrance",
-      width: 1800,
-      height: 1045,
+      alt: "Woman smiling at a wall-mounted video intercom and access panel beside a door",
+      width: 1856,
+      height: 765,
     },
+    mobbanner: `${IMG}/intercom-systems-dubai-mob-banner.jpeg`,
   },
   sections: [
     {
@@ -478,6 +479,7 @@ export const intercomSystems: CyberSolutionPage = {
     heading: "Tell Us About\nYour Entrances",
     text: "Tell us what kind of building you have and how many doors need an intercom. We visit the site, check the cabling and agree who should answer each door, then send an itemized proposal with a drawing, equipment list, timeline and full intercom installation cost.",
     contacts: CONTACTS,
+    image: `${IMG}/intercom-systems-dubai-cta-banner.webp`, // photo layout (was the plain navy layout)
     formId: "intercom-enquiry",
     formTitle: "Request a Site Survey",
     formSub: "Fields marked * are required.",

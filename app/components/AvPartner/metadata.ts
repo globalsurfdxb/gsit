@@ -7,7 +7,12 @@ import type { AvPartnerData } from "./types";
 
 export const avPartnerMetadata = (data: AvPartnerData): Metadata => {
   const url = `${SITE}/${data.slug}`;
-  const image = { url: `${SITE}${data.seo.image}`, alt: data.seo.imageAlt };
+  const image = {
+    url: `${SITE}${data.seo.image}`,
+    alt: data.seo.imageAlt,
+    ...(data.seo.imageWidth && data.seo.imageHeight && { width: data.seo.imageWidth, height: data.seo.imageHeight }),
+    ...(data.seo.imageType && { type: data.seo.imageType }),
+  };
   return {
     title: data.seo.title,
     description: data.seo.description,

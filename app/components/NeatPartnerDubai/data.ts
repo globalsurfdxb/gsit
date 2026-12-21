@@ -17,8 +17,9 @@ export const seo = {
   title: "Neat Partner Dubai | Neat Video Conferencing | GS IT",
   description:
     "GS IT is a Neat partner in Dubai, supplying and installing Neat Bar, Board, Pad and Center for Teams, Zoom and Google Meet rooms across the UAE.",
-  image: `${IMG}/neat-bar-pro-hero.webp`,
-  imageAlt: "Neat Bar Pro in a meeting room",
+  // Share image: the page's mobile banner
+  image: `${IMG}/neat-partner-dubai-mob-banner.jpeg`,
+  imageAlt: "Neat logo on an office wall below a timber slat panel",
 };
 
 export const bannerData: FeatureItem = {
@@ -27,7 +28,7 @@ export const bannerData: FeatureItem = {
   highlightLast: 4,
   description:
     "GS IT is a Neat partner in Dubai. We supply, install and support Neat video bars, all-in-one boards, touch panels and Neat Center, so every room from a focus booth to the boardroom joins Teams, Zoom or Google Meet in one tap.",
-  backgroundImage: seo.image,
+  backgroundImage: `${IMG}/neat-partner-dubai-banner.webp`,
   mobbanner: seo.image,
   buttons: [
     { text: "Explore products", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#range" },
@@ -294,7 +295,7 @@ export const enquiryData: EnquiryTabsData = {
   note: "Clicked Enquire on a Neat family? The form is already filled in with what you picked.",
   page: "neat-partner-dubai",
   hidden: { source: "Neat partner page" },
-  image: `${IMG}/neat-bar-gen-2-room.webp`,
+  image: `${IMG}/neat-partner-dubai-cta-banner.webp`,
 };
 
 export const footNote =

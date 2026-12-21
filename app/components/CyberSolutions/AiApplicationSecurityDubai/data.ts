@@ -18,9 +18,9 @@ export const aiApplicationSecurity: CyberSolutionPage = {
     ogTitle: "AI Application Security in Dubai: Protect Chatbots, LLM Apps and AI Agents | GS IT",
     ogDescription: "Runtime protection for AI applications in Dubai. GS IT reviews your AI risks, recommends the right AI security platform, then deploys and tunes it.",
     image: "/assets/images/cyber-security/cyber-ai-app-security-og.jpg",
-    imageWidth: 1200,
-    imageHeight: 630,
-    imageAlt: "Company chatbot where an AI guardrail blocks a prompt injection attempt",
+    imageWidth: 920,
+    imageHeight: 765,
+    imageAlt: "Security analyst watching network monitoring and security event dashboards on two screens",
     twitterTitle: "AI Application Security in Dubai: Protect Chatbots, LLM Apps and AI Agents | GS IT",
     twitterDescription: "Runtime protection for AI applications in Dubai. GS IT reviews your AI risks, recommends the right AI security platform, then deploys and tunes it.",
   },
@@ -30,7 +30,7 @@ export const aiApplicationSecurity: CyberSolutionPage = {
     highlightLast: 3,
     description:
       "Put AI chatbots, assistants and agents to work without opening a new way in for attackers. GS IT assesses your AI applications in Dubai and the UAE, then deploys and tunes guardrails that can detect and block prompt injection and data leaks.",
-    keypoints: ["Detect and block prompt injection attempts", "Find and redact sensitive data in prompts and answers", "Limit which tools your AI agents can use"],
+   
     buttons: [
       { text: "Request an AI Security Consultation", href: QUOTE, outline: false },
       { text: `Call ${contactData.phone}`, href: contactData.phoneHref, outline: true, icon: "Phone" },
@@ -41,7 +41,8 @@ export const aiApplicationSecurity: CyberSolutionPage = {
       { value: "Runtime Guardrails", desc: "Prompts & responses" },
       { value: "Cloud or Gateway", desc: "Deployment options" },
     ],
-    image: { src: HERO, alt: "Company chatbot where an AI guardrail blocks a prompt injection attempt", width: 1856, height: 630 },
+    image: { src: HERO, alt: "Security analyst watching network monitoring and security event dashboards on two screens", width: 1856, height: 765 },
+    mobbanner: "/assets/images/cyber-security/cyber-ai-app-security-mob-banner.jpeg",
   },
   sections: [
     { type: "logos", label: "Trusted By", logos: CLIENT_LOGOS, small: true },
@@ -323,9 +324,10 @@ export const aiApplicationSecurity: CyberSolutionPage = {
         partnerLogo("sophos-logo.svg", "Sophos logo"),
         partnerLogo("palo-alto-networks-logo.png", "Palo Alto Networks logo"),
         partnerLogo("microsoft-logo.png", "Microsoft logo"),
-        partnerLogo("cisco-logo.svg", "Cisco logo"),
+        { ...partnerLogo("cisco-logo.svg", "Cisco logo"), className: "h-[30px] lg:h-[38px] 3xl:h-[44px] max-w-full object-contain mx-auto" }, // Cisco reads small at the shared height
         partnerLogo("cloudflare-logo.svg", "Cloudflare logo"),
       ],
+      logoClass: "h-[20px] lg:h-[26px] 3xl:h-[30px] max-w-full object-contain mx-auto", // wide wordmarks: shorter than the default logo strip
     },
     {
       id: "ai-solutions",
@@ -631,8 +633,8 @@ export const aiApplicationSecurity: CyberSolutionPage = {
       primaryImageOfPage: {
         "@type": "ImageObject",
         url: `${SITE}/assets/images/cyber-security/cyber-ai-app-security-og.jpg`,
-        width: 1200,
-        height: 630
+        width: 920,
+        height: 765
       },
       breadcrumb: {
         "@id": `${SITE}/ai-application-security-dubai#breadcrumb`

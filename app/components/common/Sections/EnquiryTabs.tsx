@@ -335,7 +335,7 @@ export default function EnquiryTabs({
             </h2>
             {dark.sub && <p className="text-18 !leading-[1.45] text-[#d3dcf0]">{dark.sub}</p>}
             {data.steps.length > 0 && (
-            <ol className="mt-2 grid list-none gap-2.5 p-0">
+            <ol className="mt-2 grid list-none gap-2.5 p-0 ">
               {data.steps.map((step, i) => (
                 <li key={i} className="grid grid-cols-[28px_1fr] items-start gap-3 text-[15.5px] leading-[1.45] text-[#d3dcf0]">
                   <b className="grid size-7 place-items-center rounded-lg bg-primary text-[13px] font-medium text-white">{i + 1}</b>
@@ -456,7 +456,7 @@ export default function EnquiryTabs({
               )}
               {data.stepsTitle && <h3 className="mt-2 text-16 font-medium text-[#111]">{data.stepsTitle}</h3>}
               {data.steps.length > 0 && (
-              <ol className="mt-2 grid list-none gap-2.5 p-0">
+              <ol className="mt-2 grid list-none gap-2.5 p-0 border-b border-[#ebebeb] pb-4">
                 {data.steps.map((step, i) => (
                   <li key={i} className="grid grid-cols-[28px_1fr] items-start gap-3 text-[15.5px] text-paragraph">
                     <b className="grid size-7 place-items-center rounded-lg bg-primary text-[13px] font-medium text-white">{i + 1}</b>

@@ -1,11 +1,11 @@
  import { contactData, portfolioData } from "../common/data";
 
 export const bannerData = {
-  tag: "WIRELESS PRESENTATION SYSTEM DUBAI, UAE · SINCE 2013",
+  tag: "Wireless Presentation System Dubai, UAE · Since 2013",
   heading: "Wireless Presentation System for Interactive Meetings in Dubai",
   highlightLast: 2,
   description:
-    "GS IT plans and installs wireless presentation systems for meeting rooms across Dubai and the UAE, so any laptop or phone connects to the display in a single step.",
+    "GS IT plans and installs wireless presentation systems for meeting rooms in Dubai and across the UAE, letting compatible laptops and phones share to the display in a single step.",
   backgroundImage: "/assets/images/wireless-presetation/Modern-meeting.png",
   backgroundImageAlt: "Wireless presentation system with laptop and meeting room display",
   mobbanner:
@@ -14,19 +14,28 @@ export const bannerData = {
   points: [
     {
       value: `${portfolioData.years}+ Years`,
-      desc: "Interactive Display Solutions Across Dubai & UAE",
+      desc: "Serving UAE Businesses",
     },
     { value: "4K Ultra HD", desc: "Wireless Content Sharing Support" },
-    { value: "One-Tap", desc: "Screen Sharing from Any Device" },
-    { value: "Clutter-Free", desc: "Setup for Every  Meeting Room" },
+    { value: "One-Tap", desc: "Screen Sharing" },
+    { value: "Clutter-Free", desc: "Meeting Room Setup" },
   ],
   buttons: [
     {
-      text: "Get a free site assessment",
+      text: "Explore our services",
       icon: "/assets/images/icons/fullarrow.svg",
       bgButton: "bg-primary",
       dark: true,
+      href: "#services", // the Our Services section
+      hideUrl: true,
+    },
+    {
+      text: "Book a site assessment",
+      icon: "/assets/images/icons/fullarrow.svg",
+      bgButton: "bg-white",
+      dark: false,
       href: "#contact", // the enquiry form section near the end of the page
+      hideUrl: true,
     },
   ],
 };
@@ -36,9 +45,9 @@ export const overviewData = {
   // Same scene in both photos, so one alt for desktop and phone
   backgroundImageAlt: "Laptop and wireless presentation button connected to a meeting room display",
   tag: "Overview",
-  heading: "Wireless Video Presentations: \n Simplifying Boardroom Collaborations ",
+  heading: "Wireless Presentation Systems: \n Simplifying Your Collaborations",
   highlightLast: 3,
-  description: [`A wireless presentation system allows users to share content from compatible laptops and mobile devices to a room display using a wireless receiver, native casting protocol or presentation button, without a wired video connection to the display. GS IT designs and installs these systems for businesses in Dubai and the UAE, choosing the setup that fits each room instead of a one-size approach.`,
+  description: [`A wireless presentation system allows users to share content from compatible laptops and mobile devices to a room display using a wireless receiver, native casting protocol or presentation button, without a wired video connection to the display. GS IT designs and installs these systems for businesses across the UAE, selecting the setup that fits each room's size and use.`,
    `Every project begins with an assessment of the room, the current display and the devices used in daily meetings. From there GS IT configures the network, tests the wireless presentation device and hands the room over ready for immediate use.`]
 
 };
@@ -46,7 +55,7 @@ export const servicesData = {
   tag: "Our Services",
   heading: "Optimizing \n Your Workplace Presentations",
   highlightLast: 3,
-  subhead: "Core installation and integration work behind every wireless presentation system for conference room and boardroom projects.",
+  subhead: "GS IT handles the installation and integration behind each wireless presentation system for conference room and boardroom projects.",
   servicesData : [
   {
     icon: "Wifi",
@@ -58,7 +67,7 @@ export const servicesData = {
   {
     icon: "Repeat",
     title: "Legacy Upgrades & Replacement",
-    description: "Replaces outdated hardware with current, better-supported equipment across the room.",
+    description: "Current, better-supported equipment replaces outdated hardware in the room.",
     href: "",
     featured: true,
   },
@@ -72,21 +81,21 @@ export const servicesData = {
   {
     icon: "HdmiPort",
     title: "Video Conferencing Platform Integration",
-    description: "Connects the system to whichever video calling platform your team already relies on daily.",
+    description: "Connects the system to the video conferencing platform your team already uses.",
     href: "",
     featured: true,
   },
   {
     icon: "/assets/images/icons/handpoint.svg",
     title: "Interactive Display & Touchback Setup",
-    description: "Wireless casting setup with interactive panels for on-screen annotation and full control.",
+    description: "Adds interactive panels to wireless casting for on-screen annotation and touch control.",
     href: "",
     featured: true,
   },
   {
     icon: "MonitorSmartphone",
     title: "Guest & BYOD Access Configuration",
-    description: "Lets visitors present from their own devices without joining the internal company network.",
+    description: "Lets visitors present from personal devices while keeping them off the company network.",
     href: "",
     featured: true,
   },
@@ -94,15 +103,15 @@ export const servicesData = {
 ]
 };
 export const installationData = {
-  tag: "Installation Workflow ",
-  heading: "Our Structured Wireless \n Presentation Deployment ",
+  tag: "Installation Workflow",
+  heading: "Our Structured Wireless \n Presentation Deployment",
   highlightLast: 2,
-  subhead: "This step-by-step deployment process ensures your meeting rooms get secure, hassle-free casting capabilities.",
+  subhead: "A structured deployment gives your meeting rooms secure, hassle-free casting with minimal disruption to daily work.",
  data: [
   {
     "number": "01",
     "title": "Site Assessment",
-    "description": "Clear deployment plans backed by room layout, network stability, and AV gear audits."
+    "description": "Audits the room layout, network stability and existing AV equipment to produce a clear deployment plan."
   },
    {
     "number": "02",
@@ -112,97 +121,97 @@ export const installationData = {
    {
     "number": "03",
     "title": "Procurement & Configuration",
-    "description": "Sources the required hardware and pre-configure network security policies upfront."
+    "description": "Sources the required hardware and pre-configures network security policies."
   },
    {
     "number": "04",
     "title": "Installation",
-    "description": "Our team mounts the receivers, hides cabling, and connects your existing displays."
+    "description": "Our team mounts the receivers, hides cabling and connects your existing displays."
   },
    {
     "number": "05",
     "title": "Testing",
-    "description": "We test multi-device casting, signal strength, and guest access across the room."
+    "description": "Engineers test multi-device casting, signal strength and guest access across the room."
   },
    {
     "number": "06",
     "title": "Handover & Training",
-    "description": "Your team gets a quick walkthrough of daily operations before our team wraps up."
+    "description": "Your team receives a hands-on walkthrough of daily operation before handover."
   },
 ],
 };
 export const featuresData = {
 
   tag: "Features",
-  heading: "Built-In Standards  \n Supporting Your Presentations",
+  heading: "Built-In Standards \n Supporting Your Presentations",
   highlightLast: 3,
   subhead:
-    "Core capabilities built into the wireless presentation systems GS IT deploys across the UAE.",
+    "The wireless presentation systems GS IT deploys across the UAE combine high-quality content sharing, secure connections and support for hybrid meetings.",
 items:[
   {
     id: "ptz-cameras",
     title: "Multi-Device Compatibility",
-    description:"Cast instantly from any Windows laptop, Apple MacBook, phone, or tablet.",
+    description:"Share content from compatible Windows and macOS laptops, phones or tablets.",
     image: "/assets/images/wireless-presetation/features1.jpeg",
   },
   {
     id: "ptz-cameras",
     title: "4K Ultra HD Resolution",
-    description:"Delivers sharp high-resolution output for detailed slides and video playback.",
+    description:"Supports up to 4K output on compatible displays for detailed slides and wireless video presentations.",
     image: "/assets/images/wireless-presetation/features2.jpeg",
   },
   {
     id: "ptz-cameras",
     title: "BYOM Support",
-    description:"Wirelessly link your laptop to the in-room camera and mic for hybrid calls.",
+    description:"Links your laptop wirelessly to the in-room camera and microphone for hybrid calls.",
     image: "/assets/images/wireless-presetation/features3.jpeg",
   },
   {
     id: "ptz-cameras",
     title: "Cloud Content Access",
-    description:"Open presentations directly from your cloud files without any local saving.",
+    description:"Open presentations from cloud storage on supported systems, without saving files locally.",
     image: "/assets/images/wireless-presetation/features4.jpeg",
   },
   {
     id: "ptz-cameras",
     title: "Encrypted Connections",
-    description:"Secure network encryption protects all active casting streams from end to end.",
+    description:"Encrypted casting on supported systems helps protect shared content on the network.",
     image: "/assets/images/wireless-presetation/features5.jpeg",
   },
   {
     id: "ptz-cameras",
     title: "Touch & Annotation Support",
-    description:"Markup slides or control apps directly from the interactive boardroom screen.",
+    description:"Mark up slides or control apps directly from the interactive display.",
     image: "/assets/images/wireless-presetation/features6.jpeg",
   },
 ]
   };
 export const makingswichData = {
-  tag: "MAKING THE SWITCH",
-  heading: "Wireless vs Wired Presentation Setups ",
+  tag: "Making the Switch",
+  heading: "Wireless vs Wired Presentation Setups",
   highlightLast: 0,
   highlight_first:true,
-  subhead: "What changes in daily use when a room moves from a wired setup to a wireless presentation system.",
+  subhead: "Moving a room from a wired setup to a wireless presentation system improves meeting start-up, guest sharing and layout flexibility in daily use.",
   headers : {
     scenario: "Consideration",
     without: "Wired Setup",
-    with: "Wireless Presentation System ",
+    with: "Wireless Presentation System",
   },
    table: [
   {
     scenario: "Device Connection",
     without: "Needs the matching cable or adapter for each device before anyone can present.",
-    with: "Any laptop or phone connects to the display without a physical cable."
+    with: "Compatible laptops and phones share to the display without a cable."
   },
   {
     scenario: "Number of Presenters",
-    without: "Only one device can stay connected to the display at a time.",
+    without: "Presenters usually take turns at a single cable or input.",
     with: "Several presenters can connect and switch the shared screen quickly."
   },
   {
     scenario: "Cable Management",
-    without: "Cable runs sit under or across the meeting table and need regular tidying.",
-    with: "The meeting table and floor stay clear with no cables to route."
+    without: "Cable runs pass under or across the meeting table and need regular tidying.",
+    with: "Presenters no longer need cables at the table."
   },
   {
     scenario: "Guest Access",
@@ -217,14 +226,14 @@ export const makingswichData = {
   {
     scenario: "Room Flexibility",
     without: "Moving the display or table means re-running or extending cable runs.",
-    with: "The room layout can change without touching any physical wiring."
+    with: "The table layout can change without re-running presenter cables."
   },
 ]
 };
 
 export const partnersHeaderData = {
-  tag: "Technology Partnership",
-  heading: "Trusted Brands.  \n Proven Technology ",
+  tag: "Brands We Deploy",
+  heading: "Leading Brands, \n Proven Technology",
   highlightLast: 3 ,
 }
   export const partnerslogoData= [
@@ -238,13 +247,13 @@ export const partnersHeaderData = {
 
 export const whygsData = {
   tag: "Why Choose Us",
-  heading: "What We Bring to \n Every Deployment ",
+  heading: "What We Bring to \n Every Deployment",
   highlightLast: 2,
-  subhead: "GS IT's approach to wireless presentation system projects across Dubai and the UAE.",
+  subhead: "GS IT brings local engineers, independent hardware advice and ongoing support to each wireless presentation system project in Dubai and the UAE.",
   whygs:[
   {
     "title": "Room- \n First Design",
-    "description": "Device and configurations match the room layout and daily team casting behaviors.",
+    "description": "Device choice and settings follow the room layout and the way your team presents.",
     "url":""
   },
   {
@@ -259,17 +268,17 @@ export const whygsData = {
   },
   {
     "title": "Full Integration \n Handling",
-    "description": "Wireless setups connect smoothly into current office screens and audio equipment.",
+    "description": "GS IT connects wireless systems to your existing office displays and audio equipment.",
     "url":""
   },
   {
-    "title": "Trained \n Handover",
-    "description": "Every team receives detailed walkthroughs from GS IT to run the device confidently.",
+    "title": "Training & \n Renewal Management",
+    "description": "We train your team at handover and track license and warranty dates for renewals on time.",
     "url":""
   },
   {
     "title": "AMC-Backed \n Continuity",
-    "description": "Ongoing support stays available through an AMC for organizations that want it in place.",
+    "description": "Ongoing maintenance and support are available through an AV AMC for organizations that need it.",
     "url":""
   },
 ]
@@ -279,20 +288,25 @@ export const whygsData = {
 export const recomData = {
     backgroundImage: "/assets/images/wireless-presetation/cta.jpeg",
   mobbanner: "/assets/images/wireless-presetation/mobcta.jpg",
-  tag: "",
-  heading: "Ready for hassle-free wireless \n boardroom casting? ",
+  tag: "Get Started",
+  heading: "Ready for Hassle-Free Wireless \n Boardroom Casting?",
     highlightLast: 7,
   description: "Connect with us to design and configure a reliable wireless presentation setup for your workplace.",
 
   cta: `Call ${contactData.phone}`,
   ctaHref: contactData.phoneHref,
   ctaOutline: true, // white button
-  points:['Free Room Walkthrough','Room-Specific System','Clear Scope Before Installation','Fast Deployment Timeline'  ],
+  ctaIcon: "Phone",
+  // Email button beside the call button
+  secondaryCta: contactData.email,
+  secondaryCtaHref: contactData.emailHref,
+  secondaryCtaIcon: "Mail",
+  points:['Free room walkthrough','Room-specific system','Clear scope before installation','Agreed deployment timeline'],
   // General enquiry form beside this section
   form: {
-    title: "Request a Call Back",
+    title: "Request a callback",
     subtitle: "Let's discuss your wireless presentation project",
-    submitText: "Request Call Back",
+    submitText: "Submit request",
     fields: [
       { name: "name", label: "Name", type: "text" as const, required: true, autoComplete: "name", half: true },
       { name: "company", label: "Company name", type: "text" as const, autoComplete: "organization", half: true },
@@ -305,12 +319,12 @@ export const recomData = {
 
 export const faqHeaderData = {
   tag: "FAQs",
-  heading: "Common Questions on Wireless \n Presentation Systems  ",
+  heading: "Common Questions on Wireless \n Presentation Systems",
   highlightLast:7,
  faqData : [
   {
-    question: "Does a wireless presentation system for conference room use need its own dedicated network? ",
-    answer: "A dedicated network is not always required, though many offices choose to isolate wireless presentation traffic for stability and security. GS IT confirms this during the network configuration stage of each installation.",
+    question: "Does a wireless presentation system for conference room use need its own dedicated network?",
+    answer: "A dedicated network is not always required, though many offices choose to isolate wireless presentation traffic for stability and security. GS IT confirms the right network configuration during the site assessment, before any hardware is ordered.",
     links: [{ text: "network configuration", href: "/network-solutions" }],
   },
   {
@@ -318,20 +332,20 @@ export const faqHeaderData = {
     answer: "A wired HDMI adapter connects a device to a display through a physical cable. A wireless presentation system shares content wirelessly through a compatible receiver, casting protocol or presentation button. Guest access, encryption and multi-user sharing depend on the selected system.",
   },
   {
-    question: "How many presenters can connect to a meeting room wireless presentation system at once? ",
-    answer: "The number of connected and simultaneously presenting devices depends on the selected hardware, software and configuration. GS IT assesses presenter count during site assessment and recommends a system that meets your requirements.",
+    question: "How many presenters can connect to a meeting room wireless presentation system at once?",
+    answer: "Capacity varies by model and licensing, with some meeting room wireless presentation systems showing one source at a time and others several side by side. GS IT matches the system to your presenter count during the site assessment.",
   },
   {
     question: "Is a 4K wireless presentation system necessary for a small huddle room?",
     answer: "4K is not always necessary for a small huddle room. GS IT recommends the resolution based on screen size, viewing distance, content type and the capabilities of the display and presentation system.",
   },
   {
-    question: "What is a wireless interactive presentation solution and when would a training room need one? ",
-    answer: "A wireless interactive presentation solution adds touchback and annotation to standard screen casting on supported systems. Training rooms and design teams benefit from compatible interactive displays that allow presenters to annotate shared content directly.",
+    question: "What is a wireless interactive presentation solution and when would a training room need one?",
+    answer: "A wireless interactive presentation solution adds touchback and annotation to standard screen casting on supported systems. A training room benefits when trainers need to write on shared slides, highlight details or let participants contribute from their own devices, using compatible interactive displays.",
     links: [{ text: "interactive displays", href: "/interactive-display-solutions" }],
   },
   {
-    question: "Will conference room presentation systems work without replacing our existing display? ",
+    question: "Will conference room presentation systems work without replacing our existing display?",
     answer: "In most cases, a compatible receiver can be added to an existing display or projector using an available HDMI input. GS IT checks input compatibility, supported resolution and system requirements before recommending replacement.",
   },
   {
@@ -343,12 +357,12 @@ export const faqHeaderData = {
     answer: "Yes, guest presentation can be configured on supported systems through a guest network, a presentation button or another approved sharing method. GS IT checks your security requirements and network setup before installation.",
   },
   {
-    question: "How do I know which is the best wireless presentation system for my office? ",
-    answer: "The best wireless presentation system for your office depends on room size, presenter count and the video conferencing platforms your team already uses. GS IT recommends a specific setup after reviewing these requirements during a site assessment.",
+    question: "How do I know which is the best wireless presentation system for my office?",
+    answer: "Room size, presenter count and your video conferencing platforms decide the best wireless presentation system for your office. GS IT compares suitable options during a site assessment and explains the trade-offs before you choose.",
   },
   {
     question: "Do you provide wireless presentation solutions in Dubai for older office buildings?",
-    answer: "Yes, GS IT provides wireless presentation solutions in Dubai for buildings of any age, including those with older network infrastructure. Older sites sometimes need a network upgrade alongside the casting system to run reliably.",
+    answer: "Yes, GS IT provides wireless presentation solutions in Dubai for older office buildings, including those with dated network infrastructure. Older sites sometimes need a network upgrade alongside the casting system to run reliably.",
   }
 
 ]
@@ -359,9 +373,9 @@ export const faqHeaderData = {
 export const checklistData = {
 
      tag: "Pre-Installation Checklist",
-    heading: "What to Check \n Before Choosing a System ",
+    heading: "What to Check \n Before Choosing a System",
     highlightLast: 4,
-    subhead: "Our team at GS IT reviews these practical factors to keep your deployment efficient.",
+    subhead: "GS IT reviews the practical factors that shape a reliable, easy-to-use wireless presentation deployment.",
 
 
       checklistItems: [
@@ -377,7 +391,7 @@ export const checklistData = {
           icon: "ImageUpscale",
           title: "Room Size & Screen Distance",
           description:
-            "Large spaces require high resolution, so text remains readable from the back row.",
+            "Larger rooms and longer viewing distances call for a system that streams sharp, high-resolution content.",
         },
         {
           id: "presenters",
@@ -385,7 +399,7 @@ export const checklistData = {
           icon: "Users",
           title: "Number of Simultaneous Presenters",
           description:
-            "Some teams need two or three people casting together rather than one at a time.",
+            "Some teams need two or three people sharing at once, side by side on screen.",
         },
         {
           id: "network",
@@ -393,7 +407,7 @@ export const checklistData = {
           icon: "Network",
           title: "Existing Network Capacity",
           description:
-            "Your business network must comfortably support heavy wireless casting loads.",
+            "Network-based systems need enough capacity to carry wireless casting traffic alongside daily office use.",
         },
         {
           id: "compatibility",
@@ -409,7 +423,7 @@ export const checklistData = {
           icon: "UsersRound",
           title: "Ease of Use for Non-Technical Staff",
           description:
-            "A system only helps the room if every presenter can operate it without guidance.",
+            "A system adds value when presenters can start sharing without help from IT.",
         },
         {
           id: "future-growth",
@@ -417,7 +431,7 @@ export const checklistData = {
           icon: "TrendingUp",
           title: "Room for Future Growth",
           description:
-            "Invest in expandable hardware that easily adapts to future headcount scaling needs.",
+            "A system that supports extra rooms, buttons and licenses can grow with your team.",
         },
         {
           id: "image-2",

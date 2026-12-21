@@ -56,11 +56,11 @@ function Block({ s }: { s: Section }) {
       return <Related s={s} />;
     case "callback":
       return (
-        <div id={s.id} className="scroll-mt-8" style={{ "--cta-ratio": s.imageRatio } as React.CSSProperties}>
+        <div id={s.id} className="scroll-mt-8" style={{ "--cta-ratio": s.mobileImage ? (s.mobileImageRatio ?? s.imageRatio) : s.imageRatio } as React.CSSProperties}>
           <FooterCtaWithForm
             data={{
               backgroundImage: s.image,
-              mobbanner: s.image,
+              mobbanner: s.mobileImage ?? s.image,
               tag: "",
               heading: s.heading,
               highlightLast: s.highlightLast,
@@ -102,7 +102,7 @@ export default function ElvService({ page }: { page: ElvPage }) {
           description: h.description,
           backgroundImage: h.image.src,
           backgroundImageAlt: h.image.alt,
-          mobbanner: h.image.src,
+          mobbanner: h.mobileImage ?? h.image.src,
           buttons: h.buttons.map((b) => ({
             text: b.text,
             href: b.href,

@@ -23,7 +23,10 @@ export const metadata: Metadata = {
         images: [
             {
                 url: ogImage,
-                alt: "GS IT Immersive Room Solutions and Interactive AV Technology in Dubai",
+                type: "image/jpeg",
+                width: 920,
+                height: 765,
+                alt: "Three people standing before a purple-lit waterfall projection in an immersive room",
             },
         ],
     },
@@ -32,7 +35,7 @@ export const metadata: Metadata = {
         title: "Immersive Room Solutions in Dubai | GS IT",
         description:
             "Create engaging and interactive environments with immersive room solutions from GS IT. We provide advanced audio visual technologies, interactive displays, projection systems and integrated AV solutions for businesses in Dubai.",
-        images: [ogImage],
+        images: [{ url: ogImage, type: "image/jpeg", width: 920, height: 765, alt: "Three people standing before a purple-lit waterfall projection in an immersive room" }],
     },
 };
 
