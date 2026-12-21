@@ -1,4 +1,5 @@
 import Link from "next/link";
+import HashButton from "@/app/components/common/HashButton";
 import SectionHeader from "@/app/components/common/Heading/SectionHeader";
 import CustomButton from "@/app/components/common/CustomButton";
 import SvgIcon from "@/app/components/common/Sections/SvgIcon";
@@ -10,7 +11,7 @@ export interface WayItem {
   title: string;
   text: string;
   points: string[];
-  link?: { text: string; href: string };
+  link?: { text: string; href: string; hideUrl?: boolean }; // hideUrl: same-page href ("#…") as a button, so no address shows on hover
 }
 
 export interface WaysDataType {
@@ -50,8 +51,8 @@ export default function WaysCards({ data, variant, subtitleClass }: Props) {
                 <span className={`text-[13px] font-medium uppercase tracking-[0.06em] ${way.dark ? "text-white" : "text-primary"}`}>{way.kicker}</span>
               )}
               <h3 className={`text-[22px] font-medium leading-[1.3] tracking-[-0.03em] ${way.dark ? "text-white" : "text-[#111]"}`}>{way.title}</h3>
-              <p className={`text-16 ${way.dark ? "text-white/80" : "text-paragraph"}`}>{way.text}</p>
-              <ul className="mt-1 grid list-none gap-2 p-0 text-16">
+              <p className={`text-18 ${way.dark ? "text-white/80" : "text-paragraph"}`}>{way.text}</p>
+              <ul className="mt-1 grid list-none gap-2 p-0 text-18">
                 {way.points.map((pt) => (
                   <li key={pt} className={`grid grid-cols-[14px_1fr] gap-2.5 ${way.dark ? "text-white/80" : "text-paragraph"}`}>
                     <i aria-hidden="true" className={`mt-[9px] size-1.5 ${way.dark ? "bg-white" : "bg-primary"}`} />
@@ -59,11 +60,16 @@ export default function WaysCards({ data, variant, subtitleClass }: Props) {
                   </li>
                 ))}
               </ul>
-              {way.link && (
-                <Link href={way.link.href} className={`mt-auto pt-2 text-[14.5px] font-medium hover:underline ${way.dark ? "text-white" : "text-primary"}`}>
-                  {way.link.text}
-                </Link>
-              )}
+              {way.link &&
+                (way.link.hideUrl && way.link.href.startsWith("#") ? (
+                  <HashButton href={way.link.href} className={`mt-auto pt-2 text-16 font-medium hover:underline ${way.dark ? "text-white" : "text-primary"}`}>
+                    {way.link.text}
+                  </HashButton>
+                ) : (
+                  <Link href={way.link.href} className={`mt-auto pt-2 text-16 font-medium hover:underline ${way.dark ? "text-white" : "text-primary"}`}>
+                    {way.link.text}
+                  </Link>
+                ))}
             </article>
           ))}
         </div>
