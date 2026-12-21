@@ -9,7 +9,7 @@ const TITLE = "Managed IT Services in Dubai | Fully Managed IT | GS IT";
 const DESCRIPTION =
   "Managed IT services in Dubai from GS IT: 24/7 monitoring, managed security, cloud and a vCIO under one SLA. 14+ years in the UAE. Book a free assessment.";
 const HERO_ALT = "Managed IT services team in Dubai reviewing an office IT and network plan";
-const ROBOTS = "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1";
+const ROBOTS = "";
 
 const FAQS = [
   {
