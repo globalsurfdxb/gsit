@@ -325,7 +325,7 @@ export const webApplicationFirewall: CyberSolutionPage = {
           items: [
             {
               logo: partnerLogo("fortinet-logo.svg", "Fortinet logo"),
-              partner: "Authorized Partner",
+              partner: "Partner",
               title: "Fortinet FortiWeb",
               text: { text: "A dedicated WAF and API protection product from Fortinet." },
               rows: [
@@ -337,7 +337,7 @@ export const webApplicationFirewall: CyberSolutionPage = {
             },
             {
               logo: partnerLogo("fortinet-logo.svg", "Fortinet logo"),
-              partner: "Authorized Partner",
+              partner: "Partner",
               title: "Fortinet FortiAppSec Cloud",
               text: { text: "Fortinet’s cloud application security platform, previously FortiWeb Cloud." },
               rows: [
@@ -349,7 +349,7 @@ export const webApplicationFirewall: CyberSolutionPage = {
             },
             {
               logo: partnerLogo("sophos-logo.svg", "Sophos logo"),
-              partner: "Authorized Partner",
+              partner: "Partner",
               title: "Sophos Web Server Protection",
               text: { text: "A WAF capability built into Sophos Firewall, not a standalone WAF product." },
               rows: [
