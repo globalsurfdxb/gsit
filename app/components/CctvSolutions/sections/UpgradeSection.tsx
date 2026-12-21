@@ -7,7 +7,7 @@ export interface UpgradeData {
   heading: string;
   highlightLast: number;
   subhead: string;
-  button: { text: string; href: string };
+  button: { text: string; href: string; shortText?: string };
   steps: { title: string; description: string }[];
 }
 
@@ -23,7 +23,7 @@ export default function UpgradeSection({ data }: { data: UpgradeData }) {
           </div>
           <p className="mt-4 max-w-[64ch] text-18 text-paragraph lg:mt-6.5">{data.subhead}</p>
           <div className="mt-6 lg:mt-8">
-            <CustomButton text={data.button.text} href={data.button.href} icon="ArrowRight" bgButton="bg-white" />
+            <CustomButton text={data.button.text} shortText={data.button.shortText} href={data.button.href} hideUrl icon="ArrowRight" bgButton="bg-white" />
           </div>
         </div>
 

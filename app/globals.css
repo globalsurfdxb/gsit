@@ -498,6 +498,26 @@ body {
   -ms-overflow-style: none; /* IE and Edge */
   scrollbar-width: none; /* Firefox */
 }
+/* Very thin scrollbar for dropdown lists (FormSelect), so users can see a long list scrolls.
+ Overrides the site-wide ::-webkit-scrollbar { display: none } above. */
+.thin-scroll::-webkit-scrollbar {
+  display: block;
+  width: 3px;
+}
+.thin-scroll::-webkit-scrollbar-track {
+  background: transparent;
+  margin: 8px 0;
+}
+.thin-scroll::-webkit-scrollbar-thumb {
+  background: #c3d2e8;
+  border-radius: 9999px;
+}
+@supports not selector(::-webkit-scrollbar) {
+  .thin-scroll {
+    scrollbar-width: thin; /* Firefox */
+    scrollbar-color: #c3d2e8 transparent;
+  }
+}
 .scrollbar-hide::-webkit-scrollbar {
   display: none; /* Chrome, Safari, Opera */
 }
