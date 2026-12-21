@@ -12,7 +12,8 @@
         "icon": "ArrowRight",
         "bgButton": "bg-primary",
         "dark": true,
-        "href": "#contact"
+        "href": "#contact",
+        "hideUrl": true
       },
       {
         "text": "Call {phone}",
@@ -103,6 +104,7 @@
         "note": "Central VMS for the security room, with access by role for facilities and management.",
         "button": {
           "text": "Explore commercial building CCTV",
+          "shortText": "Explore commercial CCTV",
           "href": "#contact"
         },
         "image": "/assets/images/cctv-solutions/environments/cctv-commercial.webp",
@@ -645,6 +647,7 @@
     "subhead": "Hotels, hospitals, malls, warehouses and other regulated sites in Dubai need SIRA-compliant CCTV. Our SIRA page covers who needs approval, the process from SPC to NOC, and the technical standards.",
     "button": {
       "text": "SIRA approved CCTV company in Dubai",
+      "shortText": "SIRA approved CCTV",
       "href": "#contact"
     }
   },
@@ -655,6 +658,7 @@
     "subhead": "You do not always need to start again. We assess your current system and replace only what falls short, so the budget goes where it changes the result.",
     "button": {
       "text": "Request an upgrade assessment",
+      "shortText": "Upgrade assessment",
       "href": "#contact"
     },
     "steps": [
@@ -877,6 +881,7 @@
       "description": "Starts at handover, alongside the warranty. Preventive visits, firmware updates, cleaning and repairs under one annual contract, with a 10-minute remote response on critical issues.",
       "button": {
         "text": "View CCTV AMC services",
+        "shortText": "View CCTV AMC",
         "href": "/cctv-installation-and-maintenance"
       }
     }

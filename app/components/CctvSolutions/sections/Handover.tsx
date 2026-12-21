@@ -9,7 +9,7 @@ export interface HandoverData {
   subhead: string;
   tested: { title: string; items: string[] };
   deliverables: { title: string; description: string }[];
-  amc: { title: string; description: string; button: { text: string; href: string } };
+  amc: { title: string; description: string; button: { text: string; href: string; shortText?: string } };
 }
 
 // "Handover": what is tested with the client, what they receive, and the CCTV AMC card.
@@ -56,7 +56,7 @@ export default function Handover({ data }: { data: HandoverData }) {
             <h3 className="text-24 tracking-[-3%]">{amc.title}</h3>
             <p className="mt-3 text-18 text-white/90 lg:mt-4">{amc.description}</p>
             <div className="mt-5 lg:mt-6">
-              <CustomButton text={amc.button.text} href={amc.button.href} icon="ArrowRight" bgButton="bg-white" className="!border-white" />
+              <CustomButton text={amc.button.text} shortText={amc.button.shortText} href={amc.button.href} icon="ArrowRight" bgButton="bg-white" className="!border-white" />
             </div>
           </div>
         </div>

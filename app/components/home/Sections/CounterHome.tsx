@@ -33,12 +33,13 @@ import Profile from "@/app/components/common/Profile";
   return (
      <section className="bg-white rounded-2xl">
       <div className="container">
-    <div ref={ref} className="grid grid-cols-2 xl:grid-cols-4 gap-0 xl:gap-6 py-4 md:py-6.5 xl:py-8">
+    <div ref={ref} className="grid grid-cols-[1fr_1fr] xl:grid-cols-4 gap-0 xl:gap-6 py-4 md:py-6.5 xl:py-8">
       {data.map((stat, i) => (
         // <CounterCard key={i} {...stat} startTime={startTime} />
         <Profile
           key={i}
           {...stat}
+          evenStart12
         />
       ))}
     </div>

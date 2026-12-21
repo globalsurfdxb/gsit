@@ -11,8 +11,8 @@ import { contactData } from "@/app/components/common/data";
 import CustomButton from "@/app/components/common/CustomButton";
 import { submitFormElement } from "@/app/lib/form-submissions";
 import SendingText from "@/app/components/common/forms/SendingText";
-import FormSelect from "@/app/components/common/forms/FormSelect";
 import { fieldErrorsFrom, type FormFieldErrors } from "@/app/lib/form-validation";
+import FormSelect from "@/app/components/common/forms/FormSelect";
 
 export interface CtaData {
   tag: string;
@@ -27,6 +27,7 @@ export interface CtaData {
     sub: string;
     serviceLabel: string;
     servicePlaceholder: string;
+    serviceDefault?: string; // sent as the Service when the visitor leaves it empty
     services: string[];
     serviceHelp: string;
     messageLabel: string;
@@ -64,6 +65,9 @@ export default function Cta({ data }: { data: CtaData }) {
     setStatus("sending");
     setErrors({});
     setErrorMessage("");
+    // Service is optional: when left empty, send the default answer ("Not sure yet") instead
+    const service = el.elements.namedItem("Service");
+    if (form.serviceDefault && service instanceof HTMLSelectElement && !service.value) service.value = form.serviceDefault;
     try {
       await submitFormElement(el, { category: "general_enquiry", formKey: "home_enquiry" });
       el.reset();
@@ -157,15 +161,15 @@ export default function Cta({ data }: { data: CtaData }) {
                   {field("email", "EmailId", "Work Email", "email", "your email address", "email")}
                   {field("phone", "Phone", "Phone", "tel", "+971", "tel")}
 
+                  {/* Service: optional dropdown that scrolls normally and never locks the page */}
                   <div className="flex flex-col gap-1.5 sm:col-span-2">
                     <label htmlFor="hc-service" className={label}>
                       {form.serviceLabel}
-                      <RequiredMark />
                     </label>
                     <FormSelect
                       id="hc-service"
                       name="Service"
-                      required
+                      clearable
                       placeholder={form.servicePlaceholder}
                       options={form.services}
                       describedBy="hc-service-help"
