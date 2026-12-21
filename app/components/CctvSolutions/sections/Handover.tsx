@@ -47,7 +47,7 @@ export default function Handover({ data }: { data: HandoverData }) {
         </div>
 
         {/* Row 2: deliverables across the full width */}
-        <ul className="mt-8 grid grid-cols-1 gap-x-8 gap-y-4 border-t border-[#EDEDED] pt-8 sm:grid-cols-2 lg:mt-10 lg:grid-cols-3 lg:gap-x-12 lg:gap-y-6 lg:pt-10">
+        <ul className="mt-10 grid grid-cols-1 gap-x-8 gap-y-4 sm:grid-cols-2 md:mt-14 lg:mt-20 lg:grid-cols-3 lg:gap-x-12 lg:gap-y-6">
           {data.deliverables.map((d) => (
             <li key={d.title} className="flex items-start gap-3 text-18 text-paragraph">
               <span className="mt-[3px] flex size-5 shrink-0 items-center justify-center rounded-full bg-primary 3xl:mt-1">

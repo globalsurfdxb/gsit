@@ -141,11 +141,8 @@ export default function FooterCtaWithForm({
   extraAfterPoints = false,
   plain = false,
   floatingErrors = false,
-<<<<<<< HEAD
   mobileImageFade = false,
-=======
   customSubmit = false,
->>>>>>> a555d57534b7e8193daeeefe75f4470a594b466a
 }: ctaProps) {
   const [isMobile, setIsMobile] = useState(false);
   const fields = form ? form.fields ?? defaultFields(form.userOptions) : [];

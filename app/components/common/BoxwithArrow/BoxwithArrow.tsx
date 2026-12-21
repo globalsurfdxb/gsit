@@ -31,8 +31,9 @@ interface BoxwithArrowProps {
   titleMargin?:number
   iconLeft?: boolean
   href?: string;
+  cardTitleAs?: "h3" | "h4"; // tag of each card title (default h3)
 }
-export default function BoxwithArrow({ SectionHeaderData, redtheme = false ,arrow ,gridcount=3, bg, iconbg,titleMargin, iconLeft}: BoxwithArrowProps) {  
+export default function BoxwithArrow({ SectionHeaderData, redtheme = false ,arrow ,gridcount=3, bg, iconbg,titleMargin, iconLeft, cardTitleAs}: BoxwithArrowProps) {
 
   const [hoveredIndex, setHoveredIndex] = useState<number>(0);
   return (
@@ -56,6 +57,7 @@ export default function BoxwithArrow({ SectionHeaderData, redtheme = false ,arro
           iconbg={iconbg}
           titleMargin={titleMargin}
           iconLeft={iconLeft}
+          titleAs={cardTitleAs}
           href={service.href}
         />
         </Fragment>
