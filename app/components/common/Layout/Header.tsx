@@ -208,7 +208,7 @@ export default function Header() {
                     <Link href="/" className="flex-shrink-0">
                       <Image
                         src={headerData.logo}
-                        alt="GS.IT"
+                        alt="GS IT"
                         width={150}
                         height={45}
                         className="h-[20px] w-[66px] lg:h-[30px] lg:w-[110px] xl:h-[45px] xl:w-[150px] object-contain"
