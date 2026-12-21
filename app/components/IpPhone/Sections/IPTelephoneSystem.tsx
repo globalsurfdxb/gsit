@@ -1,7 +1,8 @@
 "use client";
 
 import { useRef, useState } from "react";
-import Image from "next/image"; 
+import Image from "next/image";
+import { ArrowRight } from "lucide-react";
 import SectionHeader from "@/app/components/common/Heading/SectionHeader"; 
 
 interface IPTelephoneItem {
@@ -57,12 +58,14 @@ export default function IPTelephoneSystem({ data ,variant, subtitleClass}: IPTel
             {data.items.map((item) => {
               const isActive = item.id === activeId;
               return (
-                <div key={item.id} className={`border-b ${isActive ? 'border-primary' : 'border-[#d3d3d3]'} transition-all duration-300  cursor-pointer  p-4 3xl:p-6 mb-2 3xl:mb-4 3xl:mb-6 last:mb-0`} 
+                <div key={item.id} className={`group border-b ${isActive ? 'border-primary lg:bg-[#f5f8fe]' : 'border-[#d3d3d3] lg:hover:bg-[#fafbfd]'} transition-all duration-300 cursor-pointer rounded-t-xl p-4 3xl:p-6 mb-2 3xl:mb-4 3xl:mb-6 last:mb-0`} 
                     onClick={() => handleToggle(item.id)}>
                   <button
                     type="button"
-                    className="cursor-pointer w-full text-left pb-4 3xl:pb-10.5"
+                    aria-pressed={isActive}
+                    className="cursor-pointer w-full text-left pb-4 3xl:pb-10.5 flex items-start justify-between gap-4"
                   >
+                    <span className="min-w-0">
                     <span
                       className={`block text-16 font-medium tracking-[-3%] transition-colors duration-300 ${
                         isActive ? "text-primary" : "text-[#AEAEAE]"
@@ -74,6 +77,18 @@ export default function IPTelephoneSystem({ data ,variant, subtitleClass}: IPTel
                       className={`block text-27-medium mt-2 transition-colors duration-300 text-paragraph`}
                     >
                       {item.component}
+                    </span>
+                    </span>
+                    {/* Desktop: the arrow points at the photo this item shows on the right */}
+                    <span
+                      aria-hidden="true"
+                      className={`mt-1 hidden size-10 shrink-0 place-items-center rounded-full border transition-all duration-300 lg:grid ${
+                        isActive
+                          ? "border-primary bg-primary text-white"
+                          : "border-[#d3d3d3] text-[#AEAEAE] group-hover:border-primary group-hover:text-primary group-hover:translate-x-1"
+                      }`}
+                    >
+                      <ArrowRight className="size-5" strokeWidth={1.5} />
                     </span>
                   </button>
 
