@@ -20,7 +20,6 @@ const NAVY = "text-[#1a2e6e]";
 export default function ServiceTabs({ id, data, variant, subtitleClass }: Props) {
   const [active, setActive] = useState(0);
   const tabRefs = useRef<(HTMLButtonElement | null)[]>([]);
-  const cat = data.categories[active];
   const num = (i: number) => String(i + 1).padStart(2, "0");
 
   // Arrow keys move between tabs (up/down in the column, left/right in the row); Home/End jump to the ends
@@ -51,9 +50,10 @@ export default function ServiceTabs({ id, data, variant, subtitleClass }: Props)
           >
             {data.categories.map((c, i) => {
               const on = i === active;
+              // The tab is the category's heading (h3); display: contents keeps the button as the row/column item
               return (
+                <h3 key={c.id} className="contents">
                 <button
-                  key={c.id}
                   ref={(el) => {
                     tabRefs.current[i] = el;
                   }}
@@ -72,6 +72,7 @@ export default function ServiceTabs({ id, data, variant, subtitleClass }: Props)
                   <span className={`hidden text-[14px] tabular-nums transition-colors min-[1100px]:inline ${on ? "text-white" : "text-primary"}`}>{num(i)}</span>
                   <span className={`text-[clamp(17px,1.3vw,20px)] transition-colors ${on ? "text-white" : NAVY}`}>{c.name}</span>
                 </button>
+                </h3>
               );
             })}
             <p className="hidden px-1 pt-3 text-[14px] leading-normal text-paragraph min-[1100px]:block">
@@ -83,9 +84,12 @@ export default function ServiceTabs({ id, data, variant, subtitleClass }: Props)
             </p>
           </div>
 
+          {/* Every panel is in the server HTML (all services and links crawlable); only the active one is shown */}
+          {data.categories.map((cat, ci) => (
           <div
             key={cat.id}
             role="tabpanel"
+            hidden={ci !== active}
             id={`cs-panel-${cat.id}`}
             aria-labelledby={`cs-tab-${cat.id}`}
             tabIndex={0}
@@ -94,9 +98,9 @@ export default function ServiceTabs({ id, data, variant, subtitleClass }: Props)
             <div className="mb-5 flex flex-wrap items-end justify-between gap-x-8 gap-y-3 rounded-2xl bg-linear-to-b from-[#f2f2f9] to-[#f3f6ff] p-5 sm:px-7 sm:py-6">
               <div>
                 <p className="mb-1.5 text-[13px] uppercase tracking-[0.04em] text-primary">
-                  {num(active)} · {cat.name}
+                  {num(ci)} · {cat.name}
                 </p>
-                <h3 className={`text-[clamp(22px,2vw,30px)] font-normal tracking-[-0.02em] ${NAVY}`}>{cat.title}</h3>
+                <p className={`text-[clamp(22px,2vw,30px)] font-normal tracking-[-0.02em] ${NAVY}`}>{cat.title}</p>
               </div>
               <p className="max-w-[46ch] text-16 leading-[1.55] text-paragraph">{cat.description}</p>
             </div>
@@ -125,6 +129,7 @@ export default function ServiceTabs({ id, data, variant, subtitleClass }: Props)
               ))}
             </div>
           </div>
+          ))}
         </div>
       </div>
     </section>

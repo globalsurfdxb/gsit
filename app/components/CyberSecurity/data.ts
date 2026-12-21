@@ -1,4 +1,7 @@
 import { portfolioData } from "@/app/components/common/data";
+// Mobile banner, imported so its size is known at build time: it is also the page's og:image / twitter:image (see page.tsx)
+import bannerMobImage from "@/public/assets/images/cybersecurity/bannermob3.jpeg";
+export { bannerMobImage };
 
 export const bannerData = {
   tag: "Cybersecurity Solutions in Dubai & UAE",
@@ -6,7 +9,9 @@ export const bannerData = {
   highlightLast: 5,
   description: "Stay ahead of threats with GS IT. As a trusted cybersecurity solutions provider, we secure your UAE business with reliable services customized to your specific risk profiles.",
   backgroundImage: "/assets/images/cybersecurity/banner.jpeg",
-  mobbanner: "/assets/images/cybersecurity/bannermob3.jpeg",
+  backgroundImageAlt: "Cybersecurity analyst monitoring security systems in a security operations center",
+  mobbanner: bannerMobImage.src,
+  mobbannerAlt: "Cybersecurity analyst monitoring threat activity across multiple security screens",
   points:[
    { value:"100+", desc:"Cybersecurity solutions deployed"},
    { value:"25+", desc:"Certified security engineers"},
@@ -264,6 +269,7 @@ export const faqHeaderData = {
   {
     question: "What are cybersecurity solutions?",
     answer: "Cybersecurity solutions are comprehensive technologies and processes that protect an organization's digital assets, networks, and systems from cyberattacks. These include firewalls, endpoint security, email filtering, and identity controls, as well as strategic services like vulnerability assessments and incident response planning. GS IT’s cybersecurity solutions in Dubai are designed to deliver multiple layers of protection, with real-time threat detection and response.",
+    links: [{ text: "endpoint security", href: "/endpoint-security" }, { text: "email filtering", href: "/email-security" }],
   },
   {
     question: "What are the types of cybersecurity?",
@@ -276,10 +282,12 @@ export const faqHeaderData = {
   {
     question: "What are the best cybersecurity practices?",
     answer: "The best cybersecurity practices are multi-factor authentication, prompt software updates, and least privilege access for all accounts. Combined with tested backups and regular phishing training, these habits reduce vulnerabilities and help prevent data breaches effectively.",
+    links: [{ text: "multi-factor authentication", href: "/identity-and-access-management-solutions" }, { text: "least privilege access", href: "/privileged-access-management-dubai" }],
   },
   {
     question: "How can I protect my business from cybersecurity threats?",
     answer: "Protecting your business starts with knowing where it is most exposed. A risk assessment shows which systems, accounts, and data need attention. For most companies the first priorities are multi-factor authentication and secure offsite backups, along with a properly configured firewall. Ongoing monitoring and staff training keep that protection current as threats change.",
+    links: [{ text: "secure offsite backups", href: "/backup-as-a-service" }, { text: "properly configured firewall", href: "/next-generation-firewall" }],
   },
   {
     question: "Why is cybersecurity protection important for Dubai businesses?",
@@ -288,14 +296,17 @@ export const faqHeaderData = {
   {
     question: "What range of cybersecurity services in Dubai does GS IT offer?",
     answer: "GS IT offers cybersecurity services in Dubai that protect networks and devices, as well as user identities and business data. As a cybersecurity service provider in Dubai, we also deliver 24/7 managed security services through our Managed SOC (SOC-as-a-Service). You can start with a single service or let one team manage your full security program, with one point of contact and no separate vendors to coordinate.",
+    links: [{ text: "Managed SOC (SOC-as-a-Service)", href: "/soc-as-a-service" }],
   },
   {
     question: "Does GS IT provide cybersecurity support services?",
     answer: "Yes, GS IT provides cybersecurity support services for the systems it deploys, including 24/7 remote support. Our engineers handle policy updates and incident response, and AMC clients get a 10-minute remote response on critical issues.",
+    links: [{ text: "AMC clients", href: "/it-amc-dubai" }],
   },
   {
     question: "How can businesses improve their cybersecurity?",
     answer: "Businesses improve their cybersecurity by testing it regularly and acting on what the tests find. Penetration testing (VAPT) and vulnerability scans show where an attacker could get in. Continuous monitoring catches threats that get past your defenses. A yearly review against a framework such as ISO 27001 helps leadership track progress over time.",
+    links: [{ text: "Penetration testing (VAPT)", href: "/vapt-testing-services" }, { text: "vulnerability scans", href: "/vulnerability-management" }],
   },
   {
     question: "What exactly does cybersecurity do?",
@@ -311,13 +322,13 @@ export const faqHeaderData = {
   },
 ]
 };
-// Core services section: six categories as tabs, each with its service cards. `icon` keys are in Sections/serviceIcons.tsx.
+// Core services section: five categories as tabs, each with its service cards. `icon` keys are in Sections/serviceIcons.tsx.
 export const servicesData = {
   tag: "Core Cybersecurity Services",
   heading: "Cyber Risk Coverage\n for Businesses",
   highlightLast: 0,
   subhead:
-    "22 services across six areas, each one closing a specific gap in your organization. Start with the area that worries you most, or let us cover all six under one accountable team.",
+    "18 services across five areas, each one closing a specific gap in your organization. Start with the area that worries you most, or let us cover all five under one accountable team.",
   note: { text: "Not sure where to start?", link: "Talk to our team", href: "/contact-it-services-dubai", after: "and we will map your gaps first." },
   linkLabel: "Explore service",
   categories: [
@@ -350,7 +361,7 @@ export const servicesData = {
       title: "Right People. Right Access.",
       description: "Many breaches use a valid login. Control who gets in, what they can reach, and how they connect from outside the office.",
       services: [
-        { icon: "iam", title: "IAM & MFA", href: "/identity-and-access-management-solutions", text: "Controls user access to systems and data with secure authentication, multi-factor sign-in, and role-based permissions." },
+        { icon: "iam", title: "IAM & MFA", href: "/identity-and-access-management-solutions", text: "Controls user access to systems and data with secure authentication, multi-factor authentication, single sign-on, and role-based permissions." },
         { icon: "pam", title: "Privileged Access (PAM)", href: "/privileged-access-management-dubai", text: "Protects the admin accounts attackers target most with approved, time-limited access that is recorded for review." },
         { icon: "remote", title: "Secure Remote Access (VPN / ZTNA)", href: "/secure-remote-access-dubai", text: "Gives remote staff and vendors access to only the apps they need, verified on every connection, without exposing your whole network." },
       ],
