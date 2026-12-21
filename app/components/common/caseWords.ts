@@ -21,7 +21,7 @@ export const CASE_WORDS: string[] = [
   "CEO", "CIO", "vCIO", "HR", "ERP", "CRM", "KPI", "OEM", "RMA", "BYOD", "BYOM", "VAPT", "CapEx", "OpEx", "DevOps",
   "SaaS", "BaaS", "DaaS", "DRaaS", "CCaaS", "FGaaS", "RTO", "RPO", "RMM", "HVAC", "BMS", "PMS", "POS", "ATM", "GIS",
   "SCADA", "CAD", "ISO", "IEEE", "FCC", "CE", "UL", "RoHS", "WEEE", "UKCA", "ETL", "CB", "VCCI", "BSMI", "RCM", "ISED", "SGCC", "KC", "NOM", "OT",
-  "ID", "PIN", "QR", "CMS", "SCU", "TechMagic", "MultiBank",
+  "ID", "PIN", "QR", "CMS", "SCU", "TechMagic", "MultiBank", "SPC", "SVG", "DWG", "ICU", "AED",
 
   // Audio-visual and display
   "CCTV", "IPTV", "VMS", "NVR", "PTZ", "ANPR", "ANP", "CTS", "AVIXA", "LPR", "DSP", "AEC", "AGC", "ANC", "EQ", "SPL", "MEMS", "XLR",
