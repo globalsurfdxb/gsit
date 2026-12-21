@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Index from "../../components/CyberSecurity/Index";
 import { SITE, canonicalUrl } from "@/app/components/common/site";
 import { bannerMobImage } from "@/app/components/CyberSecurity/data";
+import { cyberSecurityJsonLd } from "@/app/components/CyberSecurity/seo";
 
 const PATH = "/cyber-security-solutions-dubai";
 const SHARE_TITLE = "Protect Your Business with GS IT Cybersecurity Solutions in Dubai";
@@ -22,7 +23,12 @@ export const metadata: Metadata = {
 };
 
 const page = async () => {
-    return <Index />;
+    return (
+        <>
+            <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: cyberSecurityJsonLd() }} />
+            <Index />
+        </>
+    );
 };
 
 export default page;

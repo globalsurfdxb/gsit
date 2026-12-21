@@ -624,7 +624,7 @@ export const ctaEnquiryData: EnquiryTabsData = {
   fields: [
     {
       name: "space_type", label: "Type of space", type: "select", show: ["new", "upgrade", "multi"], full: true, halfIn: ["multi"], empty: "Not sure yet",
-      options: ["Meeting and boardrooms", "Training and conference rooms", "Auditoriums and event spaces", "Video walls and LED displays", "Command and control rooms", { label: "Multiple rooms or sites", hideIn: ["new", "upgrade"] }],
+      options: ["Meeting and boardrooms", "Training and conference rooms", "Auditoriums and event spaces", "Video walls and LED displays", "Command and control rooms"],
     },
     { name: "project_type", label: "Project type", type: "select", show: ["multi"], noEmpty: true, options: ["New AV Solutions", "Renew or extend"] },
     { name: "rooms", label: "Number of rooms", type: "select", show: ["new", "upgrade", "multi"], empty: "Select", options: ["1", "2 to 5", "6 to 15", "16 to 50", "Over 50"] },

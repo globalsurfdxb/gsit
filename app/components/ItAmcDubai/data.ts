@@ -1349,12 +1349,12 @@ export const teamAccreditationData = {
       },
       {
         id: "p-2",
-        name: "Cisco Certified networking accreditation",
+        name: "ISC2 Certified in Cybersecurity (CC) certification",
         imageSrc: "/assets/images/itamc/certificates/Frame 5.svg",
       },
       {
         id: "p-3",
-        name: "Dell Technologies Partner accreditation",
+        name: "Dell Technologies Proven Professional Certified Associate – Networking certification",
         imageSrc: "/assets/images/itamc/certificates/Frame 16.svg",
       },
       {
@@ -1374,7 +1374,7 @@ export const teamAccreditationData = {
       },
       {
         id: "p-7",
-        name: "Sophos Endpoint and SASE Partner certification",
+        name: "Sophos Endpoint and XDR Partner certification",
         imageSrc: "/assets/images/itamc/certificates/Frame 13.svg",
       },
       {

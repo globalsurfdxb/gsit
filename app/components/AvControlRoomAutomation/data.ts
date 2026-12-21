@@ -19,7 +19,7 @@ const clients = portfolioData.clients;
 const space = (title: string, text: string, tab = "new", linkText?: string, pick = title) => ({
   title,
   text,
-  href: enquiryHref(tab, { src: `Space: ${pick}`, fields: { space_type: pick } }),
+  href: enquiryHref(tab, { src: `Space: ${pick}`, ...(tab === "multi" ? {} : { fields: { space_type: pick } }) }),
   ...(linkText ? { linkText } : {}),
 });
 
@@ -427,7 +427,6 @@ const spaces = [
   "Training and divisible rooms",
   "Auditoriums and townhalls",
   "Experience centres and lobbies",
-  { label: "Multiple rooms or sites", hideIn: ["new", "upgrade"] },
 ];
 
 export const ctaData: EnquiryTabsData = {

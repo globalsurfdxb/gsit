@@ -7,7 +7,9 @@ import { schemaFilter } from "@/app/components/common/schemaFilter";
 export const managedItMetadata = (page: ManagedItPage): Metadata => {
   const s = page.seo;
   const url = `${SITE}/${page.slug}`;
-  const image = { url: `${SITE}${s.image}`, width: s.imageWidth, height: s.imageHeight, alt: s.imageAlt };
+  const url_ = `${SITE}${s.image}`;
+  // og:image:type and og:image:secure_url only on pages that set imageType
+  const image = { url: url_, ...(s.imageType ? { secureUrl: url_, type: s.imageType } : {}), width: s.imageWidth, height: s.imageHeight, alt: s.imageAlt };
   return {
     title: s.title,
     description: s.description,

@@ -302,7 +302,7 @@
       {
         "title": "Corporate Offices",
         "text": "One AV standard across rooms, floors and sites, easier to support.",
-        "href": "#enq=multi&src=Environment%3A+Corporate+offices&f_space_type=Whole+office+or+multiple+sites",
+        "href": "#enq=multi&src=Environment%3A+Corporate+offices",
         "linkText": "Plan a standard"
       }
     ]
@@ -553,14 +553,7 @@
           "Training rooms",
           "Classrooms",
           "Auditoriums",
-          "Command and control rooms",
-          {
-            "label": "Whole office or multiple sites",
-            "hideIn": [
-              "new",
-              "upgrade"
-            ]
-          }
+          "Command and control rooms"
         ]
       },
       {

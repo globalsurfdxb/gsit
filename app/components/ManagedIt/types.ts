@@ -37,6 +37,7 @@ export type Section =
         overview: { tag: string; heading: string; highlightLast: number; paragraphs: Rich[]; images?: Img[] }; // no images: copy runs full width
         benefits?: {
           head: Head;
+          cardHeading?: "h3" | "h4"; // optional: heading level of the card titles (default h4)
           cards: (Required<Pick<PartnerCard, "icon">> & Pick<PartnerCard, "title" | "description" | "gradient">)[];
           outcome: { tag: string; title: string; description: string; badges: string[] };
         };
@@ -49,7 +50,7 @@ export type Section =
   // Icon cards, four to a row; the last tile is a navy card that links on
   | Sec<"iconGrid", { head: Head; items: { icon: string; title: string; text: string }[]; last: { title: string; text: string; href: string } }>
   // Comparison table (IT AMC table): data as ComparisonTableSection takes it
-  | Sec<"comparison", { data: import("react").ComponentProps<typeof import("@/app/components/ItAmcDubai/Sections/ComparisonTableSection").default>["data"] }>
+  | Sec<"comparison", { data: import("react").ComponentProps<typeof import("@/app/components/ItAmcDubai/Sections/ComparisonTableSection").default>["data"]; footerHeading?: "h3" | "h4" }> // footerHeading: optional, level of the footer card titles (default h4)
   // Three option cards with a big figure (IT AMC SLA cards), then an optional info box and CTA bar
   | Sec<"tiers", { data: import("react").ComponentProps<typeof import("@/app/components/ItAmcDubai/Sections/SlaEscalationSection").default>["data"]; box?: InfoBox; cta?: CtaBar }>
   // Numbered steps, then an optional info box with a button
@@ -68,7 +69,7 @@ export type Section =
   // Team roles and the accreditation badges (IT AMC team block); leave teams empty for badges only
   | Sec<"team", { head: Head; teams: { id: string; title: string; description: string; icon: string }[]; accreditation: { title: string; subtitle: string } }>
   // Soft gradient icon cards, three to a row, then an optional CTA bar
-  | Sec<"gradientCards", { head: Head; cards: { icon: string; title: string; description: string; gradient: string }[]; cta?: CtaBar }>
+  | Sec<"gradientCards", { head: Head; cards: { icon: string; title: string; description: string; gradient: string }[]; cta?: CtaBar; cardHeading?: "h3" | "h4" }> // cardHeading: optional (default h4)
   // Numbered reason cards with an icon and a blue top edge
   | Sec<"why", { head: Head; items: { icon: string; title: string; text: string }[] }>
   // A standalone blue CTA bar between sections
@@ -110,6 +111,7 @@ export interface ManagedItPage {
     imageWidth: number;
     imageHeight: number;
     imageAlt: string;
+    imageType?: string; // optional, e.g. "image/jpeg": adds og:image:type and og:image:secure_url
     twitterTitle: string;
     twitterDescription: string;
   };

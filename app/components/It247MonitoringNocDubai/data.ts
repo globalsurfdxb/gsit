@@ -1,12 +1,15 @@
 // Generated word for word from the design handoff (ai-46 ganesh gsit-managed-it-handoff/pages/24-7-it-monitoring-noc-dubai.html).
 import type { ManagedItPage } from "@/app/components/ManagedIt/types";
 import { SITE } from "@/app/components/common/site";
-import { contactData, portfolioData, portfolioFormatted } from "@/app/components/common/data";
+import { portfolioData, portfolioFormatted } from "@/app/components/common/data";
 
 const IMG = "/assets/images/24-7-it-monitoring-noc-dubai";
 const PATH = "/24-7-it-monitoring-noc-dubai";
 const TITLE = "24/7 IT Monitoring & NOC Services in Dubai | GS IT";
-const OG_TITLE = "24/7 IT Monitoring & NOC Services Dubai | GS IT";
+// OG and Twitter title and description, from the SEO handoff
+const OG_TITLE = "24/7 NOC Monitoring for Dubai Businesses | GS IT";
+const OG_DESCRIPTION =
+  "Engineers in GS IT’s own NOC watch your network, servers, Microsoft 365 and backups, fix most issues remotely and report it all on a live dashboard.";
 const DESCRIPTION =
   "24/7 IT monitoring and managed NOC services in Dubai. GS IT’s in-house NOC watches your network, servers, cloud and backups and fixes most issues remotely.";
 const HERO_ALT = "GS IT NOC engineers reviewing network monitoring dashboards next to server racks";
@@ -21,7 +24,7 @@ const GRADIENTS = [
 
 const FAQS = [
   {
-    question: "What is a NOC (network operations centre)?",
+    question: "What is a NOC (network operations center)?",
     answer:
       "A NOC is a team and a set of tools that watches your IT infrastructure continuously, including network devices, servers, internet links and cloud services. It detects problems, sets their priority and starts the response, often before users notice anything is wrong.",
   },
@@ -33,27 +36,35 @@ const FAQS = [
   {
     question: "Who runs the NOC?",
     answer:
-      "GS IT does. Alerts are handled by GS IT engineers in our own network operations centre, backed by L2 and L3 specialists and field engineers who can attend on site. Monitoring is not passed to a third party.",
+      "GS IT does. Alerts are handled by GS IT engineers in our own network operations center, backed by L2 and L3 specialists and field engineers who can attend on site. Monitoring is not passed to a third party.",
   },
   {
     question: "What does GS IT monitor?",
     answer:
       "Firewalls, switches, Wi-Fi, internet links and VPNs, physical and virtual servers, storage and backup jobs, Microsoft 365 and Azure service health, printers, websites and SSL certificates, and line-of-business applications. CCTV, NVRs, access control and AV or meeting room devices can be added as well. The exact scope is agreed in your proposal.",
+    links: [
+      // in the order they appear in the answer
+      { text: "Microsoft 365", href: "/microsoft-365" },
+      { text: "access control", href: "/access-control-systems" },
+    ],
   },
   {
     question: "Can you monitor multiple sites and branches?",
     answer:
       "Yes. Every site, branch internet link and VPN tunnel can be added to the same NOC and shown on one dashboard, so you see the status of every location in one place. Sites outside Dubai are monitored the same way, and on-site visits are arranged if required.",
+    links: [{ text: "branch internet link", href: "/sd-wan-branch-connectivity-dubai" }],
   },
   {
     question: "How is a NOC different from an IT helpdesk?",
     answer:
       "A helpdesk responds when users report problems. A NOC watches systems directly and acts on warning signs, often before users are affected. Many businesses use both: monitoring for the infrastructure, and an IT AMC or helpdesk for user support.",
+    links: [{ text: "IT AMC", href: "/it-amc-dubai" }],
   },
   {
     question: "What is the difference between a NOC and a SOC?",
     answer:
       "A NOC focuses on availability and performance, keeping networks, servers and services running. A SOC focuses on security threats. GS IT’s NOC passes security-related alerts to our cybersecurity team, and threat detection and response services are scoped separately.",
+    links: [{ text: "threat detection and response services", href: "/soc-as-a-service" }],
   },
   {
     question: "How are incidents resolved?",
@@ -61,7 +72,7 @@ const FAQS = [
       "An engineer in our NOC confirms the alert, sets its priority by business impact and raises a ticket. Most issues are fixed remotely by the NOC team. Complex issues are escalated to L2 and L3 specialists, and an engineer is dispatched on site if required. Your named contacts are kept informed until the ticket is closed.",
   },
   {
-    question: "How are incidents prioritised?",
+    question: "How are incidents prioritized?",
     answer:
       "Each alert gets a priority from P1, business-stopping, such as a site offline, to P4, informational, such as a capacity trend. Higher priorities are worked on first and trigger faster contact with your team. The priority definitions and response targets for each level are agreed in your contract.",
   },
@@ -109,20 +120,21 @@ export const it247MonitoringNocDubai: ManagedItPage = {
     description: DESCRIPTION,
     robots: ROBOTS,
     ogTitle: OG_TITLE,
-    ogDescription: DESCRIPTION,
+    ogDescription: OG_DESCRIPTION,
     image: `${IMG}/24-7-it-monitoring-noc-dubai-og.jpg`,
     imageWidth: 1200,
     imageHeight: 630,
     imageAlt: HERO_ALT,
+    imageType: "image/jpeg",
     twitterTitle: OG_TITLE,
-    twitterDescription: DESCRIPTION,
+    twitterDescription: OG_DESCRIPTION,
   },
   hero: {
     tag: "24/7 IT monitoring (NOC)",
     heading: "24/7 IT Monitoring &\nNOC Services in Dubai",
     highlightLast: 4,
     description:
-      "GS IT runs its own network operations centre, staffed by engineers 24/7. We monitor your network, servers, cloud services, backups and business applications, fix most issues remotely before your team notices, and show everything on a live dashboard.",
+      "GS IT runs its own network operations center, staffed by engineers 24/7. We monitor your network, servers, cloud services, backups and business applications, fix most issues remotely before your team notices, and show everything on a live dashboard.",
     buttons: [
       { text: "Get a monitoring proposal", href: "#get-a-quote", outline: false },
       { text: "See how alerts are handled", href: "#how-it-works", outline: true },
@@ -161,11 +173,12 @@ export const it247MonitoringNocDubai: ManagedItPage = {
           },
         ],
         images: [
-          { src: `${IMG}/noc-engineers-monitoring-video-wall.webp`, alt: "GS IT engineers at their desks in the network operations centre, with a monitoring video wall behind them", width: 1400, height: 937 },
+          { src: `${IMG}/noc-engineers-monitoring-video-wall.webp`, alt: "GS IT engineers at their desks in the network operations center, with a monitoring video wall behind them", width: 1400, height: 937 },
           { src: `${IMG}/noc-engineers-handling-alerts.webp`, alt: "GS IT NOC engineers handling monitoring alerts at their workstations", width: 900, height: 506 },
         ],
       },
       benefits: {
+        cardHeading: "h3", // SEO: card titles as h3
         head: {
           tag: "",
           heading: "What 24/7 Monitoring Changes for You",
@@ -229,6 +242,7 @@ export const it247MonitoringNocDubai: ManagedItPage = {
     },
     {
       type: "comparison",
+      footerHeading: "h3", // SEO: footer card titles as h3
       id: "noc-vs-it-support",
       data: {
         header: {
@@ -320,7 +334,7 @@ export const it247MonitoringNocDubai: ManagedItPage = {
         { title: "Dashboard and Follow-Up", text: "Your live dashboard shows the outcome. Recurring issues are reviewed with you, as agreed in your proposal." },
       ],
       cards: {
-        title: "How incidents are prioritised",
+        title: "How incidents are prioritized",
         text: "Every alert gets a priority based on business impact. Response targets for each level are agreed in your contract.",
         items: [
           {
@@ -363,6 +377,7 @@ export const it247MonitoringNocDubai: ManagedItPage = {
     },
     {
       type: "comparison",
+      footerHeading: "h3", // SEO: footer card titles as h3
       id: "comparison",
       data: {
         header: {
@@ -381,7 +396,7 @@ export const it247MonitoringNocDubai: ManagedItPage = {
           { id: "alerts", coverageArea: "Alert handling", typicalITAMC: { status: "count", text: "Alerts land in someone’s inbox" }, gsIt360: { status: "covered", text: "Triaged, ticketed and mostly fixed remotely" } },
           { id: "depth", coverageArea: "Specialist depth", typicalITAMC: { status: "count", text: "Limited to your team’s skills" }, gsIt360: { status: "covered", text: "L2 and L3 network, server and cloud engineers" } },
           { id: "leave", coverageArea: "Leave and holidays", typicalITAMC: { status: "not-covered", text: "Gaps when people are away" }, gsIt360: { status: "covered", text: "Team coverage, no single point of failure" } },
-          { id: "sites", coverageArea: "Adding new sites", typicalITAMC: { status: "count", text: "More tools, licences and people" }, gsIt360: { status: "covered", text: "Added to the same NOC and dashboard" } },
+          { id: "sites", coverageArea: "Adding new sites", typicalITAMC: { status: "count", text: "More tools, licenses and people" }, gsIt360: { status: "covered", text: "Added to the same NOC and dashboard" } },
           { id: "turnover", coverageArea: "Staff turnover", typicalITAMC: { status: "count", text: "Knowledge leaves with people" }, gsIt360: { status: "covered", text: "Shared team knowledge and ticket history" } },
           { id: "visibility", coverageArea: "Visibility", typicalITAMC: { status: "count", text: "Built manually, if at all" }, gsIt360: { status: "covered", text: "Live dashboard in your client portal" } },
           { id: "cost", coverageArea: "Cost profile", typicalITAMC: { status: "count", text: "Salaries, tools and training" }, gsIt360: { status: "covered", text: "Monthly service fee, or part of an IT AMC" } },
@@ -395,6 +410,7 @@ export const it247MonitoringNocDubai: ManagedItPage = {
     },
     {
       type: "gradientCards",
+      cardHeading: "h3", // SEO: card titles as h3
       id: "industries",
       head: {
         tag: "Who It's For",
@@ -427,10 +443,11 @@ export const it247MonitoringNocDubai: ManagedItPage = {
         subhead: "What every GS IT NOC client gets, from the first alert to the bigger picture.",
       },
       fit: {
+        listHeading: "h3", // SEO: "With Every Alert" and "On Your Live Dashboard" as h3
         business: {
           title: "With Every Alert",
           items: [
-            { title: "Engineer triage", description: "Confirmed and prioritised by business impact" },
+            { title: "Engineer triage", description: "Confirmed and prioritized by business impact" },
             { title: "A ticket you can track", description: "Raised for every alert and visible in your portal" },
             { title: "Remote fix or on-site dispatch", description: "Most issues fixed remotely, engineers sent on site if required" },
           ],
@@ -459,7 +476,7 @@ export const it247MonitoringNocDubai: ManagedItPage = {
         heading: "Monitoring by Engineers\nWho Fix Things",
         highlightLast: 3,
         subhead:
-          "Your alerts are handled in GS IT’s own network operations centre, backed by 75+ engineers who also design, install and support networks, servers, cloud, AV and ELV systems for businesses across the UAE.",
+          "Your alerts are handled in GS IT’s own network operations center, backed by 75+ engineers who also design, install and support networks, servers, cloud, AV and ELV systems for businesses across the UAE.",
       },
       // Icons are Lucide names matching the handoff's inline SVGs
       teams: [
@@ -472,7 +489,7 @@ export const it247MonitoringNocDubai: ManagedItPage = {
       ],
       accreditation: {
         title: "Key accreditation",
-        subtitle: "Authorised partner and certified across the platforms we maintain for you.",
+        subtitle: "Authorized partner and certified across the platforms we maintain for you.",
       },
     },
     {
@@ -492,12 +509,12 @@ export const it247MonitoringNocDubai: ManagedItPage = {
       items: [
         { icon: "<path d=\"M12 12h.01\"></path> <path d=\"M16 6V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2\"></path> <path d=\"M22 13a18.15 18.15 0 0 1-20 0\"></path> <rect height=\"14\" rx=\"2\" width=\"20\" x=\"2\" y=\"6\"></rect>", title: "IT AMC Services", href: "/it-amc-dubai" },
         { icon: "<path d=\"M3 11h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-5Zm0 0a9 9 0 1 1 18 0m0 0v5a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3Z\"></path> <path d=\"M21 16v2a4 4 0 0 1-4 4h-5\"></path>", title: "On-Call and 24/7 IT Support", href: "/oncall-it-support-dubai" },
-        { icon: "<path d=\"M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2\"></path> <circle cx=\"9\" cy=\"7\" r=\"4\"></circle> <polyline points=\"16 11 18 13 22 9\"></polyline>", title: "Resident and On-Site Engineers", href: "/resident-onsite-engineers-dubai" },
+        { icon: "<path d=\"M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2\"></path> <circle cx=\"9\" cy=\"7\" r=\"4\"></circle> <polyline points=\"16 11 18 13 22 9\"></polyline>", title: "Resident and On-Site Engineers", href: "/resident-it-engineer-amc" },
         { icon: "<path d=\"M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2\"></path> <circle cx=\"9\" cy=\"7\" r=\"4\"></circle> <path d=\"M22 21v-2a4 4 0 0 0-3-3.87\"></path> <path d=\"M16 3.13a4 4 0 0 1 0 7.75\"></path>", title: "IT Outsourcing", href: "/it-outsourcing-dubai" },
         { icon: "<path d=\"m16.24 7.76-1.804 5.411a2 2 0 0 1-1.265 1.265L7.76 16.24l1.804-5.411a2 2 0 0 1 1.265-1.265z\"></path> <circle cx=\"12\" cy=\"12\" r=\"10\"></circle>", title: "IT Consulting", href: "/it-consulting" },
         { icon: "<path d=\"M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2\"></path> <path d=\"M15 18H9\"></path> <path d=\"M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.624l-3.48-4.35A1 1 0 0 0 17.52 8H14\"></path> <circle cx=\"17\" cy=\"18\" r=\"2\"></circle> <circle cx=\"7\" cy=\"18\" r=\"2\"></circle>", title: "IT Relocation", href: "/it-relocation" },
         { icon: "<path d=\"M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z\"></path> <path d=\"m9 12 2 2 4-4\"></path>", title: "Cybersecurity Solutions", href: "/cyber-security-solutions-dubai" },
-        { icon: "<path d=\"M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z\"></path>", title: "Cloud Solutions", href: "/azure-cloud-solutions" },
+        { icon: "<path d=\"M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z\"></path>", title: "Cloud Solutions", href: "/cloud-and-ai-solutions" },
       ],
     },
     {
@@ -520,6 +537,7 @@ export const it247MonitoringNocDubai: ManagedItPage = {
       // button: { text: "Get a monitoring proposal", href: "#cb-name" }, // Hidden: the form beside this section is the only action
       form: {
         title: "Request a Call Back",
+        titleAs: "p", // SEO: a <p>, not an <h2>
         subtitle: "Tell us about your sites, servers and network. We will suggest what to monitor.",
         submitText: "Request Call Back",
         fields: [
@@ -538,6 +556,8 @@ export const it247MonitoringNocDubai: ManagedItPage = {
       },
     },
   ],
+  // JSON-LD from the SEO handoff (www.gs-it.ae and staging addresses written with SITE, like the other pages).
+  // The FAQPage is rebuilt from the visible FAQ (managedItJsonLd), so it carries the page's US spellings.
   jsonLd: [
     {
       "@context": "https://schema.org",
@@ -546,17 +566,15 @@ export const it247MonitoringNocDubai: ManagedItPage = {
       name: "GS IT",
       legalName: "Global Surf IT Infrastructure",
       alternateName: "GS IT (Global Surf IT Infrastructure)",
-      slogan: "One Partner. Every Layer of Your IT.",
-      description: "We are a leading professional IT solutions company in Dubai, offering a wide range of IT services and solutions.",
       url: `${SITE}/`,
       logo: {
         "@type": "ImageObject",
         url: `${SITE}/assets/images/logo.svg`,
-        width: 136,
-        height: 41,
+        width: 200,
+        height: 61,
       },
       image: `${SITE}/assets/images/logo.svg`,
-      telephone: contactData.phone,
+      telephone: "+971 4 578 6518",
       email: "hello@gs-it.ae",
       address: {
         "@type": "PostalAddress",
@@ -586,11 +604,21 @@ export const it247MonitoringNocDubai: ManagedItPage = {
         { "@type": "Country", name: "United Arab Emirates" },
       ],
       sameAs: [
-        "https://twitter.com/gsituae",
+        "https://x.com/gsituae",
         "https://www.facebook.com/gsituae/",
         "https://www.linkedin.com/company/gsituae/",
         "https://www.instagram.com/gsituae/",
+        "https://www.youtube.com/channel/UCu6xx446e6CV8QnIcLX-Ewg",
       ],
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "@id": `${SITE}/#website`,
+      url: `${SITE}/`,
+      name: "GS IT",
+      inLanguage: "en-US",
+      publisher: { "@id": `${SITE}/#organization` },
     },
     {
       "@context": "https://schema.org",
@@ -599,22 +627,17 @@ export const it247MonitoringNocDubai: ManagedItPage = {
       url: `${SITE}${PATH}`,
       name: TITLE,
       description: DESCRIPTION,
-      inLanguage: "en",
-      isPartOf: {
-        "@type": "WebSite",
-        "@id": `${SITE}/#website`,
-        url: `${SITE}/`,
-        name: "GS IT",
-        publisher: { "@id": `${SITE}/#organization` },
-      },
+      inLanguage: "en-US",
+      isPartOf: { "@id": `${SITE}/#website` },
       publisher: { "@id": `${SITE}/#organization` },
       about: { "@id": `${SITE}${PATH}#service` },
-      breadcrumb: { "@id": `${SITE}${PATH}#breadcrumb` },
       mainEntity: { "@id": `${SITE}${PATH}#service` },
+      breadcrumb: { "@id": `${SITE}${PATH}#breadcrumb` },
       primaryImageOfPage: {
         "@type": "ImageObject",
         "@id": `${SITE}${PATH}#primaryimage`,
         url: `${SITE}${IMG}/24-7-it-monitoring-noc-dubai-og.jpg`,
+        contentUrl: `${SITE}${IMG}/24-7-it-monitoring-noc-dubai-og.jpg`,
         width: 1200,
         height: 630,
         caption: HERO_ALT,
@@ -637,7 +660,7 @@ export const it247MonitoringNocDubai: ManagedItPage = {
       name: "24/7 IT Monitoring and NOC Services in Dubai",
       serviceType: ["24/7 IT monitoring", "Managed NOC services", "Network monitoring", "Server monitoring", "IT infrastructure monitoring"],
       description:
-        "GS IT's own engineer-staffed network operations centre monitors networks, internet links, servers, storage, backups, Microsoft 365 and Azure, printers, websites and business applications 24/7 under the client's contract terms. Most issues are fixed remotely, engineers are dispatched on site when required, and clients get a live dashboard.",
+        "GS IT's own engineer-staffed network operations center monitors networks, internet links, servers, storage, backups, Microsoft 365 and Azure, printers, websites and business applications 24/7 under the client's contract terms. Most issues are fixed remotely, engineers are dispatched on site when required, and clients get a live dashboard.",
       url: `${SITE}${PATH}`,
       image: `${SITE}${IMG}/24-7-it-monitoring-noc-dubai-og.jpg`,
       mainEntityOfPage: { "@id": `${SITE}${PATH}#webpage` },
@@ -646,22 +669,31 @@ export const it247MonitoringNocDubai: ManagedItPage = {
         { "@type": "City", name: "Dubai" },
         { "@type": "Country", name: "United Arab Emirates" },
       ],
+      // The "Complete Your Support Model" cards
       isRelatedTo: [
-        { "@type": "Service", name: "On-Call & 24/7 IT Support", url: `${SITE}/oncall-it-support-dubai` },
+        { "@type": "Service", name: "IT AMC Services", url: `${SITE}/it-amc-dubai` },
+        { "@type": "Service", name: "On-Call and 24/7 IT Support", url: `${SITE}/oncall-it-support-dubai` },
+        { "@type": "Service", name: "Resident and On-Site Engineers", url: `${SITE}/resident-it-engineer-amc` },
         { "@type": "Service", name: "IT Outsourcing", url: `${SITE}/it-outsourcing-dubai` },
-        { "@type": "Service", name: "IT AMC", url: `${SITE}/it-amc-dubai` },
-        { "@type": "Service", name: "Managed IT Services", url: `${SITE}/managed-it-services-dubai` },
+        { "@type": "Service", name: "IT Consulting", url: `${SITE}/it-consulting` },
+        { "@type": "Service", name: "IT Relocation", url: `${SITE}/it-relocation` },
+        { "@type": "Service", name: "Cybersecurity Solutions", url: `${SITE}/cyber-security-solutions-dubai` },
+        { "@type": "Service", name: "Cloud Solutions", url: `${SITE}/cloud-and-ai-solutions` },
       ],
+      // The nine cards of the monitoring services section
       hasOfferCatalog: {
         "@type": "OfferCatalog",
         name: "NOC monitoring coverage",
         itemListElement: [
-          { "@type": "Offer", itemOffered: { "@type": "Service", name: "Network and firewall monitoring" } },
-          { "@type": "Offer", itemOffered: { "@type": "Service", name: "Internet link and VPN monitoring" } },
-          { "@type": "Offer", itemOffered: { "@type": "Service", name: "Server and virtual machine monitoring" } },
-          { "@type": "Offer", itemOffered: { "@type": "Service", name: "Storage and backup monitoring" } },
+          { "@type": "Offer", itemOffered: { "@type": "Service", name: "Firewalls, switches and Wi-Fi monitoring" } },
+          { "@type": "Offer", itemOffered: { "@type": "Service", name: "Internet links and VPN monitoring" } },
+          { "@type": "Offer", itemOffered: { "@type": "Service", name: "Servers and virtual machines monitoring" } },
+          { "@type": "Offer", itemOffered: { "@type": "Service", name: "Storage, NAS and backup job monitoring" } },
           { "@type": "Offer", itemOffered: { "@type": "Service", name: "Microsoft 365 and Azure monitoring" } },
-          { "@type": "Offer", itemOffered: { "@type": "Service", name: "Website, SSL and application monitoring" } },
+          { "@type": "Offer", itemOffered: { "@type": "Service", name: "Websites and business apps monitoring" } },
+          { "@type": "Offer", itemOffered: { "@type": "Service", name: "Printers and office devices monitoring" } },
+          { "@type": "Offer", itemOffered: { "@type": "Service", name: "CCTV, access control and AV monitoring" } },
+          { "@type": "Offer", itemOffered: { "@type": "Service", name: "Security alert escalation" } },
         ],
       },
     },

@@ -601,7 +601,7 @@
       {
         "title": "Multi-room and multi-site estates",
         "text": "One contract and one standard of care across floors, buildings and locations.",
-        "href": "#enq=multi&src=Space%3A+Multiple+rooms+or+sites&f_space_type=Multiple+rooms+or+sites",
+        "href": "#enq=multi&src=Space%3A+Multiple+rooms+or+sites",
         "linkText": "Plan multi-site cover"
       }
     ]
@@ -831,14 +831,7 @@
           "Training and conference rooms",
           "Auditoriums and event spaces",
           "Video walls and LED displays",
-          "Command and control rooms",
-          {
-            "label": "Multiple rooms or sites",
-            "hideIn": [
-              "new",
-              "renew"
-            ]
-          }
+          "Command and control rooms"
         ]
       },
       {
