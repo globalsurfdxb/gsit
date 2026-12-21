@@ -6,7 +6,8 @@ const ARROW = "/assets/images/icons/fullarrow.svg";
 
 // Page banner: tag, heading, buttons and key figures over the hero photo (its own crop on phones)
 // art: optional inline illustration in place of the hero photo (e.g. the IoT page's animated building SVG)
-export default function Hero({ page, art }: { page: CyberSolutionPage; art?: ReactNode }) {
+// darkTone: white copy on a fade in this hex colour, for dark navy banner photos (e.g. the IoT page); leave off for the usual white fade
+export default function Hero({ page, art, darkTone }: { page: CyberSolutionPage; art?: ReactNode; darkTone?: string }) {
   const h = page.hero;
   return (
     <BannerMain
@@ -35,6 +36,8 @@ export default function Hero({ page, art }: { page: CyberSolutionPage; art?: Rea
       descstyle="max-w-[60ch]"
       keypointsColumns={1}
       desktopOverlay
+      darkMode={!!darkTone}
+      darkTone={darkTone}
       contentWidthLg="57"
       art={art}
     />
