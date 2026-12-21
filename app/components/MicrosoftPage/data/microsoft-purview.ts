@@ -9,7 +9,12 @@ export const page: MicrosoftPageData = {
     description: "Microsoft Purview in Dubai: sensitivity labels, DLP, insider risk, eDiscovery and Copilot data protection, set up and supported by GS IT in the UAE.",
     ogTitle: "Microsoft Purview in Dubai | GS IT",
     ogDescription: "Microsoft Purview in Dubai: sensitivity labels, DLP, insider risk, eDiscovery and Copilot data protection, set up and supported by GS IT in the UAE.",
-    image: "/assets/images/microsoft/microsoft-purview-graphic.webp"
+    // Share image: the page's mobile banner
+    image: "/assets/images/microsoft/microsoft-purview-mob-banner.jpeg",
+    imageWidth: 980,
+    imageHeight: 817,
+    imageType: "image/jpeg",
+    imageAlt: "Compliance officer reviewing protected documents on a monitor and tablet"
   },
   jsonLd: [
     {
@@ -96,14 +101,16 @@ export const page: MicrosoftPageData = {
       ]
     }
   ],
-  hero: { 
+  heroPhoto: true, // full-width photo banner (was a framed product shot)
+  heroOverlay: true, // white fade on the left, behind the copy
+  hero: {
     tag: "Microsoft Purview",
     heading: "Microsoft Purview in Dubai\ndata protection and compliance",
     highlightLast: 4,
     description: "Microsoft Purview finds sensitive data in mail, files, Teams and Copilot, labels it, stops it leaving the company and keeps the records auditors ask for. GS IT designs your labels and policies and rolls them out without blocking everyday work.",
-    backgroundImage: "/assets/images/microsoft/microsoft-purview-graphic.webp",
-    backgroundImageAlt: "Microsoft Purview data protection graphic",
-    mobbanner: "/assets/images/microsoft/microsoft-purview-graphic.webp",
+    backgroundImage: "/assets/images/microsoft/microsoft-purview-banner.jpeg",
+    backgroundImageAlt: "Compliance officer reviewing protected documents on a monitor and tablet",
+    mobbanner: "/assets/images/microsoft/microsoft-purview-mob-banner.jpeg",
     buttons: [
       {
         text: "See the products",

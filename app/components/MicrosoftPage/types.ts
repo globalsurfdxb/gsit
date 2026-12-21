@@ -41,8 +41,9 @@ export interface MicrosoftPageData {
   jsonLd: Record<string, unknown>[]; // from the handoff, with its production URLs
   hero: FeatureItem;
   heroPhoto?: boolean; // hero image is a full background photo (default: a framed product shot on the right)
+  heroOverlay?: boolean; // white gradient over the left of the photo banner, behind the copy
   sections: Section[];
-  faq: { tag: string; heading: string; highlightLast: number; faqData: { question: string; answer: string }[] };
+  faq: { tag: string; heading: string; highlightLast: number; faqData: { question: string; answer: string; links?: { text: string; href?: string }[] }[] };
   enquiry: EnquiryTabsData;
   footNote: string;
 }

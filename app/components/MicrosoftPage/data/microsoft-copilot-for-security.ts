@@ -9,7 +9,12 @@ export const page: MicrosoftPageData = {
     description: "Microsoft Security Copilot in Dubai, formerly Copilot for Security: AI agents in Defender, Entra, Intune and Purview, set up and supported by GS IT.",
     ogTitle: "Microsoft Security Copilot in Dubai | GS IT",
     ogDescription: "Microsoft Security Copilot in Dubai, formerly Copilot for Security: AI agents in Defender, Entra, Intune and Purview, set up and supported by GS IT.",
-    image: "/assets/images/microsoft/microsoft-security-copilot-defender-portal.webp"
+    // Share image: the page's mobile banner
+    image: "/assets/images/microsoft/microsoft-copilot-for-security-mob-banner.jpeg",
+    imageWidth: 980,
+    imageHeight: 817,
+    imageType: "image/jpeg",
+    imageAlt: "Security analyst asking an AI assistant questions on a monitor"
   },
   jsonLd: [
     {
@@ -96,14 +101,16 @@ export const page: MicrosoftPageData = {
       ]
     }
   ],
-  hero: { 
+  heroPhoto: true, // full-width photo banner (was a framed product shot)
+  heroOverlay: true, // white fade on the left, behind the copy
+  hero: {
     tag: "Microsoft Copilot for Security",
     heading: "Microsoft Security Copilot in Dubai\nAI for security and IT teams",
     highlightLast: 6,
     description: "Microsoft Security Copilot, formerly Copilot for Security, brings AI assistance and agents into Defender, Entra, Intune and Purview. It summarises incidents, writes hunting queries and triages alerts. If you have Microsoft 365 E5 or E7, it is included. GS IT switches it on, connects it to your tools and trains your team to use it.",
-    backgroundImage: "/assets/images/microsoft/microsoft-security-copilot-defender-portal.webp",
-    backgroundImageAlt: "Security Copilot agents in the Microsoft Defender portal next to the incident queue",
-    mobbanner: "/assets/images/microsoft/microsoft-security-copilot-defender-portal.webp",
+    backgroundImage: "/assets/images/microsoft/microsoft-copilot-for-security-banner.jpeg",
+    backgroundImageAlt: "Security analyst asking an AI assistant questions on a monitor",
+    mobbanner: "/assets/images/microsoft/microsoft-copilot-for-security-mob-banner.jpeg",
     buttons: [
       {
         text: "See the products",

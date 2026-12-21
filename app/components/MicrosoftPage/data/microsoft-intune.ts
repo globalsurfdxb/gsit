@@ -9,7 +9,12 @@ export const page: MicrosoftPageData = {
     description: `Microsoft Intune in Dubai: cloud device management for Windows, Mac, iOS and Android, set up and managed by GS IT for ${portfolioFormatted.clients}+ UAE businesses.`,
     ogTitle: "Microsoft Intune in Dubai | GS IT",
     ogDescription: `Microsoft Intune in Dubai: cloud device management for Windows, Mac, iOS and Android, set up and managed by GS IT for ${portfolioFormatted.clients}+ UAE businesses.`,
-    image: "/assets/images/microsoft/microsoft-intune-endpoint-admin.webp"
+    // Share image: the page's mobile banner
+    image: "/assets/images/microsoft/microsoft-intune-mob-banner.jpeg",
+    imageWidth: 980,
+    imageHeight: 817,
+    imageType: "image/jpeg",
+    imageAlt: "IT admin setting up a laptop, tablet and phone at a desk"
   },
   jsonLd: [
     {
@@ -96,15 +101,17 @@ export const page: MicrosoftPageData = {
       ]
     }
   ],
+  heroPhoto: true, // full-width photo banner (was a framed product shot)
+  heroOverlay: true, // white fade on the left, behind the copy
   hero: {
      
     tag: "Microsoft Intune",
     heading: "Microsoft Intune in Dubai\ndevice management from the cloud",
     highlightLast: 5,
     description: "Microsoft Intune enrols, configures, secures and updates company laptops and phones from the cloud, with no management server in your office. GS IT sets up Intune, moves your devices onto it and manages them after go-live.",
-    backgroundImage: "/assets/images/microsoft/microsoft-intune-endpoint-admin.webp",
-    backgroundImageAlt: "IT administrator in front of device management consoles on several screens",
-    mobbanner: "/assets/images/microsoft/microsoft-intune-endpoint-admin.webp",
+    backgroundImage: "/assets/images/microsoft/microsoft-intune-banner.jpeg",
+    backgroundImageAlt: "IT admin setting up a laptop, tablet and phone at a desk",
+    mobbanner: "/assets/images/microsoft/microsoft-intune-mob-banner.jpeg",
     buttons: [
       {
         text: "See the products",

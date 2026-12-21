@@ -9,11 +9,12 @@ export const page: MicrosoftPageData = {
     description: "Azure cloud solutions in Dubai: servers, virtual desktops, backup and disaster recovery in Azure UAE regions, migrated and managed by GS IT.",
     ogTitle: "Azure Cloud Solutions in Dubai | GS IT",
     ogDescription: "Azure cloud solutions in Dubai: servers, virtual desktops, backup and disaster recovery in Azure UAE regions, migrated and managed by GS IT.",
-    image: "/assets/images/microsoft/azure-cloud-solutions-mob-banner.jpeg", // share image = mobile banner (was microsoft-azure-abstract.webp)
-    imageWidth: 920,
-    imageHeight: 765,
+    // Share image: the page's mobile banner
+    image: "/assets/images/microsoft/azure-cloud-solutions-photo-mob-banner.jpeg",
+    imageWidth: 980,
+    imageHeight: 817,
     imageType: "image/jpeg",
-    imageAlt: "Glass desktop monitor showing the Microsoft Azure logo, with a keyboard and mouse on a white desk",
+    imageAlt: "Cloud engineer explaining a cloud architecture diagram on a monitor",
   },
   jsonLd: [
     {
@@ -141,6 +142,7 @@ export const page: MicrosoftPageData = {
       ]
     }
   ],
+  heroOverlay: true, // white fade on the left, behind the copy
   heroPhoto: true, // full-width photo banner (was a framed illustration)
   hero: { 
     tag: "Microsoft partner in Dubai",
@@ -148,9 +150,9 @@ export const page: MicrosoftPageData = {
     highlightLast: 4,
     description: "Run servers, virtual desktops, backup and disaster recovery on Microsoft Azure, from data centre regions in Dubai and Abu Dhabi. GS IT designs the environment, migrates your workloads and keeps the monthly bill under control.",
     // Previous hero: framed illustration /assets/images/microsoft/azure-cloud-solutions-hero.svg
-    backgroundImage: "/assets/images/microsoft/azure-cloud-solutions-banner.webp",
-    backgroundImageAlt: "Glass desktop monitor showing the Microsoft Azure logo, with a keyboard and mouse on a white desk",
-    mobbanner: "/assets/images/microsoft/azure-cloud-solutions-mob-banner.jpeg",
+    backgroundImage: "/assets/images/microsoft/azure-cloud-solutions-photo-banner.jpeg",
+    backgroundImageAlt: "Cloud engineer explaining a cloud architecture diagram on a monitor",
+    mobbanner: "/assets/images/microsoft/azure-cloud-solutions-photo-mob-banner.jpeg",
     buttons: [
       {
         text: "Explore Azure services",
@@ -267,7 +269,11 @@ export const page: MicrosoftPageData = {
             licence: {
               label: "Licensing",
               text: "Azure Virtual Desktop by usage. Windows 365 per user per month."
-            }, 
+            },
+            link: {
+              text: "Learn more",
+              href: "/desktop-as-a-service"
+            },
             enquire: {
               text: "Ask about it",
               href: "#enq=quote&model=Azure+Virtual+Desktop+or+Windows+365&src=Product%3A+Azure+Virtual+Desktop+and+Windows+365"

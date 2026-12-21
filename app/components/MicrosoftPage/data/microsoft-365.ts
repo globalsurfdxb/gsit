@@ -9,7 +9,12 @@ export const page: MicrosoftPageData = {
     description: `Microsoft 365 Business, Enterprise and Frontline plans in Dubai, with licensing, migration and support from GS IT, trusted by ${portfolioFormatted.clients}+ UAE businesses.`,
     ogTitle: "Microsoft 365 in Dubai | GS IT",
     ogDescription: `Microsoft 365 Business, Enterprise and Frontline plans in Dubai, with licensing, migration and support from GS IT, trusted by ${portfolioFormatted.clients}+ UAE businesses.`,
-    image: "/assets/images/microsoft/microsoft-365-copilot-app.webp"
+    // Share image: the page's mobile banner
+    image: "/assets/images/microsoft/microsoft-365-mob-banner.jpeg",
+    imageWidth: 980,
+    imageHeight: 817,
+    imageType: "image/jpeg",
+    imageAlt: "Three colleagues working together on Microsoft 365 at a laptop and monitor"
   },
   jsonLd: [
     {
@@ -149,14 +154,16 @@ export const page: MicrosoftPageData = {
       ]
     }
   ],
-  hero: { 
+  heroPhoto: true, // full-width photo banner (was a framed product shot)
+  heroOverlay: true, // white fade on the left, behind the copy
+  hero: {
     tag: "Microsoft 365 Products & Licensing",
     heading: "Microsoft 365 in Dubai\nplans, licensing and setup",
     highlightLast: 4,
     description: "Business, enterprise and frontline Microsoft 365 plans for UAE teams, matched to how each person works. GS IT licenses them, moves your mail and files across, and supports your users after go-live.",
-    backgroundImage: "/assets/images/microsoft/microsoft-365-copilot-app.webp",
-    backgroundImageAlt: "Microsoft 365 Copilot open on a laptop",
-    mobbanner: "/assets/images/microsoft/microsoft-365-copilot-app.webp",
+    backgroundImage: "/assets/images/microsoft/microsoft-365-banner.jpeg",
+    backgroundImageAlt: "Three colleagues working together on Microsoft 365 at a laptop and monitor",
+    mobbanner: "/assets/images/microsoft/microsoft-365-mob-banner.jpeg",
     buttons: [
       {
         text: "Compare plans",
@@ -517,7 +524,16 @@ export const page: MicrosoftPageData = {
             href: "/onedrive-sharepoint-file-migration"
           },
           {
-            text: "IMAP mail"
+            text: "IMAP mail",
+            href: "/imap-migration"
+          },
+          {
+            text: "SharePoint Server",
+            href: "/sharepoint-migration"
+          },
+          {
+            text: "Microsoft Teams",
+            href: "/microsoft-teams-migration"
           }
         ],
         buttons: [
