@@ -9,7 +9,11 @@ export const page: MicrosoftPageData = {
     description: "Azure cloud solutions in Dubai: servers, virtual desktops, backup and disaster recovery in Azure UAE regions, migrated and managed by GS IT.",
     ogTitle: "Azure Cloud Solutions in Dubai | GS IT",
     ogDescription: "Azure cloud solutions in Dubai: servers, virtual desktops, backup and disaster recovery in Azure UAE regions, migrated and managed by GS IT.",
-    image: "/assets/images/microsoft/microsoft-azure-abstract.webp"
+    image: "/assets/images/microsoft/azure-cloud-solutions-mob-banner.jpeg", // share image = mobile banner (was microsoft-azure-abstract.webp)
+    imageWidth: 920,
+    imageHeight: 765,
+    imageType: "image/jpeg",
+    imageAlt: "Glass desktop monitor showing the Microsoft Azure logo, with a keyboard and mouse on a white desk",
   },
   jsonLd: [
     {
@@ -137,14 +141,16 @@ export const page: MicrosoftPageData = {
       ]
     }
   ],
+  heroPhoto: true, // full-width photo banner (was a framed illustration)
   hero: { 
     tag: "Microsoft partner in Dubai",
     heading: "Azure cloud solutions in Dubai\nhosted in the UAE",
     highlightLast: 4,
     description: "Run servers, virtual desktops, backup and disaster recovery on Microsoft Azure, from data centre regions in Dubai and Abu Dhabi. GS IT designs the environment, migrates your workloads and keeps the monthly bill under control.",
-    backgroundImage: "/assets/images/microsoft/azure-cloud-solutions-hero.svg",
-    backgroundImageAlt: "Azure services hosted in the UAE: virtual machines, virtual desktops, backup, storage, networking and hybrid",
-    mobbanner: "/assets/images/microsoft/azure-cloud-solutions-hero.svg",
+    // Previous hero: framed illustration /assets/images/microsoft/azure-cloud-solutions-hero.svg
+    backgroundImage: "/assets/images/microsoft/azure-cloud-solutions-banner.webp",
+    backgroundImageAlt: "Glass desktop monitor showing the Microsoft Azure logo, with a keyboard and mouse on a white desk",
+    mobbanner: "/assets/images/microsoft/azure-cloud-solutions-mob-banner.jpeg",
     buttons: [
       {
         text: "Explore Azure services",

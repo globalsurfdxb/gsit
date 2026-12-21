@@ -10,6 +10,7 @@ import { enquiryHref as enq, type EnquiryTabsData } from "@/app/components/commo
 const IMG = "/assets/images/commercial-tvs";
 export const PAGE_PATH = "/store/commercial-tvs";
 export const HERO = `${IMG}/commercial-tvs-hero.webp`;
+export const MOB_BANNER = `${IMG}/commercial-tvs-mob-banner.jpeg`; // phones and the share image
 
 export const seo = {
   title: "Commercial TVs in Dubai: Samsung, LG, Sony & More | GS IT",
@@ -17,8 +18,8 @@ export const seo = {
   ogTitle: "Commercial TVs in Dubai: Samsung, LG, Sony & More | GS IT",
   ogDescription:
     "Hotel and business TVs from Samsung, LG, Sony and Panasonic, supplied, mounted, configured and supported by GS IT across the UAE.",
-  image: HERO,
-  imageAlt: "Commercial TVs from Samsung, LG, Sony and Panasonic supplied by GS IT in Dubai",
+  image: MOB_BANNER, // share image = mobile banner (was HERO)
+  imageAlt: "Large wall-mounted commercial TV above the counter in a bright clothing store",
 };
 
 const outline = (text: string, href: string) => ({ text, icon: "", bgButton: "bg-white", dark: false, href });
@@ -31,7 +32,7 @@ export const bannerData = {
   description:
     "Commercial TVs in Dubai only pay off when every room behaves the same way, every day. GS IT supplies hotel and business TVs from Samsung, LG, Sony and Panasonic across the UAE, then mounts, configures and supports them, so your guests get a familiar screen and your team gets one place to manage it.",
   backgroundImage: HERO,
-  mobbanner: `${IMG}/commercial-tvs-hero.webp`,
+  mobbanner: MOB_BANNER, // own crop for phones (was the desktop hero)
   buttons: [
     {
       text: "Browse the range",

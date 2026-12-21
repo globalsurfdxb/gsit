@@ -10,7 +10,7 @@ export const data: EnvPageData = {
     "image": "/assets/images/cctv-residential-building/residential-building-cctv-dubai-hero.jpg",
     "imageWidth": 920,
     "imageHeight": 765,
-    "imageAlt": "Modern white apartment building with balconies and a glazed stairwell",
+    "imageAlt": "Two cars parked in a residential basement car park with a dome security camera on a pillar",
     "crumb": "Residential Building CCTV"
   },
   "service": {
