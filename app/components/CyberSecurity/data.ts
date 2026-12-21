@@ -1,4 +1,7 @@
 import { portfolioData } from "@/app/components/common/data";
+// Mobile banner, imported so its size is known at build time: it is also the page's og:image / twitter:image (see page.tsx)
+import bannerMobImage from "@/public/assets/images/cybersecurity/bannermob3.jpeg";
+export { bannerMobImage };
 
 export const bannerData = {
   tag: "Cybersecurity Solutions in Dubai & UAE",
@@ -7,7 +10,7 @@ export const bannerData = {
   description: "Stay ahead of threats with GS IT. As a trusted cybersecurity solutions provider, we secure your UAE business with reliable services customized to your specific risk profiles.",
   backgroundImage: "/assets/images/cybersecurity/banner.jpeg",
   backgroundImageAlt: "Cybersecurity analyst monitoring security systems in a security operations center",
-  mobbanner: "/assets/images/cybersecurity/bannermob3.jpeg",
+  mobbanner: bannerMobImage.src,
   mobbannerAlt: "Cybersecurity analyst monitoring threat activity across multiple security screens",
   points:[
    { value:"100+", desc:"Cybersecurity solutions deployed"},
