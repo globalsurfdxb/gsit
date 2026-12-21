@@ -344,7 +344,7 @@ export const aiApplicationSecurity: CyberSolutionPage = {
           items: [
             {
               logo: partnerLogo("fortinet-logo.svg", "Fortinet logo"),
-              partner: "Authorized Partner",
+              partner: "Partner",
               title: "Fortinet FortiAIGate",
               text: { text: "A self-hosted AI security gateway that sits between your apps, agents, models and MCP tools." },
               rows: [
@@ -355,7 +355,7 @@ export const aiApplicationSecurity: CyberSolutionPage = {
             },
             {
               logo: partnerLogo("sophos-logo.svg", "Sophos logo"),
-              partner: "Authorized Partner",
+              partner: "Partner",
               title: "Sophos AI Defense",
               text: { text: "Controls how staff use AI tools. Sophos does not currently sell a dedicated firewall for AI applications you build." },
               rows: [
@@ -366,7 +366,7 @@ export const aiApplicationSecurity: CyberSolutionPage = {
             },
             {
               logo: partnerLogo("palo-alto-networks-logo.png", "Palo Alto Networks logo"),
-              partner: "Authorized Partner",
+              partner: "Partner",
               title: "Prisma AIRS AI Runtime Security",
               text: { text: "Palo Alto Networks’ runtime protection for AI apps and agents, part of the Prisma AIRS platform." },
               rows: [
@@ -377,7 +377,7 @@ export const aiApplicationSecurity: CyberSolutionPage = {
             },
             {
               logo: partnerLogo("microsoft-logo.png", "Microsoft logo"),
-              partner: "Authorized Partner",
+              partner: "Partner",
               title: "Azure AI Content Safety & Defender for Cloud",
               text: { text: "Microsoft’s controls for AI apps on Azure: Prompt Shields screens inputs and Defender for Cloud raises AI threat alerts." },
               rows: [
@@ -388,7 +388,7 @@ export const aiApplicationSecurity: CyberSolutionPage = {
             },
             {
               logo: partnerLogo("cisco-logo.svg", "Cisco logo"),
-              partner: "Authorized Partner",
+              partner: "Partner",
               title: "Cisco AI Defense",
               text: { text: "Cisco’s AI security platform: AI inventory, supply chain checks, red teaming and runtime protection." },
               rows: [
@@ -399,7 +399,7 @@ export const aiApplicationSecurity: CyberSolutionPage = {
             },
             {
               logo: partnerLogo("cloudflare-logo.svg", "Cloudflare logo"),
-              partner: "Authorized Partner",
+              partner: "",
               title: "Cloudflare AI Security for Apps",
               text: { text: "AI detections added to Cloudflare WAF, previously called Firewall for AI." },
               rows: [
