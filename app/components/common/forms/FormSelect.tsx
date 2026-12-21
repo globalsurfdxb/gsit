@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useId, useLayoutEffect, useRef, useState, type KeyboardEvent } from "react";
+import { Fragment, useEffect, useId, useLayoutEffect, useRef, useState, type KeyboardEvent } from "react";
 import { createPortal } from "react-dom";
 import { Check, ChevronDown } from "lucide-react";
 import { cn } from "@/lib/utils/cn";
@@ -9,6 +9,7 @@ interface FormSelectProps {
   id: string;
   name?: string; // submitted with the form through a hidden native select
   options: (string | { value: string; label: string })[];
+  groups?: { label: string; options: (string | { value: string; label: string })[] }[]; // optional: options in labelled groups, after the plain options
   placeholder?: string;
   required?: boolean;
   clearable?: boolean; // optional fields: the placeholder is also the first option, so a choice can be undone
@@ -25,13 +26,22 @@ const LIST_MAX = 288; // px, about 7 options; longer lists scroll (thin scrollba
 // Dropdown for the site's forms: the field looks like the form's inputs, the list is the white rounded one.
 // The list scrolls like the page (wheel, touch, thin scrollbar), has no scroll arrows, and never locks the page.
 export default function FormSelect({
-  id, name, options, placeholder = "Select", required, clearable, value, defaultValue, onChange, className, invalid, describedBy,
+  id, name, options, groups, placeholder = "Select", required, clearable, value, defaultValue, onChange, className, invalid, describedBy,
 }: FormSelectProps) {
   const listId = useId();
+  const norm = (o: string | { value: string; label: string }) => (typeof o === "string" ? { value: o, label: o } : o);
   const items = [
     ...(clearable ? [{ value: "", label: placeholder }] : []),
-    ...options.map((o) => (typeof o === "string" ? { value: o, label: o } : o)),
+    ...options.map(norm),
+    ...(groups ?? []).flatMap((g) => g.options.map(norm)),
   ];
+  // group labels, keyed by the index of each group's first option
+  const heads: Record<number, string> = {};
+  let at = items.length - (groups ?? []).reduce((n, g) => n + g.options.length, 0);
+  for (const g of groups ?? []) {
+    if (g.options.length) heads[at] = g.label;
+    at += g.options.length;
+  }
   const [own, setOwn] = useState(defaultValue ?? ""); // used when no `value` is passed; "" shows the placeholder
   const current = value ?? own;
   const [open, setOpen] = useState(false);
@@ -116,12 +126,12 @@ export default function FormSelect({
   // bring the highlighted option into view inside the list only (never scrolls the page)
   useEffect(() => {
     const list = listRef.current;
-    const el = list?.children[active] as HTMLElement | undefined;
+    const el = document.getElementById(`${listId}-${active}`) ?? undefined; // by id: group labels sit between the options
     if (!reveal.current || !list || !el) return;
     reveal.current = false;
     if (el.offsetTop < list.scrollTop) list.scrollTop = el.offsetTop - 4;
     else if (el.offsetTop + el.offsetHeight > list.scrollTop + list.clientHeight) list.scrollTop = el.offsetTop + el.offsetHeight - list.clientHeight + 4;
-  }, [pos, active]);
+  }, [pos, active, listId]);
 
   const openList = () => {
     setActive(Math.max(items.findIndex((o) => o.value === current), 0));
@@ -199,7 +209,7 @@ export default function FormSelect({
         onKeyDown={onKeyDown}
         className={cn("flex h-auto min-w-0 cursor-pointer items-center justify-between gap-2 text-left shadow-none", className)}
       >
-        <span className={cn("min-w-0 truncate", !label && "text-[#999]")}>{label ?? placeholder}</span>
+        <span className={cn("min-w-0 truncate", !label && "text-paragraph")}>{label ?? placeholder}</span>
         <ChevronDown aria-hidden="true" className={cn("size-4 shrink-0 text-[#8a97ad] transition-transform", open && "rotate-180")} />
       </button>
 
@@ -217,8 +227,13 @@ export default function FormSelect({
             className="thin-scroll fixed z-[1100] max-w-[calc(100vw-2rem)] overflow-y-auto overscroll-contain rounded-xl border border-[#dbe7f5] bg-white p-1 text-[#111] shadow-[0_12px_32px_rgb(15_23_42/0.14)]"
           >
             {items.map((o, i) => (
+              <Fragment key={`${o.value || "__empty__"}-${i}`}>
+              {heads[i] && (
+                <li role="presentation" className="px-3 pb-1.5 pt-2.5 text-xs font-medium text-paragraph">
+                  {heads[i]}
+                </li>
+              )}
               <li
-                key={o.value || "__empty__"}
                 id={`${listId}-${i}`}
                 role="option"
                 aria-selected={current === o.value}
@@ -226,12 +241,13 @@ export default function FormSelect({
                 onClick={() => choose(i)}
                 className={cn(
                   "flex min-h-10 cursor-pointer items-center justify-between gap-2 whitespace-normal break-words rounded-lg py-2.5 pl-3 pr-3 text-[14px]",
-                  i === active ? "bg-[#eff6ff] text-primary" : o.value ? "text-[#111]" : "text-[#999]",
+                  i === active ? "bg-[#eff6ff] text-primary" : o.value ? "text-[#111]" : "text-paragraph",
                 )}
               >
                 {o.label}
                 {o.value && current === o.value && <Check aria-hidden="true" className="size-4 shrink-0 text-primary" />}
               </li>
+              </Fragment>
             ))}
             {/* fade hint: a soft white fade over the bottom edge while more options are below; gone at the end */}
             <li

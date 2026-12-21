@@ -601,7 +601,7 @@
       {
         "title": "Multi-room and multi-site estates",
         "text": "One contract and one standard of care across floors, buildings and locations.",
-        "href": "#enq=multi&src=Space%3A+Multiple+rooms+or+sites&f_space_type=Multiple+rooms+or+sites",
+        "href": "#enq=multi&src=Space%3A+Multiple+rooms+or+sites",
         "linkText": "Plan multi-site cover"
       }
     ]
@@ -822,14 +822,29 @@
           "multi"
         ],
         "full": true,
+        "halfIn": [
+          "multi"
+        ],
         "empty": "Not sure yet",
         "options": [
           "Meeting and boardrooms",
           "Training and conference rooms",
           "Auditoriums and event spaces",
           "Video walls and LED displays",
-          "Command and control rooms",
-          "Multiple rooms or sites"
+          "Command and control rooms"
+        ]
+      },
+      {
+        "name": "amc_type",
+        "label": "AMC type",
+        "type": "select",
+        "show": [
+          "multi"
+        ],
+        "noEmpty": true,
+        "options": [
+          "New AV AMC",
+          "Renew or extend an AMC"
         ]
       },
       {
@@ -923,6 +938,9 @@
       "space_type",
       "plan"
     ],
+    "initial": {
+      "amc_type": "New AV AMC"
+    },
     "detailsTitle": "Your details",
     "messageLabel": "Anything else we should know?",
     "messagePlaceholder": "Location, equipment brands, rooms that cannot fail",
