@@ -30,9 +30,9 @@ export const heroData: HeroData = {
   description:
     "GS IT fusion splices, terminates and tests the fiber that links your floors, buildings and data rooms, so every link is proven before it goes live.",
   backgroundImage: fiberSplicingAssets.heroDesktop,
-  backgroundImageAlt: "Technician loading fiber into a fusion splicer",
+  backgroundImageAlt: "Fiber cleaver holding a stripped optical fiber, with a yellow fiber cable on a steel bench",
   mobbanner: fiberSplicingAssets.heroMobile,
-  mobbannerAlt: "Technician loading fiber into a fusion splicer",
+  mobbannerAlt: "Fiber cleaver holding a stripped optical fiber, with a yellow fiber cable on a steel bench",
   keypoints: ["Fusion splicing", "Termination", "Extending and rerouting", "Loss and OTDR testing"],
   buttons: [
     { text: "Request splicing", icon: arrowIcon, bgButton: "bg-primary", dark: true, href: "#request" },
@@ -329,7 +329,7 @@ export const faqs = [
 /* ───────────── Request fiber work (shared contact section) ───────────── */
 export const contactData = {
   image: fiberSplicingAssets.contact,
-  imageAlt: "Tell Us About Your Fiber. We Will Splice and Test It.",
+  imageAlt: "Gloved hand inserting a yellow fiber cleaning stick into a blue multi-fiber connector",
   tag: "Request fiber work",
   heading: "Tell Us About Your Fiber.\nWe Will Splice and Test It.",
   description: "A route description or drawing helps, but it is not required.",

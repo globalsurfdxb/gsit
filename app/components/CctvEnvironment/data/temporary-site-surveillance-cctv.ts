@@ -8,9 +8,9 @@ export const data: EnvPageData = {
     "title": "Temporary Site CCTV in Dubai | Construction & Event Surveillance | GS IT",
     "description": "Temporary CCTV for construction sites, events and exhibitions in Dubai: solar and battery power, wireless and cellular connectivity, remote viewing, tamper alerts and SIRA-compliant setups.",
     "image": "/assets/images/cctv-temporary-site/temporary-site-cctv-dubai-hero.jpg",
-    "imageWidth": 960,
-    "imageHeight": 430,
-    "imageAlt": "Aerial view of a fenced construction site with excavators and trucks",
+    "imageWidth": 920,
+    "imageHeight": 765,
+    "imageAlt": "Construction site with a tower crane and buildings under construction",
     "crumb": "Temporary Site CCTV"
   },
   "service": {
@@ -61,7 +61,7 @@ export const data: EnvPageData = {
       "Cameras moved as your site changes"
     ],
     "backgroundImage": "/assets/images/cctv-temporary-site/temporary-site-cctv-dubai-hero.webp",
-    "mobbanner": "/assets/images/cctv-temporary-site/temporary-site-cctv-dubai-hero.webp",
+    "mobbanner": "/assets/images/cctv-temporary-site/temporary-site-cctv-dubai-mob-banner.jpeg",
     "buttons": [
       {
         "text": "Get a Free Consultation",
@@ -727,7 +727,7 @@ export const data: EnvPageData = {
     "heading": "Planning a Short-Term Project That\n Needs Surveillance?",
     "highlightLast": 2,
     "text": "Connect with our team to discuss temporary CCTV for your site. We’ll recommend cameras, power and connectivity that fit your dates and location.",
-    "image": "/assets/images/cctv-temporary-site/temporary-site-cctv-dubai-hero.webp",
+    "image": "/assets/images/cctv-temporary-site/temporary-site-cctv-dubai-cta-banner.webp",
     "steps": [
       {
         "title": "Tell us about your site",

@@ -8,9 +8,9 @@ export const data: EnvPageData = {
     "title": "Commercial Building CCTV Installation in Dubai | Towers & Malls | GS IT",
     "description": "Commercial building CCTV in Dubai for office towers, malls and mixed-use buildings: SIRA-certified installation, 4K and HDR cameras, central monitoring and 24/7 support.",
     "image": "/assets/images/cctv-commercial-building/commercial-building-cctv-dubai-hero.jpg",
-    "imageWidth": 1800,
-    "imageHeight": 764,
-    "imageAlt": "Commercial office towers beside a landscaped business park",
+    "imageWidth": 920,
+    "imageHeight": 765,
+    "imageAlt": "Wall-mounted display on a media unit in a furnished room",
     "crumb": "Commercial Building CCTV"
   },
   "service": {
@@ -70,7 +70,7 @@ export const data: EnvPageData = {
     ],
     "keypoints": [],
     "backgroundImage": "/assets/images/cctv-commercial-building/commercial-building-cctv-dubai-hero.webp",
-    "mobbanner": "/assets/images/cctv-commercial-building/commercial-building-cctv-dubai-hero.webp",
+    "mobbanner": "/assets/images/cctv-commercial-building/commercial-building-cctv-dubai-mob-banner.jpeg",
     "buttons": [
       {
         "text": "Get a Free Consultation",

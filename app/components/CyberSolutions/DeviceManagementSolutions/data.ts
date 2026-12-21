@@ -13,10 +13,10 @@ export const deviceManagement: CyberSolutionPage = {
     ogLocale: "en_AE",
     ogTitle: "Mobile Device Management Dubai | MDM & UEM Solutions | GS IT",
     ogDescription: "MDM services in Dubai for corporate & BYOD devices. Enroll, configure & manage phones, tablets & laptops from one console with GS IT.",
-    image: "/assets/images/cybersecurity/device-management-solutions/secure-multi-device.jpg",
-    imageWidth: 657,
-    imageHeight: 434,
-    imageAlt: "Mobile device management dashboard on desktop, tablet and smartphone",
+    image: "/assets/images/cybersecurity/device-management-solutions/mdm-mob-banner.jpeg", // share image = mobile banner (was secure-multi-device.jpg, still used further down the page)
+    imageWidth: 920,
+    imageHeight: 765,
+    imageAlt: "Hands holding a smartphone above an open laptop keyboard",
     twitterTitle: "Mobile Device Management Dubai | MDM & UEM Solutions | GS IT",
     twitterDescription: "MDM services in Dubai for corporate & BYOD devices. Enroll, configure & manage phones, tablets & laptops from one console with GS IT.",
   },
@@ -70,10 +70,11 @@ export const deviceManagement: CyberSolutionPage = {
     ],
     image: {
       src: "/assets/images/cybersecurity/device-management-solutions/mdm-banner.webp",
-      alt: "Mobile device management dashboard on a laptop with a managed tablet and smartphone",
-      width: 1672,
-      height: 941,
+      alt: "Hands holding a smartphone above an open laptop keyboard",
+      width: 1856,
+      height: 765,
     },
+    mobbanner: "/assets/images/cybersecurity/device-management-solutions/mdm-mob-banner.jpeg",
   },
   sections: [
     {
@@ -586,6 +587,9 @@ export const deviceManagement: CyberSolutionPage = {
     {
       type: "cta",
       id: "contact",
+      // Own CTA photo (was the shared cybersecurity/cta.jpeg fallback)
+      image: "/assets/images/cybersecurity/device-management-solutions/mdm-cta-banner.webp",
+      mobImage: "/assets/images/cybersecurity/device-management-solutions/mdm-cta-mob.jpeg",
       tag: "Get Started",
       heading: "Ready to manage every business device\nfrom one console?",
       highlightLast: 3,
