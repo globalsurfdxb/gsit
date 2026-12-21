@@ -30,11 +30,7 @@ export const cloudFirewall: CyberSolutionPage = {
     highlightLast: 3,
     description:
       "Protect your cloud servers, applications and network connections with a firewall designed for your cloud. GS IT helps businesses in Dubai and across the UAE plan, deploy and manage cloud firewall protection across public, private, hybrid and multi-cloud environments.",
-    keypoints: [
-      "Assessment, design, deployment and ongoing management",
-      "Firewall platform chosen for your environment",
-      "Itemised estimate for licence and cloud charges",
-    ],
+    
     buttons: [
       { text: "Request a Cloud Firewall Quote", href: QUOTE, outline: false },
       { text: `Call ${contactData.phone}`, href: contactData.phoneHref, outline: true, icon: "Phone" },
@@ -43,7 +39,7 @@ export const cloudFirewall: CyberSolutionPage = {
       { value: `${portfolioData.years}+`, desc: "Years Experience" },
       { value: "Cloud & Hybrid", desc: "Network protection" },
       { value: "End-to-End", desc: "Design to deployment" },
-      { value: "Ongoing Management", desc: "Rules, updates & logs" },
+      { value: "Centralised", desc: "Security management" },
     ],
     image: {
       src: HERO,
