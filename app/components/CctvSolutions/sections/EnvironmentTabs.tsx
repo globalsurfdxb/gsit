@@ -7,6 +7,7 @@ import { motion } from "framer-motion";
 import { ArrowLeft, ArrowRight, Check, ChevronDown } from "lucide-react";
 import SectionHeader from "@/app/components/common/Heading/SectionHeader";
 import CustomButton from "@/app/components/common/CustomButton";
+import HashButton from "@/app/components/common/HashButton";
 
 export interface EnvironmentItem {
   id: string;
@@ -18,7 +19,7 @@ export interface EnvironmentItem {
   points: string[];
   cameras: string[];
   note: string;
-  button: { text: string; href: string };
+  button: { text: string; href: string; shortText?: string };
   image: string;
   imageAlt: string;
 }
@@ -211,12 +212,18 @@ export default function EnvironmentTabs({ data }: { data: EnvironmentData }) {
         {/* Site not listed */}
         <p className="mt-8 rounded-2xl bg-[#f5f8fc] px-5 py-5 text-18 text-paragraph lg:mt-10 lg:px-6 2xl:py-6">
           {data.footer.text}{" "}
-          <Link
-            href={data.footer.link.href}
-            className="font-semibold text-primary underline underline-offset-4 hover:no-underline"
-          >
-            {data.footer.link.text}
-          </Link>{" "}
+          {data.footer.link.href.startsWith("#") ? (
+            <HashButton href={data.footer.link.href} className="font-semibold text-primary underline underline-offset-4 hover:no-underline">
+              {data.footer.link.text}
+            </HashButton>
+          ) : (
+            <Link
+              href={data.footer.link.href}
+              className="font-semibold text-primary underline underline-offset-4 hover:no-underline"
+            >
+              {data.footer.link.text}
+            </Link>
+          )}{" "}
           {data.footer.after}
         </p>
       </div>
@@ -257,7 +264,7 @@ function EnvironmentPanel({ item }: { item: EnvironmentItem }) {
         <p className="mt-6 border-l-2 border-primary py-2 pl-4 text-18 text-primary lg:mt-6">{item.note}</p>
 
         <div className="mt-4">
-          <CustomButton text={item.button.text} href={item.button.href} bgButton="bg-primary" dark className="!py-3" />
+          <CustomButton text={item.button.text} shortText={item.button.shortText} href={item.button.href} hideUrl bgButton="bg-primary" dark className="!py-3" />
         </div>
       </div>
 
