@@ -9,28 +9,33 @@ interface FaqAccordionItemProps {
   links?: { text: string; href?: string }[]; // phrases in the answer that link to another page
   isOpen: boolean;
   onToggle: () => void;
+  heading?: boolean; // opt-in: wrap the question button in an <h3>
 }
 
-export default function FaqAccordionItem({ number, question, answer, links, isOpen, onToggle }: FaqAccordionItemProps) {
+export default function FaqAccordionItem({ number, question, answer, links, isOpen, onToggle, heading = false }: FaqAccordionItemProps) {
+  const button = (
+    <button
+      onClick={onToggle}
+      className={`w-full flex items-center justify-between gap-4 py-4 md:py-4 cursor-pointer text-left cst ${isOpen ? "pb-2 md:pb-4" : "pb-4 md:pb-4"}`}
+    >
+      <div className="flex items-start gap-[14px] md:gap-3 lg:py-[5px] ">
+        <span className="text-primary text-18 flex-shrink-0">
+          {number}
+        </span>
+        <span className="text-primary text-18">
+          {question}
+        </span>
+      </div>
+      <svg width="13" height="7" viewBox="0 0 13 7" fill="none" xmlns="http://www.w3.org/2000/svg"
+        className={`flex-shrink-0 transition-transform duration-300 ${isOpen ? "rotate-180" : ""}`}>
+        <path d="M0.5 0.5L6.5 6.5L12.5 0.5" stroke="black" strokeLinecap="round" strokeLinejoin="round"/>
+      </svg>
+    </button>
+  );
+
   return (
     <div className="border-b border-[#D3D3D3] ptfst">
-      <button
-        onClick={onToggle}
-        className={`w-full flex items-center justify-between gap-4 py-4 md:py-4 cursor-pointer text-left cst ${isOpen ? "pb-2 md:pb-4" : "pb-4 md:pb-4"}`}
-      >
-        <div className="flex items-start gap-[14px] md:gap-3 lg:py-[5px] ">
-          <span className="text-primary text-18 flex-shrink-0">
-            {number}
-          </span>
-          <span className="text-primary text-18">
-            {question}
-          </span>
-        </div>
-        <svg width="13" height="7" viewBox="0 0 13 7" fill="none" xmlns="http://www.w3.org/2000/svg"
-          className={`flex-shrink-0 transition-transform duration-300 ${isOpen ? "rotate-180" : ""}`}>
-          <path d="M0.5 0.5L6.5 6.5L12.5 0.5" stroke="black" strokeLinecap="round" strokeLinejoin="round"/>
-        </svg>
-      </button>
+      {heading ? <h3>{button}</h3> : button}
 
       <div
         className="grid transition-all duration-300 ease-in-out"
