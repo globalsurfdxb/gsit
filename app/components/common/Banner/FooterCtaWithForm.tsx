@@ -78,8 +78,13 @@ interface ctaProps {
   plain?: boolean;
   /** Error messages float below the field instead of reserving a line under every field */
   floatingErrors?: boolean;
+
+  /** Phones: white fade from the bottom of the photo upward. Needs `--cta-ratio` (photo height ÷ width) on a parent, as CallbackSection sets. Default off. */
+  mobileImageFade?: boolean;
+
   /** Submit with the shared CustomButton instead of the plain full-width button. Left off: the plain button, as before */
   customSubmit?: boolean;
+
 }
 
 const defaultUserOptions = ["1 - 10", "11 - 25", "26 - 50", "51 - 100", "100+"];
@@ -136,6 +141,7 @@ export default function FooterCtaWithForm({
   extraAfterPoints = false,
   plain = false,
   floatingErrors = false,
+  mobileImageFade = false,
   customSubmit = false,
 }: ctaProps) {
   const [isMobile, setIsMobile] = useState(false);
@@ -402,9 +408,9 @@ export default function FooterCtaWithForm({
                   icon="/assets/images/icons/fullarrow.svg"
                 />
               </div>
-  
 
-                
+
+
           </div>
           {formEl}
         </div>
@@ -435,6 +441,18 @@ export default function FooterCtaWithForm({
             backgroundPosition: "top center",
           }}
         />
+      )}
+
+      {/* Phones: the photo dissolves into white at its bottom, so no edge shows (like the fade built into the IT AMC mobile CTA photo).
+          Same width as the photo layer and its height ÷ width ratio, so the fade ends exactly at the photo's bottom. */}
+      {isMobile && data.mobbanner && mobileImageFade && (
+        <div
+          aria-hidden="true"
+          className="md:hidden absolute inset-x-3 top-3 bg-[linear-gradient(0deg,#fff_0%,#fff_3%,rgba(255,255,255,0.85)_12%,rgba(255,255,255,0.45)_24%,rgba(255,255,255,0.12)_34%,rgba(255,255,255,0)_42%)]"
+          style={{ aspectRatio: "1 / var(--cta-ratio)" }}
+        >
+          <div className="absolute inset-x-0 -bottom-1 h-1.5 bg-white" />
+        </div>
       )}
 
       <div className="hidden md:block absolute inset-0 bg-[linear-gradient(90deg,#fff_0%,#fff_38%,rgba(255,255,255,0.9)_48%,rgba(255,255,255,0.55)_60%,rgba(255,255,255,0.2)_70%,rgba(255,255,255,0)_80%)]" />

@@ -89,6 +89,7 @@ export type Section =
         points?: string[]; // checklist under the text
         mobileImage?: string; // optional phone photo (default: image)
         mobileImageRatio?: number; // its height ÷ width; used instead of imageRatio when mobileImage is set
+        mobileImageFade?: boolean; // phones: white fade over the bottom of the photo, into the copy (default off)
         tag: string;
         heading: string;
         highlightLast: number;

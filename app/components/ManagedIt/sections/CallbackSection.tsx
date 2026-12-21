@@ -27,6 +27,7 @@ export default function CallbackSection({ s }: { s: SectionOf<"callback"> }) {
           points: s.points,
         }}
         plain={s.plain}
+        mobileImageFade={s.mobileImageFade}
         extra={s.plain ? undefined : <TalkFirstLine />}
         form={s.form}
         formKey="managed_it_callback"

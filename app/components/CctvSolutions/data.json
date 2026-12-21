@@ -755,27 +755,27 @@
     "subhead": "Two quotes for \"16 cameras\" can describe very different systems. These six factors explain most of the difference, and they are what our survey measures.",
     "items": [
       {
-        "title": "Number of views",
+        "title": "Number \nof views",
         "description": "Set by the areas you must cover, not a round number of cameras."
       },
       {
-        "title": "Detail level",
+        "title": "Detail \nlevel",
         "description": "Identifying faces at a door needs more resolution or a tighter lens than watching a car park."
       },
       {
-        "title": "Retention period",
+        "title": "Retention \nperiod",
         "description": "Keeping 90 days of footage needs about three times the storage of 30 days."
       },
       {
-        "title": "Cabling and distances",
+        "title": "Cabling \nand distances",
         "description": "Long runs, ceiling access and outdoor routes add materials and labour."
       },
       {
-        "title": "Software and analytics",
+        "title": "Software \nand analytics",
         "description": "VMS licences, ANPR and analytics are priced per camera or per feature."
       },
       {
-        "title": "Regulatory requirements",
+        "title": "Regulatory \nrequirements",
         "description": "SIRA-regulated sites need approved equipment, approval drawings and inspection support."
       }
     ],

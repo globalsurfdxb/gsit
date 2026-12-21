@@ -19,16 +19,17 @@ interface SliderKnowledgeInsightsProps {
   columns: FitColumn[];
   variant: "default" | "defaultBorder" | "subtitle" |"subtitleBorder";
   subtitleClass?:string;
+  columnTitleAs?: "h2" | "h3"; // tag of the column titles (default h2)
 }
 
-export default function WhoisThisFor({ data, columns, variant, subtitleClass }: SliderKnowledgeInsightsProps) {
+export default function WhoisThisFor({ data, columns, variant, subtitleClass, columnTitleAs }: SliderKnowledgeInsightsProps) {
 
 
   return (
     <section className="bg-white rounded-2xl py-82">
       <div className="container">
         <SectionHeader data={data} variant={variant} subtitleClass={subtitleClass} />
-        <BusinessFitGrid columns={columns} />
+        <BusinessFitGrid columns={columns} titleAs={columnTitleAs} />
       </div>
     </section>
   );

@@ -20,11 +20,12 @@ const Index = () => {
     <>
       <BannerMain bannerData={bannerData} descstyle="max-w-[42ch]" padding={'pt-[280px]   pb-4 md:py-[82px]  lg:py-[80px] 2xl:py-[128px]  3xl:pt-[165.5px] 3xl:pb-[164.5px]'} />
      <ClientPartner headerData={ClienteleData} variant={'default'} subtitleClass="lg:max-w-[32ch] xl:max-w-[45ch] " logo={logosData} />
-           <div id="what-we-offer" className="scroll-mt-24"><WhatWeOffer data={SectionHeaderData} variant={'defaultBorder'} subtitleClass="lg:max-w-[30ch] xl:max-w-[54ch]" arrow={true} /></div>
+           <div id="what-we-offer" className="scroll-mt-24"><WhatWeOffer data={SectionHeaderData} variant={'defaultBorder'} subtitleClass="lg:max-w-[30ch] xl:max-w-[54ch]" arrow={true} cardTitleAs="h4" /></div>
       <WhoisThisFor
         data={rightFitData}
         variant={'defaultBorder'}
         subtitleClass="lg:max-w-[30ch] xl:max-w-[50ch]"
+        columnTitleAs="h3"
         columns={[
           { title: businessFitData.business.title, items: businessFitData.business.items },
           { title: businessFitData.challenges.title, items: businessFitData.challenges.items },
