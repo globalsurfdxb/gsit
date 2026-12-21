@@ -37,7 +37,7 @@ export type Section =
 
 export interface MicrosoftPageData {
   slug: string;
-  seo: { title: string; description: string; ogTitle: string; ogDescription: string; image: string };
+  seo: { title: string; description: string; ogTitle: string; ogDescription: string; image: string; imageWidth?: number; imageHeight?: number; imageAlt?: string; imageType?: string }; // size, alt and type optional: added to og:image when set
   jsonLd: Record<string, unknown>[]; // from the handoff, with its production URLs
   hero: FeatureItem;
   heroPhoto?: boolean; // hero image is a full background photo (default: a framed product shot on the right)

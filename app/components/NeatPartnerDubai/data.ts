@@ -19,7 +19,7 @@ export const seo = {
     "GS IT is a Neat partner in Dubai, supplying and installing Neat Bar, Board, Pad and Center for Teams, Zoom and Google Meet rooms across the UAE.",
   // Share image: the page's mobile banner
   image: `${IMG}/neat-partner-dubai-mob-banner.jpeg`,
-  imageAlt: "Neat logo on an office wall below a timber slat panel",
+  imageAlt: "Neat video bar below two wall displays in a dark meeting room with an oval table",
 };
 
 export const bannerData: FeatureItem = {

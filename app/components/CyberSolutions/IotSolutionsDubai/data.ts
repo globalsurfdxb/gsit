@@ -25,10 +25,10 @@ export const iotSolutionsDubai: CyberSolutionPage = {
     ogLocale: "en_US",
     ogTitle: OG_TITLE,
     ogDescription: OG_DESCRIPTION,
-    image: `${IMG}/iot-solutions-dubai-og.jpg`,
-    imageWidth: 1200,
-    imageHeight: 630,
-    imageAlt: "IoT smart building solutions in Dubai: building systems reporting to one dashboard",
+    image: `${IMG}/iot-solutions-dubai-mob-banner.jpeg`, // share image = mobile banner (was iot-solutions-dubai-og.jpg, 1200 x 630)
+    imageWidth: 920,
+    imageHeight: 765,
+    imageAlt: "Hand tapping a tablet with glowing IoT network icons for Wi-Fi, security, location and devices",
     twitterTitle: OG_TITLE,
     twitterDescription: OG_DESCRIPTION,
   },
@@ -49,8 +49,9 @@ export const iotSolutionsDubai: CyberSolutionPage = {
       { value: "Real-Time Data", desc: "Energy, occupancy & access" },
       { value: "Multi-Sector", desc: "Facilities across every sector" },
     ],
-    // Not shown: the handoff's inline building SVG (IotArt.tsx) replaces the hero photo
-    image: { src: `${IMG}/iot-solutions-dubai-og.jpg`, alt: HERO_ALT, width: 1200, height: 630 },
+    // Photo banner (was not shown: the inline building SVG, IotArt.tsx, replaced it; alt was HERO_ALT)
+    image: { src: `${IMG}/iot-solutions-dubai-banner.webp`, alt: "Hand tapping a tablet with glowing IoT network icons for Wi-Fi, security, location and devices", width: 1856, height: 765 },
+    mobbanner: `${IMG}/iot-solutions-dubai-mob-banner.jpeg`,
   },
   sections: [
     {
@@ -64,10 +65,10 @@ export const iotSolutionsDubai: CyberSolutionPage = {
         subhead: "GS IT provides IoT services to facilities in every sector across the UAE, from offices and hotels to hospitals, schools and industrial sites.",
       },
       image: {
-        src: `${IMG}/iot-solutions-dubai-og.jpg`, // not shown: the inline diagram (IotArt.tsx) replaces it; alt is its label
-        alt: "Cooling, lighting, access control, fire monitoring and occupancy sensors linked to one central BMS integration layer",
-        width: 1200,
-        height: 800,
+        src: `${IMG}/iot-cloud-connected-devices.webp`, // photo (was not shown: the inline diagram, IotArt.tsx, replaced iot-solutions-dubai-og.jpg)
+        alt: "Finger touching a cloud icon linked to icons for Wi-Fi, streaming, data transfer, security, users and settings",
+        width: 692,
+        height: 461,
       },
       paragraphs: [
         "We start each engagement by reviewing the equipment already installed, from HVAC controllers to existing access panels. Temperature and lighting controls are then brought onto one platform built around that review.",
@@ -350,10 +351,10 @@ export const iotSolutionsDubai: CyberSolutionPage = {
       "primaryImageOfPage": {
         "@type": "ImageObject",
         "@id": `${SITE}/iot-services#primaryimage`,
-        "url": `${SITE}/assets/images/iot-solutions-dubai/iot-solutions-dubai-og.jpg`,
-        "width": 1200,
-        "height": 630,
-        "caption": "IoT smart building solutions in Dubai: building systems reporting to one dashboard"
+        "url": `${SITE}/assets/images/iot-solutions-dubai/iot-solutions-dubai-mob-banner.jpeg`,
+        "width": 920,
+        "height": 765,
+        "caption": "Hand tapping a tablet with glowing IoT network icons for Wi-Fi, security, location and devices"
       }
     },
     {
@@ -389,7 +390,7 @@ export const iotSolutionsDubai: CyberSolutionPage = {
       "serviceType": "IoT smart building integration and building management",
       "description": "GS IT designs and integrates IoT systems in Dubai that bring HVAC, lighting, access control and fire monitoring onto one connected building platform.",
       "url": `${SITE}/iot-services`,
-      "image": `${SITE}/assets/images/iot-solutions-dubai/iot-solutions-dubai-og.jpg`,
+      "image": `${SITE}/assets/images/iot-solutions-dubai/iot-solutions-dubai-mob-banner.jpeg`,
       "mainEntityOfPage": {
         "@id": `${SITE}/iot-services#webpage`
       },

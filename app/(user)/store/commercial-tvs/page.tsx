@@ -17,13 +17,13 @@ export const metadata: Metadata = {
         url: URL,
         title: seo.ogTitle,
         description: seo.ogDescription,
-        images: [{ url: IMAGE, width: 2172, height: 724, alt: seo.imageAlt }],
+        images: [{ url: IMAGE, type: "image/jpeg", width: 920, height: 765, alt: seo.imageAlt }],
     },
     twitter: {
         card: "summary_large_image",
         title: seo.ogTitle,
         description: seo.ogDescription,
-        images: [IMAGE],
+        images: [{ url: IMAGE, type: "image/jpeg", width: 920, height: 765, alt: seo.imageAlt }],
     },
 };
 

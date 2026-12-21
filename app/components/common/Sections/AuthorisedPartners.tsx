@@ -114,21 +114,13 @@ export default function AuthorisedPartners({
             <hr className="my-[clamp(32px,4vw,56px)] 3xl:my-[66px] text-[#D3D3D3]"/>
           <div>
             <p className="text-24 lg:text-32 text-primary font-medium ">{certificate?.title}</p>
-            <div className="mt-[24px] grid grid-cols-3 lg:grid-cols-6 gap-2 md:gap-[16px] lg:gap-[62.2px] items-center justify-center">
-              {certificate.data.map((certficate, ind) => (
-                <div
-                  key={ind}
-                  className="w-full h-[92px] flex items-center justify-center"
-                >
-                  <Image
-                    src={certficate.src}
-                    alt={certficate.alt}
-                    className="w-auto h-[92px] object-contain"
-                    width={218}
-                    height={92}
-                  />
-                </div>
-              ))}
+            {/* same fade-swap as the partner strip: a few logos shown, one at a time fades out and a hidden one fades in */}
+            <div className="mt-[24px] [&>div]:w-full">
+              <LogoSlider
+                partnersData={certificate.data}
+                slidecount={5}
+                imgheight="h-[56px] lg:h-[73px] 2xl:h-[92px]"
+              />
             </div>
           </div>
             </>
