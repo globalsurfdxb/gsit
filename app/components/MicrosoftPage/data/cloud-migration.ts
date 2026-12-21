@@ -110,7 +110,11 @@ export const page: MicrosoftPageData = {
     description: SEO_DESC,
     ogTitle: SEO_TITLE,
     ogDescription: SEO_DESC,
-    image: "/assets/images/cloud-migration/cloud-migration-og.jpg",
+    image: "/assets/images/cloud-migration/cloud-migration-og.jpg", // same crop as the mobile banner
+    imageWidth: 920,
+    imageHeight: 765,
+    imageType: "image/jpeg",
+    imageAlt: "Three colleagues on an office sofa looking at a laptop together",
   },
   jsonLd: [
     {
@@ -162,7 +166,7 @@ export const page: MicrosoftPageData = {
     description:
       "You need your servers and applications in the cloud without losing working days or data along the way. GS IT moves them one wave at a time, tests each workload in the cloud before your users switch over, and agrees a way back before every cutover.",
     backgroundImage: "/assets/images/cloud-migration/cloud-migration-hero.webp",
-    backgroundImageAlt: "IT professional working on a laptop in an office overlooking the city",
+    backgroundImageAlt: "Three colleagues on an office sofa looking at a laptop together",
     mobbanner: "/assets/images/cloud-migration/cloud-migration-hero-mobile.webp",
     buttons: [
       {

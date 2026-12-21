@@ -7,7 +7,13 @@ import { schemaFilter } from "@/app/components/common/schemaFilter";
 
 export const microsoftMetadata = (data: MicrosoftPageData): Metadata => {
   const url = `${SITE}/${data.slug}`;
-  const image = `${SITE}${data.seo.image}`;
+  const s = data.seo;
+  const image = {
+    url: `${SITE}${s.image}`,
+    ...(s.imageWidth && s.imageHeight && { width: s.imageWidth, height: s.imageHeight }),
+    ...(s.imageType && { type: s.imageType }),
+    ...(s.imageAlt && { alt: s.imageAlt }),
+  };
   return {
     title: data.seo.title,
     description: data.seo.description,

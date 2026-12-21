@@ -8,9 +8,9 @@ export const data: EnvPageData = {
     "title": "CCTV Camera for Home & Villa Installation in Dubai | GS IT",
     "description": "Villa & home CCTV installation in Dubai: wired or Wi-Fi security cameras for villas, townhouses and apartments, with night vision and live view on your phone.",
     "image": "/assets/images/cctv-home/villa-home-cctv-camera-dubai-hero.jpg",
-    "imageWidth": 1040,
-    "imageHeight": 560,
-    "imageAlt": "Family relaxing together on a sofa in a bright living room",
+    "imageWidth": 920,
+    "imageHeight": 765,
+    "imageAlt": "Dome security camera on a villa boundary wall beside a palm-lined street",
     "crumb": "Villa & Home CCTV"
   },
   "service": {
@@ -78,7 +78,7 @@ export const data: EnvPageData = {
       "Placed to respect your neighbors’ privacy"
     ],
     "backgroundImage": "/assets/images/cctv-home/villa-home-cctv-camera-dubai-hero.webp",
-    "mobbanner": "/assets/images/cctv-home/villa-home-cctv-camera-dubai-hero.webp",
+    "mobbanner": "/assets/images/cctv-home/villa-home-cctv-camera-dubai-mob-banner.jpeg",
     "buttons": [
       {
         "text": "Get a Free Consultation",
@@ -625,7 +625,7 @@ export const data: EnvPageData = {
     "heading": "Still Compromising on\n Your Home’s Security?",
     "highlightLast": 3,
     "text": "Discover villa and home CCTV tailored to your needs. We’ll review your home and recommend cameras, storage and setup that fit your family.",
-    "image": "/assets/images/cctv-home/villa-home-cctv-camera-dubai-hero.webp",
+    "image": "/assets/images/cctv-home/villa-home-cctv-camera-dubai-cta-banner.webp",
     "steps": [
       {
         "title": "Tell us about your home",

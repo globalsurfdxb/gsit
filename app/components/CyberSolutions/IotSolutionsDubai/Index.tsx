@@ -10,14 +10,17 @@ import TableSection from "../sections/TableSection";
 import FaqBlock from "../sections/FaqBlock";
 import Enquiry from "../sections/Enquiry";
 import { iotSolutionsDubai as page } from "./data";
-import { IotHeroArt, IotOverviewDiagram } from "./IotArt";
+// import { IotHeroArt, IotOverviewDiagram } from "./IotArt"; // hero art no longer shown
+// import { IotOverviewDiagram } from "./IotArt"; // overview art replaced by a photo
 
 // Sections in the order of data.ts: section(page, i, type) reads entry i and checks its type
 const Index = () => (
   <>
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: solutionJsonLd(page) }} />
-    <Hero page={page} art={<IotHeroArt />} />
-    <IntroSection s={section(page, 0, "intro")} art={<IotOverviewDiagram />} /> {/* #overview */}
+    {/* Photo banner on a navy fade (was the inline building SVG: <Hero page={page} art={<IotHeroArt />} />) */}
+    <Hero page={page} darkTone="#06264d" />
+    {/* Photo in the card (was the inline diagram: <IntroSection s={section(page, 0, "intro")} art={<IotOverviewDiagram />} />) */}
+    <IntroSection s={section(page, 0, "intro")} /> {/* #overview */}
     <RolesSection s={section(page, 1, "roles")} /> {/* #services */}
     <CardsSection s={section(page, 2, "cards")} /> {/* #signs */}
     <GridSection s={section(page, 3, "grid")} /> {/* #insights */}

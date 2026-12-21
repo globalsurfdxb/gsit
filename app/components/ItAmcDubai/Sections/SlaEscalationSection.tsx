@@ -20,6 +20,7 @@ type SlaEscalationSectionProps = {
       resolutionApproachTitle: string;
       resolutionApproachDesc: string;
       features?: { label: string; value: string }[]; // optional label/value rows under the description
+      titleLinks?: TextWithLinks["links"]; // optional: phrases in the title that link to another page, styled as plain heading text (SEO links)
     }[];
     disclaimer: string; // empty: no disclaimer line
     disclaimerLink?: { text: string; href: string }; // appended to the disclaimer
@@ -126,7 +127,7 @@ export const SlaEscalationSection: React.FC<SlaEscalationSectionProps> = ({
                     </span>
 
                     <h3 className="mb-2 text-[22px] font-medium leading-[1.59] text-primary">
-                      {item.title}
+                      {item.titleLinks ? <Linked value={{ text: item.title, links: item.titleLinks }} className="" /> : item.title}
                     </h3>
                     <p className="text-[16px] leading-[1.4] lg:leading-[1.625] text-paragraph">
                       {item.description}

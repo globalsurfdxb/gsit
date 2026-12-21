@@ -6,7 +6,7 @@ import SectionTag from "@/app/components/common/SectionTag";
 import CustomButton from "@/app/components/common/CustomButton";
 import LucideIcon from "@/app/components/common/LucideIcon";
 import OnePartnerSection from "@/app/components/ItAmcDubai/OnePartnerSection";
-import Crossfade from "./Crossfade";
+import PhotoFrame from "./PhotoFrame";
 import type { CtaBar, Head, InfoBox, Rich, Section } from "./types";
 
 // Section bodies for the Managed IT pages that have no close match among the existing components
@@ -125,7 +125,7 @@ export function Intro({ s }: { s: Of<"intro"> }) {
               ))}
             </div>
           </div>
-          {o.images?.length ? <Crossfade images={o.images} /> : null}
+          {o.images?.length ? <PhotoFrame images={o.images} /> : null}
         </div>
         {b && (
           <>
