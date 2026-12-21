@@ -172,6 +172,7 @@
       "text": "Working Alongside Your Fit-Out: We agree display backing, power, data and cutout positions with your design and fit-out teams early, which keeps finished walls and ceilings from being reopened later.",
       "button": {
         "text": "Plan installation with your fit-out",
+        "shortText": "Plan installation",
         "href": "#enq=new&src=Installation%3A+fit-out"
       }
     }
@@ -256,6 +257,7 @@
       "text": "We can integrate or reconfigure an existing setup: add video conferencing, replace a failing control system or bring several rooms onto one consistent interface.",
       "button": {
         "text": "Ask about integrating existing AV",
+        "shortText": "Enquire now",
         "href": "#enq=upgrade&src=Integration%3A+existing+equipment"
       }
     }
@@ -342,6 +344,7 @@
       "text": "If you need a design, our consultants plan the room and provide 2D drawings, with 3D on request, before installation starts.",
       "button": {
         "text": "No design yet? <uppercase>S</uppercase>tart with AV consulting",
+        "shortText": "AV consulting",
         "href": "/av-design-and-consulting"
       }
     }

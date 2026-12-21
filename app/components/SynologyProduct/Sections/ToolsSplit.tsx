@@ -30,10 +30,10 @@ export default function ToolsSplit({ data }: { data: ToolsData }) {
           <ul className="grid gap-3 rounded-2xl border border-[#efefef] bg-[#fcfcfc] px-[26px] py-6">
             {data.checks.map((c) => (
               <li key={c} className="grid grid-cols-[28px_minmax(0,1fr)] items-start gap-2.5 text-[15.5px] text-[#111]">
-                <span className="grid size-7 place-items-center rounded-full bg-[#eef5ff] text-primary">
+                <span className="grid size-5 lg:size-7 place-items-center rounded-full bg-[#eef5ff] text-primary">
                   <Check strokeWidth={1.5} className="size-4" aria-hidden />
                 </span>
-                <span className="pt-0.5">{c}</span>
+                <span >{c}</span>
               </li>
             ))}
           </ul>

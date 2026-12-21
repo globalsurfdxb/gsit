@@ -30,16 +30,16 @@ export const webApplicationFirewall: CyberSolutionPage = {
     highlightLast: 3,
     description:
       "Stop attacks on your website, customer portal and APIs before they cost you sales, data or downtime. GS IT recommends the right WAF for your hosting and traffic, then deploys, tunes and supports it for you.",
-    keypoints: ["Multi-brand advice, not a single-product pitch", "Cloud, virtual or physical WAF to suit your hosting", "Itemised quote before you commit"],
+    // keypoints: ["Multi-brand advice, not a single-product pitch", "Cloud, virtual or physical WAF to suit your hosting", "Itemised quote before you commit"],
     buttons: [
       { text: "Get a WAF Recommendation", href: QUOTE, outline: false },
       { text: `Call ${contactData.phone}`, href: contactData.phoneHref, outline: true, icon: "Phone" },
     ],
     points: [
       { value: `${portfolioData.years}+`, desc: "Years Experience" },
-      { value: "Web & API Protection", desc: "Websites, portals & APIs" },
-      { value: "Cloud, Virtual & Physical", desc: "WAF deployments" },
-      { value: "Watch-Mode Tuning", desc: "Before blocking goes live" },
+      { value: "Web & API ", desc: "Protection" },
+      { value: "Proactive ", desc: "Web attack detection" },
+      { value: "Secure ", desc: "portals and APIs" },
     ],
     image: {
       src: HERO,
@@ -308,7 +308,7 @@ export const webApplicationFirewall: CyberSolutionPage = {
         partnerLogo("sophos-logo.svg", "Sophos logo"),
         partnerLogo("cloudflare-logo.svg", "Cloudflare logo"),
       ],
-      logoClass: "h-[20px] lg:h-[26px] 3xl:h-[30px] max-w-full object-contain", // wide wordmarks: shorter than the default logo strip
+        logoClass: "h-[20px] lg:h-[26px] 3xl:h-[30px] max-w-full object-contain mx-auto", // wide wordmarks: shorter than the default logo strip
     },
     {
       id: "waf-brands",

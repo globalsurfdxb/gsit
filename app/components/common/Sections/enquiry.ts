@@ -13,7 +13,7 @@ export interface EnquiryOption {
 export interface EnquiryField {
   name: string; // form field name sent to the endpoint
   label: string;
-  type: "select" | "text" | "number" | "month" | "textarea" | "checks"; // checks: pill checkboxes, sent as one comma-separated value (set defaults in initial)
+  type: "select" | "text" | "number" | "month" | "date" | "textarea" | "checks"; // checks: pill checkboxes, sent as one comma-separated value (set defaults in initial)
   show: string[]; // tabs this field appears on
   full?: boolean; // span both columns
   halfIn?: string[]; // optional, with full: one column on these tabs, leaving room for a field beside it (AV programming)

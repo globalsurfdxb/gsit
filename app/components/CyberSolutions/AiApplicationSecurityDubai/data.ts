@@ -30,7 +30,7 @@ export const aiApplicationSecurity: CyberSolutionPage = {
     highlightLast: 3,
     description:
       "Put AI chatbots, assistants and agents to work without opening a new way in for attackers. GS IT assesses your AI applications in Dubai and the UAE, then deploys and tunes guardrails that can detect and block prompt injection and data leaks.",
-    keypoints: ["Detect and block prompt injection attempts", "Find and redact sensitive data in prompts and answers", "Limit which tools your AI agents can use"],
+   
     buttons: [
       { text: "Request an AI Security Consultation", href: QUOTE, outline: false },
       { text: `Call ${contactData.phone}`, href: contactData.phoneHref, outline: true, icon: "Phone" },
@@ -323,9 +323,10 @@ export const aiApplicationSecurity: CyberSolutionPage = {
         partnerLogo("sophos-logo.svg", "Sophos logo"),
         partnerLogo("palo-alto-networks-logo.png", "Palo Alto Networks logo"),
         partnerLogo("microsoft-logo.png", "Microsoft logo"),
-        partnerLogo("cisco-logo.svg", "Cisco logo"),
+        { ...partnerLogo("cisco-logo.svg", "Cisco logo"), className: "h-[30px] lg:h-[38px] 3xl:h-[44px] max-w-full object-contain mx-auto" }, // Cisco reads small at the shared height
         partnerLogo("cloudflare-logo.svg", "Cloudflare logo"),
       ],
+      logoClass: "h-[20px] lg:h-[26px] 3xl:h-[30px] max-w-full object-contain mx-auto", // wide wordmarks: shorter than the default logo strip
     },
     {
       id: "ai-solutions",
