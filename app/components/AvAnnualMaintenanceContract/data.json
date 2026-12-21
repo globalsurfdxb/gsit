@@ -822,6 +822,9 @@
           "multi"
         ],
         "full": true,
+        "halfIn": [
+          "multi"
+        ],
         "empty": "Not sure yet",
         "options": [
           "Meeting and boardrooms",
@@ -829,7 +832,26 @@
           "Auditoriums and event spaces",
           "Video walls and LED displays",
           "Command and control rooms",
-          "Multiple rooms or sites"
+          {
+            "label": "Multiple rooms or sites",
+            "hideIn": [
+              "new",
+              "renew"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "amc_type",
+        "label": "AMC type",
+        "type": "select",
+        "show": [
+          "multi"
+        ],
+        "noEmpty": true,
+        "options": [
+          "New AV AMC",
+          "Renew or extend an AMC"
         ]
       },
       {
@@ -923,6 +945,9 @@
       "space_type",
       "plan"
     ],
+    "initial": {
+      "amc_type": "New AV AMC"
+    },
     "detailsTitle": "Your details",
     "messageLabel": "Anything else we should know?",
     "messagePlaceholder": "Location, equipment brands, rooms that cannot fail",

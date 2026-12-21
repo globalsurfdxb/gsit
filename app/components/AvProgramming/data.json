@@ -494,7 +494,13 @@
           "Huddle and collaboration spaces",
           "Auditoriums and event spaces",
           "Command and control rooms",
-          "Multiple rooms or sites"
+          {
+            "label": "Multiple rooms or sites",
+            "hideIn": [
+              "new",
+              "reprogram"
+            ]
+          }
         ]
       },
       {

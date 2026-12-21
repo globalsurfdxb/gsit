@@ -427,7 +427,7 @@ const spaces = [
   "Training and divisible rooms",
   "Auditoriums and townhalls",
   "Experience centres and lobbies",
-  "Multiple rooms or sites",
+  { label: "Multiple rooms or sites", hideIn: ["new", "upgrade"] },
 ];
 
 export const ctaData: EnquiryTabsData = {
@@ -453,7 +453,8 @@ export const ctaData: EnquiryTabsData = {
     { value: "expert", label: "Talk to an AV engineer", title: "Talk to an AV engineer", pickName: "Talk to an AV engineer", doneName: "consultation" },
   ],
   fields: [
-    { name: "space_type", label: "Type of space", type: "select", show: ["new", "upgrade", "multi"], full: true, empty: "Not sure yet", options: spaces },
+    { name: "space_type", label: "Type of space", type: "select", show: ["new", "upgrade", "multi"], full: true, halfIn: ["multi"], empty: "Not sure yet", options: spaces },
+    { name: "project_type", label: "Project type", type: "select", show: ["multi"], noEmpty: true, options: ["New rooms", "Upgrade existing rooms"] },
     {
       name: "control_scope",
       label: "What should the system control?",
@@ -496,7 +497,7 @@ export const ctaData: EnquiryTabsData = {
       placeholder: "e.g. Three remotes per room, displays left on overnight, calls slow to start",
     },
   ],
-  initial: { control_scope: "AV equipment" },
+  initial: { control_scope: "AV equipment", project_type: "New rooms" },
   linkFields: ["space_type"],
   detailsTitle: "Your details",
   messageLabel: "Anything else we should know?",

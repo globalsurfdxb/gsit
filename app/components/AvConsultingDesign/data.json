@@ -540,6 +540,9 @@
           "multi"
         ],
         "full": true,
+        "halfIn": [
+          "multi"
+        ],
         "empty": "Not sure yet",
         "options": [
           "Huddle spaces",
@@ -551,7 +554,26 @@
           "Classrooms",
           "Auditoriums",
           "Command and control rooms",
-          "Whole office or multiple sites"
+          {
+            "label": "Whole office or multiple sites",
+            "hideIn": [
+              "new",
+              "upgrade"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "project_type",
+        "label": "Project type",
+        "type": "select",
+        "show": [
+          "multi"
+        ],
+        "noEmpty": true,
+        "options": [
+          "New space",
+          "Upgrade existing"
         ]
       },
       {
@@ -660,6 +682,9 @@
     "linkFields": [
       "space_type"
     ],
+    "initial": {
+      "project_type": "New space"
+    },
     "detailsTitle": "YOUR DETAILS",
     "messageLabel": "Anything else we should know?",
     "messagePlaceholder": "Location, room sizes, users, existing equipment",
