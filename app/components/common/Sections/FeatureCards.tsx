@@ -13,8 +13,9 @@ export interface FeatureDataType {
   heading: string;
   highlightLast: number;
   subhead?: string;
-  columns?: 2 | 3; // cards per row on wide screens, default 2
+  columns?: 2 | 3 | 4; // cards per row on wide screens, default 2 (4: two per row up to 2xl, four from 2xl)
   data: FeatureCard[];
+  strip?: { title: string; text: string }; // optional band under the cards: title beside its text (stacked on mobile)
 }
 
 interface Props {
@@ -29,7 +30,7 @@ export default function FeatureCards({ data, variant, subtitleClass }: Props) {
       <div className="container">
         <SectionHeader data={data} variant={variant} subtitleClass={subtitleClass} />
 
-        <div className={`mt-52 grid gap-3 md:grid-cols-2 ${data.columns === 3 ? "xl:grid-cols-3" : ""}`}>
+        <div className={`mt-52 grid gap-3 md:grid-cols-2 ${data.columns === 3 ? "xl:grid-cols-3" : data.columns === 4 ? "2xl:grid-cols-4" : ""}`}>
           {data.data.map((f, i) => (
             <article
               key={i}
@@ -45,6 +46,12 @@ export default function FeatureCards({ data, variant, subtitleClass }: Props) {
             </article>
           ))}
         </div>
+        {data.strip && (
+          <div className="mt-3 flex flex-col items-start gap-2 rounded-[14px] bg-linear-to-r from-[#eef4fd] to-[#eaf1fc] px-7 py-5 md:flex-row md:items-center md:gap-7">
+            <h3 className="flex-none text-[19px] font-medium leading-[1.35] tracking-[-0.03em] text-[#111]">{data.strip.title}</h3>
+            <p className="text-[15px] leading-[1.65] text-paragraph">{data.strip.text}</p>
+          </div>
+        )}
       </div>
     </section>
   );

@@ -20,15 +20,17 @@ export const CASE_WORDS: string[] = [
   "IT", "AV", "MEP", "AMC", "ELV", "SLA", "AI", "GenAI", "ML", "LLM", "NLP", "SOC", "NOC", "MSP", "ISP", "SME", "SMB",
   "CEO", "CIO", "vCIO", "HR", "ERP", "CRM", "KPI", "OEM", "RMA", "BYOD", "BYOM", "VAPT", "CapEx", "OpEx", "DevOps",
   "SaaS", "BaaS", "DaaS", "DRaaS", "CCaaS", "FGaaS", "RTO", "RPO", "RMM", "HVAC", "BMS", "PMS", "POS", "ATM", "GIS",
-  "SCADA", "CAD", "ISO", "IEEE", "FCC", "CE", "UL", "UKCA", "VCCI", "BSMI", "RCM", "ISED", "SGCC", "KC", "NOM", "OT",
+  "SCADA", "CAD", "ISO", "IEEE", "FCC", "CE", "UL", "RoHS", "WEEE", "UKCA", "ETL", "CB", "VCCI", "BSMI", "RCM", "ISED", "SGCC", "KC", "NOM", "OT",
   "ID", "PIN", "QR", "CMS", "SCU", "TechMagic", "MultiBank",
 
   // Audio-visual and display
-  "CCTV", "IPTV", "VMS", "NVR", "PTZ", "ANPR", "LPR", "DSP", "AEC", "AGC", "ANC", "EQ", "SPL", "MEMS", "XLR",
+  "CCTV", "IPTV", "VMS", "NVR", "PTZ", "ANPR", "ANP", "CTS", "AVIXA", "LPR", "DSP", "AEC", "AGC", "ANC", "EQ", "SPL", "MEMS", "XLR",
   "HDMI", "HDBaseT", "SDVoE", "AVoIP", "AV-over-IP", "NDI", "Q-SYS", "QSC", "AMX", "JBL", "DisplayPort",
   "DisplayLink", "AirPlay", "LED", "LCD", "TFT", "HD", "UHD", "HDR", "CMOS", "RGB", "TV", "PC", "VESA", "KVM",
   "HFOV", "DFOV", "VFOV", "FoV", "DFoV", "HFoV", "WDR", "LiDAR", "tVOC", "EDLA", "MAXHUB", "ClickShare", "IR", "CEC",
-  "RCA", "OPS", "AVC", "MP", "AR", "BSS", "HAC",
+  "RCA", "OPS", "AVC", "MP", "AR", "BSS", "HAC", "DLED", "NTSC", "VGA", "DP", "SPDIF", "TVOC", "SD", "COB", "RSS", "MPEG", "WMV", "MKV", "FLV", "TS", "MP3", "JPG", "JPEG",
+  "HDCP", "RS-232",
+  "BMP", "PNG", "GIF", "GOB", "SMD",
 
   // Networking and connectivity
   "IP", "IPsec", "ANSI", "TIA", "Wi-Fi", "PoE", "UPOE", "GbE", "LAN", "WAN", "WLAN", "VLAN", "VXLAN", "EVPN", "VRF", "SD-WAN",
@@ -38,7 +40,7 @@ export const CASE_WORDS: string[] = [
   "NFC", "RFID", "BLE", "GPS", "LoRaWAN", "IoT", "SFP", "SFP+", "QSFP+", "QSFP-DD", "RJ-45", "UTP", "CWDM", "OTDR",
   "PSE", "PSU", "UPS", "PHY", "DIN", "EtherChannel", "StackPower", "StackWise", "CleanAir", "UniFi", "CloudKey",
   "GE", "AP", "HA", "RPS", "ISR", "MX", "XG", "VDOM", "CLI", "MGMT", "DSL", "MAB", "REST", "RFC", "GPIO", "AC", "DC",
-  "PD", "TX", "RX", "UBB", "FortiSwitches",
+  "PD", "TX", "RX", "UBB", "FortiSwitches", "OTA", "OTG",
 
   // Unified communications
   "VoIP", "PBX", "SIP", "SRTP", "PSTN", "ISDN", "EuroISDN", "BRI", "FXO", "FXS", "DECT", "IVR", "SMS", "SBC",
@@ -54,14 +56,14 @@ export const CASE_WORDS: string[] = [
   "SentinelOne", "NinjaOne", "KuppingerCole", "SpiderLabs", "InsightVM", "TruRisk", "SecPod", "X-Ops", "VBSpam",
 
   // Compute, storage and cloud
-  "NAS", "SAN", "RAID", "SSD", "HDD", "NVMe", "PCIe", "SATA", "iSCSI", "eMMC", "ECC", "RAM", "DRAM", "CPU", "vCPU",
+  "NAS", "SAN", "RAID", "SSD", "HDD", "NVMe", "PCIe", "SATA", "iSCSI", "eMMC", "ECC", "RAM", "DRAM", "CPU", "vCPU", "GPU",
   "NPU", "IOPS", "NTFS", "OS", "VM", "VMware", "vSphere", "ESXi", "Hyper-V", "XenServer", "AHV", "AWS", "vWAN",
   "ExpressRoute", "SQL", "MySQL", "MariaDB", "SAP", "HANA", "RHEL", "CentOS", "SDK", "API", "UI", "URL", "XML",
   "PDF", "cPanel", "SoC", "IBM", "AMD", "HP", "LG", "USB", "USB-A", "USB-B", "USB-C", "Type-A", "Type-B",
-  "Type-C", "PnP", "GB", "TB", "MB", "SIM",
+  "Type-C", "PnP", "GB", "TB", "MB", "SIM", "TOPS", "ARM",
 
   // Units (letters only; numbers stay with them: "5 GHz", "48 dB")
-  "GHz", "MHz", "kHz", "dB", "dBA", "dBi", "kV", "kW", "mA", "mAh",
+  "GHz", "MHz", "kHz", "dB", "dBA", "dBi", "kV", "kW", "mA", "mAh", "Hz", "VAC", "RH", "Wh",
 
   // Operating systems and software
   "macOS", "iOS", "IOS", "ChromeOS", "webOS", "RoomOS", "CollabOS", "HarmonyOS", "VideoOS", "iPhone", "iPad",
@@ -84,7 +86,7 @@ export const CASE_WORDS: string[] = [
   "IntelliFocus", "IntelliFrame", "PanaCast", "AVer", "AVHub", "XBar", "XBoard", "XCore", "SkyWave",
   "ControlSpace", "IntelliMix", "SpeechLine", "MobileConnect", "ProVisionaire", "TouchFlow", "DesignMax", "EdgeMax",
   "FreeSpace", "ArenaMatch", "ShowMatch", "PowerShare", "VoiceLift", "PoleVault", "WallVault", "TouchLink",
-  "ShareLink", "RealPresence", "SoundStation", "BeaconHD", "AirMedia", "XProtect", "OneScreen", "GoBright",
+  "ShareLink", "RealPresence", "SoundStation", "BeaconHD", "AirMedia", "XProtect", "OneScreen", "EShare", "GoBright", "QuizWiz", "SuprNotes", "SnapCam", "LearningHub",
   "NoiseBlockAI", "DirectorAI", "CryptoGuard", "VideoGuard", "ActiveProtection", "BreakingPoint",
 
   // Synology
@@ -108,7 +110,8 @@ export const NAME_WORDS: string[] = [
   "Teams Rooms", "Azure", "Intune", "Entra", "Copilot", "Mimecast", "Palo Alto Networks", "Safetica", "Sennheiser",
   "Shure", "Sophos", "Synology", "Ubiquiti", "Veeam", "Yamaha", "Yealink", "Yeastar", "HP Poly", "Poly", "Neat",
   "Zoom Rooms", "Google Meet", "Google", "Android", "Apple", "Samsung", "Hikvision", "Dahua", "Bosch",
-  "Honeywell", "Genetec", "Avigilon", "Kramer", "Dell", "Lenovo",
+  "Honeywell", "Genetec", "Avigilon", "Kramer", "Dell", "Lenovo", "Wandr", "Lessn", "Scrybe", "Amplifyr", "Schoology", "Moodle", "Google Classroom",
+  "Hubware", "Mali", "Facebook", "Instagram", "Canva", "Bluetooth", "Cortex",
 
   // Product names made of everyday words, kept as whole phrases only ("Plan Teams calling", "Get a Cyber Protect
   // Cloud proposal"); the single words stay ordinary
