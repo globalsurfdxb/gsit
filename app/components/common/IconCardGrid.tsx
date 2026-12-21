@@ -55,6 +55,7 @@ interface WhatWeOfferProps {
   titleColor?: string;
   titleMargin?: number;
   iconLeft?: boolean; // icon beside the title instead of above it
+  cardTitleAs?: "h3" | "h4"; // tag of each card title (default h3)
 }
 
 export default function IconCardGrid({
@@ -70,6 +71,7 @@ export default function IconCardGrid({
   titleColor,
   titleMargin,
   iconLeft,
+  cardTitleAs,
 }: WhatWeOfferProps) {
   return (
     <section className="bg-white rounded-2xl py-82">
@@ -90,7 +92,8 @@ export default function IconCardGrid({
           bg={bg}
           iconbg={iconbg}
           titleMargin={titleMargin}
-          iconLeft={iconLeft} 
+          iconLeft={iconLeft}
+          cardTitleAs={cardTitleAs}
         />
 
         {/* Optional: "Works with" logo band */}

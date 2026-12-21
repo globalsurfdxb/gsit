@@ -304,7 +304,7 @@ export const nextGenerationFirewall: CyberSolutionPage = {
           items: [
             {
               logo: partnerLogo("fortinet-logo.svg", "Fortinet logo"),
-              partner: "Authorized Partner",
+              partner: "Partner",
               title: "Fortinet FortiGate",
               text: { text: "FortiGate NGFWs run on FortiOS and Fortinet’s own security processors, with models from small branch units to data centre chassis." },
               rows: [
@@ -316,7 +316,7 @@ export const nextGenerationFirewall: CyberSolutionPage = {
             },
             {
               logo: partnerLogo("sophos-logo.svg", "Sophos logo"),
-              partner: "Authorized Partner",
+              partner: "Partner",
               title: "Sophos Firewall",
               text: { text: "Sophos Firewall runs on XGS Series appliances with the Xstream architecture, and is also available as a virtual or cloud firewall." },
               rows: [
@@ -328,7 +328,7 @@ export const nextGenerationFirewall: CyberSolutionPage = {
             },
             {
               logo: partnerLogo("palo-alto-networks-logo.png", "Palo Alto Networks logo"),
-              partner: "Authorized Partner",
+              partner: "Partner",
               title: "Palo Alto Networks",
               text: { text: "Palo Alto Networks NGFWs run PAN-OS, from PA-Series appliances for branch offices to data centre models, with central management in Panorama or Strata Cloud Manager." },
               rows: [
@@ -340,7 +340,7 @@ export const nextGenerationFirewall: CyberSolutionPage = {
             },
             {
               logo: partnerLogo("cisco-logo.svg", "Cisco logo"),
-              partner: "Authorized Partner",
+              partner: "Partner",
               title: "Cisco Firewall",
               text: { text: "Cisco Secure Firewall runs Threat Defense software, on models from small branch units to data centre appliances." },
               rows: [

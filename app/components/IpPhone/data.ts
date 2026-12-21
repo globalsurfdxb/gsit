@@ -9,9 +9,9 @@ export const bannerData = {
   mobbanner: "/assets/images/ip-phone/ip-phone-mob.jpg", 
   points:[
    { value: `${portfolioData.years}+ `, desc:"Years of Experience"},
-   { value: `${portfolioData.clients}+ `, desc:"Active Clients"},
-   { value: `${portfolioData.employees}+ `, desc:"Certified Engineers"},
-   { value: `${portfolioData.google_score} `, desc:"Google Reviews"}
+   { value: `Unified`, desc:"Business Communication"},
+   { value: `Intelligent`, desc:"Call Routing"},
+   { value: `Scalable`, desc:"Phone Systems"}
   ],
   buttons: [
     {
@@ -19,7 +19,7 @@ export const bannerData = {
       icon: "/assets/images/icons/fullarrow.svg",
       bgButton: "bg-primary",
       dark: true,
-      href: "/",
+      href: "/contact-it-services-dubai",
     } 
   ],
 };   
@@ -192,9 +192,8 @@ export const partnersHeaderData = {
   highlightLast: 2 , 
 };
   export const logoData= [
-  { src: "/assets/images/ip-phone/partner1.svg", alt: "" },
-  { src: "/assets/images/ip-phone/partner2.svg", alt: "" },
-  { src: "/assets/images/ip-phone/partner3.svg", alt: "" },
+  { src: "/assets/images/ip-phone/partner1.svg", alt: "" }, 
+  { src: "/assets/images/ip-phone/partner3-yealink.png", alt: "Yealink" },
   { src: "/assets/images/ip-phone/partner4.svg", alt: "" },
   { src: "/assets/images/ip-phone/partner5.svg", alt: "" },
   { src: "/assets/images/ip-phone/partner6.svg", alt: "" }, 
@@ -233,8 +232,8 @@ export const whygsData = {
   }, 
   {
     "title": "Annual Maintenance Contract (AMC) ",
-    "description": "Optional IT AMC plans provide ongoing maintenance, troubleshooting, upgrades, and technical assistance to keep communication systems operating efficiently.",
-    "url":"#"
+    "description": "Optional IT AMC plans provide ongoing maintenance, troubleshooting, upgrades, and technical assistance to keep communication systems operating efficiently.",
+    "url":"/it-amc-dubai"
   }, 
 ]
 };  
@@ -249,6 +248,7 @@ export const recomData = {
   description: "Ready to upgrade to a reliable IP phone system in Dubai? Whether you need IP phone solutions for small business or an enterprise IP telephone system, contact GS IT to discuss your requirements and get a free consultation.",
 
   cta: "Get a free site assessment",
+  ctaHref: "/contact-it-services-dubai",
  
 }; 
 

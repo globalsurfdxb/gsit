@@ -19,6 +19,7 @@ interface ServiceCardProps {
   titleMargin?:number
   // Icon beside the title and text instead of above them
   iconLeft?: boolean;
+  titleAs?: "h3" | "h4"; // tag of the card title (default h3)
 }
 
 export default function ServiceCard({
@@ -37,6 +38,7 @@ export default function ServiceCard({
   iconbg,
   titleMargin=16,
   iconLeft = false,
+  titleAs: Title = "h3",
 }: ServiceCardProps) {
   // Only real page links make the card clickable; "#" and "/" are placeholders
   const link = href && href !== "#" && href !== "/" ? href : undefined;
@@ -65,11 +67,11 @@ export default function ServiceCard({
         />
         {/* "contents" keeps the default stacked layout unchanged; iconLeft groups the text beside the icon */}
         <div className={iconLeft ? "flex min-w-0 flex-col gap-2" : "contents"}>
-        <h3
+        <Title
           className={`${titleMargin === 0 || iconLeft ? "!mt-0" : "mt-4"}  ${redtheme ? "text-paragraph " : "text-primary lg:mt-4"}   text-24 font-[500] 3xl:!leading-[1.4589]  tracking-[-3%]`}
         >
           {title}
-        </h3>
+        </Title>
         <p
           className={` ${redtheme ? "text-[#9a9a9a] " : "text-paragraph"} text-18 leading-[1.6] `}
         >
