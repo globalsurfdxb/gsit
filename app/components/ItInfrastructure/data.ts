@@ -1,7 +1,7 @@
  import { portfolioData } from "../common/data";
 
 export const bannerData = {
-  tag: "IT INFRASTRUCTURE · DUBAI & UAE · SINCE 2013",
+  tag: "IT Infrastructure · Dubai & UAE · Since 2013",
   heading: "Reliable & Ready to Scale \n IT Infrastructure Services in Dubai ",
   highlightLast: 5,
   description:
@@ -17,8 +17,8 @@ export const bannerData = {
       value: `${portfolioData.years}+ Years `,
       desc: "Hands-on infrastructure experience",
     },
-    { value: `Full Coverage`, desc: "From cabling to servers and storage " },
-    { value: `Multi-Sector`, desc: "Offices, healthcare, retail and more" },
+    { value: `Full Coverage`, desc: "Network, server and communications layers" },
+    { value: `Multi-Sector`, desc: "Corporate, healthcare, retail and more" },
     { value: `UAE Wide`, desc: "Projects delivered across the Emirates " },
   ],
   buttons: [
@@ -30,12 +30,19 @@ export const bannerData = {
       href: "#infrastructure-solutions",
       hideUrl: true,
     },
+    {
+      text: "Book a consultation",
+      icon: "/assets/images/icons/fullarrow.svg",
+      bgButton: "bg-white",
+      dark: false,
+      href: "/contact-it-services-dubai",
+    },
   ],
 };
 
 export const strugglingIssuesData= {
-  heading: "Struggling \n with these issues?",
-  highlightLast: 1,
+  heading: "Struggling with \n These Issues?",
+  highlightLast: 2,
   ctaText: "Solve them with GS IT",
   ctaHref: "/contact-it-services-dubai",
   issues: [
@@ -72,7 +79,7 @@ export const ITArchitectureData = {
   heading: "Advanced IT Architecture for \n Modern Businesses",
   highlightLast: 2,
   subhead:
-    `GS IT has spent over ${portfolioData.years} years supporting IT infrastructure in Dubai, working with businesses across the UAE on projects of different sizes. Our IT infrastructure solutions and services span core networking and cabling to server, cloud and security systems.`,
+    `GS IT has spent over ${portfolioData.years} years supporting IT infrastructure in Dubai, working with businesses across the UAE on projects of different sizes. Our IT infrastructure solutions and services span core networking and cabling to server, storage and business communications.`,
   items: [
     {
       type: "image",
@@ -85,34 +92,34 @@ export const ITArchitectureData = {
       icon: "ShieldCheck",
       title: "Certified Across \nLeading Platforms",
       description:
-        "Engineers carry certifications across major networking, cloud, and security platforms used worldwide.",
+        "Our engineers hold certifications across major networking, cloud and security platforms.",
     },
     {
       type: "card",
       icon: "HeartHandshake",
       title: "Long-Standing \nPresence in the UAE",
       description:
-        `${portfolioData.years}+ years of IT expertise in the UAE comes with supplier ties, permit familiarity, and compliance awareness.`,
+        `${portfolioData.years}+ years of IT expertise in the UAE comes with supplier ties, permit familiarity and compliance awareness.`,
     },
     {
       type: "card",
       icon: "HeartHandshake",
       title: "One Team from \nScoping to Handover",
       description:
-        "The engineers who scope your project remain responsible throughout installation, testing, and final delivery.",
+        "The engineers who scope your project remain responsible throughout installation, testing and final delivery.",
     },
     {
       type: "card",
       icon: "BriefcaseBusiness",
       title: "Confidentiality on \nEach Engagement",
       description:
-        "Business systems, credentials, and internal data are handled under strict confidentiality on each engagement.",
+        "Business systems, credentials and internal data are handled with strict confidentiality throughout the project.",
     },
     {
       type: "cta",
       title: "Explore IT \nInfrastructure Consulting",
       description:
-        "Strategic guidance on network design, capacity planning, and infrastructure optimization as your business grows.",
+        "Strategic guidance on network design, capacity planning and infrastructure optimization as your business grows.",
       href: "/it-consulting",
     },
   ],
@@ -126,7 +133,7 @@ export const whyGsitData = {
   {
     icon: "TriangleAlert",
     title: "Frequent Downtime",
-    description: "Repeated outages usually trace back to aging switches or overloaded cabling runs.",
+    description: "Repeated outages usually trace back to aging switches or damaged, poorly terminated cabling.",
     href: "#",
     featured: true,
   },
@@ -176,7 +183,7 @@ export const infrastructureData = {
   cta: {
     title: "Looking for a specific IT infrastructure solution? ",
     description:
-      "Our scope extends beyond the services featured here. Reach out today to evaluate how we can support your specific infrastructure needs. ",
+      "Our scope extends beyond the services featured here. Contact our team to discuss your requirements and the support available.",
     button: "Get in touch",
     href: "/contact-it-services-dubai",
     background: "bg-[#F5F9FC]",
@@ -191,7 +198,7 @@ export const infrastructureData = {
           titleLine1: "Structured Cabling",
           titleLine2: "",
           description:
-            "Cat6A and fiber built to ANSI/TIA-568 and ISO/IEC 11801 standards, Fluke tested and fully documented at handover.",
+            "Cat6, Cat6A and fiber installed to ANSI/TIA-568 and ISO/IEC 11801 standards, Fluke tested and documented at handover.",
           image: "/assets/images/it-infrastructure/cabling1.jpeg",
           alt: "Organized network patch panels and Ethernet cabling in an IT rack",
           highlighted: true,
@@ -319,9 +326,9 @@ export const infrastructureData = {
 };
 export const BridgingData = {
   tag: "Bridging the Gaps",
-  heading: "Common Infrastructure \n Gaps & How We Fix Them",
-  highlightLast: 6,
-  subhead: "Most infrastructure problems start small and go unaddressed. This is where an experienced IT infrastructure management company like GS IT makes a measurable difference.",
+  heading: "Infrastructure Gaps \n That Slow Businesses Down",
+  highlightLast: 4,
+  subhead: "Most infrastructure problems start small and go unaddressed until they affect daily work. An experienced IT infrastructure management company like GS IT closes these gaps with planning, documentation and the right equipment.",
   headers : {
     scenario: "Common Gap",
     without: "What It Leads To",
@@ -381,31 +388,31 @@ export const approachData = {
       number: "01",
       title: "Site Assessment",
       description:
-        "A walkthrough helps assess the space and clarifies what the business needs.",
+        "A walkthrough of the space confirms the layout, existing systems and what the business needs.",
     },
     {
       number: "02",
       title: "Design & Planning",
       description:
-        "A detailed layout is drafted covering cable paths, rack space, and equipment.",
+        "Our engineers draft a detailed layout covering cable paths, rack space and equipment.",
     },
     {
       number: "03",
       title: "Procurement & Sourcing",
       description:
-        "We source authentic hardware and materials based on approved blueprints.",
+        "We source genuine hardware and materials against the approved design.",
     },
     {
       number: "04",
       title: "Installation & Testing",
       description:
-        "Racks, switches, and cabling are set up on site, followed by certification and performance testing.",
+        "Racks, switches and cabling are set up on site, followed by certification and performance testing.",
     },
     {
       number: "05",
       title: "Handover & Documentation",
       description:
-        "Final cable maps, network configs, and warranty paperwork go to your team.",
+        "Your team receives final cable maps, network configurations and warranty documents.",
     },
     {
       number: "06",
@@ -416,31 +423,31 @@ export const approachData = {
   ],
 };
 export const trackRecordData = {
-  tag: "Built for UAE",
+  tag: "Built for the UAE",
   heading: "Compliance with \n UAE Infrastructure Realities",
   highlightLast: 3,
   subhead:
-    "Key local standards and conditions that guide how we design and deploy IT infrastructure in Dubai.",
+    "Local standards, regulations and carrier conditions shape how we design and deploy IT infrastructure in Dubai.",
   stats: [
     {
       title: "Global Cabling Standards",
       description:
-        "Cabling and testing follow ANSI/TIA-568 and ISO/IEC 11801, the standards common on UAE projects.",
+        "Cabling and testing follow ANSI/TIA-568 and ISO/IEC 11801, alongside TDRA building telecom specifications for UAE projects.",
     },
     {
       title: "UAE Data Residency Awareness",
       description:
-        "Data center and cloud links are planned around UAE data protection law and the sector rules that apply to your business.",
+        "Storage and hosting are planned around your data residency needs.",
     },
     {
       title: "SIRA-Certified CCTV Installations",
       description:
-        "We are SIRA-licensed for the installation of CCTV systems across Dubai.",
+        "GS IT is SIRA-certified for CCTV installation across Dubai.",
     },
     {
-      title: "du & e& Aligned Designs",
+      title: "Carrier-Ready Connectivity",
       description:
-        "Connectivity design accounts for reliance on du and e& (Etisalat) as the primary carriers serving UAE offices.",
+        "Connectivity designs account for du and e& (Etisalat), the primary carriers serving UAE offices.",
     },
   ],
 };
@@ -465,7 +472,7 @@ export const whygsData = {
   tag: "Why Choose Us",
   heading: "Custom Engineering & \n Execution for Modern IT Networks ",
   highlightLast:5,
-  subhead: "As an IT infrastructure solutions provider in Dubai, we focus on precise site surveys, clean physical execution, and long-term support, enabling efficient business operations.",
+  subhead: "Our work as an IT infrastructure solutions provider in Dubai combines careful site surveys, clean installation and long-term support that keeps business operations running smoothly.",
   whygs:[
   {
     "title": "Planning Before Purchase",
@@ -474,7 +481,7 @@ export const whygsData = {
   },
   {
     "title": "Vendor-Neutral Approach",
-    "description": "Hardware is recommended on technical fit and your workplace needs.",
+    "description": "We recommend hardware based on technical fit and your workplace needs.",
     "url":""
   },
   {
@@ -489,11 +496,11 @@ export const whygsData = {
   },
   {
     "title": "Complete Handover Documentation",
-    "description": "Final handovers feature full rack diagrams, detailed cable schematics, and access details.",
+    "description": "Final handovers feature full rack diagrams, detailed cable schematics and access details.",
     "url":""
   },
   {
-    "title": "AMC-Backed Expert Assistance",
+    "title": "SLA-Backed Expert Assistance",
     "description": "Ongoing support and maintenance available via SLA-backed AMC and managed services.",
     "url":""
   },
@@ -503,7 +510,7 @@ export const recomData = {
   backgroundImage:
     "/assets/images/it-infrastructure/it-infrastructure-cta.jpg",
   mobbanner: "/assets/images/it-infrastructure/mobctabanner.jpg",
-  tag: "",
+  tag: "Get Started",
   heading: "Let's Discuss \n What Your Infrastructure Needs. ",
   highlightLast: 7,
   description:
@@ -511,14 +518,14 @@ export const recomData = {
   cta: "Connect with experts ",
   ctaHref: "/contact-it-services-dubai",
   points: [
-    "No-Cost Site Evaluation",
-    "Room to Scale as You Grow",
-    "Pricing Matched to Scope",
-    "Configs and Cable Maps Provided",
+    "No-cost site evaluation",
+    "Room to scale as you grow",
+    "Pricing matched to scope",
+    "Configs and cable maps provided",
   ],
 };
 export const BusinessImpactData = {
-  tag: "Related services",
+  tag: "Related Services",
   heading: "Beyond Core \n IT Infrastructure Services",
   highlightLast: 3,
   subhead: "From regular maintenance to office moves, these services support continuous business operations and connectivity. ",
@@ -538,68 +545,68 @@ export const BusinessImpactData = {
    {
     icon: "Handshake",
     title: "IT Outsourcing Solutions",
-    description: "IT operations are handled by GS IT as your outsourced technical partner.",
+    description: "An outsourced technical partner that takes over day-to-day IT responsibilities for your business.",
     href: "/it-outsourcing-dubai",
   },
    {
     icon: "MapPinSearch",
     title: "IT Infrastructure Relocation",
-    description: "Hardware, cabling and network moves to your relocated workspace.",
+    description: "Planned moves of hardware, cabling and network equipment to your new workspace.",
     href: "/it-relocation",
   },
 ],
 
 };
 export const faqHeaderData = {
-  tag: "QUESTIONS WE GET ASKED",
+  tag: "Questions We Get Asked",
   heading: "Common Questions on \n IT Infrastructure Solutions",
   highlightLast:7,
  faqData : [
   {
-    question: "What is the typical turnaround for office cabling under IT infrastructure services in Dubai?",
-    answer: 'Timelines depend on office size and existing cable runs. A single floor usually takes three to five working days from installation to testing. Large-scale IT infrastructure solutions in Dubai, covering multiple floors or buildings, can extend over several weeks.',
+    question: "How long does office cabling take with IT infrastructure services in Dubai?",
+    answer: 'Most single-floor office cabling projects take three to four working days, including testing. Timelines depend on office size, point count and existing cable runs. Large-scale IT infrastructure solutions in Dubai, covering multiple floors or buildings can extend over several weeks.',
   },
   {
-    question: "Can GS IT redesign an existing network without replacing everything? ",
-    answer: 'Yes, most existing hardware can stay in place. GS IT reviews what is still functional and rebuilds only the parts causing performance issues. This keeps IT infrastructure optimization practical without unnecessary hardware expenses. ',
+    question: "Can GS IT redesign an existing network without replacing everything?",
+    answer: 'In many cases, the network can be redesigned around hardware that still performs well. GS IT reviews each component and rebuilds only the parts causing performance issues, keeping IT infrastructure optimization practical without unnecessary hardware expenses.',
   },
   {
     question: "Do you provide IT infrastructure support services after installation is complete?",
-    answer: 'Ongoing support is available as managed services for IT infrastructure under a separate AMC arrangement. Standard installation projects include testing and a handover period only. Businesses that need continuous IT infrastructure support services can add that coverage separately. ',
-    links: [{ text: "AMC arrangement", href: "/it-amc-dubai" }],
+    answer: 'Yes, ongoing IT infrastructure support is available through a separate IT AMC or a managed IT services agreement. Standard installation projects include testing and a handover period only. Businesses that need continuous IT infrastructure support services can add that coverage separately.',
+    links: [{ text: "IT AMC", href: "/it-amc-dubai" }],
   },
   {
-    question: "What is included in an IT infrastructure consulting engagement? ",
-    answer: 'Our IT infrastructure consulting services include a review of your current network, a design and capacity plan, and ongoing guidance as the business expands. The review highlights inefficiencies and areas to improve, and its findings guide layout and equipment choices well beyond the first installation.',
+    question: "What is included in an IT infrastructure consulting engagement?",
+    answer: 'Our IT infrastructure consulting services include a review of your current network, a design and capacity plan and ongoing guidance as the business expands. The review highlights inefficiencies and areas to improve, and its findings guide layout and equipment choices well beyond the first installation.',
     links: [{ text: "IT infrastructure consulting services", href: "/it-consulting" }],
   },
   {
     question: "How do you decide between structured cabling and wireless setups for an office?",
-    answer: 'The choice depends on device density, building layout, and the kind of flexibility the space needs. Wired connections generally suit fixed desks and heavy data transfer. Wireless setups work well for shared spaces and areas where running cable is difficult. ',
+    answer: 'The choice depends on device density, building layout and the kind of flexibility the space needs. Wired connections generally suit fixed desks and heavy data transfer. Wireless setups work well for shared spaces and areas where running cable is difficult.',
     links: [{ text: "Wireless setups", href: "/managed-wifi-solutions-dubai" }],
   },
   {
-    question: "Can a small business benefit from IT infrastructure outsourcing services? ",
-    answer: 'Yes, especially when no dedicated IT team is in place. Smaller businesses often rely on IT infrastructure outsourcing services for network setup and cabling work. Larger teams may only need support for specific projects.',
+    question: "Can a small business benefit from IT infrastructure outsourcing services?",
+    answer: 'Yes, especially when no dedicated IT team is in place. Smaller businesses often rely on IT infrastructure outsourcing services to run their network and day-to-day IT, while larger teams may only need support for specific projects.',
     links: [{ text: "IT infrastructure outsourcing services", href: "/it-outsourcing-dubai" }],
   },
   {
-    question: "What happens during a site assessment before a project starts? ",
-    answer: 'A site assessment covers existing cabling, available rack space and current network performance. The findings help decide the design plan and equipment list for the project. This step applies to most IT infrastructure management services regardless of project size. ',
+    question: "What happens during a site assessment before a project starts?",
+    answer: 'A site assessment covers existing cabling, available rack space and current network performance. The findings help decide the design plan and equipment list for the project. Most IT infrastructure management services start with this step, whatever the project size.',
   },
   {
     question: "Can existing servers be integrated into a new network design?",
-    answer: 'In most cases, yes. Existing servers are assessed for compatibility with new switching and storage components. Older hardware nearing end of life is flagged during the review with a clear reason noted. ',
+    answer: 'In most cases, yes. Existing servers are assessed for compatibility with new switching and storage components. Older hardware nearing end of life is flagged in the assessment report with the reason for replacement.',
     links: [{ text: "switching", href: "/switching-and-routing-solutions" }],
   },
   {
-    question: "Do you work with businesses moving to a new office space?  ",
-    answer: 'Yes, office relocation is one of the most common project types we handle. As one of the IT infrastructure companies in Dubai with relocation experience, GS IT plans cabling and network equipment before the move date to avoid delays. This keeps IT infrastructure solutions in Dubai on schedule during a relocation.',
+    question: "Do you work with businesses moving to a new office space?",
+    answer: 'Yes, office relocation is one of the most common project types we handle. As one of the IT infrastructure companies in Dubai with relocation experience, GS IT plans cabling and network equipment before the move date to avoid delays. Early preparation helps IT infrastructure solutions in Dubai stay on schedule during a relocation.',
     links: [{ text: "office relocation", href: "/it-relocation" }],
   },
   {
-    question: "How is IT infrastructure management different from basic IT support? ",
-    answer: 'Basic IT support usually covers day-to-day user issues like devices and software. IT infrastructure management solutions focus on the underlying network, cabling, and server systems those devices depend on. Understanding this distinction helps businesses partner with the right IT infrastructure management companies for their specific operational needs.',
+    question: "How is IT infrastructure management different from basic IT support?",
+    answer: 'Basic IT support usually covers day-to-day user issues like devices and software. IT infrastructure management solutions focus on the underlying network, cabling and server systems those devices depend on. Knowing the difference helps businesses choose IT infrastructure management companies that match their operational needs.',
   },
 ]
 };
