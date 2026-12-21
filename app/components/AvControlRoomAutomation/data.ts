@@ -159,7 +159,7 @@ export const includedData: FactorGroupsData = {
     strong: "Control platforms we deliver on.",
     text: "We work with the platform your rooms already use, or recommend one when the design is still open.",
     brands: [
-      { name: "Crestron", logo: "/assets/images/partners/crestron.webp" },
+      { name: "Crestron", logo: "/assets/images/partners/crestron.svg" },
       { name: "Q-SYS", logo: "/assets/images/partners/q-sys.webp" },
       { name: "Extron", logo: "/assets/images/partners/extron.webp" },
       { name: "AMX", logo: "/assets/images/partners/amx.webp" },

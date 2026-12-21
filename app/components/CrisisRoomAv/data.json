@@ -140,7 +140,7 @@
       {
         "title": "Control & Signal Distribution",
         "brands": [
-          { "name": "Crestron", "logo": "/assets/images/partners/crestron.webp" },
+          { "name": "Crestron", "logo": "/assets/images/partners/crestron.svg" },
           { "name": "Extron", "logo": "/assets/images/partners/extron.webp" },
           { "name": "Q-SYS", "logo": "/assets/images/partners/q-sys.webp" },
           { "name": "AMX", "logo": "/assets/images/partners/amx.webp" },

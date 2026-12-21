@@ -95,7 +95,7 @@ export const partners: Partner[] = [
     description: "Room control, AirMedia and DM NVX AV-over-IP.",
     status: "Certified Integrated Partner",
     categories: [4],
-    logo: "/assets/images/technology-partners/logos/crestron.webp",
+    logo: "/assets/images/technology-partners/logos/crestron.svg",
     href: "/crestron-partner-dubai",
     keywords: "audio",
   },
