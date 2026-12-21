@@ -112,7 +112,7 @@ export default function OptionTabsCard({ data, variant = "subtitle", subtitleCla
           </div>
         </div>
 
-        {data.footnote && <p className="mt-52 rounded-2xl bg-bgF5F9FC p-6 text-16 leading-[1.625] text-primary lg:text-18">{data.footnote}</p>}
+        {data.footnote && <p className="mt-52 rounded-2xl bg-bgF5F9FC p-4 lg:p-6 text-16 leading-[1.625] text-primary lg:text-18">{data.footnote}</p>}
       </div>
     </section>
   );

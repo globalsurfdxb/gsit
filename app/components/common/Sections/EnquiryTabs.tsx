@@ -2,7 +2,7 @@
 
 import TalkFirstLine from "@/app/components/common/Banner/TalkFirstLine";
 import { Fragment, useEffect, useRef, useState, type FormEvent } from "react";
-import { ArrowRight, Check, CheckCircle2 } from "lucide-react";
+import { Check, CheckCircle2 } from "lucide-react";
 import SectionTag from "@/app/components/common/SectionTag";
 import { keepCaseWords } from "@/app/components/common/KeepCase";
 import { toTitleCase } from "@/app/components/common/titleCase";
@@ -10,7 +10,6 @@ import HeadingTag from "@/app/components/common/Heading/HeadingTag";
 import CustomButton from "@/app/components/common/CustomButton";
 import { useLenis, type LenisContextType } from "@/app/components/common/Layout/LenisProvider";
 import { submitFormElement } from "@/app/lib/form-submissions";
-import SendingText from "@/app/components/common/forms/SendingText";
 import { FORM_KEY_CATEGORIES } from "@/app/types/formSubmission";
 import RecaptchaCheckbox from "@/app/components/common/forms/RecaptchaCheckbox";
 import FieldError from "@/app/components/common/forms/FieldError";
@@ -513,7 +512,7 @@ export default function EnquiryTabs({
         {/* Form card */}
         <div
           className={`rounded-2xl p-4.5 sm:p-7 lg:p-8 ${
-            photo ? "border border-white/70 bg-white/80 backdrop-blur-md" : "border border-[#ebf2fd] bg-[#f6fbff]"
+            photo ? `border border-white/70 ${dark ? "bg-white/80" : "bg-gray-100/80 lg:bg-white/80"} backdrop-blur-md` : "border border-[#ebf2fd] bg-[#f6fbff]"
           }  `}
         >
           {status === "done" ? (
@@ -628,16 +627,15 @@ export default function EnquiryTabs({
 
               <RecaptchaCheckbox />
               <div className={photo ? "grid gap-3 text-center" : "flex flex-col gap-3 sm:flex-row sm:items-center justify-between"}>
-                <button
-                  type="submit"
+                <CustomButton
+                  submit
                   disabled={status === "sending"}
-                  className={`inline-flex w-full shrink-0 items-center justify-center gap-2 whitespace-nowrap rounded-[15px] border border-primary bg-primary px-7 py-3.5 text-16 font-medium text-white transition-colors hover:bg-[#152d7a] disabled:cursor-wait disabled:opacity-60 ${
-                    photo ? "" : "sm:w-auto"
-                  }`}
-                >
-                  {status === "sending" ? <SendingText text={data.sendingText} /> : (current.submitText ?? data.submitText)}
-                  {!photo && <ArrowRight strokeWidth={1} className="size-5" aria-hidden="true" />}
-                </button>
+                  text={status === "sending" ? (data.sendingText ?? "Sending…") : (current.submitText ?? data.submitText ?? "")}
+                  icon={photo ? "" : "/assets/images/icons/fullarrow.svg"}
+                  dark
+                  bgButton="bg-primary"
+                  className={` shrink-0 whitespace-nowrap ${photo ? "!w-full" : ""}`}
+                />
                 <p className="text-[13px] text-paragraph">{data.smallText}</p>
               </div>
 

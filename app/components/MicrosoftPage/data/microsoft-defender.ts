@@ -497,7 +497,7 @@ export const page: MicrosoftPageData = {
       "We review what you own and what is switched on.",
       "You get a plan with licences, scope and quote."
     ],
-    note: "Clicked Ask about it on a product? The form is already filled in with what you picked.",
+    note: "",
     glance: {
       strong: "Microsoft partner in Dubai",
       text: `· ${portfolioFormatted.clients}+ UAE clients · ${portfolioData.years}+ years. See every product on our Microsoft security page.`,

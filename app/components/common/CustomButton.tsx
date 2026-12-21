@@ -26,6 +26,9 @@ interface ButtonProps {
   // Same-page links only ("#section", "#enq=…", "#popup-…"): render a <button> that does the same thing, so the browser
   // shows no address at the bottom of the window on hover. The target goes in data-href. Left off: a normal link.
   hideUrl?: boolean;
+  // Optional: a form submit button (<button type="submit">) instead of a link; href is ignored
+  submit?: boolean;
+  disabled?: boolean; // submit buttons only, e.g. while the form is sending
 }
 
 // Decides whether the full label fits on one line in the button; re-checks when the button resizes or the font loads.
@@ -111,6 +114,8 @@ export default function CustomButton({
   boxShadow,
   shortText,
   hideUrl = false,
+  submit = false,
+  disabled = false,
 }: ButtonProps) {
   const [isPressed, setIsPressed] = useState(false);
   const { linkRef, labelRef, measureRef, useShort, measured } = useFitsOneLine(!!shortText);
@@ -146,7 +151,7 @@ export default function CustomButton({
       dark ? "text-white" : "text-primary"
     } px-5 xl:px-8 py-3 md:py-[16px] lg:py-4 rounded-[50px] overflow-hidden relative transition-transform duration-150 ease-out ${
       isPressed ? "scale-95" : "scale-100"
-    } ${asButton ? "cursor-pointer" : ""} ${className}`,
+    } ${asButton || submit ? "cursor-pointer" : ""} ${className}`,
     style: (
       boxShadow
         ? { boxShadow }
@@ -231,6 +236,12 @@ export default function CustomButton({
   );
 
   // A button needs no href (no address shown on hover); the page-wide enquiry and popup handlers read data-href instead
+  if (submit)
+    return (
+      <button type="submit" disabled={disabled} {...shared} onClick={undefined} className={`${shared.className} disabled:cursor-wait disabled:opacity-60`}>
+        {content}
+      </button>
+    );
   return asButton ? (
     <button type="button" data-href={href} {...shared}>
       {content}

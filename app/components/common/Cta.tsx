@@ -8,9 +8,10 @@ interface CtaProps {
   classcta?: string;
   classdesc?:string;
   classtitle?:string;
+  buttonClass?: string; // optional extra classes for the button, e.g. "!w-fit"
 }
 
-export default function Cta({ items, classcta,classdesc,classtitle }: CtaProps) {
+export default function Cta({ items, classcta,classdesc,classtitle, buttonClass }: CtaProps) {
   return (
     <div className={`${items.background} rounded-2xl p-4 md:p-6 ${classcta}`}>
       <div className="flex flex-col xl:flex-row gap-5 items-start xl:items-center justify-between">
@@ -24,6 +25,7 @@ export default function Cta({ items, classcta,classdesc,classtitle }: CtaProps) 
           bgButton="bg-primary !px-2 md:!px-8"
           dark={true}
           href={items.href}
+          className={buttonClass}
         />
       </div>
     </div>

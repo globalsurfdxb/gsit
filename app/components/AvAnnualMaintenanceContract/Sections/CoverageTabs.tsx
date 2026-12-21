@@ -117,7 +117,7 @@ export default function CoverageTabs({ data, variant, subtitleClass }: Props) {
         </div>
 
         {data.equipment && (
-          <div className="mt-52 rounded-2xl bg-bgF5F9FC p-6">
+          <div className="mt-52 rounded-2xl bg-bgF5F9FC p-4 lg:p-6">
             <h3 className="text-24 font-normal tracking-[-0.02em] text-primary">{data.equipment.title}</h3>
             <p className="mt-4 text-18 text-paragraph">{data.equipment.text}</p>
             <ul className="mt-8 grid gap-x-10 gap-y-8 sm:grid-cols-2 lg:grid-cols-4">

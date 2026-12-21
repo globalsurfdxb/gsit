@@ -33,7 +33,7 @@ export default function WhyCertified({ data, variant, subtitleClass }: Props) {
           ))}
         </div>
 
-        <div className="mt-52 rounded-2xl bg-bgF5F9FC p-6">
+        <div className="mt-52 rounded-2xl bg-bgF5F9FC p-4 lg:p-6">
           <h3 className="text-24 font-normal leading-[1.3] tracking-[-0.02em] text-primary">{data.certs.title}</h3>
           <p className="mt-4 text-18 text-paragraph">{data.certs.text}</p>
           <ul className="mt-8 grid grid-cols-2 items-center gap-6 sm:grid-cols-3 lg:grid-cols-6">
