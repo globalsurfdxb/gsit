@@ -9,7 +9,12 @@ export const page: MicrosoftPageData = {
     description: "SharePoint consulting in Dubai: intranets, document management, migration, permissions and Copilot readiness, designed and supported by GS IT.",
     ogTitle: "SharePoint Consulting Services in Dubai, UAE | GS IT",
     ogDescription: "SharePoint consulting in Dubai: intranets, document management, migration, permissions and Copilot readiness, designed and supported by GS IT.",
-    image: "/assets/images/microsoft/microsoft-365-copilot-app.webp"
+    // Share image: the page's mobile banner
+    image: "/assets/images/microsoft/microsoft-365-mob-banner.jpeg",
+    imageWidth: 980,
+    imageHeight: 817,
+    imageType: "image/jpeg",
+    imageAlt: "Three colleagues working together on Microsoft 365 at a laptop and monitor"
   },
   jsonLd: [
     {
@@ -100,14 +105,16 @@ export const page: MicrosoftPageData = {
       ]
     }
   ],
-  hero: { 
+  heroPhoto: true, // full-width photo banner (was a framed illustration)
+  heroOverlay: true, // white fade on the left, behind the copy
+  hero: {
     tag: "Microsoft SharePoint Consultancy",
     heading: "SharePoint consulting in Dubai\nintranets, documents and governance",
     highlightLast: 4,
     description: "If you use Microsoft 365, you already pay for SharePoint. In many companies it is still little more than a shared drive. GS IT designs SharePoint around how your teams work: an intranet people open, document libraries they can search, and permissions you can explain to an auditor.",
-    backgroundImage: "/assets/images/microsoft/microsoft-sharepoint-consultancy-hero.svg",
-    backgroundImageAlt: "SharePoint: Intranet, Libraries, Teams sites, Permissions, Automation, Search",
-    mobbanner: "/assets/images/microsoft/microsoft-sharepoint-consultancy-hero.svg",
+    backgroundImage: "/assets/images/microsoft/microsoft-365-banner.jpeg",
+    backgroundImageAlt: "Three colleagues working together on Microsoft 365 at a laptop and monitor",
+    mobbanner: "/assets/images/microsoft/microsoft-365-mob-banner.jpeg",
     buttons: [
       {
         text: "See our services",

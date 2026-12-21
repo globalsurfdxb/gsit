@@ -9,7 +9,12 @@ export const page: MicrosoftPageData = {
     description: `Microsoft Defender in Dubai for laptops, servers, email and identities. Licensed, deployed and supported by GS IT for ${portfolioFormatted.clients}+ UAE businesses.`,
     ogTitle: "Microsoft Defender in Dubai | GS IT",
     ogDescription: `Microsoft Defender in Dubai for laptops, servers, email and identities. Licensed, deployed and supported by GS IT for ${portfolioFormatted.clients}+ UAE businesses.`,
-    image: "/assets/images/microsoft/microsoft-defender-portal.webp"
+    // Share image: the page's mobile banner
+    image: "/assets/images/microsoft/microsoft-defender-mob-banner.jpeg",
+    imageWidth: 980,
+    imageHeight: 817,
+    imageType: "image/jpeg",
+    imageAlt: "Security analyst watching threat alerts across three monitors"
   },
   jsonLd: [
     {
@@ -96,14 +101,16 @@ export const page: MicrosoftPageData = {
       ]
     }
   ],
-  hero: { 
+  heroPhoto: true, // full-width photo banner (was a framed product shot)
+  heroOverlay: true, // white fade on the left, behind the copy
+  hero: {
     tag: "Microsoft Defender",
     heading: "Microsoft Defender in Dubai\nfor devices, email and identities",
     highlightLast: 5,
     description: "Microsoft Defender protects laptops, servers, phones, email, user accounts and cloud apps, and joins what it finds into one incident in the Defender portal. GS IT licenses it, deploys it and tunes it to your environment.",
-    backgroundImage: "/assets/images/microsoft/microsoft-defender-portal.webp",
-    backgroundImageAlt: "Microsoft Defender portal showing Secure Score, device compliance and devices at risk",
-    mobbanner: "/assets/images/microsoft/microsoft-defender-portal.webp",
+    backgroundImage: "/assets/images/microsoft/microsoft-defender-banner.jpeg",
+    backgroundImageAlt: "Security analyst watching threat alerts across three monitors",
+    mobbanner: "/assets/images/microsoft/microsoft-defender-mob-banner.jpeg",
     buttons: [
       {
         text: "See the products",

@@ -26,7 +26,7 @@ function Block({ b, nested }: { b: Extra; nested?: boolean }) {
       return <SampleCard sample={b.sample} className={mt} />;
     case "note":
       return (
-        <div className={`flex items-start gap-4 rounded-2xl px-5 py-5 lg:px-6 ${b.tint === false ? "border border-[#e8ecf4] bg-white" : "bg-[#f3f6fc]"} ${mt}`}>
+        <div className={`flex flex-col md:flex-row items-start gap-4 rounded-2xl px-5 py-5 lg:px-6 ${b.tint === false ? "border border-[#e8ecf4] bg-white" : "bg-[#f3f6fc]"} ${mt}`}>
           <span className="grid size-5 md:size-10 shrink-0 place-items-center rounded-lg bg-white text-primary">
             <LucideIcon name={b.icon ?? "Info"} className="size-5" strokeWidth={1.5} />
           </span>

@@ -109,7 +109,7 @@ function Block({ s }: { s: Section }) {
 const MicrosoftPage = ({ data }: { data: MicrosoftPageData }) => (
   <>
     {data.heroPhoto ? (
-      <BannerMain bannerData={data.hero} descstyle="max-w-[60ch]" />
+      <BannerMain bannerData={data.hero} descstyle="max-w-[60ch]" desktopOverlay={data.heroOverlay} />
     ) : (
       <BannerMain bannerData={data.hero} descstyle="max-w-[60ch]" productShot framed />
     )}

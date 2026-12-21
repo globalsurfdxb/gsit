@@ -9,7 +9,12 @@ export const page: MicrosoftPageData = {
     description: "Microsoft 365 migration in Dubai from Google Workspace, Exchange, file servers or another tenant. Planned, tested, switched and supported by GS IT.",
     ogTitle: "Microsoft 365 Migration Services in Dubai, UAE | GS IT",
     ogDescription: "Microsoft 365 migration in Dubai from Google Workspace, Exchange, file servers or another tenant. Planned, tested, switched and supported by GS IT.",
-    image: "/assets/images/microsoft/microsoft-365-copilot-app.webp"
+    // Share image: the page's mobile banner
+    image: "/assets/images/microsoft/microsoft-migration-mob-banner.jpeg",
+    imageWidth: 980,
+    imageHeight: 817,
+    imageType: "image/jpeg",
+    imageAlt: "IT engineer moving files and folders between two monitors during a migration"
   },
   jsonLd: [
     {
@@ -100,14 +105,16 @@ export const page: MicrosoftPageData = {
       ]
     }
   ],
-  hero: { 
+  heroPhoto: true, // full-width photo banner (was a framed illustration)
+  heroOverlay: true, // white fade on the left, behind the copy
+  hero: {
     tag: "Microsoft Migration Services",
     heading: "Microsoft 365 migration in Dubai\nmail, files and whole tenants",
     highlightLast: 5,
     description: "GS IT moves businesses onto Microsoft 365 from Google Workspace, on-premises Exchange, file servers and other Microsoft 365 tenants. We copy your data in the background, switch over outside working hours, and stay on to support your users after the move.",
-    backgroundImage: "/assets/images/microsoft/microsoft-365-migration-service-hero.svg",
-    backgroundImageAlt: "Your current system to Microsoft 365: Email, Calendars, Contacts, Files, Permissions, Teams",
-    mobbanner: "/assets/images/microsoft/microsoft-365-migration-service-hero.svg",
+    backgroundImage: "/assets/images/microsoft/microsoft-migration-banner.jpeg",
+    backgroundImageAlt: "IT engineer moving files and folders between two monitors during a migration",
+    mobbanner: "/assets/images/microsoft/microsoft-migration-mob-banner.jpeg",
     buttons: [
       {
         text: "See migration types",
@@ -230,6 +237,33 @@ export const page: MicrosoftPageData = {
             link: {
               text: "Learn more",
               href: "/tenant-to-tenant-migration-services"
+            }
+          },
+          {
+            icon: "<rect x=\"3\" y=\"5\" width=\"18\" height=\"14\" rx=\"2\"></rect><path d=\"M3 7l9 6 9-6\"></path>",
+            title: "IMAP migration",
+            description: "Email from cPanel, Zoho, Zimbra and other hosted mail to Exchange Online.",
+            link: {
+              text: "Learn more",
+              href: "/imap-migration"
+            }
+          },
+          {
+            icon: "<circle cx=\"12\" cy=\"12\" r=\"9\"></circle><path d=\"M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z\"></path>",
+            title: "SharePoint migration",
+            description: "Sites, lists and libraries from SharePoint Server to SharePoint Online.",
+            link: {
+              text: "Learn more",
+              href: "/sharepoint-migration"
+            }
+          },
+          {
+            icon: "<circle cx=\"9\" cy=\"8\" r=\"3.2\"></circle><circle cx=\"17\" cy=\"9.5\" r=\"2.5\"></circle><path d=\"M3 20c.6-3.3 2.9-5 6-5s5.4 1.7 6 5M15 15.3c2.6-.3 4.6 1.2 5.2 4.7\"></path>",
+            title: "Microsoft Teams migration",
+            description: "Teams, channels, chats and files between Microsoft 365 tenants.",
+            link: {
+              text: "Learn more",
+              href: "/microsoft-teams-migration"
             }
           },
           {
@@ -449,6 +483,7 @@ export const page: MicrosoftPageData = {
           "Exchange public folders",
           "File server or NAS",
           "Box, Dropbox or Egnyte",
+          "SharePoint Server",
           "Another Microsoft 365 tenant",
           "IMAP or other email",
           "Not sure"

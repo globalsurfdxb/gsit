@@ -6,10 +6,15 @@ export const page: MicrosoftPageData = {
   slug: "microsoft-partner-dubai",
   seo: {
     title: "Microsoft Partner in Dubai | Microsoft 365 and Azure | GS IT",
-    description: `GS IT is a Microsoft partner in Dubai for Microsoft 365, security and Azure. Licensing, migration and support from one team, trusted by ${portfolioFormatted.clients}+ UAE clients.`,
+    description: `GS IT is a Microsoft Solutions Partner in Dubai for Microsoft 365, security and Azure. Licensing, migration and support, trusted by ${portfolioFormatted.clients}+ UAE clients.`,
     ogTitle: "Microsoft Partner in Dubai | GS IT",
-    ogDescription: `GS IT is a Microsoft partner in Dubai for Microsoft 365, security and Azure. Licensing, migration and support from one team, trusted by ${portfolioFormatted.clients}+ UAE clients.`,
-    image: "/assets/images/microsoft/microsoft-teams-meeting-room.webp"
+    ogDescription: `GS IT is a Microsoft Solutions Partner in Dubai for Microsoft 365, security and Azure. Licensing, migration and support, trusted by ${portfolioFormatted.clients}+ UAE clients.`,
+    // Share image: the page's mobile banner
+    image: "/assets/images/microsoft/microsoft-partner-dubai-mob-banner.jpeg",
+    imageWidth: 797,
+    imageHeight: 664,
+    imageType: "image/jpeg",
+    imageAlt: "Professional working on a laptop in a bright Dubai office"
   },
   jsonLd: [
     {
@@ -37,7 +42,15 @@ export const page: MicrosoftPageData = {
           name: "Is GS IT a Microsoft partner in Dubai?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Yes. GS IT is a Microsoft partner in Dubai. We supply Microsoft 365, Microsoft security and Azure subscriptions to UAE businesses, and we plan, migrate, configure and support the environments we deliver."
+            text: "Yes. GS IT is a Microsoft Solutions Partner in Dubai. We supply Microsoft 365, Microsoft security and Azure subscriptions to UAE businesses, and we plan, migrate, configure and support the environments we deliver."
+          }
+        },
+        {
+          "@type": "Question",
+          name: "Is GS IT a Microsoft Gold Partner?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Microsoft retired its Gold and Silver partner levels in 2022 and replaced them with Solutions Partner designations. GS IT is a Microsoft Solutions Partner, which is how Microsoft recognises partners today."
           }
         },
         {
@@ -109,14 +122,16 @@ export const page: MicrosoftPageData = {
       ]
     }
   ],
+  heroPhoto: true, // full-width photo banner (was a framed product shot)
+  heroOverlay: true, // white fade on the left, behind the copy
   hero: {
-    tag: "Microsoft licensing and services",
+    tag: "Microsoft Solutions Partner",
     heading: "Microsoft partner in Dubai\nfor Microsoft 365, security and Azure",
     highlightLast: 6,
-    description: "GS IT supplies Microsoft 365, Microsoft security and Azure to businesses across the UAE. We license it, move your data across, secure it and support it after go-live. One partner from licence to support.",
-    backgroundImage: "/assets/images/microsoft/microsoft-teams-meeting-room.webp",
-    backgroundImageAlt: "Team meeting using Microsoft 365 in a Dubai office",
-    mobbanner: "/assets/images/microsoft/microsoft-teams-meeting-room.webp",
+    description: "GS IT is a Microsoft Solutions Partner supplying Microsoft 365, Microsoft security and Azure to businesses across the UAE. We license it, move your data across, secure it and support it after go-live. One partner from licence to support.",
+    backgroundImage: "/assets/images/microsoft/microsoft-partner-dubai-banner.jpeg",
+    backgroundImageAlt: "Professional working on a laptop in a bright Dubai office",
+    mobbanner: "/assets/images/microsoft/microsoft-partner-dubai-mob-banner.jpeg",
     buttons: [
       {
         text: "Explore products",
@@ -321,8 +336,8 @@ export const page: MicrosoftPageData = {
           {
             id: "azure",
             jumpLabel: "Microsoft Azure",
-            image: "/assets/images/microsoft/azure.jpeg",
-            alt: "Azure services hosted in the UAE",
+            image: "/assets/images/microsoft/microsoft-azure-cloud-engineer.jpeg",
+            alt: "Cloud engineer explaining an Azure architecture diagram on a monitor",
             tag: "Cloud",
             title: "Microsoft Azure",
             lead: "Servers, virtual desktops, backup and disaster recovery, hosted in Azure regions in the UAE.",
@@ -577,7 +592,11 @@ export const page: MicrosoftPageData = {
     faqData: [
       {
         question: "Is GS IT a Microsoft partner in Dubai?",
-        answer: "Yes. GS IT is a Microsoft partner in Dubai. We supply Microsoft 365, Microsoft security and Azure subscriptions to UAE businesses, and we plan, migrate, configure and support the environments we deliver."
+        answer: "Yes. GS IT is a Microsoft Solutions Partner in Dubai. We supply Microsoft 365, Microsoft security and Azure subscriptions to UAE businesses, and we plan, migrate, configure and support the environments we deliver."
+      },
+      {
+        question: "Is GS IT a Microsoft Gold Partner?",
+        answer: "Microsoft retired its Gold and Silver partner levels in 2022 and replaced them with Solutions Partner designations. GS IT is a Microsoft Solutions Partner, which is how Microsoft recognises partners today."
       },
       {
         question: "Which Microsoft products does GS IT supply?",
@@ -615,7 +634,7 @@ export const page: MicrosoftPageData = {
       "You get a proposal with licences, scope, timeline and quote."
     ],
     glance: {
-      strong: "Microsoft partner in Dubai",
+      strong: "Microsoft Solutions Partner in Dubai",
       text: `· ${portfolioFormatted.clients}+ UAE clients · ${portfolioData.years}+ years. Licensing, migration, security and support from one accountable team.`
     },
     legend: "What do you need?",

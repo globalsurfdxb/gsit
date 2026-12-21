@@ -9,7 +9,12 @@ export const page: MicrosoftPageData = {
     description: "Microsoft Sentinel in Dubai: cloud SIEM with log collection, detection and automated response in the Defender portal, set up and tuned by GS IT.",
     ogTitle: "Microsoft Sentinel in Dubai | GS IT",
     ogDescription: "Microsoft Sentinel in Dubai: cloud SIEM with log collection, detection and automated response in the Defender portal, set up and tuned by GS IT.",
-    image: "/assets/images/microsoft/microsoft-sentinel-investigation-graph.webp"
+    // Share image: the page's mobile banner
+    image: "/assets/images/microsoft/microsoft-sentinel-mob-banner.jpeg",
+    imageWidth: 980,
+    imageHeight: 817,
+    imageType: "image/jpeg",
+    imageAlt: "Analyst in front of a wall of security maps and charts"
   },
   jsonLd: [
     {
@@ -104,14 +109,16 @@ export const page: MicrosoftPageData = {
       ]
     }
   ],
-  hero: { 
+  heroPhoto: true, // full-width photo banner (was a framed product shot)
+  heroOverlay: true, // white fade on the left, behind the copy
+  hero: {
     tag: "Microsoft Sentinel",
     heading: "Microsoft Sentinel in Dubai\ncloud SIEM and security operations",
     highlightLast: 5,
     description: "Microsoft Sentinel collects security logs from Microsoft and third-party systems, finds threats in them and automates the response. It now runs inside the Microsoft Defender portal. GS IT designs the log sources, rules and retention, and keeps the cost under control.",
-    backgroundImage: "/assets/images/microsoft/microsoft-sentinel-investigation-graph.webp",
-    backgroundImageAlt: "Microsoft Sentinel investigation graph linking users, devices and files in the Defender portal",
-    mobbanner: "/assets/images/microsoft/microsoft-sentinel-investigation-graph.webp",
+    backgroundImage: "/assets/images/microsoft/microsoft-sentinel-banner.jpeg",
+    backgroundImageAlt: "Analyst in front of a wall of security maps and charts",
+    mobbanner: "/assets/images/microsoft/microsoft-sentinel-mob-banner.jpeg",
     buttons: [
       {
         text: "See the products",
@@ -130,16 +137,16 @@ export const page: MicrosoftPageData = {
     ],
     points: [
       {
-        value: "350+",
-        desc: "data connectors and solutions"
-      },
-      {
-        value: "Intelligent ",
+        value: "Intelligent",
         desc: "Threat detection"
       },
       {
-        value: "Unified ",
+        value: "Unified",
         desc: "Security visibility"
+      },
+      {
+        value: "31 Mar 2027",
+        desc: "Azure portal management ends"
       }
     ]
   },
