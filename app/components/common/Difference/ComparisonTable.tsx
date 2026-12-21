@@ -15,6 +15,8 @@ interface ComparisonTableProps {
     gridclass?:string;
   // Opt-in: on screens up to 430px, show the "with" (GS IT) column right after the scenario column, before "without". Off keeps the old order.
   withFirstOnMobile?: boolean;
+  // Opt-in: width classes of the fixed scenario column on phones (default "w-[102px] sm:w-[200px]")
+  scenarioColClass?: string;
   headers: {
     scenario: string;
     without: string;
@@ -27,6 +29,7 @@ export default function ComparisonTable({
   headers,
   gridclass,
   withFirstOnMobile = false,
+  scenarioColClass = "w-[102px] sm:w-[200px]",
 }: ComparisonTableProps) {
   // Refs to every `.rowheight` element, grouped by row index across all
   // three desktop columns (scenario / without / with).
@@ -153,7 +156,7 @@ export default function ComparisonTable({
     <div className="relative rounded-3xl bg-[#F3F6FB] p-2 md:p-6 mt-6 md:mt-52 overflow-auto">
       {/* ── Mobile: fixed Scenario column + Swiper for Without/With ── */}
       <div className="flex md:hidden gap-x-2">
-        <div className="shrink-0 w-[102px] sm:w-[200px]  ">
+        <div className={`shrink-0 ${scenarioColClass}`}>
           <h3     ref={setHeaderRef} className=" text-[16px] lg:text-27  leading-[1.75] lg:leading-[1.2967] tracking-[-3%]    text-paragraph  md:font-medium md:mb-6 ps-2 pt-5 pb-5 md:px-4 md:py-6">
             {headers.scenario}
           </h3>
