@@ -600,7 +600,8 @@ export const dlpSolutions: CyberSolutionPage = {
         tag: "FAQs",
         heading: "Common Questions on\nDLP Solutions",
         highlightLast: 2,
-        subhead: `Can’t find your question? Call ${contactData.phone} or email ${contactData.email}.`,
+        subhead: "",
+        contact: true,
       },
       items: [
         {

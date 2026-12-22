@@ -90,3 +90,15 @@ export function Tick({ children, dark, className = "" }: { children: React.React
     </li>
   );
 }
+
+// Text and icon styles of the newer handoffs (large home Wi-Fi, web hosting): card title, card text and a 48px icon chip
+export const CARD_T = "text-[20px] font-medium leading-[1.4] tracking-[-0.03em] lg:text-[22px] 3xl:text-[24px]";
+export const CAP = "text-[16px] leading-[1.625] text-paragraph 3xl:text-[18px] 3xl:leading-[1.5]";
+
+export function IconChip({ icon, className = "" }: { icon: string; className?: string }) {
+  return (
+    <span className={`grid size-12 shrink-0 place-items-center rounded-lg border border-[#ebf2fd] bg-[#eef5ff] text-primary ${className}`}>
+      <LucideIcon name={icon} className="size-6" strokeWidth={1.8} />
+    </span>
+  );
+}

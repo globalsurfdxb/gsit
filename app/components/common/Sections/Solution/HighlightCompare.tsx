@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { CircleCheck, CircleX } from "lucide-react";
-import type { CSSProperties } from "react";
+import type { CSSProperties, ReactNode } from "react";
 import SectionHeader from "@/app/components/common/Heading/SectionHeader";
 import type { CompareCell, Head, Rich } from "./types";
 import { CheckCircle, Checklist, TINT } from "./ui";
@@ -12,6 +12,7 @@ export interface CompareGridProps {
   columns: { label: string; short?: string; badge?: string; href?: string; sub?: string }[];
   rows: { label: string; values: CompareCell[] }[];
   highlight?: number; // value column on the raised navy panel (default: the first; -1: no highlighted column)
+  flush?: boolean; // optional: the navy panel stays inside the table instead of rising above its top edge (large home Wi-Fi)
   className?: string;
 }
 
@@ -20,41 +21,46 @@ interface Props extends Omit<CompareGridProps, "className"> {
   head: Head;
   overlap?: { title: string; items: (string | Rich)[] }; // "Where EPP & EDR Overlap" panel under the table
   subtitleClass?: string; // width of the section description (default max-w-[52ch]; the BaaS page uses 46ch)
+  children?: ReactNode; // blocks under the table, e.g. a call-to-action band
 }
 
 // lg: the value columns of each row line up in one grid, the first sitting on a raised navy panel.
 // Below lg each row is its own card with the column names above the values.
-const COL = ["lg:col-start-2", "lg:col-start-3", "lg:col-start-4"];
+// Up to five value columns; four or five (e.g. Wi-Fi architecture by property size) use tighter padding
+const COL = ["lg:col-start-2", "lg:col-start-3", "lg:col-start-4", "lg:col-start-5", "lg:col-start-6"];
+const GRID: Record<number, string> = {
+  2: "lg:grid-cols-[minmax(180px,.7fr)_minmax(0,1.15fr)_minmax(0,1.15fr)]",
+  3: "lg:grid-cols-[minmax(150px,.55fr)_repeat(3,minmax(0,1fr))]",
+  4: "lg:grid-cols-[minmax(140px,.7fr)_repeat(4,minmax(0,1fr))]",
+  5: "lg:grid-cols-[minmax(130px,.8fr)_repeat(5,minmax(0,1fr))]",
+};
 
 // The comparison grid on its own, e.g. under a definition in another section
-export function CompareGrid({ caption, label, columns, rows, highlight = 0, className = "mt-52 lg:mt-[calc(clamp(32px,2vw+17px,52px)+24px)]" }: CompareGridProps) {
-  const four = columns.length === 3;
+export function CompareGrid({ caption, label, columns, rows, highlight = 0, flush, className = flush ? "mt-52" : "mt-52 lg:mt-[calc(clamp(32px,2vw+17px,52px)+24px)]" }: CompareGridProps) {
+  const four = columns.length >= 3; // compact type (three or more value columns)
+  const tight = columns.length >= 4; // four or five value columns: less padding
   const hi = highlight;
   return (
         <div
           role="group"
           aria-label={label}
           style={{ "--rows": rows.length + 2 } as CSSProperties}
-          className={`${className} flex flex-col gap-3 lg:relative lg:grid lg:gap-0 lg:rounded-2xl lg:border lg:border-[#e8e8e8] lg:bg-[#f8f9fd] lg:px-6 ${
-            four
-              ? "lg:grid-cols-[minmax(150px,.55fr)_repeat(3,minmax(0,1fr))]"
-              : "lg:grid-cols-[minmax(180px,.7fr)_minmax(0,1.15fr)_minmax(0,1.15fr)]"
-          }`}
+          className={`${className} flex flex-col gap-3 lg:relative lg:grid lg:gap-0 lg:rounded-2xl lg:border lg:border-[#e8e8e8] lg:bg-[#f8f9fd] ${tight ? "lg:px-4" : "lg:px-6"} ${GRID[columns.length] ?? GRID[2]}`}
         >
           {/* raised navy panel behind the first value column (none when highlight is -1) */}
           {hi >= 0 && (
             <div
               aria-hidden="true"
-              className={`mx-3 -mt-6 hidden rounded-2xl bg-[linear-gradient(126.83deg,#1a2e6e_3.29%,#4578ff_140%)] shadow-[0_24px_40px_-16px_rgba(17,74,159,.45)] lg:row-start-1 lg:block lg:[grid-row-end:var(--rows)] ${COL[hi]}`}
+              className={`${tight ? "mx-1.5" : "mx-3"} ${flush ? "" : "-mt-6"} hidden rounded-2xl bg-[linear-gradient(126.83deg,#1a2e6e_3.29%,#4578ff_140%)] shadow-[0_24px_40px_-16px_rgba(17,74,159,.45)] lg:row-start-1 lg:block lg:[grid-row-end:var(--rows)] ${COL[hi]}`}
             />
           )}
           <div className="hidden pb-6 pt-8 text-[16px] uppercase text-[#6d6d6d] lg:col-start-1 lg:row-start-1 lg:flex lg:items-end">{caption}</div>
           {columns.map((c, i) => (
             <div
               key={c.label}
-              className={`hidden flex-col justify-end gap-2.5 px-6 pb-6 pt-8 font-medium tracking-[-0.03em] lg:row-start-1 lg:flex ${COL[i]} ${
+              className={`hidden flex-col justify-end gap-2.5 ${tight ? "px-4" : "px-6"} pb-6 pt-8 font-medium tracking-[-0.03em] lg:row-start-1 lg:flex ${COL[i]} ${
                 four ? "text-18" : "text-[20px] leading-[1.4]"
-              } ${i === hi ? "relative z-1 mx-3 pt-2 text-white" : "text-[#242e37]"}`}
+              } ${i === hi ? `relative z-1 ${tight ? "mx-1.5" : "mx-3"} ${flush ? "" : "pt-2"} text-white` : "text-[#242e37]"}`}
             >
               {c.badge && (
                 <span className="-mt-1.5 self-start whitespace-nowrap rounded-full bg-linear-to-b from-[#fee5b4] to-[#e9cf55] px-4 py-1 text-[16px] font-normal leading-[1.445] tracking-normal text-[#6b4505] shadow-[0_8px_8px_0_#f9d47733]">
@@ -85,10 +91,10 @@ export function CompareGrid({ caption, label, columns, rows, highlight = 0, clas
                 <div
                   key={i}
                   className={`rounded-xl p-4 text-[16px] leading-[1.55] lg:flex lg:items-start lg:rounded-none lg:border-t lg:[grid-row:var(--r)] ${COL[i]} ${
-                    four ? "lg:p-5" : "lg:p-6 lg:text-[17px] 3xl:text-[18px] 3xl:leading-[1.445]"
+                    tight ? "lg:p-4" : four ? "lg:p-5" : "lg:p-6 lg:text-[17px] 3xl:text-[18px] 3xl:leading-[1.445]"
                   } ${
                     i === hi
-                      ? "bg-[linear-gradient(126.83deg,#1a2e6e_3.29%,#1a3fa0_94.24%)] text-white lg:relative lg:z-1 lg:mx-3 lg:border-white/16 lg:bg-none"
+                      ? `bg-[linear-gradient(126.83deg,#1a2e6e_3.29%,#1a3fa0_94.24%)] text-white lg:relative lg:z-1 ${tight ? "lg:mx-1.5" : "lg:mx-3"} lg:border-white/16 lg:bg-none`
                       : "border border-[#e8e8e8] bg-white text-paragraph lg:border-x-0 lg:border-b-0 lg:bg-transparent"
                   } ${ri === rows.length - 1 ? "lg:pb-8" : ""}`}
                 >
@@ -111,7 +117,7 @@ export function CompareGrid({ caption, label, columns, rows, highlight = 0, clas
   );
 }
 
-export default function HighlightCompare({ id, head, overlap, subtitleClass = "max-w-[52ch]", ...grid }: Props) {
+export default function HighlightCompare({ id, head, overlap, subtitleClass = "max-w-[52ch]", children, ...grid }: Props) {
   return (
     <section id={id} className="scroll-mt-8 rounded-2xl bg-white py-82">
       <div className="container">
@@ -124,6 +130,7 @@ export default function HighlightCompare({ id, head, overlap, subtitleClass = "m
             <Checklist items={overlap.items} className="w-full lg:grid-cols-2" />
           </div>
         )}
+        {children}
       </div>
     </section>
   );

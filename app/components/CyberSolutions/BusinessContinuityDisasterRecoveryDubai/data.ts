@@ -658,7 +658,8 @@ export const businessContinuityDisasterRecovery: CyberSolutionPage = {
         tag: "FAQs",
         heading: "Business Continuity & Disaster\nRecovery FAQs",
         highlightLast: 2,
-        subhead: `Can’t find your question? Call ${contactData.phone} or email ${contactData.email}.`,
+        subhead: "",
+        contact: true,
       },
       items: [
         {

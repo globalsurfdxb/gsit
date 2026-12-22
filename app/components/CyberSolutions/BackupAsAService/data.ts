@@ -405,7 +405,8 @@ export const backupAsAService: CyberSolutionPage = {
         tag: "FAQs",
         heading: "Common Questions on\nBackup as a Service",
         highlightLast: 3,
-        subhead: `Can’t find your question? Call ${contactData.phone} or email ${contactData.email}.`,
+        subhead: "",
+        contact: true,
       },
       items: [
         {

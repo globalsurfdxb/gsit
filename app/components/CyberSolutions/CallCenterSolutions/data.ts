@@ -716,7 +716,8 @@ export const callCenterSolutions: CyberSolutionPage = {
         tag: "FAQs",
         heading: "Call Centre\nQuestions",
         highlightLast: 1,
-        subhead: `Can’t find your question? Call ${contactData.phone} or email hello@gs-it.ae.`,
+        subhead: "",
+        contact: true,
       },
       left: 7,
       items: [

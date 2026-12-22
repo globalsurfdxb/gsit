@@ -669,7 +669,8 @@ export const data: EnvPageData = {
     "tag": "FAQs",
     "heading": "Temporary Site CCTV\n Questions",
     "highlightLast": 1,
-    "subhead": `Can’t find your question? Call ${contactData.phone} or email hello@gs-it.ae.`,
+    "subhead": "",
+    "contact": true,
     "faqData": [
       {
         "question": "What is a temporary CCTV system, and when do I need one?",

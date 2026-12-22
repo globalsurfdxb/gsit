@@ -3,6 +3,7 @@ import type { CyberSolutionPage } from "../types";
 import { SITE } from "@/app/components/common/site";
 import {
   contactData,
+  FOUNDED_YEAR,
   portfolioData,
   portfolioFormatted,
 } from "@/app/components/common/data";
@@ -45,17 +46,17 @@ export const switchingAndRoutingSolutions: CyberSolutionPage = {
     twitterDescription: SHARE_DESCRIPTION,
   },
   hero: {
-    tag: "Switching & routing · Dubai",
-    heading: "Switching and Routing\nSolutions in Dubai",
+    tag: `Switching & Routing · Dubai & UAE · Since ${FOUNDED_YEAR}`,
+    heading: "Switching & Routing\nSolutions in Dubai",
     highlightLast: 3,
     description:
-      "Managed switching and enterprise routing for offices, campuses and branches across Dubai. GS IT designs, supplies, configures and supports both layers, so your network stays segmented, resilient and ready to grow.",
+      "Managed switching and enterprise routing from GS IT keep offices, campuses and branches across the UAE segmented, resilient and ready for growth.",
     buttons: [
       { text: "See our solutions", href: "#solutions", outline: false, hideUrl: true },
       { text: "Book a network assessment", href: QUOTE, outline: true, hideUrl: true },
     ],
     points: [
-      { value: `${portfolioData.years}+`, desc: "Years Experience" },
+      { value: `${portfolioData.years}+`, desc: "Years of experience" },
       { value: "L2 to L3", desc: "Full switching stack" },
       { value: "Multi-Site", desc: "Office, campus & branch" },
       { value: "End-to-End", desc: "Design to support" },
@@ -81,26 +82,26 @@ export const switchingAndRoutingSolutions: CyberSolutionPage = {
       },
       headInside: true,
       lead: {
-        text: "Switching connects the users, servers, Wi-Fi access points, IP phones, cameras and operational systems on your network. Routing moves traffic between VLANs, sites and the internet.",
+        text: "Switching connects the servers, Wi-Fi access points, IP phones, cameras and other devices your teams rely on. Routing moves traffic between VLANs, sites and the internet.",
       },
       paragraphs: [
-        "Together they form the wired foundation of every office, campus and branch. GS IT designs, supplies, deploys and supports both layers for businesses across Dubai and the UAE, sized to your site count, user density, PoE needs and traffic.",
+        "Together they form the wired foundation of an office, campus or branch network. GS IT delivers both layers for businesses across Dubai and the UAE, with each network sized to its site count, user density, PoE needs and traffic.",
       ],
       feats: [
         {
           icon: "ShieldCheck",
-          title: "Resilient by design",
+          title: "Resilient by Design",
           text: "Redundant uplinks, link failover and pre-tested configurations keep downtime low.",
         },
         {
           icon: "Grid2x2",
-          title: "Segmented and secure",
+          title: "Segmented & Secure",
           text: "VLANs and access policies keep departments, guests and connected devices apart.",
         },
         {
           icon: "ChartColumn",
-          title: "Ready to scale",
-          text: "Port capacity, PoE budget and routing are planned around your growth, not just today’s headcount.",
+          title: "Ready to Scale",
+          text: "Port capacity, PoE budget and routing leave room for growth beyond today’s headcount.",
         },
       ],
       panel: {
@@ -125,7 +126,7 @@ export const switchingAndRoutingSolutions: CyberSolutionPage = {
             checks: [
               "Internet breakout and WAN edge routing",
               "Secure links between UAE branches",
-              "Static, OSPF, EIGRP and BGP routing",
+              "Static, OSPF, BGP and EIGRP (Cisco) routing",
               "Link failover and load balancing",
             ],
           },
@@ -152,7 +153,7 @@ export const switchingAndRoutingSolutions: CyberSolutionPage = {
         heading: "Switching & Routing:\nWhat Businesses Need to Know",
         highlightLast: 5,
         subhead:
-          "Core technical concepts that decide how your network is scoped and what infrastructure you actually need.",
+          "Port counts, redundancy, VLANs and PoE shape how a network is scoped and which equipment your business needs.",
       },
       layout: "side",
       tiles: [
@@ -162,7 +163,7 @@ export const switchingAndRoutingSolutions: CyberSolutionPage = {
           title: "Port Count & Growth",
           dim: "",
           text: [
-            "Count users, devices and floors today, then leave spare ports and PoE so the next hire does not mean a new switch.",
+            "Sizing for today’s users, devices and floors, plus spare ports and PoE, lets new hires join without another switch purchase.",
           ],
         },
         {
@@ -171,7 +172,7 @@ export const switchingAndRoutingSolutions: CyberSolutionPage = {
           title: "Redundant Uplinks",
           dim: "",
           text: [
-            "Two uplinks between switch layers, and a second WAN link where available, stop one failed cable or circuit from taking a floor or site offline.",
+            "Two uplinks between switch layers, and a second WAN link where available, let a floor or site stay online when one cable or circuit fails.",
           ],
         },
         {
@@ -180,7 +181,7 @@ export const switchingAndRoutingSolutions: CyberSolutionPage = {
           title: "Managed vs. Unmanaged Switches",
           dim: "",
           text: [
-            "Managed switches add VLANs, QoS, access policies and monitoring for core business traffic. Keep unmanaged units to basic, low-risk connections.",
+            "Managed switches add VLANs, QoS, access policies and monitoring for business traffic, while unmanaged units belong on simple, non-critical links.",
           ],
         },
         {
@@ -189,7 +190,7 @@ export const switchingAndRoutingSolutions: CyberSolutionPage = {
           title: "When You Need a Layer 3 Switch",
           dim: "",
           text: [
-            "Inter-VLAN routing on the switch lets departments share large files without sending every packet through your main router.",
+            "Once several VLANs exchange heavy traffic, a Layer 3 switch routes it locally and takes that load off the main router.",
           ],
         },
         {
@@ -207,7 +208,7 @@ export const switchingAndRoutingSolutions: CyberSolutionPage = {
           title: "PoE for Connected Devices",
           dim: "",
           text: [
-            "PoE switches power Wi-Fi access points, IP phones and cameras over the network cable, so your PoE budget needs sizing before hardware is ordered.",
+            "PoE switches power Wi-Fi access points, IP phones and cameras over the network cable, which makes the total PoE budget a key sizing decision.",
           ],
         },
       ],
@@ -217,10 +218,10 @@ export const switchingAndRoutingSolutions: CyberSolutionPage = {
       type: "grid",
       head: {
         tag: "Our solutions",
-        heading: "What We Deploy\nfor You",
+        heading: "Capabilities Across\nEach Network Layer",
         highlightLast: 2,
         subhead:
-          "From access layer switches to wide area routing across sites, the full scope of enterprise network switching and routing solutions.",
+          "Enterprise switching and routing solutions covering access switches, core infrastructure and secure routing between your sites.",
       },
       columns: 3,
       items: [
@@ -240,7 +241,7 @@ export const switchingAndRoutingSolutions: CyberSolutionPage = {
           icon: "Grid2x2",
           title: "VLAN Design & Segmentation",
           description:
-            "Separate your departments, guests and IoT hardware logically on a single physical setup.",
+            "Departments, guests and IoT devices split into separate segments, each with its own access rules.",
         },
         {
           icon: "Lock",
@@ -252,7 +253,7 @@ export const switchingAndRoutingSolutions: CyberSolutionPage = {
           icon: "Route",
           title: "Multi-Site WAN Routing",
           description:
-            "Link UAE branches with routed connections that handle failover and load balancing between sites.",
+            "Routed links between UAE branches, with failover and load balancing across sites.",
         },
         {
           icon: "Server",
@@ -264,19 +265,19 @@ export const switchingAndRoutingSolutions: CyberSolutionPage = {
           icon: "Link",
           title: "Routing Protocol Configuration",
           description:
-            "Configuring OSPF, EIGRP and BGP for dynamic path selection and automatic route failover.",
+            "OSPF, BGP and, on Cisco platforms, EIGRP configured for dynamic path selection and automatic failover.",
         },
         {
           icon: "Gauge",
           title: "QoS & Traffic Prioritization",
           description:
-            "QoS policies put voice and real-time traffic ahead of background office data.",
+            "Policies that give voice and real-time traffic priority over background office data.",
         },
         {
           icon: "Signal",
           title: "PoE Switching for Connected Devices",
           description:
-            "PoE switches sized to power Wi-Fi access points, IP phones and cameras from one managed platform.",
+            "Switches sized to the power draw of your access points, phones and cameras, with PoE controlled port by port.",
         },
       ],
     },
@@ -285,10 +286,10 @@ export const switchingAndRoutingSolutions: CyberSolutionPage = {
       type: "grid",
       head: {
         tag: "Core infrastructure risks",
-        heading: "Signs Your Switching & Routing Setup\nNeeds Attention",
+        heading: "Signs Your Switching & Routing\nNeed Attention",
         highlightLast: 2,
         subhead:
-          "These are the signals businesses typically notice before a network upgrade becomes urgent.",
+          "Most network upgrades become urgent after months of small warnings that are easy to miss in daily operations.",
       },
       columns: 3,
       items: [
@@ -296,7 +297,7 @@ export const switchingAndRoutingSolutions: CyberSolutionPage = {
           icon: "Gauge",
           title: "Frequent Slowdowns at Peak Hours",
           description:
-            "Heavy traffic causes drops when your switches lack the capacity for it.",
+            "Heavy traffic slows applications and calls when switches and uplinks lack the capacity to carry it.",
         },
         {
           icon: "Grid2x2",
@@ -308,32 +309,32 @@ export const switchingAndRoutingSolutions: CyberSolutionPage = {
           icon: "WifiOff",
           title: "Single WAN Link with No Failover",
           description:
-            "Your whole office goes offline if its only router circuit has an outage.",
+            "Your whole office goes offline when its only internet circuit has an outage.",
         },
         {
           icon: "TriangleAlert",
-          title: "Guest Devices on Business Network",
+          title: "Guest Devices on the Business Network",
           description:
             "Without a guest VLAN, malware on a visitor’s device can reach your main servers.",
         },
         {
           icon: "Building2",
-          title: "Office Expansion & Downtime Risks",
+          title: "Growth Outpacing Switch Capacity",
           description:
-            "Adding staff on a switch layout that cannot scale leads to connection drops.",
+            "New staff and devices on a layout that cannot scale bring unstable connections and outages.",
         },
         {
           icon: "FileText",
           title: "No Current Network Documentation",
           description:
-            "Fixing faults takes longer without routing diagrams and current switch configs.",
+            "Fixing faults takes longer without routing diagrams and current switch configurations.",
         },
       ],
       after: [
         {
           kind: "band",
           title: "Recognize two or more of these?",
-          text: "A network assessment shows where your switching and routing need work, and what to fix first.",
+          text: "A network assessment pinpoints gaps in your switching and routing and ranks them by business impact.",
           buttons: [{ text: "Book a Network Assessment", shortText: "Book assessment", href: QUOTE, hideUrl: true }],
         },
       ],
@@ -343,10 +344,10 @@ export const switchingAndRoutingSolutions: CyberSolutionPage = {
       type: "overview",
       head: {
         tag: "How we work",
-        heading: "From Site Survey to Go-Live\nin Four Steps",
-        highlightLast: 3,
+        heading: "A Planned Path\nto Go-Live",
+        highlightLast: 2,
         subhead:
-          "We assess your traffic needs upfront, then build and customize the switching and routing services around them.",
+          "Deployments start with a clear picture of your traffic, sites and security needs, and the design follows from what the survey finds.",
       },
       layout: "row",
       tiles: [
@@ -356,7 +357,7 @@ export const switchingAndRoutingSolutions: CyberSolutionPage = {
           title: "Site Survey & Assessment",
           dim: "",
           text: [
-            "We audit existing infrastructure, map cable runs, and review port counts, PoE budget, WAN links and security policy.",
+            "We audit existing infrastructure, map cable runs and review port counts, PoE budget, WAN links and security policy.",
           ],
         },
         {
@@ -365,7 +366,7 @@ export const switchingAndRoutingSolutions: CyberSolutionPage = {
           title: "Network Architecture Design",
           dim: "",
           text: [
-            "Engineers draft a custom topology covering switch hierarchy, VLANs, routing and redundancy.",
+            "Engineers draft a topology for switch hierarchy, VLANs, routing and redundancy.",
           ],
         },
         {
@@ -374,7 +375,7 @@ export const switchingAndRoutingSolutions: CyberSolutionPage = {
           title: "Hardware Selection & Supply",
           dim: "",
           text: [
-            "The brand and models are confirmed after the survey, matched to your ports, PoE, WAN and support needs.",
+            "Survey findings guide brand and model choices for your port, PoE and WAN needs.",
           ],
         },
         {
@@ -383,7 +384,7 @@ export const switchingAndRoutingSolutions: CyberSolutionPage = {
           title: "Configuration & Deployment",
           dim: "",
           text: [
-            "We pre-stage configurations off-site, migrate from existing equipment and test every link to keep downtime low.",
+            "Off-site pre-staging, planned migration and link testing limit cutover downtime.",
           ],
         },
       ],
@@ -396,7 +397,7 @@ export const switchingAndRoutingSolutions: CyberSolutionPage = {
         heading: "What Happens\nAfter Go-Live",
         highlightLast: 2,
         subhead:
-          "Deployment is not the end. GS IT stays engaged so the network keeps performing as designed.",
+          "GS IT stays involved after handover to keep the network performing as designed and adapting to new needs.",
       },
       columns: 3,
       items: [
@@ -404,13 +405,13 @@ export const switchingAndRoutingSolutions: CyberSolutionPage = {
           icon: "FileText",
           title: "Documentation Handover",
           description:
-            "Complete as-built diagrams and configuration data at project close.",
+            "As-built diagrams and configuration records handed over at project close.",
         },
         {
           icon: "MapPin",
           title: "Engineer Walkthrough",
           description:
-            "Our deployment engineer takes your IT team through the setup on site.",
+            "An on-site walkthrough of the setup for your IT team, led by the deployment engineer.",
         },
         {
           icon: "Monitor",
@@ -428,7 +429,7 @@ export const switchingAndRoutingSolutions: CyberSolutionPage = {
           icon: "ChartColumn",
           title: "Periodic Network Review",
           description:
-            "Scheduled reviews adjust your setup as your operations change.",
+            "Scheduled reviews under AMC coverage adapt the setup as operations change.",
         },
       ],
     },
@@ -440,7 +441,7 @@ export const switchingAndRoutingSolutions: CyberSolutionPage = {
         heading: "With GS IT vs.\nWithout a Specialist",
         highlightLast: 3,
         subhead:
-          "How working with dedicated network engineers compares to going without them, at every stage of deployment.",
+          "Working with dedicated network engineers changes how a network is designed, specified, documented and supported.",
       },
       after: [
         {
@@ -459,7 +460,7 @@ export const switchingAndRoutingSolutions: CyberSolutionPage = {
                 label: "Network design",
                 values: [
                   {
-                    text: "Hardware bought first may have the wrong port counts or no redundancy.",
+                    text: "Hardware purchased before design may have the wrong port counts or no redundancy.",
                   },
                   {
                     text: "Switch hierarchy, VLANs and routing are mapped before hardware is ordered.",
@@ -470,7 +471,7 @@ export const switchingAndRoutingSolutions: CyberSolutionPage = {
                 label: "VLAN segmentation",
                 values: [
                   {
-                    text: "A flat network can expose staff data to guest traffic.",
+                    text: "Guest and staff traffic share one network, leaving internal data open to visitors’ devices.",
                   },
                   {
                     text: "Separate VLANs for department, guest, VoIP and CCTV traffic.",
@@ -495,7 +496,7 @@ export const switchingAndRoutingSolutions: CyberSolutionPage = {
                     text: "Generic budget models can lack the PoE capacity or management tools you need.",
                   },
                   {
-                    text: "Access, distribution and core switches matched to your port throughput and PoE budget.",
+                    text: "Access, distribution and core switches matched to your port count, throughput and PoE budget.",
                   },
                 ],
               },
@@ -534,7 +535,7 @@ export const switchingAndRoutingSolutions: CyberSolutionPage = {
         heading: "Networks Built for\nYour Business Environment",
         highlightLast: 3,
         subhead:
-          "GS IT has deployed switching and routing in network infrastructure across these industries in the UAE.",
+          "Switching and routing needs change with each sector’s traffic, security and uptime demands, and GS IT plans for them across the UAE.",
       },
       layout: "row",
       tiles: [
@@ -552,7 +553,7 @@ export const switchingAndRoutingSolutions: CyberSolutionPage = {
           icon: "Server",
           title: "Data Centers",
           dim: "",
-          text: ["High-density switching fabric for heavy workloads."],
+          text: ["Low-latency fabric and redundant uplinks for server and storage traffic."],
         },
         {
           variant: "light",
@@ -567,7 +568,7 @@ export const switchingAndRoutingSolutions: CyberSolutionPage = {
           title: "Healthcare",
           dim: "",
           text: [
-            "Segmented networks for medical file transfers that need high uptime.",
+            "Segmented networks that protect clinical systems and support high-volume medical imaging.",
           ],
         },
         {
@@ -585,7 +586,7 @@ export const switchingAndRoutingSolutions: CyberSolutionPage = {
           title: "Finance",
           dim: "",
           text: [
-            "Segmented, monitored routing and fast switching for finance teams.",
+            "Monitored routing and isolated segments that protect transaction and client data.",
           ],
         },
         {
@@ -603,7 +604,7 @@ export const switchingAndRoutingSolutions: CyberSolutionPage = {
           title: "Your Industry",
           dim: "",
           text: [
-            `Don’t see yours? ${portfolioFormatted.clients}+ clients across every sector. Let’s talk.`,
+            `Don’t see yours? We serve ${portfolioFormatted.clients}+ UAE clients across many sectors. Let’s talk.`,
           ],
           href: QUOTE,
           hideUrl: true,
@@ -615,10 +616,10 @@ export const switchingAndRoutingSolutions: CyberSolutionPage = {
       type: "grid",
       head: {
         tag: "Why choose us",
-        heading: "Powering Enterprise\nConnectivity Across UAE",
-        highlightLast: 3,
+        heading: "Powering Enterprise\nConnectivity Across the UAE",
+        highlightLast: 4,
         subhead:
-          "Our engineers design, deploy and support resilient switching and routing solutions in Dubai.",
+          "GS IT combines certified network engineering with a long UAE track record to deliver switching and routing solutions in Dubai that continue to perform as your business grows.",
       },
       columns: 3,
       items: [
@@ -630,33 +631,33 @@ export const switchingAndRoutingSolutions: CyberSolutionPage = {
         },
         {
           icon: "MapPin",
-          title: `${portfolioData.years}+ Years Deploying Networks in Dubai`,
+          title: `${portfolioData.years}+ Years in UAE Networking`,
           description:
-            "That experience helps us plan around Dubai building layouts and local ISP handovers.",
+            "Local project experience helps our engineers plan around UAE building layouts and ISP handover requirements.",
         },
         {
           icon: "Box",
-          title: "Full Project Scope With One Team",
+          title: "Full Project Scope with One Team",
           description:
             "One team covers design, supply, configuration, testing and documentation.",
         },
         {
           icon: "Target",
-          title: "Deployment Built Around Your Operations",
+          title: "Deployment Planned for Your Operations",
           description:
-            "Custom switching and routing plans built around your premises and workflow.",
+            "Switching and routing plans shaped by your premises, working hours and workflows.",
         },
         {
           icon: "RefreshCw",
           title: "24/7 Remote Support",
           description:
-            "Remote support is available 24/7, with scheduled on-site maintenance for AMC clients.",
+            "Remote support runs up to 24/7 depending on your AMC plan, with scheduled on-site maintenance for contract clients.",
         },
         {
           icon: "FileText",
           title: "Documentation You Can Use",
           description:
-            "As-built diagrams, IP schemas and VLAN tables, so any engineer can work on your network.",
+            "Clear records of your topology, addressing and VLANs give your IT team and future engineers a reliable reference.",
         },
       ],
     },
@@ -679,10 +680,10 @@ export const switchingAndRoutingSolutions: CyberSolutionPage = {
       type: "choices",
       head: {
         tag: "Switching & routing brands",
-        heading: "Compare Switching\n& Routing Brands",
-        highlightLast: 3,
+        heading: "Choosing the Right\nNetwork Platform",
+        highlightLast: 2,
         subhead:
-          "We recommend a brand after the site survey, port-count review, PoE budget, WAN availability, security policy and support needs.",
+          "The right brand depends on port counts, PoE budget, WAN availability, security policy and support needs, all confirmed during the site survey.",
       },
       columns: 5,
       groups: [
@@ -716,7 +717,7 @@ export const switchingAndRoutingSolutions: CyberSolutionPage = {
               partner: "Authorized Partner",
               title: "Fortinet Secure Switching & Routing",
               text: {
-                text: "FortiSwitch is managed from FortiGate, which also handles routing, SD-WAN and security policy, so one platform runs the network edge.",
+                text: "FortiSwitch is managed from FortiGate, which also handles routing, SD-WAN and security policy, giving one platform control of the network edge.",
               },
               rows: [
                 {
@@ -751,7 +752,7 @@ export const switchingAndRoutingSolutions: CyberSolutionPage = {
               partner: "Gold Partner",
               title: "Sophos Switching & Routing",
               text: {
-                text: "Sophos Switch access switches with 1 GE or 2.5 GE ports, PoE and SFP/SFP+ uplinks, managed in Sophos Central alongside Sophos Firewall, which handles routing, SD-WAN and security policy at the edge.",
+                text: "Access switches with 1 GE or 2.5 GE ports, PoE and SFP/SFP+ uplinks, managed in Sophos Central next to Sophos Firewall at the network edge.",
               },
               rows: [
                 {
@@ -797,7 +798,7 @@ export const switchingAndRoutingSolutions: CyberSolutionPage = {
                 { label: "Type", text: "SMB and distributed-site networking" },
                 {
                   label: "Often a fit when",
-                  text: "Cost-conscious SMB and distributed sites",
+                  text: "Multi-site retail, hospitality and small offices that want simple central management",
                   blue: true,
                 },
               ],
@@ -810,7 +811,7 @@ export const switchingAndRoutingSolutions: CyberSolutionPage = {
         {
           kind: "band",
           title: "Not sure which brand fits?",
-          text: "We recommend a platform after reviewing your existing network, budget and support needs.",
+          text: "Our engineers compare options against your existing network, budget and support needs before proposing one.",
           buttons: [{ text: "Request an Assessment", shortText: "Get assessment", href: QUOTE, hideUrl: true }],
         },
       ],
@@ -820,7 +821,7 @@ export const switchingAndRoutingSolutions: CyberSolutionPage = {
       type: "reviews",
       head: {
         tag: "Client reviews",
-        heading: `Trusted by\n${portfolioFormatted.clients}+ Dubai Businesses`,
+        heading: `Trusted by\n${portfolioFormatted.clients}+ UAE Businesses`,
         highlightLast: 3,
         subhead: "",
       },
@@ -833,7 +834,7 @@ export const switchingAndRoutingSolutions: CyberSolutionPage = {
         heading: "The Rest of\nYour Network",
         highlightLast: 2,
         subhead:
-          "Switching and routing carry your traffic. These services cover cabling, wireless, security and support.",
+          "GS IT delivers the services that complete the network around your switches and routers, giving you one accountable partner for the whole environment.",
       },
       after: [
         {
@@ -842,27 +843,27 @@ export const switchingAndRoutingSolutions: CyberSolutionPage = {
           items: [
             {
               title: "Structured Cabling",
-              text: "Copper and fiber cabling that your switches and access points connect to.",
+              text: "Copper and fiber links for your switches and access points.",
               href: ROUTES.cabling,
             },
             {
               title: "Next-Generation Firewalls",
-              text: "Firewalls at the network edge for head offices and branches.",
+              text: "Edge firewalls for head offices and branches.",
               href: ROUTES.ngfw,
             },
             {
               title: "Wi-Fi Solutions",
-              text: "Business wireless powered by your PoE switches",
+              text: "Office-wide wireless coverage, powered by your PoE switches.",
               href: ROUTES.wifi,
             },
             {
               title: "Managed Wi-Fi",
-              text: "Staff and guest Wi-Fi run for you",
+              text: "Staff and guest Wi-Fi monitored, maintained and supported for you.",
               href: ROUTES.managedWifi,
             },
             {
               title: "IT AMC Services",
-              text: "Ongoing support for network devices",
+              text: "Annual support and maintenance for your network devices.",
               href: ROUTES.itAmc,
             },
           ],
@@ -876,7 +877,8 @@ export const switchingAndRoutingSolutions: CyberSolutionPage = {
         tag: "FAQs",
         heading: "Common Questions\non Switching & Routing",
         highlightLast: 4,
-        subhead: `Can’t find your question? Call ${contactData.phone} or email hello@gs-it.ae.`,
+        subhead: "",
+        contact: true,
       },
       left: 5,
       items: [
@@ -890,7 +892,7 @@ export const switchingAndRoutingSolutions: CyberSolutionPage = {
           question:
             "Does my business in Dubai need a managed switch or will an unmanaged one work?",
           answer:
-            "Most business networks need managed switches. Depending on the model, managed switches support VLANs, QoS, access policies, PoE management and monitoring, which help separate traffic, prioritize voice and troubleshoot faults. Unmanaged switches are plug-and-play with no controls, so they are best kept to small, low-risk connections.",
+            "Most business networks need managed switches, because their VLAN, QoS, access-policy and monitoring features (which vary by model) let you separate traffic, prioritize voice and find faults quickly. Unmanaged switches are plug-and-play with no controls and suit only small, non-critical connections.",
         },
         {
           question:
@@ -902,13 +904,13 @@ export const switchingAndRoutingSolutions: CyberSolutionPage = {
           question:
             "How many switches does a typical office deployment require?",
           answer:
-            "It depends on the number of users and devices, floors and comms rooms, cable runs, PoE requirements and the redundancy you need. We confirm port counts and switch hierarchy during the site survey rather than estimating from headcount alone.",
+            "There is no fixed number, because each office deployment is sized by its user and device count, floor layout, communications rooms, cable runs, PoE requirements and redundancy needs. During the site survey, we confirm port counts and switch hierarchy against your actual layout and growth plans.",
           links: [{ text: "cable runs", href: "/structured-cabling-company" }],
         },
         {
           question: "What routing protocols does GS IT configure?",
           answer:
-            "We configure static routing and dynamic routing protocols including OSPF, EIGRP and BGP, selected to suit your network size, hardware platform and failover requirements.",
+            "GS IT configures static routing alongside OSPF, BGP and, on Cisco platforms, EIGRP. The protocol mix is selected to suit your network size, hardware and failover requirements.",
         },
         {
           question:
@@ -921,13 +923,13 @@ export const switchingAndRoutingSolutions: CyberSolutionPage = {
           question:
             "What is the difference between a Layer 2 and Layer 3 switch?",
           answer:
-            "A Layer 2 switch forwards traffic within a network or VLAN using MAC addresses. A Layer 3 switch can also route permitted traffic between VLANs using IP addresses, so inter-VLAN traffic can be handled at the switch instead of passing through the main router.",
+            "A Layer 2 switch forwards traffic within a network or VLAN using MAC addresses. A Layer 3 switch can also route permitted traffic between VLANs using IP addresses, handling inter-VLAN traffic locally and reducing load on the main router.",
         },
         {
           question:
             "How long does a typical switching and routing deployment take?",
           answer:
-            "Timelines depend on the number of sites and devices, hardware availability and whether we are migrating from an existing network. We share a project schedule after the site survey and pre-stage configurations off-site to keep on-site downtime low.",
+            "Deployment time varies with the number of sites, devices, hardware availability and any migration from an existing network. Once the site survey is complete, GS IT shares a project schedule and pre-stages configurations off-site, which shortens the time engineers spend on your premises.",
         },
         {
           question: "Does GS IT offer support after the network is deployed?",
@@ -938,8 +940,8 @@ export const switchingAndRoutingSolutions: CyberSolutionPage = {
         {
           question: "Which switching and routing brands does GS IT work with?",
           answer:
-            "We work with Cisco Catalyst switches and Cisco ISR and Catalyst 8000 routers, Fortinet FortiSwitch with FortiGate, Sophos Switch with Sophos Firewall, Huawei CloudEngine and eKit switches, and Ubiquiti UniFi. Cisco suits Cisco-standardized networks, FortiSwitch suits Fortinet Security Fabric deployments, Sophos suits businesses already running Sophos Firewall, and UniFi suits cost-conscious SMB and distributed sites. We recommend a brand after reviewing your port counts, PoE budget, WAN availability, security policy and support needs.",
-          links: [{ text: "Fortinet FortiSwitch", href: "/fortinet-fortiswitch-products" }],
+            "Our range covers Cisco Catalyst switches with Cisco ISR and Catalyst 8000 routers, Fortinet FortiSwitch managed from FortiGate, Sophos Switch with Sophos Firewall, Huawei CloudEngine and eKit switches, and Ubiquiti UniFi. Businesses already standardized on Cisco, Huawei, the Fortinet Security Fabric or Sophos Firewall usually stay on that platform, while UniFi offers a cost-effective option for SMB and distributed sites. The final choice follows a review of your port counts, PoE budget, WAN availability, security policy and support needs.",
+          links: [{ text: "Fortinet FortiSwitch managed from FortiGate", href: "/fortinet-fortiswitch-products" }],
         },
       ],
     },
@@ -948,18 +950,18 @@ export const switchingAndRoutingSolutions: CyberSolutionPage = {
     tag: "Switching & routing in Dubai",
     heading: "Is Your Network Ready\nFrom Edge to Core?",
     highlightLast: 4,
-    text: "We assess your environment and recommend the right switching and routing services, for new setups, upgrades and migration from existing equipment.",
+    text: "GS IT reviews your environment and recommends switching and routing services for new setups, upgrades and migrations from existing equipment.",
     steps: [
       {
-        title: "We review your network",
-        text: "A GS IT engineer looks at your sites, ports, PoE needs and links.",
+        title: "We Review Your Network",
+        text: "A GS IT engineer checks your sites, ports, PoE needs and links.",
       },
       {
-        title: "We suggest a design",
-        text: "You receive a recommended topology and switch and router models.",
+        title: "We Suggest a Design",
+        text: "You receive a recommended topology with suggested switch and router models.",
       },
       {
-        title: "You get an itemized proposal",
+        title: "You Get an Itemized Proposal",
         text: "Hardware, installation and support, listed separately.",
       },
     ],

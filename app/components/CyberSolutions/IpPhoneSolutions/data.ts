@@ -722,7 +722,8 @@ export const ipPhoneSolutions: CyberSolutionPage = {
         tag: "FAQs",
         heading: "Common Questions on\nIP Phone Solutions",
         highlightLast: 3,
-        subhead: `Can’t find your question? Call ${contactData.phone} or email hello@gs-it.ae.`,
+        subhead: "",
+        contact: true,
       },
       left: 7,
       items: [
