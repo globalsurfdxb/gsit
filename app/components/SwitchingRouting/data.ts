@@ -176,7 +176,7 @@ export const recomData = {
     highlightLast: 12,
   description: "We assess your environment to deliver the right switching and routing services for both new setups and infrastructure upgrades. ",
 
-  cta: "Book a Free Network Assessment ", 
+  cta: "Submit Request", 
 }; 
  
 export const  longtermValueData = {

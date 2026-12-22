@@ -967,7 +967,7 @@ export const switchingAndRoutingSolutions: CyberSolutionPage = {
     image: "/assets/images/network-solutions/switching-routing-cta.webp",
     contacts: CONTACTS,
     formId: "switching-quote",
-    formTitle: "Book a Free Network Assessment",
+    formTitle: "Submit Request",
     formSub: "Fields marked * are required.",
     select: {
       name: "service",
@@ -989,7 +989,7 @@ export const switchingAndRoutingSolutions: CyberSolutionPage = {
     messageLabel: "Tell us about your network",
     messagePlaceholder:
       "Two floors, about 150 users, Wi-Fi and IP phones on PoE. Moving office in March.",
-    submit: "Book a Free Network Assessment",
+    submit: "Submit Request",
   },
   jsonLd: [
     {
