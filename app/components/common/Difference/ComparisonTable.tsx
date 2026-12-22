@@ -164,7 +164,7 @@ export default function ComparisonTable({
           <div className="divide-y divide-[#D3D3D3]">
             {data.map((row, i) => (
               <div key={i} className="p-2 md:p-4  rowheight" ref={setRowRef(i)}>
-                <p className="text-18 text-paragraph">{row.scenario}</p>
+                <p className="text-18 text-paragraph wrap-break-word">{row.scenario}</p>
               </div>
             ))}
           </div>

@@ -9,6 +9,7 @@ import { motion, useReducedMotion, type Variants } from "framer-motion";
 import SectionTag from "@/app/components/common/SectionTag";
 import HeadingTag from "@/app/components/common/HeadingTag";
 import CustomButton from "../CustomButton";
+import Image from "next/image";
 import { contactData } from "@/app/components/common/data";
 import { submitFormSubmission } from "@/app/lib/form-submissions";
 import SendingText from "@/app/components/common/forms/SendingText";
@@ -79,10 +80,10 @@ interface ctaProps {
   /** Error messages float below the field instead of reserving a line under every field */
   floatingErrors?: boolean;
 
-  /** Phones: white fade from the bottom of the photo upward. Needs `--cta-ratio` (photo height ÷ width) on a parent, as CallbackSection sets. Default off. */
+  /** No longer used: the phone photo now always fades into the copy below it. Kept so existing pages still compile. */
   mobileImageFade?: boolean;
 
-  /** Submit with the shared CustomButton instead of the plain full-width button. Left off: the plain button, as before */
+  /** Submit with the shared CustomButton (default). Set false for the old plain full-width button */
   customSubmit?: boolean;
 
 }
@@ -142,7 +143,7 @@ export default function FooterCtaWithForm({
   plain = false,
   floatingErrors = false,
   mobileImageFade = false,
-  customSubmit = false,
+  customSubmit = true,
 }: ctaProps) {
   const [isMobile, setIsMobile] = useState(false);
   const fields = form ? form.fields ?? defaultFields(form.userOptions) : [];
@@ -420,7 +421,7 @@ export default function FooterCtaWithForm({
 
   return (
     <section
-      className={`py-8 xl:py-2 min-h-[60dvh] xl:min-h-[81.913dvh] flex items-center w-full bg-cover rounded-2xl relative overflow-hidden ${
+      className={`pb-8 md:py-8 xl:py-2 md:min-h-[60dvh] xl:min-h-[81.913dvh] flex flex-col md:flex-row md:items-center w-full bg-cover rounded-2xl relative overflow-hidden ${
         isMobile ? "bg-top " : "bg-right"
       }`}
       style={{
@@ -431,27 +432,22 @@ export default function FooterCtaWithForm({
         backgroundColor: "#fff",
       }}
     >
-      {isMobile && data.mobbanner && (
-        <div
-          aria-hidden="true"
-          className="md:hidden absolute inset-x-3 top-3 bottom-0 rounded-2xl bg-no-repeat"
-          style={{
-            backgroundImage: `url('${data.mobbanner}')`,
-            backgroundSize: "100% auto",
-            backgroundPosition: "top center",
-          }}
-        />
-      )}
-
-      {/* Phones: the photo dissolves into white at its bottom, so no edge shows (like the fade built into the IT AMC mobile CTA photo).
-          Same width as the photo layer and its height ÷ width ratio, so the fade ends exactly at the photo's bottom. */}
-      {isMobile && data.mobbanner && mobileImageFade && (
-        <div
-          aria-hidden="true"
-          className="md:hidden absolute inset-x-3 top-3 bg-[linear-gradient(0deg,#fff_0%,#fff_3%,rgba(255,255,255,0.85)_12%,rgba(255,255,255,0.45)_24%,rgba(255,255,255,0.12)_34%,rgba(255,255,255,0)_42%)]"
-          style={{ aspectRatio: "1 / var(--cta-ratio)" }}
-        >
-          <div className="absolute inset-x-0 -bottom-1 h-1.5 bg-white" />
+      {/* Phones: the photo as its own block at the top, fading into the white copy area below.
+          It sits in the normal flow, so pages need no top padding to make room for it. */}
+      {data.mobbanner && (
+        <div className="relative w-full px-3 pt-3 md:hidden">
+          <Image
+            src={data.mobbanner}
+            alt=""
+            width={900}
+            height={900}
+            sizes="(max-width: 767px) 100vw, 1px"
+            className="h-auto w-full rounded-2xl"
+          />
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute inset-x-3 top-3 bottom-[-1px] bg-[linear-gradient(0deg,#fff_0%,#fff_3%,rgba(255,255,255,0.85)_12%,rgba(255,255,255,0.45)_24%,rgba(255,255,255,0.12)_34%,rgba(255,255,255,0)_42%)]"
+          />
         </div>
       )}
 
@@ -459,13 +455,12 @@ export default function FooterCtaWithForm({
 
       <div className="hidden md:block 3xl:hidden absolute inset-x-0 bottom-0 h-[55%] bg-[linear-gradient(0deg,#fff_0%,rgba(255,255,255,0.82)_38%,rgba(255,255,255,0)_100%)]" />
 
-      <div className="md:hidden absolute inset-0 rounded-2xl bg-[linear-gradient(180deg,transparent_0%,rgba(255,255,255,0.08)_32%,rgba(255,255,255,0.9)_56%,#fff_72%)]" />
 
       <div className="container relative z-10">
         <div className="flex flex-col xl:flex-row xl:items-center xl:justify-between gap-10 lg:gap-8 max-md:pb-5">
           {/* ───────── Left content ───────── */}
           <div
-            className={`${sectionspace} py-12 md:py-20 lg:py-52 relative xl:w-fit`}
+            className={`${sectionspace} py-12 md:py-20 lg:py-52 max-md:!pt-2 relative xl:w-fit`}
           >
             <div className="relative flex flex-col gap-6 2xl:gap-6">
               <div>

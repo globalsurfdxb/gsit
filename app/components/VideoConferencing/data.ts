@@ -1010,7 +1010,7 @@ export const recomData = {
   backgroundImage: "/assets/images/video-conf/ctabanner.jpeg",
   backgroundImageAlt:
     "Professional working at a computer and speaking on a phone",
-  mobbanner: "/assets/images/video-conf/mobctabanner.jpg",
+  mobbanner: "/assets/images/video-conf/mobctabanner-cropped.jpg",
   tag: "Get Started",
   heading: "Ready to upgrade your \n video conferencing setup? ",
   highlightLast: 8,
