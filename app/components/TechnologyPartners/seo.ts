@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { SITE, canonicalUrl } from "@/app/components/common/site";
+import { SITE, canonicalUrl, siteRobots } from "@/app/components/common/site";
 import { footerData } from "@/public/data/data";
 import { partners, technologyPartnersPage as page } from "./data";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
@@ -10,7 +10,7 @@ const url = `${SITE}/${page.slug}`;
 export const technologyPartnersMetadata: Metadata = {
   title: page.seo.title,
   description: page.seo.description,
-  robots: { index: true, follow: true, "max-image-preview": "large" },
+  robots: siteRobots({ index: true, follow: true, "max-image-preview": "large" }),
   alternates: { canonical: canonicalUrl(url) },
   openGraph: {
     type: "website",

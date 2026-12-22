@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { SITE, canonicalUrl } from "@/app/components/common/site";
+import { SITE, canonicalUrl, siteRobots } from "@/app/components/common/site";
 import type { CyberPageData } from "./types";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
 
@@ -13,7 +13,7 @@ export const cyberMetadata = (data: CyberPageData): Metadata => {
     title: s.title,
     description: s.description,
     alternates: { canonical: canonicalUrl(url) },
-    robots: { index: true, follow: true },
+    robots: siteRobots({ index: true, follow: true }),
     openGraph: { type: "website", siteName: "GS IT", locale: "en_AE", url, title: s.ogTitle, description: s.ogDescription, images: [image] },
     twitter: { card: "summary_large_image", title: s.twitterTitle, description: s.twitterDescription, images: [image.url] },
   };

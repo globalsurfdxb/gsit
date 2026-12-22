@@ -2,7 +2,7 @@ import type { Metadata, Viewport } from "next";
 import Index from "@/app/components/CyberServices/Index";
 import { cyberMetadata, cyberJsonLd } from "@/app/components/CyberServices/metadata";
 import { fillPortfolio } from "@/app/components/common/fillPortfolio";
-import { SITE, canonicalUrl } from "@/app/components/common/site";
+import { SITE, canonicalUrl, siteRobots } from "@/app/components/common/site";
 import type { CyberPageData } from "@/app/components/CyberServices/types";
 import json from "@/app/components/CyberServices/data/identity-and-access-management-solutions.json";
 
@@ -15,7 +15,7 @@ const s = data.seo;
 export const metadata: Metadata = {
   alternates: { canonical: canonicalUrl("/identity-and-access-management-solutions") },
   ...base,
-  robots: "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  robots: siteRobots("index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"),
   openGraph: {
     ...base.openGraph,
     locale: "en_US",

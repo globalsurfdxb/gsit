@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { SITE, canonicalUrl } from "@/app/components/common/site";
+import { SITE, canonicalUrl, siteRobots } from "@/app/components/common/site";
 import type { SophosCategoryData } from "./Index";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
 
@@ -12,7 +12,7 @@ export const sophosCategoryMetadata = (data: SophosCategoryData): Metadata => {
     title: data.seo.title,
     description: data.seo.description,
     alternates: { canonical: canonicalUrl(url) },
-    robots: { index: true, follow: true },
+    robots: siteRobots({ index: true, follow: true }),
     openGraph: { type: "website", siteName: "GS IT", url, title: data.seo.title, description: data.seo.description, images: [image] },
     twitter: { card: "summary_large_image", title: data.seo.title, description: data.seo.description, images: [image] },
   };

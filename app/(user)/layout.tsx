@@ -6,6 +6,7 @@ import LenisProvider from "../components/common/Layout/LenisProvider";
 import "../globals.css";
 import PopupHost from "@/app/components/common/popup/PopupHost";
 import ScrollToTop from "../components/common/Layout/ScrollToTop";
+import { siteRobots } from "@/app/components/common/site";
 const geistSans = Geist({
   variable: "--font-geist-sans",
   subsets: ["latin"],
@@ -19,8 +20,8 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "Best IT Solutions Company in Dubai for Growth & Efficiency | GS IT",
   description: "We are a leading professional IT solutions company in Dubai, offering a wide range of IT services and solutions. Call us for free consultations on IT services.",
-  // Development build: keep every page out of search engines
-  robots: { index: false, follow: false },
+  // Pages without their own robots value: noindex until go-live (ALLOW_INDEXING in common/site.ts)
+  robots: siteRobots(undefined),
 };
 
 export default function RootLayout({

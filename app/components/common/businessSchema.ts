@@ -1,10 +1,11 @@
-import { SITE } from "./site";
+import { SITE, CANONICAL_SITE } from "./site";
 import { contactData, portfolioData } from "./data";
 
 // The single source for the GS IT business entity (LocalBusiness / ProfessionalService) in every page's JSON-LD.
 // Change the company's details here, not in the pages.
 
-export const BUSINESS_ID = `${SITE}/#organization`;
+// The business ID and homepage are on the live domain (same as the canonical links); images stay on SITE, where the files are served
+export const BUSINESS_ID = `${CANONICAL_SITE}/#organization`;
 
 // Points another schema item (Service.provider, VideoObject.publisher, ...) at the business entity on the same page
 export const businessRef = { "@id": BUSINESS_ID };
@@ -18,7 +19,7 @@ const details = {
   slogan: "One Partner. Every Layer of Your IT.",
   description:
     "We are a leading professional IT solutions company in Dubai, offering a wide range of IT services and solutions.",
-  url: `${SITE}/`,
+  url: `${CANONICAL_SITE}/`,
   logo: `${SITE}/assets/images/logo.svg`,
   image: `${SITE}/assets/images/logo.svg`,
   telephone: contactData.phone,

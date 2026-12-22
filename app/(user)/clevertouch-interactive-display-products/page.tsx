@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Index from "@/app/components/ClevertouchCategory/Index";
 import { seo, rangeData, faqHeaderData } from "@/app/components/ClevertouchCategory/data";
-import { SITE, canonicalUrl } from "@/app/components/common/site";
+import { SITE, canonicalUrl, siteRobots } from "@/app/components/common/site";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
 
 const URL = `${SITE}${seo.url}`;
@@ -11,7 +11,7 @@ export const metadata: Metadata = {
     title: seo.title,
     description: seo.description,
     alternates: { canonical: canonicalUrl(URL) },
-    robots: { index: true, follow: true },
+    robots: siteRobots({ index: true, follow: true }),
     openGraph: {
         type: "website",
         siteName: "GS IT",

@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Index from "@/app/components/CctvAmc/Index";
 import { seo, faqHeaderData } from "@/app/components/CctvAmc/data";
 import { contactData } from "@/app/components/common/data";
-import { SITE, canonicalUrl } from "@/app/components/common/site";
+import { SITE, canonicalUrl, siteRobots } from "@/app/components/common/site";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
 
 const URL = `${SITE}${seo.url}`;
@@ -12,7 +12,7 @@ export const metadata: Metadata = {
     title: seo.title,
     description: seo.description,
     alternates: { canonical: canonicalUrl(URL) },
-    robots: { index: true, follow: true, "max-image-preview": "large" },
+    robots: siteRobots({ index: true, follow: true, "max-image-preview": "large" }),
     openGraph: {
         type: "website",
         siteName: "GS IT",

@@ -1,13 +1,20 @@
 // Generated word for word from the design handoff (ai-41-ganesh-gsit-managed-it-handoff/pages/on-call-it-support-dubai.html).
 import type { ManagedItPage } from "@/app/components/ManagedIt/types";
-import { SITE } from "@/app/components/common/site";
-import { contactData, portfolioData, portfolioFormatted } from "@/app/components/common/data";
+import { SITE, CANONICAL_SITE } from "@/app/components/common/site";
+import { portfolioData, portfolioFormatted } from "@/app/components/common/data";
+import { businessSchema, businessRef } from "@/app/components/common/businessSchema";
 
 const IMG = "/assets/images/on-call-it-support";
+const PAGE_URL = `${CANONICAL_SITE}/oncall-it-support-dubai`;
 const ROBOTS = "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1";
-const TITLE = "On-Call & 24/7 IT Support in Dubai | GS IT";
+const TITLE = "On-Call IT Support in Dubai | 24/7 & One-Time IT Help | GS IT";
 const DESCRIPTION =
-  "On-call and 24/7 IT support in Dubai. Pay per request, approve the cost before work starts, and get fixes across devices, network, email and security.";
+  "Get 24/7 on-call IT support in Dubai from GS IT. Resolve urgent technical issues with expert assistance whenever your business needs it.";
+// Share text and image alt from the SEO handoff (OG and Twitter use the same)
+const SHARE_TITLE = "Need an IT Engineer Now? On-Call IT Support in Dubai";
+const SHARE_DESCRIPTION =
+  "Raise a request any time, see the cost before work starts and pay only for the fix. GS IT engineers cover devices, network, email and security.";
+const SHARE_ALT = "IT support engineer on a headset call in an office overlooking the Dubai skyline";
 const HERO_ALT = "GS IT support engineer on a headset call at the Dubai service desk";
 
 // Soft card backgrounds from the handoff, in card order
@@ -24,14 +31,15 @@ export const onCallItSupport: ManagedItPage = {
     title: TITLE,
     description: DESCRIPTION,
     robots: ROBOTS,
-    ogTitle: TITLE,
-    ogDescription: DESCRIPTION,
+    ogTitle: SHARE_TITLE,
+    ogDescription: SHARE_DESCRIPTION,
     image: `${IMG}/on-call-it-support-dubai-og.jpg`,
+    imageType: "image/jpeg",
     imageWidth: 1200,
     imageHeight: 630,
-    imageAlt: HERO_ALT,
-    twitterTitle: TITLE,
-    twitterDescription: DESCRIPTION,
+    imageAlt: SHARE_ALT,
+    twitterTitle: SHARE_TITLE,
+    twitterDescription: SHARE_DESCRIPTION,
   },
   hero: {
     tag: "On-call IT support",
@@ -76,7 +84,7 @@ export const onCallItSupport: ManagedItPage = {
           },
         ],
         images: [
-          { src: `${IMG}/after-hours-on-call-engineer.webp`, alt: "GS IT engineer handling an on-call request on a headset after hours", width: 1600, height: 1066 },
+          { src: `${IMG}/after-hours-on-call-engineer.webp`, alt: "IT support engineer handling an on-call request on a headset after hours", width: 1600, height: 1066 },
           { src: `${IMG}/support-engineer-workstation-call.webp`, alt: "GS IT engineer on a support call at his workstation", width: 900, height: 506 },
         ],
       },
@@ -88,6 +96,7 @@ export const onCallItSupport: ManagedItPage = {
           subhead: "You get specialist help without carrying the cost of a full-time team, and you see the price before any work begins.",
           variant: "stack",
         },
+        cardHeading: "h3",
         cards: [
           { icon: "<path d=\"M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1\"></path> <path d=\"M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4\"></path>", title: "Pay As You Go", description: "Billed per approved request, with no fixed monthly fee.", gradient: G.blue },
           { icon: "<rect height=\"4\" rx=\"1\" ry=\"1\" width=\"8\" x=\"8\" y=\"2\"></rect> <path d=\"M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2\"></path> <path d=\"m9 14 2 2 4-4\"></path>", title: "Scope Agreed Upfront", description: "Likely cause, approach and cost confirmed before work starts.", gradient: G.green },
@@ -157,7 +166,7 @@ export const onCallItSupport: ManagedItPage = {
           "The likely cause and proposed fix",
           "The estimated cost of the request",
           "After-hours or holiday rates, if they apply",
-          "Any parts or licences needed",
+          "Any parts or licenses needed",
           "Follow-up steps, approved before they start",
           "One-off admin tasks, priced individually",
           "A written cause and fix summary at close",
@@ -174,7 +183,7 @@ export const onCallItSupport: ManagedItPage = {
       type: "steps",
       head: {
         tag: "How It Works",
-        heading: "From First Call {{nto Fix}}",
+        heading: "From First Call {{to Fix}}",
         highlightLast: 2,
         subhead: "Every request follows the same path, so you always know who has it and what happens next.",
         variant: "stackRule",
@@ -205,6 +214,7 @@ export const onCallItSupport: ManagedItPage = {
     {
       id: "comparison",
       type: "comparison",
+      footerHeading: "h3",
       data: {
         header: {
           tag: "The Difference",
@@ -245,7 +255,7 @@ export const onCallItSupport: ManagedItPage = {
             id: "response",
             coverageArea: "Response commitment",
             typicalITAMC: { status: "covered", text: "Contracted response times" },
-            gsIt360: { status: "text", text: "Prioritised by business impact" },
+            gsIt360: { status: "text", text: "Prioritized by business impact" },
           },
           {
             id: "monitoring",
@@ -275,6 +285,7 @@ export const onCallItSupport: ManagedItPage = {
     {
       id: "who-its-for",
       type: "gradientCards",
+      cardHeading: "h3",
       head: {
         tag: "Who It's For",
         heading: "Who Benefits From\nOn-Call IT Support",
@@ -307,6 +318,7 @@ export const onCallItSupport: ManagedItPage = {
         subhead: "A few facts at the start help the engineer find the cause faster and start work sooner.",
       },
       fit: {
+        listHeading: "h3",
         business: {
           title: "About the Fault",
           items: [
@@ -319,7 +331,7 @@ export const onCallItSupport: ManagedItPage = {
           title: "About Your Setup",
           type: "check",
           items: [
-            { title: "Authorised contact", description: "The person who can approve remote access and admin rights" },
+            { title: "Authorized contact", description: "The person who can approve remote access and admin rights" },
             { title: "Device and warranty details", description: "Serial numbers and any active manufacturer support" },
             { title: "Access details", description: "How the engineer can safely reach the affected system" },
           ],
@@ -350,8 +362,8 @@ export const onCallItSupport: ManagedItPage = {
         { id: "updates", title: "Updates While Work Runs", description: "Progress updates to your contact, without chasing", icon: "<path d=\"M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9\"></path> <path d=\"M10.3 21a1.94 1.94 0 0 0 3.4 0\"></path> <path d=\"M4 2C2.8 3.7 2 5.7 2 8\"></path> <path d=\"M22 8c0-2.3-.8-4.3-2-6\"></path>" },
       ],
       accreditation: {
-        title: "Key accreditation",
-        subtitle: "Authorised partner and certified across the platforms we maintain for you.",
+        title: "Key accreditations",
+        subtitle: "Authorized partner and certified across the platforms we maintain for you.",
       },
     },
     {
@@ -370,7 +382,7 @@ export const onCallItSupport: ManagedItPage = {
       },
       items: [
         { icon: "<path d=\"M12 12h.01\"></path> <path d=\"M16 6V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2\"></path> <path d=\"M22 13a18.15 18.15 0 0 1-20 0\"></path> <rect height=\"14\" rx=\"2\" width=\"20\" x=\"2\" y=\"6\"></rect>", title: "IT AMC Services", href: "/it-amc-dubai" },
-        { icon: "<path d=\"M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2\"></path> <circle cx=\"9\" cy=\"7\" r=\"4\"></circle> <polyline points=\"16 11 18 13 22 9\"></polyline>", title: "Resident and On-Site Engineers", href: "/resident-onsite-engineers-dubai" },
+        { icon: "<path d=\"M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2\"></path> <circle cx=\"9\" cy=\"7\" r=\"4\"></circle> <polyline points=\"16 11 18 13 22 9\"></polyline>", title: "Resident and On-Site Engineers", href: "/resident-it-engineer-amc" },
         { icon: "<path d=\"M22 12h-2.48a2 2 0 0 0-1.93 1.46l-2.35 8.36a.25.25 0 0 1-.48 0L9.24 2.18a.25.25 0 0 0-.48 0l-2.35 8.36A2 2 0 0 1 4.49 12H2\"></path>", title: "24/7 IT Monitoring (NOC)", href: "/24-7-it-monitoring-noc-dubai" },
         { icon: "<path d=\"M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2\"></path> <circle cx=\"9\" cy=\"7\" r=\"4\"></circle> <path d=\"M22 21v-2a4 4 0 0 0-3-3.87\"></path> <path d=\"M16 3.13a4 4 0 0 1 0 7.75\"></path>", title: "IT Outsourcing", href: "/it-outsourcing-dubai" },
         { icon: "<path d=\"m16.24 7.76-1.804 5.411a2 2 0 0 1-1.265 1.265L7.76 16.24l1.804-5.411a2 2 0 0 1 1.265-1.265z\"></path> <circle cx=\"12\" cy=\"12\" r=\"10\"></circle>", title: "IT Consulting", href: "/it-consulting" },
@@ -403,11 +415,13 @@ export const onCallItSupport: ManagedItPage = {
           question: "How is on-call support different from an IT AMC?",
           answer:
             "On-call support is billed one issue at a time, under your agreed contract terms. An IT AMC is an annual contract with a fixed fee, monitoring, preventive maintenance and contracted response times. Businesses with occasional faults usually suit on-call support, while those that rely on continuous uptime suit an AMC.",
+          links: [{ text: "IT AMC", href: "/it-amc-dubai" }],
         },
         {
           question: "Can you support businesses outside Dubai?",
           answer:
             "Yes. Most on-call requests are handled through secure remote sessions, so location does not limit the service. Businesses in Abu Dhabi, Sharjah and the other emirates raise requests the same way as those in Dubai. Where a fault needs hands-on work, an engineer can also attend on site, based on the requirement.",
+          links: [{ text: "secure remote sessions", href: "/remote-it-support-dubai" }],
         },
         {
           question: "Can you work alongside our existing IT provider or in-house IT person?",
@@ -422,7 +436,7 @@ export const onCallItSupport: ManagedItPage = {
         {
           question: "How do you access our systems, and is it secure?",
           answer:
-            "Every remote session needs approval from your authorised contact before it starts. Connections are encrypted and closed as soon as the work ends, and no monitoring tools are left running on your systems without your permission.",
+            "Every remote session needs approval from your authorized contact before it starts. Connections are encrypted and closed as soon as the work ends, and no monitoring tools are left running on your systems without your permission.",
         },
         {
           question: "Can we book one-off tasks such as adding users or changing permissions?",
@@ -438,6 +452,10 @@ export const onCallItSupport: ManagedItPage = {
           question: "Can you respond to a ransomware attack or a hacked email account?",
           answer:
             "Yes. Engineers isolate affected machines and lock compromised accounts to contain the incident, then restore access from verified clean backups where they exist. If the incident needs deeper investigation, our cybersecurity team can take it further.",
+          links: [
+            { text: "verified clean backups", href: "/backup-as-a-service" },
+            { text: "our cybersecurity team", href: "/cyber-security-solutions-dubai" },
+          ],
         },
         {
           question: "What should we have ready when we raise a request?",
@@ -458,6 +476,7 @@ export const onCallItSupport: ManagedItPage = {
       // button: { text: "Raise a request", href: "#cb-name" }, // Hidden: the form beside this section is the only action
       form: {
         title: "Request a Call Back",
+        titleAs: "p",
         subtitle: "Tell us what stopped working and who is affected",
         submitText: "Request Call Back",
         fields: [
@@ -476,288 +495,87 @@ export const onCallItSupport: ManagedItPage = {
       },
     },
   ],
+  // Schema from the SEO handoff: ProfessionalService (single source), WebSite, WebPage, Service and FAQPage.
+  // Page IDs and links on the live domain; image files on SITE. The FAQPage answers are rebuilt from the visible FAQ (managedItJsonLd).
   jsonLd: [
+    businessSchema("ProfessionalService"),
     {
       "@context": "https://schema.org",
-      "@type": "ProfessionalService",
-      "@id": `${SITE}/#organization`,
+      "@type": "WebSite",
+      "@id": `${CANONICAL_SITE}/#website`,
+      url: `${CANONICAL_SITE}/`,
       name: "GS IT",
-      legalName: "Global Surf IT Infrastructure",
-      alternateName: "GS IT (Global Surf IT Infrastructure)",
-      slogan: "One Partner. Every Layer of Your IT.",
-      description: "We are a leading professional IT solutions company in Dubai, offering a wide range of IT services and solutions.",
-      url: `${SITE}/`,
-      logo: {
-        "@type": "ImageObject",
-        url: `${SITE}/assets/images/logo.svg`,
-        width: 136,
-        height: 41
-      },
-      image: `${SITE}/assets/images/logo.svg`,
-      telephone: contactData.phone,
-      email: "hello@gs-it.ae",
-      address: {
-        "@type": "PostalAddress",
-        streetAddress: "901, SIT Tower, Dubai Silicon Oasis",
-        addressLocality: "Dubai",
-        addressRegion: "Dubai",
-        postalCode: "13653",
-        addressCountry: "AE"
-      },
-      geo: {
-        "@type": "GeoCoordinates",
-        latitude: 25.117789,
-        longitude: 55.390675
-      },
-      hasMap: "https://www.google.com/maps/place/GS+IT/@25.117789,55.390675,15z/data=!4m6!3m5!1s0x3e5f5cde90620b7d:0xa24385ca7c1fab07!8m2!3d25.1177885!4d55.3906747",
-      openingHoursSpecification: [
-        {
-          "@type": "OpeningHoursSpecification",
-          dayOfWeek: [
-            "Monday",
-            "Tuesday",
-            "Wednesday",
-            "Thursday",
-            "Friday"
-          ],
-          opens: "08:30",
-          closes: "17:30"
-        }
-      ],
-      areaServed: [
-        {
-          "@type": "City",
-          name: "Dubai"
-        },
-        {
-          "@type": "Country",
-          name: "United Arab Emirates"
-        }
-      ],
-      sameAs: [
-        "https://twitter.com/gsituae",
-        "https://www.facebook.com/gsituae/",
-        "https://www.linkedin.com/company/gsituae/",
-        "https://www.instagram.com/gsituae/"
-      ]
+      inLanguage: "en",
+      publisher: businessRef,
     },
     {
       "@context": "https://schema.org",
       "@type": "WebPage",
-      "@id": `${SITE}/oncall-it-support-dubai#webpage`,
-      url: `${SITE}/oncall-it-support-dubai`,
-      name: "On-Call & 24/7 IT Support in Dubai | GS IT",
-      description: "On-call and 24/7 IT support in Dubai. Pay per request, approve the cost before work starts, and get fixes across devices, network, email and security.",
+      "@id": `${PAGE_URL}#webpage`,
+      url: PAGE_URL,
+      name: TITLE,
+      description:
+        "On-call IT support in Dubai for one-time and 24/7 IT issues. Pay per request, approve the cost first, and get fixes for devices, network, email and security.",
       inLanguage: "en",
-      isPartOf: {
-        "@type": "WebSite",
-        "@id": `${SITE}/#website`,
-        url: `${SITE}/`,
-        name: "GS IT",
-        publisher: {
-          "@id": `${SITE}/#organization`
-        }
-      },
-      publisher: {
-        "@id": `${SITE}/#organization`
-      },
-      about: {
-        "@id": `${SITE}/oncall-it-support-dubai#service`
-      },
-      breadcrumb: {
-        "@id": `${SITE}/oncall-it-support-dubai#breadcrumb`
-      },
-      mainEntity: {
-        "@id": `${SITE}/oncall-it-support-dubai#service`
-      },
+      isPartOf: { "@id": `${CANONICAL_SITE}/#website` },
+      publisher: businessRef,
+      about: { "@id": `${PAGE_URL}#service` },
+      mainEntity: { "@id": `${PAGE_URL}#service` },
+      breadcrumb: { "@id": `${PAGE_URL}#breadcrumb` },
       primaryImageOfPage: {
         "@type": "ImageObject",
-        "@id": `${SITE}/oncall-it-support-dubai#primaryimage`,
-        url: `${SITE}/assets/images/on-call-it-support/on-call-it-support-dubai-og.jpg`,
+        "@id": `${PAGE_URL}#primaryimage`,
+        url: `${SITE}${IMG}/on-call-it-support-dubai-og.jpg`,
+        contentUrl: `${SITE}${IMG}/on-call-it-support-dubai-og.jpg`,
         width: 1200,
         height: 630,
-        caption: "GS IT support engineer on a headset call at the Dubai service desk"
-      }
+        caption: HERO_ALT,
+      },
     },
+    // Hidden for now with every page's breadcrumb schema (schemaFilter)
     {
       "@context": "https://schema.org",
       "@type": "BreadcrumbList",
-      "@id": `${SITE}/oncall-it-support-dubai#breadcrumb`,
+      "@id": `${PAGE_URL}#breadcrumb`,
       itemListElement: [
-        {
-          "@type": "ListItem",
-          position: 1,
-          name: "Home",
-          item: `${SITE}/`
-        },
-        {
-          "@type": "ListItem",
-          position: 2,
-          name: "Managed IT Services",
-          item: `${SITE}/managed-it-services-dubai`
-        },
-        {
-          "@type": "ListItem",
-          position: 3,
-          name: "On-Call & 24/7 IT Support",
-          item: `${SITE}/oncall-it-support-dubai`
-        }
-      ]
+        { "@type": "ListItem", position: 1, name: "Home", item: `${CANONICAL_SITE}/` },
+        { "@type": "ListItem", position: 2, name: "Managed IT Services", item: `${CANONICAL_SITE}/managed-it-services-dubai` },
+        { "@type": "ListItem", position: 3, name: "On-Call & 24/7 IT Support", item: PAGE_URL },
+      ],
     },
     {
       "@context": "https://schema.org",
       "@type": "Service",
-      "@id": `${SITE}/oncall-it-support-dubai#service`,
+      "@id": `${PAGE_URL}#service`,
       name: "On-Call & 24/7 IT Support in Dubai",
-      serviceType: [
-        "On-call IT support",
-        "24/7 IT support",
-        "Emergency IT support",
-        "Pay-per-request IT support"
-      ],
-      description: "Pay-per-request IT support in Dubai, available 24/7. GS IT engineers triage each request, agree scope and cost before work starts, and resolve faults across devices, networks, servers, email, security and meeting rooms.",
-      url: `${SITE}/oncall-it-support-dubai`,
-      image: `${SITE}/assets/images/on-call-it-support/on-call-it-support-dubai-og.jpg`,
-      mainEntityOfPage: {
-        "@id": `${SITE}/oncall-it-support-dubai#webpage`
-      },
-      provider: {
-        "@id": `${SITE}/#organization`
-      },
+      serviceType: ["On-call IT support", "24/7 IT support", "Emergency IT support", "Pay-per-request IT support"],
+      description:
+        "Pay-per-request IT support in Dubai, available 24/7. GS IT engineers triage each request, agree scope and cost before work starts, and resolve faults across devices, networks, servers, email, security and meeting rooms.",
+      url: PAGE_URL,
+      image: { "@id": `${PAGE_URL}#primaryimage` },
+      mainEntityOfPage: { "@id": `${PAGE_URL}#webpage` },
+      provider: businessRef,
       areaServed: [
-        {
-          "@type": "City",
-          name: "Dubai"
-        },
-        {
-          "@type": "Country",
-          name: "United Arab Emirates"
-        }
+        { "@type": "City", name: "Dubai" },
+        { "@type": "Country", name: "United Arab Emirates" },
       ],
+      audience: {
+        "@type": "BusinessAudience",
+        audienceType:
+          "Small offices without IT staff, companies with a lone IT lead, retail and F&B outlets, clinics, warehouses and late-trading businesses",
+      },
       isRelatedTo: [
-        {
-          "@type": "Service",
-          name: "Resident & On-Site Engineers",
-          url: `${SITE}/resident-onsite-engineers-dubai`
-        },
-        {
-          "@type": "Service",
-          name: "IT AMC",
-          url: `${SITE}/it-amc-dubai`
-        },
-        {
-          "@type": "Service",
-          name: "Managed IT Services",
-          url: `${SITE}/managed-it-services-dubai`
-        }
-      ]
+        { "@type": "Service", name: "IT AMC Services", url: `${CANONICAL_SITE}/it-amc-dubai` },
+        { "@type": "Service", name: "Resident and On-Site Engineers", url: `${CANONICAL_SITE}/resident-it-engineer-amc` },
+        { "@type": "Service", name: "Managed IT Services", url: `${CANONICAL_SITE}/managed-it-services-dubai` },
+      ],
     },
     {
       "@context": "https://schema.org",
       "@type": "FAQPage",
-      "@id": `${SITE}/oncall-it-support-dubai#faq`,
-      isPartOf: {
-        "@id": `${SITE}/oncall-it-support-dubai#webpage`
-      },
-      mainEntity: [
-        {
-          "@type": "Question",
-          name: "How quickly does an engineer respond after we raise a request?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Engineers review new requests as they arrive and contact you to start diagnosis. Faults that stop a whole office are handled before single-user issues. Response time depends on current request volume and is confirmed on first contact. If you need contracted response times, an IT AMC provides them."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "Do you offer 24/7 IT support in Dubai?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Yes. On-call support is available 24/7, including weekends and UAE public holidays, depending on the terms of your active contract. Work outside business hours is charged at a separate rate, which is shared with you for approval before the engineer starts."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "How much does on-call IT support cost?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Each request is priced on its own, based on the issue, the work needed and when it happens. You receive the proposed approach and estimated cost before work starts, and nothing proceeds without your approval. There is no fixed monthly fee."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "How is on-call support different from an IT AMC?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "On-call support is billed one issue at a time, under your agreed contract terms. An IT AMC is an annual contract with a fixed fee, monitoring, preventive maintenance and contracted response times. Businesses with occasional faults usually suit on-call support, while those that rely on continuous uptime suit an AMC."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "Can you support businesses outside Dubai?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Yes. Most on-call requests are handled through secure remote sessions, so location does not limit the service. Businesses in Abu Dhabi, Sharjah and the other emirates raise requests the same way as those in Dubai. Where a fault needs hands-on work, an engineer can also attend on site, based on the requirement."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "Can you work alongside our existing IT provider or in-house IT person?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Yes. We work within your existing environment and configuration, alongside your IT lead or current provider. Every change is documented and shared with you when the work is complete."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "Can on-call support be converted into an IT AMC later?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Yes, at any time, and the move is entirely optional. Your request history helps size the contract accurately, so the AMC reflects the support you actually use."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "How do you access our systems, and is it secure?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Every remote session needs approval from your authorised contact before it starts. Connections are encrypted and closed as soon as the work ends, and no monitoring tools are left running on your systems without your permission."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "Can we book one-off tasks such as adding users or changing permissions?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Yes. Routine admin tasks, such as setting up a new mailbox or updating folder permissions, can be booked as on-call requests. Each task is priced individually once the scope is confirmed."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "What happens if a fault cannot be fixed in one session?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "The engineer explains what is still pending and what is needed to finish, such as a replacement part or access from a software provider. Follow-up steps and their cost are shared for your approval before work continues."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "Can you respond to a ransomware attack or a hacked email account?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Yes. Engineers isolate affected machines and lock compromised accounts to contain the incident, then restore access from verified clean backups where they exist. If the incident needs deeper investigation, our cybersecurity team can take it further."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "What should we have ready when we raise a request?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "The error message or symptoms, who is affected, any recent changes, and the name of the person who can approve remote access. Device serial numbers and warranty details help with hardware faults."
-          }
-        }
-      ]
-    }
+      "@id": `${PAGE_URL}#faq`,
+      isPartOf: { "@id": `${PAGE_URL}#webpage` },
+      mainEntity: [], // filled from the visible FAQ
+    },
   ],
 };
-
