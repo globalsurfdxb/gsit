@@ -9,14 +9,14 @@ import StepsSection from "../sections/StepsSection";
 import FaqBlock from "../sections/FaqBlock";
 import Enquiry from "../sections/Enquiry";
 import { aiAgentsAutomation as page } from "./data";
-import { AiHeroArt, AiShieldArt } from "./AiArt";
+import { AiShieldArt } from "./AiArt";
 import AiIntegrations from "./AiIntegrations";
 
 // Sections in the order of data.ts: section(page, i, type) reads entry i and checks its type
 const Index = () => (
   <>
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: solutionJsonLd(page) }} />
-    <Hero page={page} art={<AiHeroArt />} />
+    <Hero page={page} darkTone="#011e58" /> {/* dark mode: white copy on a fade in the photo's own navy (desktop overlay and phone fade) */}
     <CardsSection s={section(page, 0, "cards")} /> {/* #benefits */}
     <ChoicesSection s={section(page, 1, "choices")} /> {/* #services */}
     <GridSection s={section(page, 2, "grid")} /> {/* #use-cases (department tabs) */}

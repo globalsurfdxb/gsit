@@ -122,6 +122,7 @@ const nextConfig: NextConfig = {
         ["/boardroom-av", "/boardroom-av-solutions"],
         ["/cable-rearrangement", "/cable-rearrangement-issue-fixing-and-maintenance"],
         ["/campus-wi-fi-solutions", "/enterprise-wifi-solutions"],
+        ["/campus-wifi-solutions", "/enterprise-wifi-solutions"],
         ["/cloud-solutions", "/cloud-and-ai-solutions"],
         ["/digital-kiosk-solutions", "/digital-kiosks"],
         ["/fiber-optic-splicing", "/optic-fiber-splicing"],

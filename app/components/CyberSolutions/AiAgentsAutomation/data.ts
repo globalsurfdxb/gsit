@@ -18,7 +18,7 @@ const OG_DESCRIPTION =
   "Workflow automation, document processing and AI agents that connect to your existing systems, delivered and supported by GS IT across the UAE.";
 const OG_ALT = "AI Agents & Automation Services in Dubai hero with department automation diagram";
 const OG_IMAGE = `${SITE}/assets/images/ai-agents-automation/ai-agents-automation-og.jpg`;
-const HERO_ALT = "An AI automation hub connecting finance, sales, documents, email, HR and helpdesk applications";
+const HERO_ALT = "AI chip hub linked to business icons, over a person working on a laptop";
 
 // 24×24 icons from the design (inner markup, rendered by LucideIcon)
 const CHECK = '<circle cx="12" cy="12" r="9"/><path d="m8 12 2.8 2.8L16 9.6"/>';
@@ -40,10 +40,11 @@ export const aiAgentsAutomation: CyberSolutionPage = {
     ogLocale: "en_US",
     ogTitle: OG_TITLE,
     ogDescription: OG_DESCRIPTION,
-    image: `${IMG}/ai-agents-automation-og.jpg`,
-    imageWidth: 1200,
-    imageHeight: 630,
-    imageAlt: OG_ALT,
+    // Share image: the page's mobile banner (its real size and type)
+    image: `${IMG}/ai-agents-automation-mob-banners.jpg`,
+    imageWidth: 900,
+    imageHeight: 810,
+    imageAlt: HERO_ALT,
     imageType: "image/jpeg",
     secureUrl: true,
     ogUrl: PAGE,
@@ -67,8 +68,8 @@ export const aiAgentsAutomation: CyberSolutionPage = {
       { value: "150+", desc: "IT specialists" },
       { value: "98%", desc: "Client retention" },
     ],
-    // Not shown: the handoff's inline "agent hub" SVG (AiArt.tsx) replaces the hero photo
-    image: { src: `${IMG}/ai-agents-automation-og.jpg`, alt: HERO_ALT, width: 1200, height: 630 },
+    image: { src: `${IMG}/ai-agents-automation-banner.webp`, alt: HERO_ALT, width: 1920, height: 791 },
+    mobileImage: `${IMG}/ai-agents-automation-mob-banners.jpg`, // crop of the same photo around the AI graphic
   },
   sections: [
     {
