@@ -814,6 +814,7 @@ export const itRelocation: ManagedItPage = {
       type: "callback",
       id: "get-a-quote",
       image: `${IMG}/server-rack-trolley-office-lift-lobby.webp`,
+      imageAlt: "Mover in a hi-vis vest pushing a shrink-wrapped server rack on a trolley past office lifts",
       imageRatio: 0.383,
       // Phones: right side of the photo, without the white fade on the left
       mobileImage: `${IMG}/server-rack-trolley-office-lift-lobby-mobile.webp`,
