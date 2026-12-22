@@ -1,8 +1,8 @@
 // Generated word for word from the design handoff (ai-48gsit-managed-it-pages-handoff/pages/managed-it-services-dubai.html).
 import type { ManagedItPage } from "@/app/components/ManagedIt/types";
 import { SITE } from "@/app/components/common/site";
-import { contactData } from "@/app/components/common/data";
 
+import { BUSINESS_ID } from "@/app/components/common/businessSchema";
 const IMG = "/assets/images/managed-it-services-dubai";
 const PATH = "/managed-it-services-dubai";
 const TITLE = "Managed IT Services in Dubai | Fully Managed IT | GS IT";
@@ -918,42 +918,6 @@ export const managedItServicesDubai: ManagedItPage = {
   jsonLd: [
     {
       "@context": "https://schema.org",
-      "@type": "ProfessionalService",
-      "@id": `${SITE}/#organization`,
-      name: "GS IT",
-      legalName: "Global Surf IT Infrastructure",
-      alternateName: "GS IT (Global Surf IT Infrastructure)",
-      url: `${SITE}/`,
-      logo: {
-        "@type": "ImageObject",
-        url: `${SITE}/assets/images/logo.svg`,
-        width: 136,
-        height: 41,
-      },
-      image: `${SITE}/assets/images/logo.svg`,
-      telephone: contactData.phone,
-      email: "hello@gs-it.ae",
-      address: {
-        "@type": "PostalAddress",
-        streetAddress: "901, SIT Tower, Dubai Silicon Oasis",
-        addressLocality: "Dubai",
-        addressRegion: "Dubai",
-        postalCode: "13653",
-        addressCountry: "AE",
-      },
-      areaServed: [
-        { "@type": "City", name: "Dubai" },
-        { "@type": "Country", name: "United Arab Emirates" },
-      ],
-      sameAs: [
-        "https://twitter.com/gsituae",
-        "https://www.facebook.com/gsituae/",
-        "https://www.linkedin.com/company/gsituae/",
-        "https://www.instagram.com/gsituae/",
-      ],
-    },
-    {
-      "@context": "https://schema.org",
       "@type": "BreadcrumbList",
       "@id": `${SITE}${PATH}#breadcrumb`,
       itemListElement: [
@@ -981,7 +945,7 @@ export const managedItServicesDubai: ManagedItPage = {
       description: DESCRIPTION,
       url: `${SITE}${PATH}`,
       image: `${SITE}${IMG}/managed-it-services-dubai-og.jpg`,
-      provider: { "@id": `${SITE}/#organization` },
+      provider: { "@id": BUSINESS_ID },
       areaServed: [
         { "@type": "City", name: "Dubai" },
         { "@type": "Country", name: "United Arab Emirates" },

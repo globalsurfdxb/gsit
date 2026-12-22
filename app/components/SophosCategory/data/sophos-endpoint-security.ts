@@ -78,73 +78,7 @@ const data: Omit<SophosCategoryData, "enquiry"> = {
     },
     {
       "@context": "https://schema.org",
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Which operating systems does Sophos Endpoint protect?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Sophos Endpoint covers Windows, macOS and Linux with one lightweight agent. Servers and cloud workloads are protected through Sophos Workload Protection, and phones and tablets through Sophos Mobile, all managed in Sophos Fusion."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What is the difference between Sophos EDR and Sophos MDR?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Sophos EDR gives your own IT or security staff the tools to investigate and respond to threats. Sophos MDR is a 24/7 service where Sophos analysts and AI handle detection and response on your behalf, which suits teams without round-the-clock cover."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can Sophos Endpoint reverse ransomware encryption?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. CryptoGuard watches file contents for malicious encryption, blocks the process responsible and automatically restores the affected files. Master Boot Record protection also guards against ransomware that tries to leave machines unbootable."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can contractors reach our apps without full network access?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Sophos Workspace Protection combines ZTNA and Protected Browser to give contractors and BYOD users access to specific private or SaaS apps by policy, with device posture checks and no exposure of the wider network."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can Sophos Endpoint control staff use of generative AI tools?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. Sophos Endpoint shows which AI tools employees are using and lets administrators control access to generative AI services. This gives security teams visibility over adoption and the ability to block unsanctioned tools while allowing approved ones."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Which cloud platforms does Sophos Workload Protection cover?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Sophos Workload Protection covers AWS, Azure, Google Cloud and Oracle Cloud Infrastructure, along with on-premises Windows and Linux servers. Host, container and cloud service telemetry flows into the same Sophos XDR workflow as your endpoint, network and identity signals."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Does Sophos Mobile work on personally owned phones?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. Sophos Mobile applies controls suited to corporate-owned and personal devices, keeping business data separate from personal information. Its mobile threat defense also protects users from phishing, malicious apps, unsafe websites and risky Wi-Fi networks."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How quickly does Sophos MDR act on a threat?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Sophos reports 89 seconds between alert and automated response, and 52% of MDR cases are resolved end to end by AI. Analysts stay accountable for the outcome and handle anything that needs human judgment, around the clock."
-          }
-        }
-      ]
+      "@type": "FAQPage"
     },
     {
       "@context": "https://schema.org",

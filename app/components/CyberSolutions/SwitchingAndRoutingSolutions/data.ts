@@ -16,6 +16,7 @@ import {
   partnerLogo,
 } from "../shared/it-infrastructure-shared";
 
+import { BUSINESS_ID } from "@/app/components/common/businessSchema";
 const QUOTE = "#switching-quote";
 const PAGE = `${SITE}${ROUTES.switching}`;
 const OG = "/assets/images/network-solutions/switching-routing-dubai-og.jpg";
@@ -994,43 +995,6 @@ export const switchingAndRoutingSolutions: CyberSolutionPage = {
   jsonLd: [
     {
       "@context": "https://schema.org",
-      "@type": "ProfessionalService",
-      "@id": `${SITE}/#organization`,
-      name: "GS IT",
-      legalName: "Global Surf IT Infrastructure",
-      alternateName: "GS IT (Global Surf IT Infrastructure)",
-      url: `${SITE}/`,
-      slogan: "One Partner. Every Layer of Your IT.",
-      logo: {
-        "@type": "ImageObject",
-        url: `${SITE}/assets/images/logo.svg`,
-        width: 200,
-        height: 61,
-      },
-      image: `${SITE}/assets/images/logo.svg`,
-      telephone: "+971 4 578 6518",
-      email: "hello@gs-it.ae",
-      address: {
-        "@type": "PostalAddress",
-        streetAddress: "901, SIT Tower, Dubai Silicon Oasis",
-        addressLocality: "Dubai",
-        addressRegion: "Dubai",
-        postOfficeBoxNumber: "13653",
-        addressCountry: "AE",
-      },
-      areaServed: [
-        { "@type": "City", name: "Dubai" },
-        { "@type": "Country", name: "United Arab Emirates" },
-      ],
-      sameAs: [
-        "https://x.com/gsituae",
-        "https://www.facebook.com/gsituae/",
-        "https://www.linkedin.com/company/gsituae/",
-        "https://www.youtube.com/channel/UCu6xx446e6CV8QnIcLX-Ewg",
-      ],
-    },
-    {
-      "@context": "https://schema.org",
       "@type": "WebPage",
       "@id": `${PAGE}#webpage`,
       url: PAGE,
@@ -1043,9 +1007,9 @@ export const switchingAndRoutingSolutions: CyberSolutionPage = {
         "@id": `${SITE}/#website`,
         url: `${SITE}/`,
         name: "GS IT",
-        publisher: { "@id": `${SITE}/#organization` },
+        publisher: { "@id": BUSINESS_ID },
       },
-      publisher: { "@id": `${SITE}/#organization` },
+      publisher: { "@id": BUSINESS_ID },
       primaryImageOfPage: {
         "@type": "ImageObject",
         url: `${SITE}${OG}`,
@@ -1085,7 +1049,7 @@ export const switchingAndRoutingSolutions: CyberSolutionPage = {
         "GS IT provides enterprise switching and routing solutions for offices, campuses, data centers and distributed businesses in Dubai and the UAE. Services include network design, hardware supply, managed Layer 2 and Layer 3 switching, enterprise routing, VLAN segmentation, PoE, QoS, migration, installation and post-deployment support.",
       url: PAGE,
       image: `${SITE}/assets/images/network-solutions/switching-routing-cta.webp`,
-      provider: { "@id": `${SITE}/#organization` },
+      provider: { "@id": BUSINESS_ID },
       areaServed: [
         { "@type": "City", name: "Dubai" },
         { "@type": "Country", name: "United Arab Emirates" },

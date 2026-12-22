@@ -5,8 +5,8 @@ export const bannerData = {
   heading: "Capture Attention and Drive Results \n with Digital Signage Solutions  ",
   highlightLast: 4,
   description: "Trusted digital signage company in Dubai, delivers end-to-end display solutions for businesses of every size.",
-  backgroundImage: "/assets/images/digitalsignage/banner.jpeg", 
-  mobbanner: "/assets/images/digitalsignage/digital-signage-mob.jpg", 
+  backgroundImage: "/assets/images/digitalsignage/banner.jpg",
+  mobbanner: "/assets/images/digitalsignage/digital-signage-mobile.webp",
   points:[
    { value: `${portfolioData.years}+`, desc:"Years of Experience"},
    { value:"500+", desc:"Installation across UAE"},
@@ -29,7 +29,7 @@ export const bannerData = {
       href: "/",
     },
   ],
-};     
+};
 export const techData = {
   tag: "Overview",
   heading: "Elevate Customer Experiences \n with Digital Signage Solutions in Dubai",
@@ -49,38 +49,38 @@ export const techData = {
     description: "Update and control all screens remotely from one dashboard.",
     href: "",
     featured: true,
-  },  
+  },
   {
     icon: "MonitorSmartphone",
     title: "Any Screen, Any Location",
     description: "Support indoor displays, kiosks, video walls, and outdoor signage.",
     href: "",
     featured: true,
-  },  
+  },
   {
     icon: "Database",
     title: "Easy-to-Use CMS Platform",
     description: "Manage content scheduling, templates, and screen permissions with ease.",
     href: "",
     featured: true,
-  },  
+  },
   {
     icon: "MonitorPlay",
     title: "High-Impact Visual Communication",
     description: "Deliver bright, attention-grabbing visuals that enhance customer engagement.",
     href: "",
     featured: true,
-  },  
+  },
   {
     icon: "Clock5",
     title: "Built for 24/7 Operation",
     description: "Supports long operating hours with stable, consistent screen performance.",
     href: "",
     featured: true,
-  },   
-   
+  },
+
 ]
-}; 
+};
 export const digitalsignageData = {
   tag: "Digital Signage Solutions ",
   heading: "Transform Spaces with \n Smart Digital Signage ",
@@ -98,7 +98,7 @@ export const digitalsignageData = {
       image: "/assets/images/digitalsignage/ds1.jpeg",
       highlighted: true,
       url: "",
-    }, 
+    },
     {
       id: "2",
       titleLine1: "Media Players",
@@ -108,7 +108,7 @@ export const digitalsignageData = {
       image: "/assets/images/digitalsignage/ds2.jpeg",
       highlighted: true,
       url: "",
-    }, 
+    },
     {
       id: "3",
       titleLine1: "Content Management System",
@@ -118,53 +118,53 @@ export const digitalsignageData = {
       image: "/assets/images/digitalsignage/ds3.jpeg",
       highlighted: true,
       url: "",
-    }, 
-    
+    },
+
   ],
 };
 export const diffData = {
   tag: "The GS IT Difference",
   heading: "Built Different. \n Powered by Expertise. ",
-  highlightLast: 3,  
+  highlightLast: 3,
   subhead: "Discover the capabilities that make GS IT a trusted digital signage partner for businesses across the UAE.",
   headers : {
-    scenario: "Capability", 
+    scenario: "Capability",
     with: "What You Get with GS IT  ",
   },
-   table: [ 
+   table: [
   {
-    scenario: "Service scope ", 
+    scenario: "Service scope ",
     with: "End-to-end digital signage services, including consulting, design, supply, installation, configuration, and ongoing support. "
-  },  
+  },
   {
-    scenario: "AV & IT integration ", 
+    scenario: "AV & IT integration ",
     with: "Dedicated in-house AV and IT specialists for smooth integration with your existing network and business infrastructure. "
-  },  
+  },
   {
-    scenario: "Technology Partnerships ", 
+    scenario: "Technology Partnerships ",
     with: "Authorized solution partner for leading brands such as Barco, Samsung, Sony, and Planar. "
-  },  
+  },
   {
-    scenario: "Post-installation support ", 
+    scenario: "Post-installation support ",
     with: "Remote diagnostics, on-site assistance, and optional Annual Maintenance Contract (AMC) for long-term reliability. "
-  },  
+  },
   {
-    scenario: "CMS Integration ", 
+    scenario: "CMS Integration ",
     with: "Custom integration with content management platforms, scheduling systems, and existing business applications. "
-  },  
+  },
   {
-    scenario: "Industry Experience ", 
+    scenario: "Industry Experience ",
     with: `Proven digital signage experience across industries in the UAE backed by ${portfolioData.years}+ years of industry expertise. `
-  }, 
+  },
 ]
 };
 export const  longtermValueData = {
   tag: "Business Impact ",
   heading: "The Real Impact of \n Digital Signage on Business",
-  highlightLast: 4, 
-  image: "/assets/images/structured-cabling/main.jpeg", 
+  highlightLast: 4,
+  image: "/assets/images/structured-cabling/main.jpeg",
   subhead: "Digital signage delivers real, quantifiable results for businesses across every sector.",
-  
+
   cards: [
     {
       id: "design",
@@ -178,52 +178,52 @@ export const  longtermValueData = {
       titleLine1: "Increase ",
       titleLine2: "Sales and Revenue",
       description: "Promotional content on digital advertising screens drives impulse decisions and upsells at the point of purchase.",
-    }, 
+    },
     {
       id: "spaces",
       titleLine1: "Reduce ",
       titleLine2: "Perceived Wait Times",
       description: "Engaging digital signage screens in queues and waiting areas reduce perceived wait time for customers.",
-    }, 
+    },
     {
       id: "spaces",
       titleLine1: "Cut Printing and ",
       titleLine2: "Static Signage Costs",
       description: "Replace costly printed materials with a digital signage system that updates instantly at zero print cost.",
-    }, 
+    },
     {
       id: "spaces",
       titleLine1: "Improve ",
       titleLine2: "Internal Communication",
       description: "Office digital signage keeps employees informed with real-time KPIs, announcements, and company news.",
-    }, 
+    },
     {
       id: "spaces",
       titleLine1: "Enhance ",
       titleLine2: "Customer Experience",
       description: "Interactive digital signage solutions let customers self-serve, explore products, and find information independently.",
-    }, 
+    },
     {
       id: "spaces",
       titleLine1: "Support Multi-",
       titleLine2: "Location Campaigns",
       description: "Manage content across multiple sites from one platform, ensuring brand consistency for digital signage companies operating at a scale.",
-    }, 
+    },
     {
       id: "spaces",
       titleLine1: "Enable Real-Time ",
       titleLine2: "Content Updates",
       description: "Respond instantly to changing promotions, news, or emergencies without reprinting or manual intervention.",
-    }, 
+    },
     {
       id: "spaces",
       titleLine1: "Increase ",
       titleLine2: "Audience Engagement",
       description: "Dynamic visuals and motion content on digital signs for businesses attract 400% more views than static displays.",
-    }, 
+    },
   ],
 };
-   
+
 export const featuresData = {
   tag: "Features",
   heading: "Smart Features for \n Better Digital Displays",
@@ -314,7 +314,7 @@ export const featuresData = {
     featured: true,
   },
 ]
-}; 
+};
 export const usecaseData = {
   tag: "Use case",
   heading: "Digital Signage Solutions \n for Every Industry",
@@ -413,9 +413,9 @@ export const howweworkData = {
  export const partnersData = {
   tag: " Technology Partnership",
   heading: "Certified Digital Signage \n Partner for Leading Brands ",
-  highlightLast: 4 , 
+  highlightLast: 4 ,
   subhead: "We partner with the world's most trusted manufacturers to deliver premium digital signage solutions in Dubai.",
-  
+
   };
   export const logoData= [
   { src: "/assets/images/digitalsignage/partner1.svg", alt: "" },
@@ -424,12 +424,12 @@ export const howweworkData = {
   { src: "/assets/images/digitalsignage/partner4.svg", alt: "" },
   { src: "/assets/images/digitalsignage/partner5.svg", alt: "" },
   { src: "/assets/images/digitalsignage/partner6.svg", alt: "" },
-  { src: "/assets/images/digitalsignage/partner7.svg", alt: "" },   
-]  ; 
+  { src: "/assets/images/digitalsignage/partner7.svg", alt: "" },
+]  ;
 export const whygsData = {
   tag: "Why GS IT",
   heading: "The Expertise \n Behind Every Display",
-  highlightLast:3,  
+  highlightLast:3,
   subhead: "GS IT has been a trusted name among digital signage companies in Dubai since 2013. With a team of certified AV professionals and a track record of 500+ deployments across the UAE, we deliver digital signage solutions that are built to perform, easy to manage, and designed to grow with your business.",
   whygs: [
   {
@@ -463,21 +463,21 @@ export const whygsData = {
     url: "",
   },
 ]
-};  
+};
 
 
 
 
 export const recomData = {
-    backgroundImage: "/assets/images/digitalsignage/ctabanner.jpeg", 
-  mobbanner: "/assets/images/digitalsignage/mobctabanner.jpg", 
+    backgroundImage: "/assets/images/digitalsignage/ctabanner.jpeg",
+  mobbanner: "/assets/images/digitalsignage/mobctabanner.jpg",
   tag: "",
   heading: "Build a Smarter Display Experience \n with GS IT Digital Signage Solutions.",
     highlightLast: 10,
   description: "Connect with the GS IT team to design and deploy the right digital signage solution for your business. From selecting the ideal display technology to seamless installation and support, we help you create engaging digital experiences that improve communication and customer engagement.",
 
   cta: "Get a free Consultation",
-}; 
+};
 
 export const faqHeaderData = {
   tag: "FAQs",
@@ -526,4 +526,3 @@ export const faqHeaderData = {
   },
 ]
 };
- 

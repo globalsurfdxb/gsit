@@ -9,9 +9,10 @@ interface CtaProps {
   classdesc?:string;
   classtitle?:string;
   buttonClass?: string; // optional extra classes for the button, e.g. "!w-fit"
+  hideUrl?: boolean; // optional, same-page href ("#…"): a button instead of a link, so no address shows on hover (see CustomButton)
 }
 
-export default function Cta({ items, classcta,classdesc,classtitle, buttonClass }: CtaProps) {
+export default function Cta({ items, classcta,classdesc,classtitle, buttonClass, hideUrl }: CtaProps) {
   return (
     <div className={`${items.background} rounded-2xl p-4 md:p-6 ${classcta}`}>
       <div className="flex flex-col xl:flex-row gap-5 items-start xl:items-center justify-between">
@@ -26,6 +27,7 @@ export default function Cta({ items, classcta,classdesc,classtitle, buttonClass 
           dark={true}
           href={items.href}
           className={buttonClass}
+          hideUrl={hideUrl}
         />
       </div>
     </div>

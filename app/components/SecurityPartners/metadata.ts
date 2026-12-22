@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { contactData } from "@/app/components/common/data";
-import { SITE, canonicalUrl } from "@/app/components/common/site";
+import { SITE, canonicalUrl, siteRobots } from "@/app/components/common/site";
 import type { SecurityPartnerData } from "./types";
 
 // Page metadata and structured data shared by the security partner pages
@@ -12,7 +12,7 @@ export const securityMetadata = (data: SecurityPartnerData): Metadata => {
     title: data.seo.title,
     description: data.seo.description,
     alternates: { canonical: canonicalUrl(url) },
-    robots: { index: true, follow: true },
+    robots: siteRobots({ index: true, follow: true }),
     openGraph: {
       type: "website",
       siteName: "GS IT",

@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { SITE, canonicalUrl } from "@/app/components/common/site";
+import { SITE, canonicalUrl, siteRobots } from "@/app/components/common/site";
 import type { CyberSolutionPage } from "./types";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
 
@@ -11,7 +11,7 @@ export const solutionMetadata = (page: CyberSolutionPage): Metadata => {
   return {
     title: s.title,
     description: s.description,
-    robots: s.robots,
+    robots: siteRobots(s.robots),
     alternates: { canonical: canonicalUrl(url) },
     openGraph: {
       type: "website",

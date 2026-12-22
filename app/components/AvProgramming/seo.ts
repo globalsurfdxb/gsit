@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { SITE, canonicalUrl } from "@/app/components/common/site";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
-import { businessSchema, businessRef } from "@/app/components/common/businessSchema";
+import { businessRef } from "@/app/components/common/businessSchema";
 import data from "./data.json";
 
 // Head tags and JSON-LD for /av-programming, from the SEO handoff
@@ -36,7 +36,6 @@ const areaServed = [
 ];
 
 const blocks = [
-  businessSchema("ProfessionalService"),
   {
     "@context": "https://schema.org",
     "@type": "Service",

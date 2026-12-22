@@ -31,57 +31,7 @@ export const page: MicrosoftPageData = {
     },
     {
       "@context": "https://schema.org",
-      "@type": "FAQPage",
-      mainEntity: [
-        {
-          "@type": "Question",
-          name: "What is the difference between Windows 365 and Azure Virtual Desktop?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Windows 365 gives each user a personal Cloud PC at a fixed monthly price, with Microsoft running the infrastructure. Azure Virtual Desktop shares session hosts between users and is billed by usage, which suits larger or shift-based teams. We size both against your users before you decide."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "Should we choose Windows 365 Business or Enterprise?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Business suits companies under 300 users that want simple Cloud PCs with no other licences. Enterprise suits companies that manage devices in Intune, need their own network or hybrid join, or want to choose the Azure region. It needs Windows Enterprise, Intune and Entra ID P1, included in Business Premium, E3 and E5."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "Can our Cloud PCs be hosted in the UAE?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Yes, with Windows 365 Enterprise and Flex. UAE North is a supported Cloud PC region, and the provisioning policy decides where Cloud PCs are created. With Windows 365 Business, the location follows your billing address."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "What happened to Windows 365 Frontline?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Microsoft renamed Windows 365 Frontline to Windows 365 Flex in 2026. The product, licensing and features did not change. One licence still covers up to three users in dedicated mode, or a pool of users in shared mode."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "Is Windows 365 Link available in the UAE?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Not yet. Microsoft sells the Windows 365 Link device in 22 countries, and the UAE is not one of them at the moment. Users connect to their Cloud PC from Windows, Mac, iOS and Android devices or a web browser."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "Do users need a powerful laptop for a Cloud PC?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "No. The Cloud PC does the work, so an older laptop, a thin client or a tablet is enough. A stable internet connection matters more than device power."
-          }
-        }
-      ]
+      "@type": "FAQPage"
     },
     {
       "@context": "https://schema.org",

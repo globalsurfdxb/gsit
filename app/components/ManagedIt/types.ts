@@ -6,7 +6,7 @@ import type { PartnerCard } from "@/app/components/ItAmcDubai/OnePartnerSection"
 // Data shapes for the Managed IT service pages (IT Relocation, On-Call & 24/7 IT Support, Resident & On-Site Engineers)
 
 export type Img = { src: string; alt: string; width: number; height: number };
-export type Link = { text: string; href: string };
+export type Link = { text: string; href: string; hideUrl?: boolean }; // hideUrl: optional, for same-page targets ("#…"): no address shows on hover
 
 // Section heading. variant: "split" puts the intro line beside the heading with a rule under it,
 // "stack" puts it under the heading; "stackRule" adds the rule to the stacked layout.
@@ -48,7 +48,7 @@ export type Section =
   // Tagged cards (IT AMC coverage-model cards), then an optional info box and CTA bar
   | Sec<"tagCards", { head: Head; items: (Omit<CoverageModelItem, "id"> & { href?: string })[]; box?: InfoBox; cta?: CtaBar }>
   // Icon cards, four to a row; the last tile is a navy card that links on
-  | Sec<"iconGrid", { head: Head; items: { icon: string; title: string; text: string }[]; last: { title: string; text: string; href: string } }>
+  | Sec<"iconGrid", { head: Head; items: { icon: string; title: string; text: string }[]; last: { title: string; text: string; href: string; hideUrl?: boolean } }>
   // Comparison table (IT AMC table): data as ComparisonTableSection takes it
   | Sec<"comparison", { data: import("react").ComponentProps<typeof import("@/app/components/ItAmcDubai/Sections/ComparisonTableSection").default>["data"]; footerHeading?: "h3" | "h4" }> // footerHeading: optional, level of the footer card titles (default h4)
   // Three option cards with a big figure (IT AMC SLA cards), then an optional info box and CTA bar
@@ -84,6 +84,7 @@ export type Section =
       "callback",
       {
         image?: string; // not used with plain
+        imageAlt?: string; // optional alt for the photo (default empty)
         imageRatio?: number; // photo height ÷ width: sizes the space above the copy on phones
         plain?: boolean; // white section with no photo: copy and checklist left, bordered form right
         points?: string[]; // checklist under the text
@@ -126,6 +127,7 @@ export interface ManagedItPage {
     image: Img; // desktop background
     mobileImage: Img;
     tabletImage?: string; // optional photo for 768–1279px, behind a white fade
+    noFade?: boolean; // opt-in: no white fade layer over the desktop photo
   };
   trustedBy: { src: string; alt: string }[];
   trustedBySmall?: boolean; // shorter logos, centred in their slots

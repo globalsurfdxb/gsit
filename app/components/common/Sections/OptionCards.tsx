@@ -5,7 +5,8 @@ import CustomButton from "@/app/components/common/CustomButton";
 import PlanCompareTable, { PlanCompareRows } from "@/app/components/common/Sections/PlanCompareTable";
 import Cta from "@/app/components/common/Cta";
 
-type Button = { text: string; icon: string; bgButton: string; dark: boolean; href: string };
+// hideUrl: optional, same-page href ("#…") as a button, so no address shows on hover (see CustomButton)
+type Button = { text: string; icon: string; bgButton: string; dark: boolean; href: string; hideUrl?: boolean };
 
 export interface OptionCard {
   kicker: string;
@@ -170,6 +171,7 @@ export default function OptionCards({ data, variant, subtitleClass, id }: Props)
                   items={{ description: table.note, button: buttons?.[0]?.text ?? "", href: buttons?.[0]?.href, background: "bg-[#F5F9FC]" }}
                   classcta="mt-6 md:mt-8"
                   buttonClass="!w-fit shrink-0 whitespace-nowrap"
+                  hideUrl={buttons?.[0]?.hideUrl}
                 />
               )}
             </>
@@ -180,7 +182,7 @@ export default function OptionCards({ data, variant, subtitleClass, id }: Props)
         {buttons && !compare && (
           <div className="mt-5 flex flex-wrap gap-4">
             {buttons.map((b) => (
-              <CustomButton key={b.text} text={b.text} icon={b.icon} bgButton={b.bgButton} dark={b.dark} href={b.href} />
+              <CustomButton key={b.text} text={b.text} icon={b.icon} bgButton={b.bgButton} dark={b.dark} href={b.href} hideUrl={b.hideUrl} />
             ))}
           </div>
         )}

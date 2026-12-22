@@ -36,49 +36,7 @@ export const page: MicrosoftPageData = {
     },
     {
       "@context": "https://schema.org",
-      "@type": "FAQPage",
-      mainEntity: [
-        {
-          "@type": "Question",
-          name: "Which Exchange migration method do we need?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Under 150 mailboxes, a cutover migration is usually fastest. Above that, or when both systems need to run side by side for a while, a hybrid migration is the safer choice. Staged migration applies only to Exchange 2003 and 2007."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "Is Exchange 2019 still supported?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "No. Microsoft ended support for Exchange Server 2016 and 2019 on 14 October 2025. They still run, but receive no security updates. Microsoft's on-premises successor is Exchange Server Subscription Edition."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "Will users need to set up Outlook again?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "With a hybrid migration, Outlook reconnects to Exchange Online on its own. With a cutover migration, Outlook profiles usually need to be set up again. We handle this for users or give them a short guide."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "How long does an Exchange Online migration take?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "It depends on mailbox count, mailbox sizes and your internet bandwidth. Small cutover migrations finish within days. Hybrid migrations move in batches over weeks. We give a timeline after the assessment."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "Can we keep our Exchange server after the migration?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "In a hybrid setup, a management server is often kept for managing users synced from Active Directory. Otherwise, once mail flow is confirmed in Exchange Online, the server can be decommissioned."
-          }
-        }
-      ]
+      "@type": "FAQPage"
     },
     {
       "@context": "https://schema.org",

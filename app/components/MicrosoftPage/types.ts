@@ -42,6 +42,7 @@ export interface MicrosoftPageData {
   hero: FeatureItem;
   heroPhoto?: boolean; // hero image is a full background photo (default: a framed product shot on the right)
   heroOverlay?: boolean; // white gradient over the left of the photo banner, behind the copy
+  heroNoFade?: boolean; // opt-in: no fade at all over the photo banner (the photo carries its own)
   sections: Section[];
   faq: { tag: string; heading: string; highlightLast: number; faqData: { question: string; answer: string; links?: { text: string; href?: string }[] }[] };
   enquiry: EnquiryTabsData;

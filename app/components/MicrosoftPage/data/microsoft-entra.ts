@@ -32,49 +32,7 @@ export const page: MicrosoftPageData = {
     },
     {
       "@context": "https://schema.org",
-      "@type": "FAQPage",
-      mainEntity: [
-        {
-          "@type": "Question",
-          name: "Is Microsoft Entra ID the same as Azure Active Directory?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Yes. Microsoft renamed Azure Active Directory to Microsoft Entra ID in 2023. The features, licences and sign-in experience stayed the same. Entra is now the family name for all of Microsoft's identity and network access products."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "Do we need Entra ID P1 or P2?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "P1 covers MFA, Conditional Access and single sign-on, and covers the everyday sign-in security needs. P2 adds risk-based policies and just-in-time admin access, which matter when you have privileged accounts or a higher-risk profile."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "Can Microsoft Entra replace our VPN?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "For many businesses, yes. Entra Private Access gives users per-app access to internal apps and file shares, checked by Conditional Access, without opening VPN ports. We review your apps first, since some legacy systems need extra planning."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "Will Conditional Access lock our users out?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Not if it is rolled out properly. We run new policies in report-only mode first, keep emergency access accounts outside the policies, and enforce by group, so problems show up in a small pilot."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "Does Entra work with our on-premises Active Directory?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Yes. Entra Connect or Cloud Sync keeps on-premises accounts and passwords in step with Entra ID, so users sign in to cloud and local resources with the same account."
-          }
-        }
-      ]
+      "@type": "FAQPage"
     },
     {
       "@context": "https://schema.org",

@@ -4,6 +4,7 @@ import SectionHeader from "@/app/components/common/Heading/SectionHeader";
 import HeadingTag from "@/app/components/common/HeadingTag";
 import SectionTag from "@/app/components/common/SectionTag";
 import CustomButton from "@/app/components/common/CustomButton";
+import HashButton from "@/app/components/common/HashButton";
 import LucideIcon from "@/app/components/common/LucideIcon";
 import OnePartnerSection from "@/app/components/ItAmcDubai/OnePartnerSection";
 import PhotoFrame from "./PhotoFrame";
@@ -75,13 +76,21 @@ export function CtaBarView({ c }: { c: CtaBar }) {
         <h3 className="text-20 font-medium leading-[1.4] lg:text-24">{c.title}</h3>
         <p className="mt-1.5 text-[16px] leading-[1.5] text-white/90 lg:text-18">{c.text}</p>
       </div>
-      <Link
-        href={c.button.href}
-        className="inline-flex shrink-0 items-center justify-center gap-2 self-start rounded-full bg-white px-6 py-3 text-[16px] text-primary transition-colors hover:bg-[#eef5ff] md:self-center"
-      >
-        {c.button.text}
-        <ArrowRight aria-hidden="true" className="size-[18px]" strokeWidth={1.5} />
-      </Link>
+      {(() => {
+        // hideUrl (opt-in): same-page target as a button, so no address shows on hover
+        const cls = "inline-flex shrink-0 items-center justify-center gap-2 self-start rounded-full bg-white px-6 py-3 text-[16px] text-primary transition-colors hover:bg-[#eef5ff] md:self-center";
+        const inner = (
+          <>
+            {c.button.text}
+            <ArrowRight aria-hidden="true" className="size-[18px]" strokeWidth={1.5} />
+          </>
+        );
+        return c.button.hideUrl ? (
+          <HashButton href={c.button.href} className={cls}>{inner}</HashButton>
+        ) : (
+          <Link href={c.button.href} className={cls}>{inner}</Link>
+        );
+      })()}
     </div>
   );
 }
@@ -159,16 +168,24 @@ export function IconGrid({ s }: { s: Of<"iconGrid"> }) {
           </li>
         ))}
         <li className="flex">
-          <Link
-            href={s.last.href}
-            className="group relative flex min-h-[200px] flex-1 flex-col justify-end gap-2 overflow-hidden rounded-2xl bg-[linear-gradient(135deg,#1A2E6E_0%,#1A3FA0_100%)] p-5 text-white lg:p-6"
-          >
-            <span className="absolute right-5 top-5 grid size-11 place-items-center rounded-[10px] bg-white text-primary transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5 lg:size-12">
-              <ArrowUpRight aria-hidden="true" className="size-6" strokeWidth={1.5} />
-            </span>
-            <h3 className="text-20 font-normal leading-[1.4] lg:text-24">{s.last.title}</h3>
-            <p className="text-[16px] leading-[1.6] text-white/90">{s.last.text}</p>
-          </Link>
+          {(() => {
+            // hideUrl (opt-in): same-page target as a button, so no address shows on hover
+            const cls = "group relative flex min-h-[200px] flex-1 flex-col justify-end gap-2 overflow-hidden rounded-2xl bg-[linear-gradient(135deg,#1A2E6E_0%,#1A3FA0_100%)] p-5 text-white lg:p-6";
+            const inner = (
+              <>
+                <span className="absolute right-5 top-5 grid size-11 place-items-center rounded-[10px] bg-white text-primary transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5 lg:size-12">
+                  <ArrowUpRight aria-hidden="true" className="size-6" strokeWidth={1.5} />
+                </span>
+                <h3 className="text-20 font-normal leading-[1.4] lg:text-24">{s.last.title}</h3>
+                <p className="text-[16px] leading-[1.6] text-white/90">{s.last.text}</p>
+              </>
+            );
+            return s.last.hideUrl ? (
+              <HashButton href={s.last.href} className={cls}>{inner}</HashButton>
+            ) : (
+              <Link href={s.last.href} className={cls}>{inner}</Link>
+            );
+          })()}
         </li>
       </ul>
     </Shell>

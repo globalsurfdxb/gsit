@@ -32,49 +32,7 @@ export const page: MicrosoftPageData = {
     },
     {
       "@context": "https://schema.org",
-      "@type": "FAQPage",
-      mainEntity: [
-        {
-          "@type": "Question",
-          name: "Is Security Copilot the same as Microsoft 365 Copilot?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "No. Microsoft 365 Copilot works in Word, Excel, Outlook and Teams for everyday work. Security Copilot is built for security and IT teams, inside Defender, Entra, Intune, Purview and Sentinel."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "Is Security Copilot included in our licence?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "If you have Microsoft 365 E5 or E7, yes, with a monthly capacity allowance based on your licence count. Microsoft is activating it in phases. Other customers buy capacity in Security Compute Units, billed per hour."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "What is a Security Compute Unit?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "A Security Compute Unit, or SCU, is the unit of capacity Security Copilot runs on. Each prompt or agent run uses some capacity. You can provision a fixed number of SCUs and allow overage for busy periods."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "Does Security Copilot replace our security analysts?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "No. It handles the first pass: summarising incidents, triaging alerts and drafting queries. People still decide what to do. Smaller IT teams get more from the same headcount."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "Was this product called Copilot for Security?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Yes. Microsoft launched it as Microsoft Copilot for Security in 2024 and later renamed it Microsoft Security Copilot. The product and licensing carried over."
-          }
-        }
-      ]
+      "@type": "FAQPage"
     },
     {
       "@context": "https://schema.org",

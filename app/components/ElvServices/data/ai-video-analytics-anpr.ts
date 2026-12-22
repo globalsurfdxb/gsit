@@ -4,6 +4,7 @@ import { SITE, CANONICAL_SITE } from "@/app/components/common/site";
 import { contactData, portfolioData } from "@/app/components/common/data";
 import { ELV_ROUTES as ROUTES, ROBOTS, callbackFields } from "./shared";
 
+import { BUSINESS_ID } from "@/app/components/common/businessSchema";
 const IMG = "/assets/images/ai-video-analytics-anpr";
 const TITLE = "AI Video Analytics & ANPR Cameras Dubai | GS IT";
 const DESCRIPTION = "AI video analytics & ANPR cameras in Dubai: number plate recognition, intrusion alerts, people counting & forensic search on your CCTV. Book a site survey.";

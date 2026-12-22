@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import Index from "../../components/VideoConferencing/Index";
 import { seo } from "@/app/components/VideoConferencing/data";
 import { SITE, CANONICAL_SITE, canonicalUrl } from "@/app/components/common/site";
-import { contactData } from "@/app/components/common/data";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
 
 export const metadata: Metadata = {
@@ -26,7 +25,7 @@ export const metadata: Metadata = {
     },
 };
 
-// Service, ProfessionalService, FAQPage and VideoObject, as in the SEO handoff:
+// Service, FAQPage and VideoObject (ProfessionalService comes from the shared layout), as in the SEO handoff:
 // ids and page URLs on the live domain, images on SITE.
 const URL = `${CANONICAL_SITE}/video-conferencing-solutions`;
 const ORG = { "@id": `${CANONICAL_SITE}/#organization` };
@@ -93,39 +92,6 @@ const jsonLd = [
             { "@type": "Country", name: "United Arab Emirates" },
         ],
         mainEntityOfPage: webPage,
-    },
-    {
-        "@context": "https://schema.org",
-        "@type": "ProfessionalService",
-        "@id": ORG["@id"],
-        name: "GS IT",
-        legalName: "Global Surf IT Infrastructure",
-        url: `${CANONICAL_SITE}/`,
-        logo: { "@type": "ImageObject", url: `${SITE}/assets/images/logo.svg`, width: 200, height: 61 },
-        image: `${SITE}/assets/images/logo.svg`,
-        telephone: contactData.phone,
-        email: contactData.email,
-        address: {
-            "@type": "PostalAddress",
-            streetAddress: "901, SIT Tower, Dubai Silicon Oasis",
-            postOfficeBoxNumber: "13653",
-            addressLocality: "Dubai",
-            addressRegion: "Dubai",
-            addressCountry: "AE",
-        },
-        areaServed: { "@type": "Country", name: "United Arab Emirates" },
-        contactPoint: {
-            "@type": "ContactPoint",
-            contactType: "customer service",
-            telephone: contactData.phone,
-            email: contactData.email,
-        },
-        sameAs: [
-            "https://x.com/gsituae",
-            "https://www.facebook.com/gsituae/",
-            "https://www.linkedin.com/company/gsituae/",
-            "https://www.youtube.com/channel/UCu6xx446e6CV8QnIcLX-Ewg",
-        ],
     },
     {
         "@context": "https://schema.org",

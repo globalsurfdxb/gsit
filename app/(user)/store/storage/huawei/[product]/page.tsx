@@ -3,7 +3,7 @@ import { notFound } from "next/navigation";
 import Index from "@/app/components/CiscoProduct/Index";
 import ProductJsonLd from "@/app/components/YealinkProduct/ProductJsonLd";
 import { huaweiStorageProducts } from "@/app/components/HuaweiProduct/products";
-import { SITE, canonicalUrl } from "@/app/components/common/site";
+import { SITE, canonicalUrl, siteRobots } from "@/app/components/common/site";
 
 const BASE = `${SITE}/store/storage/huawei`;
 
@@ -31,7 +31,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
         title: data.seo.title,
         description: data.seo.description,
         alternates: { canonical: canonicalUrl(url) },
-        robots: { index: true, follow: true, "max-image-preview": "large" },
+        robots: siteRobots({ index: true, follow: true, "max-image-preview": "large" }),
         openGraph: { type: "website", siteName: "GS IT", locale: "en_AE", url, title, description, images: [ogImage] },
         twitter: { card: "summary_large_image", title, description, images: [ogImage.url] },
     };

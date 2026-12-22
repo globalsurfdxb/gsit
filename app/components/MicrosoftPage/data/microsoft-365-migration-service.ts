@@ -36,49 +36,7 @@ export const page: MicrosoftPageData = {
     },
     {
       "@context": "https://schema.org",
-      "@type": "FAQPage",
-      mainEntity: [
-        {
-          "@type": "Question",
-          name: "Which Microsoft 365 migration do we need?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "It depends on where your data is now. Gmail and Google Drive need a Google Workspace migration. On-premises Exchange needs an Exchange Online migration. Files on a server or in Box or Dropbox need a file migration. Moving between two Microsoft 365 tenants needs a tenant-to-tenant migration."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "How long does a Microsoft 365 migration take?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "It depends on the number of users, the data volume and the source system. A small office can move within days. Larger migrations run in waves over several weeks. We give you a timeline after the assessment."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "Will users lose email during the switch?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "They should not. Mail keeps arriving in the old system until the MX record changes, then a final sync copies anything that arrived in between. We plan the switch for a quiet window, outside working hours."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "Do we need Microsoft 365 licences before the migration?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Yes. Users need Microsoft 365 licences on the new tenant before their data moves in. Tenant-to-tenant moves also need Microsoft's Cross-Tenant User Data Migration add-on for each user. We include the licences in the plan."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "Do you help users after the migration?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Yes. We set up Outlook, OneDrive and Teams on user devices, answer questions in the first days and run short training sessions. Ongoing support is available on a GS IT AMC or managed service plan."
-          }
-        }
-      ]
+      "@type": "FAQPage"
     },
     {
       "@context": "https://schema.org",

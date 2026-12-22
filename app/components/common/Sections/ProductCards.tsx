@@ -16,7 +16,7 @@ export interface ProductCard {
   points: string[];
   licence: { label: string; text: string }; // e.g. "Licensing" ...
   link?: { text: string; href: string }; // product page; omit for a card with only the enquiry button
-  enquire: { text: string; href: string }; // opens the quote form
+  enquire: { text: string; href: string; hideUrl?: boolean }; // opens the quote form; hideUrl: a button instead of a link, so no address shows on hover
 }
 
 export interface ProductCardsData {
@@ -114,7 +114,7 @@ export default function ProductCards({ data, variant, subtitleClass, id }: Props
 
               <div className="mt-auto flex flex-wrap gap-3 pt-1">
                 {p.link && <CustomButton text={p.link.text} icon="ArrowRight" bgButton="bg-primary" dark href={p.link.href} />}
-                <CustomButton text={p.enquire.text} icon="" bgButton="bg-white" dark={false} href={p.enquire.href} />
+                <CustomButton text={p.enquire.text} icon="" bgButton="bg-white" dark={false} href={p.enquire.href} hideUrl={p.enquire.hideUrl} />
               </div>
             </article>
           ))}

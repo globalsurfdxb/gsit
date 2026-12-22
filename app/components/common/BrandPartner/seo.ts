@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { contactData } from "@/app/components/common/data";
-import { SITE, canonicalUrl } from "@/app/components/common/site";
+import { SITE, canonicalUrl, siteRobots } from "@/app/components/common/site";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
 
 // Metadata and Organization / WebPage / FAQPage / BreadcrumbList structured data for a brand partner page
@@ -23,7 +23,7 @@ export function brandPartnerMetadata(seo: BrandPartnerSeo): Metadata {
     title: seo.title,
     description: seo.description,
     alternates: { canonical: canonicalUrl(URL) },
-    robots: { index: true, follow: true, "max-image-preview": "large" },
+    robots: siteRobots({ index: true, follow: true, "max-image-preview": "large" }),
     openGraph: { type: "website", siteName: "GS IT", locale: "en_AE", url: URL, title: seo.title, description: seo.description, images: [ogImage] },
     twitter: { card: "summary_large_image", title: seo.title, description: seo.description, images: [ogImage.url] },
   };

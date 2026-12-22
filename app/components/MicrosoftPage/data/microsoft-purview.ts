@@ -32,49 +32,7 @@ export const page: MicrosoftPageData = {
     },
     {
       "@context": "https://schema.org",
-      "@type": "FAQPage",
-      mainEntity: [
-        {
-          "@type": "Question",
-          name: "What is the difference between Microsoft Purview and Microsoft Defender?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Defender protects against attackers: malware, phishing and compromised accounts. Purview protects the data itself: it classifies it, controls where it goes and keeps records for compliance. You usually need both, and they share signals."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "Do we need Microsoft 365 E5 for Purview?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Not to start. Business Premium and E3 include sensitivity labels, DLP for email and files, retention and standard eDiscovery. E5 adds automatic labelling, insider risk management, Teams and endpoint DLP, and premium eDiscovery and audit."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "Will DLP policies block normal work?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "They should not. We run every policy in simulation mode first, check the matches with you, and use policy tips that explain the rule. Blocking comes only after the policy is tuned to your real data."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "How does Purview protect data in Microsoft 365 Copilot?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Copilot respects sensitivity labels and existing permissions. Purview DLP can stop Copilot processing prompts that contain sensitive information, and DSPM for AI shows which sensitive files Copilot users can reach."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "Does Purview make us compliant with the UAE data protection law?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Purview gives you labelling, DLP, retention and audit records that support obligations under the UAE Personal Data Protection Law. It does not make you compliant on its own. Your policies and processes still need to meet the law."
-          }
-        }
-      ]
+      "@type": "FAQPage"
     },
     {
       "@context": "https://schema.org",
