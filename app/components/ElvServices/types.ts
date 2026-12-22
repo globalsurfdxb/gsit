@@ -109,9 +109,11 @@ export interface ElvPage {
     robots: string;
     ogTitle: string;
     ogDescription: string;
+    ogUrl?: string; // og:url when it differs from the page's SITE address, e.g. the live gs-it.ae URL from the handoff
     image: string;
     imageWidth: number;
     imageHeight: number;
+    imageType?: string; // og:image:type, e.g. "image/jpeg"
     imageAlt: string;
     twitterTitle: string;
     twitterDescription: string;

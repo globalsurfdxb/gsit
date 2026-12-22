@@ -12,13 +12,12 @@ import TechPartner from "@/app/components/common/PartnersSlider";
 import { testimonialsData } from "@/app/components/common/data";
 import WhyGsit from '@/app/components/common/GridThree/gridspace';
 import ExpertRecommendations from "../common/Banner/FooterCta";
-import { faqHeaderData, bannerData, BusinessImpactData, elvOverviewData, workData, differenceData, businessData, IndustriesData, partnersHeaderData, whygsData, recomData, techlogoData, offerData } from "./data";
-import { TechnologyAlliancesData } from "@/app/components/common/data";
+import { faqHeaderData, bannerData, BusinessImpactData, elvOverviewData, techBrandsHeaderData, clientLogoData, workData, differenceData, businessData, IndustriesData, partnersHeaderData, whygsData, recomData, techlogoData, offerData } from "./data";
 import FaqSection from '@/app/components/common/Faq/FaqSection';
 const Index = () => (
   <>
     <Banner bannerData={bannerData} descstyle="max-w-[56ch]" padding={'pt-[280px]   pb-4 md:py-[82px]  lg:py-[80px] 2xl:py-[128px]  3xl:py-[145.5px]'} />
-   <TechPartner headerData={partnersHeaderData} variant={'subtitle'} logo={TechnologyAlliancesData} />
+   <TechPartner headerData={partnersHeaderData} variant={'subtitle'} logo={clientLogoData} />
    <WhatweOffer sectionId="what-we-offer" data={offerData} gridcount='4' variant={'subtitleBorder'} subtitleClass='max-w-[120ch]' />
     <OverviewGrid data={elvOverviewData as OverviewData} variant={'subtitle'} subtitleClass="max-w-[133ch]" />
     <TheDifference competitorData={differenceData} variant={'subtitleBorder'} subtitleClass='' />
@@ -28,7 +27,7 @@ const Index = () => (
     <StandardsCompliance data={businessData} variant={'subtitle'} />
     <WhyGsit data={whygsData} variant={'subtitle'} subtitleClass="max-w[200ch]" />
     <Testimonials data={testimonialsData.review} header={testimonialsData.Header} />
-     <TechPartner headerData={partnersHeaderData} variant={'subtitle'} logo={techlogoData} />
+     <TechPartner headerData={techBrandsHeaderData} variant={'subtitle'} logo={techlogoData} />
        <ExpertRecommendations data={recomData} descclass="max-w-[48ch]" sectionspace="pt-[393px] pb-4 md:py-82 2xl:py-[100px]  3xl:py-[174.5px]" />
     <FaqSection faqHeaderData={faqHeaderData} faqData={faqHeaderData.faqData} variant={'default'} />
   </>

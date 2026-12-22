@@ -27,6 +27,7 @@ export interface FeatureItem {
   bannercta?:string;
   backgroundImage: string;
   mobbanner: string;
+  mobbannerAlt?: string; // alt text of the mobile banner image (default: decorative)
   keypoints: string[];
   buttons: ButtonItem[]; // renamed from btndata to match actual data
 }
@@ -52,7 +53,7 @@ export default function Banner({ bannerData,padding,descstyle }: BannerProps ) {
       {/* Phones: image on top, fading into the content below. Tablet and up use the background image. */}
       {bannerData.mobbanner && (
         <div className="relative md:hidden">
-          <Image src={bannerData.mobbanner} width={300} height={400} alt="" className="w-full rounded-t-2xl" />
+          <Image src={bannerData.mobbanner} width={300} height={400} alt={bannerData.mobbannerAlt ?? ""} className="w-full rounded-t-2xl" />
           <div
             aria-hidden="true"
             className="pointer-events-none absolute inset-0"

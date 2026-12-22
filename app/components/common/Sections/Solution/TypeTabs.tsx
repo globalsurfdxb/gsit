@@ -1,12 +1,18 @@
 "use client";
 
-import { useRef, useState, type KeyboardEvent, type ReactNode } from "react";
+/* eslint-disable @next/next/no-img-element */
+import { useEffect, useRef, useState, type KeyboardEvent, type ReactNode } from "react";
+import { ChevronLeft, ChevronRight } from "lucide-react";
 import type { TypeTab } from "./types";
 import { CAP, CARD_T } from "./ui";
 
 // Hosting types from the web hosting handoff: a row of tabs (name and a short hint), each opening a panel with a blue title,
 // text and label / value specs beside an illustration. Every panel is in the HTML for search engines; the tabs only switch
 // them. Left / right arrows move between tabs.
+// plain (interactive display screen sizes): no outer box; each panel has a kicker, a larger title, a ruled label / value line
+// and a photo. initial: the tab open on load.
+// Below 1024px, where the tabs scroll sideways, prev / next arrows above the row (with a "3 / 6" count) open the
+// previous or next tab, and the open tab is scrolled into view, so it is clear there are more tabs.
 
 const caption = (y: number, text: string) => (
   <text x="160" y={y} textAnchor="middle" fontFamily="DM Sans, sans-serif" fontSize="12" fill="#525252">
@@ -67,18 +73,51 @@ export const TYPE_ART: Record<string, ReactNode> = {
   ),
 };
 
-export default function TypeTabs({ id, label, items, className = "mt-52" }: { id: string; label: string; items: TypeTab[]; className?: string }) {
-  const [active, setActive] = useState(0);
+interface Props {
+  id: string;
+  label: string;
+  items: TypeTab[];
+  plain?: boolean;
+  initial?: number;
+  className?: string;
+}
+
+export default function TypeTabs({ id, label, items, plain, initial = 0, className = "mt-52" }: Props) {
+  const [active, setActive] = useState(initial);
   const tabs = useRef<(HTMLButtonElement | null)[]>([]);
+  const row = useRef<HTMLDivElement>(null);
+  // keep the open tab in view inside the row (horizontal only, the page does not move)
+  useEffect(() => {
+    const el = row.current;
+    const tab = tabs.current[active];
+    if (!el || !tab || el.scrollWidth <= el.clientWidth) return;
+    el.scrollTo({ left: tab.offsetLeft - (el.clientWidth - tab.offsetWidth) / 2, behavior: "smooth" });
+  }, [active]);
   const onKey = (e: KeyboardEvent, i: number) => {
     if (e.key !== "ArrowRight" && e.key !== "ArrowLeft") return;
     const n = (i + (e.key === "ArrowRight" ? 1 : items.length - 1)) % items.length;
     setActive(n);
     tabs.current[n]?.focus();
   };
+  const go = (dir: 1 | -1) => setActive((n) => Math.min(items.length - 1, Math.max(0, n + dir)));
+  const arrow =
+    "flex h-9 w-9 cursor-pointer items-center justify-center rounded-full border border-[#c7d9fb] bg-white text-primary transition-colors hover:bg-primary hover:text-white disabled:cursor-default disabled:border-[#e3e8f0] disabled:text-[#b8c2d1] disabled:hover:bg-white";
   return (
-    <div className={`overflow-hidden rounded-2xl border border-[#e8e8e8] bg-white ${className}`}>
-      <div role="tablist" aria-label={label} className="flex overflow-x-auto border-b border-[#e3e8f0] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
+    <div className={`${plain ? "" : "overflow-hidden rounded-2xl border border-[#e8e8e8] bg-white"} ${className}`}>
+      <div className={`flex items-center justify-between gap-3 lg:hidden ${plain ? "mb-3" : "px-5 pt-4"}`}>
+        <p className="text-[14px] leading-[1.3] text-paragraph" aria-hidden="true">
+          <span className="text-primary">{active + 1}</span> / {items.length}
+        </p>
+        <div className="flex gap-2">
+          <button type="button" aria-label="Previous tab" onClick={() => go(-1)} disabled={active === 0} className={arrow}>
+            <ChevronLeft className="h-4 w-4" aria-hidden="true" />
+          </button>
+          <button type="button" aria-label="Next tab" onClick={() => go(1)} disabled={active === items.length - 1} className={arrow}>
+            <ChevronRight className="h-4 w-4" aria-hidden="true" />
+          </button>
+        </div>
+      </div>
+      <div ref={row} role="tablist" aria-label={label} className="relative flex overflow-x-auto border-b border-[#e3e8f0] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
         {items.map((t, i) => {
           const on = i === active;
           return (
@@ -95,12 +134,14 @@ export default function TypeTabs({ id, label, items, className = "mt-52" }: { id
               tabIndex={on ? 0 : -1}
               onClick={() => setActive(i)}
               onKeyDown={(e) => onKey(e, i)}
-              className={`group -mb-px flex min-w-[150px] flex-[1_0_auto] cursor-pointer flex-col items-start gap-1 border-b-2 px-5 py-[18px] text-left transition-colors duration-300 lg:px-7 lg:py-[22px] ${
+              className={`group -mb-px flex flex-[1_0_auto] cursor-pointer flex-col items-start border-b-2 text-left transition-colors duration-300 ${
+                plain ? "min-w-[170px] gap-1.5 px-4 py-[18px] lg:min-w-[200px]" : "min-w-[150px] gap-1 px-5 py-[18px] lg:px-7 lg:py-[22px]"
+              } ${
                 on ? "border-primary bg-[linear-gradient(180deg,rgb(17_74_159/0)_0%,rgb(17_74_159/.1)_100%)]" : "border-transparent"
               }`}
             >
-              <span className={`text-[17px] font-medium leading-[1.3] tracking-[-0.02em] group-hover:text-primary 3xl:text-[19px] ${on ? "text-primary" : "text-paragraph"}`}>{t.name}</span>
-              <span className="text-[14px] leading-[1.3] text-paragraph 3xl:text-[16px]">{t.hint}</span>
+              <span className={`text-[17px] leading-[1.3] group-hover:text-primary ${plain ? "" : "font-medium tracking-[-0.02em] 3xl:text-[19px]"} ${on ? "text-primary" : "text-paragraph"}`}>{t.name}</span>
+              <span className={`leading-[1.3] text-paragraph ${plain ? "text-[16px]" : "text-[14px] 3xl:text-[16px]"}`}>{t.hint}</span>
             </button>
           );
         })}
@@ -112,11 +153,32 @@ export default function TypeTabs({ id, label, items, className = "mt-52" }: { id
           id={`${id}-panel-${i}`}
           aria-labelledby={`${id}-tab-${i}`}
           hidden={i !== active}
-          className="grid gap-7 p-6 lg:grid-cols-[minmax(0,1fr)_minmax(0,.8fr)] lg:items-center lg:gap-12 lg:p-9"
+          tabIndex={0}
+          className={
+            plain
+              ? "grid items-center gap-6 pt-6 lg:grid-cols-2 lg:gap-12 2xl:grid-cols-[minmax(0,1fr)_minmax(0,823px)] 3xl:gap-[82px]"
+              : "grid gap-7 p-6 lg:grid-cols-[minmax(0,1fr)_minmax(0,.8fr)] lg:items-center lg:gap-12 lg:p-9"
+          }
         >
           <div>
-            <h3 className={`${CARD_T} text-primary`}>{t.title}</h3>
-            <p className={`${CAP} mt-3 max-w-[62ch]`}>{t.text}</p>
+            {t.kicker && <p className="text-[16px] leading-[1.625] text-paragraph 3xl:text-[18px]">{t.kicker}</p>}
+            <h3
+              className={
+                plain
+                  ? "mt-4 text-[20px] font-normal leading-[1.3] tracking-[-0.02em] text-primary lg:text-[24px] lg:leading-[1.094] 3xl:text-[32px]"
+                  : `${CARD_T} text-primary`
+              }
+            >
+              {t.title}
+            </h3>
+            <p className={`${CAP} mt-3 ${plain ? "max-w-[63ch] lg:mt-4" : "max-w-[62ch]"}`}>{t.text}</p>
+            {t.rule && (
+              <div className="mt-5 border-l-2 border-primary pl-4 text-[16px] leading-[1.625] lg:mt-6 3xl:text-[18px]">
+                <p className="text-paragraph">{t.rule.label}</p>
+                <p className="mt-1 text-primary">{t.rule.text}</p>
+              </div>
+            )}
+            {t.specs && (
             <dl className="mt-6 grid border-t border-[#e8e8e8] md:grid-cols-2 md:gap-x-8">
               {t.specs.map((s) => (
                 <div key={s.label} className="grid gap-1 border-b border-[#e8e8e8] py-3.5">
@@ -125,7 +187,20 @@ export default function TypeTabs({ id, label, items, className = "mt-52" }: { id
                 </div>
               ))}
             </dl>
+            )}
           </div>
+          {t.image && (
+            <div className="overflow-hidden rounded-2xl bg-[#f2f2f9]">
+              <img
+                src={t.image.src}
+                alt={t.image.alt}
+                width={t.image.width}
+                height={t.image.height}
+                loading="lazy"
+                className="block aspect-[1200/719] h-full w-full object-cover"
+              />
+            </div>
+          )}
           {t.art && TYPE_ART[t.art] && (
             <div className="flex min-h-[220px] items-center justify-center rounded-2xl bg-[linear-gradient(180deg,#f2f2f9,#f3f6ff)] p-6 [&>svg]:h-auto [&>svg]:w-full [&>svg]:max-w-[360px]">
               {TYPE_ART[t.art]}

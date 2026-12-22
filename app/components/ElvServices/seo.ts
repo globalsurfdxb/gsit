@@ -6,8 +6,8 @@ import { schemaFilter } from "@/app/components/common/schemaFilter";
 // Head tags for an ELV & Surveillance page, from the handoff's <head>
 export const elvMetadata = (page: ElvPage): Metadata => {
   const s = page.seo;
-  const url = `${SITE}/${page.slug}`;
-  const image = { url: `${SITE}${s.image}`, width: s.imageWidth, height: s.imageHeight, alt: s.imageAlt };
+  const url = s.ogUrl ?? `${SITE}/${page.slug}`;
+  const image = { url: `${SITE}${s.image}`, width: s.imageWidth, height: s.imageHeight, alt: s.imageAlt, ...(s.imageType && { type: s.imageType }) };
   return {
     title: s.title,
     description: s.description,

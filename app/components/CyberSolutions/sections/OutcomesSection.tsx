@@ -1,12 +1,12 @@
 import { Shell } from "@/app/components/common/Sections/Solution/ui";
 import Extras from "@/app/components/common/Sections/Solution/Extras";
-import PicFeatures from "@/app/components/common/Sections/Solution/PicFeatures";
+import OutcomeCards from "@/app/components/common/Sections/Solution/OutcomeCards";
 import type { SectionOf } from "./pick";
 
-export default function PicFeaturesSection({ s, w = "max-w-[52ch]" }: { s: SectionOf<"picFeatures">; w?: string }) {
+export default function OutcomesSection({ s, w = "max-w-[52ch]" }: { s: SectionOf<"outcomes">; w?: string }) {
   return (
     <Shell id={s.id} head={s.head} subtitleClass={w}>
-      <PicFeatures items={s.items} />
+      <OutcomeCards items={s.items} />
       <Extras items={s.after} />
     </Shell>
   );

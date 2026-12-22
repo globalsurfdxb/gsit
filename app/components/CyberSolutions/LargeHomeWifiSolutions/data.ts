@@ -197,7 +197,8 @@ export const largeHomeWifiSolutions: CyberSolutionPage = {
     },
     {
       id: "solutions",
-      type: "picFeatures",
+      type: "roleGrid",
+      columns: 3,
       head: {
         tag: "Our solutions",
         heading: "Unified, Reliable Coverage:\nWi-Fi Solutions for Large Homes",
