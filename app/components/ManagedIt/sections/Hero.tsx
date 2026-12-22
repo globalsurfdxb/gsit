@@ -33,6 +33,8 @@ export default function Hero({ page }: { page: ManagedItPage }) {
       }}
       descstyle="max-w-[60ch]"
       desktopOverlay
+      // noFade: an empty fade layer in place of the white one
+      customFade={h.noFade ? "none" : undefined}
       contentWidthLg="57"
     />
       <TrustedBy TrustedbyData={page.trustedBy} small={page.trustedBySmall} />

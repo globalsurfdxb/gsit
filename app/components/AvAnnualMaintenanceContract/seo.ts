@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import { SITE, canonicalUrl } from "@/app/components/common/site";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
-import { businessSchema } from "@/app/components/common/businessSchema";
 import data from "./data.json";
 
 // Head tags and JSON-LD for /av-annual-maintenance-contract, from the SEO handoff
@@ -38,7 +37,6 @@ const plan = (tier: string, description: string) => ({
 });
 
 const blocks = [
-  businessSchema("ProfessionalService"),
   {
     "@context": "https://schema.org",
     "@type": "OfferCatalog",

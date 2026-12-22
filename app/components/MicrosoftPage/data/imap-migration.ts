@@ -36,49 +36,7 @@ export const page: MicrosoftPageData = {
     },
     {
       "@context": "https://schema.org",
-      "@type": "FAQPage",
-      mainEntity: [
-        {
-          "@type": "Question",
-          name: "What does IMAP migration move?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "IMAP migration moves email in the inbox and other mail folders. It does not move calendars, contacts or tasks, so we export and import those separately as part of the same project."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "Which mail systems can you migrate with IMAP?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Any mail system that supports IMAP, including cPanel and Plesk hosting mail, Zoho Mail, Zimbra and mail from internet service providers. Gmail supports IMAP too, but Google Workspace has a better path that also moves calendars and contacts."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "Are there limits on IMAP migration?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Microsoft's IMAP migration moves up to 500,000 items per mailbox, newest first, and messages up to 35 MB. Larger items are reported, and we move them another way."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "Will we lose email during the switch?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "No. Mail is copied in the background first. We move the MX records outside working hours and run a final sync, which picks up anything that arrived during the switch."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "Do you need every user's password?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "IMAP migration signs in to each old mailbox, so it needs either each mailbox's password or an admin login, depending on the mail server. We collect them securely and recommend resetting them after the move."
-          }
-        }
-      ]
+      "@type": "FAQPage"
     },
     {
       "@context": "https://schema.org",

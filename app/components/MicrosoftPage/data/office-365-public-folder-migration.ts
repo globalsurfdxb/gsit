@@ -36,49 +36,7 @@ export const page: MicrosoftPageData = {
     },
     {
       "@context": "https://schema.org",
-      "@type": "FAQPage",
-      mainEntity: [
-        {
-          "@type": "Question",
-          name: "Does Exchange Online still support public folders?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Yes. Exchange Online supports public folders, including mail-enabled folders. Your folder tree, content and permissions can move as they are."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "Should we move public folders to Microsoft 365 Groups instead?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "For folders used by one team as a shared inbox or calendar, Groups are often better: they work in Outlook, Teams and on mobile. For large shared archives used across the company, public folders are simpler to keep."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "Is there downtime during a public folder migration?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "There is a short window at the end, when public folders are locked for the final sync. We plan it outside working hours. Mailboxes are not affected."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "Can you migrate public folders from Exchange 2010?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Yes. Exchange 2010 uses legacy public folders, which follow a different Microsoft procedure from Exchange 2013 and later. We assess the source version first and use the right method."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "Are public folder permissions kept?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Yes. Permissions move with the folders. We compare them before and after the migration and fix any user who cannot be matched."
-          }
-        }
-      ]
+      "@type": "FAQPage"
     },
     {
       "@context": "https://schema.org",

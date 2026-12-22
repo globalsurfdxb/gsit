@@ -83,57 +83,7 @@ export const page: MicrosoftPageData = {
     },
     {
       "@context": "https://schema.org",
-      "@type": "FAQPage",
-      mainEntity: [
-        {
-          "@type": "Question",
-          name: "Which Microsoft 365 plan is right for a small business in Dubai?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "For most teams under 300 users, Business Standard covers desktop Office apps, email and Teams. Business Premium adds Defender for Business, Intune and Entra ID P1, so we recommend it when staff use laptops and phones outside the office or handle client data."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "Can we mix Microsoft 365 plans in one company?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Yes. Plans are assigned per user, so office staff can have Business Premium while warehouse or shop staff use Frontline F3. Business plans are capped at 300 users each, and enterprise plans can be combined with them in the same tenant."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "What is the difference between Copilot Chat and Microsoft 365 Copilot?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Copilot Chat is secure AI chat, included at no extra cost with eligible Microsoft 365 plans. Microsoft 365 Copilot is a paid licence that works inside Word, Excel, PowerPoint, Outlook and Teams, using your own mail, files and meetings, limited to what each user can already open."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "Do we still get Teams with Microsoft 365?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Yes, if you choose a plan with Teams. Microsoft sells Business and Enterprise suites with or without Teams. Choose the version with Teams if your staff meet and chat in Teams. Companies on another meeting platform can buy the suite without it."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "How long does a move to Microsoft 365 take?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "It depends on mailbox count, data volume and the source system. A small office often moves within a few days. Larger moves run in stages, with mail synced in advance and the final switch planned outside working hours."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "Is Microsoft 365 priced per user?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Yes. Microsoft 365 is licensed per user, on annual or monthly terms. We quote against your actual user mix, so you are not paying for premium seats that some staff do not need."
-          }
-        }
-      ]
+      "@type": "FAQPage"
     },
     {
       "@context": "https://schema.org",

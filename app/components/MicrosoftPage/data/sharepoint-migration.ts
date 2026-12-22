@@ -36,49 +36,7 @@ export const page: MicrosoftPageData = {
     },
     {
       "@context": "https://schema.org",
-      "@type": "FAQPage",
-      mainEntity: [
-        {
-          "@type": "Question",
-          name: "Is SharePoint Server 2016 or 2019 still supported?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "No. Both reached the end of extended support on 14 July 2026, so they no longer get security updates. The supported options are SharePoint Online in Microsoft 365 or SharePoint Server Subscription Edition."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "Which SharePoint versions can you migrate?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "We migrate SharePoint Server 2010, 2013, 2016 and 2019, including SharePoint Foundation 2010 and 2013, with Microsoft's SharePoint Migration Tool. Older versions such as SharePoint 2007 need a specialist tool, which we assess first."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "What happens to our workflows and InfoPath forms?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "SharePoint Designer 2010 and 2013 workflows can be moved to Power Automate, and complex ones need rebuilding. InfoPath forms need rebuilding in Power Apps or Microsoft Forms. We list each one in the assessment and agree the approach with you."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "Do users lose access during a SharePoint migration?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "No. Content is copied in the background while people keep working. A final pass picks up recent changes, then users switch to SharePoint Online and the old server becomes read-only."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "Can SharePoint content move into Microsoft Teams?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Yes. Microsoft's migration tool can move content to SharePoint Online, OneDrive or Teams. Each team has its own SharePoint site, so libraries can land straight in a team's Files tab."
-          }
-        }
-      ]
+      "@type": "FAQPage"
     },
     {
       "@context": "https://schema.org",

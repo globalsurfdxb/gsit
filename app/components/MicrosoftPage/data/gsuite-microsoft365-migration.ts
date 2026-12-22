@@ -36,49 +36,7 @@ export const page: MicrosoftPageData = {
     },
     {
       "@context": "https://schema.org",
-      "@type": "FAQPage",
-      mainEntity: [
-        {
-          "@type": "Question",
-          name: "What data moves from Google Workspace to Microsoft 365?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Gmail messages and labels, calendars, contacts, Google Drive files and shared drives, including sharing permissions. Google Docs, Sheets and Slides convert to Word, Excel and PowerPoint. Google Groups and resource calendars are rebuilt as their Microsoft 365 equivalents."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "Do Google Docs convert to Word and Excel?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Yes. Microsoft's migration tool converts Google Docs, Sheets and Slides to Word, Excel and PowerPoint during the move. Complex formulas, scripts and add-ons may need checking afterwards, so we test key files in the pilot."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "Will we lose emails during the switch?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "No. Mail keeps arriving in Gmail until the MX record changes. A final sync then copies anything that arrived during the switch, so nothing is left behind."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "How long does a Google Workspace migration take?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "It depends on user count and data volume, especially Google Drive. A small office can switch within days. Larger moves run in waves. We give you a timeline after the assessment."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "Is this the same as a G Suite migration?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Yes. Google renamed G Suite to Google Workspace in 2020. The migration is the same: Gmail, Calendar, Contacts and Drive to Microsoft 365."
-          }
-        }
-      ]
+      "@type": "FAQPage"
     },
     {
       "@context": "https://schema.org",

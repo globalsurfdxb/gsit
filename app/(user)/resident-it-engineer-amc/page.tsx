@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Index from "../../components/ResidentItEngineerAmc/Index";
 import { CANONICAL_SITE, canonicalUrl } from "@/app/components/common/site";
 import { bannerShareImage } from "@/app/components/common/bannerShareImage";
-import { businessSchema, businessRef } from "@/app/components/common/businessSchema";
+import { businessRef } from "@/app/components/common/businessSchema";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
 import { bannerData, faqHeaderData, sixFeaturesGridData } from "@/app/components/ResidentItEngineerAmc/data";
 
@@ -40,7 +40,7 @@ export async function generateMetadata(): Promise<Metadata> {
   };
 }
 
-// Schema from the SEO handoff: ProfessionalService, WebPage, Service and FAQPage
+// Schema from the SEO handoff: WebPage, Service and FAQPage (ProfessionalService comes from the shared layout)
 const PAGE_NAME = "Resident IT Engineer AMC in Dubai | Onsite IT Support | GS IT";
 const areaServed = [
   { "@type": "City", name: "Dubai" },
@@ -50,8 +50,6 @@ const areaServed = [
 // Schema image: the same image as the share image
 type ShareImage = Awaited<ReturnType<typeof bannerShareImage>>;
 const buildJsonLd = (shareImage: ShareImage) => [
-  // GS IT business entity from the single source (common/businessSchema.ts)
-  businessSchema("ProfessionalService"),
   {
     "@context": "https://schema.org",
     "@type": "WebPage",

@@ -34,57 +34,7 @@ export const page: MicrosoftPageData = {
     },
     {
       "@context": "https://schema.org",
-      "@type": "FAQPage",
-      mainEntity: [
-        {
-          "@type": "Question",
-          name: "How much does Microsoft 365 cost in Dubai?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Microsoft 365 is priced per user, per month. The cost depends on the plan, the number of users and whether you choose an annual or monthly term. Tell us your user count and roles and we will send a quote for the right plan mix."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "Is Microsoft 365 cheaper on an annual term?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Yes. Annual terms cost less per user than monthly terms. Monthly terms suit companies whose headcount changes often, because users can be reduced each month."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "What is the difference between Business Basic, Standard and Premium?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Business Basic has web and mobile Office apps, email and Teams. Business Standard adds the desktop apps. Business Premium adds Defender for Business, Intune device management and Entra ID P1 Conditional Access."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "How big is the mailbox on Microsoft 365 Business plans?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Business Basic, Standard and Premium now include a 100 GB primary mailbox, raised from 50 GB in 2026. Business Premium also includes an archive mailbox."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "Can we have different plans for different users?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Yes. Plans are assigned per user, so office staff, field staff and frontline workers can each have the plan that fits. Business plans are limited to 300 users each."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "Do we pay extra for Copilot?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Copilot Chat is included for Microsoft 365 users. Microsoft 365 Copilot inside the apps is an add-on, or part of Business Standard with Copilot, Business Premium with Copilot and Microsoft 365 E7."
-          }
-        }
-      ]
+      "@type": "FAQPage"
     },
     {
       "@context": "https://schema.org",

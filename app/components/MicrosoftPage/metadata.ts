@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { SITE, canonicalUrl, siteRobots } from "@/app/components/common/site";
 import type { MicrosoftPageData } from "./types";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
+import { withVisibleFaq } from "@/app/components/common/faqSchema";
 
 // Metadata and structured data for the Microsoft pages
 
@@ -24,9 +25,9 @@ export const microsoftMetadata = (data: MicrosoftPageData): Metadata => {
   };
 };
 
-// Product / Service / FAQPage / BreadcrumbList from the handoff, pointed at this site
+// Product / Service / FAQPage / BreadcrumbList from the handoff, pointed at this site; the FAQPage questions follow the visible FAQ
 export const microsoftJsonLd = (data: MicrosoftPageData) =>
-  JSON.stringify(data.jsonLd, schemaFilter)
+  JSON.stringify(withVisibleFaq(data.jsonLd, data.faq.faqData), schemaFilter)
     .replaceAll("https://www.gs-it.ae/images/", `${SITE}/assets/images/`)
     .replaceAll("https://www.gs-it.ae", SITE)
     .replace(/</g, "\\u003c");

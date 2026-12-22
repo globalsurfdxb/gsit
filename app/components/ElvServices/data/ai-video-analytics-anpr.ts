@@ -1,9 +1,10 @@
 // Generated word for word from the design handoff (ai-40-ganesh-gsit-elv-surveillance-handoff/pages/ai-video-analytics-anpr.html).
 import type { ElvPage } from "../types";
 import { SITE } from "@/app/components/common/site";
-import { contactData, portfolioData } from "@/app/components/common/data";
+import { portfolioData } from "@/app/components/common/data";
 import { ELV_ROUTES as ROUTES, ROBOTS, callbackFields } from "./shared";
 
+import { BUSINESS_ID } from "@/app/components/common/businessSchema";
 const IMG = "/assets/images/ai-video-analytics-anpr";
 const TITLE = "AI Video Analytics & ANPR Cameras Dubai | GS IT";
 const DESCRIPTION = "AI video analytics & ANPR cameras in Dubai: number plate recognition, intrusion alerts, people counting & forensic search on your CCTV. Book a site survey.";
@@ -341,70 +342,6 @@ export const aiVideoAnalyticsAnpr: ElvPage = {
   jsonLd: [
     {
       "@context": "https://schema.org",
-      "@type": "ProfessionalService",
-      "@id": `${SITE}/#organization`,
-      name: "GS IT",
-      legalName: "Global Surf IT Infrastructure",
-      alternateName: "GS IT (Global Surf IT Infrastructure)",
-      slogan: "One Partner. Every Layer of Your IT.",
-      description: "We are a leading professional IT solutions company in Dubai, offering a wide range of IT services and solutions.",
-      url: `${SITE}/`,
-      logo: {
-        "@type": "ImageObject",
-        url: `${SITE}/assets/images/logo.svg`,
-        width: 136,
-        height: 41
-      },
-      image: `${SITE}/assets/images/logo.svg`,
-      telephone: contactData.phone,
-      email: "hello@gs-it.ae",
-      address: {
-        "@type": "PostalAddress",
-        streetAddress: "901, SIT Tower, Dubai Silicon Oasis",
-        addressLocality: "Dubai",
-        addressRegion: "Dubai",
-        postalCode: "13653",
-        addressCountry: "AE"
-      },
-      geo: {
-        "@type": "GeoCoordinates",
-        latitude: 25.117789,
-        longitude: 55.390675
-      },
-      hasMap: "https://www.google.com/maps/place/GS+IT/@25.117789,55.390675,15z/data=!4m6!3m5!1s0x3e5f5cde90620b7d:0xa24385ca7c1fab07!8m2!3d25.1177885!4d55.3906747",
-      openingHoursSpecification: [
-        {
-          "@type": "OpeningHoursSpecification",
-          dayOfWeek: [
-            "Monday",
-            "Tuesday",
-            "Wednesday",
-            "Thursday",
-            "Friday"
-          ],
-          opens: "08:30",
-          closes: "17:30"
-        }
-      ],
-      areaServed: [
-        {
-          "@type": "City",
-          name: "Dubai"
-        },
-        {
-          "@type": "Country",
-          name: "United Arab Emirates"
-        }
-      ],
-      sameAs: [
-        "https://twitter.com/gsituae",
-        "https://www.facebook.com/gsituae/",
-        "https://www.linkedin.com/company/gsituae/",
-        "https://www.instagram.com/gsituae/"
-      ]
-    },
-    {
-      "@context": "https://schema.org",
       "@type": "WebPage",
       "@id": `${SITE}/ai-video-analytics-anpr#webpage`,
       url: `${SITE}/ai-video-analytics-anpr`,
@@ -417,11 +354,11 @@ export const aiVideoAnalyticsAnpr: ElvPage = {
         url: `${SITE}/`,
         name: "GS IT",
         publisher: {
-          "@id": `${SITE}/#organization`
+          "@id": BUSINESS_ID
         }
       },
       publisher: {
-        "@id": `${SITE}/#organization`
+        "@id": BUSINESS_ID
       },
       about: {
         "@id": `${SITE}/ai-video-analytics-anpr#service`
@@ -479,7 +416,7 @@ export const aiVideoAnalyticsAnpr: ElvPage = {
         "@id": `${SITE}/ai-video-analytics-anpr#webpage`
       },
       provider: {
-        "@id": `${SITE}/#organization`
+        "@id": BUSINESS_ID
       },
       areaServed: {
         "@type": "Country",

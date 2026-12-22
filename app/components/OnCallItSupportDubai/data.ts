@@ -2,7 +2,7 @@
 import type { ManagedItPage } from "@/app/components/ManagedIt/types";
 import { SITE, CANONICAL_SITE } from "@/app/components/common/site";
 import { portfolioData, portfolioFormatted } from "@/app/components/common/data";
-import { businessSchema, businessRef } from "@/app/components/common/businessSchema";
+import { businessRef } from "@/app/components/common/businessSchema";
 
 const IMG = "/assets/images/on-call-it-support";
 const PAGE_URL = `${CANONICAL_SITE}/oncall-it-support-dubai`;
@@ -864,10 +864,9 @@ export const onCallItSupport: ManagedItPage = {
       },
     },
   ],
-  // Schema from the SEO handoff: ProfessionalService (single source), WebSite, WebPage, Service and FAQPage.
+  // Schema from the SEO handoff: WebSite, WebPage, Service and FAQPage (ProfessionalService comes from the shared layout).
   // Page IDs and links on the live domain; image files on SITE. The FAQPage answers are rebuilt from the visible FAQ (managedItJsonLd).
   jsonLd: [
-    businessSchema("ProfessionalService"),
     {
       "@context": "https://schema.org",
       "@type": "WebSite",

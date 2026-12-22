@@ -102,73 +102,7 @@ const data: Omit<SophosCategoryData, "enquiry"> = {
     },
     {
       "@context": "https://schema.org",
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Will a Sophos switch work without a subscription?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. Each switch keeps working through local web, CLI and SNMP management. Without a Support and Services subscription, Sophos Fusion management becomes read-only and you lose firmware updates, phone support and advanced RMA."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Which Sophos switch can power the AP6 840E?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "The AP6 840E needs 802.3bt PoE++. The CS210-8FP and CS1010-8FP both supply 60 W PoE++, and the CS1010-8FP has enough budget for eight PoE++ devices with slightly lower draw, such as the AP6 840E."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can Sophos switches be stacked?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. Sophos Fusion creates virtual stacks that you manage as one group. Switches connect over standard Ethernet, SFP or SFP+ ports, and link aggregation groups add bandwidth and redundancy between them."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Do Sophos switches support 802.1X authentication?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. Port-based 802.1X works on all models, with MAC Authentication Bypass in host, port and fallback modes and a guest VLAN for devices that fail authentication. RADIUS integration lets you reuse your existing identity setup."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Which Sophos switches offer multi-gig ports?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "The 200 Series adds 2.5 GE ports: eight on the CS210-8FP and CS210-24FP and sixteen on the CS210-48FP. The CS1010-8FP goes further with eight multi-gig ports up to 10 GE, which suits Wi-Fi 6E access points and fast workstations."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How do Sophos switches handle a compromised device?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Through Active Threat Response in Sophos Fusion. When Sophos MDR, XDR, NDR or a supported third-party tool flags a device, its MAC address is pushed to your switches and AP6 access points, which block it from the network automatically."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What warranty covers Sophos switches?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Each switch carries a limited lifetime hardware warranty. Adding the Support and Services subscription brings advanced RMA, firmware updates, cloud management in Sophos Fusion and 24/7 multi-channel support."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can we run voice and guest traffic on separate VLANs?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. Each switch supports up to 256 active VLANs from the full 4096 ID range, with dedicated voice and guest VLAN features. PoE models also support LLDP-MED, which helps IP phones pick up the right voice settings automatically."
-          }
-        }
-      ]
+      "@type": "FAQPage"
     },
     {
       "@context": "https://schema.org",

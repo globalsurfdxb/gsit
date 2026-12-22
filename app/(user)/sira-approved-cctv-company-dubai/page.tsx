@@ -1,10 +1,10 @@
 import type { Metadata } from "next";
 import Index from "@/app/components/SiraCctv/Index";
 import { seo, faqHeaderData } from "@/app/components/SiraCctv/data";
-import { contactData } from "@/app/components/common/data";
 import { SITE, canonicalUrl, siteRobots } from "@/app/components/common/site";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
 
+import { BUSINESS_ID } from "@/app/components/common/businessSchema";
 const URL = `${SITE}${seo.url}`;
 const ogImage = { url: `${SITE}${seo.image.url}`, width: seo.image.width, height: seo.image.height, type: seo.image.type, alt: seo.imageAlt };
 
@@ -25,27 +25,9 @@ export const metadata: Metadata = {
     twitter: { card: "summary_large_image", title: seo.title, description: seo.shareDescription, images: [ogImage] },
 };
 
-// ProfessionalService, WebPage, BreadcrumbList, Service and FAQPage, as in the handoff
-const orgId = `${SITE}/#organization`;
+// WebPage, BreadcrumbList, Service and FAQPage, as in the handoff (ProfessionalService comes from the shared layout)
+const orgId = BUSINESS_ID;
 const jsonLd = [
-    {
-        "@context": "https://schema.org",
-        "@type": "ProfessionalService",
-        "@id": orgId,
-        name: "GS IT",
-        legalName: "Global Surf IT Infrastructure",
-        url: `${SITE}/`,
-        telephone: contactData.phone,
-        email: contactData.email,
-        address: {
-            "@type": "PostalAddress",
-            streetAddress: "901, SIT Tower, Dubai Silicon Oasis",
-            addressLocality: "Dubai",
-            addressRegion: "Dubai",
-            postalCode: "13653",
-            addressCountry: "AE",
-        },
-    },
     {
         "@context": "https://schema.org",
         "@type": "WebPage",

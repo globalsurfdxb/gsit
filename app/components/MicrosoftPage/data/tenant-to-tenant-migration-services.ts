@@ -36,49 +36,7 @@ export const page: MicrosoftPageData = {
     },
     {
       "@context": "https://schema.org",
-      "@type": "FAQPage",
-      mainEntity: [
-        {
-          "@type": "Question",
-          name: "What do we need for a Microsoft 365 tenant-to-tenant migration?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Admin access to both tenants, Microsoft 365 licences in the target tenant, and Microsoft's Cross-Tenant User Data Migration add-on for each user whose mailbox or OneDrive moves. Shared Teams and SharePoint content needs a third-party tool."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "Can Microsoft's native tools move Teams and SharePoint sites?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Not shared ones. Microsoft's cross-tenant tools move mailboxes and OneDrive, and a newer orchestrator adds Teams chats and meetings. Shared Teams, channels and SharePoint sites stay in the source tenant, so we move them with specialist tools. See Microsoft Teams migration."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "How does the domain move work?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "An email domain can only belong to one tenant at a time. It is removed from the source tenant and added to the target during a planned cutover window, outside working hours. Mail is held and delivered once the switch completes."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "How long does a tenant-to-tenant migration take?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Planning takes most of the time. Data pre-stages in the background over days or weeks, depending on volume. The cutover itself usually fits into one evening or weekend."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "Will users need to set up their devices again?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Usually, yes. Devices are re-enrolled in the target tenant, and Outlook, OneDrive and Teams sign in to the new accounts. We prepare guides and support users on the first day."
-          }
-        }
-      ]
+      "@type": "FAQPage"
     },
     {
       "@context": "https://schema.org",

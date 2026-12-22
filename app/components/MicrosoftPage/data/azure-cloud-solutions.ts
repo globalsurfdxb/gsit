@@ -71,57 +71,7 @@ export const page: MicrosoftPageData = {
     },
     {
       "@context": "https://schema.org",
-      "@type": "FAQPage",
-      mainEntity: [
-        {
-          "@type": "Question",
-          name: "Does Microsoft Azure have data centres in the UAE?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Yes. Azure has two UAE regions: UAE North in Dubai, with three availability zones, and UAE Central in Abu Dhabi, its paired region for in-country disaster recovery. UAE Central has restricted access and is used mainly for disaster recovery, so production normally runs in UAE North."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "Can our data stay in the UAE on Azure?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Yes, for the services you deploy in the UAE regions. You choose the region for each virtual machine, database and storage account. We design the environment so production data and backups stay in UAE North and UAE Central where your policy requires it."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "How is Azure billed?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Azure is billed by usage: compute hours, storage, data transfer and the services you run. Reserved instances and savings plans lower the cost of servers that run all the time, and Azure Hybrid Benefit lets you reuse existing Windows Server and SQL Server licences."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "Should we choose Azure Virtual Desktop or Windows 365?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Windows 365 gives each user a dedicated Cloud PC at a fixed monthly price per user, which suits predictable teams. Azure Virtual Desktop shares session hosts across users and is billed by usage, which suits larger or shift-based teams. We size both against your users before you decide."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "Can we keep some servers on-premises?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Yes. Azure Arc brings on-premises servers into the same management, policy and security tools as Azure, and Azure Local runs Azure services on hardware in your own data centre."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "Do you manage Azure after migration?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Yes. We monitor performance, apply updates, manage backups, review costs every month and handle changes. Clients on a GS IT AMC contract get a 10-minute remote response on critical issues."
-          }
-        }
-      ]
+      "@type": "FAQPage"
     },
     {
       "@context": "https://schema.org",

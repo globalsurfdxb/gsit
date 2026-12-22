@@ -36,49 +36,7 @@ export const page: MicrosoftPageData = {
     },
     {
       "@context": "https://schema.org",
-      "@type": "FAQPage",
-      mainEntity: [
-        {
-          "@type": "Question",
-          name: "Do we need to buy SharePoint separately?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Usually not. SharePoint Online is included in Microsoft 365 Business Basic, Standard and Premium, and in the enterprise plans. Companies that must stay on-premises can use SharePoint Server Subscription Edition."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "What is the difference between SharePoint, OneDrive and Teams?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "OneDrive holds each person's own files. SharePoint holds shared team and company content. Teams is where people chat and meet, and each team stores its files in a SharePoint site behind the scenes."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "Can SharePoint replace our file server?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "In many cases, yes. Shared folders move to SharePoint sites and Teams, and personal folders to OneDrive. Very large files and some line-of-business application data may need to stay on a server."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "How do we stop Copilot showing sensitive files?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Copilot only shows content a user can already open, so the fix is permissions. We review sharing on sensitive sites, remove broad access, and apply sensitivity labels with Microsoft Purview before Copilot rolls out."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "Do we need developers to build an intranet?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "No. Modern SharePoint intranets are built with standard pages, web parts and themes. Custom development is only needed for unusual integrations."
-          }
-        }
-      ]
+      "@type": "FAQPage"
     },
     {
       "@context": "https://schema.org",

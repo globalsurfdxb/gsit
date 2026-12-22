@@ -171,6 +171,7 @@ export default function OptionCards({ data, variant, subtitleClass, id }: Props)
                   items={{ description: table.note, button: buttons?.[0]?.text ?? "", href: buttons?.[0]?.href, background: "bg-[#F5F9FC]" }}
                   classcta="mt-6 md:mt-8"
                   buttonClass="!w-fit shrink-0 whitespace-nowrap"
+                  hideUrl={buttons?.[0]?.hideUrl}
                 />
               )}
             </>

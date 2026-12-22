@@ -36,49 +36,7 @@ export const page: MicrosoftPageData = {
     },
     {
       "@context": "https://schema.org",
-      "@type": "FAQPage",
-      mainEntity: [
-        {
-          "@type": "Question",
-          name: "Should files go to SharePoint or OneDrive?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Shared company and team files go to SharePoint sites or Teams. Personal working files, such as home drives, go to each user's OneDrive. We agree the split with you during design."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "Will folder permissions be kept?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Yes. NTFS and cloud sharing permissions are mapped to Microsoft 365 users and groups. We also take the chance to simplify them, setting access at site or library level where possible."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "Can users keep working during the migration?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Yes. The first copy runs in the background, and delta syncs pick up later changes. Only at the final switch do the old shares become read-only."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "What happens to very long file paths?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "SharePoint limits full paths to 400 characters. Our scan finds paths that are too long, and we shorten or restructure them before the move."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "Can you migrate from Box, Dropbox or Google Drive?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Yes. Microsoft Migration Manager moves content from Box, Dropbox, Google Drive and Egnyte into SharePoint and OneDrive, along with file share content."
-          }
-        }
-      ]
+      "@type": "FAQPage"
     },
     {
       "@context": "https://schema.org",

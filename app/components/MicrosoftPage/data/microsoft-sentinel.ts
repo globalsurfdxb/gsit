@@ -32,57 +32,7 @@ export const page: MicrosoftPageData = {
     },
     {
       "@context": "https://schema.org",
-      "@type": "FAQPage",
-      mainEntity: [
-        {
-          "@type": "Question",
-          name: "Is Azure Sentinel the same as Microsoft Sentinel?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Yes. Microsoft renamed Azure Sentinel to Microsoft Sentinel in 2021. It is the same cloud SIEM, now managed from the Microsoft Defender portal."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "What changes when the Azure portal retires on 31 March 2027?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "After that date, Sentinel is managed only in the Microsoft Defender portal. Your workspace, data and rules carry over, but analysts work from the Defender portal. We plan and test the move with you before the deadline."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "How is Microsoft Sentinel priced?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Sentinel is billed by data. The analytics tier is charged per GB or at a daily commitment, the data lake tier costs less for long-term storage, and some Microsoft sources ingest free. We estimate your cost from your log sources before you start."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "Can Sentinel collect logs from our firewalls?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Yes. Fortinet, Sophos, Cisco, Palo Alto and most other firewalls send logs to Sentinel through Syslog or CEF connectors, so network events sit alongside identity and endpoint data."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "Can GS IT monitor Sentinel around the clock?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Yes. Round-the-clock monitoring and incident response for Sentinel are available on a GS IT managed service plan. Clients on a GS IT AMC contract also get a 10-minute remote response on critical issues."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "Do we need Defender XDR or E5 to use Sentinel?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "No. Sentinel works in the Defender portal with or without Defender XDR or a Microsoft 365 E5 licence. With Defender XDR, incidents from both products are joined in one queue."
-          }
-        }
-      ]
+      "@type": "FAQPage"
     },
     {
       "@context": "https://schema.org",

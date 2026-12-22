@@ -3,6 +3,7 @@ import type { CyberSolutionPage } from "../types";
 import { SITE } from "@/app/components/common/site";
 import { contactData, portfolioData } from "@/app/components/common/data";
 
+import { BUSINESS_ID } from "@/app/components/common/businessSchema";
 export const deviceManagement: CyberSolutionPage = {
   slug: "device-management-solutions",
   seo: {
@@ -691,64 +692,6 @@ export const deviceManagement: CyberSolutionPage = {
   jsonLd: [
     {
       "@context": "https://schema.org",
-      "@type": "ProfessionalService",
-      "@id": `${SITE}/#organization`,
-      name: "GS IT",
-      legalName: "Global Surf IT Infrastructure",
-      alternateName: "GS IT (Global Surf IT Infrastructure)",
-      slogan: "One Partner. Every Layer of Your IT.",
-      description: "We are a leading professional IT solutions company in Dubai, offering a wide range of IT services and solutions.",
-      url: `${SITE}/`,
-      logo: {
-        "@type": "ImageObject",
-        url: `${SITE}/assets/images/logo.svg`,
-        width: 136,
-        height: 41,
-      },
-      image: `${SITE}/assets/images/logo.svg`,
-      telephone: contactData.phone,
-      email: "hello@gs-it.ae",
-      address: {
-        "@type": "PostalAddress",
-        streetAddress: "901, SIT Tower, Dubai Silicon Oasis",
-        addressLocality: "Dubai",
-        addressRegion: "Dubai",
-        postalCode: "13653",
-        addressCountry: "AE",
-      },
-      geo: {
-        "@type": "GeoCoordinates",
-        latitude: 25.117789,
-        longitude: 55.390675,
-      },
-      hasMap: "https://www.google.com/maps/place/GS+IT/@25.117789,55.390675,15z/data=!4m6!3m5!1s0x3e5f5cde90620b7d:0xa24385ca7c1fab07!8m2!3d25.1177885!4d55.3906747",
-      openingHoursSpecification: [
-        {
-          "@type": "OpeningHoursSpecification",
-          dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
-          opens: "08:30",
-          closes: "17:30",
-        },
-      ],
-      areaServed: [
-        {
-          "@type": "City",
-          name: "Dubai",
-        },
-        {
-          "@type": "Country",
-          name: "United Arab Emirates",
-        },
-      ],
-      sameAs: [
-        "https://twitter.com/gsituae",
-        "https://www.facebook.com/gsituae/",
-        "https://www.linkedin.com/company/gsituae/",
-        "https://www.instagram.com/gsituae/",
-      ],
-    },
-    {
-      "@context": "https://schema.org",
       "@type": "WebPage",
       "@id": `${SITE}/device-management-solutions#webpage`,
       url: `${SITE}/device-management-solutions`,
@@ -761,7 +704,7 @@ export const deviceManagement: CyberSolutionPage = {
         url: `${SITE}/`,
         name: "GS IT",
         publisher: {
-          "@id": `${SITE}/#organization`,
+          "@id": BUSINESS_ID,
         },
       },
       primaryImageOfPage: {
@@ -780,7 +723,7 @@ export const deviceManagement: CyberSolutionPage = {
         "@id": `${SITE}/device-management-solutions#service`,
       },
       publisher: {
-        "@id": `${SITE}/#organization`,
+        "@id": BUSINESS_ID,
       },
     },
     {
@@ -829,7 +772,7 @@ export const deviceManagement: CyberSolutionPage = {
         height: 941,
       },
       provider: {
-        "@id": `${SITE}/#organization`,
+        "@id": BUSINESS_ID,
       },
       areaServed: [
         {

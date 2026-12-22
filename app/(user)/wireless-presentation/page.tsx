@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Index from "../../components/WirelessPresentation/Index";
 import { faqHeaderData, overviewData } from "../../components/WirelessPresentation/data";
 import { SITE, canonicalUrl } from "@/app/components/common/site";
-import { businessSchema, businessRef } from "@/app/components/common/businessSchema";
+import { businessRef } from "@/app/components/common/businessSchema";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
 
 const URL = `${SITE}/wireless-presentation`;
@@ -41,18 +41,9 @@ export const metadata: Metadata = {
   },
 };
 
-// ProfessionalService, Service and FAQPage, as in the SEO handoff.
+// Service and FAQPage, as in the SEO handoff (ProfessionalService comes from the shared layout).
 // The FAQ comes from the visible FAQ, so the two cannot drift.
 const jsonLd = [
-  businessSchema("ProfessionalService", {
-    extra: {
-      hasOfferCatalog: {
-        "@type": "OfferCatalog",
-        name: "GS IT Wireless Presentation Solutions",
-        itemListElement: [{ "@type": "Offer", itemOffered: { "@id": `${URL}#service` } }],
-      },
-    },
-  }),
   {
     "@context": "https://schema.org",
     "@type": "Service",

@@ -32,49 +32,7 @@ export const page: MicrosoftPageData = {
     },
     {
       "@context": "https://schema.org",
-      "@type": "FAQPage",
-      mainEntity: [
-        {
-          "@type": "Question",
-          name: "Is Microsoft Intune the same as Microsoft Endpoint Manager?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Endpoint Manager was the umbrella name for Intune and Configuration Manager. Microsoft dropped it in 2022. Intune is the cloud product. Configuration Manager is still a separate on-premises product, and the two can manage the same devices together."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "Can Intune protect work data on personal phones?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Yes. App protection policies keep company email and files inside managed apps like Outlook and Teams, without enrolling the whole phone. Company data can be wiped from the apps while personal data stays untouched."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "Do we need a server in the office to use Intune?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "No. Intune runs in Microsoft's cloud and manages devices over the internet, so laptops get policies and updates at home, on site or abroad."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "Can Intune manage Macs and iPhones?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Yes. Intune manages macOS, iOS and iPadOS through Apple Business Manager, alongside Windows, Android and Linux devices, from one console."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "Which licence includes Intune?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Intune Plan 1 is included in Business Premium, Microsoft 365 E3, E5, F1 and F3. Since July 2026, E3 also includes Remote Help and Advanced Analytics, and E5 includes the full set of advanced Intune capabilities."
-          }
-        }
-      ]
+      "@type": "FAQPage"
     },
     {
       "@context": "https://schema.org",

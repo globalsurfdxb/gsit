@@ -4,8 +4,8 @@ import { microsoftMetadata } from "@/app/components/MicrosoftPage/metadata";
 import { page as data } from "@/app/components/MicrosoftPage/data/microsoft-copilot";
 import { canonicalUrl } from "@/app/components/common/site";
 import { bannerShareImage } from "@/app/components/common/bannerShareImage";
-import { businessSchema } from "@/app/components/common/businessSchema";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
+import { withVisibleFaq } from "@/app/components/common/faqSchema";
 
 // og:url on the live domain, same as the canonical
 const URL = canonicalUrl(`/${data.slug}`);
@@ -24,10 +24,9 @@ export async function generateMetadata(): Promise<Metadata> {
 
 type ShareImage = Awaited<ReturnType<typeof bannerShareImage>>;
 
-// The business entity from the single source, then the page's own schema with the share image as its image
+// The page's own schema with the share image as its image; the FAQPage questions follow the visible FAQ
 const buildJsonLd = (shareImage: ShareImage) => [
-  businessSchema("ProfessionalService"),
-  ...data.jsonLd.map((item) => {
+  ...withVisibleFaq(data.jsonLd, data.faq.faqData).map((item) => {
     if (!shareImage) return item;
     if (item["@type"] === "WebPage")
       return {

@@ -35,73 +35,7 @@ export const page: MicrosoftPageData = {
     },
     {
       "@context": "https://schema.org",
-      "@type": "FAQPage",
-      mainEntity: [
-        {
-          "@type": "Question",
-          name: "Is GS IT a Microsoft partner in Dubai?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Yes. GS IT is a Microsoft Solutions Partner in Dubai. We supply Microsoft 365, Microsoft security and Azure subscriptions to UAE businesses, and we plan, migrate, configure and support the environments we deliver."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "Is GS IT a Microsoft Gold Partner?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Microsoft retired its Gold and Silver partner levels in 2022 and replaced them with Solutions Partner designations. GS IT is a Microsoft Solutions Partner, which is how Microsoft recognises partners today."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "Which Microsoft products does GS IT supply?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Microsoft 365 Business, Enterprise and Frontline plans, Microsoft 365 Copilot, Teams, Microsoft Defender, Entra, Intune, Purview and Sentinel, Security Copilot, and Microsoft Azure, including virtual machines, Azure Virtual Desktop, Windows 365, Azure Backup and Site Recovery."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "Which Microsoft 365 plan does our business need?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Under 300 users, the choice is usually Business Standard or Business Premium. Premium adds Defender for Business, Intune and Entra ID P1, so we recommend it when staff work on laptops and phones outside the office. Above 300 users, Microsoft 365 E3, E5 or E7 apply."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "Can you take over Microsoft licences we bought elsewhere?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Yes. We take over the billing and support of existing Microsoft subscriptions, usually at your next renewal date. Users, mailboxes and files stay where they are, so the switch does not affect your team."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "Can you migrate us from Google Workspace or an old Exchange server?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Yes. We migrate mail, calendars, contacts and files from Google Workspace, on-premises Exchange, IMAP mail and other Microsoft 365 tenants. Cutover is planned outside working hours, so your team keeps working."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "Can our Microsoft data stay in the UAE?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Azure lets you place workloads in UAE North in Dubai or UAE Central in Abu Dhabi. For Microsoft 365, where your data is stored depends on your tenant and Microsoft data residency terms. We confirm the options for your organisation during planning."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "Do you support Microsoft tenants you did not set up?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Yes. We audit existing Microsoft 365 and Azure environments, fix security and licensing gaps, and take them into ongoing support."
-          }
-        }
-      ]
+      "@type": "FAQPage"
     },
     {
       "@context": "https://schema.org",
