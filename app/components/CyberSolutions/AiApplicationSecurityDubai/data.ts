@@ -1,12 +1,13 @@
 // Generated word for word from the design handoff (pages/ai-application-security-dubai.html).
 import type { CyberSolutionPage } from "../types";
-import { SITE } from "@/app/components/common/site";
+import { CANONICAL_SITE as LIVE } from "@/app/components/common/site";
 import { contactData, portfolioData } from "@/app/components/common/data";
-import { CLIENT_LOGOS, CONTACTS, CRUMBS, ROBOTS, SITE_NAME, partnerLogo } from "../shared/network-security-shared";
+import { CLIENT_LOGOS, CONTACTS, CRUMBS, ROBOTS, partnerLogo } from "../shared/network-security-shared";
 
 import { BUSINESS_ID } from "@/app/components/common/businessSchema";
 const HERO = "/assets/images/cyber-security/cyber-ai-app-security-hero.webp";
 const QUOTE = "#ai-quote";
+const PAGE_URL = `${LIVE}/ai-application-security-dubai`; // schema addresses on the live domain, as in the SEO handoff
 
 export const aiApplicationSecurity: CyberSolutionPage = {
   slug: "ai-application-security-dubai",
@@ -14,11 +15,12 @@ export const aiApplicationSecurity: CyberSolutionPage = {
     title: "AI Application Security Dubai | AI Firewall | GS IT",
     description: "AI application security in Dubai for chatbots, LLM apps and AI agents. GS IT assesses AI risk, then deploys and tunes guardrails. Get a consultation.",
     robots: ROBOTS,
-    ogSiteName: SITE_NAME,
-    ogLocale: "en_AE",
+    ogSiteName: "GS IT", // og:site_name as in the SEO handoff
+    ogLocale: "en_US",
     ogTitle: "AI Application Security in Dubai: Protect Chatbots, LLM Apps and AI Agents | GS IT",
     ogDescription: "Runtime protection for AI applications in Dubai. GS IT reviews your AI risks, recommends the right AI security platform, then deploys and tunes it.",
-    image: "/assets/images/cyber-security/cyber-ai-app-security-og.jpg",
+    // Share image: page.tsx swaps in the mobile banner (bannerShareImage), with its real size, type and the banner alt
+    image: "/assets/images/cyber-security/cyber-ai-app-security-mob-banner.jpeg",
     imageWidth: 920,
     imageHeight: 765,
     imageAlt: "Security analyst watching network monitoring and security event dashboards on two screens",
@@ -33,7 +35,7 @@ export const aiApplicationSecurity: CyberSolutionPage = {
       "Put AI chatbots, assistants and agents to work without opening a new way in for attackers. GS IT assesses your AI applications in Dubai and the UAE, then deploys and tunes guardrails that can detect and block prompt injection and data leaks.",
    
     buttons: [
-      { text: "Request an AI Security Consultation", href: QUOTE, outline: false },
+      { text: "Request an AI Security Consultation", href: QUOTE, outline: false, hideUrl: true },
       { text: `Call ${contactData.phone}`, href: contactData.phoneHref, outline: true, icon: "Phone" },
     ],
     points: [
@@ -145,7 +147,7 @@ export const aiApplicationSecurity: CyberSolutionPage = {
           ],
           text: ["If you answered yes to any of these, an assessment is a sensible first step."],
           textAfterList: true,
-          button: { text: "Request an assessment", href: QUOTE },
+          button: { text: "Request an assessment", href: QUOTE, hideUrl: true },
         },
         { variant: "light", icon: "Workflow", title: "AI agents & automations", dim: "", text: ["AI that sends emails, updates records or runs tasks"] },
         { variant: "light", icon: "Plug", title: "AI APIs, endpoints & MCP tools", dim: "", text: ["Connections between apps, models and tools"] },
@@ -358,10 +360,10 @@ export const aiApplicationSecurity: CyberSolutionPage = {
               logo: partnerLogo("sophos-logo.svg", "Sophos logo"),
               partner: "Partner",
               title: "Sophos AI Defense",
-              text: { text: "Controls how staff use AI tools. Sophos does not currently sell a dedicated firewall for AI applications you build." },
+              text: { text: "Sophos AI Defense discovers and controls how staff use AI tools, including unapproved ones. It is built for staff AI use, not for AI applications you build." },
               rows: [
-                { label: "Forms", text: "Paid add-on for Sophos EDR, XDR or MDR; Generative AI categories in Sophos Firewall" },
-                { label: "What it protects", text: "Staff use of AI tools: discovers approved and unapproved AI services and applies AI usage policy. Prompt inspection is planned, not yet available" },
+                { label: "Forms", text: "Part of Sophos Fusion, extending Sophos Endpoint, Sophos Firewall, Workspace Protection and MDR; licensing confirmed in your quotation" },
+                { label: "What it protects", text: "Staff use of AI tools: discovers approved and unapproved AI services and applies guardrails to prompts, uploads and other AI interactions" },
                 { label: "Often a fit when", text: "You already run Sophos and need to govern how staff use AI tools", blue: true },
               ],
             },
@@ -412,9 +414,9 @@ export const aiApplicationSecurity: CyberSolutionPage = {
           ],
         },
       ],
-      after: [{ kind: "band", title: "Not sure which brand fits?", buttons: [{ text: "Ask for a recommendation", href: QUOTE }] }],
+      after: [{ kind: "band", title: "Not sure which brand fits?", buttons: [{ text: "Ask for a recommendation", href: QUOTE, hideUrl: true }] }],
     },
-    { id: "client-reviews", type: "reviews", head: { tag: "Client reviews", heading: "Trusted by\n1,500+ Dubai Businesses", highlightLast: 3, subhead: "" } },
+    { id: "client-reviews", type: "reviews", only: ["Likhitha Sudarsanan", "Sreejesh Sasikumar"], head: { tag: "Client reviews", heading: "Trusted by\n1,500+ Dubai Businesses", highlightLast: 3, subhead: "" } },
     {
       id: "why-gs-it",
       type: "overview",
@@ -498,7 +500,7 @@ export const aiApplicationSecurity: CyberSolutionPage = {
         { question: "What is AI application security?", answer: "AI application security protects chatbots, LLM applications and AI agents from threats that target how AI works. It inspects prompts, model responses and agent actions while the application runs. GS IT helps businesses in Dubai assess their AI risks, then choose, deploy and tune the right controls." },
         { question: "What is an AI firewall?", answer: "An AI firewall is a security layer between users, applications and AI models. It reads prompts and responses in context and can detect or block prompt injection, data leaks and unsafe outputs, depending on the product and how it is configured. It is usually software or a cloud service, and it works alongside your network firewall." },
         { question: "What is the difference between AI application security and LLM security?", answer: "LLM security focuses on the language model itself and the prompts it receives. AI application security covers the whole application around the model, including connected data, plugins, APIs and agent actions. AI application security platforms usually include LLM protections such as prompt injection detection, so most businesses address both together." },
-        { question: "Is AI application security the same as a WAF or a network firewall?", answer: "No. A network firewall controls traffic by address, port and application, and a WAF stops web attacks such as SQL injection. Neither understands what a plain-language prompt asks a model to do. AI application security adds that layer, so you still need your firewall and WAF." },
+        { question: "Is AI application security the same as a WAF or a network firewall?", answer: "No. A network firewall controls traffic by address, port and application, and a WAF stops web attacks such as SQL injection. Neither understands what a plain-language prompt asks a model to do. AI application security adds that layer, so you still need your firewall and WAF.", links: [{ text: "network firewall", href: "/next-generation-firewall" }, { text: "WAF", href: "/web-application-firewall-dubai" }] },
         { question: "Do we need an AI firewall if we already have a Fortinet or Cisco firewall?", answer: "Usually yes, if you run AI applications. A Fortinet or Cisco network firewall controls traffic but does not judge what a prompt asks an AI model to do. Both brands sell separate AI security products, FortiAIGate and Cisco AI Defense, designed to work alongside their firewall and security platforms." },
         { question: "What is prompt injection?", answer: "Prompt injection is an attack where someone writes instructions that make an AI model ignore its rules. It can be typed into a chatbot or hidden in a document, email or web page the AI reads. Input checks and limits on what the AI can access help reduce the risk." },
         { question: "Can AI application security stop sensitive company data from being exposed?", answer: "It helps reduce the risk. Data protection rules detect personal and confidential data in prompts and responses, then redact or block it based on your policy. Detection depends on the platform and how rules are tuned, so GS IT tests policies in monitor mode before blocking starts." },
@@ -533,6 +535,7 @@ export const aiApplicationSecurity: CyberSolutionPage = {
       { title: "You receive an itemised proposal", text: "Licensing, setup and support are listed separately." },
     ],
     image: "/assets/images/cyber-security/cyber-ai-app-security-cta.webp",
+    imageAlt: "Server racks behind a glass partition in an IT office, with a person at a monitor in the foreground",
     contacts: CONTACTS,
     formId: "ai-quote",
     formTitle: "Request an AI Security Consultation",
@@ -547,146 +550,76 @@ export const aiApplicationSecurity: CyberSolutionPage = {
     messagePlaceholder: "Customer chatbot on Azure OpenAI with access to our order system. We use FortiGate firewalls.",
     submit: "Request an AI Security Consultation",
   },
+  // Schema from the SEO handoff. ProfessionalService is printed once by the site layout (BUSINESS_ID points to it).
+  // The WebPage and Service images are added by Index.tsx from the share image (the mobile banner), so they follow the banner.
+  // The FAQPage questions are filled from the visible FAQ (solutionJsonLd).
   jsonLd: [
     {
       "@context": "https://schema.org",
-      "@type": "WebPage",
-      "@id": `${SITE}/ai-application-security-dubai#webpage`,
-      url: `${SITE}/ai-application-security-dubai`,
-      name: "AI Application Security Dubai | AI Firewall | GS IT",
-      description: "AI application security in Dubai for chatbots, LLM apps and AI agents. GS IT assesses AI risk, then deploys and tunes guardrails. Get a consultation.",
+      "@type": "WebSite",
+      "@id": `${LIVE}/#website`,
+      url: `${LIVE}/`,
+      name: "GS IT",
       inLanguage: "en",
-      isPartOf: {
-        "@type": "WebSite",
-        "@id": `${SITE}/#website`,
-        url: `${SITE}/`,
-        name: "GS IT",
-        publisher: {
-          "@id": BUSINESS_ID
-        }
-      },
-      publisher: {
-        "@id": BUSINESS_ID
-      },
-      primaryImageOfPage: {
-        "@type": "ImageObject",
-        url: `${SITE}/assets/images/cyber-security/cyber-ai-app-security-og.jpg`,
-        width: 920,
-        height: 765
-      },
-      breadcrumb: {
-        "@id": `${SITE}/ai-application-security-dubai#breadcrumb`
-      },
-      mainEntity: {
-        "@id": `${SITE}/ai-application-security-dubai#service`
-      }
+      publisher: { "@id": BUSINESS_ID },
     },
     {
       "@context": "https://schema.org",
-      "@type": "BreadcrumbList",
-      "@id": `${SITE}/ai-application-security-dubai#breadcrumb`,
-      itemListElement: [
-        {
-          "@type": "ListItem",
-          position: 1,
-          name: "Home",
-          item: `${SITE}/`
-        },
-        {
-          "@type": "ListItem",
-          position: 2,
-          name: "Cybersecurity",
-          item: `${SITE}/cyber-security-solutions-dubai`
-        },
-        {
-          "@type": "ListItem",
-          position: 3,
-          name: "AI Application Security",
-          item: `${SITE}/ai-application-security-dubai`
-        }
-      ]
+      "@type": "WebPage",
+      "@id": `${PAGE_URL}#webpage`,
+      url: PAGE_URL,
+      name: "AI Application Security Dubai | AI Firewall | GS IT",
+      description: "AI application security in Dubai for chatbots, LLM apps and AI agents. GS IT assesses AI risk, then deploys and tunes guardrails. Get a consultation.",
+      inLanguage: "en",
+      isPartOf: { "@id": `${LIVE}/#website` },
+      publisher: { "@id": BUSINESS_ID },
+      breadcrumb: { "@id": `${PAGE_URL}#breadcrumb` },
+      mainEntity: { "@id": `${PAGE_URL}#service` },
     },
     {
       "@context": "https://schema.org",
       "@type": "Service",
-      "@id": `${SITE}/ai-application-security-dubai#service`,
+      "@id": `${PAGE_URL}#service`,
       name: "AI Application Security in Dubai",
       serviceType: "AI application security and AI runtime protection",
       description: "AI security assessment and AI security implementation for chatbots, enterprise AI assistants, generative AI applications and AI agents in Dubai.",
-      url: `${SITE}/ai-application-security-dubai`,
-      provider: {
-        "@id": BUSINESS_ID
-      },
+      url: PAGE_URL,
+      provider: { "@id": BUSINESS_ID },
       areaServed: [
-        {
-          "@type": "City",
-          name: "Dubai",
-          containedInPlace: {
-            "@type": "Country",
-            name: "United Arab Emirates"
-          }
-        },
-        {
-          "@type": "Country",
-          name: "United Arab Emirates"
-        }
+        { "@type": "City", name: "Dubai", containedInPlace: { "@type": "Country", name: "United Arab Emirates" } },
+        { "@type": "Country", name: "United Arab Emirates" },
       ],
-      audience: {
-        "@type": "BusinessAudience",
-        name: "Businesses in Dubai using AI applications"
-      },
+      audience: { "@type": "BusinessAudience", name: "Businesses in Dubai using AI applications" },
       isRelatedTo: [
-        {
-          "@type": "Service",
-          name: "Next-generation firewalls",
-          url: `${SITE}/next-generation-firewall`
-        },
-        {
-          "@type": "Service",
-          name: "Cloud firewalls",
-          url: `${SITE}/cloud-firewall`
-        },
-        {
-          "@type": "Service",
-          name: "Web application firewalls",
-          url: `${SITE}/web-application-firewall-dubai`
-        },
-        {
-          "@type": "Service",
-          name: "Cybersecurity services",
-          url: `${SITE}/cyber-security-solutions-dubai`
-        }
+        { "@type": "Service", name: "Next-generation firewalls", url: `${LIVE}/next-generation-firewall` },
+        { "@type": "Service", name: "Cloud firewalls", url: `${LIVE}/cloud-firewall` },
+        { "@type": "Service", name: "Web application firewalls", url: `${LIVE}/web-application-firewall-dubai` },
+        { "@type": "Service", name: "Cybersecurity services", url: `${LIVE}/cyber-security-solutions-dubai` },
       ],
       hasOfferCatalog: {
         "@type": "OfferCatalog",
         name: "AI application security services",
         itemListElement: [
-          {
-            "@type": "Offer",
-            itemOffered: {
-              "@type": "Service",
-              name: "AI Security Assessment"
-            }
-          },
-          {
-            "@type": "Offer",
-            itemOffered: {
-              "@type": "Service",
-              name: "AI Security Implementation"
-            }
-          }
-        ]
+          { "@type": "Offer", itemOffered: { "@type": "Service", name: "AI Security Assessment" } },
+          { "@type": "Offer", itemOffered: { "@type": "Service", name: "AI Security Implementation" } },
+        ],
       },
-      image: `${SITE}/assets/images/cyber-security/cyber-ai-app-security-og.jpg`
     },
     {
       "@context": "https://schema.org",
       "@type": "FAQPage",
-      "@id": `${SITE}/ai-application-security-dubai#faq`,
-      isPartOf: {
-        "@id": `${SITE}/ai-application-security-dubai#webpage`
-      },
-      mainEntity: []
-    }
+      "@id": `${PAGE_URL}#faq`,
+      isPartOf: { "@id": `${PAGE_URL}#webpage` },
+      mainEntity: [],
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "@id": `${PAGE_URL}#breadcrumb`,
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: `${LIVE}/` },
+        { "@type": "ListItem", position: 2, name: "AI Application Security in Dubai", item: PAGE_URL },
+      ],
+    },
   ],
 };

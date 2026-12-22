@@ -1,7 +1,7 @@
 // Generated word for word from the design handoff (ai49-ganesh-gsit-it-infrastructure-handoff/pages/iot-solutions-dubai.html).
 // The hero and overview illustrations are the handoff's inline SVGs (IotArt.tsx).
 import type { CyberSolutionPage } from "../types";
-import { SITE } from "@/app/components/common/site";
+import { CANONICAL_SITE as LIVE } from "@/app/components/common/site";
 import { contactData, portfolioData } from "@/app/components/common/data";
 import { CONTACTS, ROBOTS } from "../shared/it-infrastructure-shared";
 
@@ -9,11 +9,21 @@ import { BUSINESS_ID } from "@/app/components/common/businessSchema";
 const START = "#enquiry";
 const IMG = "/assets/images/iot-solutions-dubai";
 const SLUG = "iot-services";
-const TITLE = "IoT Smart Building Solutions in Dubai, UAE | GS IT";
+const PAGE_URL = `${LIVE}/${SLUG}`; // schema addresses on the live domain, as in the SEO handoff
+const TITLE = "IoT Solutions in Dubai | Smart Building IoT Company | GS IT";
 const OG_TITLE = "IoT Smart Building Solutions in Dubai | GS IT";
 const DESCRIPTION =
-  "GS IT designs and integrates IoT systems in Dubai that bring HVAC, lighting, access control and fire monitoring onto one connected building platform.";
-const OG_DESCRIPTION = "One connected platform for HVAC, lighting, access control and building data, planned and integrated by GS IT.";
+  "GS IT is an IoT company in Dubai that integrates HVAC, lighting, access control and fire monitoring onto one connected smart building platform.";
+const OG_DESCRIPTION = "One connected platform for HVAC, lighting, access control and building data, planned and integrated by GS IT across Dubai and the UAE.";
+// The six services: shown in #services and listed in the Service schema's offer catalog, so the two always match
+const SERVICES = [
+  { icon: "<path d=\"M14 14.8V5a2 2 0 1 0-4 0v9.8a4 4 0 1 0 4 0z\"/><path d=\"M12 9v7\"/>", title: "HVAC Control & Energy Optimization", text: "Sensors and controls adjust heating and cooling based on real-time occupancy data." },
+  { icon: "<path d=\"M9 18h6M10 21h4\"/><path d=\"M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z\"/>", title: "Lighting Automation", text: "Occupancy and daylight sensors switch lighting zones on or off without manual input." },
+  { icon: "<rect x=\"5\" y=\"11\" width=\"14\" height=\"10\" rx=\"2\"/><path d=\"M8 11V8a4 4 0 0 1 8 0v3\"/><circle cx=\"12\" cy=\"16\" r=\"1.2\"/>", title: "Access Control & Security", text: "Connected readers and credentials manage entry across doors, gates and lifts." },
+  { icon: "<path d=\"M12 3s5 4.5 5 10a5 5 0 0 1-10 0c0-2.5 1.5-4 2.5-5 0 2 1 3 2 3 0-3 .5-5.5.5-8z\"/>", title: "Fire & Safety Monitoring", text: "Fire alarm panels and gas sensors report live status and alerts to one central dashboard." },
+  { icon: "<circle cx=\"9\" cy=\"8\" r=\"3\"/><circle cx=\"17\" cy=\"9\" r=\"2.4\"/><path d=\"M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6M15 14.6c3 0 6 2 6 5.4\"/>", title: "Space Utilization & Analytics", text: "Occupancy counters turn everyday space usage into data for planning decisions." },
+  { icon: "<rect x=\"9\" y=\"9\" width=\"6\" height=\"6\" rx=\"1\"/><path d=\"M12 3v6M12 15v6M3 12h6M15 12h6\"/><circle cx=\"12\" cy=\"3\" r=\"1\"/><circle cx=\"12\" cy=\"21\" r=\"1\"/><circle cx=\"3\" cy=\"12\" r=\"1\"/><circle cx=\"21\" cy=\"12\" r=\"1\"/>", title: "IoT BMS Integration Services", text: "A central platform links isolated subsystems into one actionable dashboard." },
+];
 const HERO_ALT = "Illustration of a multi-floor building whose cooling, lighting, access and fire sensors report to one central dashboard";
 
 export const iotSolutionsDubai: CyberSolutionPage = {
@@ -23,9 +33,10 @@ export const iotSolutionsDubai: CyberSolutionPage = {
     description: DESCRIPTION,
     robots: ROBOTS,
     ogSiteName: "GS IT",
-    ogLocale: "en_US",
+    ogLocale: "en_AE",
     ogTitle: OG_TITLE,
     ogDescription: OG_DESCRIPTION,
+    // Share image: page.tsx swaps in the mobile banner (bannerShareImage), with its real size, type and the banner alt
     image: `${IMG}/iot-solutions-dubai-mob-banner.jpeg`, // share image = mobile banner (was iot-solutions-dubai-og.jpg, 1200 x 630)
     imageWidth: 920,
     imageHeight: 765,
@@ -34,21 +45,21 @@ export const iotSolutionsDubai: CyberSolutionPage = {
     twitterDescription: OG_DESCRIPTION,
   },
   hero: {
-    
-    tag: "IoT solutions Dubai, UAE · Since 2013",
+
+    tag: `IoT solutions Dubai, UAE · since 2013`, // 14+ years (same figure as the hero point below)
     heading: "Scalable IoT Solutions for\nSmart Building Operations",
     highlightLast: 3,
     description:
       "GS IT designs and integrates IoT systems that bring HVAC, lighting and access control onto one connected platform for facilities across Dubai and the UAE.",
     buttons: [
-      { text: "Connect with IoT experts", href: START, outline: false },
-      { text: "Explore our services", href: "#services", outline: true },
+      { text: "Connect with IoT experts", href: START, outline: false, hideUrl: true },
+      { text: "Explore our services", href: "#services", outline: true, hideUrl: true },
     ],
     points: [
       { value: `${portfolioData.years}+ Years`, desc: "Building technology experience in the UAE" },
       { value: "Site-First", desc: "Every project starts with a site walkthrough" },
       { value: "Real-Time Data", desc: "Energy, occupancy & access" },
-      { value: "Multi-Sector", desc: "Facilities across every sector" },
+      { value: "Multi-Sector", desc: "Facilities across many sectors" },
     ],
     // Photo banner (was not shown: the inline building SVG, IotArt.tsx, replaced it; alt was HERO_ALT)
     image: { src: `${IMG}/iot-solutions-dubai-banner.webp`, alt: "Hand tapping a tablet with glowing IoT network icons for Wi-Fi, security, location and devices", width: 1856, height: 765 },
@@ -63,7 +74,7 @@ export const iotSolutionsDubai: CyberSolutionPage = {
         tag: "Overview",
         heading: "Smart Building Automation:\nOptimizing Site Efficiency",
         highlightLast: 3,
-        subhead: "GS IT provides IoT services to facilities in every sector across the UAE, from offices and hotels to hospitals, schools and industrial sites.",
+        subhead: "GS IT is an IoT company in Dubai providing smart building IoT services to facilities across the UAE, from offices, hotels and retail sites to hospitals, schools, government buildings, real estate developments and industrial sites.",
       },
       image: {
         src: `${IMG}/iot-cloud-connected-devices.webp`, // photo (was not shown: the inline diagram, IotArt.tsx, replaced iot-solutions-dubai-og.jpg)
@@ -85,14 +96,7 @@ export const iotSolutionsDubai: CyberSolutionPage = {
         highlightLast: 4,
         subhead: "Centralize essential building services to cut energy waste, streamline routines, and simplify oversight.",
       },
-      items: [
-        { icon: "<path d=\"M14 14.8V5a2 2 0 1 0-4 0v9.8a4 4 0 1 0 4 0z\"/><path d=\"M12 9v7\"/>", title: "HVAC Control & Energy Optimization", text: "Sensors and controls adjust heating and cooling based on real-time occupancy data." },
-        { icon: "<path d=\"M9 18h6M10 21h4\"/><path d=\"M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z\"/>", title: "Lighting Automation", text: "Occupancy and daylight sensors switch lighting zones on or off without manual input." },
-        { icon: "<rect x=\"5\" y=\"11\" width=\"14\" height=\"10\" rx=\"2\"/><path d=\"M8 11V8a4 4 0 0 1 8 0v3\"/><circle cx=\"12\" cy=\"16\" r=\"1.2\"/>", title: "Access Control & Security", text: "Connected readers and credentials manage entry across doors, gates and lifts." },
-        { icon: "<path d=\"M12 3s5 4.5 5 10a5 5 0 0 1-10 0c0-2.5 1.5-4 2.5-5 0 2 1 3 2 3 0-3 .5-5.5.5-8z\"/>", title: "Fire & Safety Monitoring", text: "Fire alarm panels and gas sensors report live status and alerts to one central dashboard." },
-        { icon: "<circle cx=\"9\" cy=\"8\" r=\"3\"/><circle cx=\"17\" cy=\"9\" r=\"2.4\"/><path d=\"M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6M15 14.6c3 0 6 2 6 5.4\"/>", title: "Space Utilization & Analytics", text: "Occupancy counters turn everyday space usage into data for planning decisions." },
-        { icon: "<rect x=\"9\" y=\"9\" width=\"6\" height=\"6\" rx=\"1\"/><path d=\"M12 3v6M12 15v6M3 12h6M15 12h6\"/><circle cx=\"12\" cy=\"3\" r=\"1\"/><circle cx=\"12\" cy=\"21\" r=\"1\"/><circle cx=\"3\" cy=\"12\" r=\"1\"/><circle cx=\"21\" cy=\"12\" r=\"1\"/>", title: "IoT BMS Integration Services", text: "A central platform links isolated subsystems into one actionable dashboard." }
-      ],
+      items: SERVICES,
     },
     {
       id: "signs",
@@ -202,14 +206,14 @@ export const iotSolutionsDubai: CyberSolutionPage = {
       items: [
         { question: "Can IoT sensors be added to a building without replacing the existing BMS?", answer: "Yes, most legacy BMS setups can stay in place. Protocol gateways let IoT devices communicate with BACnet- or Modbus-based controllers already installed. This keeps BMS and IoT working together without a full system replacement." },
         { question: "How long does a typical smart building IoT solutions project take?", answer: "Timelines vary by building size and system count. A single floor with HVAC and lighting automation often takes two to three weeks from design to testing. Larger projects that add fire safety monitoring and access control can extend to a few months." },
-        { question: "Does adding IoT sensors create new cybersecurity risks?", answer: "It can if devices are added without planning. In IoT-based smart buildings, sensor and controller traffic is placed on a separate network segment away from general office systems. This limits exposure and keeps sensor data isolated from other business systems." },
+        { question: "Does adding IoT sensors create new cybersecurity risks?", answer: "It can if devices are added without planning. In IoT-based smart buildings, sensor and controller traffic is placed on a separate network segment away from general office systems. This limits exposure and keeps sensor data isolated from other business systems.", links: [{ text: "a separate network segment", href: "/switching-and-routing-solutions" }] },
         { question: "Who owns the data collected by an IoT building management system?", answer: "The building owner retains ownership of all data collected. GS IT sets up the platform and access, but sensor readings and analytics remain the client’s property. Ownership and export options are confirmed in the project agreement before work begins." },
         { question: "Can occupancy sensors work with an existing access control system?", answer: "In most cases, yes. Occupancy sensors can feed data into an existing access control platform through a shared integration layer. With both systems connected, IoT for building management can base decisions such as cooling and lighting on who is actually in the building." },
         { question: "Is there any downtime during installation of IoT devices?", answer: "Short, planned interruptions are sometimes needed for wiring or panel work. Most sensor and gateway installations happen without shutting down HVAC or access systems entirely. Any required downtime is scheduled outside business hours where possible." },
         { question: "What is the difference between a BMS and an IoT based building management system?", answer: "A traditional BMS controls existing equipment through wired panels and local logic. An IoT based building management system adds wireless sensors, cloud dashboards, and remote access on top of that base. The two work together instead of replacing each other." },
         { question: "Can IoT systems integrate with access control hardware from different manufacturers?", answer: "Integration depends on whether the hardware supports open protocols or an API. Many access control panels support standard protocols that allow IoT integrated automated building systems to read status and alerts. Older proprietary panels sometimes need an additional gateway." },
         { question: "How is space utilization data collected without using cameras?", answer: "Passive infrared and desk or door sensors track occupancy without recording images. Counts and patterns are logged instead of video footage. This approach suits offices that want usage data while keeping privacy concerns to a minimum." },
-        { question: "Is ongoing monitoring included after an IoT system is installed?", answer: "Standard installation projects include testing and a handover period only. Continuous monitoring and support are available separately under an AMC arrangement. Businesses that want ongoing oversight can add that coverage after go-live." }
+        { question: "Is ongoing monitoring included after an IoT system is installed?", answer: "Standard installation projects include testing and a handover period only. Continuous monitoring and support are available separately under an AMC arrangement. Businesses that want ongoing oversight can add that coverage after go-live.", links: [{ text: "an AMC arrangement", href: "/it-amc-dubai" }] }
       ],
     },
   ],
@@ -255,126 +259,84 @@ export const iotSolutionsDubai: CyberSolutionPage = {
     engineer: "IoT specialist",
     submit: "Submit request",
   },
+  // Schema from the SEO handoff. The GS IT ProfessionalService block is printed once by the shared layout (businessRef),
+  // the WebPage image is filled in from the mobile banner by Index.tsx, and the FAQPage answers come from the visible FAQ.
   jsonLd: [
     {
       "@context": "https://schema.org",
       "@type": "WebPage",
-      "@id": `${SITE}/iot-services#webpage`,
-      "url": `${SITE}/iot-services`,
-      "name": "IoT Smart Building Solutions in Dubai, UAE | GS IT",
-      "description": "GS IT designs and integrates IoT systems in Dubai that bring HVAC, lighting, access control and fire monitoring onto one connected building platform.",
-      "inLanguage": "en",
-      "isPartOf": {
+      "@id": `${PAGE_URL}#webpage`,
+      url: PAGE_URL,
+      name: TITLE,
+      description: DESCRIPTION,
+      inLanguage: "en",
+      isPartOf: {
         "@type": "WebSite",
-        "@id": `${SITE}/#website`,
-        "url": `${SITE}/`,
-        "name": "GS IT",
-        "publisher": {
-          "@id": BUSINESS_ID
-        }
+        "@id": `${LIVE}/#website`,
+        url: `${LIVE}/`,
+        name: "GS IT",
+        publisher: { "@id": BUSINESS_ID },
       },
-      "publisher": {
-        "@id": BUSINESS_ID
-      },
-      "about": {
-        "@id": `${SITE}/iot-services#service`
-      },
-      "breadcrumb": {
-        "@id": `${SITE}/iot-services#breadcrumb`
-      },
-      "mainEntity": {
-        "@id": `${SITE}/iot-services#service`
-      },
-      "primaryImageOfPage": {
-        "@type": "ImageObject",
-        "@id": `${SITE}/iot-services#primaryimage`,
-        "url": `${SITE}/assets/images/iot-solutions-dubai/iot-solutions-dubai-mob-banner.jpeg`,
-        "width": 920,
-        "height": 765,
-        "caption": "Hand tapping a tablet with glowing IoT network icons for Wi-Fi, security, location and devices"
-      }
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "BreadcrumbList",
-      "@id": `${SITE}/iot-services#breadcrumb`,
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Home",
-          "item": `${SITE}/`
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "IT Infrastructure",
-          "item": `${SITE}/it-infrastructure`
-        },
-        {
-          "@type": "ListItem",
-          "position": 3,
-          "name": "IoT Solutions",
-          "item": `${SITE}/iot-services`
-        }
-      ]
+      publisher: { "@id": BUSINESS_ID },
+      about: { "@id": `${PAGE_URL}#service` },
+      mainEntity: { "@id": `${PAGE_URL}#service` },
+      breadcrumb: { "@id": `${PAGE_URL}#breadcrumb` },
+      // primaryImageOfPage: added by Index.tsx from the mobile banner (url, real size, banner alt as caption)
     },
     {
       "@context": "https://schema.org",
       "@type": "Service",
-      "@id": `${SITE}/iot-services#service`,
-      "name": "IoT Smart Building Solutions",
-      "serviceType": "IoT smart building integration and building management",
-      "description": "GS IT designs and integrates IoT systems in Dubai that bring HVAC, lighting, access control and fire monitoring onto one connected building platform.",
-      "url": `${SITE}/iot-services`,
-      "image": `${SITE}/assets/images/iot-solutions-dubai/iot-solutions-dubai-mob-banner.jpeg`,
-      "mainEntityOfPage": {
-        "@id": `${SITE}/iot-services#webpage`
-      },
-      "provider": {
-        "@id": BUSINESS_ID
-      },
-      "areaServed": [
-        {
-          "@type": "City",
-          "name": "Dubai"
-        },
-        {
-          "@type": "Country",
-          "name": "United Arab Emirates"
-        }
+      "@id": `${PAGE_URL}#service`,
+      name: "IoT Smart Building Solutions in Dubai",
+      serviceType: [
+        "IoT smart building integration",
+        "Building management system integration",
+        "HVAC and energy optimization",
+        "Lighting automation",
+        "Fire and safety monitoring",
+        "Space utilization analytics",
       ],
-      "isRelatedTo": [
-        {
-          "@type": "Service",
-          "name": "Structured Cabling",
-          "url": `${SITE}/structured-cabling-company`
-        },
-        {
-          "@type": "Service",
-          "name": "Switching & Routing",
-          "url": `${SITE}/switching-and-routing-solutions`
-        },
-        {
-          "@type": "Service",
-          "name": "Managed Wi-Fi Solutions",
-          "url": `${SITE}/managed-wifi-solutions-dubai`
-        },
-        {
-          "@type": "Service",
-          "name": "Access Control Systems",
-          "url": `${SITE}/access-control-systems`
-        }
-      ]
+      description: DESCRIPTION,
+      url: PAGE_URL,
+      image: { "@id": `${PAGE_URL}#primaryimage` },
+      mainEntityOfPage: { "@id": `${PAGE_URL}#webpage` },
+      provider: { "@id": BUSINESS_ID },
+      areaServed: [
+        { "@type": "City", name: "Dubai" },
+        { "@type": "Country", name: "United Arab Emirates" },
+      ],
+      audience: {
+        "@type": "BusinessAudience",
+        audienceType: "Facility owners and operators of offices, hotels, hospitals, schools and industrial sites in Dubai and the UAE",
+      },
+      hasOfferCatalog: {
+        "@type": "OfferCatalog",
+        name: "IoT Smart Building Services",
+        // The six services shown in #services
+        itemListElement: SERVICES.map((x) => ({ "@type": "Offer", itemOffered: { "@type": "Service", name: x.title, description: x.text } })),
+      },
+      isRelatedTo: [
+        { "@type": "Service", name: "Structured Cabling", url: `${LIVE}/structured-cabling-company` },
+        { "@type": "Service", name: "Switching & Routing", url: `${LIVE}/switching-and-routing-solutions` },
+        { "@type": "Service", name: "Managed Wi-Fi Solutions", url: `${LIVE}/managed-wifi-solutions-dubai` },
+        { "@type": "Service", name: "Access Control Systems", url: `${LIVE}/access-control-systems` },
+      ],
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "@id": `${PAGE_URL}#breadcrumb`,
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: `${LIVE}/` },
+        { "@type": "ListItem", position: 2, name: "IoT Smart Building Solutions", item: PAGE_URL },
+      ],
     },
     {
       "@context": "https://schema.org",
       "@type": "FAQPage",
-      "@id": `${SITE}/iot-services#faq`,
-      "isPartOf": {
-        "@id": `${SITE}/iot-services#webpage`
-      },
-      "mainEntity": []
-    }
+      "@id": `${PAGE_URL}#faq`,
+      isPartOf: { "@id": `${PAGE_URL}#webpage` },
+      mainEntity: [], // filled from the visible FAQ (solutionJsonLd)
+    },
   ],
 };
