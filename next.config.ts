@@ -110,10 +110,10 @@ const nextConfig: NextConfig = {
         ["/av-solutions", "/audio-video-solutions"],
 
         // Old home and villa Wi-Fi pages: replaced by the large home Wi-Fi page (large home Wi-Fi handoff, Dec 2026)
-        ["/villa-wifi-solutions", "/large-home-wi-fi-solutions"],
-        ["/home-wifi", "/large-home-wi-fi-solutions"],
-        ["/home-wifi-solutions", "/large-home-wi-fi-solutions"],
-        ["/villa-wifi", "/large-home-wi-fi-solutions"],
+        
+        ["/home-wifi", "/villa-wifi-solutions"],
+        ["/home-wifi-solutions", "/villa-wifi-solutions"],
+        ["/villa-wifi", "/villa-wifi-solutions"],
         ["/interactive-display-for-schools", "/interactive-display-for-education"],
 
         // Page slug renames (slug update sheet, Dec 2026): old slug → new slug
@@ -121,7 +121,7 @@ const nextConfig: NextConfig = {
         ["/av-installation-integration", "/av-installation-and-integration"],
         ["/boardroom-av", "/boardroom-av-solutions"],
         ["/cable-rearrangement", "/cable-rearrangement-issue-fixing-and-maintenance"],
-        ["/campus-wi-fi-solutions", "/campus-wifi-solutions"],
+        ["/campus-wi-fi-solutions", "/enterprise-wifi-solutions"],
         ["/cloud-solutions", "/cloud-and-ai-solutions"],
         ["/digital-kiosk-solutions", "/digital-kiosks"],
         ["/fiber-optic-splicing", "/optic-fiber-splicing"],
