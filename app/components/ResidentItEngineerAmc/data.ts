@@ -4,14 +4,17 @@ export const bannerData = {
   tag: "Resident IT Engineer · AMC · Dubai · UAE",
   heading: "Resident {{IT Engineer AMC in Dubai}}",
   highlightLast: 3,
-  description: "GS IT places a qualified, dedicated engineer at your office to manage daily IT support, preventive maintenance, and hands on infrastructure tasks.",
+  description:
+    "GS IT places a qualified, dedicated engineer at your office to manage daily IT support, preventive maintenance, and hands-on infrastructure tasks.",
   backgroundImage: "/assets/images/resident-it-engineer/banner.jpeg",
-  mobbanner: "/assets/images/resident-it-engineer/mob-banner.jpg",
+  mobbanner: "/assets/images/resident-it-engineer/resident-it-hero.webp",
+  backgroundImageAlt:
+    "Office employees working at their computers, supported by a resident IT engineer from GS IT",
   points: [
     { value: `${portfolioData.years}+ Years`, desc: "Serving UAE" },
     { value: "Ticket Ownership", desc: "End to end" },
-    { value: 'Specialist', desc: "Escalation" },
-    { value: "Zero Response", desc: "Delay" }
+    { value: "Specialist", desc: "Escalation" },
+    { value: "Onsite", desc: "Every business day" },
   ],
   buttons: [
     {
@@ -19,8 +22,8 @@ export const bannerData = {
       icon: "/assets/images/icons/fullarrow.svg",
       bgButton: "bg-primary",
       dark: true,
-      href: "/",
-    }, 
+      href: "/contact-it-services-dubai",
+    },
   ],
 };
 
@@ -55,7 +58,7 @@ export const knowwhenData = {
     {
       icon: "Layers",
       title: "Growing IT Workload",
-      description: "IT problems can quickly disrupt employees, meetings, operations, or customer-facing services.",
+      description: "Your IT workload has grown beyond what remote support and occasional site visits can handle efficiently.",
       href: "#",
       featured: true,
     },
@@ -119,7 +122,7 @@ export const whyChooseUsData = {
       description: "Central IT and L2 / L3 specialists step in the moment an issue outgrows onsite L1 support.",
     },
     {
-      title: "Guaranteed Continuity",
+      title: "Managed Continuity",
       description: "Leave, sickness, and replacement are ours to manage. A single person is never a single point of failure.",
     },
     {
@@ -138,13 +141,14 @@ export const whyChooseUsData = {
 }
 export const recomData = {
   backgroundImage: "/assets/images/resident-it-engineer/ctabanner.jpeg",
-  mobbanner: "/assets/images/resident-it-engineer/mob-ctabanner.jpg",
+  mobbanner: "/assets/images/resident-it-engineer/resident-it-cta-mbl.webp",
   tag: "",
   heading: "Give your business an onsite IT \n expert with a full support team \n behind them.",
   highlightLast: 16,
   description: "Tell us about your environment and business days. We will scope the right resident engineer and get them onsite, backed by the full team from day one.",
 
   cta: "Get a consultation ",
+  ctaHref: "/contact-it-services-dubai",
 };
 
 
@@ -154,11 +158,11 @@ export const partnersData = {
   highlightLast: 4,
 };
 export const logoData = [
-  { src: "/assets/images/itamc/pdt1.svg", alt: "Partner 2" },
-  { src: "/assets/images/itamc/pdt3.svg", alt: "Partner 3" },
-  { src: "/assets/images/itamc/pdt5.svg", alt: "Partner 5" },
-  { src: "/assets/images/itamc/pdt4.svg", alt: "Partner 4" },
-  { src: "/assets/images/itamc/pdt2.svg", alt: "Partner 1" },
+  { src: "/assets/images/itamc/pdt1.svg", alt: "Acronis Service Provider" },
+  { src: "/assets/images/itamc/pdt3.svg", alt: "Dell Technologies Partner" },
+  { src: "/assets/images/itamc/pdt5.svg", alt: "Microsoft Partner" },
+  { src: "/assets/images/itamc/pdt4.svg", alt: "Sophos MSP Partner" },
+  { src: "/assets/images/itamc/pdt2.svg", alt: "Huawei Enterprise Partner, Authorized" },
 ];
 
 export const parnerpoints = [
@@ -202,7 +206,7 @@ export const faqHeaderData = {
     answer: "An onsite IT support engineer troubleshoots hardware, software, networks, connectivity, devices, and user issues while performing maintenance and infrastructure support.",
   },
   {
-    question: "Do GS IT provide onsite IT support in Dubai?",
+    question: "Does GS IT provide onsite IT support in Dubai?",
     answer: "Yes. GS IT provides onsite IT support in Dubai through dedicated onsite IT engineers who work from your premises and are backed by GS IT's technical specialists when additional expertise is required.",
   },
   {
@@ -212,6 +216,7 @@ export const faqHeaderData = {
   {
     question: "What systems can an onsite IT engineer support?",
     answer: "Our engineers support computers, servers, networks, Wi-Fi, meeting room technology, peripherals, operating systems, and other workplace IT infrastructure.",
+    links: [{ text: "meeting room technology", href: "/meeting-room-solutions" }],
   },
   {
     question: "Can an onsite engineer work with our internal IT team?",
@@ -220,6 +225,10 @@ export const faqHeaderData = {
   {
     question: "How do I choose the right onsite IT support model?",
     answer: "Choose based on your workload, location, business hours, response requirements, and whether you need resident, scheduled, or on-demand onsite support.",
+    links: [
+      { text: "scheduled", href: "/it-amc-dubai" },
+      { text: "on-demand onsite support", href: "/oncall-it-support-dubai" },
+    ],
   },
   {
     question: "Can an IT onsite engineer support multiple locations?",
@@ -234,22 +243,23 @@ export const faqHeaderData = {
     answer: "After assessing your requirements, GS IT prepares access, documentation, responsibilities, contacts, and site information before transitioning the engineer into active service.",
   },
 ],
-}; 
- 
+};
+
 export const overviewData = {
   backgroundImage: "/assets/images/resident-it-engineer/main.jpeg",
-  mobbanner: "/assets/images/resident-it-engineer/mob-main.jpg",
+  mobbanner: "/assets/images/resident-it-engineer/resident-it-support.webp",
   tag: "Resident IT Support",
   heading: "When IT Breaks, {{The Day Stops}} ",
   highlightLast: 3,
   description: [`Most IT problems stay invisible until they cost you a working day, whether it's an email outage, a frozen boardroom, or a laptop that will not boot before a client meeting. When your only option is a remote ticket in a queue, small issues turn into lost hours.`,
-    `A resident IT engineer closes that gap by being in the room before the queue forms, and by knowing your environment well enough to fix it fast.`],
+    `A resident IT engineer closes that gap by being in the room before the queue forms, and by knowing your environment well enough to fix it fast.`,
+    `A resident IT engineer AMC is a support contract in which GS IT places a dedicated engineer at your premises, while employment, leave cover and specialist escalation stay with GS IT.`],
   button: {
     title: "Contact us",
-    link: "#",
+    link: "/contact-it-services-dubai",
   }
 };
- 
+
 export const sixFeaturesGridData = {
   tag: "Day to Day ",
   heading: "What Our \n IT Engineer Delivers",
@@ -258,32 +268,32 @@ export const sixFeaturesGridData = {
     "End to end onsite support across users and infrastructure, preventive checks, audits, and advisory. Delivered by the engineer, backed by the central team.",
 
   image: "/assets/images/resident-it-engineer/main2.jpeg",
-  imageAlt: "Remote support team assisting customers",
+  imageAlt: "GS IT engineer working on a laptop alongside a colleague at the client's office",
   leftItems: [
     {
-       
+
       title: "End-to-end User & \n Infra Support",
       description: "Complete support for user-side and infrastructure-side issues, onsite and hands-on.",
     },
-    { 
+    {
       title: "Preventive \n Checks",
       description: "Backup, antivirus, and firewall checks with notifications, so problems surface early.",
     },
-    { 
+    {
       title: "Central IT & L2 / L3 Escalation",
       description: "Coordination with the central team the moment a problem needs specialist depth.",
     },
   ],
   rightItems: [
-    { 
+    {
       title: "Infrastructure \n Setup & Upkeep",
       description: "Maintenance of your current infrastructure and IT peripherals, kept running day to day.",
     },
-    { 
+    {
       title: "IT Audit, Inventory &\n  Asset Labelling",
       description: "Complete IT auditing, inventory register, and asset tagging you can rely on.",
     },
-    { 
+    {
       title: "Consultation & \n Awareness",
       description: "Backup, security, DR and BC advisory, plus user awareness sessions for your team.",
     },
@@ -294,31 +304,35 @@ export const sixFeaturesGridData = {
   heading: "One Partner. \n Every Layer of Your IT.",
   highlightLast: 5 ,
   subhead:
-    "Most providers cover core IT, leaving you to coordinate multiple vendors. We manage IT, AV, ELV, cloud, and security through one accountable partner, backed by in-house specialists supporting your onsite engineer. Your dedicated engineer is one person but never working alone. GS IT is available for escalation, implementation, and advisory support.",
+    "Most providers cover core IT, leaving you to coordinate multiple vendors. We manage IT, AV, ELV, cloud, and security through one accountable partner, backed by in-house specialists supporting your onsite engineer. Your dedicated engineer is one person, but never works alone. GS IT is available for escalation, implementation, and advisory support.",
  items: [
   {
     type: "card",
     label: "Core",
     title: "Managed IT",
     description: "Helpdesk, ticket ownership, and day-to-day operations.",
+    href: "/it-services-dubai",
   },
   {
     type: "card",
     label: "L3",
     title: "Networks & Infrastructure",
     description: "Servers, networks, and infrastructure specialists.",
+    href: "/it-infrastructure",
   },
   {
     type: "card",
     label: "Platforms",
     title: "Cloud",
     description: "Cloud platforms, migration, and managed operations.",
+    href: "/cloud-and-ai-solutions",
   },
   {
     type: "card",
     label: "Security",
     title: "Cyber Security",
     description: "Security checks, compliance guidance, and escalation.",
+    href: "/cyber-security-solutions-dubai",
   },
   {
     type: "card",
@@ -329,8 +343,9 @@ export const sixFeaturesGridData = {
   {
     type: "card",
     label: "AV",
-    title: "AV & workplace",
+    title: "AV & Workplace",
     description: "Video conferencing and meeting room support.",
+    href: "/audio-video-solutions",
   },
 ],
 };
@@ -360,6 +375,6 @@ export const supportLayerData = {
       label: "STEP 04 · REPORT ",
       title: "Back to your POC ",
       description: "Resolution notes and reporting to your point of contact. ",
-    }, 
+    },
   ],
 };

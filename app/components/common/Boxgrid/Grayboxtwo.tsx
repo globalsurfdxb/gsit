@@ -2,6 +2,8 @@
 
 import IconBox from "@/app/components/common/IconBox";
 import LucideIcon from "@/app/components/common/LucideIcon";
+import Link from "next/link";
+import { ArrowRight } from "lucide-react";
 
 export interface itemtype {
   type: string;
@@ -22,9 +24,19 @@ export interface ITArchitectureData {
   
 }
 
-export default function Grayboxtwo({ item ,bgColor="bg-[linear-gradient(256.69deg,#F6F6F6_-142.56%,#FFFFFF_108.03%)]"}: { item: itemtype ,bgColor?:string;}) {
-  return (
-    <div className={`rounded-2xl p-4 md:p-6 ${bgColor} flex flex-col justify-between min-h-[250px] md:min-h-[280px] xl:min-h-[300px]`}>
+// linkCard (opt-in): a card with an href becomes a link, with a hover shadow and an arrow top right
+export default function Grayboxtwo({ item ,bgColor="bg-[linear-gradient(256.69deg,#F6F6F6_-142.56%,#FFFFFF_108.03%)]", linkCard = false}: { item: itemtype ,bgColor?:string; linkCard?: boolean}) {
+  const isLink = linkCard && !!item.href;
+  const base = `rounded-2xl p-4 md:p-6 ${bgColor} flex flex-col justify-between min-h-[250px] md:min-h-[280px] xl:min-h-[300px]`;
+
+  const content = (
+    <>
+      {isLink && (
+        <span aria-hidden="true" className="absolute top-4 right-4 md:top-6 md:right-6 grid size-10 lg:size-12 place-items-center text-primary">
+          {/* On hover the arrow moves out toward its point (up and right) */}
+          <ArrowRight strokeWidth={1.5} className="size-6 lg:size-8 -rotate-45 transition-transform duration-300 ease-out group-hover:translate-x-2 group-hover:-translate-y-2" />
+        </span>
+      )}
       <div>
         {item.icon && (
           <IconBox
@@ -58,6 +70,14 @@ export default function Grayboxtwo({ item ,bgColor="bg-[linear-gradient(256.69de
           <p className="text-18 text-textgray mt-2 xl:mt-4">{item.description}</p>
         )}
       </div>
-    </div>
+    </>
+  );
+
+  return isLink ? (
+    <Link href={item.href as string} className={`${base} group relative transition-shadow duration-300 hover:shadow-[0px_8px_20px_0px_#114A9F14]`}>
+      {content}
+    </Link>
+  ) : (
+    <div className={base}>{content}</div>
   );
 }

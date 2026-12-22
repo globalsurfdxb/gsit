@@ -32,6 +32,7 @@ interface ITArchitectureOverviewProps {
   subtitleClass?: string;
   cardType?: string; 
   bgColor?:string;
+  linkCards?: boolean; // opt-in: cards with an href become links (hover shadow + arrow)
 }
 
 export default function ITArchitectureOverview({
@@ -39,7 +40,8 @@ export default function ITArchitectureOverview({
   subtitleClass,
   variant,
   cardType,
-  bgColor
+  bgColor,
+  linkCards = false
 }: ITArchitectureOverviewProps) {
   return (
     <section className="bg-white rounded-2xl py-82">
@@ -57,7 +59,7 @@ export default function ITArchitectureOverview({
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 lg:gap-7.5 mt-52">
           {data.items.map((item, i) => (
-            <OverviewCell key={i} item={item} cardType={cardType} bgColor={bgColor} />
+            <OverviewCell key={i} item={item} cardType={cardType} bgColor={bgColor} linkCard={linkCards} />
           ))}
         </div>
       </div>
@@ -68,11 +70,13 @@ export default function ITArchitectureOverview({
 function OverviewCell({
   item,
   cardType,
-  bgColor
+  bgColor,
+  linkCard = false
 }: {
   item: itemtype;
   cardType?: string;
   bgColor?:string;
+  linkCard?: boolean;
 }) {
   if (item.image) {
     return (
@@ -116,6 +120,6 @@ function OverviewCell({
 //     <Graybox item={item} />
 //   );
   return (
-    <Grayboxtwo item={item}  bgColor={bgColor}/>
+    <Grayboxtwo item={item}  bgColor={bgColor} linkCard={linkCard}/>
   );
 }
