@@ -46,7 +46,7 @@ export default function ServiceTabs({ id, data, variant, subtitleClass }: Props)
           <div
             role="tablist"
             aria-label="Cybersecurity service categories"
-            className="-mx-4 flex gap-2 overflow-x-auto px-4 pb-1.5 [scrollbar-width:none] snap-x snap-mandatory min-[1100px]:sticky min-[1100px]:top-6 min-[1100px]:mx-0 min-[1100px]:flex-col min-[1100px]:overflow-visible min-[1100px]:px-0 min-[1100px]:pb-0 [&::-webkit-scrollbar]:hidden"
+            className="-me-4 flex gap-2 overflow-x-auto px-4 pb-1.5 [scrollbar-width:none] snap-x snap-mandatory min-[1100px]:sticky min-[1100px]:top-6 min-[1100px]:mx-0 min-[1100px]:flex-col min-[1100px]:overflow-visible min-[1100px]:px-0 min-[1100px]:pb-0 [&::-webkit-scrollbar]:hidden"
           >
             {data.categories.map((c, i) => {
               const on = i === active;
