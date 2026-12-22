@@ -23,17 +23,23 @@ const Index = () => {
       <BannerMain bannerData={BannerFormItem} descstyle="max-w-[56ch]" desktopOverlay />
       <TrustedBy TrustedbyData={TrustedbyData} />
       <OfficeSetupSection data={officeSetupData} variant={'subtitle'} />
-      <ServicesGridSection data={servicesGridData} variant={'default'} subtitleClass="lg:max-w-[38ch] xl:max-w-[53ch]"/>
+      {/* Banner "Explore our solutions" scrolls here */}
+      <div id="solutions" className="scroll-mt-4">
+        <ServicesGridSection data={servicesGridData} variant={'default'} subtitleClass="lg:max-w-[38ch] xl:max-w-[53ch]"/>
+      </div>
       <BusinessEnvironmentsSection
         data={businessEnvironmentsData}
         variant={'subtitle'}
         subtitleClass="max-w-[133ch]"
       />
-      <DeliveryProcessSection
-        data={deliveryProcessData}
-        variant={'subtitle'}
-        subtitleClass="max-w-[133ch]"
-      /> 
+      {/* Banner "See How We Deliver" scrolls here */}
+      <div id="how-we-work" className="scroll-mt-4">
+        <DeliveryProcessSection
+          data={deliveryProcessData}
+          variant={'subtitle'}
+          subtitleClass="max-w-[133ch]"
+        />
+      </div>
       <WhyGsitDeliversSection
         data={whyGsitDeliversData}
         variant={'subtitle'}

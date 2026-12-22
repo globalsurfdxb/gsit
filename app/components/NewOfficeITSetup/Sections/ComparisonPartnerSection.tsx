@@ -20,7 +20,7 @@ export interface ComparisonPartnerData {
     badge: string;
   };
   rows: PartnerRow[];
-  footer: string; // wrap highlighted text in {{ }}
+  footer?: string; // wrap highlighted text in {{ }}; leave out for no closing line
 }
 
 interface ComparisonPartnerProps {
@@ -125,9 +125,11 @@ export default function ComparisonPartnerSection({
           })}
         </div>
 
-        <p className="  border-t border-[#D3D3D3] pt-4 text-18 text-paragraph  ">
-          {renderFooter(data.footer)}
-        </p>
+        {data.footer && (
+          <p className="  border-t border-[#D3D3D3] pt-4 text-18 text-paragraph  ">
+            {renderFooter(data.footer)}
+          </p>
+        )}
       </div>
     </section>
   );
