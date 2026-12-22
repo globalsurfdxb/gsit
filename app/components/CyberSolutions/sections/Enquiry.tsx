@@ -83,7 +83,8 @@ export const enquiry = (page: CyberSolutionPage): EnquiryTabsData => {
     tag: c.tag,
     heading: c.heading,
     highlightLast: 0,
-    steps: [],
+    // Optional numbered lines under the text (e.g. what to share on the large home Wi-Fi page); a step without text is a plain line
+    steps: c.steps?.map((x) => (x.text ? x : x.title)) ?? [],
     note: "",
     dark: {
       bg: DARK, // same navy gradient as the WhyLead card

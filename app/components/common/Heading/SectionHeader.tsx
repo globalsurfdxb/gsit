@@ -96,6 +96,7 @@ interface SectionHeaderProps {
   subtitleTextClass?: string;
   highlightColorClass?: string;
   className?: string;
+  subheadNode?: React.ReactNode; // shown in place of the side subhead text, e.g. <FaqContact />
 }
 
 export default function SectionHeader({
@@ -103,6 +104,7 @@ export default function SectionHeader({
   variant = "default",
   className,
   subtitleTextClass,
+  subheadNode,
   ...overrides
 }: SectionHeaderProps) {
   const config = { ...variants[variant], ...overrides };
@@ -143,12 +145,20 @@ export default function SectionHeader({
             className={`text-18 text-paragraph xl:text-right ${mwClass}`}
             style={sideMwStyle}
           >
-            {data.subhead}
+            {subheadNode ?? data.subhead}
           </p>
         )}
       </div>
 
-      {config.subtitle && data.subhead && (
+      {config.subtitle && subheadNode && (
+        <p
+          className={`text-paragraph text-18   mt-4 lg:mt-6.5 ${mwClass} ${subtitleTextClass}`}
+          style={mwStyle}
+        >
+          {subheadNode}
+        </p>
+      )}
+      {config.subtitle && !subheadNode && data.subhead && (
         <p
           className={`text-paragraph text-18   mt-4 lg:mt-6.5 ${mwClass} ${subtitleTextClass}`}
           style={mwStyle}

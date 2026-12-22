@@ -60,10 +60,10 @@ export const CASE_WORDS: string[] = [
   "NPU", "IOPS", "NTFS", "OS", "VM", "VMware", "vSphere", "ESXi", "Hyper-V", "XenServer", "AHV", "AWS", "vWAN",
   "ExpressRoute", "SQL", "MySQL", "MariaDB", "SAP", "HANA", "RHEL", "CentOS", "SDK", "API", "UI", "URL", "XML",
   "PDF", "cPanel", "IMAP", "PST", "SoC", "IBM", "AMD", "HP", "LG", "USB", "USB-A", "USB-B", "USB-C", "Type-A", "Type-B",
-  "Type-C", "PnP", "GB", "TB", "MB", "SIM", "TOPS", "ARM",
+  "Type-C", "PnP", "GB", "TB", "MB", "SIM", "TOPS", "ARM", "VPS",
 
   // Units (letters only; numbers stay with them: "5 GHz", "48 dB")
-  "GHz", "MHz", "kHz", "dB", "dBA", "dBi", "kV", "kW", "mA", "mAh", "Hz", "VAC", "RH", "Wh",
+  "GHz", "MHz", "kHz", "dB", "dBA", "dBi", "dBm", "kV", "kW", "mA", "mAh", "Hz", "VAC", "RH", "Wh",
 
   // Operating systems and software
   "macOS", "iOS", "IOS", "ChromeOS", "webOS", "RoomOS", "CollabOS", "HarmonyOS", "VideoOS", "iPhone", "iPad",

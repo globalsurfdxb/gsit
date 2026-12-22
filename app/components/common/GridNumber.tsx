@@ -25,20 +25,23 @@ interface BannerProps {
   data: cddata;  
   variant: "default" | "defaultBorder" | "subtitle" |"subtitleBorder"; 
   subtitleClass?:string;  
+  children?: React.ReactNode; // blocks under the steps, e.g. notes or a call-to-action band
+  id?: string;
    
  
 }
 
 
  
-export default function GridNumber({ data, gridclass, boxheight,variant,subtitleClass, plain }: BannerProps ) { 
+export default function GridNumber({ data, gridclass, boxheight,variant,subtitleClass, plain, children, id }: BannerProps ) { 
   return (
-    <section className="bg-white py-82 rounded-2xl"> 
+    <section id={id} className="bg-white py-82 rounded-2xl scroll-mt-8"> 
       <div className="container ">
          <SectionHeader data={data} variant={variant}    subtitleClass={subtitleClass} />  
          <div className="pt2 lg:pt-[24px]"> 
            <GridwithNumber data={data.data} gridclass={gridclass} boxheight={boxheight} plain={plain} />
          </div>
+         {children}
       </div>
     </section>
   );

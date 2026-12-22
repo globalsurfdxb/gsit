@@ -1,10 +1,10 @@
-import { portfolioData } from "@/app/components/common/data";
+import { FOUNDED_YEAR, portfolioData } from "@/app/components/common/data";
 // Mobile banner, imported so its size is known at build time: it is also the page's og:image / twitter:image (see page.tsx)
 import bannerMobImage from "@/public/assets/images/cybersecurity/bannermob3.jpeg";
 export { bannerMobImage };
 
 export const bannerData = {
-  tag: "Cybersecurity Solutions in Dubai & UAE · Since 2013",
+  tag: `Cybersecurity Solutions in Dubai & UAE · Since ${FOUNDED_YEAR}`,
   heading: "Cybersecurity Services in \n Dubai for Growing Businesses",
   highlightLast: 4,
   description: "Stay ahead of threats with GS IT. As a trusted cybersecurity solutions provider, we secure your UAE business with reliable services customized to your specific risk profiles.",

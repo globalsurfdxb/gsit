@@ -489,7 +489,8 @@ export const aiApplicationSecurity: CyberSolutionPage = {
         tag: "FAQs",
         heading: "AI Application Security\nQuestions",
         highlightLast: 1,
-        subhead: `Can’t find your question? Call ${contactData.phone} or email hello@gs-it.ae.`,
+        subhead: "",
+        contact: true,
       },
       left: 8,
       items: [

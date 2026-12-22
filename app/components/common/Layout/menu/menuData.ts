@@ -112,7 +112,7 @@ export const solutionsMenu = {
             { label: "Azure Cloud", href: "/azure-cloud-solutions" },
             { label: "Cloud Migration", href: "/cloud-migration" },
             { label: "Desktop as a Service", href: "/desktop-as-a-service" },
-            { label: "Web Hosting" },
+            { label: "Web Hosting", href: "/web-hosting" },
           ],
         },
       ],

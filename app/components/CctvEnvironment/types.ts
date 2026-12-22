@@ -280,6 +280,6 @@ export interface EnvPageData {
   banner: FeatureItem;
   clients?: boolean | string[]; // show the "Our clients" logo strip under the hero (all logos, or only these alts)
   sections: EnvSection[];
-  faq: { tag: string; heading: string; highlightLast: number; subhead: string; faqData: { question: string; answer: string }[] };
+  faq: { tag: string; heading: string; highlightLast: number; subhead: string; contact?: boolean; faqData: { question: string; answer: string }[] };
   consult: ConsultData;
 }
