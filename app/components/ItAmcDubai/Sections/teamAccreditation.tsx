@@ -12,7 +12,7 @@ import {
   type LucideIcon,
 } from "lucide-react";
 import SectionHeader from "../../common/Heading/SectionHeader";
-import LucideIconByName from "@/app/components/common/LucideIcon";
+import IconRoleGrid from "@/app/components/common/Sections/IconRoleGrid";
 
 export interface TeamMemberRole {
   id: string;
@@ -181,47 +181,7 @@ export const TeamAccreditationSection: React.FC<
         />
 
         {/* Team roles */}
-        {teams.length > 0 && (
-        <ul className={`grid grid-cols-2 gap-x-3 md:gap-x-4 lg:gap-x-6 gap-y-3 md:gap-y-6 sm:grid-cols-2 ${columns === 3 ? "lg:grid-cols-3" : "lg:grid-cols-4"} xl:gap-y-[42px] pt-52`}>
-          {teams.map((role) => {
-            const Icon = ICON_MAP[role.id];
-            return (
-              <li key={role.id} className="py-1 sm:p-4 lg:p-6">
-                <div className="mb-4 lg:mb-6 flex h-[40px] w-[40px] lg:h-[58px] lg:w-[58px] items-center justify-center rounded-[8px] bg-[#F4F6FB] text-primary shadow-[0_2px_8px_rgba(17,74,159,0.06)] md:mb-[55px]">
-                  {role.icon && !role.icon.startsWith("/") ? (
-                    <LucideIconByName name={role.icon} strokeWidth={1.4} className="h-8 w-8" />
-                  ) : role.icon ? (
-                    <Image
-                      src={role.icon}
-                      alt=""
-                      aria-hidden="true"
-                      width={32}
-                      height={32}
-                      className="h-8 w-8"
-                    />
-                  ) : (
-                    Icon && (
-                      <Icon
-                        aria-hidden="true"
-                        strokeWidth={1.4}
-                        className="h-8 w-8"
-                      />
-                    )
-                  )}
-                </div>
-
-                <h3 className="mb-2 md:3 text-24-medium tracking-[-0.03em] text-primary md:mb-4">
-                  {role.title}
-                </h3>
-                <p
-                  className="m-0 max-w-[339px] text-18 leading-[1.444] text-paragraph"
-                  dangerouslySetInnerHTML={{ __html: role.description }}
-                />
-              </li>
-            );
-          })}
-        </ul>
-        )}
+        <IconRoleGrid items={teams} columns={columns} fallbackIcons={ICON_MAP} />
 
         {/* Key accreditation */}
         <div className="mt-52 p-4 lg:p-6 rounded-[16x] bg-[#FDFDFD]  ">
