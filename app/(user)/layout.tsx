@@ -7,6 +7,7 @@ import "../globals.css";
 import PopupHost from "@/app/components/common/popup/PopupHost";
 import ScrollToTop from "../components/common/Layout/ScrollToTop";
 import { siteRobots } from "@/app/components/common/site";
+import BusinessJsonLd from "@/app/components/common/BusinessJsonLd";
 const geistSans = Geist({
   variable: "--font-geist-sans",
   subsets: ["latin"],
@@ -34,7 +35,9 @@ export default function RootLayout({
       lang="en"
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
-      <body className="min-h-full    " style={{ backgroundColor: '#F6F4F2' }}> 
+      <body className="min-h-full    " style={{ backgroundColor: '#F6F4F2' }}>
+          {/* GS IT ProfessionalService schema, once per page (not on blogs, Contact Us or store pages) */}
+          <BusinessJsonLd />
           <LenisProvider>
             {/* Locked (inert) while the enquiry popup is open; PopupHost stays outside it */}
             <div id="site-content">

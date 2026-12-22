@@ -32,49 +32,7 @@ export const page: MicrosoftPageData = {
     },
     {
       "@context": "https://schema.org",
-      "@type": "FAQPage",
-      mainEntity: [
-        {
-          "@type": "Question",
-          name: "Can Microsoft Defender replace our current antivirus?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Usually yes, on Business Premium or Microsoft 365 E3 or E5. Defender covers antivirus, detection and response on Windows, Mac and mobile. We run it alongside your current tool during the pilot, then remove the old agent so the two do not conflict."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "What is the difference between Defender for Business and Defender for Endpoint?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Defender for Business is built for companies up to 300 users, with simpler setup and detection and response included. Defender for Endpoint is the enterprise version, with Plan 1 in Microsoft 365 E3 and Plan 2, including threat hunting, in E5."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "What is Microsoft Defender XDR?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Defender XDR is the platform that joins signals from Defender for Endpoint, Office 365, Identity and Cloud Apps into single incidents in the Defender portal. It was previously called Microsoft 365 Defender."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "Does Defender protect servers?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Yes. Windows and Linux servers are protected through Defender for Servers in Defender for Cloud, or through the Defender for Business servers add-on for smaller companies. Servers on-premises connect through Azure Arc."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "Can GS IT monitor our Defender alerts?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Yes. We configure alerting and respond to critical issues for clients on a GS IT AMC contract, with a 10-minute remote response. Round-the-clock monitoring of your Microsoft security alerts is available on a GS IT managed service plan."
-          }
-        }
-      ]
+      "@type": "FAQPage"
     },
     {
       "@context": "https://schema.org",

@@ -3,8 +3,8 @@ import { portfolioData, portfolioFormatted } from "@/app/components/common/data"
 import type { MicrosoftPageData } from "../types";
 import { businessRef } from "@/app/components/common/businessSchema";
 
-// Schema from the SEO handoff. The ProfessionalService block comes from common/businessSchema.ts, and the
-// WebPage / Service image is the share image (mobile banner), both added in app/(user)/microsoft-copilot/page.tsx
+// Schema from the SEO handoff. The ProfessionalService block is printed by the shared layout (common/BusinessJsonLd.tsx). The
+// WebPage / Service image is the share image (mobile banner), added in app/(user)/microsoft-copilot/page.tsx
 const URL = "https://www.gs-it.ae/microsoft-copilot";
 const areaServed = [
   { "@type": "City", name: "Dubai" },
@@ -81,74 +81,7 @@ export const page: MicrosoftPageData = {
       "@type": "FAQPage",
       "@id": `${URL}#faq`,
       url: URL,
-      isPartOf: { "@id": `${URL}#webpage` },
-      // Typed by hand: keep in step with the visible FAQ below
-      mainEntity: [
-        {
-          "@type": "Question",
-          name: "What is the difference between Copilot Chat and Microsoft 365 Copilot?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Copilot Chat is included at no extra cost with eligible Microsoft 365 plans and answers from the web and from the file a user has open. The Microsoft 365 Copilot license adds answers grounded in your mail, files, meetings and chats, Copilot in Teams meetings, and the Researcher and Analyst agents."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "Which Microsoft 365 plans can use Copilot?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Copilot Chat works with eligible Microsoft 365 business and enterprise plans. The full Copilot license is added to plans such as Business Standard, Business Premium, Microsoft 365 E3 and E5. Business plans can also buy Copilot Business, and Microsoft 365 E7 includes Copilot."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "Can Copilot see files a user is not allowed to open?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "No. Copilot only uses content the signed-in user already has permission to open. That is why permissions matter: if a sensitive file is shared too widely, Copilot can surface it to anyone it is shared with. We find and fix this before rollout."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "Is our data used to train Microsoft's AI models?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "No. Copilot Chat and Microsoft 365 Copilot run under enterprise data protection. Prompts and responses stay within the Microsoft 365 service boundary and are not used to train the foundation models."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "Can Copilot data be processed inside the UAE?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Microsoft has committed to processing Microsoft 365 Copilot interactions in its Dubai and Abu Dhabi data centers for qualified UAE organizations. We check whether your organization qualifies and what is available for your tenant during the readiness check."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "Is Microsoft 365 Copilot the same as Security Copilot?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "No. Microsoft 365 Copilot helps everyone with documents, email and meetings. Security Copilot helps security teams investigate threats in Defender, Entra, Intune and Purview, and is included with Microsoft 365 E5 and E7."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "Is Microsoft 365 Copilot suitable for small businesses?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Yes. Businesses with fewer than 300 users can start with Copilot Chat at no extra cost, then add Copilot Business to Business Basic, Standard or Premium for the roles that write, analyze or meet the most. GS IT checks your plan and permissions first, so a small rollout is safe from day one."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "Can Copilot work with our third-party business apps?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Yes, through Copilot connectors and agents, which bring content from other business systems into Copilot within the permissions you set. We confirm which connectors suit your tenant during the readiness check."
-          }
-        }
-      ]
+      isPartOf: { "@id": `${URL}#webpage` }
     },
     {
       "@context": "https://schema.org",
@@ -177,7 +110,7 @@ export const page: MicrosoftPageData = {
     }
   ],
   heroPhoto: true, // full-width photo banner (was a framed illustration)
-  heroOverlay: true, // white fade on the left, behind the copy
+  heroNoFade: true, // no white fade over the banner photo
   hero: {
     tag: "Microsoft Copilot AI",
     heading: "Microsoft 365 Copilot in Dubai\nset up safely, used every day",

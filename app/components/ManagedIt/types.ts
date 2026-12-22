@@ -127,6 +127,7 @@ export interface ManagedItPage {
     image: Img; // desktop background
     mobileImage: Img;
     tabletImage?: string; // optional photo for 768–1279px, behind a white fade
+    noFade?: boolean; // opt-in: no white fade layer over the desktop photo
   };
   trustedBy: { src: string; alt: string }[];
   trustedBySmall?: boolean; // shorter logos, centred in their slots

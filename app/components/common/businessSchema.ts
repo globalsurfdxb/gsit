@@ -93,6 +93,55 @@ export const businessNode = (type: BusinessType = "LocalBusiness", { withRating 
   ...extra,
 });
 
+/**
+ * The site-wide GS IT ProfessionalService block. The shared layout prints it once on every page as its own
+ * JSON-LD script (BusinessJsonLd), so pages don't add it to their own schema; they point at it with businessRef.
+ */
+export const professionalServiceSchema = {
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "@id": BUSINESS_ID,
+  name: "GS IT",
+  legalName: "Global Surf IT Infrastructure",
+  alternateName: "GS IT (Global Surf IT Infrastructure)",
+  url: `${CANONICAL_SITE}/`,
+  logo: { "@type": "ImageObject", url: `${SITE}/assets/images/logo.svg`, width: 200, height: 61 },
+  image: `${SITE}/assets/images/logo.svg`,
+  telephone: contactData.phone,
+  email: contactData.email,
+  address: {
+    "@type": "PostalAddress",
+    streetAddress: "901, SIT Tower, Dubai Silicon Oasis",
+    addressLocality: "Dubai",
+    addressRegion: "Dubai",
+    postalCode: "13653",
+    addressCountry: "AE",
+  },
+  geo: { "@type": "GeoCoordinates", latitude: 25.117789, longitude: 55.390675 },
+  openingHoursSpecification: [
+    {
+      "@type": "OpeningHoursSpecification",
+      dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+      opens: "08:30",
+      closes: "17:30",
+    },
+  ],
+  areaServed: [
+    { "@type": "City", name: "Dubai" },
+    { "@type": "Country", name: "United Arab Emirates" },
+  ],
+  sameAs: [
+    "https://x.com/gsituae",
+    "https://www.facebook.com/gsituae/",
+    "https://www.linkedin.com/company/gsituae/",
+    "https://www.instagram.com/gsituae/",
+    "https://www.youtube.com/channel/UCu6xx446e6CV8QnIcLX-Ewg",
+  ],
+};
+
+// Pages that don't get the site-wide ProfessionalService block: blogs, Contact Us, and the store / product pages
+export const BUSINESS_SCHEMA_EXCLUDED = ["/blogs", "/contact-it-services-dubai", "/store"];
+
 /** The business entity as a standalone JSON-LD item (with "@context"), for pages that print an array of items. */
 export const businessSchema = (type: BusinessType = "LocalBusiness", options: Options = {}) => ({
   "@context": "https://schema.org",

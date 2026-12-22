@@ -1,10 +1,10 @@
 import type { Metadata } from "next";
-import { contactData } from "@/app/components/common/data";
 import { SITE, canonicalUrl, siteRobots } from "@/app/components/common/site";
 import type { EnvPageData } from "./types";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
 
-// Metadata and JSON-LD (ProfessionalService, WebPage, BreadcrumbList, Service with OfferCatalog, FAQPage) for a CCTV environment page
+import { BUSINESS_ID } from "@/app/components/common/businessSchema";
+// Metadata and JSON-LD (WebPage, BreadcrumbList, Service with OfferCatalog, FAQPage) for a CCTV environment page
 
 export function envMetadata(data: EnvPageData): Metadata {
   const { seo } = data;
@@ -23,27 +23,9 @@ export function envMetadata(data: EnvPageData): Metadata {
 export function envJsonLd(data: EnvPageData) {
   const { seo, service } = data;
   const url = `${SITE}${data.slug}`;
-  const orgId = `${SITE}/#organization`;
+  const orgId = BUSINESS_ID;
   const image = `${SITE}${seo.image}`;
   return [
-    {
-      "@context": "https://schema.org",
-      "@type": "ProfessionalService",
-      "@id": orgId,
-      name: "GS IT",
-      legalName: "Global Surf IT Infrastructure",
-      url: `${SITE}/`,
-      telephone: contactData.phone,
-      email: contactData.email,
-      address: {
-        "@type": "PostalAddress",
-        streetAddress: "901, SIT Tower, Dubai Silicon Oasis",
-        addressLocality: "Dubai",
-        addressRegion: "Dubai",
-        postalCode: "13653",
-        addressCountry: "AE",
-      },
-    },
     {
       "@context": "https://schema.org",
       "@type": "WebPage",

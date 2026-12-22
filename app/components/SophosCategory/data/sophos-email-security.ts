@@ -48,73 +48,7 @@ const data: Omit<SophosCategoryData, "enquiry"> = {
     },
     {
       "@context": "https://schema.org",
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Does Sophos Email work with Microsoft 365 and Google Workspace?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. Sophos Email integrates directly with Microsoft 365 and Google Workspace. With Microsoft 365, administrators can also quarantine suspicious messages before or after delivery from inside Sophos Fusion."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How does Sophos Email Plus differ from Sophos Email?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Sophos Email Plus includes everything in Sophos Email, including Phish Threat, and adds enhanced message handling and the DMARC Manager add-on to help you reach DMARC conformance and protect your domain from spoofing."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Is Sophos Phish Threat included with Sophos Email?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. Both Sophos Email and Sophos Email Plus include Sophos Phish Threat, which runs realistic phishing simulations and interactive training, with reports that show who clicked and how awareness improves over time."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can Sophos Email encrypt sensitive messages?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. Data loss prevention and content control policies detect sensitive information and encrypt it automatically. The optional Portal Encryption add-on gives recipients a branded web portal to read and reply securely, even when they have no encryption tools of their own."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can we add DMARC Manager without moving to Email Plus?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Sophos lists a DMARC Manager add-on for Sophos Email, and Email Plus includes it. DMARC Manager automates report analysis, shows how your domains authenticate and guides you toward DMARC conformance so attackers find it harder to spoof your brand."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Will Sophos work alongside our existing email filter?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Sophos Email Monitoring System is designed for that case. It sits next to Microsoft 365, Google Workspace or another email security product, detects threats they miss and feeds email telemetry into Sophos MDR and XDR."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How does Sophos Email connect with Sophos MDR and XDR?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Email detections flow into Sophos MDR and XDR, giving analysts the context to contain active threats and remediate quickly. Synchronized Security also links mailbox and endpoint data, which helps spot compromised accounts sooner."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How do analysts rate Sophos Email?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Sophos was named a Visionary in the 2026 Gartner Magic Quadrant for Email Security and a Customers' Choice in 2026 Gartner Peer Insights. KuppingerCole rated Sophos Email an Overall Leader in 2025, and it holds a consistent SPAM+ result in VBSpam testing."
-          }
-        }
-      ]
+      "@type": "FAQPage"
     },
     {
       "@context": "https://schema.org",

@@ -1,8 +1,9 @@
 // Generated word for word from the design handoff (ai-46 ganesh gsit-managed-it-handoff/pages/it-outsourcing-dubai.html).
 import type { ManagedItPage } from "@/app/components/ManagedIt/types";
 import { SITE } from "@/app/components/common/site";
-import { contactData, portfolioData, portfolioFormatted } from "@/app/components/common/data";
+import { portfolioData, portfolioFormatted } from "@/app/components/common/data";
 
+import { BUSINESS_ID } from "@/app/components/common/businessSchema";
 const IMG = "/assets/images/it-outsourcing-dubai";
 const PATH = "/it-outsourcing-dubai";
 const TITLE = "IT Outsourcing Services in Dubai | GS IT";
@@ -884,69 +885,12 @@ export const itOutsourcingDubai: ManagedItPage = {
   jsonLd: [
     {
       "@context": "https://schema.org",
-      "@type": "ProfessionalService",
-      "@id": `${SITE}/#organization`,
-      name: "GS IT",
-      legalName: "Global Surf IT Infrastructure",
-      alternateName: "GS IT (Global Surf IT Infrastructure)",
-      slogan: "One Partner. Every Layer of Your IT.",
-      description:
-        "GS IT (Global Surf IT Infrastructure) is a Dubai-based provider of IT, AV, ELV and security solutions and managed services for businesses across the UAE.",
-      url: `${SITE}/`,
-      logo: {
-        "@type": "ImageObject",
-        "@id": `${SITE}/#logo`,
-        url: `${SITE}/assets/images/logo.svg`,
-        contentUrl: `${SITE}/assets/images/logo.svg`,
-        width: 200,
-        height: 61,
-        caption: "GS IT",
-      },
-      image: { "@id": `${SITE}/#logo` },
-      telephone: contactData.phone,
-      email: "hello@gs-it.ae",
-      address: {
-        "@type": "PostalAddress",
-        streetAddress: "901, SIT Tower, Dubai Silicon Oasis",
-        postOfficeBoxNumber: "13653",
-        addressLocality: "Dubai",
-        addressRegion: "Dubai",
-        addressCountry: "AE",
-      },
-      geo: {
-        "@type": "GeoCoordinates",
-        latitude: 25.117789,
-        longitude: 55.390675,
-      },
-      hasMap:
-        "https://www.google.com/maps/place/GS+IT/@25.117789,55.390675,15z/data=!4m6!3m5!1s0x3e5f5cde90620b7d:0xa24385ca7c1fab07!8m2!3d25.1177885!4d55.3906747",
-      openingHoursSpecification: [
-        {
-          "@type": "OpeningHoursSpecification",
-          dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
-          opens: "08:30",
-          closes: "17:30",
-        },
-      ],
-      areaServed: [
-        { "@type": "City", name: "Dubai" },
-        { "@type": "Country", name: "United Arab Emirates" },
-      ],
-      sameAs: [
-        "https://x.com/gsituae",
-        "https://www.facebook.com/gsituae/",
-        "https://www.linkedin.com/company/gsituae/",
-        "https://www.youtube.com/channel/UCu6xx446e6CV8QnIcLX-Ewg",
-      ],
-    },
-    {
-      "@context": "https://schema.org",
       "@type": "WebSite",
       "@id": `${SITE}/#website`,
       url: `${SITE}/`,
       name: "GS IT",
       inLanguage: "en-US",
-      publisher: { "@id": `${SITE}/#organization` },
+      publisher: { "@id": BUSINESS_ID },
     },
     {
       "@context": "https://schema.org",
@@ -957,7 +901,7 @@ export const itOutsourcingDubai: ManagedItPage = {
       description: DESCRIPTION,
       inLanguage: "en-US",
       isPartOf: { "@id": `${SITE}/#website` },
-      publisher: { "@id": `${SITE}/#organization` },
+      publisher: { "@id": BUSINESS_ID },
       about: { "@id": `${SITE}${PATH}#service` },
       mainEntity: { "@id": `${SITE}${PATH}#service` },
       breadcrumb: { "@id": `${SITE}${PATH}#breadcrumb` },
@@ -1008,7 +952,7 @@ export const itOutsourcingDubai: ManagedItPage = {
       url: `${SITE}${PATH}`,
       image: { "@id": `${SITE}${PATH}#primaryimage` },
       mainEntityOfPage: { "@id": `${SITE}${PATH}#webpage` },
-      provider: { "@id": `${SITE}/#organization` },
+      provider: { "@id": BUSINESS_ID },
       areaServed: [
         { "@type": "City", name: "Dubai" },
         { "@type": "Country", name: "United Arab Emirates" },

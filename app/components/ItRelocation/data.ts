@@ -2,7 +2,7 @@
 import type { ManagedItPage } from "@/app/components/ManagedIt/types";
 import { SITE, CANONICAL_SITE } from "@/app/components/common/site";
 import { portfolioData, portfolioFormatted } from "@/app/components/common/data";
-import { businessSchema, businessRef } from "@/app/components/common/businessSchema";
+import { businessRef } from "@/app/components/common/businessSchema";
 
 const IMG = "/assets/images/it-relocation";
 const ENG = "/assets/images/itamc/engineers";
@@ -67,6 +67,7 @@ export const itRelocation: ManagedItPage = {
     ],
     image: { ...HERO, alt: HERO_ALT },
     mobileImage: { ...HERO_MOBILE, alt: HERO_ALT },
+    noFade: true, // no white overlay over the banner photo
   },
   trustedBy: [
     {
@@ -875,7 +876,6 @@ export const itRelocation: ManagedItPage = {
     },
   ],
   jsonLd: [
-    businessSchema("ProfessionalService"),
     {
       "@context": "https://schema.org",
       "@type": "WebSite",

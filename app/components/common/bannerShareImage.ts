@@ -15,12 +15,24 @@ type BannerImages = {
   backgroundImageAlt?: string;
 };
 
+// Local preview: under `next dev` the share image points to the dev server itself (http://localhost:3000/...),
+// so an Open Graph preview extension shows the image from your local files before it is deployed.
+// Production builds never run this and keep the SITE address.
+async function shareImageOrigin() {
+  if (process.env.NODE_ENV !== "development") return SITE;
+  const { headers } = await import("next/headers");
+  const h = await headers();
+  const host = h.get("x-forwarded-host") ?? h.get("host");
+  if (!host) return SITE;
+  return `${h.get("x-forwarded-proto") ?? "http"}://${host}`;
+}
+
 export async function bannerShareImage(banner: BannerImages) {
   const src = banner.mobbanner || banner.backgroundImage;
   if (!src) return undefined;
   const { width, height, format } = await sharp(path.join(/* turbopackIgnore: true */ process.cwd(), "public", src)).metadata();
   return {
-    url: `${SITE}${src}`,
+    url: `${await shareImageOrigin()}${src}`,
     type: `image/${format}`,
     width: width as number,
     height: height as number,

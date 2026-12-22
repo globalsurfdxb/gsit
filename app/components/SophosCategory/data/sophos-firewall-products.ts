@@ -180,73 +180,7 @@ const data: Omit<SophosCategoryData, "enquiry"> = {
     },
     {
       "@context": "https://schema.org",
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Which Sophos XGS model suits a small office?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "The XGS desktop range covers most small offices and branches. Size by threat protection throughput, which reflects speed with security features on. During a site assessment we check your user count, internet line and remote access needs before recommending a model."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Do Sophos desktop firewalls include Wi-Fi?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "The XGS 88w, 108w, 118w and 128w include dual-band Wi-Fi 6 with two external antennas. The XGS 138 has no Wi-Fi option. For larger floors or several rooms, cloud-managed AP6 access points give wider coverage and more capacity."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can a Sophos firewall manage AP6 access points?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No. AP6 access points are managed in Sophos Fusion or one at a time through their local web interface. Sophos Fusion also manages your XGS firewall, so firewall, switches and Wi-Fi are still managed from one cloud console."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What does Sophos NDR add to a firewall?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Sophos NDR watches network traffic with AI behavioral analytics and IDS/IPS inspection to find threats on devices that cannot run an agent, such as IoT or legacy systems. It runs in passive or inline mode and is managed through Sophos Fusion."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Do Sophos XGS firewalls support a 5G backup link?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes, on selected desktop models. The XGS 118, 128 and 138 have an expansion bay that takes an optional 5G module. It can act as a redundant cellular connection if your fixed line drops, or serve as the main uplink through 5G fixed wireless access."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Which XGS appliances include redundant power?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "The XGS 5580 ships with a second internal power supply, and every 2U model has two hot-swap internal supplies. A second supply is optional on the XGS 108, 118, 128 and 138 and on the other 1U models, in internal or external form depending on the unit."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How do the x80 models differ from other 1U appliances?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "The XGS 2380, 3380, 4580 and 5580 use 2.5 GE copper ports and field-replaceable SSDs, so a failed drive can be swapped without returning the appliance. The 3380, 4580 and 5580 also add 25 GE SFP28 fiber ports for faster uplinks."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How are the throughput figures on this page measured?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Sophos tests with Keysight-Ixia BreakingPoint tools under ideal conditions. Threat protection throughput is measured with firewall, IPS, application control and malware prevention all enabled on enterprise traffic, which makes it the most realistic figure for sizing. Real-world speed varies with your traffic mix."
-          }
-        }
-      ]
+      "@type": "FAQPage"
     },
     {
       "@context": "https://schema.org",
