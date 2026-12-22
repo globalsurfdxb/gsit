@@ -287,7 +287,7 @@ export const whygsData = {
 
 export const recomData = {
     backgroundImage: "/assets/images/wireless-presetation/cta.jpeg",
-  mobbanner: "/assets/images/wireless-presetation/mobcta.jpg",
+  mobbanner: "/assets/images/wireless-presetation/mobcta-cropped.jpg",
   tag: "Get Started",
   heading: "Ready for Hassle-Free Wireless \n Boardroom Casting?",
     highlightLast: 7,
