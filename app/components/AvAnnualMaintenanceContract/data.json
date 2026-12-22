@@ -652,6 +652,7 @@
       },
       "button": {
         "text": "Planning a new project? See AV installation & integration",
+        "shortText": "AV Installation",
         "href": "/av-installation-and-integration"
       }
     }

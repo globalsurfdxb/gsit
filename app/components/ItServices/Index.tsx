@@ -6,7 +6,7 @@ import WhyGSIT from "../common/IconbgCardGrid";
 import TrustedBy from "./Sections/TrustedBy";
 import Testimonials from "../common/Testimonials";
 import { testimonialsData } from "@/app/components/common/data";
-import { faqHeaderData, bannerData, SectionHeaderData, whygsData, rightFitData, businessFitData, diffData, differenceData, ctabannermData, partnersData, logoData, clientsHeaderData, industriesData } from "./data";
+import { faqHeaderData, bannerData, SectionHeaderData, whygsData, rightFitData, businessFitData, diffData, differenceData, ctabannermData, partnersData, logoData, clientsHeaderData, industriesData, testimonialsHeader } from "./data";
 import IndustriesWeServe from '@/app/components/common/IndustriesWeServe';
 import ClientPartner from "@/app/components/common/PartnersSlider";
 
@@ -35,7 +35,7 @@ const Index = () => {
       <GsitDifference data={diffData} variant={'subtitleBorder'} />
       <WhyGSIT sectionData={whygsData} titlebrake={'hidden'} variant={'default'} subtitleClass='lg:max-w-[30ch] xl:max-w-[57ch]' myclass="3xl:mt-8 3xl:mb-4.5" classheight="min-h-[196px] lg:min-h-[269px]" />
        
-      <Testimonials data={testimonialsData.review} header={testimonialsData.Header} />
+      <Testimonials data={testimonialsData.review} header={testimonialsHeader} />
       <IndustriesWeServe data={industriesData} variant={'subtitle'} />
       <TechPartners headerData={partnersData} logo={logoData} variant={'sidesubmenu'} border={true} />
       <CtaBanner data={ctabannermData} descclass="max-w-[58ch]" sectionspace="pt-[391px] pb-4 md:py-82 2xl:py-[100px]  3xl:pt-[231px] 3xl:pb-[164px]" />

@@ -19,7 +19,7 @@ export interface CoverageTabsData {
   subhead: string;
   tabs: CoverageTab[];
   equipment?: { title: string; text: string; items: string[] }; // tinted band listing the equipment covered
-  note?: { strong: string; text: string; button?: { text: string; href: string } }; // scope band at the bottom
+  note?: { strong: string; text: string; button?: { text: string; shortText?: string; href: string } }; // scope band at the bottom
 }
 
 interface Props {
@@ -137,7 +137,9 @@ export default function CoverageTabs({ data, variant, subtitleClass }: Props) {
               <b className="font-medium text-primary">{data.note.strong}</b> {data.note.text}
             </p>
             {data.note.button && (
-              <CustomButton text={data.note.button.text} icon="ArrowRight" bgButton="bg-primary" dark href={data.note.button.href} className="shrink-0" />
+              <div className="w-full lg:w-auto lg:shrink-0">
+                <CustomButton text={data.note.button.text} shortText={data.note.button.shortText} icon="ArrowRight" bgButton="bg-primary" dark href={data.note.button.href} className="shrink-0" />
+              </div>
             )}
           </div>
         )}
