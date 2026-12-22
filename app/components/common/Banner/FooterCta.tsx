@@ -29,9 +29,10 @@ interface ctaProps {
   descclass?:string;
   mobileBgSize?: string; // phones: background-size of the photo (default "100% auto")
   sectionspace?:string;
+  mobileFadeRatio?: string; // phones, opt-in: width/height of the mobile photo (e.g. "1433/1098"); fades its bottom edge into the white below
 }
 
-export default function FooterCta({ data,descclass ,sectionspace="", mobileBgSize = "100% auto" }: ctaProps) {  
+export default function FooterCta({ data,descclass ,sectionspace="", mobileBgSize = "100% auto", mobileFadeRatio }: ctaProps) {
   
    const [isMobile, setIsMobile] = useState(false);
 
@@ -66,6 +67,13 @@ export default function FooterCta({ data,descclass ,sectionspace="", mobileBgSiz
        
      <div className="md:hidden absolute rounded-2xl bottom-[-1px] h-[70%] w-full bg-[linear-gradient(0deg,#fff_0%,#ffffffc7_50.61%,#ffffffc9_39.61%,#fff0_88.38%)]"
      ></div>
+      {/* Phones, opt-in: fade the bottom of the photo into the white below it */}
+      {mobileFadeRatio && (
+        <div
+          className="md:hidden absolute top-0 left-0 w-full box-content pb-1.5 bg-linear-to-b from-transparent from-55% to-white to-92%"
+          style={{ aspectRatio: mobileFadeRatio }}
+        />
+      )}
       <div className="container relative z-[1] rounded-2xl">
         <div className="" >
           <div className={`${sectionspace} py-52 relative w-fit`}>

@@ -31,9 +31,10 @@ interface WhatWeOfferProps {
   maxw?:string;
   mobileFit?: boolean; // phones: photo across the top at full width (not zoomed to cover the section), white below
   headingAs?: "h1" | "h2"; // tag of the heading (default h1)
+  mobileFadeRatio?: string; // phones, opt-in: width/height of the mobile photo (e.g. "1535/1024"); fades its bottom edge into the white below
 }
 
-export default function BannerDesc({ data, spacey="py-82 2xl:py-[152px]",maxw="max-w-[61ch]", mobileFit = false, headingAs = "h1" }: WhatWeOfferProps) {
+export default function BannerDesc({ data, spacey="py-82 2xl:py-[152px]",maxw="max-w-[61ch]", mobileFit = false, headingAs = "h1", mobileFadeRatio }: WhatWeOfferProps) {
  
  
 
@@ -69,7 +70,14 @@ export default function BannerDesc({ data, spacey="py-82 2xl:py-[152px]",maxw="m
 
          <div className="hidden rounded-2xl md:block 3xl:hidden -left-13 md:left-0 absolute inset-0 md:max-w-[90%] 2xl:max-w-[75%] 3xl:max-w-[1222px] bg-[linear-gradient(270.05deg,rgba(227,226,228,0)_0.04%,rgba(255,255,255,0.8)_23.62%,#FFFFFF_55.84%,#FFFFFF_93.96%)]  " />
           <div className="md:hidden absolute rounded-2xl bottom-[-1px] h-[70%] w-full bg-[linear-gradient(0deg,#fff_0%,#ffffffc7_50.61%,#ffffffc9_39.61%,#fff0_88.38%)]"
-     ></div>  
+     ></div>
+      {/* Phones, opt-in: fade the bottom of the photo into the white below it */}
+      {mobileFadeRatio && (
+        <div
+          className="md:hidden absolute top-0 left-0 w-full box-content pb-1.5 bg-linear-to-b from-transparent from-55% to-white to-92%"
+          style={{ aspectRatio: mobileFadeRatio }}
+        />
+      )}
       <div className="container md:bg-none bg-[linear-gradient(0deg,#FFFFFF_0%,_#FFFFFF_45.14%,_rgba(255,_255,_255,_0)_76.96%)] rounded-2xl">
         <div className="" >
           <div className={`${spacey} relative`}  ref={sourceRef}>

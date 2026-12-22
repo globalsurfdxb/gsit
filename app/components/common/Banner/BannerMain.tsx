@@ -543,7 +543,7 @@ export default function BannerMain({
                     <div className="mt-52">
                       <div className="w-full grid grid-cols-2  xl:flex gap-4  xl:gap-7  3xl:gap-10.5">
                         {bannerData.points?.map((point, i) => (
-                          <div key={i} className={`${classpointdes} lg:flex-1`}>
+                          <div key={i} className={`${classpointdes}`}>
                             <p
                               className={`${darkMode ? "!text-[#BFD9FF]" : "text-primary"} text-24 variant font-medium !leading-[1.6] lg:!leading-[1.3334] tracking-[-3%] `}
                             >

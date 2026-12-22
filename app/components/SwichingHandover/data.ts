@@ -330,11 +330,11 @@ export const partnersData = {
   highlightLast: 4,
 };
 export const logoData = [
-  { src: "/assets/images/itamc/pdt1.svg", alt: "Partner 2" },
-  { src: "/assets/images/itamc/pdt3.svg", alt: "Partner 3" },
-  { src: "/assets/images/itamc/pdt5.svg", alt: "Partner 5" },
-  { src: "/assets/images/itamc/pdt4.svg", alt: "Partner 4" },
-  { src: "/assets/images/itamc/pdt2.svg", alt: "Partner 1" },
+  { src: "/assets/images/itamc/pdt1.svg", alt: "Acronis Service Provider" },
+  { src: "/assets/images/itamc/pdt3.svg", alt: "Dell Technologies Partner" },
+  { src: "/assets/images/itamc/pdt5.svg", alt: "Microsoft Partner" },
+  { src: "/assets/images/itamc/pdt4.svg", alt: "Sophos MSP Partner" },
+  { src: "/assets/images/itamc/pdt2.svg", alt: "Huawei Enterprise Partner, Authorized" },
 ];
 
 export const parnerpoints = [
