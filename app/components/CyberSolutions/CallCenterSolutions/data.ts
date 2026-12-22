@@ -6,6 +6,7 @@ import { contactData, portfolioData } from "@/app/components/common/data";
 import { CLIENT_LOGOS, CONTACTS, ROBOTS, ROUTES, SITE_NAME, partnerLogo } from "../shared/it-infrastructure-shared";
 
 import { BUSINESS_ID } from "@/app/components/common/businessSchema";
+import type { FeatureItem as BannerData } from "@/app/components/common/Banner/BannerMain";
 const QUOTE = "#call-center-quote";
 const CALL = { text: contactData.phone, href: contactData.phoneHref, outline: true, icon: "Phone" };
 
@@ -460,17 +461,6 @@ export const callCenterSolutions: CyberSolutionPage = {
       },
     },
     {
-      type: "logos",
-      label: "Contact Centre Partners",
-      logos: [
-        partnerLogo("yeastar-logo.png", "Yeastar logo"),
-        partnerLogo("avaya-logo.png", "Avaya logo"),
-        partnerLogo("3cx-logo.png", "3CX logo"),
-        partnerLogo("cisco-logo.svg", "Cisco logo"),
-        partnerLogo("yealink-logo.png", "Yealink logo"),
-      ],
-    },
-    {
       id: "call-center-brands",
       type: "choices",
       head: {
@@ -485,7 +475,7 @@ export const callCenterSolutions: CyberSolutionPage = {
           items: [
             {
               logo: partnerLogo("yeastar-logo.png", "Yeastar logo"),
-              partner: "Authorized Partner",
+              partner: "Partner",
               title: "Yeastar P-Series Contact Center",
               text: { text: "Call centre and omnichannel features built into the Yeastar P-Series phone system." },
               rows: [
@@ -497,21 +487,8 @@ export const callCenterSolutions: CyberSolutionPage = {
               button: { text: "Yeastar solutions", href: ROUTES.yeastarPartner },
             },
             {
-              logo: partnerLogo("avaya-logo.png", "Avaya logo"),
-              partner: "Authorized Partner",
-              title: "Avaya IP Office Contact Center",
-              text: { text: "Contact centre applications built for Avaya IP Office telephony." },
-              rows: [
-                { label: "Platform", text: "Runs with Avaya IP Office, using SIP and CTI integration" },
-                { label: "Agent tools", text: "Skills-based routing, call treatments, and real-time and historical reporting" },
-                { label: "Channels", text: "Voice, with email and web chat depending on the application" },
-                { label: "Often a fit when", text: "You already run Avaya IP Office and want to add a contact centre", blue: true },
-              ],
-              // "Avaya solutions" button (live /avaya-partner-dubai) dropped: no page on this site yet
-            },
-            {
               logo: partnerLogo("3cx-logo.png", "3CX logo"),
-              partner: "Authorized Partner",
+              partner: "Partner",
               title: "3CX PRO & AI Editions",
               text: { text: "Queue, wallboard and reporting features included in the 3CX PRO and AI editions." },
               rows: [
@@ -523,7 +500,7 @@ export const callCenterSolutions: CyberSolutionPage = {
             },
             {
               logo: partnerLogo("cisco-logo.svg", "Cisco logo"),
-              partner: "Authorized Partner",
+              partner: "Partner",
               title: "Cisco Webex Contact Center",
               text: { text: "A cloud contact centre from Cisco with omnichannel routing and AI options." },
               rows: [
@@ -536,7 +513,7 @@ export const callCenterSolutions: CyberSolutionPage = {
             },
             {
               logo: partnerLogo("yealink-logo.png", "Yealink logo"),
-              partner: "Authorized Partner",
+              partner: "Partner",
               title: "Yealink Contact Centre Headsets",
               text: { text: "Corded and wireless headsets for agents on softphones and desk phones." },
               rows: [
@@ -794,16 +771,7 @@ export const callCenterSolutions: CyberSolutionPage = {
           links: [{ text: "Cloud PBX", href: ROUTES.cloudPbx }],
         },
       ],
-      related: {
-        label: "Related",
-        links: [
-          { text: "Cloud PBX", href: ROUTES.cloudPbx },
-          { text: "IP phone solutions", href: ROUTES.ipPhone },
-          { text: "Switching & routing", href: ROUTES.switching },
-          { text: "Structured cabling", href: ROUTES.cabling },
-          { text: "IT AMC", href: ROUTES.itAmc },
-        ],
-      },
+    
     },
   ],
   contact: {
@@ -952,5 +920,27 @@ export const callCenterSolutions: CyberSolutionPage = {
       },
       mainEntity: [],
     },
+  ],
+};
+
+// Banner (BannerMain): copied from /call-center-solutions (CallCenterSolutions/data.json bannerData).
+// Buttons point to this page's features grid and enquiry form; same-page targets, so hideUrl.
+export const callCenterBanner: BannerData = {
+  tag: "Call Center Solutions · Dubai, UAE",
+  heading: "Advanced Call Center Solutions \n Built for Dubai's Fast Paced Businesses",
+  highlightLast: 6,
+  description:
+    "Connect customers with the right support, simplify call management, and give your teams the tools to deliver better service.",
+  backgroundImage: "/assets/images/call-center-solutions/banner.jpeg",
+  mobbanner: "/assets/images/call-center-solutions/mob-banner.jpeg",
+  buttons: [
+    { text: "Explore the solutions", icon: "ArrowRight", bgButton: "bg-primary", dark: true, href: "#call-center-features", hideUrl: true },
+    { text: "Talk to an expert", icon: "ArrowRight", hoverScroll: true, bgButton: "bg-white", dark: false, href: QUOTE, hideUrl: true },
+  ],
+  points: [
+    { value: `${portfolioData.years}+ Years`, desc: "UAE Industry Experience" },
+    { value: "Intelligent Routing", desc: "Smarter Call Distribution" },
+    { value: "Agent Intelligence", desc: "Real Time Support & Insights" },
+    { value: "Omnichannel", desc: "Unified Customer Communications" },
   ],
 };

@@ -8,6 +8,7 @@ const SLUG = "interactive-display-for-education";
 const FORM = "#display-enquiry";
 const IMG = "/assets/images/interactive-display-for-education";
 const HERO = `${IMG}/interactive-display-education-hero.webp`;
+const MOB_HERO = `${IMG}/interactive-display-education-mob-banner.jpg`; // crop of HERO for phones, 900×703
 
 // Handoff links → routes on this site
 const ROUTES = {
@@ -61,10 +62,10 @@ export const interactiveDisplayForEducation: CyberSolutionPage = {
     ogLocale: "en_AE",
     ogTitle: TITLE,
     ogDescription: OG_DESCRIPTION,
-    image: HERO, // share image: no mobile banner, so the desktop banner
-    imageWidth: 1926,
-    imageHeight: 817,
-    imageType: "image/webp",
+    image: MOB_HERO, // share image: the page's mobile banner (its real size and type)
+    imageWidth: 900,
+    imageHeight: 703,
+    imageType: "image/jpeg",
     imageAlt: "Student using a classroom interactive display while the teacher watches",
     twitterTitle: TITLE,
     twitterDescription: OG_DESCRIPTION,
@@ -89,6 +90,7 @@ export const interactiveDisplayForEducation: CyberSolutionPage = {
       width: 1926,
       height: 817,
     },
+    mobileImage: MOB_HERO,
   },
   sections: [
     {

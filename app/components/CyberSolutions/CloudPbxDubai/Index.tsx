@@ -24,7 +24,7 @@ const Index = () => (
     <Hero page={page} />
     <LogosSection s={section(page, 0, "logos")} />
     <GridSection s={section(page, 1, "grid")} /> {/* #cloud-pbx-services */}
-    <WhatSection s={section(page, 2, "what")} /> {/* #what-is-cloud-pbx */}
+    <WhatSection s={section(page, 2, "what")} split="55-45" /> {/* #what-is-cloud-pbx */}
     <StepTabsSection s={section(page, 3, "stepTabs")} /> {/* #how-cloud-pbx-works */}
     <GridSection s={section(page, 4, "grid")} /> {/* #cloud-pbx-features */}
     <OverviewSection s={section(page, 5, "overview")} /> {/* #cloud-pbx-benefits */}

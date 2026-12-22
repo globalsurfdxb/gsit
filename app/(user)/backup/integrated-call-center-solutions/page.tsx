@@ -1,10 +1,16 @@
-import Index from "@/app/components/CyberSolutions/CallCenterSolutions/Index";
-import { solutionMetadata } from "@/app/components/CyberSolutions/seo";
-import { callCenterSolutions } from "@/app/components/CyberSolutions/CallCenterSolutions/data";
+import type { Metadata } from "next";
+import Index from "@/app/components/CallCenterSolutions/Index";
+import { canonicalUrl } from "@/app/components/common/site";
 
-// Backup page: override the data's "index, follow" so it stays out of search results
-export const metadata = { ...solutionMetadata(callCenterSolutions), robots: { index: false } };
+export const metadata: Metadata = {
+    alternates: { canonical: canonicalUrl("/call-center-solutions") },
+    title: "Call Center Solutions in Dubai | GS IT",
+    description:
+        "Call center solutions in Dubai. GS IT sets up intelligent call routing, omnichannel customer communication and real-time agent support for UAE businesses.",
+};
 
-const page = () => <Index />;
+const page = () => {
+    return <Index />;
+};
 
 export default page;

@@ -78,6 +78,8 @@ interface BannerProps {
   // Full-width overlay on every desktop size (md and up, including 3xl),
   // replacing the default overlay that is hidden from 3xl.
   desktopOverlay?: boolean;
+  // Opt-in, without desktopOverlay: keep the side fade behind the copy on wide screens (1715px+), where it is otherwise hidden
+  sideFadeWide?: boolean;
   // Tablet and desktop: a semi-transparent black layer over the image, under the text.
   blackOverlay?: boolean;
   // Custom fade over the image on tablet and desktop (all sizes, incl. 3xl), in place of the default one (Yeastar page).
@@ -189,6 +191,7 @@ export default function BannerMain({
   darkMode = false,
   darkTone,
   desktopOverlay = false,
+  sideFadeWide = false,
   blackOverlay = false,
   customFade,
   tabletOverlay = false,
@@ -374,7 +377,7 @@ export default function BannerMain({
           />
         ) : (
           <div
-            className="hidden rounded-2xl md:block 3xl:hidden -left-13 md:left-0 absolute inset-0 md:max-w-[100%] 2xl:max-w-[90%]"
+            className={`hidden rounded-2xl md:block ${sideFadeWide ? "" : "3xl:hidden"} -left-13 md:left-0 absolute inset-0 md:max-w-[100%] 2xl:max-w-[90%]`}
             style={{
               backgroundImage: toneFade
                 ? toneFade
