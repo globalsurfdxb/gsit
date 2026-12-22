@@ -1,16 +1,22 @@
 // Generated word for word from the design handoff (gsit-desktop-as-a-service/desktop-as-a-service.html).
 import type { CyberSolutionPage } from "../types";
-import { SITE } from "@/app/components/common/site";
+import { SITE, CANONICAL_SITE } from "@/app/components/common/site";
+import { businessRef } from "@/app/components/common/businessSchema";
 import { contactData, portfolioData } from "@/app/components/common/data";
 import { CONTACTS, ROBOTS } from "../shared/it-infrastructure-shared";
 
 const START = "#desktop-assessment";
 const IMG = "/assets/images/desktop-as-a-service";
 const SLUG = "desktop-as-a-service";
-const TITLE = "Desktop as a Service in Dubai | DaaS & Cloud Desktops | GS IT";
+const PAGE = `${CANONICAL_SITE}/${SLUG}`; // og:url and schema addresses on the live domain, as in the SEO handoff
+const TITLE = "Desktop as a Service in Dubai | Virtual Desktop Services | GS IT";
+const OG_TITLE = "Desktop as a Service in Dubai | GS IT";
 const DESCRIPTION =
   "Desktop as a service in Dubai and across the UAE. GS IT plans, deploys and manages secure cloud desktops your staff can open from any device.";
 const OG_DESCRIPTION = "Secure cloud desktops your staff can open from any device, planned and managed by GS IT across the UAE.";
+// Share image: the page's own daas-og.jpg, as in the handoff (user's choice over the mobile banner, 2026-12-22)
+const OG_IMAGE = `${SITE}${IMG}/daas-og.jpg`;
+const OG_CAPTION = "A laptop, monitor and tablet on an office desk, each showing the same cloud desktop";
 
 export const desktopAsAService: CyberSolutionPage = {
   slug: SLUG,
@@ -20,25 +26,28 @@ export const desktopAsAService: CyberSolutionPage = {
     robots: ROBOTS,
     ogSiteName: "GS IT",
     ogLocale: "en_AE",
-    ogTitle: TITLE,
+    ogUrl: PAGE,
+    ogTitle: OG_TITLE,
     ogDescription: OG_DESCRIPTION,
     image: `${IMG}/daas-og.jpg`,
     imageWidth: 1200,
     imageHeight: 630,
-    imageAlt: "GS IT Desktop as a Service: a laptop, server and phone each showing the same cloud desktop",
-    twitterTitle: TITLE,
+    imageType: "image/jpeg",
+    imageAlt: "GS IT Desktop as a Service: a laptop, monitor and tablet on an office desk, each showing the same cloud desktop",
+    twitterSite: "@gsituae",
+    twitterTitle: OG_TITLE,
     twitterDescription: OG_DESCRIPTION,
   },
   hero: {
     
-    tag: "Cloud desktop services · Dubai & UAE · Since 2013",
+    tag: "Cloud desktop services · Dubai & UAE",
     heading: "Desktop as a Service\nin Dubai",
     highlightLast: 2,
     description:
       "GS IT builds and manages secure desktop as a service for businesses across the UAE, helping teams log in from any location and pick up right where they left off.",
     buttons: [
-      { text: "Book a desktop assessment", href: START, outline: false },
-      { text: "Explore delivery models", href: "#models", outline: true },
+      { text: "Book a desktop assessment", href: START, outline: false, hideUrl: true },
+      { text: "Explore delivery models", href: "#models", outline: true, hideUrl: true },
     ],
     points: [
       { value: `${portfolioData.years}+ years`, desc: "Delivering IT in the UAE" },
@@ -81,7 +90,7 @@ export const desktopAsAService: CyberSolutionPage = {
         heading: "From Any Screen\n To a Desktop Hosted in the UAE",
         highlightLast: 7,
         subhead:
-          "A cloud desktop runs in a secure data centre, and staff open it from whichever device they have at hand. This approach to desktop virtualisation keeps company apps and files in one protected place.",
+          "Desktop as a service (DaaS) hosts your staff's desktops, apps and files in a secure data centre, and they open them from whichever device they have at hand. This approach to desktop virtualisation keeps company apps and files in one protected place.",
       },
       items: [
         { kicker: "01", icon: "<rect x=\"2\" y=\"5\" width=\"14\" height=\"10\" rx=\"1.5\"/><path d=\"M1 18h16\"/><rect x=\"18\" y=\"8\" width=\"4.5\" height=\"10\" rx=\"1\"/>", title: "Any Device", description: "Staff open their desktop from a laptop, tablet or browser." },
@@ -269,7 +278,7 @@ export const desktopAsAService: CyberSolutionPage = {
           kind: "band",
           title: "Storage for profiles and shared files is billed by capacity on top of compute.",
           text: "After the assessment, we turn these factors into a monthly estimate for your team.",
-          buttons: [{ text: "Request an estimate", href: START }],
+          buttons: [{ text: "Request an estimate", href: START, hideUrl: true }],
         },
       ],
     },
@@ -300,15 +309,15 @@ export const desktopAsAService: CyberSolutionPage = {
         heading: "Cloud Expertise\nYou Can Rely On",
         highlightLast: 4,
         subhead:
-          "GS IT has supported businesses across the UAE with IT and cloud services since 2013. As a DaaS provider in Dubai, we give you one contact for both your desktops and the network.",
+          `GS IT has supported businesses across the UAE with IT and cloud services for more than ${portfolioData.years} years. As a DaaS provider in Dubai, we give you one contact for both your desktops and the network.`,
       },
       groups: [
         {
           items: [
-            { title: "150+", text: { text: "IT specialists across cloud, identity and security." } },
-            { title: "1,500+", text: { text: "Clients served across the UAE in both public and private sectors." } },
-            { title: "98%", text: { text: "Client retention, reflecting long-term support relationships." } },
-            { title: "10 min", text: { text: "Remote response time on critical issues for clients under an AMC." } },
+            { title: "150+", titleAs: "p", text: { text: "IT specialists across cloud, identity and security." } },
+            { title: "1,500+", titleAs: "p", text: { text: "Clients served across the UAE in both public and private sectors." } },
+            { title: "98%", titleAs: "p", text: { text: "Client retention, reflecting long-term support relationships." } },
+            { title: "10 min", titleAs: "p", text: { text: "Remote response time on critical issues for clients under an AMC." } },
           ],
         },
       ],
@@ -325,10 +334,10 @@ export const desktopAsAService: CyberSolutionPage = {
       items: [
         { question: "How much does desktop as a service cost per user?", answer: "There is no single per-user rate because cost depends on the delivery model, the desktop size and the hours each desktop runs. Dedicated cloud PCs carry a fixed monthly fee per user, whereas shared desktops are billed for the compute they consume. Existing productivity licences can lower the total, and a short pilot with real users confirms the figures before a wider rollout." },
         { question: "How long does it take to move our team to virtual desktops?", answer: "A team of around 50 users running standard business apps can often move within a few weeks of the assessment. Timelines grow when older software needs extra testing or adjustment before it runs in the cloud. The pilot phase brings these issues to light early and gives a firmer date for the full move." },
-        { question: "Will our current business applications work on a cloud desktop?", answer: "Most applications that run on a standard office PC also run on a hosted desktop without changes. Software locked to a USB licence key or to specialist local hardware needs testing during the pilot. Apps that rely on an on-site database may also need a secure link to your office or a move of that database to the cloud." },
+        { question: "Will our current business applications work on a cloud desktop?", answer: "Most applications that run on a standard office PC also run on a hosted desktop without changes. Software locked to a USB licence key or to specialist local hardware needs testing during the pilot. Apps that rely on an on-site database may also need a secure link to your office or a move of that database to the cloud.", links: [{ text: "move of that database to the cloud", href: "/cloud-migration" }] },
         { question: "What internet connection do our users need?", answer: "Everyday office work depends more on a steady connection with little delay than on high download speeds. Hosting desktops in a UAE region keeps the round trip short for users based here. Roles that work heavily with video need more bandwidth, and we test connections from your main sites as part of the assessment." },
-        { question: "Do we still need a VPN for remote desktop access?", answer: "No, in most setups users reach their desktops over the internet without a VPN. Remote desktop access then works the same way from home, a client site or a hotel. A site-to-site link is still useful when hosted desktops need to reach file servers kept in your office." },
-        { question: "What happens if our office loses internet or power?", answer: "Staff can carry on from any other location with internet access because the desktops run in a data centre. Sessions left open during the outage can be resumed from another device, subject to the disconnect timeout you set. This makes hosted desktops a practical part of a business continuity plan." },
+        { question: "Do we still need a VPN for remote desktop access?", answer: "No, in most setups users reach their desktops over the internet without a VPN. Remote desktop access then works the same way from home, a client site or a hotel. A site-to-site link is still useful when hosted desktops need to reach file servers kept in your office.", links: [{ text: "site-to-site link", href: "/sd-wan-branch-connectivity-dubai" }] },
+        { question: "What happens if our office loses internet or power?", answer: "Staff can carry on from any other location with internet access because the desktops run in a data centre. Sessions left open during the outage can be resumed from another device, subject to the disconnect timeout you set. This makes hosted desktops a practical part of a business continuity plan.", links: [{ text: "business continuity plan", href: "/business-continuity-disaster-recovery-dubai" }] },
         { question: "Can you migrate our existing virtual desktop infrastructure (VDI) to the cloud?", answer: "Yes. We move on-premises virtual desktop infrastructure (VDI) to a hosted platform in phases, beginning with a review of your current images and user profiles. Some of these can be reused while others are cleaner to rebuild. Users switch over in groups with the old environment kept available as a fallback until sign-off." },
         { question: "Is desktop as a service practical for a business with fewer than 20 users?", answer: "It can be, particularly when staff work remotely or a hardware refresh is due. Dedicated cloud PCs suit small teams because there are no host servers to size or schedule. For a handful of office-only users, we may advise that cloud-managed laptops cost less than virtual desktop solutions." },
         { question: "Do video calls work well on a hosted desktop?", answer: "Yes, once media optimisation is enabled, audio and video for supported meeting apps are processed on the user's own device. This reduces lag during calls and lowers the load on hosted servers. We configure it during setup and test it with your headsets and webcams in the pilot." },
@@ -376,44 +385,69 @@ export const desktopAsAService: CyberSolutionPage = {
   jsonLd: [
     {
       "@context": "https://schema.org",
-      "@type": "Organization",
-      "@id": `${SITE}/#organization`,
-      name: "GS IT",
-      legalName: "Global Surf IT Infrastructure",
-      url: `${SITE}/`,
-      telephone: contactData.phoneTel,
-      email: contactData.email,
-      address: {
-        "@type": "PostalAddress",
-        streetAddress: "SIT Tower, Dubai Silicon Oasis",
-        postOfficeBoxNumber: "13653",
-        addressLocality: "Dubai",
-        addressCountry: "AE",
+      "@type": "WebPage",
+      "@id": `${PAGE}#webpage`,
+      url: PAGE,
+      name: TITLE,
+      description: DESCRIPTION,
+      inLanguage: "en-US",
+      isPartOf: { "@id": `${CANONICAL_SITE}/#website` },
+      publisher: businessRef,
+      about: { "@id": `${PAGE}#service` },
+      mainEntity: { "@id": `${PAGE}#service` },
+      breadcrumb: { "@id": `${PAGE}#breadcrumb` },
+      primaryImageOfPage: {
+        "@type": "ImageObject",
+        "@id": `${PAGE}#primaryimage`,
+        url: OG_IMAGE,
+        contentUrl: OG_IMAGE,
+        width: 1200,
+        height: 630,
+        caption: OG_CAPTION,
       },
     },
     {
       "@context": "https://schema.org",
       "@type": "Service",
-      "@id": `${SITE}/${SLUG}#service`,
-      name: "Desktop as a Service",
-      serviceType: "Desktop as a Service (DaaS) and managed virtual desktops",
-      description: "Cloud desktops planned, deployed and managed by GS IT for businesses across the UAE.",
-      url: `${SITE}/${SLUG}`,
-      areaServed: { "@type": "Country", name: "United Arab Emirates" },
-      provider: { "@id": `${SITE}/#organization` },
+      "@id": `${PAGE}#service`,
+      name: "Desktop as a Service in Dubai",
+      serviceType: ["Desktop as a Service (DaaS)", "Managed virtual desktops", "Cloud desktops"],
+      description: "GS IT plans, deploys and manages secure cloud desktops that businesses across Dubai and the UAE can open from any device.",
+      url: PAGE,
+      image: { "@id": `${PAGE}#primaryimage` },
+      mainEntityOfPage: { "@id": `${PAGE}#webpage` },
+      provider: businessRef,
+      areaServed: [
+        { "@type": "City", name: "Dubai" },
+        { "@type": "Country", name: "United Arab Emirates" },
+      ],
+      hasOfferCatalog: {
+        "@type": "OfferCatalog",
+        name: "Desktop as a Service Delivery Models",
+        itemListElement: [
+          ["Shared Desktops", "Several users work on one cloud server, and each person's settings load at sign-in. Servers can switch off after hours to save cost."],
+          ["Dedicated Cloud PCs", "Each person keeps a personal cloud PC with their own apps and settings. A fixed monthly price per user keeps budgets predictable."],
+          ["Published Apps", "Users open one business application from their device without a full desktop. This suits older software that must run from one central place."],
+        ].map(([name, description]) => ({ "@type": "Offer", itemOffered: { "@type": "Service", name, description } })),
+      },
     },
     {
       "@context": "https://schema.org",
       "@type": "BreadcrumbList",
+      "@id": `${PAGE}#breadcrumb`,
       itemListElement: [
-        { "@type": "ListItem", position: 1, name: "Home", item: `${SITE}/` },
-        { "@type": "ListItem", position: 2, name: "Cloud & AI", item: `${SITE}/cloud-and-ai-solutions` },
-        { "@type": "ListItem", position: 3, name: "Desktop as a Service", item: `${SITE}/${SLUG}` },
+        { "@type": "ListItem", position: 1, name: "Home", item: `${CANONICAL_SITE}/` },
+        { "@type": "ListItem", position: 2, name: "Cloud & AI Solutions", item: `${CANONICAL_SITE}/cloud-and-ai-solutions` },
+        { "@type": "ListItem", position: 3, name: "Desktop as a Service", item: PAGE },
       ],
     },
     {
       "@context": "https://schema.org",
       "@type": "FAQPage",
+      "@id": `${PAGE}#faq`,
+      url: PAGE,
+      inLanguage: "en-US",
+      mainEntityOfPage: { "@id": `${PAGE}#webpage` },
       mainEntity: [], // rebuilt from the visible FAQ by solutionJsonLd
     },
   ],

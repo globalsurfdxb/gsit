@@ -64,6 +64,7 @@ export interface EnquiryTabsData {
   stepsTitle?: string; // optional title above the steps (plain layout), e.g. "What happens next"
   contacts?: { text: string; href: string }[]; // optional phone / email links under the steps (background-photo layout)
   formSub?: string; // optional line under the form title
+  formSubAsParagraph?: boolean; // optional: show formSub as a <p> under the form title instead of inside its <h3> (SIRA CCTV)
   image?: string; // optional background photo: the copy sits on a white fade and the form on a frosted card (AV consulting page)
   imageAlt?: string; // optional alt text for that photo; without it the photo stays decorative (alt="", hidden from screen readers)
   paragraphLabels?: boolean; // optional: field labels in the paragraph colour (#525252) instead of #111 (cyber pages)

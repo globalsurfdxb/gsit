@@ -81,6 +81,7 @@ export interface Choice {
   partner?: string; // small pill under the logo, e.g. "Authorized Partner"
   badge?: string; // small pill at the top right, e.g. "Most offices"
   title: string;
+  titleAs?: "h3" | "p"; // tag of the card title (default h3); "p" for a figure that is not a heading, e.g. "150+"
   text?: Rich;
   // label / value lines under a rule; checks: ticked lines; blue: highlighted value (e.g. "Often a fit when")
   rows?: { label: string; text?: string; checks?: string[]; blue?: boolean }[];

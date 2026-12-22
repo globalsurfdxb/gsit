@@ -42,6 +42,7 @@ export interface RoomConfigTabsData {
   rooms: RoomItem[];
   ctaText: string;
   ctaLink: string;
+  ctaHideUrl?: boolean; // same-page "#…" target: a button instead of a link, so no address shows on hover
   footNote: string;
 }
 
@@ -56,10 +57,12 @@ function RoomPanel({
   room,
   ctaText,
   ctaLink,
+  ctaHideUrl = false,
 }: {
   room: RoomItem;
   ctaText: string;
   ctaLink: string;
+  ctaHideUrl?: boolean;
 }) {
   return (
     <>
@@ -94,6 +97,7 @@ function RoomPanel({
               bgButton="bg-primary "
               dark={true}
               href={ctaLink}
+              hideUrl={ctaHideUrl}
             />
           </div>
         </div>
@@ -259,7 +263,7 @@ export default function RoomConfigTabsSection({
           tabIndex={0}
           className="hidden outline-none md:block"
         >
-          <RoomPanel room={room} ctaText={data.ctaText} ctaLink={data.ctaLink} />
+          <RoomPanel room={room} ctaText={data.ctaText} ctaLink={data.ctaLink} ctaHideUrl={data.ctaHideUrl} />
         </div>
 
         {/* ================= Mobile: accordion ================= */}
@@ -313,7 +317,7 @@ export default function RoomConfigTabsSection({
                     aria-labelledby={`rc-acc-btn-${item.id}`}
                     className="animate-in fade-in slide-in-from-top-2 pb-6 duration-300"
                   >
-                    <RoomPanel room={item} ctaText={data.ctaText} ctaLink={data.ctaLink} />
+                    <RoomPanel room={item} ctaText={data.ctaText} ctaLink={data.ctaLink} ctaHideUrl={data.ctaHideUrl} />
                   </div>
                 )}
               </div>

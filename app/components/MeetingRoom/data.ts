@@ -2,16 +2,22 @@
 
 export const bannerData = {
   tag: "Meeting Room Solutions Dubai, UAE · Since 2013 ",
-  heading: "All-Inclusive Customized \n Meeting Room Solutions for Businesses  ",
+  heading:
+    "All-Inclusive Customized \n Meeting Room Solutions for Businesses  ",
   highlightLast: 5,
-  description: "From compact huddle spaces to complete boardrooms, we survey, install, and support every meeting room technology layer in businesses across UAE.",
-  backgroundImage: "/assets/images/meetingroom/banner.jpeg", 
-  mobbanner: "/assets/images/meetingroom/meeting-room-mob1.jpeg", 
-  points:[
-   { value: `${portfolioData.years}+ Years`, desc:"Deploying AV in UAE"},
-   { value:"One Touch", desc:"Instant Meeting Join"},
-   { value:"Any Room Size", desc:"From Huddle to Boardroom"},
-   { value:"Fully Certified", desc:"Teams, Zoom & Webex Hardware"}
+  description:
+    "From compact huddle spaces to complete boardrooms, we survey, install, and support every meeting room technology layer in businesses across UAE.",
+  backgroundImage: "/assets/images/meetingroom/banner1.webp",
+  backgroundImageAlt:
+    "Presenter standing beside a wall display during a hybrid meeting in a modern meeting room",
+  mobbanner: "/assets/images/meetingroom/meeting-room-mob.webp",
+  mobbannerAlt:
+    "Presenter standing beside a wall display while a colleague joins the meeting from the table",
+  points: [
+    { value: `${portfolioData.years}+ Years`, desc: "Deploying AV in UAE" },
+    { value: "One Touch", desc: "Instant Meeting Join" },
+    { value: "Any Room Size", desc: "From Huddle to Boardroom" },
+    { value: "Fully Certified", desc: "Teams, Zoom & Webex Hardware" },
   ],
   buttons: [
     {
@@ -19,10 +25,11 @@ export const bannerData = {
       icon: "/assets/images/icons/fullarrow.svg",
       bgButton: "bg-primary",
       dark: true,
-      href: "/",
-    }, 
+      href: "#consultation", // the Book a Room Consultation form section
+      hideUrl: true,
+    },
   ],
-};    
+};
 export const rightFitData = {
   tag: "Overview",
   heading: "Collaborate Without Friction: \n Meeting Room Solutions in Dubai",
@@ -60,7 +67,7 @@ export const rightFitData = {
     {
       titleLine1: "Designed for",
       titleLine2: "Long-Term Value",
-      "description": "Equipment selected with compatibility, <a href='/it-amc-dubai' class='font-medium no-underline text-primary transition-colors duration-200 hover:text-[#4578FF]'>maintenance</a> and future upgrades in mind to protect your investment.",
+      "description": "Equipment selected with compatibility, <a href='/av-annual-maintenance-contract' class='font-medium no-underline text-primary transition-colors duration-200 hover:text-[#4578FF]'>maintenance</a> and future upgrades in mind to protect your investment.",
       "featured": false,
       "pattern": false
     },
@@ -73,7 +80,8 @@ export const rightFitData = {
     }
   ],
   video: {
-    thumbnail: "/assets/images/meetingroom/meeting-room-video-thumb.jpg", 
+    thumbnail: "/assets/images/meetingroom/meeting-room-video-thumb.jpg",
+    alt: "Presenter holding a remote beside a wall display while colleagues watch from a meeting table",
     videoUrl: "/assets/videos/meeting-room.mp4",
   // videoUrl: "https://www.youtube.com/embed/2kVbUEsn8uk?si=wc77rvXdgdY6whzA",
   }
@@ -85,7 +93,8 @@ export const roomConfigTabsData = {
   highlightLast: 3,
   subhead: "GS IT designs smart meeting room solutions based on room dimensions, participant numbers, and how the space is actually used, whether it's a daily standup or a boardroom presentation.",
   ctaText: "Get a tailored room proposal",
-  ctaLink: "#free-assessment",
+  ctaLink: "#consultation", // the Book a Room Consultation form section
+  ctaHideUrl: true,
   footNote:
     "One room can support several of these activities. We plan the equipment around the way your team actually uses the space.",
   rooms: [
@@ -98,7 +107,7 @@ export const roomConfigTabsData = {
       description:
         "Turn a compact room into a ready-to-use space for quick catch-ups, interviews and focused hybrid calls.",
       idealFor: "Daily stand-ups, interviews, quick client calls",
-      image: "/assets/images/meetingroom/huddle-1.jpeg", 
+      image: "/assets/images/meetingroom/huddle-1.jpeg",
       imageAlt: "Huddle room setup with video conferencing display and integrated audio",
       features: [
         { icon: "/assets/images/icons/userroundgroup.svg", title: "Make room for people", text: "Keep the table clear and equipment compact." },
@@ -208,7 +217,7 @@ export const roomConfigTabsData = {
         "A boardroom for thirteen to twenty people, built for leadership discussions, formal reviews and meetings across locations.",
       idealFor: "Board meetings, leadership reviews, executive presentations",
       image: "/assets/images/meetingroom/large.png",
-      imageAlt: "Executive boardroom with dual displays and video conferencing equipment",
+      imageAlt: "Large boardroom with a U-shaped conference table, ceiling microphones and a presentation display",
       features: [
         { icon: "Volume2", title: "Give every voice equal presence", text: "Cover long tables and quieter speakers consistently." },
         { icon: "MonitorCheck", title: "Make remote attendance natural", text: "Plan camera views for the table, speaker and presentation." },
@@ -244,7 +253,7 @@ export const roomConfigTabsData = {
         "For audiences of twenty-one or more, or rooms with changing layouts, start with how the space will be used.",
       idealFor: "Town halls & presentations, large-scale training sessions",
       image: "/assets/images/meetingroom/training-room.png",
-      imageAlt: "Training room with presentation display and ceiling projector",
+      imageAlt: "Training room with classroom-style tables, a wall display, ceiling microphones and cameras",
       features: [
         { icon: "AudioLines", title: "Reach the back of the room", text: "Keep speech clear and content readable for the full audience." },
         { icon: "Blend", title: "Connect presenters and participants", text: "Support questions as well as the presentation." },
@@ -272,44 +281,44 @@ export const roomConfigTabsData = {
     },
   ],
 };
- 
+
 
 export const partnerBrandsData = {
-  tag: "Authorised Partners",
+  tag: "Authorized Partners",
   heading: "Hardware Backed by\nDirect Manufacturer Partnerships",
   highlightLast: 3,
   aside: {
     logo: "/assets/images/meetingroom/gsav.svg",
     logoAlt: "GS.AV",
-    text: "We choose equipment for the room, not the other way round. Crestron, QSC and Yealink are brands we're authorised dealers for.",
+    text: "We choose equipment for the room, not the other way round. Crestron, QSC and Yealink are brands we're authorized dealers for.",
   },
   groups: [
     {
       title: "Video & room systems",
       logos: [ {
         logo:"/assets/images/meetingroom/vr/vr1.svg",
-        alt:"",},
+        alt:"Yealink",},
         {
         logo:"/assets/images/meetingroom/vr/vr2.svg",
-        alt:"",},
+        alt:"Logitech",},
         {
         logo:"/assets/images/meetingroom/vr/vr3.svg",
-        alt:"",},
+        alt:"Poly",},
         {
         logo:"/assets/images/meetingroom/vr/vr4.svg",
-        alt:"",},
+        alt:"Barco",},
         {
         logo:"/assets/images/meetingroom/vr/vr5.svg",
-        alt:"",},
+        alt:"Cisco",},
         {
         logo:"/assets/images/meetingroom/vr/vr10.svg",
-        alt:"",},
+        alt:"Huddly",},
         {
         logo:"/assets/images/meetingroom/vr/vr7.svg",
-        alt:"",},
+        alt:"AVer",},
         {
         logo:"/assets/images/meetingroom/vr/vr8.svg",
-        alt:"",},
+        alt:"Jabra",},
       ],
     },
     {
@@ -317,25 +326,25 @@ export const partnerBrandsData = {
       logos: [
         {
         logo:"/assets/images/meetingroom/ad/ad1.svg",
-        alt:"",},
+        alt:"QSC",},
         {
         logo:"/assets/images/meetingroom/ad/ad2.svg",
-        alt:"",},
+        alt:"Shure",},
         {
         logo:"/assets/images/meetingroom/ad/ad3.svg",
-        alt:"",},
+        alt:"Sennheiser",},
         {
         logo:"/assets/images/meetingroom/ad/ad4.svg",
-        alt:"",},
+        alt:"ClearOne",},
         {
         logo:"/assets/images/meetingroom/ad/ad5.svg",
-        alt:"",},
+        alt:"Biamp",},
         {
         logo:"/assets/images/meetingroom/ad/ad6.svg",
-        alt:"",},
+        alt:"Yamaha",},
         {
         logo:"/assets/images/meetingroom/ad/ad7.svg",
-        alt:"",},
+        alt:"JBL by Harman",},
 
       ],
     },
@@ -344,25 +353,25 @@ export const partnerBrandsData = {
       logos: [
         {
         logo:"/assets/images/meetingroom/display/display1.svg",
-        alt:"",},
+        alt:"Clevertouch",},
         {
         logo:"/assets/images/meetingroom/display/display2.svg",
-        alt:"",},
+        alt:"OneScreen",},
         {
         logo:"/assets/images/meetingroom/display/display3.svg",
-        alt:"",},
+        alt:"MAXHUB",},
         {
         logo:"/assets/images/meetingroom/display/display4.svg",
-        alt:"",},
+        alt:"Samsung",},
         {
         logo:"/assets/images/meetingroom/display/display5.svg",
-        alt:"",},
+        alt:"LG",},
         {
         logo:"/assets/images/meetingroom/display/display6.svg",
-        alt:"",},
+        alt:"Sony",},
         {
         logo:"/assets/images/meetingroom/display/display7.svg",
-        alt:"",},
+        alt:"Sharp NEC",},
       ],
     },
     {
@@ -370,19 +379,19 @@ export const partnerBrandsData = {
       logos: [
         {
         logo:"/assets/images/meetingroom/cs/cs01.svg",
-        alt:"",},
+        alt:"Crestron",},
         {
         logo:"/assets/images/meetingroom/cs/cs2.svg",
-        alt:"",},
+        alt:"Q-SYS",},
         {
         logo:"/assets/images/meetingroom/cs/cs3.svg",
-        alt:"",},
+        alt:"Extron",},
         {
         logo:"/assets/images/meetingroom/cs/cs4.svg",
-        alt:"",},
+        alt:"AMX",},
         {
         logo:"/assets/images/meetingroom/cs/cs.svg",
-        alt:"",},
+        alt:"Kramer",},
       ],
     },
   ],
@@ -401,10 +410,10 @@ export const roomWalkthroughData = {
   heading: "Step-by-Step:\nThe Modern Meeting Room Experience",
   highlightLast: 5,
   subhead:
-    "Experience a modern meeting room setup and see how technology works at every stage.", 
-  image: "/assets/images/meetingroom/roomw.jpeg", 
+    "Experience a modern meeting room setup and see how technology works at every stage.",
+  image: "/assets/images/meetingroom/roomw.jpeg",
   imageAlt:
-    "New Office IT Setup in Dubai",
+    "Isometric illustration of a meeting room with a long table, dual wall displays, a whiteboard and a table control panel",
   steps: [
     {
       label: "Outside the door",
@@ -472,7 +481,7 @@ items: [
   {
     icon: "CalendarSearch",
     title: "Calendar-synced scheduling",
-    text: "Door panels sync with <a href='/microsoft-365-migration-service' class='font-medium no-underline text-primary transition-colors duration-200 hover:text-[#4578FF]'>Microsoft 365</a> or Google Workspace, and occupancy sensors release no-show bookings.",
+    text: "Door panels sync with <a href='/microsoft-365' class='font-medium no-underline text-primary transition-colors duration-200 hover:text-[#4578FF]'>Microsoft 365</a> or Google Workspace, and occupancy sensors release no-show bookings.",
     outcome: "No double bookings, and real data on how rooms are used.",
   },
   {
@@ -549,94 +558,102 @@ export const problemSolutionData = {
     },
   ],
 };
- 
+
 
 export const offersData = {
   tag: "WHAT WE OFFER",
   heading: "Meeting Room \n Solutions & Services We Provide",
-  highlightLast: 5, 
+  highlightLast: 5,
   subhead: "Each service is available as a standalone engagement or as part of a fully integrated meeting room setup. GS IT handles supply, installation, configuration, and ongoing support of smart conference room solutions from a single point of contact.",
  description: "",
   cardsitem: [
     {
       image: "/assets/images/meetingroom/mr1.jpeg",
+      alt: "Colleagues on a video conference shown on a wall display in a meeting room",
       titleLine1: "Video",
       titleLine2: "Conferencing Systems",
       description: "Teams, Zoom, and Webex-certified hardware with PTZ cameras and integrated audio.",
       highlighted: false,
-      href: "",
-       
+      url: "/video-conferencing-solutions",
+
     },
     {
       image: "/assets/images/meetingroom/mr2.jpeg",
+      alt: "Presenter annotating on a wall-mounted interactive display",
       titleLine1: "Interactive",
       titleLine2: "Display Solutions",
       description: "Touch-enabled panels for live annotation, collaboration, and wireless content sharing.",
       highlighted: false,
-      href: "",
-      
+      url: "/interactive-display-solutions",
+
     },
     {
       image: "/assets/images/meetingroom/mr3.jpeg",
+      alt: "Room scheduling panel mounted beside a meeting room door",
       titleLine1: "Meeting",
       titleLine2: "Room Schedulers",
       description: "Door panels synced with Microsoft 365 or Google Workspace showing live availability.",
       highlighted: false,
-      href: "",
-      
+      url: "/room-booking-scheduling-solutions-dubai",
+
     },
     {
       image: "/assets/images/meetingroom/mr4.jpeg",
+      alt: "Wireless presentation dongle plugged into a laptop",
       titleLine1: "Wireless",
       titleLine2: "Presentation Systems",
       description: "Cable-free screen sharing from any device, no app needed, on a segmented network.",
       highlighted: false,
-      href: "",
-      
+      url: "/wireless-presentation",
+
     },
     {
       image: "/assets/images/meetingroom/mr5.jpeg",
+      alt: "Conference table with an individual monitor at each seat",
       titleLine1: "Retractable",
       titleLine2: "Monitor Systems",
       description: "Flush-fitted pop-up monitors for individual table viewing without cable clutter.",
       highlighted: false,
-      href: "",
-      
+      url: "/retractable-monitor",
+
     },
     {
       image: "/assets/images/meetingroom/mr6.jpeg",
+      alt: "Conference hall with a stage, projection screen and audience",
       titleLine1: "Room Acoustics & ",
       titleLine2: "Sound Masking Solutions",
       description: "Acoustic treatment and speech-privacy masking tuned for clearer calls and confidential meetings.",
       highlighted: false,
-      href: "",
-      
+      url: "/room-acoustics-sound-masking-solutions",
+
     },
     {
       image: "/assets/images/meetingroom/mr7.jpeg",
+      alt: "Audio mixing console and studio monitors in a sound control room",
       titleLine1: "Professional Audio",
       titleLine2: "Systems",
       description: "Ceiling and table mic arrays with acoustic DSP tuned to room geometry and seating.",
       highlighted: false,
-      href: "",
-      
+      url: "/professional-audio-pa-systems",
+
     },
     {
       image: "/assets/images/meetingroom/mr8.jpeg",
+      alt: "Boardroom with a touch-panel room controller on the table and two wall displays",
       titleLine1: "Meeting Room",
       titleLine2: "Automation Solutions",
       description: "Centralized touch interfaces managing displays, audio, video, lighting, and climate.",
       highlighted: false,
-      href: "",
-      
+      url: "/av-control-room-automation",
+
     }
   ]
 };
- 
 
- 
- 
- 
+
+
+
+
 
 export const faqHeaderData = {
   tag: "FAQs",
@@ -657,26 +674,31 @@ export const faqHeaderData = {
     question: "What is the practical difference between a video bar and a complete conference room equipment setup?",
     answer:
       "A video bar is an integrated unit combining camera, speaker, and microphone in one device, well-suited to rooms up to approximately eight seats. Larger rooms require separate PTZ cameras and dedicated ceiling or tabletop microphone arrays to achieve adequate coverage for all participants in the space.",
+    links: [{ text: "PTZ cameras", href: "/video-conferencing-solutions" }],
   },
   {
     question: "How does GS IT handle cabling in an occupied office without disrupting staff?",
     answer:
       "Our engineers survey the room before any work starts and plan cabling routes that minimize disruption to existing finishes and adjacent spaces. Our technicians handle structured cabling, conduit, and any wall or ceiling penetrations and complete the conference room installation on the agreed schedule.",
+    links: [{ text: "structured cabling", href: "/structured-cabling-company" }],
   },
   {
     question: "Can the room scheduler panel work with Google Workspace instead of Microsoft Exchange?",
     answer:
       "Yes. Scheduler panels from the brands we supply are compatible with Google Workspace, Microsoft 365, and Exchange on premises. Configuration is handled during commissioning and once set up, the panel requires no ongoing management from your IT team.",
+    links: [{ text: "Scheduler panels", href: "/room-booking-scheduling-solutions-dubai" }],
   },
   {
     question: "A critical board meeting is scheduled. What happens if hardware fails that morning?",
     answer:
       "Clients on an AMC contract receive priority on-site response. GS IT engineers are Dubai-based, so same-day or next-business-morning attendance is the standard for critical failures. Quarterly preventive maintenance visits under AMC also reduce the likelihood of faults occurring close to high-priority events.",
+    links: [{ text: "AMC contract", href: "/av-annual-maintenance-contract" }],
   },
   {
     question: "Should I go with an interactive display or a standard screen?",
     answer:
       "If the room is used for whiteboarding, training, or multi-presenter sessions, go with interactive conference room display solutions. If it's purely for video calls and content viewing, a standard commercial display is sharper and cheaper. We'll tell you which fits based on how the room actually runs.",
+    links: [{ text: "interactive conference room display solutions", href: "/interactive-display-solutions" }],
   },
   {
     question: "Can GS IT take responsibility for rooms that a different company originally installed?",
@@ -687,6 +709,7 @@ export const faqHeaderData = {
     question: "Is wireless presentation secure enough for a boardroom where confidential content is shared?",
     answer:
       "Enterprise wireless meeting room solutions like presentation systems from Barco and comparable vendors support network segmentation, guest isolation, and encrypted transmission. GS IT configures them on a dedicated VLAN to ensure presentation traffic does not travel across the corporate network.",
+    links: [{ text: "Enterprise wireless meeting room solutions", href: "/wireless-presentation" }],
   },
   {
     question: "How long does a typical single-room installation take from design approval to a usable room?",
@@ -704,31 +727,31 @@ export const whyChooseUsData = {
     {
       title: "Entirely Dubai-Based Team",
       description: "Every technician works right out of Dubai. Urgent repairs and visits happen fast without overseas routing delays.",
-    }, 
+    },
     {
       title: "Authorized Partner Network",
       description: "Our direct ties with major brands guarantee full warranty support. You get genuine hardware instead of grey stock.",
-    },  
+    },
     {
       title: "Single Scope, One Contractor",
       description: "We handle design and support under one contract, meaning the same dedicated team builds and maintains your system.",
-    },  
+    },
     {
       title: "Experience Across Every Room Size",
       description: "From huddle rooms to huge auditoriums, our team deploys every room type successfully in real UAE environments.",
-    },  
+    },
     {
       title: "Documented Handover & Training ",
       description: "Along with complete documentation, your office team receives hands-on training to become completely self-sufficient.",
-    },  
+    },
     {
       title: "Post-Installation Support Contracts",
       description: "Our AMC plans include scheduled maintenance visits, plus you get rapid on-site troubleshooting if an AV fault occurs.",
-      link:'/'
-    },    
+      link:'/av-annual-maintenance-contract'
+    },
   ],
-}  
- 
+}
+
    export const deploymentProcessData = {
   tag: "Deployment Procedure",
   heading: "How We Build\nYour Meeting Room Setup in Dubai",
@@ -757,23 +780,21 @@ export const whyChooseUsData = {
       title: "Professional Installation & Integration",
       description:
         "Cabling, mounting, ceiling microphones and speakers, coordinated in project meetings with your fit-out team.",
-      link: { text: "AV Installation", href: "#" }, // update href
+      link: { text: "AV Installation", href: "/av-installation-and-integration" },
     },
     {
       title: "Programming & Tuning",
       description:
         "Control panels programmed, DSP tuned, Teams or Zoom room accounts and calendars connected, and network quality of service applied.",
-      link: { text: "AV programming", href: "#" }, // update href
+      link: { text: "AV programming", href: "/av-programming" },
     },
     {
-      title: "Quality Check & Training",
-      description:
-        "Every room is tested on real calls. Your staff are trained in the room and your IT team gets admin training.",
+      title: "Testing & Commissioning",
+      description: "Every room is tested on real calls, from every seat, before we sign it off.",
     },
     {
-      title: "Quality Check & Training", // the comp repeats this step, update with the real 8th step
-      description:
-        "Every room is tested on real calls. Your staff are trained in the room and your IT team gets admin training.",
+      title: "Training & Handover",
+      description: "Your staff are trained in the room, your IT team gets admin training, and you receive full documentation.",
     },
   ],
   receive: {
@@ -795,7 +816,7 @@ export const supportAfterGoLiveData = {
   highlightLast: 5,
   description:
     "A meeting room is only as good as its worst week. Choose the support that fits how much your rooms matter, and grow from one room to many without starting again.",
-  note: "Want AV covered alongside the rest of your technology? It can sit inside a GS IT IT AMC.",
+  note: "Want AV covered alongside the rest of your technology? It can sit inside your GS IT AMC contract.",
   items: [
     {
       icon: "Headset",
@@ -829,7 +850,7 @@ export const supportAfterGoLiveData = {
     },
   ],
 };
- 
+
 export const consultationData = {
   tag: "GET STARTED",
   heading: "Book a Room {{Consultation}}",

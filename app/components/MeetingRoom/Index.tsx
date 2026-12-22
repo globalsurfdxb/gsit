@@ -23,7 +23,7 @@ import {
 const Index = () => {
   return (
     <>
-      <BannerMain bannerData={bannerData} classpointdes="lg:max-w-[260px] 2xl:max-w-[248px]" descstyle="max-w-[59ch]" padding={'pt-[280px]   pb-4 md:py-[82px]  lg:py-[80px] 2xl:py-[128px]  3xl:py-[146px]'} />
+      <BannerMain bannerData={bannerData} useMobbannerAlt classpointdes="lg:max-w-[260px] 2xl:max-w-[248px]" descstyle="max-w-[59ch]" padding={'pt-[280px]   pb-4 md:py-[82px]  lg:py-[80px] 2xl:py-[128px]  3xl:py-[146px]'} />
       <TrustedBy TrustedbyData={TrustedbyData} />
       <Overview rightFitData={rightFitData} variant={'defaultBorder'} subtitleClass='max-w-[46ch]' />
       <RoomConfigTabsSection data={roomConfigTabsData} variant={'default'} subtitleClass="max-w-[66ch]" />
@@ -37,7 +37,10 @@ const Index = () => {
       <DeploymentProcessSection data={deploymentProcessData} variant={'subtitle'} />
       <SupportAfterGoLiveSection data={supportAfterGoLiveData} /> 
       <FaqSection faqHeaderData={faqHeaderData} faqData={faqHeaderData.faqData} variant={'default'} /> 
-      <ExpertRecommendations data={consultationData} variant="subtitle" />
+      {/* #consultation: the Book a Room Consultation form section (hero and room configuration CTAs scroll here) */}
+      <div id="consultation" className="scroll-mt-4">
+        <ExpertRecommendations data={consultationData} variant="subtitle" />
+      </div>
     </>
   );
 };
