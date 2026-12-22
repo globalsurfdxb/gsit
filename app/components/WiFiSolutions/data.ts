@@ -284,7 +284,7 @@ export const usecaseData = {
     description: "Unified infrastructure manages high-density traffic across large multi-floor campuses.",
     image: "/assets/images/wi-fi-solutions/solution2.jpeg",
     highlighted: false,
-    url: "/campus-wifi-solutions",
+    url: "/enterprise-wifi-solutions",
   },
   {
     id: "residential-buildings",
@@ -293,7 +293,7 @@ export const usecaseData = {
     description: "Professional AP installation for multi-floor villas, large homes, and outdoor spaces",
     image: "/assets/images/wi-fi-solutions/solution3.jpeg",
     highlighted: false,
-    url: "/large-home-wi-fi-solutions",
+    url: "/villa-wifi-solutions",
   },
   {
     id: "corporate-office-spaces",
