@@ -17,6 +17,7 @@ export interface ServiceItem {
   badge?: { text: string; tone?: "neutral" | "blue" | "green" }; // small status pill at the bottom, e.g. "Usually included"
   kicker?: string; // small uppercase line above the icon, e.g. "AI features"
   dark?: boolean; // navy card, e.g. the lead card of a row or a closing call to action
+  heading?: "h3" | "h4"; // opt-in: heading level of the title (default h3, same look)
 }
 
 const BADGE = {
@@ -68,6 +69,7 @@ function linkify(text: string, links?: TextLink[]): ReactNode {
 
 // One icon card; also used on its own under other sections (e.g. the architecture diagram)
 export function ServiceCard({ item, tint }: { item: ServiceItem; tint?: boolean }) {
+  const Title = item.heading ?? "h3";
   return (
     <article
       className={`flex min-w-0 flex-col gap-3.5 rounded-2xl border p-4 lg:p-6 transition-colors duration-300 ${
@@ -86,7 +88,7 @@ export function ServiceCard({ item, tint }: { item: ServiceItem; tint?: boolean 
           <LucideIcon name={item.icon} className={`size-5.5 ${item.dark ? "text-white" : "text-primary"}`} strokeWidth={1} />
         </span>
       )}
-      <h3 className={`text-[20px] font-medium leading-[1.35] tracking-[-0.03em] ${item.dark ? "text-white" : "text-[#111]"}`}>
+      <Title className={`text-[20px] font-medium leading-[1.35] tracking-[-0.03em] ${item.dark ? "text-white" : "text-[#111]"}`}>
         {item.link ? (
           <Link href={item.link.href} className="transition-colors hover:text-primary">
             {item.title}
@@ -94,7 +96,7 @@ export function ServiceCard({ item, tint }: { item: ServiceItem; tint?: boolean 
         ) : (
           item.title
         )}
-      </h3>
+      </Title>
       <p className={`text-18 ${item.dark ? "text-white/80" : "text-paragraph"}`}>{linkify(item.description, item.links)}</p>
       {item.badge && (
         <span className={`mt-auto inline-flex items-center gap-1.5 self-start rounded-full px-3 py-1 text-[13px] font-medium ${item.dark ? "bg-white/14 text-white" : BADGE[item.badge.tone ?? "neutral"]}`}>

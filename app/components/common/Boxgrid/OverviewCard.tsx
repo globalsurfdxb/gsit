@@ -18,6 +18,7 @@ export interface OverviewData {
   subhead?: string;
   cards: OverviewCardItem[]; // exactly 4 expected
   image: string;
+  imageAlt?: string; // optional alt text for the image; empty (decorative) when left out
 }
 
 interface OverviewGridProps {
@@ -83,7 +84,7 @@ export default function OverviewGrid({
           </div>
 
           <div className="relative rounded-2xl overflow-hidden min-h-[280px] h-full">
-            <Image src={data.image} alt="" fill className="object-cover" />
+            <Image src={data.image} alt={data.imageAlt ?? ""} fill className="object-cover" />
           </div>
         </div>
       </div>
