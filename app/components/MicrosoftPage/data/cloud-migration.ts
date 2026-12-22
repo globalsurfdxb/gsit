@@ -142,39 +142,71 @@ export const page: MicrosoftPageData = {
       "@context": "https://schema.org",
       "@type": "BreadcrumbList",
       itemListElement: [
-        { "@type": "ListItem", position: 1, name: "Home", item: "https://www.gs-it.ae/" },
-        { "@type": "ListItem", position: 2, name: "Cloud & AI", item: "https://www.gs-it.ae/cloud-and-ai-solutions" },
-        { "@type": "ListItem", position: 3, name: "Cloud Migration", item: "https://www.gs-it.ae/cloud-migration" },
+        {
+          "@type": "ListItem",
+          position: 1,
+          name: "Home",
+          item: "https://www.gs-it.ae/",
+        },
+        {
+          "@type": "ListItem",
+          position: 2,
+          name: "Cloud & AI",
+          item: "https://www.gs-it.ae/cloud-and-ai-solutions",
+        },
+        {
+          "@type": "ListItem",
+          position: 3,
+          name: "Cloud Migration",
+          item: "https://www.gs-it.ae/cloud-migration",
+        },
       ],
     },
     {
       "@context": "https://schema.org",
-      "@type": "FAQPage"
+      "@type": "FAQPage",
     },
   ],
   heroPhoto: true,
   hero: {
-    crumbs: [{ label: "Home", href: "/" }, { label: "Cloud & AI", href: "/cloud-and-ai-solutions" }, { label: "Cloud Migration" }],
+    crumbs: [
+      { label: "Home", href: "/" },
+      { label: "Cloud & AI", href: "/cloud-and-ai-solutions" },
+      { label: "Cloud Migration" },
+    ],
     tag: "Cloud migration in Dubai & the UAE",
-    heading: "Cloud Migration Services in the UAE,\nTested Before Your Users Switch",
+    heading:
+      "Cloud Migration Services in the UAE,\nTested Before Your Users Switch",
     highlightLast: 5,
     description:
       "You need your servers and applications in the cloud without losing working days or data along the way. GS IT moves them one wave at a time, tests each workload in the cloud before your users switch over, and agrees a way back before every cutover.",
-    backgroundImage: "/assets/images/cloud-migration/cloud-migration-hero.webp",
-    backgroundImageAlt: "Three colleagues on an office sofa looking at a laptop together",
-    mobbanner: "/assets/images/cloud-migration/cloud-migration-hero-mobile.webp",
+    backgroundImage: "/assets/images/cloud-migration/cloud-migration-hr.webp",
+    backgroundImageAlt:
+      "Three colleagues on an office sofa looking at a laptop together",
+    mobbanner: "/assets/images/cloud-migration/cloud-migration-mbl.webp",
     buttons: [
       {
         text: "Request a migration assessment",
         icon: "ArrowRight",
         bgButton: "bg-primary",
         dark: true,
-        href: enquiryHref("assess", { src: "Hero: Request a migration assessment" }),
+        href: enquiryHref("assess", {
+          src: "Hero: Request a migration assessment",
+        }),
       },
-      { text: "See how it works", icon: "ArrowDown", bgButton: "bg-white", dark: false, href: "#process" },
+      {
+        text: "See how it works",
+        icon: "ArrowDown",
+        bgButton: "bg-white",
+        dark: false,
+        href: "#process",
+      },
     ],
     points: [
-      { value: `${portfolioData.years}+ years`, desc: "delivering IT projects in the UAE" },
+      {
+        value: `${portfolioData.years}+ years`,
+        desc: "delivering IT projects in the UAE",
+      },
       { value: "Wave-based", desc: "workloads moved in tested batches" },
       { value: "In-country", desc: "UAE region options for data residency" },
       { value: "Rollback", desc: "fallback path agreed before each cutover" },
@@ -189,43 +221,68 @@ export const page: MicrosoftPageData = {
         tag: "Why businesses move",
         heading: "What Usually Starts\na Cloud Migration",
         highlightLast: 3,
-        subhead: "Most moves begin with a practical deadline, not a technology goal. These are the situations we hear about most often.",
+        subhead:
+          "Most moves begin with a practical deadline, not a technology goal. These are the situations we hear about most often.",
         data: [
           {
             icon: I.server,
             title: "Servers Reaching End of Support",
-            description: "Warranty and security updates run out, and each repair takes longer to arrange.",
-            cost: { label: day, text: "patching and parts become harder to plan, and the risk of an unplanned outage grows." },
+            description:
+              "Warranty and security updates run out, and each repair takes longer to arrange.",
+            cost: {
+              label: day,
+              text: "patching and parts become harder to plan, and the risk of an unplanned outage grows.",
+            },
           },
           {
             icon: I.doc,
             title: "A Hosting Renewal Coming Up",
-            description: "Your hosting or colocation contract is due, and renewing locks you in for another term.",
-            cost: { label: day, text: "moving after the renewal date means paying for two environments at once." },
+            description:
+              "Your hosting or colocation contract is due, and renewing locks you in for another term.",
+            cost: {
+              label: day,
+              text: "moving after the renewal date means paying for two environments at once.",
+            },
           },
           {
             icon: I.scale,
             title: "Systems That Slow Down at Peak",
-            description: "Month-end, seasonal or project peaks push servers past what they can handle.",
-            cost: { label: day, text: "staff wait on reports and transactions, and new hardware takes weeks to arrive." },
+            description:
+              "Month-end, seasonal or project peaks push servers past what they can handle.",
+            cost: {
+              label: day,
+              text: "staff wait on reports and transactions, and new hardware takes weeks to arrive.",
+            },
           },
           {
             icon: I.pin,
             title: "Unclear Data Residency Rules",
-            description: "Nobody is sure which records may be hosted outside the UAE, so the move stalls.",
-            cost: { label: day, text: "decisions wait on legal review, and old systems stay in service longer than planned." },
+            description:
+              "Nobody is sure which records may be hosted outside the UAE, so the move stalls.",
+            cost: {
+              label: day,
+              text: "decisions wait on legal review, and old systems stay in service longer than planned.",
+            },
           },
           {
             icon: I.moon,
             title: "A Cutover Nobody Wants to Own",
-            description: "Fear of downtime on a core system keeps the move on hold.",
-            cost: { label: day, text: "ageing systems keep running past their planned replacement date." },
+            description:
+              "Fear of downtime on a core system keeps the move on hold.",
+            cost: {
+              label: day,
+              text: "ageing systems keep running past their planned replacement date.",
+            },
           },
           {
             icon: I.card,
             title: "Cloud Bills Higher Than Planned",
-            description: "Servers copied across at their old size, plus idle test machines and unattached storage.",
-            cost: { label: day, text: "monthly spend runs above forecast, and the business case is questioned." },
+            description:
+              "Servers copied across at their old size, plus idle test machines and unattached storage.",
+            cost: {
+              label: day,
+              text: "monthly spend runs above forecast, and the business case is questioned.",
+            },
           },
         ],
       },
@@ -237,32 +294,48 @@ export const page: MicrosoftPageData = {
         tag: "Business outcomes",
         heading: "Smarter Cloud Migration\nFocused on Business Continuity",
         highlightLast: 4,
-        subhead: "As one of the cloud migration companies in the UAE, GS IT plans each move around the systems your business relies on most.",
+        subhead:
+          "As one of the cloud migration companies in the UAE, GS IT plans each move around the systems your business relies on most.",
         data: [
           {
             icon: I.moon,
             title: "Working Days Kept",
-            description: "Cutovers run in off-peak windows you approve. Staff stay on the existing systems until each switch.",
+            description:
+              "Cutovers run in off-peak windows you approve. Staff stay on the existing systems until each switch.",
           },
-          { icon: I.card, title: "Running Costs Forecast", description: "Detailed monthly cloud spend estimates are ready prior to moving workloads." },
+          {
+            icon: I.card,
+            title: "Running Costs Forecast",
+            description:
+              "Detailed monthly cloud spend estimates are ready prior to moving workloads.",
+          },
           {
             icon: I.sun,
             title: "Right-Sized From Day One",
-            description: "Each workload is sized against measured usage, not its old server, so you pay for what it uses.",
+            description:
+              "Each workload is sized against measured usage, not its old server, so you pay for what it uses.",
           },
           {
             icon: I.server,
             title: "Old Hardware Retired",
-            description: "Server rooms and ageing hardware are cleared out, and unused systems are retired before the move.",
+            description:
+              "Server rooms and ageing hardware are cleared out, and unused systems are retired before the move.",
           },
           {
             icon: I.undo,
             title: "Lower Risk at Each Cutover",
-            description: "The original system stays ready to take traffic back if a check fails after the switch.",
+            description:
+              "The original system stays ready to take traffic back if a check fails after the switch.",
           },
-          { icon: I.shield, title: "Security Carried Across", description: "Firewall rules and access policies align with UAE data residency requirements." },
+          {
+            icon: I.shield,
+            title: "Security Carried Across",
+            description:
+              "Firewall rules and access policies align with UAE data residency requirements.",
+          },
         ],
-        aside: "We don't publish average savings figures. Your cost and capacity numbers come from your own assessment, based on measured usage.",
+        aside:
+          "We don't publish average savings figures. Your cost and capacity numbers come from your own assessment, based on measured usage.",
       },
     },
     {
@@ -275,24 +348,61 @@ export const page: MicrosoftPageData = {
         subhead:
           "Our cloud data migration solutions range from a single application to a full data centre or a move from another cloud into Microsoft Azure.",
         data: [
-          { icon: I.move, title: "Rehosting (Lift-and-Shift)", description: "Workloads move to cloud servers as-is without code modifications." },
-          { icon: I.sun, title: "Re-platforming", description: "Minor updates offload infrastructure control to managed cloud services." },
-          { icon: I.code, title: "Refactoring & Rearchitecting", description: "Apps are rebuilt with cloud-native services and APIs to scale on need." },
-          { icon: I.server, title: "Data Centre Migration", description: "Server rooms and mainframes move to Microsoft Azure." },
-          { icon: I.hybrid, title: "Hybrid Cloud Migration", description: "Critical data stays on site while general workloads expand online." },
+          {
+            icon: I.move,
+            title: "Rehosting (Lift-and-Shift)",
+            description:
+              "Workloads move to cloud servers as-is without code modifications.",
+          },
+          {
+            icon: I.sun,
+            title: "Re-platforming",
+            description:
+              "Minor updates offload infrastructure control to managed cloud services.",
+          },
+          {
+            icon: I.code,
+            title: "Refactoring & Rearchitecting",
+            description:
+              "Apps are rebuilt with cloud-native services and APIs to scale on need.",
+          },
+          {
+            icon: I.server,
+            title: "Data Centre Migration",
+            description: "Server rooms and mainframes move to Microsoft Azure.",
+          },
+          {
+            icon: I.hybrid,
+            title: "Hybrid Cloud Migration",
+            description:
+              "Critical data stays on site while general workloads expand online.",
+          },
           {
             icon: I.clouds,
             title: "Cloud-to-Cloud Migration",
-            description: "Workloads and data move into Microsoft Azure from another public cloud provider.",
+            description:
+              "Workloads and data move into Microsoft Azure from another public cloud provider.",
           },
-          { icon: I.db, title: "Database Migration", description: "Databases move to managed cloud services with replication for uptime." },
+          {
+            icon: I.db,
+            title: "Database Migration",
+            description:
+              "Databases move to managed cloud services with replication for uptime.",
+          },
           {
             icon: I.mail,
             title: "Microsoft 365 & SaaS Migration",
-            description: "Email and collaboration moves are handled by our dedicated M365 team.",
+            description:
+              "Email and collaboration moves are handled by our dedicated M365 team.",
             moreLinks: [
-              { text: "Microsoft 365 migration", href: "/microsoft-365-migration-service" },
-              { text: "SharePoint consulting", href: "/microsoft-sharepoint-consultancy" },
+              {
+                text: "Microsoft 365 migration",
+                href: "/microsoft-365-migration-service",
+              },
+              {
+                text: "SharePoint consulting",
+                href: "/microsoft-sharepoint-consultancy",
+              },
             ],
           },
         ],
@@ -312,14 +422,45 @@ export const page: MicrosoftPageData = {
         tag: "Continuity safeguards",
         heading: "Controls That Protect Uptime\n& Data During Each Cutover",
         highlightLast: 5,
-        subhead: "Our cloud migration services in Dubai use these safeguards so live systems keep running through the move.",
+        subhead:
+          "Our cloud migration services in Dubai use these safeguards so live systems keep running through the move.",
         data: [
-          { icon: I.sync, title: "Continuous Replication", description: "Source data keeps syncing to the cloud until cutover so the final switch is quick." },
-          { icon: I.undo, title: "Agreed Rollback Path", description: "If a check fails after cutover the original system stays ready to take traffic back." },
-          { icon: I.checklist, title: "Data Integrity Checks", description: "Record counts and checksums are compared between source and target after transfer." },
-          { icon: I.clock, title: "Planned Cutover Windows", description: "Switchovers happen in late or weekend hours you approve to keep staff impact low." },
-          { icon: I.parallel, title: "Parallel Running", description: "Critical systems can run in both places briefly while users confirm results match." },
-          { icon: I.globe, title: "DNS & Network Staging", description: "Routes and DNS records are prepared ahead so users reach the new systems at once." },
+          {
+            icon: I.sync,
+            title: "Continuous Replication",
+            description:
+              "Source data keeps syncing to the cloud until cutover so the final switch is quick.",
+          },
+          {
+            icon: I.undo,
+            title: "Agreed Rollback Path",
+            description:
+              "If a check fails after cutover the original system stays ready to take traffic back.",
+          },
+          {
+            icon: I.checklist,
+            title: "Data Integrity Checks",
+            description:
+              "Record counts and checksums are compared between source and target after transfer.",
+          },
+          {
+            icon: I.clock,
+            title: "Planned Cutover Windows",
+            description:
+              "Switchovers happen in late or weekend hours you approve to keep staff impact low.",
+          },
+          {
+            icon: I.parallel,
+            title: "Parallel Running",
+            description:
+              "Critical systems can run in both places briefly while users confirm results match.",
+          },
+          {
+            icon: I.globe,
+            title: "DNS & Network Staging",
+            description:
+              "Routes and DNS records are prepared ahead so users reach the new systems at once.",
+          },
         ],
       },
     },
@@ -330,12 +471,18 @@ export const page: MicrosoftPageData = {
         tag: "Solution architecture",
         heading: "How the New Environment\nFits Around What You Keep",
         highlightLast: 5,
-        subhead: "The cloud side is built before any workload moves, then connected to your current site so data can copy across safely.",
-        label: "Migration architecture: your current site connects through a secure link to a cloud landing zone",
+        subhead:
+          "The cloud side is built before any workload moves, then connected to your current site so data can copy across safely.",
+        label:
+          "Migration architecture: your current site connects through a secure link to a cloud landing zone",
         source: {
           kicker: "Source",
           title: "Your Current Site",
-          items: ["Servers in your own server room", "Workloads at a hosting or colocation provider", "Workloads in another public cloud"],
+          items: [
+            "Servers in your own server room",
+            "Workloads at a hosting or colocation provider",
+            "Workloads in another public cloud",
+          ],
         },
         link: {
           title: "Secure Connection",
@@ -345,10 +492,22 @@ export const page: MicrosoftPageData = {
           kicker: "Target",
           title: "Cloud Landing Zone, in a UAE Region Where Required",
           parts: [
-            { title: "Identity & access", text: "Role-based access and sign-in controls, set before launch." },
-            { title: "Network & security rules", text: "Network design and firewall rules from our security staff." },
-            { title: "Workloads", text: "Cloud servers, managed databases and storage, sized per workload." },
-            { title: "Logging & audit", text: "Activity logging and audit trails, in place before go-live." },
+            {
+              title: "Identity & access",
+              text: "Role-based access and sign-in controls, set before launch.",
+            },
+            {
+              title: "Network & security rules",
+              text: "Network design and firewall rules from our security staff.",
+            },
+            {
+              title: "Workloads",
+              text: "Cloud servers, managed databases and storage, sized per workload.",
+            },
+            {
+              title: "Logging & audit",
+              text: "Activity logging and audit trails, in place before go-live.",
+            },
           ],
         },
         data: [
@@ -361,7 +520,8 @@ export const page: MicrosoftPageData = {
           {
             icon: I.globe,
             title: "How Users Reach It",
-            description: "Routes and DNS records are prepared ahead, so users reach the new systems as soon as each wave cuts over.",
+            description:
+              "Routes and DNS records are prepared ahead, so users reach the new systems as soon as each wave cuts over.",
           },
           {
             icon: I.db,
@@ -380,37 +540,56 @@ export const page: MicrosoftPageData = {
         tag: "Migration process",
         heading: "How a Server to Cloud Migration\nRuns From Start to Finish",
         highlightLast: 5,
-        subhead: "Each server to cloud migration follows one sequence so issues show up in testing and stay out of production.",
+        subhead:
+          "Each server to cloud migration follows one sequence so issues show up in testing and stay out of production.",
         data: [
           {
             title: "Discovery & Inventory",
             text: "Scanning tools record each server and app with its usage and the systems it needs.",
-            receive: { label: receive, text: "a workload inventory and dependency map." },
+            receive: {
+              label: receive,
+              text: "a workload inventory and dependency map.",
+            },
           },
           {
             title: "Assessment & Wave Plan",
             text: "Workloads are grouped into waves and each one gets a migration path and target size.",
-            receive: { label: receive, text: "a migration path per application, a monthly cost forecast and a UAE residency check." },
+            receive: {
+              label: receive,
+              text: "a migration path per application, a monthly cost forecast and a UAE residency check.",
+            },
           },
           {
             title: "Landing Zone Build",
             text: "The target cloud gets its network design with identity controls and security rules.",
-            receive: { label: receive, text: "the documented network, identity and security design." },
+            receive: {
+              label: receive,
+              text: "the documented network, identity and security design.",
+            },
           },
           {
             title: "Pilot Migration",
             text: "A low-risk workload moves first to prove the method and expose gaps before scale-up.",
-            receive: { label: receive, text: "pilot results and any changes to the plan." },
+            receive: {
+              label: receive,
+              text: "pilot results and any changes to the plan.",
+            },
           },
           {
             title: "Wave Migration & Cutover",
             text: "Data replicates in the background and each wave cuts over in an agreed quiet window.",
-            receive: { label: receive, text: "a cutover and rollback plan for each wave, agreed in advance." },
+            receive: {
+              label: receive,
+              text: "a cutover and rollback plan for each wave, agreed in advance.",
+            },
           },
           {
             title: "Validation & Handover",
             text: "Users test their applications and your team receives runbooks with as-built records.",
-            receive: { label: receive, text: "runbooks and as-built documentation." },
+            receive: {
+              label: receive,
+              text: "runbooks and as-built documentation.",
+            },
           },
         ],
       },
@@ -439,7 +618,8 @@ export const page: MicrosoftPageData = {
       table: {
         id: "strategy",
         title: "Choosing the Right Migration Path for Each Application",
-        intro: "A sound cloud migration plan gives each application its own path based on its age and value.",
+        intro:
+          "A sound cloud migration plan gives each application its own path based on its age and value.",
         columns: ["Application situation", "Path", "Reason it fits"],
         pill: 1,
         rows: [
@@ -508,7 +688,8 @@ export const page: MicrosoftPageData = {
           {
             icon: I.pin,
             title: "UAE Regions for Data Residency",
-            description: "Azure runs two UAE regions, UAE North in Dubai and UAE Central in Abu Dhabi, so data can stay in-country.",
+            description:
+              "Azure runs two UAE regions, UAE North in Dubai and UAE Central in Abu Dhabi, so data can stay in-country.",
           },
           {
             icon: I.card,
@@ -526,7 +707,12 @@ export const page: MicrosoftPageData = {
         platforms: {
           strong: "Platforms and partnerships.",
           text: "GS IT is a Microsoft partner in Dubai.",
-          links: [{ text: "Microsoft partner in Dubai", href: "/microsoft-partner-dubai" }],
+          links: [
+            {
+              text: "Microsoft partner in Dubai",
+              href: "/microsoft-partner-dubai",
+            },
+          ],
           chips: [
             { text: "Microsoft Azure", href: "/azure-cloud-solutions" },
             { text: "Microsoft 365", href: "/microsoft-365-migration-service" },
@@ -538,9 +724,21 @@ export const page: MicrosoftPageData = {
       type: "services",
       columns: 3,
       figures: [
-        { value: `${portfolioFormatted.clients}+`, title: "Clients served", text: "Businesses across the UAE, from single offices to multi-site groups." },
-        { value: "150+", title: "Specialists in-house", text: "Cloud, network and security teams under one roof." },
-        { value: "98%", title: "Client retention", text: "Most clients stay with us after the first project." },
+        {
+          value: `${portfolioFormatted.clients}+`,
+          title: "Clients served",
+          text: "Businesses across the UAE, from single offices to multi-site groups.",
+        },
+        {
+          value: "150+",
+          title: "Specialists in-house",
+          text: "Cloud, network and security teams under one roof.",
+        },
+        {
+          value: "98%",
+          title: "Client retention",
+          text: "Most clients stay with us after the first project.",
+        },
       ],
       data: {
         tag: "Why choose us",
@@ -552,22 +750,26 @@ export const page: MicrosoftPageData = {
           {
             icon: I.network,
             title: "Network Engineers on the Project",
-            description: "Our network team sizes links and VPN tunnels for replication so transfers finish on time.",
+            description:
+              "Our network team sizes links and VPN tunnels for replication so transfers finish on time.",
           },
           {
             icon: I.shield,
             title: "Security Team Involvement",
-            description: "Firewall rules and identity policies for the new cloud are designed by our security staff.",
+            description:
+              "Firewall rules and identity policies for the new cloud are designed by our security staff.",
           },
           {
             icon: I.doc,
             title: "Scope Agreed Workload by Workload",
-            description: "A written scope lists each workload with its path and cutover date before work starts.",
+            description:
+              "A written scope lists each workload with its path and cutover date before work starts.",
           },
           {
             icon: I.team,
             title: "Dubai-Based Delivery Team",
-            description: "Our engineers can be on site for cutover nights and user testing at your Dubai premises.",
+            description:
+              "Our engineers can be on site for cutover nights and user testing at your Dubai premises.",
           },
           {
             icon: I.scale,
@@ -578,7 +780,8 @@ export const page: MicrosoftPageData = {
           {
             icon: I.headset,
             title: "Post-Migration Care Under AMC",
-            description: "Clients on an annual maintenance contract keep our engineers for monitoring after go-live.",
+            description:
+              "Clients on an annual maintenance contract keep our engineers for monitoring after go-live.",
           },
         ],
       },
@@ -603,32 +806,38 @@ export const page: MicrosoftPageData = {
           {
             icon: I.pin,
             title: "In-Country Cloud Regions",
-            description: "Microsoft Azure regions in Dubai and Abu Dhabi keep sensitive files in-country.",
+            description:
+              "Microsoft Azure regions in Dubai and Abu Dhabi keep sensitive files in-country.",
           },
           {
             icon: I.law,
             title: "Federal Data Protection Law",
-            description: "Personal data handling is reviewed against UAE federal rules before transfer begins.",
+            description:
+              "Personal data handling is reviewed against UAE federal rules before transfer begins.",
           },
           {
             icon: I.layout,
             title: "Free Zone Regulations",
-            description: "Specialised plans accommodate data protection laws specific to financial free zones.",
+            description:
+              "Specialised plans accommodate data protection laws specific to financial free zones.",
           },
           {
             icon: I.bank,
             title: "Sector Requirements",
-            description: "We apply customised security controls for banking and healthcare cloud workloads.",
+            description:
+              "We apply customised security controls for banking and healthcare cloud workloads.",
           },
           {
             icon: I.lock,
             title: "Encryption in Transit & at Rest",
-            description: "Confidential data is encrypted and stays secure throughout the transfer and storage.",
+            description:
+              "Confidential data is encrypted and stays secure throughout the transfer and storage.",
           },
           {
             icon: I.audit,
             title: "Access & Audit Trails",
-            description: "Role-based access and activity logging are set up before operational launch phases.",
+            description:
+              "Role-based access and activity logging are set up before operational launch phases.",
           },
         ],
       },
@@ -639,7 +848,8 @@ export const page: MicrosoftPageData = {
         tag: "Support & SLA",
         heading: "Clear Support Scope,\nBefore and After Go-Live",
         highlightLast: 4,
-        subhead: "Support depends on where you are in the project and whether you hold a GS IT annual maintenance contract (AMC).",
+        subhead:
+          "Support depends on where you are in the project and whether you hold a GS IT annual maintenance contract (AMC).",
         data: [
           {
             kicker: "During migration",
@@ -655,7 +865,10 @@ export const page: MicrosoftPageData = {
             title: "Your Team Takes Ownership",
             items: [
               "Runbooks and as-built documentation for your IT team",
-              { strong: "Without an AMC", text: ", our scope ends at handover" },
+              {
+                strong: "Without an AMC",
+                text: ", our scope ends at handover",
+              },
               "Later requests are quoted separately",
             ],
           },
@@ -665,7 +878,10 @@ export const page: MicrosoftPageData = {
             dark: true,
             items: [
               "Monitoring and support for the new cloud environment",
-              { strong: "10-minute remote response", text: " on critical issues" },
+              {
+                strong: "10-minute remote response",
+                text: " on critical issues",
+              },
               "Remote support available 24/7",
               "Office hours Monday to Friday, 8:30am to 5:30pm",
             ],
@@ -747,7 +963,12 @@ export const page: MicrosoftPageData = {
         type: "select",
         show: ["assess", "project", "consult"],
         empty: "Select",
-        options: ["Our own server room", "Hosting provider or colocation", "Another public cloud", "A mix of these"],
+        options: [
+          "Our own server room",
+          "Hosting provider or colocation",
+          "Another public cloud",
+          "A mix of these",
+        ],
       },
       {
         name: "servers",
@@ -771,22 +992,31 @@ export const page: MicrosoftPageData = {
         type: "select",
         show: ["assess", "project", "consult"],
         empty: "Not decided",
-        options: ["Within 3 months", "3 to 6 months", "Later this year", "Before a hosting renewal"],
+        options: [
+          "Within 3 months",
+          "3 to 6 months",
+          "Later this year",
+          "Before a hosting renewal",
+        ],
       },
     ],
     detailsTitle: "Your details",
     messageLabel: "Servers and core applications",
-    messagePlaceholder: "List your servers and key business applications, or anything else we should know",
+    messagePlaceholder:
+      "List your servers and key business applications, or anything else we should know",
     page: "cloud-migration",
     formKey: "service_tabbed_enquiry",
     endpoint: "/api/lets-talk",
     submitText: "Request a migration assessment",
     sendingText: "Sending…",
-    smallText: "A GS IT cloud engineer will review your request and reply with next steps.",
-    errorText: "Sorry, your request did not send. Please try again, or call us.",
+    smallText:
+      "A GS IT cloud engineer will review your request and reply with next steps.",
+    errorText:
+      "Sorry, your request did not send. Please try again, or call us.",
     doneTitle: "Thank you. Your request is in.",
     engineer: "cloud engineer",
     againText: "Send another request",
   },
-  footNote: "Product and company names mentioned on this page are trademarks of their respective owners.",
+  footNote:
+    "Product and company names mentioned on this page are trademarks of their respective owners.",
 };

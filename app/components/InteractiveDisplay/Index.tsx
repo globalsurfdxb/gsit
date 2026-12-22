@@ -15,17 +15,18 @@ import RoomFit from "./Sections/RoomFit";
 
 
 import { TrustedbyData, testimonialsData } from "@/app/components/common/data";
-import { bannerData, recomData, faqHeaderData, overviewData, usecaseData, roomFitItems, howitorksData, technicaldata, partnersHeaderData, logoData, whygsData } from "./data";
+import { bannerData, recomData, faqHeaderData, overviewData, usecaseData, roomFitItems, howitorksData, technicaldata, benefitsData, partnersHeaderData, logoData, whygsData } from "./data";
 const Index = () => {
   return (
     <>
       <BannerMain bannerData={bannerData} classpointdes="lg:max-w-[200px] 2xl:max-w-[240px] 3xl:max-w-[270px]" descstyle="max-w-[59ch]" padding={'pt-[341px]   pb-4 md:py-[82px]  lg:py-[80px] 2xl:py-[128px]  3xl:py-[130px]'} />
       <TrustedBy TrustedbyData={TrustedbyData} />
-      <Overview data={overviewData} maxw="max-w-[65ch]" spacey ="pt-[393px] pb-4 md:py-82 2xl:py-[152px]"/>
+      <Overview data={overviewData} maxw="max-w-[65ch]" spacey ="pt-[393px] pb-4 md:py-82 2xl:py-[152px]" headingAs="h2"/>
       <Usecase data={usecaseData} gridcount="3" subtitleClass='max-w-[160ch]' variant={'subtitleBorder'} />
+      <RoomFit data={roomFitItems} variant={'subtitleBorder'} />
       <Howitorks data={howitorksData} gridclass="grid-cols-1 md:grid-cols-2 lg:grid-cols-4  " boxheight="pt-14  xl:pt-[87px]" variant={'default'} subtitleClass='lg:max-w-[28ch]' />
       <TechnicalCapabilities data={technicaldata} variant={'subtitleBorder'} />
-      <RoomFit data={roomFitItems} variant={'subtitleBorder'} />
+      <WhyGsit data={benefitsData} variant={'subtitleBorder'} />
       <TechPartners headerData={partnersHeaderData} variant={'subtitle'} logo={logoData} />
       <WhyGsit data={whygsData} variant={'subtitleBorder'} subtitleClass="max-w[200ch]" /> 
       <Testimonials data={testimonialsData.review} header={testimonialsData.Header} />

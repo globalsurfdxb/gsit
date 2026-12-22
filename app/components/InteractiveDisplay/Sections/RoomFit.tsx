@@ -10,6 +10,7 @@ import SectionHeader from "@/app/components/common/Heading/SectionHeader";
         idealFor: string;
         typicalSettings: string;
         image: string;
+        alt?: string; // image alt; defaults to "<size> inch display"
  }
  interface BlogCardProps {
   tag: string;
@@ -110,7 +111,7 @@ export default function RoomFit({ data,variant ,subtitleClass}: SliderKnowledgeI
                       <div className="relative w-full aspect-[12/10]   overflow-hidden  mb-6 lg:hidden">
                         <Image
                           src={item.image}
-                          alt={`${item.size} inch display`}
+                          alt={item.alt ?? `${item.size} inch display`}
                           fill
                           className="object-cover"
                         />
@@ -146,7 +147,7 @@ export default function RoomFit({ data,variant ,subtitleClass}: SliderKnowledgeI
           <div className="relative w-full aspect-[11/10] h-full overflow-hidden bg-gray-100 hidden lg:block">
             <Image
               src={activeItem.image}
-              alt={`${activeItem.size} inch display`}
+              alt={activeItem.alt ?? `${activeItem.size} inch display`}
               fill
               className="object-cover"
               priority
