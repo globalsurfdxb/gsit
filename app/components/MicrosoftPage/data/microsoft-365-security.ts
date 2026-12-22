@@ -175,11 +175,10 @@ export const page: MicrosoftPageData = {
     highlightLast: 5,
     description:
       "Defender, Entra, Intune, Purview and Sentinel, set up as one system. If you are on Business Premium or Microsoft 365 E3 or E5, you already own part of this. GS IT switches it on, tunes it to your risk and keeps it current.",
-    backgroundImage: "/assets/images/microsoft/microsft-365.jpg",
+    backgroundImage: "/assets/images/microsoft/microsoft-365.png",
     backgroundImageAlt:
       "Professional working on a laptop at a desk with the Microsoft Solutions Partner badge",
-    mobbanner:
-      "/assets/images/microsoft/microsoft-365-security-solutions-mob-banner.jpeg",
+    mobbanner: "/assets/images/microsoft/365-security.webp",
     buttons: [
       {
         text: "Explore the products",

@@ -329,8 +329,8 @@ export type Section =
   // Definition: a lead, paragraphs and icon features beside a panel (link health, or switching & routing layers).
   // lead.strong: large bold lead; otherwise a plain intro line. headInside: tag and heading at the top of the left column
   | (Base & { type: "def"; headInside?: boolean; lead?: { text: string; strong?: boolean }; paragraphs: string[]; feats: IconItem[]; panel: DefPanel })
-  // Google reviews (Testimonials, shared review data)
-  | (Base & { type: "reviews" })
+  // Google reviews (Testimonials, shared review data). only (optional): show just these reviewers, by name (default: all)
+  | (Base & { type: "reviews"; only?: string[] })
   // Small-icon cards on a soft grey gradient, three to a row; an art item is an illustration tile (TileCards, e.g. large home Wi-Fi overview)
   | (Base & { type: "tiles"; items: TileItem[]; small?: boolean })
   // Cards with an icon, title and text over a tinted "Our Solution" strip (SolutionCards)
@@ -423,6 +423,7 @@ export interface CyberSolutionPage {
     // Photo layout (network & application security pages): the copy on a white fade over the photo, numbered steps,
     // call / email links and the form on a frosted card
     image?: string;
+    imageAlt?: string; // optional alt text for that photo; left off, the photo stays decorative (alt="")
     narrowForm?: boolean; // optional: form card at most 542px wide, like the IT AMC page (BaaS)
     steps?: { title: string; text: string }[];
     fields?: EnquiryField[]; // more fields after the select, e.g. hosting
