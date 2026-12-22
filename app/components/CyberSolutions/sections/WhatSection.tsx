@@ -6,7 +6,7 @@ import type { SectionOf } from "./pick";
 export default function WhatSection({ s, w = "max-w-[52ch]" }: { s: SectionOf<"what">; w?: string }) {
   return (
     <Shell id={s.id} head={s.head} subtitleClass={w}>
-      <WhatIs lead={s.lead} paragraphs={s.paragraphs} facts={s.facts} diagram={s.diagram} />
+      <WhatIs lead={s.lead} paragraphs={s.paragraphs} facts={s.facts} diagram={s.diagram} image={s.image} />
       <Extras items={s.after} />
     </Shell>
   );
