@@ -4,18 +4,18 @@ import bannerMobImage from "@/public/assets/images/cybersecurity/bannermob3.jpeg
 export { bannerMobImage };
 
 export const bannerData = {
-  tag: "Cybersecurity Solutions in Dubai & UAE",
-  heading: "Cybersecurity Services in \n Dubai for Growing Modern Businesses  ",
-  highlightLast: 5,
+  tag: "Cybersecurity Solutions in Dubai & UAE · Since 2013",
+  heading: "Cybersecurity Services in \n Dubai for Growing Businesses",
+  highlightLast: 4,
   description: "Stay ahead of threats with GS IT. As a trusted cybersecurity solutions provider, we secure your UAE business with reliable services customized to your specific risk profiles.",
   backgroundImage: "/assets/images/cybersecurity/banner.jpeg",
   backgroundImageAlt: "Hands typing on a laptop below a glowing shield and padlock icon",
   mobbanner: bannerMobImage.src,
   mobbannerAlt: "Hands typing on a laptop below a glowing shield and padlock icon",
   points:[
-   { value:"100+", desc:"Cybersecurity solutions deployed"},
-   { value:"25+", desc:"Certified security engineers"},
    { value:`${portfolioData.years}+`, desc:"Years securing UAE businesses"},
+   { value:"15+", desc:"Certified security engineers"},
+   { value:"100+", desc:"Cybersecurity solutions deployed"},
    { value:"24/7", desc:"Remote support & SOC option"}
   ],
   buttons: [
@@ -53,14 +53,14 @@ StatCard : [
     statSuffix: "Days Median",
     title: "Of hidden attacker access to your systems",
     description:
-      "Mandiant’s M-Trends 2026 puts the global median at 14 days, long enough to copy or encrypt business data.",
+      "According to Mandiant’s M-Trends 2026, the global median is 14 days, long enough to copy or encrypt business data.",
   },
   {
     stat: "AED 29M+",
     statSuffix: "",
     title: "Average cost of a data breach in the Middle East",
     description:
-      "IBM’s 2026 report puts the regional average at $8 million, and the aftermath always costs more than prevention.",
+      "With a regional average of $8 million in IBM’s 2026 report, the aftermath of a breach always costs more than prevention.",
   },
 ]
 };
@@ -170,17 +170,17 @@ export const approachData = {
   tag: "Our Approach",
   heading: "How We Build \n Your Security Posture",
   highlightLast: 3,
-  subhead: "We do not sell you tools and leave you to figure it out. Every engagement follows a structured process that starts with understanding your business, not our product catalog.",
+  subhead: "GS IT stays involved well beyond installation, and every engagement follows a structured process that starts with understanding your business and its risks.",
  data: [
   {
     "number": "01",
     "title": "Assess",
-    "description": "We audit your network, endpoints, email, access controls, and data handling to identify vulnerabilities and understand your organization's real security exposure."
+    "description": "We audit networks, endpoints, email, and access controls to uncover vulnerabilities."
   },
    {
     "number": "02",
     "title": "Design",
-    "description": "Assessment results shape a layered security design matched to your risk tolerance."
+    "description": "Assessment results shape a defense-in-depth security design matched to your risk tolerance."
   },
    {
     "number": "03",
@@ -199,33 +199,33 @@ export const whyGsitData = {
   tag: "Why GS IT ",
   heading: "Why Businesses \n Stay with Us ",
   highlightLast: 3,
-  subhead: "As one of the established cybersecurity companies in Dubai, GS IT recommends tools only after assessing your risks, and one team stays accountable for your IT and security long after deployment.",
+  subhead: "As one of the established cybersecurity companies in Dubai, GS IT recommends tools only after assessing your risks, and one team can manage both your IT and security long after deployment.",
   servicesData : [
   {
     icon: "FileSearchCorner",
     title: "We Start with a Risk Assessment",
-    description: "Before recommending anything, we audit your actual environment, so you clearly understand your real risks, not just suggested products.",
+    description: "Before recommending anything, we audit the actual environment and show where the real risks are.",
     href: "",
     featured: true,
   },
   {
     icon: "Clock",
     title: "24/7 Monitoring Available",
-    description: "Our cybersecurity monitoring services keep your environment protected, with real-time threat detection and response.",
+    description: "Our cybersecurity monitoring services track your environment in real time, with threat detection and response.",
     href: "",
     featured: false,
   },
   {
     icon: "Award",
     title: "Vendor-Certified Engineers",
-    description: "Our team holds certifications from Fortinet, Sophos, Cisco, and Microsoft, ensuring you work with experts who deeply understand these platforms.",
+    description: "Certifications from Fortinet, Sophos, Cisco, and Microsoft mean you work with engineers who know these platforms in depth.",
     href: "",
     featured: false,
   },
   {
     icon: "UsersRound",
-    title: "IT Security, One Team",
-    description: "Security that is isolated from IT creates blind spots. Because we manage both, our security controls work with your infrastructure, not against it.",
+    title: "One Team for IT & Security",
+    description: "When GS IT manages both IT and security, controls stay aligned with your infrastructure and accountability remains clear.",
     href: "",
     featured: false,
   },
@@ -247,8 +247,8 @@ export const whyGsitData = {
 };
 export const partnersHeaderData = {
   tag: " Technology Partners",
-  heading: "The Tools Behind \n Our Security Stack",
-  highlightLast: 3 ,
+  heading: "Certified Security \n Alliances",
+  highlightLast: 1,
   subhead: "We are certified partners with established cybersecurity vendors, so your tools are properly configured for your environment."
   };
    export const ctabannermData = {
@@ -282,17 +282,17 @@ export const faqHeaderData = {
   },
   {
     question: "What are the best cybersecurity practices?",
-    answer: "The best cybersecurity practices are multi-factor authentication, prompt software updates, and least privilege access for all accounts. Combined with tested backups and regular phishing training, these habits reduce vulnerabilities and help prevent data breaches effectively.",
-    links: [{ text: "multi-factor authentication", href: "/identity-and-access-management-solutions" }, { text: "least privilege access", href: "/privileged-access-management-dubai" }],
+    answer: "The best cybersecurity practices are multi-factor authentication, prompt software updates, and least-privilege access for all accounts. Combined with tested backups and regular phishing training, these habits reduce vulnerabilities and help prevent data breaches effectively.",
+    links: [{ text: "multi-factor authentication", href: "/identity-and-access-management-solutions" }, { text: "least-privilege access", href: "/privileged-access-management-dubai" }],
   },
   {
     question: "How can I protect my business from cybersecurity threats?",
-    answer: "Protecting your business starts with knowing where it is most exposed. A risk assessment shows which systems, accounts, and data need attention. For most companies the first priorities are multi-factor authentication and secure offsite backups, along with a properly configured firewall. Ongoing monitoring and staff training keep that protection current as threats change.",
+    answer: "Protecting your business starts with knowing where it is most exposed. A risk assessment shows which systems, accounts, and data need attention. For most companies, the first priorities are multi-factor authentication and secure offsite backups, along with a properly configured firewall. Ongoing monitoring and staff training keep that protection current as threats change.",
     links: [{ text: "secure offsite backups", href: "/backup-as-a-service" }, { text: "properly configured firewall", href: "/next-generation-firewall" }],
   },
   {
     question: "Why is cybersecurity protection important for Dubai businesses?",
-    answer: "Cybersecurity is essential for Dubai businesses because it protects sensitive data from rising cyberattacks and supports compliance with UAE data protection laws. It also keeps operations running and builds trust with customers. As a global business hub, companies face high risks of ransomware, phishing, and data breaches, which can result in severe financial losses, reputational damage, and legal penalties.",
+    answer: "Cybersecurity is essential for Dubai businesses because it protects sensitive data from rising cyberattacks and supports compliance with UAE data protection laws. It also keeps operations running and builds trust with customers. Because Dubai is a global business hub, companies here face high risks of ransomware, phishing, and data breaches, which can result in severe financial losses, reputational damage, and legal penalties.",
   },
   {
     question: "What range of cybersecurity services in Dubai does GS IT offer?",
@@ -301,7 +301,7 @@ export const faqHeaderData = {
   },
   {
     question: "Does GS IT provide cybersecurity support services?",
-    answer: "Yes, GS IT provides cybersecurity support services for the systems it deploys, including 24/7 remote support. Our engineers handle policy updates and incident response, and AMC clients get a 10-minute remote response on critical issues.",
+    answer: "Yes, GS IT provides cybersecurity support services for the systems it deploys, with remote support up to 24/7, depending on the plan. Our engineers handle policy updates and incident response, and AMC clients get a remote response within 0 to 10 minutes for every priority.",
     links: [{ text: "AMC clients", href: "/it-amc-dubai" }],
   },
   {
@@ -329,7 +329,7 @@ export const servicesData = {
   heading: "Cyber Risk Coverage\n for Businesses",
   highlightLast: 0,
   subhead:
-    "18 services across five areas, each one closing a specific gap in your organization. Start with the area that worries you most, or let us cover all five under one accountable team.",
+    "Every organization has gaps attackers can use, whether in its network, devices, identities, or data. You can address your most pressing risk first and extend protection to other areas as your needs grow.",
   note: { text: "Not sure where to start?", link: "Talk to our team", href: "/contact-it-services-dubai", after: "and we will map your gaps first." },
   linkLabel: "Explore service",
   categories: [
@@ -339,7 +339,7 @@ export const servicesData = {
       title: "Secure the Ways In.",
       description: "Control traffic at your network edge, in the cloud, and in front of the applications your customers and teams rely on.",
       services: [
-        { icon: "firewall", title: "Next-Generation Firewall", href: "/next-generation-firewall", text: "Advanced firewall protection that monitors, filters, and blocks cyber threats to keep your network secure." },
+        { icon: "firewall", title: "Next-Generation Firewall", href: "/next-generation-firewall", text: "Advanced firewall protection that monitors, filters, and blocks cyber threats to protect your network." },
         { icon: "cloudFirewall", title: "Cloud Firewall", href: "/cloud-firewall", text: "Firewall protection for your cloud workloads, managed under the same security policies as your office network." },
         { icon: "waf", title: "Web Application Firewall (WAF)", href: "/web-application-firewall-dubai", text: "Shields your websites, portals, and APIs from injection attacks, malicious bots, and traffic floods." },
         { icon: "ai", title: "AI Application Security", href: "/ai-application-security-dubai", text: "Protects the AI tools and apps your teams use from prompt injection, data leakage, and misuse." },
@@ -352,7 +352,7 @@ export const servicesData = {
       description: "Phishing emails and compromised laptops are a common way in. Secure both, wherever your people work.",
       services: [
         { icon: "endpoint", title: "Endpoint Security & EDR", href: "/endpoint-security", text: "Protects laptops, desktops, and servers from malware, ransomware, and unauthorized access, with threat detection and response built in." },
-        { icon: "email", title: "Email Security", href: "/email-security", text: "Prevents phishing, spam, and malicious emails from reaching your users and compromising data." },
+        { icon: "email", title: "Email Security", href: "/email-security", text: "Filters phishing, spam, and malicious emails before they reach your users and put data at risk." },
         { icon: "mdm", title: "Device Management (MDM / UEM)", href: "/device-management-solutions", text: "Enroll, configure, and secure company and personal devices from one console, so business data stays protected on any device." },
       ],
     },
@@ -362,7 +362,7 @@ export const servicesData = {
       title: "Right People. Right Access.",
       description: "Many breaches use a valid login. Control who gets in, what they can reach, and how they connect from outside the office.",
       services: [
-        { icon: "iam", title: "IAM & MFA", href: "/identity-and-access-management-solutions", text: "Controls user access to systems and data with secure authentication, multi-factor authentication, single sign-on, and role-based permissions." },
+        { icon: "iam", title: "IAM & MFA", href: "/identity-and-access-management-solutions", text: "Controls access to systems and data with multi-factor authentication, single sign-on, and role-based permissions." },
         { icon: "pam", title: "Privileged Access (PAM)", href: "/privileged-access-management-dubai", text: "Protects the admin accounts attackers target most with approved, time-limited access that is recorded for review." },
         { icon: "remote", title: "Secure Remote Access (VPN / ZTNA)", href: "/secure-remote-access-dubai", text: "Gives remote staff and vendors access to only the apps they need, verified on every connection, without exposing your whole network." },
       ],
@@ -370,20 +370,20 @@ export const servicesData = {
     {
       id: "detect",
       name: "Detect & Respond",
-      title: "See It Early. Act Fast.",
-      description: "Find weaknesses before attackers do, and catch the ones already inside before data moves.",
+      title: "Early Detection, Rapid Response.",
+      description: "Find weaknesses before attackers do, and detect intruders before data moves.",
       services: [
-        { icon: "soc", title: "Managed SOC & MDR", href: "/soc-as-a-service", text: "24/7 security monitoring and rapid threat response delivered by cybersecurity experts who investigate and contain threats for you." },
-        { icon: "xdr", title: "XDR Solutions", href: "/xdr-solutions-dubai", text: "Connects signals from endpoints and email with network and cloud data in one platform, so an attack shows up as one story." },
+        { icon: "soc", title: "Managed SOC & MDR", href: "/soc-as-a-service", text: "Cybersecurity experts monitor your environment 24/7 and respond rapidly, investigating and containing threats for you." },
+        { icon: "xdr", title: "XDR Solutions", href: "/xdr-solutions-dubai", text: "Connects signals from endpoints and email with network and cloud data in one platform, giving a single view of each attack." },
         { icon: "vapt", title: "Security Testing (VAPT)", href: "/vapt-testing-services", text: "Controlled attacks on your network and applications that show where an attacker could get in and how to close it." },
-        { icon: "vuln", title: "Vulnerability Management", href: "/vulnerability-management", text: "Finds and fixes security weaknesses on a regular schedule, so fewer gaps are left for attackers to exploit." },
+        { icon: "vuln", title: "Vulnerability Management", href: "/vulnerability-management", text: "Finds and fixes security weaknesses on a regular schedule, leaving fewer gaps for attackers to exploit." },
       ],
     },
     {
       id: "data",
       name: "Data Protection & Recovery",
-      title: "Keep It In. Get It Back.",
-      description: "Stop sensitive data leaking out, keep it unreadable if a device goes missing, and restore quickly when something fails.",
+      title: "Keep Data Safe & Recoverable.",
+      description: "Stop sensitive data from leaking out, protect lost devices, and restore quickly when something fails.",
       services: [
         { icon: "dlp", title: "Data Loss Prevention (DLP)", href: "/dlp-solutions", text: "Helps stop sensitive data from leaving your business through email, cloud apps, or USB drives. It covers both accidental and deliberate leaks." },
         { icon: "encryption", title: "Device & Data Encryption", href: "/device-encryption", text: "Secures sensitive data on devices and in storage, so it can’t be read if a device is lost or stolen." },
