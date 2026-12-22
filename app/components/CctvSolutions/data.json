@@ -6,6 +6,7 @@
     "description": "We design, supply and install CCTV systems that cover the areas you actually need covered, record what you need to keep, and give your team one clear view of every site. From a single office to a multi-building estate, with SIRA compliance where your site requires it.",
     "backgroundImage": "/assets/images/cctv-solutions/banner.jpg",
     "mobbanner": "/assets/images/cctv-solutions/mob-banner.jpg",
+    "backgroundImageAlt": "Outdoor CCTV cameras mounted on a pole",
     "buttons": [
       {
         "text": "Book a free site survey",
@@ -44,9 +45,9 @@
   },
   "solutionData": {
     "tag": "The Solution",
-    "heading": "Five layers.\n One working system.",
+    "heading": "Four layers.\n One working system.",
     "highlightLast": 3,
-    "subhead": "A camera is only as useful as the recording, network and software behind it. We design all five layers together, so footage is clear, stored for as long as you need it, and easy to find when something happens.",
+    "subhead": "A camera is only as useful as the recording, network and software behind it. We design all four layers together, so footage is clear, stored for as long as you need it, and easy to find when something happens.",
     "image": "/assets/images/cctv-solutions/solution.jpg",
     "imageAlt": "Sample office floor plan with three cameras and their coverage over the reception, open office and server room",
     "imageCard": {
@@ -105,10 +106,10 @@
         "button": {
           "text": "Explore commercial building CCTV",
           "shortText": "Explore commercial CCTV",
-          "href": "#contact"
+          "href": "/commercial-building-cctv-surveillance-system"
         },
         "image": "/assets/images/cctv-solutions/environments/cctv-commercial.webp",
-        "imageAlt": "Modern commercial towers in Dubai"
+        "imageAlt": "Modern commercial office buildings"
       },
       {
         "id": "offices",
@@ -131,7 +132,7 @@
         "note": "Linked with access control, so every door event comes with video.",
         "button": {
           "text": "Explore office CCTV",
-          "href": "#contact"
+          "href": "/office-cctv-installation-dubai"
         },
         "image": "/assets/images/cctv-solutions/environments/cctv-offices.webp",
         "imageAlt": "Open-plan corporate office"
@@ -157,7 +158,7 @@
         "note": "People counting and heat mapping available to show footfall and busy zones.",
         "button": {
           "text": "Explore retail CCTV",
-          "href": "#contact"
+          "href": "/retail-store-cctv-solutions-dubai"
         },
         "image": "/assets/images/cctv-solutions/environments/cctv-retail.webp",
         "imageAlt": "Retail checkout counter"
@@ -184,7 +185,7 @@
         "note": "Footage from loading bays tied to vehicle records, so a missing pallet is quick to trace.",
         "button": {
           "text": "Explore warehouse CCTV",
-          "href": "#contact"
+          "href": "/warehouse-cctv-surveillance-system"
         },
         "image": "/assets/images/cctv-solutions/environments/cctv-warehouses.webp",
         "imageAlt": "Warehouse racking and floor"
@@ -210,7 +211,7 @@
         "note": "Building management views every block from one platform.",
         "button": {
           "text": "Explore residential CCTV",
-          "href": "#contact"
+          "href": "/residential-building-cctv-system"
         },
         "image": "/assets/images/cctv-solutions/environments/cctv-residential.webp",
         "imageAlt": "Residential apartment buildings"
@@ -237,10 +238,10 @@
         "note": "Delivered to SIRA requirements where the facility is regulated.",
         "button": {
           "text": "Explore hospital CCTV",
-          "href": "#contact"
+          "href": "/hospital-cctv-camera-system"
         },
         "image": "/assets/images/cctv-solutions/environments/cctv-healthcare.webp",
-        "imageAlt": "Hospital corridor and reception area"
+        "imageAlt": "Patients waiting in a healthcare reception area"
       },
       {
         "id": "education",
@@ -264,10 +265,10 @@
         "note": "Access by role, so only authorised staff can view or export footage.",
         "button": {
           "text": "Explore school CCTV",
-          "href": "#contact"
+          "href": "/cctv-for-schools-and-educational-institutions"
         },
         "image": "/assets/images/cctv-solutions/environments/cctv-education.webp",
-        "imageAlt": "School campus with students"
+        "imageAlt": "Students working on a laptop in a school library"
       },
       {
         "id": "hospitality",
@@ -291,7 +292,7 @@
         "note": "Delivered to SIRA requirements where the property is regulated.",
         "button": {
           "text": "Explore hotel CCTV",
-          "href": "#contact"
+          "href": "/hotel-cctv-system-for-hospitality"
         },
         "image": "/assets/images/cctv-solutions/environments/cctv-hospitality.webp",
         "imageAlt": "Hotel reception desk with guests"
@@ -318,7 +319,7 @@
         "note": "Intrusion zones and line crossing raise alerts before someone reaches the building.",
         "button": {
           "text": "Explore outdoor CCTV",
-          "href": "#contact"
+          "href": "/outdoor-cctv-camera-setup-dubai"
         },
         "image": "/assets/images/cctv-solutions/environments/cctv-outdoor.webp",
         "imageAlt": "Outdoor CCTV camera on a building corner"
@@ -344,7 +345,7 @@
         "note": "Remote viewing lets project managers check the site out of hours.",
         "button": {
           "text": "Explore temporary site CCTV",
-          "href": "#contact"
+          "href": "/temporary-site-surveillance-cctv"
         },
         "image": "/assets/images/cctv-solutions/environments/cctv-temporary.webp",
         "imageAlt": "Construction site with cranes"
@@ -369,7 +370,7 @@
         "note": "Live and recorded video on your phone, with access for family members you choose.",
         "button": {
           "text": "Explore home CCTV",
-          "href": "#contact"
+          "href": "/home-cctv-camera"
         },
         "image": "/assets/images/cctv-solutions/environments/cctv-homes.webp",
         "imageAlt": "Delivery at a villa front door"
@@ -394,36 +395,42 @@
         "title": "Bullet",
         "description": "Entrances, facades, car parks",
         "image": "/assets/images/cctv-solutions/bullet.webp",
+        "alt": "Bullet CCTV camera",
         "width": 86
       },
       {
         "title": "Dome",
         "description": "Lobbies, corridors, offices",
         "image": "/assets/images/cctv-solutions/dome.webp",
+        "alt": "Dome CCTV camera with infrared LEDs",
         "width": 74
       },
       {
         "title": "PTZ",
         "description": "Yards and large open areas",
         "image": "/assets/images/cctv-solutions/ptz.webp",
+        "alt": "Wall-mounted PTZ surveillance camera",
         "width": 65
       },
       {
         "title": "ANPR",
         "description": "Gates, barriers, basements",
         "image": "/assets/images/cctv-solutions/anpr.webp",
+        "alt": "Number plate recognition camera with infrared illumination",
         "width": 116
       },
       {
         "title": "Thermal",
         "description": "Perimeters and unlit areas",
         "image": "/assets/images/cctv-solutions/thermal.webp",
+        "alt": "Dual-sensor thermal surveillance camera",
         "width": 120
       },
       {
         "title": "Fisheye & multi-sensor",
         "description": "Retail floors, halls, junctions",
         "image": "/assets/images/cctv-solutions/fisheye.webp",
+        "alt": "Ceiling-mounted fisheye surveillance camera",
         "width": 96
       }
     ],
@@ -449,7 +456,7 @@
         {
           "value": "250 px/m",
           "title": "Identify",
-          "description": "A face or plate, beyond doubt. Doors, tills, gates."
+          "description": "Facial or number plate details where identification is required. Doors, tills, gates."
         }
       ]
     }
@@ -470,7 +477,7 @@
         "icon": "Database",
         "title": "Recording you can rely on",
         "description": "Storage sized to your retention period, with redundancy and power backup planned for critical recorders.",
-        "outcome": "No gaps when you need the footage."
+        "outcome": "Reliable recording when you need the footage."
       },
       {
         "icon": "ChartNoAxesCombined",
@@ -482,7 +489,7 @@
         "icon": "CarFront",
         "title": "Vehicle recognition",
         "description": "ANPR at gates and car parks, logged and searchable, and linkable to barriers and visitor lists.",
-        "outcome": "Every vehicle on record."
+        "outcome": "Searchable records of detected vehicles."
       },
       {
         "icon": "HouseWifi",
@@ -503,7 +510,7 @@
       "items": [
         {
           "title": "Person & vehicle detection",
-          "description": "Ignores shadows, animals and moving trees."
+          "description": "Helps reduce false alerts caused by shadows, animals and moving trees."
         },
         {
           "title": "Smart video search",
@@ -648,7 +655,7 @@
     "button": {
       "text": "SIRA approved CCTV company in Dubai",
       "shortText": "SIRA approved CCTV",
-      "href": "#contact"
+      "href": "/sira-approved-cctv-company-dubai"
     }
   },
   "upgrade": {
@@ -882,7 +889,7 @@
       "button": {
         "text": "View CCTV AMC services",
         "shortText": "View CCTV AMC",
-        "href": "/cctv-installation-and-maintenance"
+        "href": "/cctv-amc-services-dubai"
       }
     }
   },
@@ -976,7 +983,13 @@
       },
       {
         "question": "Does my business need SIRA approval for CCTV?",
-        "answer": "It depends on your trade activity and building. Many hotels, hospitals, malls, warehouses and commercial buildings in Dubai fall under SIRA requirements. Our SIRA approved CCTV company in Dubai page explains who needs approval and how the process works."
+        "answer": "It depends on your trade activity and building. Many hotels, hospitals, malls, warehouses and commercial buildings in Dubai fall under SIRA requirements. Our SIRA approved CCTV company in Dubai page explains who needs approval and how the process works.",
+        "links": [
+          {
+            "text": "SIRA approved CCTV company in Dubai",
+            "href": "/sira-approved-cctv-company-dubai"
+          }
+        ]
       },
       {
         "question": "Can you upgrade our existing CCTV instead of replacing it?",
@@ -1008,7 +1021,13 @@
       },
       {
         "question": "What can thermal cameras, ANPR and video analytics do?",
-        "answer": "Thermal cameras detect people and vehicles by heat, which helps on dark perimeters, but they cannot identify faces or read plates, so we pair them with standard cameras. ANPR reads number plates reliably when the camera is placed and angled for a specific lane. Video analytics raise alerts for events such as line crossing or intrusion, and are tuned on site to limit false alarms."
+        "answer": "Thermal cameras detect people and vehicles by heat, which helps on dark perimeters, but they cannot identify faces or read plates, so we pair them with standard cameras. ANPR reads number plates reliably when the camera is placed and angled for a specific lane. Video analytics raise alerts for events such as line crossing or intrusion, and are tuned on site to limit false alarms.",
+        "links": [
+          {
+            "text": "Video analytics",
+            "href": "/ai-video-analytics-anpr"
+          }
+        ]
       }
     ]
   },

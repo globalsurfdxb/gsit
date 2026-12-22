@@ -7,7 +7,7 @@ export interface CameraRowData {
   heading: string;
   highlightLast: number;
   subhead: string;
-  types: { title: string; description: string; image: string; width: number }[];
+  types: { title: string; description: string; image: string; alt?: string; width: number }[];
   detail: {
     title: string;
     description: string;
@@ -38,7 +38,7 @@ export default function CameraRow({ data }: { data: CameraRowData }) {
               <figure className="relative m-0 mb-3 h-[82px] overflow-hidden">
                 <Image
                   src={t.image}
-                  alt=""
+                  alt={t.alt ?? ""}
                   width={t.width}
                   height={82}
                   className="absolute left-0 top-1/2 h-auto max-w-full -translate-y-1/2"
