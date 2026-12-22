@@ -109,6 +109,13 @@ const nextConfig: NextConfig = {
         ["/cyber-security", "/cyber-security-solutions-dubai"],
         ["/av-solutions", "/audio-video-solutions"],
 
+        // Old home and villa Wi-Fi pages: replaced by the large home Wi-Fi page (large home Wi-Fi handoff, Dec 2026)
+        ["/villa-wifi-solutions", "/large-home-wi-fi-solutions"],
+        ["/home-wifi", "/large-home-wi-fi-solutions"],
+        ["/home-wifi-solutions", "/large-home-wi-fi-solutions"],
+        ["/villa-wifi", "/large-home-wi-fi-solutions"],
+        ["/interactive-display-for-schools", "/interactive-display-for-education"],
+
         // Page slug renames (slug update sheet, Dec 2026): old slug → new slug
         ["/av-consulting-design", "/av-design-and-consulting"],
         ["/av-installation-integration", "/av-installation-and-integration"],

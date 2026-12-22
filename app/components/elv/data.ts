@@ -3,11 +3,12 @@ import { portfolioFormatted } from "@/app/components/common/data";
 import { li } from "framer-motion/client";
 export const bannerData = {
   tag: "PHYSICAL SECURITY & ELV SOLUTIONS DUBAI, UAE · SINCE 2013  ",
-  heading: "Safeguard Your Business with  \n Advanced ELV & Security Systems ",
+  heading: "ELV Company in Dubai for \n Integrated Security Systems & Solutions",
   highlightLast: 5,
   description: "GS IT designs integrated ELV and security systems including CCTV, access control, and communication technologies operating together instead of in isolation.",
   backgroundImage: "/assets/images/elv/banner.jpeg", 
   mobbanner: "/assets/images/elv/banner-mobile1.jpeg", 
+  mobbannerAlt: "Engineers reviewing building system plans",
   keypoints: ["Free site survey before \n any commitment","SIRA submission  \n handled end-to-end","Works alongside MEP  \n & main contractors","New builds, fit-outs & \n upgrade projects"],
   buttons: [
     {
@@ -285,6 +286,20 @@ export const partnersHeaderData = {
   heading: "Trusted by Organizations \n Across the UAE ",
   highlightLast: 3 
   };
+// Header of the technology brands logo row (techlogoData)
+export const techBrandsHeaderData = {
+  tag: " clientele",
+  heading: "Technology Brands We Work With",
+  highlightLast: 3,
+  };
+// Client logos for this page (same files as TechnologyAlliancesData in common/data, with alt text)
+export const clientLogoData = [
+  { src: "/assets/images/elv/pa1.svg", alt: "Emaar" },
+  { src: "/assets/images/elv/pa2.svg", alt: "Dubai Municipality" },
+  { src: "/assets/images/elv/pa3.svg", alt: "Swiss International Hotels & Resorts" },
+  { src: "/assets/images/elv/pa4.svg", alt: "Sobha Construction" },
+  { src: "/assets/images/elv/pa5.svg", alt: "Sofitel" },
+];
   export const ClienteleHeaderData = {
   tag: "clientele",
   heading: "Trusted by Organizations \n Across the UAE",
@@ -328,12 +343,12 @@ export const partnersHeaderData = {
 ]
 }; 
  export const techlogoData = [
-  { src: "/assets/images/logo/partner1.svg", alt: "" },
-  { src: "/assets/images/logo/partner2.svg", alt: "" },
+  { src: "/assets/images/logo/partner1.svg", alt: "Pelco" },
+  { src: "/assets/images/logo/partner2.svg", alt: "Hanwha" },
   { src: "/assets/images/logo/partner3.svg", alt: "" },
-  { src: "/assets/images/logo/partner4.svg", alt: "" },
-  { src: "/assets/images/logo/partner5.svg", alt: "" },
-  { src: "/assets/images/logo/partner6.svg", alt: "" },
+  { src: "/assets/images/logo/partner4.svg", alt: "Honeywell" },
+  { src: "/assets/images/logo/partner5.svg", alt: "Hikvision" },
+  { src: "/assets/images/logo/partner6.svg", alt: "Dahua Technology" },
   { src: "/assets/images/logo/partner7.svg", alt: "" },
   { src: "/assets/images/logo/partner8.svg", alt: "" },
   { src: "/assets/images/logo/partner9.svg", alt: "" },
@@ -362,7 +377,7 @@ export const offerData = {
             "IP camera systems designed, cabled and installed around your site's layout.",
           image: "/assets/images/elv/cs1.jpeg",
           highlighted: true,
-          url: "",
+          url: "/cctv-solutions",
         },
         {
           id: "sira-cctv",
@@ -372,7 +387,7 @@ export const offerData = {
             "SIRA-compliant CCTV with submission and approval handled end to end.",
           image: "/assets/images/elv/cs2.jpeg",
           highlighted: false,
-          url: "",
+          url: "/sira-approved-cctv-company-dubai",
         },
         {
           id: "ai-video-analytics-anpr",
@@ -382,7 +397,7 @@ export const offerData = {
             "Smart alerts for intrusion and loitering, plus number plate recognition at gates.",
           image: "/assets/images/elv/ai-video-analytics-anpr.webp",
           highlighted: false,
-          url: "",
+          url: "/ai-video-analytics-anpr",
         },
         {
           id: "cctv-amc",
@@ -392,7 +407,7 @@ export const offerData = {
             "Scheduled maintenance, health checks and repairs that keep cameras recording.",
           image: "/assets/images/elv/cctv.webp",
           highlighted: false,
-          url: "",
+          url: "/cctv-amc-services-dubai",
         },
       ],
     },
@@ -408,7 +423,7 @@ export const offerData = {
             "Keycards, PINs or biometrics manage who can enter each door and when.",
           image: "/assets/images/elv/acs1.jpeg",
           highlighted: true,
-          url: "",
+          url: "/access-control-systems",
         },
         {
           id: "biometric-attendance",
@@ -417,8 +432,9 @@ export const offerData = {
           description:
             "Fingerprint and face scans record attendance and feed HR and payroll.",
           image: "/assets/images/elv/acs2.jpeg",
+          alt: "Fingerprint biometric time and attendance terminal",
           highlighted: false,
-          url: "",
+          url: "/biometric-attendance-solutions-dubai",
         },
         {
           id: "intercom-systems",
@@ -428,7 +444,7 @@ export const offerData = {
             "Audio and video intercoms let staff verify visitors and open doors from a phone.",
           image: "/assets/images/elv/acs4.jpeg",
           highlighted: false,
-          url: "",
+          url: "/intercom-systems",
         },
         {
           id: "visitor-management",
@@ -438,7 +454,7 @@ export const offerData = {
             "Digital check-in, badges and host alerts keep a clear record of every visitor.",
           image: "/assets/images/elv/acs3.jpeg",
           highlighted: false,
-          url: "",
+          url: "/visitor-management-system",
         },
         {
           id: "queue-management",
@@ -448,7 +464,7 @@ export const offerData = {
             "Ticketing, display screens and wait-time reports that keep service counters moving.",
           image: "/assets/images/elv/quee.webp",
           highlighted: false,
-          url: "",
+          url: "/queue-management-system",
         },
       ],
     },
@@ -464,7 +480,7 @@ export const offerData = {
             "Desk phones and softphones unified under one business calling system.",
           image: "/assets/images/elv/evt1.jpeg",
           highlighted: true,
-          url: "",
+          url: "/ip-telephone-solutions-dubai",
         },
         {
           id: "cloud-pbx-telephony",
@@ -473,8 +489,9 @@ export const offerData = {
           description:
             "Hosted phone lines and extensions for the office, home or on the move.",
           image: "/assets/images/elv/evt2.jpeg",
+          alt: "Cloud services visualization in an office meeting",
           highlighted: false,
-          url: "",
+          url: "/cloud-pbx-dubai",
         },
         {
           id: "pa-systems",
@@ -484,7 +501,7 @@ export const offerData = {
             "Multi-zone and scheduled announcements, with emergency voice overrides.",
           image: "/assets/images/elv/sbi1.jpeg",
           highlighted: false,
-          url: "",
+          url: "/professional-audio-pa-systems",
         },
       ],
     },
@@ -501,6 +518,7 @@ export const elvOverviewData = {
       id: "image-cell",
       type: "image",
       image: "/assets/images/elv/overview.jpg",
+      alt: "CCTV cameras, access control equipment and cables on a building floor plan",
     },
     {
       id: "multiple-systems",
@@ -518,7 +536,7 @@ export const elvOverviewData = {
       titleLine1: "Remote Access &",
       titleLine2: "Control from Anywhere",
       description:
-        "Log in from any device to pull up live feeds, review access records, and check system status without being on-site.",
+        "Authorized users can log in from supported devices to view live feeds, review access records, and check system status remotely.",
     },
     {
       id: "scales-organization",
@@ -550,7 +568,7 @@ export const workData = {
   tag: "How We Work ",
   heading: "Our ELV Project Delivery Process ",
   highlightLast: 1, 
-  subhead: "As an experienced ELV system integrator in Dubai, GS IT follows a structured delivery approach, and every ELV and physical security project is handed over with full regulatory documentation.",
+  subhead: "As an experienced ELV system integrator in Dubai, GS IT follows a structured delivery approach, providing regulatory documentation where required.",
  data: [
   {
     "number": "01",
@@ -609,6 +627,7 @@ export const faqHeaderData = {
   {
     question: "What is ELV and what systems does it cover?",
     answer: "ELV refers to extra low voltage systems operating at up to 50 V AC or 120 V DC. ELV systems for buildings cover security and communication subsystems, including CCTV, access control, PA, intercom, structured cabling, IP telephony, and command center infrastructure.",
+    links: [{ text: "structured cabling", href: "/structured-cabling-company" }],
   },
   {
     question: "Why are ELV solutions important?",

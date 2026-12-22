@@ -1,7 +1,7 @@
 // Generated word for word from the design handoff (ai-40-ganesh-gsit-elv-surveillance-handoff/pages/ai-video-analytics-anpr.html).
 import type { ElvPage } from "../types";
-import { SITE } from "@/app/components/common/site";
-import { portfolioData } from "@/app/components/common/data";
+import { SITE, CANONICAL_SITE } from "@/app/components/common/site";
+import { contactData, portfolioData } from "@/app/components/common/data";
 import { ELV_ROUTES as ROUTES, ROBOTS, callbackFields } from "./shared";
 
 import { BUSINESS_ID } from "@/app/components/common/businessSchema";
@@ -10,6 +10,9 @@ const TITLE = "AI Video Analytics & ANPR Cameras Dubai | GS IT";
 const DESCRIPTION = "AI video analytics & ANPR cameras in Dubai: number plate recognition, intrusion alerts, people counting & forensic search on your CCTV. Book a site survey.";
 const HERO_ALT = "AI video analytics labelling each pedestrian, bag and cyclist in a city plaza";
 const KICKER = "Surveillance";
+// Share title & description from the SEO handoff (og: and twitter:)
+const SHARE_TITLE = "Intelligent CCTV Analytics & Number Plate Recognition | GS IT";
+const SHARE_DESCRIPTION = "Turn CCTV footage into actionable insights with GS IT's AI video analytics, ANPR, intrusion detection and intelligent vehicle monitoring solutions in Dubai.";
 
 export const aiVideoAnalyticsAnpr: ElvPage = {
   slug: "ai-video-analytics-anpr",
@@ -17,14 +20,16 @@ export const aiVideoAnalyticsAnpr: ElvPage = {
     title: TITLE,
     description: DESCRIPTION,
     robots: ROBOTS,
-    ogTitle: TITLE,
-    ogDescription: DESCRIPTION,
+    ogTitle: SHARE_TITLE,
+    ogDescription: SHARE_DESCRIPTION,
+    ogUrl: `${CANONICAL_SITE}/ai-video-analytics-anpr`,
     image: `${IMG}/ai-video-analytics-anpr-og.jpg`,
     imageWidth: 1200,
     imageHeight: 630,
+    imageType: "image/jpeg",
     imageAlt: HERO_ALT,
-    twitterTitle: TITLE,
-    twitterDescription: DESCRIPTION,
+    twitterTitle: SHARE_TITLE,
+    twitterDescription: SHARE_DESCRIPTION,
   },
   hero: {
     tag: "AI Video Analytics & ANPR · Dubai, UAE · Since 2013",
@@ -52,7 +57,7 @@ export const aiVideoAnalyticsAnpr: ElvPage = {
         "AI video analytics is software that watches camera feeds and flags defined events, such as a person in a restricted zone, a vehicle in the wrong lane or a crowd forming. ANPR, or automatic number plate recognition, is one such analytic: a camera reads each vehicle’s plate and checks it against your lists.",
         "GS IT surveys your camera positions and use cases, selects edge cameras or server-based analytics, and sets up rules, zones and plate lists. We tune detection with your security team, connect alerts to your control room and access control, and hand over tested settings.",
       ],
-      image: { src: `${IMG}/ai-overview.webp`, alt: "Traffic analytics labelling each car, truck and traffic light on a busy road at dusk", width: 1114, height: 627 },
+      image: { src: `${IMG}/ai-overview.webp`, alt: "AI video analytics detecting vehicles on a busy road at dusk", width: 1114, height: 627 },
     },
     {
       id: "risks",
@@ -117,7 +122,7 @@ export const aiVideoAnalyticsAnpr: ElvPage = {
         {
           items: [
             { icon: "<path d=\"M3 21V9h3v12M6 11h15v3H6\"/><path d=\"M9 11l3 3M13 11l3 3M17 11l3 3\"/>", title: "ANPR for Gate Access", text: "Approved plates lift the barrier automatically, while unknown plates hold at the gate for a guard check." },
-            { icon: "<rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"2\"/><path d=\"M9 17V7h4a3 3 0 0 1 0 6H9\"/>", title: "Parking Entry & Exit Tracking", text: "ANPR cameras log every vehicle’s entry and exit time, feeding parking charges and overstay reports." },
+            { icon: "<rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"2\"/><path d=\"M9 17V7h4a3 3 0 0 1 0 6H9\"/>", title: "Parking Entry & Exit Tracking", text: "ANPR cameras log detected vehicle entry and exit times, feeding parking charges and overstay reports." },
             { icon: "<path d=\"M4 21V6l2-2 2 2v15M11 21V6l2-2 2 2v15M18 21V6l2-2 2 2v15M2 10h20M2 16h20\"/>", title: "Perimeter Intrusion Detection", text: "Rules flag a person or vehicle crossing a fence line or entering a restricted zone after hours." },
             { icon: "<circle cx=\"11\" cy=\"11\" r=\"7\"/><path d=\"m20 20-4-4\"/>", title: "Forensic Video Search", text: "Operators search recordings by object type, color or plate instead of scrolling through hours of footage." },
             { icon: "<circle cx=\"7\" cy=\"7\" r=\"2.5\"/><circle cx=\"17\" cy=\"7\" r=\"2.5\"/><circle cx=\"12\" cy=\"12\" r=\"2.5\"/><path d=\"M3 20a4 4 0 0 1 8 0M13 20a4 4 0 0 1 8 0\"/>", title: "People Counting & Occupancy", text: "Entrance cameras count people in and out, giving live occupancy for retail floors, malls or offices." },
@@ -170,7 +175,7 @@ export const aiVideoAnalyticsAnpr: ElvPage = {
           text: "Resident plates open the gate, while visitor vehicles are logged and held for security approval.",
         },
         {
-          image: { src: `${IMG}/ai-ind-commercial-towers-car-parks.webp`, alt: "ANPR cameras reading vehicle plates in a car park with plate details on screen", width: 1000, height: 537 },
+          image: { src: `${IMG}/ai-ind-commercial-towers-car-parks.webp`, alt: "ANPR visualization showing vehicle detection and number plate details", width: 1000, height: 537 },
           icon: "<path d=\"M3 21h18M5 21V5h6v16M13 21V9h6v12M7.5 9h1M7.5 13h1M15.5 13h1M15.5 17h1\"/>",
           title: "Commercial Towers & Car Parks",
           text: "ANPR handles tenant parking, and people counting shows lobby and floor occupancy by hour.",
@@ -251,8 +256,8 @@ export const aiVideoAnalyticsAnpr: ElvPage = {
         subhead: "Other systems in the same part of our ELV & Surveillance range.",
       },
       items: [
-        { kicker: KICKER, title: "CCTV Installation", text: "Camera design, installation & maintenance for UAE sites.", href: ROUTES.cctvInstallation },
-        { kicker: KICKER, title: "SIRA CCTV Solutions", text: "SIRA-compliant CCTV for regulated Dubai premises.", href: ROUTES.cctv },
+        { kicker: KICKER, title: "CCTV Installation", text: "Camera design, installation & maintenance for UAE sites.", href: ROUTES.cctv },
+        { kicker: KICKER, title: "SIRA CCTV Solutions", text: "SIRA-compliant CCTV for regulated Dubai premises.", href: "/sira-approved-cctv-company-dubai" },
         { kicker: KICKER, title: "CCTV AMC", text: "Preventive maintenance & fault response for CCTV.", href: ROUTES.cctvAmc },
       ],
     },
@@ -317,10 +322,6 @@ export const aiVideoAnalyticsAnpr: ElvPage = {
           answer: "It can, if read conditions at the gate are good and a guard handles the occasional misread. High-security or fast-moving lanes often combine ANPR with RFID windscreen tags, so both credentials must match before the barrier opens. We decide this per lane, based on traffic speed and how much a wrong entry would cost you.",
         },
         {
-          question: "Is face recognition legal for businesses in the UAE?",
-          answer: "It can be, if you treat face templates as sensitive personal data and collect them for a clear, limited purpose. On the mainland, UAE Federal Decree-Law No. 45 of 2021 on the Protection of Personal Data covers biometric data, while DIFC and ADGM apply their own data protection laws. As of December 2026, the law’s executive regulations have not been published, so some detailed duties are still pending. We recommend legal review, matching only against enrolled staff lists, and signage before any face matching goes live.",
-        },
-        {
           question: "Does SIRA require video analytics or ANPR in Dubai?",
           answer: "It can, depending on your premises: the Security Industry Regulatory Agency (SIRA) sets camera and system requirements by facility type in its Preventive Systems Manual. Connection to SIRA’s Video Guard monitoring service is mandatory for specified sectors, and the VMS must be approved for it. We check the chapter for your premises during design, and confirm whether ANPR or specific analytics apply.",
         },
@@ -342,41 +343,67 @@ export const aiVideoAnalyticsAnpr: ElvPage = {
   jsonLd: [
     {
       "@context": "https://schema.org",
-      "@type": "WebPage",
-      "@id": `${SITE}/ai-video-analytics-anpr#webpage`,
-      url: `${SITE}/ai-video-analytics-anpr`,
-      name: "AI Video Analytics & ANPR Cameras Dubai | GS IT",
-      description: "AI video analytics & ANPR cameras in Dubai: number plate recognition, intrusion alerts, people counting & forensic search on your CCTV. Book a site survey.",
-      inLanguage: "en",
-      isPartOf: {
-        "@type": "WebSite",
-        "@id": `${SITE}/#website`,
-        url: `${SITE}/`,
-        name: "GS IT",
-        publisher: {
-          "@id": BUSINESS_ID
-        }
-      },
-      publisher: {
-        "@id": BUSINESS_ID
-      },
-      about: {
-        "@id": `${SITE}/ai-video-analytics-anpr#service`
-      },
-      breadcrumb: {
-        "@id": `${SITE}/ai-video-analytics-anpr#breadcrumb`
-      },
-      mainEntity: {
-        "@id": `${SITE}/ai-video-analytics-anpr#service`
-      },
-      primaryImageOfPage: {
+      "@type": "ProfessionalService",
+      "@id": `${SITE}/#organization`,
+      name: "GS IT",
+      legalName: "Global Surf IT Infrastructure",
+      alternateName: "GS IT (Global Surf IT Infrastructure)",
+      slogan: "One Partner. Every Layer of Your IT.",
+      description: "We are a leading professional IT solutions company in Dubai, offering a wide range of IT services and solutions.",
+      url: `${SITE}/`,
+      logo: {
         "@type": "ImageObject",
-        "@id": `${SITE}/ai-video-analytics-anpr#primaryimage`,
-        url: `${SITE}/assets/images/ai-video-analytics-anpr/ai-video-analytics-anpr-og.jpg`,
-        width: 1200,
-        height: 630,
-        caption: "AI video analytics labelling each pedestrian, bag and cyclist in a city plaza"
-      }
+        url: `${SITE}/assets/images/logo.svg`,
+        width: 136,
+        height: 41
+      },
+      image: `${SITE}/assets/images/logo.svg`,
+      telephone: contactData.phone,
+      email: "hello@gs-it.ae",
+      address: {
+        "@type": "PostalAddress",
+        streetAddress: "901, SIT Tower, Dubai Silicon Oasis",
+        addressLocality: "Dubai",
+        addressRegion: "Dubai",
+        postalCode: "13653",
+        addressCountry: "AE"
+      },
+      geo: {
+        "@type": "GeoCoordinates",
+        latitude: 25.117789,
+        longitude: 55.390675
+      },
+      hasMap: "https://www.google.com/maps/place/GS+IT/@25.117789,55.390675,15z/data=!4m6!3m5!1s0x3e5f5cde90620b7d:0xa24385ca7c1fab07!8m2!3d25.1177885!4d55.3906747",
+      openingHoursSpecification: [
+        {
+          "@type": "OpeningHoursSpecification",
+          dayOfWeek: [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+          ],
+          opens: "08:30",
+          closes: "17:30"
+        }
+      ],
+      areaServed: [
+        {
+          "@type": "City",
+          name: "Dubai"
+        },
+        {
+          "@type": "Country",
+          name: "United Arab Emirates"
+        }
+      ],
+      sameAs: [
+        "https://twitter.com/gsituae",
+        "https://www.facebook.com/gsituae/",
+        "https://www.linkedin.com/company/gsituae/",
+        "https://www.instagram.com/gsituae/"
+      ]
     },
     {
       "@context": "https://schema.org",
@@ -403,132 +430,174 @@ export const aiVideoAnalyticsAnpr: ElvPage = {
         }
       ]
     },
+    // WebSite, WebPage & Service from the SEO handoff, as one @graph
     {
       "@context": "https://schema.org",
-      "@type": "Service",
-      "@id": `${SITE}/ai-video-analytics-anpr#service`,
-      name: "AI Video Analytics & ANPR Cameras in Dubai",
-      serviceType: "AI Video Analytics & Automatic Number Plate Recognition (ANPR)",
-      description: "GS IT deploys AI video analytics and number plate recognition that turn your CCTV into alerts and searchable records, for businesses across the UAE.",
-      url: `${SITE}/ai-video-analytics-anpr`,
-      image: `${SITE}/assets/images/ai-video-analytics-anpr/ai-video-analytics-anpr-og.jpg`,
-      mainEntityOfPage: {
-        "@id": `${SITE}/ai-video-analytics-anpr#webpage`
-      },
-      provider: {
-        "@id": BUSINESS_ID
-      },
-      areaServed: {
-        "@type": "Country",
-        name: "United Arab Emirates"
-      },
-      isRelatedTo: [
+      "@graph": [
         {
-          "@type": "Service",
-          name: "CCTV Installation",
-          url: `${SITE}/cctv-installation-and-maintenance`
-        },
-        {
-          "@type": "Service",
-          name: "SIRA CCTV Solutions",
-          url: `${SITE}/cctv-solutions`
-        },
-        {
-          "@type": "Service",
-          name: "CCTV AMC",
-          url: `${SITE}/cctv-amc-services-dubai`
-        },
-        {
-          "@type": "Service",
-          name: "Access Control Systems",
-          url: `${SITE}/access-control-systems`
-        }
-      ],
-      hasOfferCatalog: {
-        "@type": "OfferCatalog",
-        name: "AI Video Analytics & ANPR Solutions for UAE Sites",
-        itemListElement: [
-          {
-            "@type": "Offer",
-            itemOffered: {
-              "@type": "Service",
-              name: "ANPR for Gate Access",
-              description: "Approved plates lift the barrier automatically, while unknown plates hold at the gate for a guard check."
-            }
-          },
-          {
-            "@type": "Offer",
-            itemOffered: {
-              "@type": "Service",
-              name: "Parking Entry & Exit Tracking",
-              description: "ANPR cameras log every vehicle's entry and exit time, feeding parking charges and overstay reports."
-            }
-          },
-          {
-            "@type": "Offer",
-            itemOffered: {
-              "@type": "Service",
-              name: "Perimeter Intrusion Detection",
-              description: "Rules flag a person or vehicle crossing a fence line or entering a restricted zone after hours."
-            }
-          },
-          {
-            "@type": "Offer",
-            itemOffered: {
-              "@type": "Service",
-              name: "Forensic Video Search",
-              description: "Operators search recordings by object type, color or plate instead of scrolling through hours of footage."
-            }
-          },
-          {
-            "@type": "Offer",
-            itemOffered: {
-              "@type": "Service",
-              name: "People Counting & Occupancy",
-              description: "Entrance cameras count people in and out, giving live occupancy for retail floors, malls or offices."
-            }
-          },
-          {
-            "@type": "Offer",
-            itemOffered: {
-              "@type": "Service",
-              name: "Crowd & Queue Alerts",
-              description: "Alerts fire when people gather beyond a set number in a lobby, queue area or exit route."
-            }
-          },
-          {
-            "@type": "Offer",
-            itemOffered: {
-              "@type": "Service",
-              name: "Loitering & Left-Object Alerts",
-              description: "The system flags someone lingering near an entrance, or a bag left behind in a public area."
-            }
-          },
-          {
-            "@type": "Offer",
-            itemOffered: {
-              "@type": "Service",
-              name: "PPE Detection on Work Sites",
-              description: "Cameras on industrial sites can flag missing helmets or vests inside defined work zones."
-            }
-          },
-          {
-            "@type": "Offer",
-            itemOffered: {
-              "@type": "Service",
-              name: "Face Matching for Restricted Rooms",
-              description: "Matching against an enrolled staff list can support entry to sensitive rooms, after a data protection review."
-            }
+          "@type": "WebSite",
+          "@id": `${CANONICAL_SITE}/#website`,
+          url: `${CANONICAL_SITE}/`,
+          name: "GS IT",
+          inLanguage: "en-US",
+          publisher: {
+            "@id": `${CANONICAL_SITE}/#organization`
           }
-        ]
-      }
+        },
+        {
+          "@type": "WebPage",
+          "@id": `${CANONICAL_SITE}/ai-video-analytics-anpr#webpage`,
+          url: `${CANONICAL_SITE}/ai-video-analytics-anpr`,
+          name: "AI Video Analytics & ANPR Cameras Dubai | GS IT",
+          description: "AI video analytics & ANPR cameras in Dubai: number plate recognition, intrusion alerts, people counting & forensic search on your CCTV. Book a site survey.",
+          inLanguage: "en-US",
+          isPartOf: {
+            "@id": `${CANONICAL_SITE}/#website`
+          },
+          publisher: {
+            "@id": `${CANONICAL_SITE}/#organization`
+          },
+          about: {
+            "@id": `${CANONICAL_SITE}/ai-video-analytics-anpr#service`
+          },
+          mainEntity: {
+            "@id": `${CANONICAL_SITE}/ai-video-analytics-anpr#service`
+          },
+          primaryImageOfPage: {
+            "@type": "ImageObject",
+            "@id": `${CANONICAL_SITE}/ai-video-analytics-anpr#primaryimage`,
+            url: `${SITE}/assets/images/ai-video-analytics-anpr/ai-video-analytics-anpr-og.jpg`,
+            caption: "AI video analytics labelling each pedestrian, bag and cyclist in a city plaza"
+          }
+        },
+        {
+          "@type": "Service",
+          "@id": `${CANONICAL_SITE}/ai-video-analytics-anpr#service`,
+          name: "AI Video Analytics & ANPR Cameras in Dubai",
+          serviceType: "AI Video Analytics & Automatic Number Plate Recognition (ANPR)",
+          description: "GS IT deploys AI video analytics and number plate recognition that turn your CCTV into alerts and searchable records, for businesses across the UAE.",
+          url: `${CANONICAL_SITE}/ai-video-analytics-anpr`,
+          image: `${SITE}/assets/images/ai-video-analytics-anpr/ai-video-analytics-anpr-og.jpg`,
+          mainEntityOfPage: {
+            "@id": `${CANONICAL_SITE}/ai-video-analytics-anpr#webpage`
+          },
+          provider: {
+            "@id": `${CANONICAL_SITE}/#organization`
+          },
+          areaServed: {
+            "@type": "Country",
+            name: "United Arab Emirates"
+          },
+          isRelatedTo: [
+            {
+              "@type": "Service",
+              name: "CCTV Installation",
+              url: `${CANONICAL_SITE}/cctv-solutions`
+            },
+            {
+              "@type": "Service",
+              name: "SIRA CCTV Solutions",
+              url: `${CANONICAL_SITE}/sira-approved-cctv-company-dubai`
+            },
+            {
+              "@type": "Service",
+              name: "CCTV AMC",
+              url: `${CANONICAL_SITE}/cctv-amc-services-dubai`
+            },
+            {
+              "@type": "Service",
+              name: "Access Control Systems",
+              url: `${CANONICAL_SITE}/access-control-systems`
+            }
+          ],
+          hasOfferCatalog: {
+            "@type": "OfferCatalog",
+            name: "AI Video Analytics & ANPR Solutions for UAE Sites",
+            itemListElement: [
+              {
+                "@type": "Offer",
+                itemOffered: {
+                  "@type": "Service",
+                  name: "ANPR for Gate Access",
+                  description: "Approved plates lift the barrier automatically, while unknown plates hold at the gate for a guard check."
+                }
+              },
+              {
+                "@type": "Offer",
+                itemOffered: {
+                  "@type": "Service",
+                  name: "Parking Entry & Exit Tracking",
+                  description: "ANPR cameras log detected vehicle entry and exit times, feeding parking charges and overstay reports."
+                }
+              },
+              {
+                "@type": "Offer",
+                itemOffered: {
+                  "@type": "Service",
+                  name: "Perimeter Intrusion Detection",
+                  description: "Rules flag a person or vehicle crossing a fence line or entering a restricted zone after hours."
+                }
+              },
+              {
+                "@type": "Offer",
+                itemOffered: {
+                  "@type": "Service",
+                  name: "Forensic Video Search",
+                  description: "Operators search recordings by object type, color or plate instead of scrolling through hours of footage."
+                }
+              },
+              {
+                "@type": "Offer",
+                itemOffered: {
+                  "@type": "Service",
+                  name: "People Counting & Occupancy",
+                  description: "Entrance cameras count people in and out, giving live occupancy for retail floors, malls or offices."
+                }
+              },
+              {
+                "@type": "Offer",
+                itemOffered: {
+                  "@type": "Service",
+                  name: "Crowd & Queue Alerts",
+                  description: "Alerts fire when people gather beyond a set number in a lobby, queue area or exit route."
+                }
+              },
+              {
+                "@type": "Offer",
+                itemOffered: {
+                  "@type": "Service",
+                  name: "Loitering & Left-Object Alerts",
+                  description: "The system flags someone lingering near an entrance, or a bag left behind in a public area."
+                }
+              },
+              {
+                "@type": "Offer",
+                itemOffered: {
+                  "@type": "Service",
+                  name: "PPE Detection on Work Sites",
+                  description: "Cameras on industrial sites can flag missing helmets or vests inside defined work zones."
+                }
+              },
+              {
+                "@type": "Offer",
+                itemOffered: {
+                  "@type": "Service",
+                  name: "Face Matching for Restricted Rooms",
+                  description: "Matching against an enrolled staff list can support entry to sensitive rooms, after a data protection review."
+                }
+              }
+            ]
+          }
+        }
+      ]
     },
     {
       "@context": "https://schema.org",
       "@type": "FAQPage",
-      "@id": `${SITE}/ai-video-analytics-anpr#faq`,
+      "@id": `${CANONICAL_SITE}/ai-video-analytics-anpr#faq`,
+      url: `${CANONICAL_SITE}/ai-video-analytics-anpr`,
       isPartOf: {
-        "@id": `${SITE}/ai-video-analytics-anpr#webpage`
+        "@id": `${CANONICAL_SITE}/ai-video-analytics-anpr#webpage`
       },
       mainEntity: [
         {
@@ -569,14 +638,6 @@ export const aiVideoAnalyticsAnpr: ElvPage = {
           acceptedAnswer: {
             "@type": "Answer",
             text: "It can, if read conditions at the gate are good and a guard handles the occasional misread. High-security or fast-moving lanes often combine ANPR with RFID windscreen tags, so both credentials must match before the barrier opens. We decide this per lane, based on traffic speed and how much a wrong entry would cost you."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "Is face recognition legal for businesses in the UAE?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "It can be, if you treat face templates as sensitive personal data and collect them for a clear, limited purpose. On the mainland, UAE Federal Decree-Law No. 45 of 2021 on the Protection of Personal Data covers biometric data, while DIFC and ADGM apply their own data protection laws. As of December 2026, the law’s executive regulations have not been published, so some detailed duties are still pending. We recommend legal review, matching only against enrolled staff lists, and signage before any face matching goes live."
           }
         },
         {

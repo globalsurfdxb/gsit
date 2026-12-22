@@ -1,13 +1,15 @@
-import type { Metadata } from "next";
 import Index from "../../components/elv/Index";
-import { canonicalUrl } from "@/app/components/common/site";
+import { elvCompanyMetadata, elvCompanyJsonLd } from "@/app/components/elv/seo";
 
-export const metadata: Metadata = {
-  alternates: { canonical: canonicalUrl("/elv-company-in-dubai") },
-};
+export const metadata = elvCompanyMetadata;
 
 const page = async () => {
-    return <Index />;
+    return (
+        <>
+            <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: elvCompanyJsonLd() }} />
+            <Index />
+        </>
+    );
 };
 
 export default page;

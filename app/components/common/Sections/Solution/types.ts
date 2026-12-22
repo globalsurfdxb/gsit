@@ -207,10 +207,13 @@ export interface RangeItem {
 export interface TypeTab {
   name: string;
   hint: string;
+  kicker?: string; // small line above the title (screen sizes: who the size suits)
   title: string;
   text: string;
-  specs: { label: string; text: string }[];
+  specs?: { label: string; text: string }[]; // label / value grid (hosting types)
+  rule?: { label: string; text: string }; // one label / value pair beside a blue rule (screen sizes: "Mounting")
   art?: string; // key of TYPE_ART in ./TypeTabs
+  image?: Img; // photo beside the text, in place of art (lazy-loaded)
 }
 
 interface Base {
@@ -245,8 +248,8 @@ export type Section =
     })
   
   // plain: no boxes, large number above each title, three to a row
-  // columns 5: three to a row from 768px, five from 1280px (web hosting migration)
-  | (Base & { type: "steps"; plain?: boolean; columns?: 5; items: { number: string; title: string; description: string; links?: LinkItem[] }[] })
+  // columns 5: three to a row from 768px, five from 1280px (web hosting migration); 4: two from 768px, four from 1280px
+  | (Base & { type: "steps"; plain?: boolean; columns?: 4 | 5; items: { number: string; title: string; description: string; links?: LinkItem[] }[] })
   // Threat cards around a dark "Our Solution" card
   | (Base & {
       type: "bento";
@@ -332,8 +335,8 @@ export type Section =
   | (Base & { type: "tiles"; items: TileItem[]; small?: boolean })
   // Cards with an icon, title and text over a tinted "Our Solution" strip (SolutionCards)
   | (Base & { type: "solutionCards"; items: (IconItem & { fix: { label: string; text: string } })[] })
-  // Large tinted icon square beside a title and text, three to a row (PicFeatures)
-  | (Base & { type: "picFeatures"; items: IconItem[] })
+  // Open icon grid from the IT AMC team section: tinted icon square, title and text, no card box (IconRoleGrid)
+  | (Base & { type: "roleGrid"; columns?: 3 | 4; items: IconItem[] })
   // Icon beside a title and text, four to a row, split by thin vertical rules (DividedFeatures)
   | (Base & { type: "dividedFeatures"; items: IconItem[] })
   // Coloured meter with a scale under it, then one card per range with a coloured top rule (SignalRanges)
@@ -341,9 +344,10 @@ export type Section =
   // Two checklists side by side on a light panel (ChecklistColumns); dark: the navy column
   | (Base & { type: "checkColumns"; columns: { title: string; items: string[]; dark?: boolean }[] })
   // Tabs with a short hint, each opening a panel: title, text, label / value specs and an illustration (TypeTabs)
-  | (Base & { type: "typeTabs"; label: string; items: TypeTab[] })
+  // plain: no outer box, larger photo and title (interactive display screen sizes); initial: the tab open on load (default 0)
+  | (Base & { type: "typeTabs"; label: string; items: TypeTab[]; plain?: boolean; initial?: number })
   // Bordered cards with an icon beside a title and text (SideIconCards); columns 2 or 3
-  | (Base & { type: "sideCards"; columns?: 2 | 3; items: IconItem[] })
+  | (Base & { type: "sideCards"; columns?: 2 | 3; compact?: boolean; items: IconItem[] })
   // Numbered rows: title, why it matters and a "points to" pill (FactorRows)
   | (Base & { type: "factorRows"; items: { title: string; text: string; fit: string }[] })
   // Layer cards with a tag and depth bars, over a navy panel with zone pills beside a light panel (LayerCards)
@@ -363,6 +367,8 @@ export type Section =
       columns: string[]; // first: the row-name column
       rows: { label: string; cells: { text: string; lead?: boolean }[] }[];
     })
+  // Icon, blue title, text and an outcome line beside a blue rule, three to a row from 1024px (OutcomeCards)
+  | (Base & { type: "outcomes"; items: (IconItem & { outcome: string })[] })
   // Figures in a bordered 2×2 band beside a navy card with ticked lines (MetricsAside)
   | (Base & { type: "metricsAside"; metrics: { value: string; text: string }[]; aside: { title: string; text: string; checks: string[] } })
   // Only blocks, e.g. related links or a pricing band

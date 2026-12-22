@@ -4,7 +4,7 @@ import Hero from "../sections/Hero";
 import TilesSection from "../sections/TilesSection";
 import SolutionCardsSection from "../sections/SolutionCardsSection";
 import CompareSection from "../sections/CompareSection";
-import PicFeaturesSection from "../sections/PicFeaturesSection";
+import RoleGridSection from "../sections/RoleGridSection";
 import DividedFeaturesSection from "../sections/DividedFeaturesSection";
 import RangesSection from "../sections/RangesSection";
 import CheckColumnsSection from "../sections/CheckColumnsSection";
@@ -21,7 +21,7 @@ const Index = () => (
     <TilesSection s={section(page, 0, "tiles")} /> {/* #overview */}
     <SolutionCardsSection s={section(page, 1, "solutionCards")} /> {/* #obstacles */}
     <CompareSection s={section(page, 2, "compare")} /> {/* #planning */}
-    <PicFeaturesSection s={section(page, 3, "picFeatures")} /> {/* #solutions */}
+    <RoleGridSection s={section(page, 3, "roleGrid")} /> {/* #solutions */}
     <DividedFeaturesSection s={section(page, 4, "dividedFeatures")} /> {/* #outdoor */}
     <RangesSection s={section(page, 5, "ranges")} /> {/* #benchmarks */}
     <CheckColumnsSection s={section(page, 6, "checkColumns")} /> {/* #project-types */}

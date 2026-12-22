@@ -57,7 +57,7 @@ export function Overview({ s }: { s: Of<"overview"> }) {
             </ul>
           )}
         </div>
-        <figure className="relative min-h-[280px] overflow-hidden rounded-2xl border border-[#efefef] shadow-[0_18px_40px_rgba(17,74,159,.10)] lg:min-h-full">
+        <figure className="relative min-h-[280px] lg:min-h-[340px] overflow-hidden rounded-2xl border border-[#efefef] shadow-[0_18px_40px_rgba(17,74,159,.10)]  ">
           <Image src={s.image.src} alt={s.image.alt} fill sizes="(min-width:1024px) 45vw, 100vw" className="object-cover" />
         </figure>
       </div>

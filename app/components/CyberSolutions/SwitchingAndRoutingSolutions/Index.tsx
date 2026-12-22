@@ -33,11 +33,11 @@ const Index = () => (
     <OverviewSection s={section(page, 8, "overview")} /> {/* #industries */}
     <GridSection s={section(page, 9, "grid")} /> {/* #why-gs-it */}
     {/* <LogosSection s={section(page, 10, "logos")} /> */}
-    <TechPartners
+    {/* <TechPartners
       headerData={partnersHeaderData}
       variant={"subtitle"}
       logo={partnerslogoData}
-    />
+    /> */}
     <ChoicesSection s={section(page, 11, "choices")} />{" "}
     {/* #switching-brands */}
     <ReviewsSection s={section(page, 12, "reviews")} /> {/* #client-reviews */}
