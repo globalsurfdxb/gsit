@@ -82,6 +82,7 @@ interface BannerProps {
   blackOverlay?: boolean;
   // Custom fade over the image on tablet and desktop (all sizes, incl. 3xl), in place of the default one (Yeastar page).
   customFade?: string;
+  tabletOverlay?: boolean; // opt-in: extra white fade from the left on tablets only (768–1279px), so the copy stays readable over the photo
   // Optional content ordering and marker styles used by service-page heroes.
   // Defaults preserve the existing banner layout on all current pages.
   bannerCtaBeforeDescription?: boolean;
@@ -190,6 +191,7 @@ export default function BannerMain({
   desktopOverlay = false,
   blackOverlay = false,
   customFade,
+  tabletOverlay = false,
   bannerCtaBeforeDescription = false,
   bannerCtaClassName = "",
   keypointsAfterButtons = false,
@@ -380,6 +382,13 @@ export default function BannerMain({
                 ? "linear-gradient(270.05deg, #1253b400 .04%, #082c646b 28.62%, #0d418ea1 55.84% 93.96%)"
                 : "linear-gradient(270.05deg, #e3e2e400 .04%, #ffffffad 28.62%, #fff 55.84% 93.96%)",
             }}
+          />
+        )}
+        {tabletOverlay && !art && !productShot && (
+          <div
+            aria-hidden="true"
+            className="absolute inset-0 hidden rounded-2xl md:block xl:hidden"
+            style={{ backgroundImage: "linear-gradient(90deg, #fff 0%, #fff 50%, rgb(255 255 255 / 75%) 66%, rgb(255 255 255 / 0) 88%)" }}
           />
         )}
         {blackOverlay && <div aria-hidden="true" className="hidden md:block absolute inset-0 rounded-2xl bg-black/55" />}

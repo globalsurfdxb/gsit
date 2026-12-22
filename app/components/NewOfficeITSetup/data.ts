@@ -259,7 +259,7 @@ export const whyGsitDeliversData = {
 
 export const recomData = {
     backgroundImage: "/assets/images/new-office-it-setup/ctabanner.jpeg",
-  mobbanner: "/assets/images/new-office-it-setup/mobctabanner.jpg",
+  mobbanner: "/assets/images/new-office-it-setup/mobctabanner-cropped.jpg",
   tag: "",
   heading: "Your team should walk into a new \n office and start working, not wait for \n the IT to catch up.",
   highlightLast: 21,
