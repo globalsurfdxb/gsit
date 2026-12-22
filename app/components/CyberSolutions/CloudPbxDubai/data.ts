@@ -96,18 +96,25 @@ export const cloudPbxDubai: CyberSolutionPage = {
       },
       lead: {
         strong:
-          "A cloud PBX is a business phone system hosted in the cloud and delivered as a service. It provides extensions, call routing, an auto-attendant, voicemail and calling apps over the internet, without PBX hardware in your office.",
+          "",
       },
       paragraphs: [
+        "A cloud PBX is a business phone system hosted in the cloud and delivered as a service. It provides extensions, call routing, an auto-attendant, voicemail and calling apps over the internet, without PBX hardware in your office.",
         "PBX stands for private branch exchange: the system that connects your internal extensions and your outside lines. With a cloud PBX, the platform provider runs and updates that system in a data centre. Calls to and from the public phone network travel over a SIP trunk, while your staff connect from IP desk phones, a desktop app or a mobile app.",
         "You manage users, numbers and call flows from a web portal, and every office and remote worker connects to the same system.",
       ],
+      image: {
+        src: `${IMG}/cloud-pbx-dubai-what.jpeg`,
+        alt: "Employee in a Dubai office taking a call on an IP desk phone, with the Cloud PBX portal on his monitor",
+        width: 1535,
+        height: 1024,
+      },
     },
     {
       id: "how-cloud-pbx-works",
       type: "stepTabs",
       head: {
-        tag: "How it works",
+        tag: "How cloud PBX works",
         heading: "How Cloud PBX Handles\na Business Call",
         highlightLast: 3,
         subhead: "Follow one call from the moment a customer dials your number. Each rule along the way is set up by GS IT to match how your business works.",
@@ -426,7 +433,7 @@ export const cloudPbxDubai: CyberSolutionPage = {
           items: [
             {
               logo: partnerLogo("3cx-logo.png", "3CX logo"),
-              partner: "Authorized Partner",
+              partner: "Partner",
               title: "3CX Phone System",
               text: { text: "A software phone system sold as one annual licence for the whole system." },
               rows: [
@@ -437,19 +444,19 @@ export const cloudPbxDubai: CyberSolutionPage = {
             },
             {
               logo: partnerLogo("yeastar-logo.png", "Yeastar logo"),
-              partner: "Authorized Partner",
-              title: "Yeastar P-Series Phone System",
+              partner: "Partner",
+              title: "Yeastar PBX System",
               text: { text: "A unified communications phone system offered as a cloud service, as software or as an appliance." },
               rows: [
                 { label: "Deployment", text: "Cloud Edition (hosted by Yeastar or in your own cloud), Software Edition or Appliance Edition" },
                 { label: "Apps", text: "Linkus clients for web, Windows, macOS, iOS & Android" },
                 { label: "Often a fit when", text: "You want simple administration and the option to mix cloud and on-site systems", blue: true },
               ],
-              button: { text: "Yeastar P-Series PBX", href: ROUTES.yeastarPbx },
+              button: { text: "Yeastar PBX", href: ROUTES.yeastarPbx },
             },
             {
               logo: partnerLogo("microsoft-logo-3.png", "Microsoft logo"),
-              partner: "Authorized Partner",
+              partner: "Partner",
               title: "Microsoft Teams Phone",
               text: { text: "Adds business calling to Microsoft Teams, so staff call from the app they already use for chat and meetings." },
               rows: [
@@ -705,7 +712,7 @@ export const cloudPbxDubai: CyberSolutionPage = {
         tag: "FAQs",
         heading: "Cloud PBX\nQuestions",
         highlightLast: 1,
-        subhead: `Can’t find your question? Call ${contactData.phone} or email ${contactData.email}.`,
+        subhead: ``,
       },
       left: 7,
       items: [
@@ -783,16 +790,7 @@ export const cloudPbxDubai: CyberSolutionPage = {
             "It depends on the number of users and sites, how many numbers need to move and the phones involved. A small office can usually be set up faster than a multi-branch rollout. We agree a schedule in the quotation, including the operator’s number migration timing.",
         },
       ],
-      related: {
-        label: "Related",
-        links: [
-          { text: "IP phone solutions", href: ROUTES.ipPhone },
-          { text: "Call centre solutions", href: ROUTES.callCenter },
-          { text: "Switching & routing", href: ROUTES.switching },
-          { text: "Wi-Fi solutions", href: ROUTES.wifi },
-          { text: "IT AMC", href: ROUTES.itAmc },
-        ],
-      },
+       
     },
   ],
   contact: {
@@ -800,11 +798,7 @@ export const cloudPbxDubai: CyberSolutionPage = {
     heading: "Ready to Move Your Phones\nto the Cloud?",
     highlightLast: 3,
     text: "Tell us how many users and offices you have, your current phone system and how calls should be answered. A GS IT engineer will review it and send a recommended platform, call flow and itemised quote.",
-    steps: [
-      { title: "Send your details", text: "Use the form, call or email us." },
-      { title: "We review & design", text: "We check your numbers, call flows and internet links." },
-      { title: "You receive options", text: "Recommended platform, phones, plan & itemised cost." },
-    ],
+    
     image: `${IMG}/cloud-pbx-cta.svg`,
     contacts: CONTACTS,
     formId: "cloud-pbx-quote",

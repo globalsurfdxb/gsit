@@ -3,6 +3,7 @@ import React, { useState } from "react";
 import { AMC_DOMAINS_DATA } from "../data";
 import SectionHeader from "../../common/Heading/SectionHeader";
 import { Check, ChevronRight } from "lucide-react";
+import { holdInPlace } from "../../common/holdInPlace";
 export interface FeatureCard {
   title: string;
   description: string;
@@ -89,9 +90,12 @@ const AccordionRow: React.FC<{
       {/* Header Button */}
       <button
         type="button"
-        onClick={onToggle}
+        onClick={(e) => {
+          if (!isOpen) holdInPlace(e.currentTarget, 500);
+          onToggle();
+        }}
         aria-expanded={isOpen}
-        className={`flex w-full items-center justify-between gap-4 text-left
+        className={`flex w-full items-center justify-between gap-4 text-left cursor-pointer
     transition-all duration-300 ease-in-out
     ${
       isOpen
@@ -159,8 +163,8 @@ interface AmcScopeSectionProps {
 export const AmcScopeSection: React.FC<AmcScopeSectionProps> = ({
   amcData,
 }) => {
-  // Default to first item expanded as in the design
-  const [openId, setOpenId] = useState<string | null>("service-delivery");
+  // All rows start closed
+  const [openId, setOpenId] = useState<string | null>(null);
 
   const toggleAccordion = (id: string) => {
     setOpenId((prev) => (prev === id ? null : id));
