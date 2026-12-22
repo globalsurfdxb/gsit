@@ -14,9 +14,13 @@ const DESCRIPTION =
 const SHARE_TITLE = "Office IT Relocation in Dubai, Planned and Tested | GS IT";
 const SHARE_DESCRIPTION =
   "One GS IT engineering team surveys both sites, moves your servers, network and workstations after hours, and tests every system before your staff log in.";
-// Share image: the dedicated OG file the handoff names (also the schema image)
-const OG_IMAGE = `${IMG}/it-relocation-og.jpg`;
-const HERO_ALT = "Engineers moving a crated server rack on a powered pallet truck through a data center";
+// One alt for the hero on every screen, the share image and the schema image
+const HERO_ALT = "Mover in a hi-vis vest pulling a shrink-wrapped server rack on a pallet jack through an office";
+const HERO = { src: `${IMG}/it-relocation-server-rack-move-hero.webp`, width: 1920, height: 792 };
+// Phones: right side of the hero, without the white fade on the left
+const HERO_MOBILE = { src: `${IMG}/it-relocation-server-rack-move-hero-mobile.webp`, width: 900, height: 1003 };
+// Share image and schema image: the mobile banner
+const OG_IMAGE = HERO_MOBILE.src;
 const ROBOTS = "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1";
 
 const GRADIENTS = [
@@ -35,9 +39,9 @@ export const itRelocation: ManagedItPage = {
     ogTitle: SHARE_TITLE,
     ogDescription: SHARE_DESCRIPTION,
     image: OG_IMAGE,
-    imageType: "image/jpeg",
-    imageWidth: 1200,
-    imageHeight: 630,
+    imageType: "image/webp",
+    imageWidth: HERO_MOBILE.width,
+    imageHeight: HERO_MOBILE.height,
     imageAlt: HERO_ALT,
     twitterTitle: SHARE_TITLE,
     twitterDescription: SHARE_DESCRIPTION,
@@ -53,20 +57,32 @@ export const itRelocation: ManagedItPage = {
       { text: "See our services", href: "#services", outline: true },
     ],
     points: [
-      { value: `${portfolioData.years}+ Years`, desc: "Serving businesses across the UAE" },
+      {
+        value: `${portfolioData.years}+ Years`,
+        desc: "Serving businesses across the UAE",
+      },
       { value: "End-to-End", desc: "From site survey to go-live testing" },
       { value: "After-Hours", desc: "Cutovers planned around your work week" },
       { value: "Documented", desc: "Asset register and port maps at handover" },
     ],
-    image: { src: `${IMG}/it-relocation-hero.webp`, alt: HERO_ALT, width: 1800, height: 1071 },
-    mobileImage: { src: `${IMG}/it-relocation-hero-mobile-v2.webp`, alt: HERO_ALT, width: 900, height: 1140 },
+    image: { ...HERO, alt: HERO_ALT },
+    mobileImage: { ...HERO_MOBILE, alt: HERO_ALT },
   },
   trustedBy: [
-    { src: "/assets/images/clients/tiger-group-logo.svg", alt: "Tiger Group logo" },
-    { src: "/assets/images/clients/noon-minutes-logo.svg", alt: "noon Minutes logo" },
+    {
+      src: "/assets/images/clients/tiger-group-logo.svg",
+      alt: "Tiger Group logo",
+    },
+    {
+      src: "/assets/images/clients/noon-minutes-logo.svg",
+      alt: "noon Minutes logo",
+    },
     { src: "/assets/images/clients/icbc-logo.svg", alt: "ICBC logo" },
     { src: "/assets/images/clients/innovo-logo.svg", alt: "Innovo logo" },
-    { src: "/assets/images/clients/al-futtaim-logo.svg", alt: "Al-Futtaim logo" },
+    {
+      src: "/assets/images/clients/al-futtaim-logo.svg",
+      alt: "Al-Futtaim logo",
+    },
   ],
   sections: [
     {
@@ -79,12 +95,22 @@ export const itRelocation: ManagedItPage = {
         paragraphs: [
           {
             text: "GS IT's office IT relocation services cover the physical move and the technical restart at your new address in the UAE. One engineering team surveys both sites, plans the sequence, moves the equipment and brings every system back online before your staff arrive. You deal with one plan and one owner, not separate movers, cabling contractors and IT freelancers.",
-            links: [{ text: "cabling contractors", href: "/structured-cabling-company" }],
+            links: [
+              {
+                text: "cabling contractors",
+                href: "/structured-cabling-company",
+              },
+            ],
           },
         ],
+        // One still photo (no crossfade)
         images: [
-          { src: `${IMG}/server-rack-reinstallation-new-office.webp`, alt: "Movers transporting a shrink-wrapped server rack on a pallet jack through an office", width: 1142, height: 775 },
-          { src: `${IMG}/packed-it-equipment-loading-bay.webp`, alt: "Engineer checking packed IT equipment at a loading bay", width: 1142, height: 775 },
+          {
+            src: `${IMG}/it-equipment-packing-barcode-scan.jpg`,
+            alt: "Technicians scanning and logging a boxed server marked fragile before an office move",
+            width: 1193,
+            height: 918,
+          },
         ],
       },
       benefits: {
@@ -98,34 +124,39 @@ export const itRelocation: ManagedItPage = {
         cardHeading: "h3", // SEO: card titles as h3
         cards: [
           {
-            icon: "<rect height=\"4\" rx=\"1\" ry=\"1\" width=\"8\" x=\"8\" y=\"2\"></rect><path d=\"M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2\"></path><path d=\"M12 11h4\"></path><path d=\"M12 16h4\"></path><path d=\"M8 11h.01\"></path><path d=\"M8 16h.01\"></path>",
+            icon: '<rect height="4" rx="1" ry="1" width="8" x="8" y="2"></rect><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"></path><path d="M12 11h4"></path><path d="M12 16h4"></path><path d="M8 11h.01"></path><path d="M8 16h.01"></path>',
             title: "Engineer-Led Planning",
-            description: "Engineers assess your current servers and network first, so the move follows a predictable sequence.",
+            description:
+              "Engineers assess your current servers and network first, so the move follows a predictable sequence.",
             gradient: GRADIENTS[0],
           },
           {
-            icon: "<path d=\"M11 21.73a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73z\"></path><path d=\"M12 22V12\"></path><path d=\"m3.3 7 7.703 4.734a2 2 0 0 0 1.994 0L20.7 7\"></path><path d=\"m7.5 4.27 9 5.15\"></path>",
+            icon: '<path d="M11 21.73a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73z"></path><path d="M12 22V12"></path><path d="m3.3 7 7.703 4.734a2 2 0 0 0 1.994 0L20.7 7"></path><path d="m7.5 4.27 9 5.15"></path>',
             title: "No Packing for Your Staff",
-            description: "Our crews disconnect, label and pack every workstation, so your team keeps working until the last hour.",
+            description:
+              "Our crews disconnect, label and pack every workstation, so your team keeps working until the last hour.",
             gradient: GRADIENTS[1],
           },
           {
-            icon: "<circle cx=\"16\" cy=\"16\" r=\"6\"></circle><path d=\"M21 7.5V6a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h3.5\"></path><path d=\"M16 2v4\"></path><path d=\"M8 2v4\"></path><path d=\"M3 10h5\"></path><path d=\"M17.5 17.5 16 16.3V14\"></path>",
+            icon: '<circle cx="16" cy="16" r="6"></circle><path d="M21 7.5V6a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h3.5"></path><path d="M16 2v4"></path><path d="M8 2v4"></path><path d="M3 10h5"></path><path d="M17.5 17.5 16 16.3V14"></path>',
             title: "Timed to Your Calendar",
-            description: "Cutovers run in the evening or over the weekend, outside your normal business hours.",
+            description:
+              "Cutovers run in the evening or over the weekend, outside your normal business hours.",
             gradient: GRADIENTS[2],
           },
           {
-            icon: "<circle cx=\"12\" cy=\"12\" r=\"10\"></circle><path d=\"m16 12-4-4-4 4\"></path><path d=\"M12 16V8\"></path>",
+            icon: '<circle cx="12" cy="12" r="10"></circle><path d="m16 12-4-4-4 4"></path><path d="M12 16V8"></path>',
             title: "Upgrades While Racks Are Open",
-            description: "We flag aging firewalls and switches, so you can replace them during the move, not after it.",
+            description:
+              "We flag aging firewalls and switches, so you can replace them during the move, not after it.",
             gradient: GRADIENTS[3],
           },
         ],
         outcome: {
           tag: "The Outcome",
           title: "Business as usual on day one",
-          description: "Your team logs in at the new office to working email, files, phones and printers.",
+          description:
+            "Your team logs in at the new office to working email, files, phones and printers.",
           badges: ["One plan", "One team", "One set of records"],
         },
       },
@@ -137,38 +168,45 @@ export const itRelocation: ManagedItPage = {
         tag: "Our Services",
         heading: "IT Moving Services\nBuilt for Continuity",
         highlightLast: 3,
-        subhead: "Each service runs on its own or as part of a full office move, so the scope matches what you are actually moving.",
+        subhead:
+          "Each service runs on its own or as part of a full office move, so the scope matches what you are actually moving.",
       },
       items: [
         {
           tag: "Plan first",
           title: "IT Consultation and Move Planning",
-          description: "Engineers review your current setup and decide what moves, what gets upgraded and what retires, before anything is unplugged.",
+          description:
+            "Engineers review your current setup and decide what moves, what gets upgraded and what retires, before anything is unplugged.",
         },
         {
           tag: "Data center",
           title: "Data Center Relocation",
-          description: "Mission-critical systems move to the new facility in a controlled sequence, with backups verified before shutdown.",
+          description:
+            "Mission-critical systems move to the new facility in a controlled sequence, with backups verified before shutdown.",
         },
         {
           tag: "Server room",
           title: "Server Room Relocation",
-          description: "Racks and servers move to the new room and come back online with their original configuration intact.",
+          description:
+            "Racks and servers move to the new room and come back online with their original configuration intact.",
         },
         {
           tag: "Transport",
           title: "IT Equipment Transportation",
-          description: "Equipment travels in anti-static packaging and padded vehicles, with every item logged from pickup to delivery.",
+          description:
+            "Equipment travels in anti-static packaging and padded vehicles, with every item logged from pickup to delivery.",
         },
         {
           tag: "Retire safely",
           title: "Decommissioning and Secure Disposal",
-          description: "Hardware you no longer need is wiped and retired, with a record of each device for your audit trail.",
+          description:
+            "Hardware you no longer need is wiped and retired, with a record of each device for your audit trail.",
         },
         {
           tag: "New site cabling",
           title: "Structured Cabling and Connectivity",
-          description: "Data cabling at the new site is installed, patched and tested before your equipment arrives. Learn more",
+          description:
+            "Data cabling at the new site is installed, patched and tested before your equipment arrives. Learn more",
           isDarkTag: true,
           href: "/structured-cabling-company",
         },
@@ -199,19 +237,52 @@ export const itRelocation: ManagedItPage = {
         tag: "Relocation Types",
         heading: "IT Relocation for\nEvery Kind of Office Move",
         highlightLast: 5,
-        subhead: "We scope each move around where you are going and which systems must stay online while you get there.",
+        subhead:
+          "We scope each move around where you are going and which systems must stay online while you get there.",
         variant: "stack",
       },
       items: [
-        { icon: "<path d=\"M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18Z\"></path><path d=\"M6 12H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2\"></path><path d=\"M18 9h2a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-2\"></path><path d=\"M10 6h4\"></path><path d=\"M10 10h4\"></path><path d=\"M10 14h4\"></path><path d=\"M10 18h4\"></path>", title: "Full Office Relocation", text: "Your complete IT setup moves to a new building, with cutover set for quiet hours." },
-        { icon: "<path d=\"m12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83Z\"></path><path d=\"m22 17.65-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65\"></path><path d=\"m22 12.65-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65\"></path>", title: "Floor or Unit Change", text: "Moves within the same tower still need fresh port maps and a full network test." },
-        { icon: "<path d=\"m8 6 4-4 4 4\"></path><path d=\"M12 2v10.3a4 4 0 0 1-1.172 2.872L4 22\"></path><path d=\"m20 22-5-5\"></path>", title: "Office Consolidation", text: "Two or more sites merge into one office with shared servers and a single network." },
-        { icon: "<rect height=\"6\" rx=\"1\" width=\"6\" x=\"16\" y=\"16\"></rect><rect height=\"6\" rx=\"1\" width=\"6\" x=\"2\" y=\"16\"></rect><rect height=\"6\" rx=\"1\" width=\"6\" x=\"9\" y=\"2\"></rect><path d=\"M5 16v-3a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v3\"></path><path d=\"M12 12V8\"></path>", title: "New Branch Setup", text: "A new office is linked to your main site with secure connectivity and shared access." },
-        { icon: "<rect height=\"8\" rx=\"2\" ry=\"2\" width=\"20\" x=\"2\" y=\"2\"></rect><rect height=\"8\" rx=\"2\" ry=\"2\" width=\"20\" x=\"2\" y=\"14\"></rect><line x1=\"6\" x2=\"6.01\" y1=\"6\" y2=\"6\"></line><line x1=\"6\" x2=\"6.01\" y1=\"18\" y2=\"18\"></line>", title: "Server Room Move Only", text: "Only the server room or rack relocates while desks and users stay where they are." },
-        { icon: "<path d=\"m14 10 7-7\"></path><path d=\"M20 10h-6V4\"></path><path d=\"m3 21 7-7\"></path><path d=\"M4 14h6v6\"></path>", title: "Downsizing to a Smaller Office", text: "Surplus hardware is retired and the equipment you keep is consolidated into fewer racks." },
-        { icon: "<circle cx=\"6\" cy=\"19\" r=\"3\"></circle><circle cx=\"18\" cy=\"5\" r=\"3\"></circle><path d=\"M9 19h8.5a3.5 3.5 0 0 0 0-7h-11a3.5 3.5 0 0 1 0-7H15\"></path>", title: "Move Between Emirates", text: "Dubai to Abu Dhabi, Sharjah or the Northern Emirates, with transit time built into the plan." },
+        {
+          icon: '<path d="M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18Z"></path><path d="M6 12H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2"></path><path d="M18 9h2a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-2"></path><path d="M10 6h4"></path><path d="M10 10h4"></path><path d="M10 14h4"></path><path d="M10 18h4"></path>',
+          title: "Full Office Relocation",
+          text: "Your complete IT setup moves to a new building, with cutover set for quiet hours.",
+        },
+        {
+          icon: '<path d="m12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83Z"></path><path d="m22 17.65-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65"></path><path d="m22 12.65-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65"></path>',
+          title: "Floor or Unit Change",
+          text: "Moves within the same tower still need fresh port maps and a full network test.",
+        },
+        {
+          icon: '<path d="m8 6 4-4 4 4"></path><path d="M12 2v10.3a4 4 0 0 1-1.172 2.872L4 22"></path><path d="m20 22-5-5"></path>',
+          title: "Office Consolidation",
+          text: "Two or more sites merge into one office with shared servers and a single network.",
+        },
+        {
+          icon: '<rect height="6" rx="1" width="6" x="16" y="16"></rect><rect height="6" rx="1" width="6" x="2" y="16"></rect><rect height="6" rx="1" width="6" x="9" y="2"></rect><path d="M5 16v-3a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v3"></path><path d="M12 12V8"></path>',
+          title: "New Branch Setup",
+          text: "A new office is linked to your main site with secure connectivity and shared access.",
+        },
+        {
+          icon: '<rect height="8" rx="2" ry="2" width="20" x="2" y="2"></rect><rect height="8" rx="2" ry="2" width="20" x="2" y="14"></rect><line x1="6" x2="6.01" y1="6" y2="6"></line><line x1="6" x2="6.01" y1="18" y2="18"></line>',
+          title: "Server Room Move Only",
+          text: "Only the server room or rack relocates while desks and users stay where they are.",
+        },
+        {
+          icon: '<path d="m14 10 7-7"></path><path d="M20 10h-6V4"></path><path d="m3 21 7-7"></path><path d="M4 14h6v6"></path>',
+          title: "Downsizing to a Smaller Office",
+          text: "Surplus hardware is retired and the equipment you keep is consolidated into fewer racks.",
+        },
+        {
+          icon: '<circle cx="6" cy="19" r="3"></circle><circle cx="18" cy="5" r="3"></circle><path d="M9 19h8.5a3.5 3.5 0 0 0 0-7h-11a3.5 3.5 0 0 1 0-7H15"></path>',
+          title: "Move Between Emirates",
+          text: "Dubai to Abu Dhabi, Sharjah or the Northern Emirates, with transit time built into the plan.",
+        },
       ],
-      last: { title: "Not Sure Which Fits?", text: "Tell us where you are moving and we will recommend the right scope.", href: "#get-a-quote" },
+      last: {
+        title: "Not Sure Which Fits?",
+        text: "Tell us where you are moving and we will recommend the right scope.",
+        href: "#get-a-quote",
+      },
     },
     {
       type: "comparison",
@@ -222,9 +293,15 @@ export const itRelocation: ManagedItPage = {
           tag: "Why Choose GS IT for Relocation",
           heading: "Movers Move Boxes.\nWe Move Working IT.",
           highlightLast: 3,
-          subhead: "What a general office mover covers, next to what a specialist IT relocation partner takes responsibility for.",
+          subhead:
+            "What a general office mover covers, next to what a specialist IT relocation partner takes responsibility for.",
         },
-        columns: ["MOVE TASK", "GENERAL OFFICE MOVER", "IT-ONLY CONTRACTOR", "GS IT Relocation"],
+        columns: [
+          "MOVE TASK",
+          "GENERAL OFFICE MOVER",
+          "IT-ONLY CONTRACTOR",
+          "GS IT Relocation",
+        ],
         badge: "Specialist",
         highlight: { title: "GS IT Relocation", sub: "Move, reconnect, test" },
         ariaLabel: "Comparison of IT relocation coverage across provider types",
@@ -234,7 +311,10 @@ export const itRelocation: ManagedItPage = {
             coverageArea: "Packing and transport of IT equipment",
             typicalITAMC: { status: "covered", text: "Covered" },
             specialistAVELV: { status: "not-covered", text: "Not covered" },
-            gsIt360: { status: "covered", text: "Covered, with every item logged" },
+            gsIt360: {
+              status: "covered",
+              text: "Covered, with every item logged",
+            },
           },
           {
             id: "shutdown",
@@ -255,7 +335,10 @@ export const itRelocation: ManagedItPage = {
             coverageArea: "Telecom line transfer",
             typicalITAMC: { status: "not-covered", text: "Not covered" },
             specialistAVELV: { status: "varies", text: "Left to you" },
-            gsIt360: { status: "covered", text: "Coordinated with your provider" },
+            gsIt360: {
+              status: "covered",
+              text: "Coordinated with your provider",
+            },
           },
           {
             id: "av",
@@ -276,29 +359,43 @@ export const itRelocation: ManagedItPage = {
             coverageArea: "Testing before staff arrive",
             typicalITAMC: { status: "not-covered", text: "Not covered" },
             specialistAVELV: { status: "varies", text: "Varies" },
-            gsIt360: { status: "covered", text: "Logins, apps and phones tested" },
+            gsIt360: {
+              status: "covered",
+              text: "Logins, apps and phones tested",
+            },
           },
           {
             id: "records",
             coverageArea: "Records at handover",
             typicalITAMC: { status: "count", text: "Inventory list" },
             specialistAVELV: { status: "count", text: "Varies" },
-            gsIt360: { status: "covered", text: "Asset register and port maps" },
+            gsIt360: {
+              status: "covered",
+              text: "Asset register and port maps",
+            },
           },
           {
             id: "support",
             coverageArea: "Support after the move",
             typicalITAMC: { status: "count", text: "None" },
             specialistAVELV: { status: "count", text: "Separate arrangement" },
-            gsIt360: { status: "covered", text: "Move fixes included, AMC available" },
+            gsIt360: {
+              status: "covered",
+              text: "Move fixes included, AMC available",
+            },
           },
         ],
         footers: {
           left: {
             title: "The multi-party move",
-            description: "Movers, cabling crews and IT support on separate schedules. Coordination falls on you.",
+            description:
+              "Movers, cabling crews and IT support on separate schedules. Coordination falls on you.",
           },
-          right: { title: "GS IT Relocation", description: "One plan, one team and one owner, from site survey to go-live." },
+          right: {
+            title: "GS IT Relocation",
+            description:
+              "One plan, one team and one owner, from site survey to go-live.",
+          },
         },
       },
     },
@@ -310,12 +407,14 @@ export const itRelocation: ManagedItPage = {
           tag: "Cutover Options",
           heading: "Choose Your Cutover Approach",
           highlightLast: 2,
-          subhead: "The right approach depends on how much downtime your team can accept. These are the three models we plan and run.",
+          subhead:
+            "The right approach depends on how much downtime your team can accept. These are the three models we plan and run.",
         },
         topBanner: {
-          icon: "<circle cx=\"16\" cy=\"16\" r=\"6\"></circle><path d=\"M21 7.5V6a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h3.5\"></path><path d=\"M16 2v4\"></path><path d=\"M8 2v4\"></path><path d=\"M3 10h5\"></path><path d=\"M17.5 17.5 16 16.3V14\"></path>",
+          icon: '<circle cx="16" cy="16" r="6"></circle><path d="M21 7.5V6a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h3.5"></path><path d="M16 2v4"></path><path d="M8 2v4"></path><path d="M3 10h5"></path><path d="M17.5 17.5 16 16.3V14"></path>',
           time: "1 weekend",
-          description: "Typical cutover window for a small or mid-sized office | Larger sites move in planned phases.",
+          description:
+            "Typical cutover window for a small or mid-sized office | Larger sites move in planned phases.",
         },
         labels: { metric: "Staff downtime", approach: "How it runs" },
         priorityLevels: [
@@ -323,10 +422,12 @@ export const itRelocation: ManagedItPage = {
             id: "high-priority",
             priorityLabel: "Fastest",
             title: "Single Weekend Cutover",
-            description: "Suits small or mid-sized offices with a single server room.",
+            description:
+              "Suits small or mid-sized offices with a single server room.",
             onsiteSupportTime: "0 workdays",
             resolutionApproachTitle: "Friday shutdown, Monday go-live",
-            resolutionApproachDesc: "Systems shut down Friday evening and are fully operational by Monday morning.",
+            resolutionApproachDesc:
+              "Systems shut down Friday evening and are fully operational by Monday morning.",
           },
           {
             id: "medium-priority",
@@ -335,7 +436,8 @@ export const itRelocation: ManagedItPage = {
             description: "Suits businesses where some teams cannot pause work.",
             onsiteSupportTime: "Per team",
             resolutionApproachTitle: "Moves in planned stages",
-            resolutionApproachDesc: "Departments relocate in scheduled stages while core shared systems stay live throughout.",
+            resolutionApproachDesc:
+              "Departments relocate in scheduled stages while core shared systems stay live throughout.",
           },
           {
             id: "low-priority",
@@ -344,7 +446,8 @@ export const itRelocation: ManagedItPage = {
             description: "Suits businesses with client systems online 24/7.",
             onsiteSupportTime: "Near zero",
             resolutionApproachTitle: "New site verified first",
-            resolutionApproachDesc: "The new site is built and tested while the old one keeps running, so the final switch is brief.",
+            resolutionApproachDesc:
+              "The new site is built and tested while the old one keeps running, so the final switch is brief.",
           },
         ],
         disclaimer:
@@ -363,16 +466,35 @@ export const itRelocation: ManagedItPage = {
         tag: "How We Deliver",
         heading: "From Site Survey to Go-Live",
         highlightLast: 2,
-        subhead: "One team runs every stage, so nothing gets lost between the people who unplug your systems and the people who bring them back.",
+        subhead:
+          "One team runs every stage, so nothing gets lost between the people who unplug your systems and the people who bring them back.",
         variant: "stackRule",
       },
       items: [
-        { title: "Site Survey and Audit", text: "We audit both sites and record your hardware, cabling and network links." },
-        { title: "Move Plan and Schedule", text: "A written plan sets the move order, downtime windows and a named owner for each task." },
-        { title: "Backup and Labeling", text: "Data is backed up and verified, and every device and cable gets a matching label." },
-        { title: "Shutdown and Transport", text: "Systems shut down in order, then travel packed and secured to the new site." },
-        { title: "Reinstallation and Setup", text: "Racks and desks are set up to plan, and network settings are restored from backup." },
-        { title: "Testing and Handover", text: "Logins and core apps are tested before staff arrive, and you receive updated records." },
+        {
+          title: "Site Survey and Audit",
+          text: "We audit both sites and record your hardware, cabling and network links.",
+        },
+        {
+          title: "Move Plan and Schedule",
+          text: "A written plan sets the move order, downtime windows and a named owner for each task.",
+        },
+        {
+          title: "Backup and Labeling",
+          text: "Data is backed up and verified, and every device and cable gets a matching label.",
+        },
+        {
+          title: "Shutdown and Transport",
+          text: "Systems shut down in order, then travel packed and secured to the new site.",
+        },
+        {
+          title: "Reinstallation and Setup",
+          text: "Racks and desks are set up to plan, and network settings are restored from backup.",
+        },
+        {
+          title: "Testing and Handover",
+          text: "Logins and core apps are tested before staff arrive, and you receive updated records.",
+        },
       ],
       box: {
         title: "Keep the New Office Running",
@@ -400,24 +522,70 @@ export const itRelocation: ManagedItPage = {
         business: {
           title: "Before Equipment Arrives",
           items: [
-            { title: "Power and UPS", description: "Dedicated circuits and UPS runtime confirmed for server racks" },
-            { title: "Server room cooling", description: "Cooling capacity measured against your total hardware heat load" },
-            { title: "Cabling and data ports", description: "Cable runs certified, with desk ports patched and mapped" },
-            { title: "Internet lines", description: "Line speed verified against your contract before move day" },
-            { title: "Access routes", description: "Loading bays, service lifts and paths cleared for heavy racks" },
-            { title: "Physical security", description: "Server room locks and access control active on site" },
+            {
+              title: "Power and UPS",
+              description:
+                "Dedicated circuits and UPS runtime confirmed for server racks",
+            },
+            {
+              title: "Server room cooling",
+              description:
+                "Cooling capacity measured against your total hardware heat load",
+            },
+            {
+              title: "Cabling and data ports",
+              description:
+                "Cable runs certified, with desk ports patched and mapped",
+            },
+            {
+              title: "Internet lines",
+              description:
+                "Line speed verified against your contract before move day",
+            },
+            {
+              title: "Access routes",
+              description:
+                "Loading bays, service lifts and paths cleared for heavy racks",
+            },
+            {
+              title: "Physical security",
+              description:
+                "Server room locks and access control active on site",
+            },
           ],
         },
         challenges: {
           title: "Before Staff Log In",
           type: "check",
           items: [
-            { title: "User access", description: "Logins and department shared drives verified" },
-            { title: "Email", description: "Inbound and outbound mail tested on desktop and mobile" },
-            { title: "Printers", description: "Network printers mapped and tested on staff devices" },
-            { title: "Business applications", description: "Core applications load at normal speed" },
-            { title: "Remote access", description: "VPN and remote access authenticated from outside the office" },
-            { title: "Phones", description: "Desk phones registered, with calls routed to the right extensions" },
+            {
+              title: "User access",
+              description: "Logins and department shared drives verified",
+            },
+            {
+              title: "Email",
+              description:
+                "Inbound and outbound mail tested on desktop and mobile",
+            },
+            {
+              title: "Printers",
+              description:
+                "Network printers mapped and tested on staff devices",
+            },
+            {
+              title: "Business applications",
+              description: "Core applications load at normal speed",
+            },
+            {
+              title: "Remote access",
+              description:
+                "VPN and remote access authenticated from outside the office",
+            },
+            {
+              title: "Phones",
+              description:
+                "Desk phones registered, with calls routed to the right extensions",
+            },
           ],
         },
         listHeading: "h3", // SEO: "Before Equipment Arrives" and "Before Staff Log In" as h3
@@ -433,28 +601,66 @@ export const itRelocation: ManagedItPage = {
       id: "team",
       head: {
         tag: "Our Team and Accreditation",
-        heading: "75+ engineers behind every move,\nacross every system you run.",
+        heading:
+          "75+ engineers behind every move,\nacross every system you run.",
         highlightLast: 5,
         subhead:
           "The engineers who move your equipment are the same specialists who configure it, from servers and switches to meeting rooms and SIRA-approved CCTV.",
       },
       teams: [
-        { id: "it-engineers", title: "IT Engineers", description: "Servers, storage, workstations and user access", icon: `${ENG}/it-engineer.svg` },
-        { id: "network-engineers", title: "Network Engineers", description: "Switching, routing, Wi-Fi and internet line cutover", icon: `${ENG}/network-engineer.svg` },
-        { id: "av-engineers", title: "AV Engineers", description: "Meeting rooms, displays and conferencing reinstalled and tested", icon: `${ENG}/av-engineer.svg` },
-        { id: "sira-engineers", title: "SIRA-Approved Engineers", description: "CCTV and access control moved and recommissioned", icon: `${ENG}/sira-engineer.svg` },
-        { id: "cybersecurity-experts", title: "Cybersecurity Experts", description: "Firewalls and VPN reconfigured for the new site", icon: `${ENG}/cybersecurity-expert.svg` },
-        { id: "remote-support", title: "Remote Support Team", description: "Helpdesk cover for your staff on the first working day", icon: `${ENG}/remote-support.svg` },
+        {
+          id: "it-engineers",
+          title: "IT Engineers",
+          description: "Servers, storage, workstations and user access",
+          icon: `${ENG}/it-engineer.svg`,
+        },
+        {
+          id: "network-engineers",
+          title: "Network Engineers",
+          description: "Switching, routing, Wi-Fi and internet line cutover",
+          icon: `${ENG}/network-engineer.svg`,
+        },
+        {
+          id: "av-engineers",
+          title: "AV Engineers",
+          description:
+            "Meeting rooms, displays and conferencing reinstalled and tested",
+          icon: `${ENG}/av-engineer.svg`,
+        },
+        {
+          id: "sira-engineers",
+          title: "SIRA-Approved Engineers",
+          description: "CCTV and access control moved and recommissioned",
+          icon: `${ENG}/sira-engineer.svg`,
+        },
+        {
+          id: "cybersecurity-experts",
+          title: "Cybersecurity Experts",
+          description: "Firewalls and VPN reconfigured for the new site",
+          icon: `${ENG}/cybersecurity-expert.svg`,
+        },
+        {
+          id: "remote-support",
+          title: "Remote Support Team",
+          description: "Helpdesk cover for your staff on the first working day",
+          icon: `${ENG}/remote-support.svg`,
+        },
       ],
       accreditation: {
         title: "Key accreditation",
-        subtitle: "Authorized partner and certified across the platforms we maintain for you.",
+        subtitle:
+          "Authorized partner and certified across the platforms we maintain for you.",
       },
     },
     {
       type: "reviews",
       id: "reviews",
-      head: { tag: "Client Reviews", heading: `Trusted by\n${portfolioFormatted.clients}+ Dubai Businesses`, highlightLast: 3, subhead: "" },
+      head: {
+        tag: "Client Reviews",
+        heading: `Trusted by\n${portfolioFormatted.clients}+ Dubai Businesses`,
+        highlightLast: 3,
+        subhead: "",
+      },
     },
     {
       type: "related",
@@ -463,23 +669,61 @@ export const itRelocation: ManagedItPage = {
         tag: "Related Services",
         heading: "Before and After Your Move",
         highlightLast: 2,
-        subhead: "Services clients often add when they plan a new office or settle into one.",
+        subhead:
+          "Services clients often add when they plan a new office or settle into one.",
       },
       items: [
-        { icon: "<path d=\"M12 12h.01\"></path> <path d=\"M16 6V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2\"></path> <path d=\"M22 13a18.15 18.15 0 0 1-20 0\"></path> <rect height=\"14\" rx=\"2\" width=\"20\" x=\"2\" y=\"6\"></rect>", title: "IT AMC Services", href: "/it-amc-dubai" },
-        { icon: "<path d=\"M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2\"></path> <circle cx=\"9\" cy=\"7\" r=\"4\"></circle> <path d=\"M22 21v-2a4 4 0 0 0-3-3.87\"></path> <path d=\"M16 3.13a4 4 0 0 1 0 7.75\"></path>", title: "IT Outsourcing", href: "/it-outsourcing-dubai" },
-        { icon: "<path d=\"m16.24 7.76-1.804 5.411a2 2 0 0 1-1.265 1.265L7.76 16.24l1.804-5.411a2 2 0 0 1 1.265-1.265z\"></path> <circle cx=\"12\" cy=\"12\" r=\"10\"></circle>", title: "IT Consulting", href: "/it-consulting" },
-        { icon: "<path d=\"M22 12h-2.48a2 2 0 0 0-1.93 1.46l-2.35 8.36a.25.25 0 0 1-.48 0L9.24 2.18a.25.25 0 0 0-.48 0l-2.35 8.36A2 2 0 0 1 4.49 12H2\"></path>", title: "24/7 IT Monitoring (NOC)", href: "/24-7-it-monitoring-noc-dubai" },
-        { icon: "<path d=\"M3 11h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-5Zm0 0a9 9 0 1 1 18 0m0 0v5a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3Z\"></path> <path d=\"M21 16v2a4 4 0 0 1-4 4h-5\"></path>", title: "On-Call and 24/7 IT Support", href: "/oncall-it-support-dubai" },
-        { icon: "<path d=\"M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2\"></path> <circle cx=\"9\" cy=\"7\" r=\"4\"></circle> <polyline points=\"16 11 18 13 22 9\"></polyline>", title: "Resident and On-Site Engineers", href: "/resident-it-engineer-amc" },
-        { icon: "<path d=\"M17 21v-2a1 1 0 0 1-1-1v-1a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v1a1 1 0 0 1-1 1\"></path> <path d=\"M19 15V6.5a1 1 0 0 0-7 0v11a1 1 0 0 1-7 0V9\"></path> <path d=\"M21 21v-2h-4\"></path> <path d=\"M3 5h4V3\"></path> <path d=\"M7 5a1 1 0 0 1 1 1v1a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a1 1 0 0 1 1-1V3\"></path>", title: "Structured Cabling", href: "/structured-cabling-company" },
-        { icon: "<rect height=\"6\" rx=\"1\" width=\"6\" x=\"16\" y=\"16\"></rect> <rect height=\"6\" rx=\"1\" width=\"6\" x=\"2\" y=\"16\"></rect> <rect height=\"6\" rx=\"1\" width=\"6\" x=\"9\" y=\"2\"></rect> <path d=\"M5 16v-3a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v3\"></path> <path d=\"M12 12V8\"></path>", title: "Switching and Routing", href: "/switching-and-routing-solutions" },
+        {
+          icon: '<path d="M12 12h.01"></path> <path d="M16 6V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"></path> <path d="M22 13a18.15 18.15 0 0 1-20 0"></path> <rect height="14" rx="2" width="20" x="2" y="6"></rect>',
+          title: "IT AMC Services",
+          href: "/it-amc-dubai",
+        },
+        {
+          icon: '<path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path> <circle cx="9" cy="7" r="4"></circle> <path d="M22 21v-2a4 4 0 0 0-3-3.87"></path> <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>',
+          title: "IT Outsourcing",
+          href: "/it-outsourcing-dubai",
+        },
+        {
+          icon: '<path d="m16.24 7.76-1.804 5.411a2 2 0 0 1-1.265 1.265L7.76 16.24l1.804-5.411a2 2 0 0 1 1.265-1.265z"></path> <circle cx="12" cy="12" r="10"></circle>',
+          title: "IT Consulting",
+          href: "/it-consulting",
+        },
+        {
+          icon: '<path d="M22 12h-2.48a2 2 0 0 0-1.93 1.46l-2.35 8.36a.25.25 0 0 1-.48 0L9.24 2.18a.25.25 0 0 0-.48 0l-2.35 8.36A2 2 0 0 1 4.49 12H2"></path>',
+          title: "24/7 IT Monitoring (NOC)",
+          href: "/24-7-it-monitoring-noc-dubai",
+        },
+        {
+          icon: '<path d="M3 11h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-5Zm0 0a9 9 0 1 1 18 0m0 0v5a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3Z"></path> <path d="M21 16v2a4 4 0 0 1-4 4h-5"></path>',
+          title: "On-Call and 24/7 IT Support",
+          href: "/oncall-it-support-dubai",
+        },
+        {
+          icon: '<path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path> <circle cx="9" cy="7" r="4"></circle> <polyline points="16 11 18 13 22 9"></polyline>',
+          title: "Resident and On-Site Engineers",
+          href: "/resident-it-engineer-amc",
+        },
+        {
+          icon: '<path d="M17 21v-2a1 1 0 0 1-1-1v-1a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v1a1 1 0 0 1-1 1"></path> <path d="M19 15V6.5a1 1 0 0 0-7 0v11a1 1 0 0 1-7 0V9"></path> <path d="M21 21v-2h-4"></path> <path d="M3 5h4V3"></path> <path d="M7 5a1 1 0 0 1 1 1v1a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a1 1 0 0 1 1-1V3"></path>',
+          title: "Structured Cabling",
+          href: "/structured-cabling-company",
+        },
+        {
+          icon: '<rect height="6" rx="1" width="6" x="16" y="16"></rect> <rect height="6" rx="1" width="6" x="2" y="16"></rect> <rect height="6" rx="1" width="6" x="9" y="2"></rect> <path d="M5 16v-3a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v3"></path> <path d="M12 12V8"></path>',
+          title: "Switching and Routing",
+          href: "/switching-and-routing-solutions",
+        },
       ],
     },
     {
       type: "faq",
       id: "faq",
-      head: { tag: "FAQs", heading: "Common Questions on IT Office Relocation", highlightLast: 3, subhead: "" },
+      head: {
+        tag: "FAQs",
+        heading: "Common Questions on IT Office Relocation",
+        highlightLast: 3,
+        subhead: "",
+      },
       items: [
         {
           question: "How long does an office IT relocation take in Dubai?",
@@ -498,7 +742,8 @@ export const itRelocation: ManagedItPage = {
             "Start the IT plan as soon as you sign the new lease. Internet line activation and cabling need lead time to schedule. Planning early sets the task order and secures a realistic cutover date.",
         },
         {
-          question: "Can you move our IT before the new office fit-out is finished?",
+          question:
+            "Can you move our IT before the new office fit-out is finished?",
           answer:
             "Yes, once the server room and cabling paths are complete. Painting and furniture assembly can continue around the technology setup, and racks stay sealed and protected until dusty work on site has finished.",
         },
@@ -511,7 +756,9 @@ export const itRelocation: ManagedItPage = {
           question: "Will our phone numbers stay the same after the move?",
           answer:
             "Numbers are usually retained when lines move with your current telecom provider, which confirms eligibility once it receives the transfer request. After approval, we reconfigure your phone system so extensions and direct lines work as before.",
-          links: [{ text: "phone system", href: "/ip-telephone-solutions-dubai" }],
+          links: [
+            { text: "phone system", href: "/ip-telephone-solutions-dubai" },
+          ],
         },
         {
           question: "How is our data protected during the move?",
@@ -543,18 +790,21 @@ export const itRelocation: ManagedItPage = {
             "Yes. After the site survey you receive a written move plan with the move order, downtime windows and a named owner for each task. It is agreed with you before any equipment is shut down.",
         },
         {
-          question: "What should we look for when comparing IT relocation companies in the UAE?",
+          question:
+            "What should we look for when comparing IT relocation companies in the UAE?",
           answer:
             "Choose a partner that runs the site survey, planning and reinstallation as one job. It should assess both locations, give you a written plan, and test your network and applications before sign-off.",
         },
         {
-          question: "Do you provide IT support after the relocation is complete?",
+          question:
+            "Do you provide IT support after the relocation is complete?",
           answer:
             "Yes. Post-move support covers any issues linked to the relocation. Ongoing maintenance and monitoring run under a separate IT AMC, which many clients start once they settle into the new office.",
           links: [{ text: "IT AMC", href: "/it-amc-dubai" }],
         },
         {
-          question: "Do you coordinate with e& (Etisalat) or du for our internet and phone lines?",
+          question:
+            "Do you coordinate with e& (Etisalat) or du for our internet and phone lines?",
           answer:
             "Yes. We coordinate with e& (Etisalat) or du on the line transfer or new activation at your new office, and schedule the cutover around the activation date they confirm. Our engineers then configure your firewall, network and phone system on the new lines and test them before your team logs in.",
         },
@@ -563,10 +813,11 @@ export const itRelocation: ManagedItPage = {
     {
       type: "callback",
       id: "get-a-quote",
-      image: `${IMG}/it-relocation-cta-background.webp`,
+      image: `${IMG}/server-rack-trolley-office-lift-lobby.webp`,
       imageRatio: 0.383,
-      mobileImage: `${IMG}/it-relocation-cta-background-mobile.webp`,
-      mobileImageRatio: 0.696,
+      // Phones: right side of the photo, without the white fade on the left
+      mobileImage: `${IMG}/server-rack-trolley-office-lift-lobby-mobile.webp`,
+      mobileImageRatio: 0.949,
       mobileImageFade: true, // phones: white blend from the photo into the copy
       tag: "Plan Your Move",
       heading: "Shifting Offices in the UAE?\nPlan the IT Side With Us.",
@@ -579,16 +830,44 @@ export const itRelocation: ManagedItPage = {
         subtitle: "Tell us about your current office and the new address",
         submitText: "Request Call Back",
         fields: [
-          { name: "name", label: "Name", type: "text", required: true, autoComplete: "name", half: true },
-          { name: "company", label: "Company", type: "text", autoComplete: "organization", half: true },
-          { name: "phone", label: "Phone number", type: "tel", required: true, autoComplete: "tel", half: true },
-          { name: "email", label: "Work email", type: "email", required: true, autoComplete: "email", half: true },
+          {
+            name: "name",
+            label: "Name",
+            type: "text",
+            required: true,
+            autoComplete: "name",
+            half: true,
+          },
+          {
+            name: "company",
+            label: "Company",
+            type: "text",
+            autoComplete: "organization",
+            half: true,
+          },
+          {
+            name: "phone",
+            label: "Phone number",
+            type: "tel",
+            required: true,
+            autoComplete: "tel",
+            half: true,
+          },
+          {
+            name: "email",
+            label: "Work email",
+            type: "email",
+            required: true,
+            autoComplete: "email",
+            half: true,
+          },
           {
             name: "requirement",
             label: "Requirement Details",
             type: "textarea",
             rows: 3,
-            placeholder: "Current office, new address, move date, number of users and anything else we should know",
+            placeholder:
+              "Current office, new address, move date, number of users and anything else we should know",
           },
         ],
       },
@@ -624,8 +903,8 @@ export const itRelocation: ManagedItPage = {
         "@id": `${PAGE_URL}#primaryimage`,
         url: `${SITE}${OG_IMAGE}`,
         contentUrl: `${SITE}${OG_IMAGE}`,
-        width: 1200,
-        height: 630,
+        width: HERO_MOBILE.width,
+        height: HERO_MOBILE.height,
         caption: HERO_ALT,
       },
     },
@@ -635,9 +914,24 @@ export const itRelocation: ManagedItPage = {
       "@type": "BreadcrumbList",
       "@id": `${PAGE_URL}#breadcrumb`,
       itemListElement: [
-        { "@type": "ListItem", position: 1, name: "Home", item: `${CANONICAL_SITE}/` },
-        { "@type": "ListItem", position: 2, name: "Managed IT Services", item: `${CANONICAL_SITE}/managed-it-services-dubai` },
-        { "@type": "ListItem", position: 3, name: "IT Relocation", item: PAGE_URL },
+        {
+          "@type": "ListItem",
+          position: 1,
+          name: "Home",
+          item: `${CANONICAL_SITE}/`,
+        },
+        {
+          "@type": "ListItem",
+          position: 2,
+          name: "Managed IT Services",
+          item: `${CANONICAL_SITE}/managed-it-services-dubai`,
+        },
+        {
+          "@type": "ListItem",
+          position: 3,
+          name: "IT Relocation",
+          item: PAGE_URL,
+        },
       ],
     },
     {
@@ -663,10 +957,26 @@ export const itRelocation: ManagedItPage = {
         { "@type": "Country", name: "United Arab Emirates" },
       ],
       isRelatedTo: [
-        { "@type": "Service", name: "IT AMC Services", url: `${CANONICAL_SITE}/it-amc-dubai` },
-        { "@type": "Service", name: "Structured Cabling", url: `${CANONICAL_SITE}/structured-cabling-company` },
-        { "@type": "Service", name: "On-Call and 24/7 IT Support", url: `${CANONICAL_SITE}/oncall-it-support-dubai` },
-        { "@type": "Service", name: "Resident and On-Site Engineers", url: `${CANONICAL_SITE}/resident-it-engineer-amc` },
+        {
+          "@type": "Service",
+          name: "IT AMC Services",
+          url: `${CANONICAL_SITE}/it-amc-dubai`,
+        },
+        {
+          "@type": "Service",
+          name: "Structured Cabling",
+          url: `${CANONICAL_SITE}/structured-cabling-company`,
+        },
+        {
+          "@type": "Service",
+          name: "On-Call and 24/7 IT Support",
+          url: `${CANONICAL_SITE}/oncall-it-support-dubai`,
+        },
+        {
+          "@type": "Service",
+          name: "Resident and On-Site Engineers",
+          url: `${CANONICAL_SITE}/resident-it-engineer-amc`,
+        },
       ],
     },
     {

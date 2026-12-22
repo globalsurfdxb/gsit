@@ -121,7 +121,7 @@ export const onCallItSupport: ManagedItPage = {
         images: [
           {
             src: `${IMG}/on-call-it-support-cta-background.jpg`,
-            alt: "IT support engineer handling an on-call request on a headset after hours",
+            alt: "Smiling IT support engineer with a headset at his desk, ready to take an on-call request",
             width: 1193,
             height: 918,
           },
