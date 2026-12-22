@@ -17,7 +17,7 @@ import { largeHomeWifiSolutions as page } from "./data";
 const Index = () => (
   <>
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: solutionJsonLd(page) }} />
-    <Hero page={page} />
+    <Hero page={page} desktopOverlay={false} sideFadeWide />
     <TilesSection s={section(page, 0, "tiles")} /> {/* #overview */}
     <SolutionCardsSection s={section(page, 1, "solutionCards")} /> {/* #obstacles */}
     <CompareSection s={section(page, 2, "compare")} /> {/* #planning */}
