@@ -19,6 +19,7 @@ const SPAN5 = (i: number, n: number) =>
 // One option, brand or comparison card: icon or logo, pills, title, text, label / value rows and a link or button
 function ChoiceCard({ c, className = "" }: { c: Choice; className?: string }) {
   const d = !!c.dark;
+  const Title = c.titleAs ?? "h3";
   return (
     <article
       className={`flex min-w-0 flex-col gap-3.5 overflow-hidden rounded-2xl border p-5 lg:p-6 ${
@@ -51,14 +52,14 @@ function ChoiceCard({ c, className = "" }: { c: Choice; className?: string }) {
       {c.partner && (
         <span className={`self-start rounded-full px-3 py-0.5 text-[12px] ${d ? "bg-white/14 text-white" : "bg-[#eaf1fd] text-primary"}`}>{c.partner}</span>
       )}
-      <h3
+      <Title
         className={`flex items-center gap-3 text-20 font-medium leading-[1.35] tracking-[-0.03em] lg:text-[22px] ${d ? "text-white" : "text-primary"} ${
           c.iconInline ? "border-b pb-4 " + (d ? "border-white/16" : "border-[#e3e8f0]") : ""
         }`}
       >
         {c.icon && c.iconInline && <Chip icon={c.icon} dark={d} size="sm" />}
         {c.title}
-      </h3>
+      </Title>
       {c.text && (
         <p className={`text-18 ${d ? "text-white/80" : "text-paragraph"}`}>
           <Linked value={c.text} className={d ? "text-white underline underline-offset-[3px]" : undefined} />
