@@ -20,7 +20,7 @@ export interface ComparisonPartnerData {
     badge: string;
   };
   rows: PartnerRow[];
-  footer: string; // wrap highlighted text in {{ }}
+  footer?: string; // wrap highlighted text in {{ }}; leave out for no closing line
 }
 
 interface ComparisonPartnerProps {
@@ -42,11 +42,12 @@ function renderFooter(text: string) {
   });
 }
 
-/* Row layout: fixed cqw widths on mobile (28 + 62 + 72 = 162cqw),
-   a 3-column grid from md up. */
-const ROW = "flex w-[162cqw] md:grid md:w-full md:grid-cols-[22fr_42fr_36fr]";
+/* Row layout: fixed widths on mobile (first column 40cqw but at least 152px, so the longest
+   area name such as "Infrastructure" fits with space around it; then 62cqw + 72cqw), the row as
+   wide as its columns (w-max); a 3-column grid from md up. */
+const ROW = "flex w-max md:grid md:w-full md:grid-cols-[22fr_42fr_36fr]";
 const COL1 =
-  "sticky left-0 z-10 w-[28cqw] shrink-0 bg-white  md:static md:w-auto md:shadow-none ";
+  "sticky left-0 z-10 w-[40cqw] min-w-[152px] shrink-0 bg-white  md:static md:w-auto md:min-w-0 md:shadow-none ";
 const COL2 = "w-[62cqw] shrink-0 md:w-auto";
 const COL3 = "w-[72cqw] shrink-0 md:w-auto shadow-[-18px_13px_24px_2px_#4545453d]";
 
@@ -94,7 +95,7 @@ export default function ComparisonPartnerSection({
               <div key={i} className={ROW}>
                 <div className={COL1}>
                   <div
-                    className={`flex h-full items-center border-b border-l border-r border-[#e5e5e5] px-3 py-5   font-medium text-[#1a1a1a] md:px-4  text-18 leading-[1.778] lg:px-6 text-bold ${
+                    className={`flex h-full items-center border-b border-l border-r border-[#e5e5e5] px-4 py-5   font-medium text-[#1a1a1a] md:px-4  text-18 leading-[1.778] lg:px-6 text-bold ${
                       isLast ? "rounded-bl-2xl" : ""
                     }`}
                   >
@@ -125,9 +126,11 @@ export default function ComparisonPartnerSection({
           })}
         </div>
 
-        <p className="  border-t border-[#D3D3D3] pt-4 text-18 text-paragraph  ">
-          {renderFooter(data.footer)}
-        </p>
+        {data.footer && (
+          <p className="  border-t border-[#D3D3D3] pt-4 text-18 text-paragraph  ">
+            {renderFooter(data.footer)}
+          </p>
+        )}
       </div>
     </section>
   );
