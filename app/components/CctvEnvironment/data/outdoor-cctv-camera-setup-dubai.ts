@@ -691,7 +691,8 @@ export const data: EnvPageData = {
     "tag": "FAQs",
     "heading": "Outdoor CCTV\n Questions",
     "highlightLast": 1,
-    "subhead": `Can’t find your question? Call ${contactData.phone} or email hello@gs-it.ae.`,
+    "subhead": "",
+    "contact": true,
     "faqData": [
       {
         "question": "How much does outdoor CCTV installation cost in Dubai?",

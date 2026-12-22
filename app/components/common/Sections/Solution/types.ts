@@ -20,6 +20,7 @@ export interface Head {
   heading: string;
   highlightLast: number;
   subhead: string;
+  contact?: boolean; // FAQ only: show the shared phone/email line (common/Faq/FaqContact) as the subhead
 }
 
 export interface Img {
@@ -189,6 +190,29 @@ export interface ServiceRow {
   checks?: string[]; // plain checklist instead of the list
 }
 
+// Card in a TileCards grid, or an illustration tile (art: a key of TILE_ART in ./TileCards, label: its accessible name)
+export type TileItem = IconItem | { art: string; label: string };
+
+// One range of a SignalRanges meter: share of the bar, colours, and the card under it
+export interface RangeItem {
+  percent: number; // width of its part of the meter
+  color: string; // bar and top rule, e.g. "#114A9F"
+  labelColor?: string; // label colour when the bar colour is too light for text (default: color)
+  label: string; // e.g. "Optimal design target"
+  value: string; // e.g. "−30 to −67 dBm"
+  text: string;
+}
+
+// One tab of a TypeTabs section
+export interface TypeTab {
+  name: string;
+  hint: string;
+  title: string;
+  text: string;
+  specs: { label: string; text: string }[];
+  art?: string; // key of TYPE_ART in ./TypeTabs
+}
+
 interface Base {
   id?: string;
   head: Head;
@@ -216,11 +240,13 @@ export type Section =
       columns: { label: string; short?: string; badge?: string; href?: string }[]; // short: name above each value on phones
       rows: { label: string; values: CompareCell[] }[];
       highlight?: number; // value column on the navy panel (default 0); -1: no highlighted column
+      flush?: boolean; // navy panel inside the table, not rising above its top edge
       overlap?: { title: string; items: (string | Rich)[] }; // Rich: a line with linked or bold phrases
     })
   
   // plain: no boxes, large number above each title, three to a row
-  | (Base & { type: "steps"; plain?: boolean; items: { number: string; title: string; description: string; links?: LinkItem[] }[] })
+  // columns 5: three to a row from 768px, five from 1280px (web hosting migration)
+  | (Base & { type: "steps"; plain?: boolean; columns?: 5; items: { number: string; title: string; description: string; links?: LinkItem[] }[] })
   // Threat cards around a dark "Our Solution" card
   | (Base & {
       type: "bento";
@@ -302,6 +328,43 @@ export type Section =
   | (Base & { type: "def"; headInside?: boolean; lead?: { text: string; strong?: boolean }; paragraphs: string[]; feats: IconItem[]; panel: DefPanel })
   // Google reviews (Testimonials, shared review data)
   | (Base & { type: "reviews" })
+  // Small-icon cards on a soft grey gradient, three to a row; an art item is an illustration tile (TileCards, e.g. large home Wi-Fi overview)
+  | (Base & { type: "tiles"; items: TileItem[]; small?: boolean })
+  // Cards with an icon, title and text over a tinted "Our Solution" strip (SolutionCards)
+  | (Base & { type: "solutionCards"; items: (IconItem & { fix: { label: string; text: string } })[] })
+  // Large tinted icon square beside a title and text, three to a row (PicFeatures)
+  | (Base & { type: "picFeatures"; items: IconItem[] })
+  // Icon beside a title and text, four to a row, split by thin vertical rules (DividedFeatures)
+  | (Base & { type: "dividedFeatures"; items: IconItem[] })
+  // Coloured meter with a scale under it, then one card per range with a coloured top rule (SignalRanges)
+  | (Base & { type: "ranges"; scale: string[]; items: RangeItem[] })
+  // Two checklists side by side on a light panel (ChecklistColumns); dark: the navy column
+  | (Base & { type: "checkColumns"; columns: { title: string; items: string[]; dark?: boolean }[] })
+  // Tabs with a short hint, each opening a panel: title, text, label / value specs and an illustration (TypeTabs)
+  | (Base & { type: "typeTabs"; label: string; items: TypeTab[] })
+  // Bordered cards with an icon beside a title and text (SideIconCards); columns 2 or 3
+  | (Base & { type: "sideCards"; columns?: 2 | 3; items: IconItem[] })
+  // Numbered rows: title, why it matters and a "points to" pill (FactorRows)
+  | (Base & { type: "factorRows"; items: { title: string; text: string; fit: string }[] })
+  // Layer cards with a tag and depth bars, over a navy panel with zone pills beside a light panel (LayerCards)
+  | (Base & {
+      type: "layers";
+      items: { tag: string; title: string; text: string; depth: number }[]; // depth: bars lit out of 4
+      dark: { title: string; text: string; zones: string[] };
+      light: { title: string; text: string };
+    })
+  // Cards with a blue left rule and an uppercase fit line at the bottom (UseCards)
+  | (Base & { type: "useCards"; items: { title: string; text: string; fit: string }[] })
+  // Title, text and a legend beside a table of who leads and who supports each task (OwnerMatrix)
+  | (Base & {
+      type: "ownerMatrix";
+      aside: { title: string; text: string; lead: string; support: string }; // lead / support: legend labels
+      label: string;
+      columns: string[]; // first: the row-name column
+      rows: { label: string; cells: { text: string; lead?: boolean }[] }[];
+    })
+  // Figures in a bordered 2×2 band beside a navy card with ticked lines (MetricsAside)
+  | (Base & { type: "metricsAside"; metrics: { value: string; text: string }[]; aside: { title: string; text: string; checks: string[] } })
   // Only blocks, e.g. related links or a pricing band
   | (Base & { type: "blocks" });
 

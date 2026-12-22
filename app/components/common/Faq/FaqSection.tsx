@@ -4,6 +4,7 @@ import { useState } from "react";
 import FaqAccordionItem from "./FaqAccordionItem";
 import Link from "next/link";
 import SectionHeader from "@/app/components/common/Heading/SectionHeader";
+import FaqContact from "./FaqContact";
 interface FaqItem {
   question: string;
   answer: string;
@@ -15,6 +16,7 @@ interface FaqHeaderProps {
   heading: string;
   highlightLast: number;
   subhead?: string; // short line beside the heading, e.g. "Can't find your question? Call …"
+  contact?: boolean; // show the shared "Can’t find your question? Call … or email …" line (FaqContact) as the subhead
 }
 interface FaqProps {
   faqData: FaqItem[];
@@ -66,7 +68,7 @@ export default function FaqSection({
             containertopline == true ? "border-t border-[#d3d3d3]" : ""
           }`}
         >
-          <SectionHeader data={faqHeaderData} variant={variant} {...(subtitleClass ? { subtitleClass } : {})} />
+          <SectionHeader data={faqHeaderData} variant={variant} {...(subtitleClass ? { subtitleClass } : {})} {...(faqHeaderData.contact ? { subheadNode: <FaqContact /> } : {})} />
           {/* Mobile layout */}
           <div className="lg:hidden">
             {/* Always visible first 5 */}

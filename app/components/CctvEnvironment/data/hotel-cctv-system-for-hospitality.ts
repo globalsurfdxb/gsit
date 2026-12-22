@@ -636,7 +636,8 @@ export const data: EnvPageData = {
     "tag": "FAQs",
     "heading": "Hotel CCTV\n Questions",
     "highlightLast": 1,
-    "subhead": `Can’t find your question? Call ${contactData.phone} or email hello@gs-it.ae.`,
+    "subhead": "",
+    "contact": true,
     "faqData": [
       {
         "question": "Is CCTV mandatory for hotels in Dubai?",

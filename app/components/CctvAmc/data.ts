@@ -303,7 +303,8 @@ export const faqHeaderData = {
   tag: "FAQs",
   heading: "CCTV AMC &\n Maintenance FAQs",
   highlightLast: 2,
-  subhead: `Can’t find your question? Call ${contactData.phone} or email ${contactData.email}.`,
+  subhead: "",
+  contact: true,
   faqData: [
     {
       question: "What is a CCTV AMC and what does it include?",

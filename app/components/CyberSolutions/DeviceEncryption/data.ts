@@ -415,7 +415,8 @@ export const deviceEncryption: CyberSolutionPage = {
         tag: "FAQs",
         heading: "Frequently Asked Questions\nAbout Device Encryption",
         highlightLast: 3,
-        subhead: `Can’t find your question? Call ${contactData.phone} or email ${contactData.email}.`,
+        subhead: "",
+        contact: true,
       },
       items: [
         {

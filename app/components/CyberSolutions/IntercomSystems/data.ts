@@ -401,7 +401,8 @@ export const intercomSystems: CyberSolutionPage = {
         tag: "FAQs",
         heading: "Before You Choose\nan Intercom",
         highlightLast: 2,
-        subhead: `Can’t find your question? Call ${contactData.phone} or email ${contactData.email}.`,
+        subhead: "",
+        contact: true,
       },
       left: 7,
       items: [
