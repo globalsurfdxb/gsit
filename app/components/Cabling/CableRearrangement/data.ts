@@ -10,9 +10,10 @@ export const heroData: HeroData = {
   description:
     "GS IT sorts out the cabling you already have: copper and fiber, in racks, comms rooms and ceilings, whoever installed it.",
   bannercta: "Untidy racks organized, faulty links fixed, and records you can trust.",
-  backgroundImage: "/assets/images/cabling/banner-desk.jpg",
+  backgroundImage: "/assets/images/cabling/cable-rearrangement-banner.webp", // WebP of banner-desk.jpg (2 MB), full size
   backgroundImageAlt: "Network rack with bundled data cables",
-  mobbanner: "/assets/images/cabling/hero-mobile.jpg",
+  // Phones: the right side of the desktop banner (past its white fade), also the share image (og:image) and schema image
+  mobbanner: "/assets/images/cabling/cable-rearrangement-mob-banner.jpg",
   mobbannerAlt: "Network racks in a data center",
   keypoints: [
     "Rack clean-ups",
@@ -27,6 +28,7 @@ export const heroData: HeroData = {
       bgButton: "bg-primary",
       dark: true,
       href: "#request",
+      hideUrl: true,
     },
     {
       text: "See our services",
@@ -34,6 +36,7 @@ export const heroData: HeroData = {
       bgButton: "bg-white",
       dark: false,
       href: "#services",
+      hideUrl: true,
     },
   ],
 };
@@ -48,7 +51,7 @@ export const servicesHeader = {
 
 export const services = [
   {
-    image: "/assets/images/structured-cabling/Cable-rearrangement.jpg",
+    image: "/assets/images/structured-cabling/Cable-rearrangement.webp",
     imageAlt: "Organized data center cabling",
     kind: "Planned job",
     title: "Cable rearrangement",
@@ -64,7 +67,7 @@ export const services = [
   },
   {
     image: "/assets/images/structured-cabling/Cabling-repair.jpg",
-    imageAlt: "Fiber optic cable splicing",
+    imageAlt: "Technician in a hard hat working on wiring in an electrical cabinet",
     kind: "Call-out",
     title: "Cabling repair",
     description:
@@ -79,7 +82,7 @@ export const services = [
   },
   {
     image: "/assets/images/structured-cabling/Cabling-maintenance.jpg",
-    imageAlt: "Office network cabling",
+    imageAlt: "Technician checking cabling in a wall cabinet with a tablet",
     kind: "Scheduled",
     title: "Cabling maintenance",
     description:
@@ -291,6 +294,7 @@ export const faqs = [
     question: "When does cabling need rearranging?",
     answer:
       "Common signs are racks where cables block the equipment, cables nobody can identify, missing or wrong labels, links that drop when someone works nearby, blocked vents in cabinets, and changes that take hours because every cable has to be traced first. New equipment or an office move is also a good time to rearrange.",
+    links: [{ text: "an office move", href: "/it-relocation" }],
   },
   {
     question: "Can you rearrange cabling without stopping our business?",
@@ -316,11 +320,13 @@ export const faqs = [
     question: "Do you repair fiber optic cables?",
     answer:
       "Yes. Many fiber faults are dirty or damaged connectors, which we inspect, clean or re-terminate. If the cable itself is cut or crushed, we locate the damage with an OTDR, re-splice the fibers or replace the damaged section, and retest the link before it goes back into service.",
+    links: [{ text: "re-splice the fibers", href: "/optic-fiber-splicing" }],
   },
   {
     question: "What if the cable is not the problem?",
     answer:
       "Then we tell you. If the cabling tests clean, the fault is usually a switch port, power over Ethernet, a device or its settings. We hand our test results to your IT team, or GS IT network engineers can take it from there.",
+    links: [{ text: "GS IT network engineers", href: "/network-solutions" }],
   },
   {
     question: "Do you provide emergency cable repair?",
@@ -352,11 +358,11 @@ export const contactData = {
 
 export const cableRearrangementData = {
   hero: heroData,
-  services: { header: servicesHeader, services },
+  services: { header: servicesHeader, services, hideUrl: true },
   attention: {
     header: attentionHeader,
     items: attentionItems,
-    button: { text: "Ask an engineer", href: "#request" },
+    button: { text: "Ask an engineer", href: "#request", hideUrl: true },
   },
   rackComparison: { header: rackHeader, before: rackBefore, after: rackAfter },
   liveWork: { header: liveHeader, rules: liveWorkRules },
@@ -382,14 +388,15 @@ export const cableRearrangementData = {
         "If the link tests clean, the fault is usually a switch port, power over Ethernet or the device itself. We pass our results to your IT team, or GS IT network engineers can take over.",
       buttonText: "Report a fault",
       buttonHref: "#request",
+      buttonHideUrl: true,
     },
   },
   pricing: {
     header: priceHeader,
     factors: priceFactors,
-    button: { text: "Request a quote", href: "#request" },
+    button: { text: "Request a quote", href: "#request", hideUrl: true },
   },
-  whyChoose: { header: whyHeader, reasons, testimonials },
+  whyChoose: { header: whyHeader, reasons, testimonials, nameTag: "p" as const },
   relatedServices: {
     header: relatedHeader,
     services: relatedServices,
@@ -407,16 +414,17 @@ export const cableRearrangementData = {
     numberOfListLeft: 5,
   },
   contact: {
-    image: "/assets/images/cabling/rearrange-cable-footer.jpg",
-    imageAlt: "Network cabling inside a server room",
+    image: "/assets/images/cabling/rearrange-cable-footer.webp",
+    mobileImage: "/assets/images/cabling/rearrange-cable-footer-mbl.webp", // phones: own crop, blends into the copy below
+    imageAlt: "Wires with ferrules fitted into terminal blocks in a control panel",
     ...contactData,
     phone: siteContact.phone,
     phoneHref: siteContact.phoneHref,
     formTitle: "What do you need?",
-    formSubtitle: "Let's discuss your IT support needs",
+    formSubtitle: "Let's discuss your cabling needs",
     messageLabel: "Tell us more",
-    messagePlaceholder: "Timeline, fit-out stage, number of floors",
-    uploadLabel: "Floor plan",
+    messagePlaceholder: "What stopped working, where, and when it started",
+    uploadLabel: "Rack photo",
     submitText: "Send Inquiry",
     submitHref: "mailto:hello@gs-it.ae?subject=Cabling%20support%20request",
   },
