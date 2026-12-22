@@ -24,7 +24,7 @@ export interface BentoTile {
   list?: string[]; // ticked lines under the text
   tall?: boolean; // "side" layout: this tile runs down the third column ("side4": the fourth)
   links?: { text: string; href?: string }[]; // phrases in the text that link to another page
-  button?: { text: string; href: string }; // button at the bottom of the tile
+  button?: { text: string; href: string; hideUrl?: boolean }; // button at the bottom of the tile; hideUrl (optional): same-page "#…" href as a button, no address on hover
   textAfterList?: boolean; // the text follows the ticked list, e.g. "If you answered yes…" under a quick check
   href?: string; // the whole tile links here (its title is the link), e.g. "Your Industry" → the enquiry form
   hideUrl?: boolean; // optional, same-page href ("#…"): a button instead of a link, so no address shows on hover
@@ -217,6 +217,7 @@ export default function OverviewBento({ data, variant, subtitleClass, children }
                     <CustomButton
                       text={tile.button.text}
                       href={tile.button.href}
+                      hideUrl={tile.button.hideUrl}
                       icon="/assets/images/icons/fullarrow.svg"
                       bgButton={isDark ? "bg-white" : "bg-primary"}
                       dark={!isDark}

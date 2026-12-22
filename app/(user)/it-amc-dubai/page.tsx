@@ -6,7 +6,7 @@ import {
     videoData,
 } from "../../components/ItAmcDubai/data";
 import { SITE, canonicalUrl } from "../../components/common/site";
-import { businessNode, businessRef } from "../../components/common/businessSchema";
+import { businessRef } from "../../components/common/businessSchema";
 
 const pageUrl = `${SITE}/it-amc-dubai`;
 const socialImage = {
@@ -40,8 +40,8 @@ export const metadata: Metadata = {
 
 const jsonLd = {
     "@context": "https://schema.org",
+    // ProfessionalService comes from the shared layout (single source); items here point at it with businessRef
     "@graph": [
-        businessNode("LocalBusiness", { withRating: true, extra: { priceRange: "AED" } }),
         {
             "@type": "Service",
             "@id": `${pageUrl}#service`,

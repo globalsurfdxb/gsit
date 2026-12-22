@@ -57,6 +57,7 @@ export const enquiry = (page: CyberSolutionPage): EnquiryTabsData => {
       steps: c.steps ?? [],
       note: "",
       image: c.image,
+      ...(c.imageAlt ? { imageAlt: c.imageAlt } : {}),
       ...(c.narrowForm ? { narrowForm: true, paragraphLabels: true } : {}),
       contacts: c.contacts.map((x) => ({ text: x.text, href: x.href })),
       detailsTitle: "Your details",
