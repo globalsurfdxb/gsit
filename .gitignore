@@ -15,6 +15,7 @@
 
 # next.js
 /.next/
+/AGENTS.md/
 /.reference-images/
 /out/
 

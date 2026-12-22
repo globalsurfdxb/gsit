@@ -7,6 +7,7 @@ export interface OverviewImageItem {
   id: string;
   type: "image";
   image: string;
+  alt?: string; // default: decorative
 }
 
 export interface OverviewTextItem {
@@ -49,7 +50,7 @@ function OverviewCell({ item }: { item: OverviewItem }) {
   if (item.type === "image") {
     return (
       <div className="relative w-full h-full min-h-[280px] lg:min-h-[353px] overflow-hidden rounded-2xl">
-        <Image src={item.image} alt="" fill className="object-cover" />
+        <Image src={item.image} alt={item.alt ?? ""} fill className="object-cover" />
       </div>
     );
   }
