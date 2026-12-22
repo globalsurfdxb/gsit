@@ -30,12 +30,12 @@ const FAQS = [
   {
     question: "Does IT outsourcing include software development?",
     answer:
-      "No. GS IT’s IT outsourcing covers IT infrastructure, support and operations: devices, networks, servers, cloud, security and the people who run them. Custom software and app development are not part of this service.",
+      "No, custom software and app development are outside this service. GS IT’s IT outsourcing focuses on infrastructure, support and operations, including devices, networks, servers, cloud and security.",
   },
   {
     question: "What is the difference between fully managed and co-managed IT?",
     answer:
-      "With fully managed IT, GS IT runs your IT end to end and acts as your IT department. With co-managed IT, your in-house team stays in charge, and GS IT takes the areas you choose, such as the helpdesk, monitoring or specialist work, and covers nights, leave and peaks.",
+      "The difference is who stays in charge. With fully managed IT, GS IT acts as your IT department and runs daily operations. Co-managed IT keeps your in-house team in the lead, while GS IT handles the areas you assign, such as the helpdesk, monitoring or specialist projects.",
     links: [{ text: "fully managed IT", href: "/managed-it-services-dubai" }],
   },
   {
@@ -47,7 +47,7 @@ const FAQS = [
   {
     question: "Is IT outsourcing cheaper than hiring an in-house team?",
     answer:
-      "It often costs less than building a team with the same coverage and range of skills, because salaries, visas, training, tools and cover for leave sit inside one fee. The right answer depends on your size and needs, so your proposal shows the comparison.",
+      "Outsourcing often costs less than an in-house team with the same range of skills. Salaries, visas, training, tools and leave cover are replaced by one fee. Actual savings vary with your company size and the services you need.",
   },
   {
     question: "Can we keep our own IT staff?",
@@ -57,7 +57,7 @@ const FAQS = [
   {
     question: "How does the transition from our current provider work?",
     answer:
-      "We start with an IT assessment, then collect documentation, credentials and contracts from your team or current provider. Monitoring, ticketing and remote support are set up before we take over, and the first weeks focus on stabilizing the service and closing gaps.",
+      "The transition begins with an IT assessment and a review of your existing records and supplier contracts. We set up monitoring, ticketing and remote support before taking over, and use the first weeks to resolve open issues.",
   },
   {
     question: "How long does the transition take?",
@@ -67,7 +67,7 @@ const FAQS = [
   {
     question: "What service levels do you offer?",
     answer:
-      "Service levels are agreed in your contract. They cover support hours, response and resolution targets for each priority, monitoring, on-site visits and reporting. 24/7 monitoring is provided depending on your active contract terms.",
+      "Service levels are written into your contract, including support hours, response and resolution targets for each priority, on-site visits and reporting. 24/7 monitoring is included with fully managed IT and available by contract under the other models.",
     links: [{ text: "24/7 monitoring", href: "/24-7-it-monitoring-noc-dubai" }],
   },
   {
@@ -79,7 +79,7 @@ const FAQS = [
   {
     question: "Who owns our data, passwords and documentation?",
     answer:
-      "Your business does. GS IT maintains documentation and credentials on your behalf, and they are handed over in an orderly way if you ever change provider.",
+      "All of it belongs to your business. GS IT maintains the records during the contract and returns them to you if you change provider.",
   },
   {
     question: "Can you support multiple offices in the UAE?",
@@ -94,7 +94,7 @@ const FAQS = [
   {
     question: "How much does IT outsourcing cost in Dubai?",
     answer:
-      "Cost depends on the number of users and devices, the sites covered, the services in scope, on-site requirements and service levels. You receive a written proposal with a monthly fee after an IT assessment.",
+      "You pay a monthly fee based on the number of users, devices and sites, the services included and the support hours you need. After assessing your setup, GS IT confirms the full cost of IT outsourcing in a written proposal.",
   },
 ];
 
@@ -114,18 +114,14 @@ export const itOutsourcingDubai: ManagedItPage = {
     twitterDescription: DESCRIPTION,
   },
   hero: {
-    tag: "IT outsourcing",
+    tag: "IT Outsourcing for Businesses · Dubai & UAE · Since 2013",
     heading: "IT Outsourcing\nServices in Dubai",
     highlightLast: 3,
     description:
-      "Hand your IT to a team that runs it end to end. GS IT provides the helpdesk, 24/7 monitoring, on-site engineers, security and procurement your business needs, or works alongside your own IT staff.",
+      "GS IT provides IT outsourcing services across the UAE. Our team can run your IT end to end or support your own staff with helpdesk, 24/7 monitoring, on-site engineers, security and procurement.",
     buttons: [
-      {
-        text: "Get an outsourcing proposal",
-        href: "#get-a-quote",
-        outline: false,
-      },
-      { text: "Compare engagement models", href: "#models", outline: true },
+      { text: "Compare engagement models", href: "#models", outline: false, hideUrl: true },
+      { text: "Book a consultation", href: "#get-a-quote", outline: true, hideUrl: true },
     ],
     points: [
       {
@@ -134,7 +130,7 @@ export const itOutsourcingDubai: ManagedItPage = {
       },
       { value: "One Partner", desc: "IT, AV, ELV and security" },
       { value: "Own NOC", desc: "24/7 monitoring, per contract terms" },
-      { value: "3 Models", desc: "Fully managed, co-managed or project" },
+      { value: "Flexible", desc: "Fully managed, co-managed or project" },
     ],
 
     image: {
@@ -174,14 +170,14 @@ export const itOutsourcingDubai: ManagedItPage = {
       id: "overview",
       overview: {
         tag: "Overview",
-        heading: "Run the Business.\nWe Run the IT.",
+        heading: "Run Your Business.\nWe’ll Run the IT.",
         highlightLast: 4,
         paragraphs: [
           {
-            text: "Most growing companies reach the same point. One IT person is stretched across support tickets, renewals, security and projects, or IT is handled by whoever is least busy. Hiring a full team is slow and expensive, and still leaves gaps at night, during leave and whenever specialist skills are needed.",
+            text: "As your business grows, managing IT becomes more than one person can handle, and hiring a full team takes time and money. With IT outsourcing, an external team manages your systems and supports your employees. GS IT provides the engineers, helpdesk and specialist skills your business needs, and can also work with your existing IT staff.",
           },
           {
-            text: "IT outsourcing gives you a complete IT function without building one. GS IT takes ownership of day-to-day support, monitoring, maintenance, security and third-party providers, with agreed service levels, so your team can focus on the business.",
+            text: "Our team takes ownership of day-to-day support, monitoring, maintenance, security and third-party providers under agreed service levels. Your staff have one place to go for help, and you receive regular updates on service performance while you focus on the business.",
           },
         ],
         images: [
@@ -202,10 +198,10 @@ export const itOutsourcingDubai: ManagedItPage = {
       benefits: {
         head: {
           tag: "",
-          heading: "What Outsourcing Your IT Changes for You",
+          heading: "The Benefits of\nOutsourcing Your IT",
           highlightLast: 3,
           subhead:
-            "You get the coverage and depth of a full IT department, with one accountable partner and one predictable fee.",
+            "You get the coverage and depth of a full IT department, with one accountable partner and clearly agreed fees.",
         },
         cardHeading: "h3",
         cards: [
@@ -213,21 +209,21 @@ export const itOutsourcingDubai: ManagedItPage = {
             icon: '<path d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1"></path> <path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4"></path>',
             title: "Predictable IT Costs",
             description:
-              "One scoped monthly fee instead of salaries, tools and surprises.",
+              "One scoped monthly fee covers people, tools and support.",
             gradient: GRADIENTS[0],
           },
           {
             icon: '<path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path> <circle cx="9" cy="7" r="4"></circle> <path d="M22 21v-2a4 4 0 0 0-3-3.87"></path> <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>',
-            title: "A Team, Not One Person",
+            title: "A Full Team of Specialists",
             description:
-              "Helpdesk, network, cloud and security skills on one contract.",
+              "Helpdesk, network, cloud and security skills under one contract.",
             gradient: GRADIENTS[1],
           },
           {
             icon: '<path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"></path> <path d="m9 12 2 2 4-4"></path>',
-            title: "No Gaps in Cover",
+            title: "Cover for Leave & Absence",
             description:
-              "Leave, sickness and nights covered by a team, not one hire.",
+              "Leave, sickness and busy periods are covered by a wider team.",
             gradient: GRADIENTS[2],
           },
           {
@@ -240,11 +236,11 @@ export const itOutsourcingDubai: ManagedItPage = {
         ],
         outcome: {
           tag: "The Outcome",
-          title: "IT that runs without your attention",
+          title: "Dependable IT with less to manage",
           description:
             "Your people get fast help, your systems are watched and maintained, and you deal with one partner who owns the result.",
           badges: [
-            "Helpdesk to security",
+            "Complete IT support",
             "Predictable fee",
             "Planned handover",
           ],
@@ -255,18 +251,18 @@ export const itOutsourcingDubai: ManagedItPage = {
       type: "iconGrid",
       id: "signs",
       head: {
-        tag: "Is It Time to Outsource?",
+        tag: "Common Challenges",
         heading: "Signs It Is Time\nto Outsource Your IT",
         highlightLast: 4,
         subhead:
-          "Most businesses outsource IT when one of these becomes a weekly problem.",
+          "These everyday problems often show that your IT needs have outgrown your current setup.",
         variant: "stack",
       },
       items: [
         {
           icon: '<path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path> <circle cx="9" cy="7" r="4"></circle> <line x1="17" x2="22" y1="8" y2="13"></line> <line x1="22" x2="17" y1="8" y2="13"></line>',
           title: "Your IT Person Is Stretched",
-          text: "Tickets, renewals and projects compete for one person’s time, and something always slips.",
+          text: "One person manages all tickets, renewals and projects, which causes delays.",
         },
         {
           icon: '<path d="M2 9a3 3 0 0 1 0 6v2a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-2a3 3 0 0 1 0-6V7a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2Z"></path> <path d="M13 5v2"></path> <path d="M13 17v2"></path> <path d="M13 11v2"></path>',
@@ -280,7 +276,7 @@ export const itOutsourcingDubai: ManagedItPage = {
         },
         {
           icon: '<path d="M8 2v4"></path> <path d="M16 2v4"></path> <rect height="18" rx="2" width="18" x="3" y="4"></rect> <path d="M3 10h18"></path> <path d="m14 14-4 4"></path> <path d="m10 14 4 4"></path>',
-          title: "Leave Leaves You Exposed",
+          title: "Support Stops During Employee Leave",
           text: "When your IT person is away, nobody owns the problem.",
         },
         {
@@ -300,7 +296,7 @@ export const itOutsourcingDubai: ManagedItPage = {
         },
       ],
       last: {
-        title: "Not Sure Where to Start?",
+        title: "Not sure where to start?",
         text: "We begin with an IT assessment and tell you plainly what to outsource and what to keep.",
         href: "#get-a-quote",
       },
@@ -314,13 +310,13 @@ export const itOutsourcingDubai: ManagedItPage = {
           heading: "Fully Managed, Co-Managed\nor Project-Based",
           highlightLast: 2,
           subhead:
-            "Choose how much of your IT you hand over. Every model includes ticket tracking, escalation to GS IT specialists and a single point of contact.",
+            "Choose how much of your IT to hand over. Each model gives you a single point of contact and access to GS IT specialists.",
         },
         topBanner: {
           icon: '<circle cx="9" cy="7" r="4"></circle><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path><path d="M22 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path>',
-          time: "3 models",
+          time: "Flexible models",
           description:
-            "Hand over everything, share the work with your team, or outsource a single project | Move between models as you grow",
+            "Hand over everything, share the work with your team or outsource a single project.",
         },
         labels: { metric: "Scope", approach: "How it runs" },
         priorityLevels: [
@@ -361,10 +357,9 @@ export const itOutsourcingDubai: ManagedItPage = {
         ],
         disclaimer:
           "Scope, service levels and fees are agreed in your proposal, and you can move between models as your needs change. Need engineers placed at your office? See",
-        disclaimerLink: {
-          text: "Resident & On-Site Engineers",
-          href: "/resident-it-engineer-amc",
-        },
+        disclaimerLinks: [
+          { text: "Resident & On-Site Engineers", href: "/resident-it-engineer-amc", after: "." },
+        ],
       },
       cta: {
         title: "Not sure which model fits?",
@@ -380,12 +375,12 @@ export const itOutsourcingDubai: ManagedItPage = {
         heading: "Your Complete\nOutsourced IT Department",
         highlightLast: 3,
         subhead:
-          "Every service an in-house IT team would provide, delivered as outsourced IT support by GS IT specialists and scoped to what your business needs.",
+          "GS IT specialists handle your daily support, maintenance and security. Choose the outsourced IT support services your business needs, and add more as it grows.",
       },
       items: [
         {
           tag: "Helpdesk",
-          title: "IT Helpdesk and User Support",
+          title: "IT Helpdesk & User Support",
           description:
             "Remote and desk-side help for users, devices and everyday requests.",
         },
@@ -396,14 +391,14 @@ export const itOutsourcingDubai: ManagedItPage = {
             "Network, servers, cloud and backups watched by GS IT’s own NOC, per your contract terms.",
         },
         {
-          tag: "On site",
+          tag: "On-site",
           title: "On-Site Engineers",
           description:
             "Scheduled visits or a resident engineer for hands-on work.",
         },
         {
           tag: "Maintenance",
-          title: "Patching and Maintenance",
+          title: "Patching & Maintenance",
           description:
             "Updates, health checks and preventive maintenance on a schedule.",
         },
@@ -415,19 +410,19 @@ export const itOutsourcingDubai: ManagedItPage = {
         },
         {
           tag: "Cloud",
-          title: "Microsoft 365 and Cloud Admin",
+          title: "Microsoft 365 & Cloud Admin",
           description:
             "Users, licenses, mailboxes and Azure resources managed for you.",
         },
         {
           tag: "Procurement",
-          title: "Hardware and License Procurement",
+          title: "Hardware & License Procurement",
           description:
             "Laptops, network equipment and licenses sourced, set up and tracked.",
         },
         {
           tag: "Providers",
-          title: "ISP and Software Provider Management",
+          title: "ISP & Software Provider Management",
           description:
             "One point of contact for your ISP, software and hardware suppliers.",
         },
@@ -442,10 +437,10 @@ export const itOutsourcingDubai: ManagedItPage = {
       ],
       box: {
         title: "How your contract is scoped",
-        text: "Your proposal is built around your business. It sets out:",
+        text: "Your proposal is based on your IT assessment and sets out:",
         checks: [
           "Users, devices and sites covered",
-          "Services in scope, from helpdesk to security",
+          "Services in scope, including helpdesk and security",
           "On-site visits or a resident engineer",
           "Service levels for each priority",
           "User onboarding, offboarding and asset register",
@@ -454,9 +449,9 @@ export const itOutsourcingDubai: ManagedItPage = {
         ],
       },
       cta: {
-        title: "Fully outsourced, or just the gaps",
-        text: "Outsource your whole IT function, or only the parts your team cannot cover. Both start with an IT assessment.",
-        button: { text: "Book an IT assessment", href: "#get-a-quote" },
+        title: "Start with the scope you need",
+        text: "Outsource your whole IT function, or only the areas your team cannot cover.",
+        button: { text: "Book your consultation", href: "#get-a-quote" },
       },
     },
     {
@@ -464,10 +459,10 @@ export const itOutsourcingDubai: ManagedItPage = {
       id: "how-it-works",
       head: {
         tag: "How It Works",
-        heading: "A Planned Handover,\nNot a Leap of Faith",
-        highlightLast: 5,
+        heading: "A Planned Handover\nWith Clear Steps",
+        highlightLast: 3,
         subhead:
-          "The handover is where outsourcing succeeds or fails, so every transition follows the same structured path.",
+          "A structured transition protects daily operations and gives your staff a clear point of support from the start.",
         variant: "stackRule",
       },
       items: [
@@ -476,35 +471,35 @@ export const itOutsourcingDubai: ManagedItPage = {
           text: "We review your systems, users, providers, risks and what your team handles today.",
         },
         {
-          title: "Proposal and Scope",
+          title: "Proposal & Scope",
           text: "You receive a written proposal with services, service levels, fees and a transition plan.",
         },
         {
           title: "Knowledge Transfer",
-          text: "We collect documentation, credentials and contracts from your team or current provider.",
+          text: "Your team or current provider hands over documentation, credentials and contracts.",
         },
         {
-          title: "Onboarding and Tooling",
-          text: "Monitoring, ticketing and remote support are set up, and your staff learn how to get help.",
+          title: "Onboarding & Tooling",
+          text: "We set up monitoring, ticketing and remote support, and show your staff how to get help.",
         },
         {
-          title: "Stabilize and Fix",
+          title: "Stabilize & Fix",
           text: "The first weeks focus on open issues, quick wins and closing documentation gaps.",
         },
         {
-          title: "Run and Improve",
+          title: "Run & Improve",
           text: "Day-to-day service runs to the agreed levels, with reviews and a plan for improvements.",
         },
       ],
       box: {
-        title: "Switching From Another Provider?",
-        text: "We coordinate the handover with your current IT provider, so documentation, passwords and contracts move across without gaps.",
+        title: "Switching from another provider?",
+        text: "We coordinate the handover with your current IT provider and keep documentation, passwords and contracts in order.",
         button: { text: "Talk to us", href: "#get-a-quote" },
         checks: [
-          "Documentation and credentials collected first.",
-          "Running services stay up during the handover.",
-          "Your data and documentation remain yours.",
-          "One partner for IT, AV, ELV and security.",
+          "Documentation and credentials collected first",
+          "Handover planned to limit disruption",
+          "Transition plan shared before work begins",
+          "One partner for IT, AV, ELV and security",
         ],
       },
     },
@@ -517,7 +512,7 @@ export const itOutsourcingDubai: ManagedItPage = {
           heading: "In-House IT Team\nor IT Outsourcing?",
           highlightLast: 3,
           subhead:
-            "A single in-house hire covers office hours and one skill set. Outsourcing gives you a whole team, with cover and depth that are hard to hire.",
+            "An in-house team gives you direct control, while outsourcing adds wider skills and cover without the hiring effort.",
         },
         columns: ["ASPECT", "IN-HOUSE IT TEAM", "GS IT Outsourcing"],
         badge: "Outsourced",
@@ -611,18 +606,18 @@ export const itOutsourcingDubai: ManagedItPage = {
             typicalITAMC: { status: "count", text: "Full, day to day" },
             gsIt360: {
               status: "covered",
-              text: "Agreed service levels and full ticket visibility",
+              text: "Agreed service levels and ticket visibility",
             },
           },
         ],
         footers: {
           left: {
-            title: "In-house: maximum control",
+            title: "In-House: Maximum Control",
             description:
               "Works when you can hire, retain and cover a full team with the skills you need.",
           },
           right: {
-            title: "GS IT outsourcing: a full team, one fee",
+            title: "GS IT Outsourcing: A Full Team, One Fee",
             description:
               "Best when you need complete IT coverage without building the department yourself.",
           },
@@ -637,12 +632,12 @@ export const itOutsourcingDubai: ManagedItPage = {
         tag: "What You Receive",
         heading: "Accountability You Can See",
         highlightLast: 3,
-        subhead: "Outsourcing only works when you can see the service working.",
+        subhead: "Regular reporting and a named contact keep you informed about service quality, risks and upcoming decisions.",
       },
       fit: {
         listHeading: "h3",
         business: {
-          title: "Every Day",
+          title: "Day to Day",
           items: [
             {
               title: "A single point of contact",
@@ -660,7 +655,7 @@ export const itOutsourcingDubai: ManagedItPage = {
           ],
         },
         challenges: {
-          title: "In Every Review",
+          title: "In Your Service Reviews",
           type: "check",
           items: [
             {
@@ -679,7 +674,7 @@ export const itOutsourcingDubai: ManagedItPage = {
           ],
         },
         note: {
-          title: "Your Data and Documentation Stay Yours",
+          title: "Your data & documentation stay yours",
           description:
             "Passwords, documentation and system records belong to your business. If you ever change provider, they are handed over in an orderly way.",
         },
@@ -692,56 +687,56 @@ export const itOutsourcingDubai: ManagedItPage = {
         tag: "Why Choose GS IT",
         heading: "One Partner.\nEvery Layer of Your IT.",
         highlightLast: 5,
-        subhead: `As an IT outsourcing company with ${portfolioData.years}+ years in the UAE, GS IT brings the depth of a full IT department to your business, backed by 75+ engineers across IT, AV, ELV and security.`,
+        subhead: `As an IT outsourcing company with ${portfolioData.years}+ years in the UAE, GS IT brings the depth of a full IT department to your business, backed by 100+ certified engineers.`,
       },
       // Icons are Lucide names matching the handoff's inline SVGs
       teams: [
         {
           id: "every-layer",
-          title: "IT, AV, ELV and Security",
+          title: "IT, AV, ELV & Security",
           description:
-            "Every layer under one contract and one point of contact",
+            "Fewer suppliers to manage, with one company supporting it all",
           icon: "Layers",
         },
         {
           id: "own-noc",
           title: "Own 24/7 NOC",
           description:
-            "Your systems monitored by GS IT engineers, per contract terms",
+            "Faults flagged early by GS IT engineers, with coverage set by your contract",
           icon: "Server",
         },
         {
           id: "contact",
           title: "A Contact Who Knows You",
           description:
-            "One person who understands your business and your setup",
+            "Questions and escalations go to a person already familiar with your setup",
           icon: "UserCheck",
         },
         {
           id: "certified",
           title: "Certified Engineers",
-          description: "Accredited across the platforms we manage for you",
+          description: "Qualified on the network, cloud and security platforms you use",
           icon: "BadgeCheck",
         },
         {
           id: "scales",
           title: "Scales With You",
           description:
-            "New users, offices and systems added to the same service",
+            "Contract scope is adjusted as your team and locations change",
           icon: "Building",
         },
         {
           id: "handover",
           title: "Structured Handover",
           description:
-            "Documentation, credentials and contracts collected before we take over",
+            "A planned transition with agreed stages before GS IT takes over your IT",
           icon: "ClipboardCheck",
         },
       ],
       accreditation: {
-        title: "Key accreditation",
+        title: "Certifications & Partner Accreditations",
         subtitle:
-          "Authorized partner and certified across the platforms we maintain for you.",
+          "GS IT partner accreditations and engineer certifications across IT, AV and security platforms.",
       },
     },
     {
@@ -749,7 +744,7 @@ export const itOutsourcingDubai: ManagedItPage = {
       id: "reviews",
       head: {
         tag: "Client Reviews",
-        heading: `Trusted by\n${portfolioFormatted.clients}+ Dubai Businesses`,
+        heading: `Trusted by\n${portfolioFormatted.clients}+ UAE Businesses`,
         highlightLast: 3,
         subhead: "",
       },
@@ -759,10 +754,10 @@ export const itOutsourcingDubai: ManagedItPage = {
       id: "related",
       head: {
         tag: "Related Services",
-        heading: "Complete Your\nIT Model",
-        highlightLast: 2,
+        heading: "Services to Support\nYour IT Requirements",
+        highlightLast: 3,
         subhead:
-          "Services that work alongside IT outsourcing, or on their own.",
+          "Learn more about managed IT, maintenance contracts and the specialist services available to your business.",
       },
       items: [
         {
@@ -777,12 +772,12 @@ export const itOutsourcingDubai: ManagedItPage = {
         },
         {
           icon: '<path d="M3 11h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-5Zm0 0a9 9 0 1 1 18 0m0 0v5a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3Z"></path> <path d="M21 16v2a4 4 0 0 1-4 4h-5"></path>',
-          title: "On-Call and 24/7 IT Support",
+          title: "On-Call & 24/7 IT Support",
           href: "/oncall-it-support-dubai",
         },
         {
           icon: '<path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path> <circle cx="9" cy="7" r="4"></circle> <polyline points="16 11 18 13 22 9"></polyline>',
-          title: "Resident and On-Site Engineers",
+          title: "Resident & On-Site Engineers",
           href: "/resident-it-engineer-amc",
         },
         {
@@ -837,7 +832,7 @@ export const itOutsourcingDubai: ManagedItPage = {
         title: "Request a Call Back",
         titleAs: "p",
         subtitle: "Tell us about your users, sites and current IT setup.",
-        submitText: "Request Call Back",
+        submitText: "Submit request",
         fields: [
           {
             name: "name",
