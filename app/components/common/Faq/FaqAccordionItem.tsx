@@ -1,6 +1,7 @@
 "use client";
 
 import { Linked } from "@/app/components/common/TextLinks";
+import { holdInPlace } from "@/app/components/common/holdInPlace";
 
 interface FaqAccordionItemProps {
   number: string;
@@ -15,7 +16,10 @@ interface FaqAccordionItemProps {
 export default function FaqAccordionItem({ number, question, answer, links, isOpen, onToggle, heading = false }: FaqAccordionItemProps) {
   const button = (
     <button
-      onClick={onToggle}
+      onClick={(e) => {
+        if (!isOpen) holdInPlace(e.currentTarget);
+        onToggle();
+      }}
       className={`w-full flex items-center justify-between gap-4 py-4 md:py-4 cursor-pointer text-left cst ${isOpen ? "pb-2 md:pb-4" : "pb-4 md:pb-4"}`}
     >
       <div className="flex items-start gap-[14px] md:gap-3 lg:py-[5px] ">

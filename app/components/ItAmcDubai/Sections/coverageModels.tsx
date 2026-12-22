@@ -157,12 +157,12 @@ export const CoverageModelsSection: React.FC<CoverageModelsSectionProps> = ({
                   <Link
                     href={href}
                     data-default={item.defaultActive ? "" : undefined}
-                    className={`${cardClass} group w-full ${item.defaultActive ? activeCard : hasDefault ? `${restCard} ${pressCard}` : restCard} transition-[transform,box-shadow] duration-300 ease-out hover:-translate-y-1.5 hover:shadow-[0_16px_32px_rgba(17,74,159,0.14)] focus-visible:-translate-y-1.5 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary motion-reduce:transition-none motion-reduce:hover:translate-y-0`}
+                    className={`${cardClass} group w-full ${item.defaultActive ? activeCard : hasDefault ? `${restCard} ${pressCard}` : restCard} transition-[transform,box-shadow] duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] will-change-transform hover:-translate-y-1.5 hover:shadow-[0_16px_32px_rgba(17,74,159,0.14)] focus-visible:-translate-y-1.5 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary motion-reduce:transition-none motion-reduce:hover:translate-y-0`}
                   >
                     {/* Colour change: a light-blue layer that fades in behind the content. */}
                     <span
                       aria-hidden="true"
-                      className={`absolute inset-0 -z-10 bg-[linear-gradient(256.69deg,#E3ECFA_0%,#F4F8FE_100%)] ${item.defaultActive ? activeLayer : hasDefault ? "opacity-0 group-active:opacity-100" : "opacity-0"} transition-opacity duration-300 group-hover:opacity-100 group-focus-visible:opacity-100 motion-reduce:transition-none`}
+                      className={`absolute inset-0 -z-10 bg-[linear-gradient(256.69deg,#E3ECFA_0%,#F4F8FE_100%)] ${item.defaultActive ? activeLayer : hasDefault ? "opacity-0 group-active:opacity-100" : "opacity-0"} transition-opacity duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:opacity-100 group-focus-visible:opacity-100 motion-reduce:transition-none`}
                     />
                     <CardBody item={item} linked activeTag={hasDefault ? (item.defaultActive ? "active" : "rest") : undefined} />
                   </Link>

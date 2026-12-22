@@ -8,8 +8,8 @@ import StepTabsSection from "../sections/StepTabsSection";
 import OverviewSection from "../sections/OverviewSection";
 import BlocksSection from "../sections/BlocksSection";
 import ChoicesSection from "../sections/ChoicesSection";
-import StepListSection from "../sections/StepListSection";
-import QuoteSection from "../sections/QuoteSection";
+// import StepListSection from "../sections/StepListSection";
+// import QuoteSection from "../sections/QuoteSection";
 import ProblemsSection from "../sections/ProblemsSection";
 import TableSection from "../sections/TableSection";
 import ReviewsSection from "../sections/ReviewsSection";
@@ -30,10 +30,10 @@ const Index = () => (
     <OverviewSection s={section(page, 5, "overview")} /> {/* #cloud-pbx-benefits */}
     <BlocksSection s={section(page, 6, "blocks")} /> {/* #cloud-pbx-vs-traditional-pbx */}
     <ChoicesSection s={section(page, 7, "choices")} /> {/* #cloud-pbx-deployment */}
-    <StepListSection s={section(page, 8, "stepList")} /> {/* #cloud-pbx-rollout */}
+    {/* <StepListSection s={section(page, 8, "stepList")} /> #cloud-pbx-rollout */}
     <LogosSection s={section(page, 9, "logos")} />
     <ChoicesSection s={section(page, 10, "choices")} /> {/* #cloud-pbx-brands */}
-    <QuoteSection s={section(page, 11, "quote")} /> {/* #cloud-pbx-pricing */}
+    {/* <QuoteSection s={section(page, 11, "quote")} /> #cloud-pbx-pricing */}
     <ProblemsSection s={section(page, 12, "problems")} /> {/* #cloud-pbx-use-cases */}
     <OverviewSection s={section(page, 13, "overview")} /> {/* #cloud-pbx-industries */}
     <TableSection s={section(page, 14, "table")} /> {/* #unified-communications-services */}

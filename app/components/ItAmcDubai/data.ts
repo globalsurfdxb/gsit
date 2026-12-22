@@ -1490,11 +1490,12 @@ export const coverageModelsData = {
       id: "structured-handover",
       tag: "SWITCHING PROVIDER?",
       title: "Structured Handover",
+      cue: "Learn more",
       description:
         "Already under AMC elsewhere? Switch to GS IT through a planned 3-day handover.",
         href: "/switching-it-amc-provider-dubai", // Optional: Add a link if needed
-      isDarkTag: true, // Matches the dark blue tag badge style in the design
-      defaultActive: true, // looks hovered until another linked card is hovered
+      // isDarkTag: true, // Matches the dark blue tag badge style in the design
+      // defaultActive: true, // looks hovered until another linked card is hovered
     },
   ],
 };

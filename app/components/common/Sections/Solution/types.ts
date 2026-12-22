@@ -284,7 +284,7 @@ export type Section =
   // Numbered step cards (ProcedureSteps)
   | (Base & { type: "procedure"; items: StepItem[] })
   // Definition: a bold lead, paragraphs, label / value facts and a diagram
-  | (Base & { type: "what"; lead: { strong: string; text?: string }; paragraphs: string[]; facts?: { label: string; text: string }[]; diagram?: "ngfw" | "cloud" })
+  | (Base & { type: "what"; lead?: { strong?: string; text?: string }; paragraphs: string[]; facts?: { label: string; text: string }[]; diagram?: "ngfw" | "cloud"; image?: { src: string; alt: string; width: number; height: number; caption?: string } })
   // Option, brand or comparison cards, optionally in titled groups
   | (Base & { type: "choices"; columns?: 2 | 3 | 4 | 5; photo?: boolean /* 16:9 photo cards with a plain number (BaaS) */; groups: { title?: string; items: Choice[] }[] })
   // Ticked list beside a navy table of what a quote is made of
