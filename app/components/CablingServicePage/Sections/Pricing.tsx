@@ -15,6 +15,7 @@ export default function Pricing({ data }: { data: PricingSectionData }) {
               icon="/assets/images/icons/fullarrow.svg"
               bgButton="bg-primary"
               dark
+              hideUrl={data.button.hideUrl}
             />
           </div>
         </div>

@@ -71,7 +71,7 @@ export default function RepairProcess({ data }: { data: RepairProcessSectionData
             <p className="mt-3 max-w-[1011px] text-[clamp(16px,0.97vw,18px)] leading-[26px] text-paragraph">{data.closing.description}</p>
           </div>
           <div className="w-full shrink-0 xl:w-[312px]">
-            <CustomButton text={data.closing.buttonText} href={data.closing.buttonHref} icon="/assets/images/icons/fullarrow.svg" bgButton="bg-primary" dark className="!w-full justify-center" />
+            <CustomButton text={data.closing.buttonText} href={data.closing.buttonHref} hideUrl={data.closing.buttonHideUrl} icon="/assets/images/icons/fullarrow.svg" bgButton="bg-primary" dark className="!w-full justify-center" />
           </div>
         </div>
       </div>

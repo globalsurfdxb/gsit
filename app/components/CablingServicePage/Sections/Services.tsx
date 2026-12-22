@@ -23,7 +23,7 @@ function IncludesCard({ service }: { service: ServiceItem }) {
 }
 
 /** Large image card with "What we do" checklist and CTA. */
-function ListCard({ service }: { service: ServiceItem }) {
+function ListCard({ service, hideUrl }: { service: ServiceItem; hideUrl?: boolean }) {
   return (
     <article className="flex min-w-0 flex-col">
       <div className="relative aspect-[13/8] overflow-hidden">
@@ -65,6 +65,7 @@ function ListCard({ service }: { service: ServiceItem }) {
             icon="/assets/images/icons/fullarrow.svg"
             bgButton="bg-white"
             dark={false}
+            hideUrl={hideUrl}
           />
         </div>
       )}
@@ -95,7 +96,7 @@ export default function Services({ data }: { data: ServicesSectionData }) {
         ) : (
           <div id="services" className="mt-52 grid gap-6 lg:grid-cols-3 lg:gap-[30px]">
             {data.services.map((service) => (
-              <ListCard key={service.title} service={service} />
+              <ListCard key={service.title} service={service} hideUrl={data.hideUrl} />
             ))}
           </div>
         )}

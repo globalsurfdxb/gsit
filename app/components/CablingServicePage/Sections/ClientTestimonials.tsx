@@ -21,6 +21,8 @@ export interface ClientTestimonialsData {
   header: SectionHeaderData;
   testimonials: readonly TestimonialItem[];
   metrics?: readonly TestimonialMetric[];
+  /** Optional: tag for each reviewer's name; "p" keeps names out of the heading outline. Defaults to "h3". */
+  nameTag?: "h3" | "p";
 }
 
 const DEFAULT_METRICS: TestimonialMetric[] = [
@@ -80,6 +82,7 @@ export default function ClientTestimonials({
 }) {
   const { testimonials } = data;
   const metrics = data.metrics ?? DEFAULT_METRICS;
+  const NameTag = data.nameTag ?? "h3";
   const swiperRef = useRef<SwiperType | null>(null);
   const [activeSnap, setActiveSnap] = useState(0);
   const [snapCount, setSnapCount] = useState(0);
@@ -184,9 +187,9 @@ export default function ClientTestimonials({
                         </span>
                       )}
                       <div className="flex flex-col gap-[7px] text-black">
-                        <h3 className="text-[clamp(22px,1.45vw,27px)] font-medium leading-[35px] tracking-[-0.03em]">
+                        <NameTag className="text-[clamp(22px,1.45vw,27px)] font-medium leading-[35px] tracking-[-0.03em]">
                           {review.name}
-                        </h3>
+                        </NameTag>
                         <p className="text-[18px] leading-[26px]">{review.role}</p>
                       </div>
                     </div>

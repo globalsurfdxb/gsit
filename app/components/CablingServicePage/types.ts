@@ -34,12 +34,15 @@ export interface TestimonialItem {
 export interface ServicesSectionData {
   header: SectionHeaderData;
   services: ServiceItem[];
+  /** Optional: card CTAs (to #request) as buttons, so no address shows on hover. Off by default. */
+  hideUrl?: boolean;
 }
 
 export interface AttentionSectionData {
   header: SectionHeaderData;
   items: string[][];
-  button: { text: string; href: string };
+  /** hideUrl: same-page "#…" target as a button, no address on hover (optional, off by default) */
+  button: { text: string; href: string; hideUrl?: boolean };
 }
 
 export interface RackComparisonSectionData {
@@ -67,13 +70,16 @@ export interface RepairProcessSectionData {
     description: string;
     buttonText: string;
     buttonHref: string;
+    /** Optional: same-page "#…" target as a button, no address on hover. Off by default. */
+    buttonHideUrl?: boolean;
   };
 }
 
 export interface PricingSectionData {
   header: SectionHeaderData;
   factors: string[][];
-  button: { text: string; href: string };
+  /** hideUrl: same-page "#…" target as a button, no address on hover (optional, off by default) */
+  button: { text: string; href: string; hideUrl?: boolean };
 }
 
 export interface WhyChooseSectionData {
@@ -81,6 +87,8 @@ export interface WhyChooseSectionData {
   reasons: WhyReason[];
   testimonials: TestimonialItem[];
   metrics?: { value: string; label: string }[];
+  /** Optional: tag for each reviewer's name; "p" keeps names out of the heading outline. Defaults to "h3". */
+  nameTag?: "h3" | "p";
 }
 
 export interface RelatedServicesSectionData {
