@@ -21,7 +21,7 @@ const Index = () => {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: cloudSolutionsJsonLd() }} />
-      <BannerMain bannerData={bannerData} descstyle="max-w-[56ch]" />
+      <BannerMain bannerData={bannerData} descstyle="max-w-[56ch]" useMobbannerAlt />
       <TrustedBy TrustedbyData={TrustedbyData} />
       <Overview data={issuesData} variant={'default'}/>
       <Theproblem data={SectionHeaderData} variant={'subtitleBorder'} subtitleClass="max-w-[120ch]"  redtheme={true} />
@@ -36,7 +36,7 @@ const Index = () => {
       {/* <TechPartner headerData={partnersHeaderData} variant={'subtitle'} logo={TechnologyAlliancesData} /> */}
       <Testimonials data={testimonialsData.review} header={testimonialsData.Header} />
       <div id="assessment" className="scroll-mt-24"><ExpertRecommendations data={recomData} descclass="max-w-[48ch]" sectionspace="pt-[393px] pb-4 md:py-82 2xl:py-[100px]  3xl:py-[123.5px]" /></div>
-      <FaqSection faqHeaderData={faqHeaderData} faqData={faqHeaderData.faqData} variant={'default'} />
+      <FaqSection faqHeaderData={faqHeaderData} faqData={faqHeaderData.faqData} variant={'default'} showAllOnMobile />
     </>
   );
 };

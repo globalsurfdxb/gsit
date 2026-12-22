@@ -114,6 +114,7 @@ export interface ManagedItPage {
     imageHeight: number;
     imageAlt: string;
     imageType?: string; // optional, e.g. "image/jpeg": adds og:image:type and og:image:secure_url
+    ogUrl?: string; // optional: og:url when it differs from the page's SITE address, e.g. the live gs-it.ae URL from the handoff
     twitterTitle: string;
     twitterDescription: string;
   };
