@@ -45,7 +45,6 @@ export default function EnvironmentTabs({ data }: { data: EnvironmentData }) {
   const [openMobile, setOpenMobile] = useState<number | null>(0); // open accordion item on phones
   const stripRef = useRef<HTMLDivElement>(null);
   const tabRefs = useRef<(HTMLButtonElement | null)[]>([]);
-  const item = data.items[active];
   const last = data.items.length - 1;
 
   // Scroll only the tab strip (not the page) so the given tab is fully in view
@@ -149,18 +148,26 @@ export default function EnvironmentTabs({ data }: { data: EnvironmentData }) {
             )}
           </div>
 
-          <motion.div
-            key={item.id}
-            id={`env-panel-${item.id}`}
-            role="tabpanel"
-            aria-labelledby={`env-tab-${item.id}`}
-            initial={{ opacity: 0, y: 8 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.35, ease: "easeOut" }}
-            className="mt-8 lg:mt-10"
-          >
-            <EnvironmentPanel item={item} />
-          </motion.div>
+          {/* Every panel is in the HTML (so search engines get each environment's links and images); only the
+              selected one is shown, and it fades in when picked. Hidden panels' images load only once shown. */}
+          {data.items.map((t, i) => {
+            const isActive = i === active;
+            return (
+              <motion.div
+                key={t.id}
+                id={`env-panel-${t.id}`}
+                role="tabpanel"
+                aria-labelledby={`env-tab-${t.id}`}
+                hidden={!isActive}
+                initial={{ opacity: 0, y: 8 }}
+                animate={isActive ? { opacity: 1, y: 0 } : { opacity: 0, y: 8 }}
+                transition={{ duration: isActive ? 0.35 : 0, ease: "easeOut" }}
+                className="mt-8 lg:mt-10"
+              >
+                <EnvironmentPanel item={t} />
+              </motion.div>
+            );
+          })}
         </div>
 
         {/* Phones: accordion, one environment open at a time (the first starts open) */}
@@ -191,19 +198,19 @@ export default function EnvironmentTabs({ data }: { data: EnvironmentData }) {
                     />
                   </button>
                 </h3>
-                {isOpen && (
-                  <motion.div
-                    id={`env-acc-${t.id}`}
-                    role="region"
-                    aria-labelledby={`env-acc-btn-${t.id}`}
-                    initial={{ opacity: 0, y: -6 }}
-                    animate={{ opacity: 1, y: 0 }}
-                    transition={{ duration: 0.3, ease: "easeOut" }}
-                    className="pt-2 pb-8"
-                  >
-                    <EnvironmentPanel item={t} />
-                  </motion.div>
-                )}
+                {/* Closed items stay in the HTML, hidden, and fade in when opened */}
+                <motion.div
+                  id={`env-acc-${t.id}`}
+                  role="region"
+                  aria-labelledby={`env-acc-btn-${t.id}`}
+                  hidden={!isOpen}
+                  initial={{ opacity: 0, y: -6 }}
+                  animate={isOpen ? { opacity: 1, y: 0 } : { opacity: 0, y: -6 }}
+                  transition={{ duration: isOpen ? 0.3 : 0, ease: "easeOut" }}
+                  className="pt-2 pb-8"
+                >
+                  <EnvironmentPanel item={t} />
+                </motion.div>
               </div>
             );
           })}
