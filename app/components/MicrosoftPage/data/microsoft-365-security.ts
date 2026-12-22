@@ -9,7 +9,12 @@ export const page: MicrosoftPageData = {
     description: `Microsoft security solutions in Dubai: Defender, Entra, Intune, Purview and Sentinel, set up and supported by GS IT for ${portfolioFormatted.clients}+ UAE businesses.`,
     ogTitle: "Microsoft Security Solutions in Dubai | GS IT",
     ogDescription: `Microsoft security solutions in Dubai: Defender, Entra, Intune, Purview and Sentinel, set up and supported by GS IT for ${portfolioFormatted.clients}+ UAE businesses.`,
-    image: "/assets/images/microsoft/microsoft-365-security-devices.webp"
+    // Share image: the page's mobile banner
+    image: "/assets/images/microsoft/microsoft-365-security-mob-banner.jpeg",
+    imageWidth: 980,
+    imageHeight: 817,
+    imageType: "image/jpeg",
+    imageAlt: "IT manager reviewing a security dashboard on a large monitor"
   },
   jsonLd: [
     {
@@ -137,15 +142,17 @@ export const page: MicrosoftPageData = {
       ]
     }
   ],
+  heroPhoto: true, // full-width photo banner (was a framed product shot)
+  heroOverlay: true, // white fade on the left, behind the copy
   hero: {
     
     tag: "Microsoft 365 Security",
     heading: "Microsoft security solutions in Dubai\nfor identities, devices and data",
     highlightLast: 5,
     description: "Defender, Entra, Intune, Purview and Sentinel, set up as one system. If you are on Business Premium or Microsoft 365 E3 or E5, you already own part of this. GS IT switches it on, tunes it to your risk and keeps it current.",
-    backgroundImage: "/assets/images/microsoft/microsoft-365-security-devices.webp",
-    backgroundImageAlt: "Microsoft Defender protecting a Windows laptop and a phone",
-    mobbanner: "/assets/images/microsoft/microsoft-365-security-devices.webp",
+    backgroundImage: "/assets/images/microsoft/microsoft-365-security-banner.jpeg",
+    backgroundImageAlt: "IT manager reviewing a security dashboard on a large monitor",
+    mobbanner: "/assets/images/microsoft/microsoft-365-security-mob-banner.jpeg",
     buttons: [
       {
         text: "Explore the products",
@@ -168,8 +175,8 @@ export const page: MicrosoftPageData = {
         desc: "Security Platform"
       },
       {
-        value: "AI",
-        desc: "Integrated Security"
+        value: "AI Integrated",
+        desc: "Security"
       },
       {
         value: "10 min",

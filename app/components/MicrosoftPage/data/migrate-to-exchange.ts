@@ -9,7 +9,12 @@ export const page: MicrosoftPageData = {
     description: "Exchange Server to Exchange Online migration in Dubai, using cutover or hybrid methods. Mailboxes, calendars, contacts and archives moved by GS IT.",
     ogTitle: "Exchange to Exchange Online Migration in Dubai | GS IT",
     ogDescription: "Exchange Server to Exchange Online migration in Dubai, using cutover or hybrid methods. Mailboxes, calendars, contacts and archives moved by GS IT.",
-    image: "/assets/images/microsoft/microsoft-365-copilot-app.webp"
+    // Share image: the page's mobile banner
+    image: "/assets/images/microsoft/microsoft-migration-mob-banner.jpeg",
+    imageWidth: 980,
+    imageHeight: 817,
+    imageType: "image/jpeg",
+    imageAlt: "IT engineer moving files and folders between two monitors during a migration"
   },
   jsonLd: [
     {
@@ -106,14 +111,16 @@ export const page: MicrosoftPageData = {
       ]
     }
   ],
-  hero: { 
+  heroPhoto: true, // full-width photo banner (was a framed illustration)
+  heroOverlay: true, // white fade on the left, behind the copy
+  hero: {
     tag: "Exchange to Exchange Online migration",
     heading: "On-premises Exchange to Exchange Online migration",
     highlightLast: 4,
     description: "Exchange Server 2016 and 2019 reached end of support on 14 October 2025, so on-premises mail servers no longer receive security updates. GS IT moves your mailboxes to Exchange Online in Microsoft 365 with the method that fits your size and setup, and retires the old server safely.",
-    backgroundImage: "/assets/images/microsoft/migrate-to-exchange-hero.svg",
-    backgroundImageAlt: "Exchange Server to Exchange Online: Mailboxes, Calendars, Contacts, Shared mailboxes, Public folders, Mail routing",
-    mobbanner: "/assets/images/microsoft/migrate-to-exchange-hero.svg",
+    backgroundImage: "/assets/images/microsoft/microsoft-migration-banner.jpeg",
+    backgroundImageAlt: "IT engineer moving files and folders between two monitors during a migration",
+    mobbanner: "/assets/images/microsoft/microsoft-migration-mob-banner.jpeg",
     buttons: [
       {
         text: "Compare methods",

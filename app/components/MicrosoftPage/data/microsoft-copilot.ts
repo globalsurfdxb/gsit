@@ -9,7 +9,12 @@ export const page: MicrosoftPageData = {
     description: `Microsoft 365 Copilot in Dubai: licences, data readiness and rollout for your team. GS IT checks permissions first, then trains users. ${portfolioFormatted.clients}+ UAE clients.`,
     ogTitle: "Microsoft 365 Copilot in Dubai | GS IT",
     ogDescription: `Microsoft 365 Copilot in Dubai: licences, data readiness and rollout for your team. GS IT checks permissions first, then trains users. ${portfolioFormatted.clients}+ UAE clients.`,
-    image: "/assets/images/microsoft/microsoft-365-copilot-excel-v2.webp"
+    // Share image: the page's mobile banner
+    image: "/assets/images/microsoft/microsoft-copilot-mob-banner.jpeg",
+    imageWidth: 980,
+    imageHeight: 817,
+    imageType: "image/jpeg",
+    imageAlt: "Professional drafting a document with an AI side panel on a laptop"
   },
   jsonLd: [
     {
@@ -104,14 +109,16 @@ export const page: MicrosoftPageData = {
       ]
     }
   ],
-  hero: { 
+  heroPhoto: true, // full-width photo banner (was a framed illustration)
+  heroOverlay: true, // white fade on the left, behind the copy
+  hero: {
     tag: "Microsoft Copilot AI",
     heading: "Microsoft 365 Copilot in Dubai\nset up safely, used every day",
     highlightLast: 6,
     description: "Microsoft 365 Copilot works inside Word, Excel, PowerPoint, Outlook and Teams, using your mail, files and meetings to draft, summarise and analyse. GS IT helps businesses in Dubai and across the UAE choose the right Copilot licence, fix file permissions before Copilot can see them, and train teams so the licences get used.",
-    backgroundImage: "/assets/images/microsoft/microsoft-365-copilot-excel-v2.webp",
-    backgroundImageAlt: "Microsoft 365 Copilot analysing data in Excel",
-    mobbanner: "/assets/images/microsoft/microsoft-365-copilot-excel-v2.webp",
+    backgroundImage: "/assets/images/microsoft/microsoft-copilot-banner.jpeg",
+    backgroundImageAlt: "Professional drafting a document with an AI side panel on a laptop",
+    mobbanner: "/assets/images/microsoft/microsoft-copilot-mob-banner.jpeg",
     buttons: [
       {
         text: "Compare Copilot options",

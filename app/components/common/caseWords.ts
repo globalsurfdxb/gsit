@@ -59,7 +59,7 @@ export const CASE_WORDS: string[] = [
   "NAS", "SAN", "RAID", "SSD", "HDD", "NVMe", "PCIe", "SATA", "iSCSI", "eMMC", "ECC", "RAM", "DRAM", "CPU", "vCPU", "GPU",
   "NPU", "IOPS", "NTFS", "OS", "VM", "VMware", "vSphere", "ESXi", "Hyper-V", "XenServer", "AHV", "AWS", "vWAN",
   "ExpressRoute", "SQL", "MySQL", "MariaDB", "SAP", "HANA", "RHEL", "CentOS", "SDK", "API", "UI", "URL", "XML",
-  "PDF", "cPanel", "SoC", "IBM", "AMD", "HP", "LG", "USB", "USB-A", "USB-B", "USB-C", "Type-A", "Type-B",
+  "PDF", "cPanel", "IMAP", "PST", "SoC", "IBM", "AMD", "HP", "LG", "USB", "USB-A", "USB-B", "USB-C", "Type-A", "Type-B",
   "Type-C", "PnP", "GB", "TB", "MB", "SIM", "TOPS", "ARM",
 
   // Units (letters only; numbers stay with them: "5 GHz", "48 dB")
@@ -67,7 +67,7 @@ export const CASE_WORDS: string[] = [
 
   // Operating systems and software
   "macOS", "iOS", "IOS", "ChromeOS", "webOS", "RoomOS", "CollabOS", "HarmonyOS", "VideoOS", "iPhone", "iPad",
-  "MacBook", "SharePoint", "OneDrive", "PowerPoint", "YouTube", "ChatGPT",
+  "MacBook", "SharePoint", "OneDrive", "PowerPoint", "YouTube", "ChatGPT", "InfoPath",
 
   // Fortinet
   "FortiGate", "FortiAP", "FortiSwitch", "FortiSwitchOS", "FortiOS", "FortiAnalyzer", "FortiManager", "FortiClient",
@@ -112,10 +112,12 @@ export const NAME_WORDS: string[] = [
   "Zoom Rooms", "Google Meet", "Google", "Android", "Apple", "Samsung", "Hikvision", "Dahua", "Bosch",
   "Honeywell", "Genetec", "Avigilon", "Kramer", "Dell", "Lenovo", "Wandr", "Lessn", "Scrybe", "Amplifyr", "Schoology", "Moodle", "Google Classroom",
   "Hubware", "Mali", "Facebook", "Instagram", "Canva", "Bluetooth", "Cortex", "Dante",
+  "Zimbra", "Zoho", "Zoho Mail", "Plesk", "Gmail", "Google Workspace", "Exchange Online",
 
   // Product names made of everyday words, kept as whole phrases only ("Plan Teams calling", "Get a Cyber Protect
   // Cloud proposal"); the single words stay ordinary
-  "Teams calling", "Teams Phone", "Cyber Protect Cloud", "Advanced Backup",
+  "Teams calling", "Teams Phone", "Cyber Protect Cloud", "Advanced Backup", "Power Automate", "Power Apps",
+  "Microsoft Forms",
 ];
 
 // ---------------------------------------------------------------------------------------------------------------

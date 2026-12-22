@@ -21,9 +21,9 @@ export const cloudPbxDubai: CyberSolutionPage = {
     ogTitle: "Cloud PBX & Cloud Phone System in Dubai | GS IT",
     ogDescription:
       "Cloud-hosted business phone systems for Dubai and UAE businesses: UAE numbers, auto-attendant, mobile and desktop apps, and multi-office calling, set up and supported by GS IT.",
-    image: `${IMG}/cloud-pbx-dubai-og.jpg`,
-    imageWidth: 1200,
-    imageHeight: 630,
+    image: `${IMG}/mob-banner.jpeg`, // share image = mobile banner (was cloud-pbx-dubai-og.jpg, 1200 x 630)
+    imageWidth: 1612,
+    imageHeight: 1530,
     imageAlt: "Cloud PBX connecting desk phones, laptops and mobile phones for a business in Dubai",
     twitterTitle: "Cloud PBX & Cloud Phone System in Dubai | GS IT",
     twitterDescription:
@@ -35,11 +35,7 @@ export const cloudPbxDubai: CyberSolutionPage = {
     highlightLast: 3,
     description:
       "Replace the PBX box in your server room with a cloud phone system. GS IT sets up, migrates and supports cloud PBX for businesses in Dubai and across the UAE, so your team answers calls on desk phones, laptops or mobiles from one system.",
-    keypoints: [
-      "Existing numbers moved where your operator allows",
-      "Desk phones, desktop & mobile apps on one system",
-      "Itemised quote: platform, phones & setup listed separately",
-    ],
+    
     buttons: [
       { text: "Request a Cloud PBX Consultation", href: QUOTE, outline: false },
       { text: `Call ${contactData.phone}`, href: contactData.phoneHref, outline: true, icon: "Phone" },
@@ -51,14 +47,15 @@ export const cloudPbxDubai: CyberSolutionPage = {
       { value: "Number Migration", desc: "Planned with your operator" },
     ],
     image: {
-      src: `${IMG}/cloud-pbx-dubai-hero.webp`,
+      src: `${IMG}/banner.jpeg`,
       alt: "Cloud PBX hosted telephony illustration: incoming calls pass through a cloud phone system with call routing, an IVR auto-attendant and call queues to extensions, softphones, mobiles and headsets, with the Dubai skyline behind",
-      width: 1800,
-      height: 1045,
+      width: 3712,
+      height: 1530,
     },
+    mobbanner: `${IMG}/mob-banner.jpeg`,
   },
   sections: [
-    { type: "logos", label: "Trusted By", logos: CLIENT_LOGOS, small: true },
+    { type: "logos", label: "Trusted By", logos: CLIENT_LOGOS },
     {
       id: "cloud-pbx-services",
       type: "grid",

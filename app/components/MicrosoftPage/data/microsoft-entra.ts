@@ -9,7 +9,12 @@ export const page: MicrosoftPageData = {
     description: `Microsoft Entra ID in Dubai: MFA, Conditional Access, passkeys and identity governance, designed and rolled out by GS IT for ${portfolioFormatted.clients}+ UAE businesses.`,
     ogTitle: "Microsoft Entra in Dubai | GS IT",
     ogDescription: `Microsoft Entra ID in Dubai: MFA, Conditional Access, passkeys and identity governance, designed and rolled out by GS IT for ${portfolioFormatted.clients}+ UAE businesses.`,
-    image: "/assets/images/microsoft/microsoft-entra-identity-team.webp"
+    // Share image: the page's mobile banner
+    image: "/assets/images/microsoft/microsoft-entra-mob-banner.jpeg",
+    imageWidth: 980,
+    imageHeight: 817,
+    imageType: "image/jpeg",
+    imageAlt: "Employee signing in with face recognition on a phone next to a laptop"
   },
   jsonLd: [
     {
@@ -96,14 +101,16 @@ export const page: MicrosoftPageData = {
       ]
     }
   ],
-  hero: { 
+  heroPhoto: true, // full-width photo banner (was a framed product shot)
+  heroOverlay: true, // white fade on the left, behind the copy
+  hero: {
     tag: "Microsoft Entra",
     heading: "Microsoft Entra ID in Dubai\nidentity and access for every app",
     highlightLast: 6,
     description: "Microsoft Entra controls who can sign in, from which device and to which app. Entra ID, formerly Azure Active Directory, is the base. The wider Entra family adds identity governance, private app access and secure web access. GS IT designs your sign-in policies and rolls them out without locking users out.",
-    backgroundImage: "/assets/images/microsoft/microsoft-entra-identity-team.webp",
-    backgroundImageAlt: "Two colleagues reviewing account access on a laptop, Microsoft Entra imagery",
-    mobbanner: "/assets/images/microsoft/microsoft-entra-identity-team.webp",
+    backgroundImage: "/assets/images/microsoft/microsoft-entra-banner.jpeg",
+    backgroundImageAlt: "Employee signing in with face recognition on a phone next to a laptop",
+    mobbanner: "/assets/images/microsoft/microsoft-entra-mob-banner.jpeg",
     buttons: [
       {
         text: "See the products",

@@ -9,7 +9,12 @@ export const page: MicrosoftPageData = {
     description: "Google Workspace (G Suite) to Microsoft 365 migration in Dubai: Gmail, calendars, contacts and Google Drive, moved by GS IT outside working hours.",
     ogTitle: "Google Workspace to Microsoft 365 Migration Dubai | GS IT",
     ogDescription: "Google Workspace (G Suite) to Microsoft 365 migration in Dubai: Gmail, calendars, contacts and Google Drive, moved by GS IT outside working hours.",
-    image: "/assets/images/microsoft/microsoft-365-copilot-app.webp"
+    // Share image: the page's mobile banner
+    image: "/assets/images/microsoft/microsoft-migration-mob-banner.jpeg",
+    imageWidth: 980,
+    imageHeight: 817,
+    imageType: "image/jpeg",
+    imageAlt: "IT engineer moving files and folders between two monitors during a migration"
   },
   jsonLd: [
     {
@@ -106,6 +111,8 @@ export const page: MicrosoftPageData = {
       ]
     }
   ],
+  heroPhoto: true, // full-width photo banner (was a framed illustration)
+  heroOverlay: true, // white fade on the left, behind the copy
   hero: {
     crumbs: [
       {
@@ -128,9 +135,9 @@ export const page: MicrosoftPageData = {
     heading: "Google Workspace to Microsoft 365 migration Gmail, calendars and Drive",
     highlightLast: 5,
     description: "GS IT moves businesses in Dubai and across the UAE from Google Workspace, formerly G Suite, to Microsoft 365. Gmail, calendars, contacts and Google Drive move with Microsoft's own migration tools, Google files convert to Word, Excel and PowerPoint, and the final switch happens outside working hours.",
-    backgroundImage: "/assets/images/microsoft/gsuite-microsoft365-migration-hero.svg",
-    backgroundImageAlt: "Google Workspace to Microsoft 365: Gmail, Calendar, Contacts, Google Drive, Shared drives, Permissions",
-    mobbanner: "/assets/images/microsoft/gsuite-microsoft365-migration-hero.svg",
+    backgroundImage: "/assets/images/microsoft/microsoft-migration-banner.jpeg",
+    backgroundImageAlt: "IT engineer moving files and folders between two monitors during a migration",
+    mobbanner: "/assets/images/microsoft/microsoft-migration-mob-banner.jpeg",
     buttons: [
       {
         text: "See what moves",

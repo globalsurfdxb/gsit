@@ -9,7 +9,12 @@ export const page: MicrosoftPageData = {
     description: "Windows 365 Cloud PC in Dubai: a full Windows desktop streamed to any device. GS IT sizes, sets up, secures and supports Cloud PCs for UAE businesses.",
     ogTitle: "Windows 365 Cloud PC in Dubai | GS IT",
     ogDescription: "Windows 365 Cloud PC in Dubai: a full Windows desktop streamed to any device. GS IT sizes, sets up, secures and supports Cloud PCs for UAE businesses.",
-    image: "/assets/images/microsoft/microsoft-365-copilot-app.webp"
+    // Share image: the page's mobile banner
+    image: "/assets/images/microsoft/microsoft-windows-365-cloud-pc-mob-banner.jpeg",
+    imageWidth: 980,
+    imageHeight: 817,
+    imageType: "image/jpeg",
+    imageAlt: "Professional working on a laptop with the same desktop on a tablet"
   },
   jsonLd: [
     {
@@ -103,6 +108,8 @@ export const page: MicrosoftPageData = {
       ]
     }
   ],
+  heroPhoto: true, // full-width photo banner (was a framed illustration)
+  heroOverlay: true, // white fade on the left, behind the copy
   hero: {
     
     
@@ -110,9 +117,9 @@ export const page: MicrosoftPageData = {
     heading: "Windows 365 Cloud PC in Dubai\nyour Windows desktop on any device",
     highlightLast: 6,
     description: "Windows 365 gives each user a personal Windows PC that runs in Microsoft's cloud and streams to a laptop, Mac, tablet or browser. Apps, files and settings stay in the Cloud PC, not on the device. GS IT helps UAE businesses choose the right edition, set up and secure Cloud PCs, and support the people using them.",
-    backgroundImage: "/assets/images/microsoft/microsoft-windows-365-cloud-pc-hero.svg",
-    backgroundImageAlt: "Windows 365: Laptop, Mac, Tablet, Browser, Apps, Security",
-    mobbanner: "/assets/images/microsoft/microsoft-windows-365-cloud-pc-hero.svg",
+    backgroundImage: "/assets/images/microsoft/microsoft-windows-365-cloud-pc-banner.jpeg",
+    backgroundImageAlt: "Professional working on a laptop with the same desktop on a tablet",
+    mobbanner: "/assets/images/microsoft/microsoft-windows-365-cloud-pc-mob-banner.jpeg",
     buttons: [
       {
         text: "Compare editions",
@@ -148,7 +155,7 @@ export const page: MicrosoftPageData = {
     {
       type: "bento",
       data: {
-        tag: "Why Cloud PC",
+        tag: "Why Cloud PCs",
         heading: "The desktop stays put\nwhen the device changes",
         highlightLast: 4,
         subhead: "A lost laptop, a new joiner on day one, a contractor on their own machine. With a Cloud PC, none of these put company data at risk or keep someone waiting for hardware.",

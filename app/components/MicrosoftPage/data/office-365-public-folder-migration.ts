@@ -9,7 +9,12 @@ export const page: MicrosoftPageData = {
     description: "Exchange public folder migration in Dubai to Exchange Online public folders or Microsoft 365 Groups, with permissions kept. Planned by GS IT.",
     ogTitle: "Public Folder Migration to Microsoft 365 in Dubai | GS IT",
     ogDescription: "Exchange public folder migration in Dubai to Exchange Online public folders or Microsoft 365 Groups, with permissions kept. Planned by GS IT.",
-    image: "/assets/images/microsoft/microsoft-365-copilot-app.webp"
+    // Share image: the page's mobile banner
+    image: "/assets/images/microsoft/microsoft-migration-mob-banner.jpeg",
+    imageWidth: 980,
+    imageHeight: 817,
+    imageType: "image/jpeg",
+    imageAlt: "IT engineer moving files and folders between two monitors during a migration"
   },
   jsonLd: [
     {
@@ -106,14 +111,16 @@ export const page: MicrosoftPageData = {
       ]
     }
   ],
-  hero: { 
+  heroPhoto: true, // full-width photo banner (was a framed illustration)
+  heroOverlay: true, // white fade on the left, behind the copy
+  hero: {
     tag: "Public Folder Migration",
     heading: "Public folder migration \nto Exchange Online",
     highlightLast: 5,
     description: "Public folders often hold years of shared mail, calendars and contacts, and they are usually the last thing keeping an old Exchange server running. GS IT moves them to Exchange Online public folders or to Microsoft 365 Groups, keeps their permissions, and keeps the final switch short.",
-    backgroundImage: "/assets/images/microsoft/office-365-public-folder-migration-hero.svg",
-    backgroundImageAlt: "Exchange public folders to Exchange Online: Shared mail, Calendars, Contacts, Folder tree, Permissions, Mail-enabled",
-    mobbanner: "/assets/images/microsoft/office-365-public-folder-migration-hero.svg",
+    backgroundImage: "/assets/images/microsoft/microsoft-migration-banner.jpeg",
+    backgroundImageAlt: "IT engineer moving files and folders between two monitors during a migration",
+    mobbanner: "/assets/images/microsoft/microsoft-migration-mob-banner.jpeg",
     buttons: [
       {
         text: "See the options",

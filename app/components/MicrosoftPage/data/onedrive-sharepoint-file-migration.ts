@@ -9,7 +9,12 @@ export const page: MicrosoftPageData = {
     description: "File server migration in Dubai to SharePoint and OneDrive, from file shares, NAS, Box, Dropbox or Google Drive, with permissions mapped by GS IT.",
     ogTitle: "File Server Migration to SharePoint and OneDrive | GS IT",
     ogDescription: "File server migration in Dubai to SharePoint and OneDrive, from file shares, NAS, Box, Dropbox or Google Drive, with permissions mapped by GS IT.",
-    image: "/assets/images/microsoft/microsoft-365-copilot-app.webp"
+    // Share image: the page's mobile banner
+    image: "/assets/images/microsoft/microsoft-migration-mob-banner.jpeg",
+    imageWidth: 980,
+    imageHeight: 817,
+    imageType: "image/jpeg",
+    imageAlt: "IT engineer moving files and folders between two monitors during a migration"
   },
   jsonLd: [
     {
@@ -106,14 +111,16 @@ export const page: MicrosoftPageData = {
       ]
     }
   ],
-  hero: { 
+  heroPhoto: true, // full-width photo banner (was a framed illustration)
+  heroOverlay: true, // white fade on the left, behind the copy
+  hero: {
     tag: "File Server to SharePoint and OneDrive",
     heading: "File server migration to SharePoint\nand OneDrive",
     highlightLast: 2,
     description: "GS IT moves company files from file servers, NAS devices and cloud storage into SharePoint, OneDrive and Teams. We design where files should live, map the permissions, and move content in waves so your team keeps working.",
-    backgroundImage: "/assets/images/microsoft/onedrive-sharepoint-file-migration-hero.svg",
-    backgroundImageAlt: "File server or cloud to SharePoint and OneDrive: File shares, Home drives, Box, Dropbox, Google Drive, Permissions",
-    mobbanner: "/assets/images/microsoft/onedrive-sharepoint-file-migration-hero.svg",
+    backgroundImage: "/assets/images/microsoft/microsoft-migration-banner.jpeg",
+    backgroundImageAlt: "IT engineer moving files and folders between two monitors during a migration",
+    mobbanner: "/assets/images/microsoft/microsoft-migration-mob-banner.jpeg",
     buttons: [
       {
         text: "See supported sources",
