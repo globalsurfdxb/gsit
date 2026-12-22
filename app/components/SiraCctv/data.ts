@@ -322,9 +322,9 @@ export const relatedData: RelatedCardsData = {
   subhead: "Services that go hand in hand with SIRA approval.",
   linkLabel: "Learn more",
   items: [
-    { image: `${IMG}/related-cctv-installation.webp`, title: "CCTV Solutions & Installation", text: "Installation for every type of property in Dubai.", href: "/cctv-solutions" },
-    { image: `${IMG}/related-cctv-amc.webp`, title: "CCTV AMC & Maintenance", text: "The maintenance contract SIRA requires after approval.", href: AMC },
-    { image: `${IMG}/related-cctv-cabling.webp`, title: "CCTV Cabling", text: "Neat, reliable cabling for SIRA-compliant systems.", href: "/cctv-cabling" },
+    { image: `${IMG}/related-cctv-installation.webp`, alt: "Technician fixing a dome CCTV camera to a wall with a screwdriver", title: "CCTV Solutions & Installation", text: "Installation for every type of property in Dubai.", href: "/cctv-solutions" },
+    { image: `${IMG}/related-cctv-amc.webp`, alt: "Technician in a hard hat servicing a bullet CCTV camera on an outside wall", title: "CCTV AMC & Maintenance", text: "The maintenance contract SIRA requires after approval.", href: AMC },
+    { image: `${IMG}/related-cctv-cabling.webp`, alt: "Blue network cables neatly patched into a rack-mounted patch panel and switch", title: "CCTV Cabling", text: "Neat, reliable cabling for SIRA-compliant systems.", href: "/cctv-cabling" },
   ],
 };
 
