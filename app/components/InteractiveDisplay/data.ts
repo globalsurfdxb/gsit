@@ -29,6 +29,7 @@ export const bannerData = {
 export const overviewData = {
     backgroundImage: "/assets/images/intractivedisplay/main.jpeg",
   mobbanner: "/assets/images/intractivedisplay/mobmain.jpg",
+  backgroundImageAlt: "Presenter pointing to charts on a large interactive display in a meeting room",
   tag: "Overview",
   heading: "Smart Displays.\n Smarter Workspaces ",
   highlightLast: 2,
