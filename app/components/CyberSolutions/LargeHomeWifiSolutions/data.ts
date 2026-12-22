@@ -1,10 +1,10 @@
-// Generated word for word from the design handoff (large-home-wi-fi-solutions.html, 21 Dec 2026), on the shared solution-page sections.
+
 import type { CyberSolutionPage } from "../types";
 import { SITE } from "@/app/components/common/site";
 import { contactData, portfolioData } from "@/app/components/common/data";
 import { CONTACTS, ROBOTS, ROUTES, SITE_NAME } from "../shared/it-infrastructure-shared";
 
-const SLUG = "large-home-wi-fi-solutions";
+const SLUG = "villa-wifi-solutions";
 const FORM = "#home-wifi-enquiry";
 const IMG = "/assets/images/large-home-wifi";
 const HERO = `${IMG}/large-home-wifi-hero.webp`;
