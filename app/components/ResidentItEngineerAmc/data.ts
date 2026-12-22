@@ -339,6 +339,7 @@ export const sixFeaturesGridData = {
     label: "ELV",
     title: "ELV & Physical Security",
     description: "Access control, CCTV, and intercom expertise.",
+    href: "/elv-company-in-dubai",
   },
   {
     type: "card",

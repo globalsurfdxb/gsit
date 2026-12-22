@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { SITE, canonicalUrl } from "@/app/components/common/site";
+import { SITE, canonicalUrl, siteRobots } from "@/app/components/common/site";
 import { faqHeaderData } from "./data";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
 
@@ -15,7 +15,7 @@ const IMAGE = { url: `${SITE}/assets/images/cloud-solutions/cloud-solutions-og.j
 export const cloudSolutionsMetadata: Metadata = {
   title: TITLE,
   description: DESCRIPTION,
-  robots: "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  robots: siteRobots("index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"),
   alternates: { canonical: canonicalUrl(PATH) },
   openGraph: { type: "website", siteName: "GS IT", locale: "en_US", url: `${SITE}${PATH}`, title: OG_TITLE, description: OG_DESCRIPTION, images: [IMAGE] },
   twitter: { card: "summary_large_image", site: "@gsituae", title: OG_TITLE, description: OG_DESCRIPTION, images: [{ url: IMAGE.url, alt: IMAGE.alt }] },

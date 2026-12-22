@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { SITE, canonicalUrl } from "@/app/components/common/site";
+import { SITE, canonicalUrl, siteRobots } from "@/app/components/common/site";
 import type { ManagedItPage } from "./types";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
 
@@ -13,7 +13,7 @@ export const managedItMetadata = (page: ManagedItPage): Metadata => {
   return {
     title: s.title,
     description: s.description,
-    robots: s.robots,
+    robots: siteRobots(s.robots),
     alternates: { canonical: canonicalUrl(url) },
     openGraph: { type: "website", siteName: "GS IT", locale: "en_US", url, title: s.ogTitle, description: s.ogDescription, images: [image] },
     twitter: { card: "summary_large_image", site: "@gsituae", title: s.twitterTitle, description: s.twitterDescription, images: [{ url: image.url, alt: image.alt }] },
