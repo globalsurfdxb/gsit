@@ -24,8 +24,12 @@ const Index = () => {
       <BannerMain bannerData={bannerData} classpointdes="lg:w-[185px] 3xl:w-[214.75px]" descstyle="max-w-[55ch]" padding={'pt-[332px] pb-4 md:py-[82px]  lg:py-[80px] 2xl:py-[128px]  3xl:py-[146.5px]'} />
       <TrustedBy TrustedbyData={TrustedbyData} />
       <Overview data={overviewData} cardType="two" variant={'defaultBorder'} subtitleClass="lg:max-w-[32ch] xl:max-w-[55ch]" />
+      {/* "Explore our solutions" in the banner scrolls here */}
+      <div id="our-solutions" className="scroll-mt-8">
+        <OurSolutions data={usecaseData} gridcount="4" subtitleClass='lg:max-w-[35ch] xl:max-w-[62ch]' variant={'defaultBorder'} />
+      </div>
       <Wherewestart approachData={wstartData} iconbg={'bg-[#ffffff]'} classdesc="max-w-[68ch]" variant={'defaultBorder'} subtitleClass="lg:max-w-[32ch] xl:max-w-[60ch]" gridcount={4} gridclass="grid-cols-1 md:grid-cols-2 lg:grid-cols-3 3xl:grid-cols-3   2xl:!gap-x-7.5   " />
-      <OurSolutions data={usecaseData} gridcount="4" subtitleClass='lg:max-w-[35ch] xl:max-w-[62ch]' variant={'defaultBorder'} />
+      
       <WhatWeFix data={servicesData} gridcount={3} variant={'defaultBorder'} subtitleClass="lg:max-w-[32ch] xl:max-w-[62ch]" />
       <CoreFeatures data={longtermValueData} variant={'defaultBorder'} subtitleClass='lg:max-w-[32ch] xl:max-w-[32ch]' />
       <Impactwedeliver data={serverChoicesData} variant={'defaultBorder'} subtitleClass="lg:max-w-[32ch] xl:max-w-[62ch]" />

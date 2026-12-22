@@ -8,6 +8,7 @@ export const bannerData = {
  bannercta:"Total Ownership from Design to Delivery",
   backgroundImage: "/assets/images/avsolution/banner1.jpeg", 
   mobbanner: "/assets/images/avsolution/mobbanner4.jpeg", 
+  mobbannerAlt: "Video conference room with dual displays, ceiling camera, table microphones and touch control panels",
    points:[
    { value: `${portfolioData.years}+`, desc:"Years in UAE",icon:""},
    { value:`500+`, desc:"AV Projects completed",icon:""},
@@ -57,6 +58,7 @@ export const solutionstitleData = {
         titleLine2: "",
         description: "Modern meeting spaces for smarter teamwork and better communication.",
         image: "/assets/images/avsolution/meeting-room1.jpeg",
+        alt: "Meeting room with a wall-mounted display and table connectivity box",
         url: "/meeting-room-solutions",
         highlighted: true,
       },
@@ -66,6 +68,7 @@ export const solutionstitleData = {
         titleLine2: "",
         description: "Integrated AV for meetings, presentations and decisions.",
         image: "/assets/images/avsolution/meeting-room2.jpeg",
+        alt: "Executive boardroom with a long conference table and front projection screen",
         url: "/boardroom-av-solutions",
         highlighted: false,
       },
@@ -75,6 +78,7 @@ export const solutionstitleData = {
         titleLine2: "",
         description: "Cameras, audio and platforms for connected hybrid meetings.",
         image: "/assets/images/avsolution/meeting-room3.jpeg",
+        alt: "Hybrid video conference with remote participants on a large meeting room display",
         url: "/video-conferencing-solutions",
         highlighted: false,
       },
@@ -84,6 +88,7 @@ export const solutionstitleData = {
         titleLine2: "",
         description: "Cable-free screen sharing from any laptop or phone.",
         image: "/assets/images/avsolution/meeting-room4.jpeg",
+        alt: "Team sharing a laptop screen wirelessly to a meeting room display",
         url: "/wireless-presentation",
         highlighted: false,
       },
@@ -93,6 +98,7 @@ export const solutionstitleData = {
         titleLine2: "",
         description: "Touch displays for collaboration, teaching and presentations.",
         image: "/assets/images/avsolution/meeting-room5.jpeg",
+        alt: "Teacher and students writing on an interactive touch display",
         url: "/interactive-display-solutions",
         highlighted: false,
       },
@@ -102,6 +108,7 @@ export const solutionstitleData = {
         titleLine2: "",
         description: "Panels and software to book and manage meeting spaces.",
         image: "/assets/images/avsolution/meeting-room6.jpeg",
+        alt: "Wall-mounted room booking panel showing a meeting room as occupied",
         url: "/room-booking-scheduling-solutions-dubai",
         highlighted: false,
       },
@@ -117,6 +124,7 @@ export const solutionstitleData = {
         titleLine2: "",
         description: "Large-format LED and LCD displays for high-impact visuals and live data.",
         image: "/assets/images/avsolution/displays-audio-control1.jpeg",
+        alt: "Freestanding LED video wall showing a coral reef scene",
         url: "/video-wall-solutions",
         highlighted: true,
       },
@@ -126,6 +134,7 @@ export const solutionstitleData = {
         titleLine2: "",
         description: "Screens for promotions, announcements and real-time updates.",
         image: "/assets/images/avsolution/displays-audio-control2.jpeg",
+        alt: "Freestanding digital signage display in a building lobby",
         url: "/digital-signage-solutions",
         highlighted: false,
       },
@@ -135,6 +144,7 @@ export const solutionstitleData = {
         titleLine2: "",
         description: "Self-service touch kiosks for wayfinding and information.",
         image: "/assets/images/avsolution/displays-audio-control3.jpeg",
+        alt: "Woman using a touchscreen self-service kiosk",
         url: "/digital-kiosks",
         highlighted: false,
       },
@@ -144,6 +154,7 @@ export const solutionstitleData = {
         titleLine2: "",
         description: "Live TV and video channels delivered over your network.",
         image: "/assets/images/avsolution/displays-audio-control4.jpeg",
+        alt: "Hotel room TV showing IPTV content",
         url: "/iptv-dubai",
         highlighted: false,
       },
@@ -153,6 +164,7 @@ export const solutionstitleData = {
         titleLine2: "",
         description: "Speech, music and announcements across every zone.",
         image: "/assets/images/avsolution/displays-audio-control5.jpeg",
+        alt: "Portable PA speakers and subwoofers on an office floor",
         url: "/professional-audio-pa-systems",
         highlighted: false,
       },
@@ -162,6 +174,7 @@ export const solutionstitleData = {
         titleLine2: "",
         description: "Zoned background music for offices, retail and hospitality.",
         image: "/assets/images/avsolution/displays-audio-control6.jpeg",
+        alt: "Wall-mounted background music speaker in a restaurant",
         url: "/bgm-solutions",
         highlighted: false,
       },
@@ -171,6 +184,7 @@ export const solutionstitleData = {
         titleLine2: "",
         description: "One-touch control of displays, audio, lighting and blinds.",
         image: "/assets/images/avsolution/displays-audio-control7.jpeg",
+        alt: "AV control touch panel on a boardroom table with dual displays",
         url: "/av-control-room-automation",
         highlighted: false,
       },
@@ -186,6 +200,7 @@ export const solutionstitleData = {
         titleLine2: "",
         description: "Dynamic audio-video setups for presentations and live events.",
         image: "/assets/images/avsolution/venue-events1.jpeg",
+        alt: "Auditorium with stage lighting and tiered seating",
         url: "/auditorium-solutions",
         highlighted: true,
       },
@@ -195,6 +210,7 @@ export const solutionstitleData = {
         titleLine2: "",
         description: "Flexible AV for events, banquets and divisible halls.",
         image: "/assets/images/avsolution/venue-events2.jpeg",
+        alt: "Ballroom set for an event with round tables and side screens",
         url: "/ballroom-av-solutions",
         highlighted: false,
       },
@@ -204,6 +220,7 @@ export const solutionstitleData = {
         titleLine2: "",
         description: "Clear audio, displays and streaming for all-hands meetings.",
         image: "/assets/images/avsolution/venue-events3.jpeg",
+        alt: "Town hall audience facing a presenter and projection screen on stage",
         url: "/townhall-av-solutions",
         highlighted: false,
       },
@@ -213,6 +230,7 @@ export const solutionstitleData = {
         titleLine2: "",
         description: "Technology-driven classrooms for interactive learning.",
         image: "/assets/images/avsolution/venue-events4.jpeg",
+        alt: "Teacher presenting to students with a classroom display",
         url: "/smart-classroom-av-solutions",
         highlighted: false,
       },
@@ -222,6 +240,7 @@ export const solutionstitleData = {
         titleLine2: "",
         description: "Recording, mixing and camera setups for audio and video podcasts.",
         image: "/assets/images/avsolution/venue-events5.jpeg",
+        alt: "Podcast studio with microphones on boom arms and lounge chairs",
         url: "/podcast-room-av-solutions",
         highlighted: false,
       },
@@ -237,6 +256,7 @@ export const solutionstitleData = {
         titleLine2: "",
         description: "Video walls and control for round-the-clock operations.",
         image: "/assets/images/avsolution/specialistimmersive1.jpeg",
+        alt: "Command and control center with a large video wall and operator desks",
         url: "/command-and-control-center-solutions",
         highlighted: true,
       },
@@ -246,6 +266,7 @@ export const solutionstitleData = {
         titleLine2: "",
         description: "Shared situational views for fast, coordinated decisions.",
         image: "/assets/images/avsolution/specialistimmersive2.jpeg",
+        alt: "Crisis room with a curved video wall and operator workstations",
         url: "/crisis-room-av-solutions",
         highlighted: false,
       },
@@ -255,6 +276,7 @@ export const solutionstitleData = {
         titleLine2: "",
         description: "Displays and content spaces that showcase your brand.",
         image: "/assets/images/avsolution/specialistimmersive3.jpeg",
+        alt: "Experience center with interactive display walls and lounge seating",
         url: "/experience-centre-av-solutions",
         highlighted: false,
       },
@@ -264,6 +286,7 @@ export const solutionstitleData = {
         titleLine2: "",
         description: "Wraparound visuals and audio for immersive experiences.",
         image: "/assets/images/avsolution/specialistimmersive4.jpeg",
+        alt: "Visitor in an immersive room surrounded by projected underwater visuals",
         url: "/immersive-room-av-solutions",
         highlighted: false,
       },
@@ -273,6 +296,7 @@ export const solutionstitleData = {
         titleLine2: "",
         description: "Projected content mapped onto buildings, stages and objects.",
         image: "/assets/images/avsolution/specialistimmersive5.jpeg",
+        alt: "Projection mapping on a building facade at night",
         url: "/projection-mapping",
         highlighted: false,
       },
@@ -282,6 +306,7 @@ export const solutionstitleData = {
         titleLine2: "",
         description: "Private cinema rooms with projection and surround sound.",
         image: "/assets/images/avsolution/specialistimmersive6.jpeg",
+        alt: "Home cinema with recliner seating and a large projection screen",
         url: "/home-cinema-solution",
         highlighted: false,
       },
@@ -369,7 +394,7 @@ export const AvProfessionalSolutionsData = {
   items: [
     {
       title: "AV Consulting & Design",
-      imageAlt: "AV Consulting & Design",
+      imageAlt: "AV designer drafting a room layout on technical drawings",
       description:
         "We assess your space, usage, and equipment needs to create practical AV designs that support communication, collaboration, and daily operations.",
       image: "/assets/images/avsolution/ser1.jpeg",
@@ -377,7 +402,7 @@ export const AvProfessionalSolutionsData = {
     },
     {
       title: "AV Integration & Installation",
-      imageAlt: "AV Integration & Installation",
+      imageAlt: "Hand adjusting an audio interface connected to network and AV cables",
       description:
         "We integrate AV equipment and handle professional installation, connecting displays, audio, conferencing, and control systems for dependable day-to-day operation.",
       image: "/assets/images/avsolution/ser2.jpeg",
@@ -385,7 +410,7 @@ export const AvProfessionalSolutionsData = {
     },
     {
       title: "AV Programming",
-      imageAlt: "AV Programming",
+      imageAlt: "Engineer programming an AV control system on a touch panel beside an equipment rack",
       description:
         "We program AV control systems to simplify device management, automate routine functions, and give users straightforward control over connected equipment.",
       image: "/assets/images/avsolution/av-programming.jpg",
@@ -393,7 +418,7 @@ export const AvProfessionalSolutionsData = {
     },
     {
       title: "AV Annual Maintenance Contract (AMC)",
-      imageAlt: "AV Annual Maintenance Contract (AMC)",
+      imageAlt: "Technician servicing the back of a display during AV maintenance",
       description:
         "Scheduled maintenance, firmware updates and fault response that keep your audiovisual systems working reliably after installation.",
       image: "/assets/images/avsolution/amc.jpg",
@@ -452,6 +477,7 @@ export const  OverviewData = {
   subhead:
     "GS IT is an experienced AV solution provider delivering complete audio and visual solutions for businesses of every size across the UAE. Every AV solution we design is built around your space, your workflow, and communication goals.",
   image: "/assets/images/avsolution/smart-av.jpeg",
+  imageAlt: "Meeting room with a wall-mounted interactive display, conference camera and laptop on the table",
   cards: [
     {
       id: "design",
@@ -484,7 +510,7 @@ export const workData = {
   tag: "HOW WE WORK  ",
   heading: "Our AV Implementation Process  ",
   highlightLast: 1, 
-  subhead: "GS IT manages every stage of your AV project with a proven implementation process, ensuring accurate planning, seamless execution, comprehensive testing, user training, and continuous maintenance for dependable, future ready audio visual systems.",
+  subhead: "GS IT manages every stage of your AV project with a proven implementation process, ensuring accurate planning, seamless execution, comprehensive testing, user training, and continuous maintenance for dependable, future-ready audio visual systems.",
  data: [
   {
     "number": "01",
@@ -530,17 +556,17 @@ export const partnersHeaderData = {
   highlightLast: 1 ,
   };
    export const TechnologyAlliancesData = [ 
-  { src: "/assets/images/avsolution/partner2.svg", alt: "" },  
-  { src: "/assets/images/avsolution/partner3.svg", alt: "" },  
-  { src: "/assets/images/avsolution/partner4.svg", alt: "" },  
-  { src: "/assets/images/avsolution/partner5.svg", alt: "" },  
-  { src: "/assets/images/avsolution/partner6.svg", alt: "" },    
-  { src: "/assets/images/avsolution/partner8.svg", alt: "" },  
-  { src: "/assets/images/avsolution/partner9.svg", alt: "" },  
-  { src: "/assets/images/avsolution/partner10.svg", alt: "" },  
-  { src: "/assets/images/avsolution/partner11.svg", alt: "" },  
-  { src: "/assets/images/avsolution/partner12.svg", alt: "" },  
-  { src: "/assets/images/avsolution/partner13.svg", alt: "" },  
+  { src: "/assets/images/avsolution/partner2.svg", alt: "QSC" },  
+  { src: "/assets/images/avsolution/partner3.svg", alt: "Bose" },  
+  { src: "/assets/images/avsolution/partner4.svg", alt: "Jabra" },  
+  { src: "/assets/images/avsolution/partner5.svg", alt: "Logitech" },  
+  { src: "/assets/images/avsolution/partner6.svg", alt: "Barco" },    
+  { src: "/assets/images/avsolution/partner8.svg", alt: "Poly" },  
+  { src: "/assets/images/avsolution/partner9.svg", alt: "Yamaha" },  
+  { src: "/assets/images/avsolution/partner10.svg", alt: "Cisco" },  
+  { src: "/assets/images/avsolution/partner11.svg", alt: "Yealink" },  
+  { src: "/assets/images/avsolution/partner12.svg", alt: "Shure" },  
+  { src: "/assets/images/avsolution/partner13.svg", alt: "Sennheiser" },  
 ];
     export const ClienteleHeaderData = {
   tag: "Clients",
@@ -565,14 +591,17 @@ export const faqHeaderData = {
   {
     question: "What are audio video solutions?",
     answer: "Audio and video solutions, also known as AV solutions, are integrated technologies combining displays, microphones, speakers, and cameras designed to capture, process, and distribute high-quality audio and visual content. They improve collaboration and reduce communication barriers through video conferencing, interactive displays and automation, giving remote and in-room participants an equally effective meeting experience.",
+    links: [{ text: "video conferencing", href: "/video-conferencing-solutions" }, { text: "interactive displays", href: "/interactive-display-solutions" }],
   },   
   {
     question: "What is audio video technology?",
     answer: "AV technology refers to electronic systems that combine sound and visual components to enhance communication, collaboration, and entertainment. It encompasses hardware like microphones, projectors, cameras, and displays, as well as software used for video conferencing and streaming. Common uses include corporate video conferencing, educational smartboards, live stage performances, and digital signage.",
+    links: [{ text: "digital signage", href: "/digital-signage-solutions" }],
   },   
   {
     question: "What industries commonly use AV technology solutions in Dubai?",
     answer: "Audio visual technology in Dubai is widely used across hospitality, corporate, education, real estate, and events sectors. It enhances guest experiences, improves communication, supports smart learning, equips private home cinemas, and powers large events. These industries adopt audio visual solutions in Dubai to boost engagement, efficiency, and align with Dubai's smart city and digital transformation goals.",
+    links: [{ text: "private home cinemas", href: "/home-cinema-solution" }],
   },   
   {
     question: "What components are used for audio video solutions?",
@@ -581,10 +610,12 @@ export const faqHeaderData = {
   {
     question: "How are audio video solutions integrated into meeting rooms?",
     answer: "Audio visual (AV) solutions are integrated into meeting rooms by combining high-definition displays, AI-powered cameras, beamforming microphones, and intelligent control systems into a unified platform. These systems connect over the corporate network, with wired or wireless BYOD (Bring Your Own Device) connections for laptops and phones. Together they support hybrid collaboration, auto-framing and noise cancellation with one-touch meeting joining.",
+    links: [{ text: "intelligent control systems", href: "/av-control-room-automation" }],
   },   
   {
     question: "What are the advantages of wireless AV solutions?",
     answer: "Wireless AV solutions improve flexibility and real-time collaboration, with less cable clutter and simple screen sharing that needs fewer adapters. These systems support hybrid work by integrating smoothly with existing equipment and enabling BYOD (Bring Your Own Device) policies, which can raise productivity and reduce installation work.",
+    links: [{ text: "simple screen sharing", href: "/wireless-presentation" }],
   },   
   {
     question: "How are AV solutions evolving with cloud computing?",
@@ -592,16 +623,26 @@ export const faqHeaderData = {
   },   
   {
     question: "Why choose GS IT as your audio video company in Dubai?",
-    answer: "GS IT is a reputable audio video company in Dubai and trusted audio video solution provider with more than 14 years of experience in providing customized AV solutions for diverse industries. Our group specializes in comprehending your business requirements and creating systems that improve productivity and communication. We offer complete services, including installation, integration, maintenance, consultancy, and 24/7 remote support. We deploy innovative AV technology to achieve your objectives, with a focus on reliability and responsive service.",
+    answer: "GS IT is a reputable audio video company in Dubai and trusted audio video solution provider with more than 14 years of experience in providing customized AV solutions for diverse industries. Our team specializes in understanding your business requirements and creating systems that improve productivity and communication. We offer complete services, including installation, integration, maintenance, consultancy, and 24/7 remote support. We deploy innovative AV technology to achieve your objectives, with a focus on reliability and responsive service.",
   },   
   {
     question: "How does GS IT ensure seamless installation of audio visual systems in Dubai?",
-    answer: "GS IT ensures seamless installation of audio visual systems through meticulous planning, expert execution, and thorough testing. Our process begins with a comprehensive needs assessment and site evaluation. We then design and install AV systems using advanced tools and technologies. Our team ensures all components are integrated flawlessly and provides training for your staff to maximize system usage. Post-installation support and maintenance services guarantee smooth operation.",
+    answer: "GS IT ensures seamless installation of audio visual systems through meticulous planning, expert execution, and thorough testing. Our process begins with a comprehensive needs assessment and site evaluation. We then design and install AV systems using advanced tools and technologies. Our team ensures all components are integrated flawlessly and provides training for your staff to maximize system usage. Post-installation support and maintenance services keep your systems running smoothly.",
+    links: [{ text: "design and install AV systems", href: "/av-installation-and-integration" }],
   },   
   {
     question: "What are the maintenance requirements for audio visual solutions?",
     answer: "AV solutions need regular maintenance to work well and last longer. Preventive maintenance covers quarterly or biannual system checks, firmware updates and equipment cleaning, plus lamp and filter care for lamp-based projectors. A technician should also check audio levels and EQ settings periodically, and networked components need regular security updates. Your audio visual solution provider in Dubai can set up a maintenance program with remote monitoring to catch issues before they escalate.",
-  },      
+    links: [{ text: "maintenance program", href: "/av-annual-maintenance-contract" }],
+  },
+  {
+    question: "How long does it take to install audio visual solutions in Dubai?",
+    answer: "The installation timeline depends on project scale and complexity. A conference room setup may take 1-2 days, while complex auditorium systems can take weeks or months. After the initial consultation and site assessment, we provide a detailed timeline covering site survey and planning, infrastructure preparation, equipment installation, system configuration and testing, and user training.",
+  },
+  {
+    question: "How do you choose the right audio video solutions provider in Dubai?",
+    answer: "Look for a provider with proven experience in projects like yours, a reliable track record and good client reviews. Check that they can customize solutions to your technical and aesthetic needs, and that they offer design, installation, integration and ongoing support. A trustworthy audio visual company should also plan for future upgrades and communicate clearly throughout the project.",
+  },
 ]
 };
 

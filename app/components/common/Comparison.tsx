@@ -31,16 +31,17 @@ interface BannerProps {
   classdesc?:string;
   scenarioColClass?: string; // opt-in: phone width of the first column (see ComparisonTable)
   withFirstOnMobile?: boolean; // opt-in: up to 430px the "with" column comes before "without" (see ComparisonTable)
+  scenarioAsText?: boolean; // opt-in: the "Scenario" column label is a <p>, not an <h3> (see ComparisonTable)
 }
      
  
-export default function Comparison({ competitorData, subtitleClass ,variant,gridclass,classdesc,withFirstOnMobile,scenarioColClass}: BannerProps ) { 
+export default function Comparison({ competitorData, subtitleClass ,variant,gridclass,classdesc,withFirstOnMobile,scenarioColClass,scenarioAsText}: BannerProps ) { 
  
   return (
     <section className="bg-white py-82 rounded-2xl"> 
       <div className="container ">
          <SectionHeader data={competitorData}  variant={variant}   subtitleClass={subtitleClass}    /> 
-         <ComparisonTable  data={competitorData.table}  headers={competitorData.headers} gridclass={gridclass} withFirstOnMobile={withFirstOnMobile} scenarioColClass={scenarioColClass}/>
+         <ComparisonTable  data={competitorData.table}  headers={competitorData.headers} gridclass={gridclass} withFirstOnMobile={withFirstOnMobile} scenarioColClass={scenarioColClass} scenarioAsText={scenarioAsText}/>
                 {competitorData.cta && (  <Cta items={competitorData.cta}classdesc={classdesc} classcta="mt-52"/>
                 )}
      

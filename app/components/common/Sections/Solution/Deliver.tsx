@@ -6,7 +6,7 @@ import { Chip, DARK, Squares, TINT } from "./ui";
 interface Props {
   id?: string;
   head: Head;
-  card: { icon: string; title: string; muted: string; text: string; link?: LinkItem }; // link: optional (the AI agents security card has none)
+  card: { icon: string; title: string; muted: string; text: string; link?: LinkItem; titleAs?: "h3" | "p" }; // titleAs: optional, the card title's tag (default h3, same look) // link: optional (the AI agents security card has none)
   caption: string; // empty: no caption line
   art?: ReactNode; // optional illustration in the card instead of the icon chip (AI agents security shield)
   steps: { icon: string; meta: string; title: string; text: string }[];
@@ -15,6 +15,7 @@ interface Props {
 
 // "What we do": a navy summary card beside the "How we deliver" steps, joined by a dashed line
 export default function Deliver({ id, head, card, caption, steps, art, subtitleClass = "max-w-[52ch]" }: Props) {
+  const CardTitle = card.titleAs ?? "h3";
   return (
     <section id={id} className="scroll-mt-8 rounded-2xl bg-white py-82">
       <div className="container">
@@ -24,10 +25,10 @@ export default function Deliver({ id, head, card, caption, steps, art, subtitleC
             <Squares />
             {art ? <div className="relative">{art}</div> : <Chip icon={card.icon} dark />}
             <div className="relative">
-              <h3 className="text-[20px] font-medium leading-[1.4] tracking-[-0.03em] lg:text-24 lg:leading-[1.5]">
+              <CardTitle className="text-[20px] font-medium leading-[1.4] tracking-[-0.03em] lg:text-24 lg:leading-[1.5]">
                 <span className="block">{card.title}</span>
                 {card.muted && <span className="block text-white/70">{card.muted}</span>}
-              </h3>
+              </CardTitle>
               <p className="mt-4 max-w-[52ch] text-[16px] leading-[1.5] 3xl:text-[18px] 3xl:leading-[1.445]">{card.text}</p>
             </div>
             {card.link && (

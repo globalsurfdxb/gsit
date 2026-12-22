@@ -26,14 +26,44 @@ interface Props {
   data: OptionTabsCardData;
   variant?: "default" | "defaultBorder" | "subtitle" | "subtitleBorder";
   subtitleClass?: string;
+  // Opt-in: every tab panel is in the page HTML on load (inactive ones hidden), so all tabs' text can be read without clicking.
+  // Off keeps a single panel that shows the active tab.
+  renderAllPanels?: boolean;
+}
+
+// One tab's content: title and badge, text, stats and the "Best fit" line
+function TabPanelBody({ tab }: { tab: OptionTab }) {
+  return (
+    <>
+      <div className="flex flex-wrap items-center justify-between gap-3">
+        <h3 className="text-[20px] font-normal tracking-[-0.02em] text-primary lg:text-24">{tab.title}</h3>
+        {tab.badge && <span className="rounded-xl bg-[#eef4fd] px-4 py-2 text-[15px] text-primary lg:text-16">{tab.badge}</span>}
+      </div>
+      <p className="mt-5 border-b border-[#d3d3d3] pb-6 text-16 leading-[1.625] text-paragraph lg:text-18">{tab.text}</p>
+
+      <div className="grid gap-4 border-b border-[#d3d3d3] py-6 sm:grid-cols-2">
+        {tab.stats.map((s) => (
+          <div key={s.label} className="rounded-2xl bg-bgF5F9FC px-4 py-5">
+            <p className="text-16 text-paragraph lg:text-18">{s.label}</p>
+            <p className="mt-2 text-[20px] tracking-[-0.02em] text-primary lg:text-24">{s.value}</p>
+          </div>
+        ))}
+      </div>
+
+      {tab.bestFit && (
+        <p className="mt-6 border-l border-primary pl-4 text-16 leading-[1.6] text-paragraph lg:text-18">
+          <span className="text-primary">{tab.bestFit.label}:</span> {tab.bestFit.text}
+        </p>
+      )}
+    </>
+  );
 }
 
 // Copy on the left, a tabbed comparison card on the right (e.g. Cat6 / Cat6A / Fiber Optic on the structured cabling page)
-export default function OptionTabsCard({ data, variant = "subtitle", subtitleClass }: Props) {
+export default function OptionTabsCard({ data, variant = "subtitle", subtitleClass, renderAllPanels = false }: Props) {
   const [active, setActive] = useState(0);
   const tabRefs = useRef<(HTMLButtonElement | null)[]>([]);
   const uid = useId();
-  const tab = data.tabs[active];
 
   // Left/right arrows move between tabs, Home/End jump to the ends
   const onKeyDown = (e: KeyboardEvent<HTMLButtonElement>, i: number) => {
@@ -73,7 +103,7 @@ export default function OptionTabsCard({ data, variant = "subtitle", subtitleCla
                     role="tab"
                     id={`${uid}-tab-${i}`}
                     aria-selected={on}
-                    aria-controls={`${uid}-panel`}
+                    aria-controls={renderAllPanels ? `${uid}-panel-${i}` : `${uid}-panel`}
                     tabIndex={on ? 0 : -1}
                     onClick={() => setActive(i)}
                     onKeyDown={(e) => onKeyDown(e, i)}
@@ -87,28 +117,17 @@ export default function OptionTabsCard({ data, variant = "subtitle", subtitleCla
               })}
             </div>
 
-            <div role="tabpanel" id={`${uid}-panel`} aria-labelledby={`${uid}-tab-${active}`} className="p-5 lg:p-6">
-              <div className="flex flex-wrap items-center justify-between gap-3">
-                <h3 className="text-[20px] font-normal tracking-[-0.02em] text-primary lg:text-24">{tab.title}</h3>
-                {tab.badge && <span className="rounded-xl bg-[#eef4fd] px-4 py-2 text-[15px] text-primary lg:text-16">{tab.badge}</span>}
+            {renderAllPanels ? (
+              data.tabs.map((t, i) => (
+                <div key={t.label} role="tabpanel" id={`${uid}-panel-${i}`} aria-labelledby={`${uid}-tab-${i}`} hidden={i !== active} className="p-5 lg:p-6">
+                  <TabPanelBody tab={t} />
+                </div>
+              ))
+            ) : (
+              <div role="tabpanel" id={`${uid}-panel`} aria-labelledby={`${uid}-tab-${active}`} className="p-5 lg:p-6">
+                <TabPanelBody tab={data.tabs[active]} />
               </div>
-              <p className="mt-5 border-b border-[#d3d3d3] pb-6 text-16 leading-[1.625] text-paragraph lg:text-18">{tab.text}</p>
-
-              <div className="grid gap-4 border-b border-[#d3d3d3] py-6 sm:grid-cols-2">
-                {tab.stats.map((s) => (
-                  <div key={s.label} className="rounded-2xl bg-bgF5F9FC px-4 py-5">
-                    <p className="text-16 text-paragraph lg:text-18">{s.label}</p>
-                    <p className="mt-2 text-[20px] tracking-[-0.02em] text-primary lg:text-24">{s.value}</p>
-                  </div>
-                ))}
-              </div>
-
-              {tab.bestFit && (
-                <p className="mt-6 border-l border-primary pl-4 text-16 leading-[1.6] text-paragraph lg:text-18">
-                  <span className="text-primary">{tab.bestFit.label}:</span> {tab.bestFit.text}
-                </p>
-              )}
-            </div>
+            )}
           </div>
         </div>
 

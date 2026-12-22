@@ -1,14 +1,20 @@
 import { portfolioData, portfolioFormatted } from "@/app/components/common/data";
 // Generated from the Microsoft pages handoff (a131-gsit-microsoft-pages), word for word.
 import type { MicrosoftPageData } from "../types";
+import { SITE, CANONICAL_SITE } from "@/app/components/common/site";
+import { businessRef } from "@/app/components/common/businessSchema";
+
+// og:url and schema IDs on the live domain; images stay on SITE, where the files are served
+const URL = `${CANONICAL_SITE}/microsoft-sentinel`;
+const IMAGE = `${SITE}/assets/images/microsoft/microsoft-sentinel-mob-banner.jpeg`;
 
 export const page: MicrosoftPageData = {
   slug: "microsoft-sentinel",
   seo: {
     title: "Microsoft Sentinel in Dubai | Cloud SIEM Setup | GS IT",
     description: "Microsoft Sentinel in Dubai: cloud SIEM with log collection, detection and automated response in the Defender portal, set up and tuned by GS IT.",
-    ogTitle: "Microsoft Sentinel in Dubai | GS IT",
-    ogDescription: "Microsoft Sentinel in Dubai: cloud SIEM with log collection, detection and automated response in the Defender portal, set up and tuned by GS IT.",
+    ogTitle: "Microsoft Sentinel – Unified Security Operations | GS IT",
+    ogDescription: "Bring security logs, threat detection, investigations and automated responses together with Microsoft Sentinel implementation and support from GS IT.",
     // Share image: the page's mobile banner
     image: "/assets/images/microsoft/microsoft-sentinel-mob-banner.jpeg",
     imageWidth: 980,
@@ -17,18 +23,46 @@ export const page: MicrosoftPageData = {
     imageAlt: "Analyst in front of a wall of security maps and charts"
   },
   jsonLd: [
+    // From the SEO handoff. Its Organization item is the site-wide business entity (printed by the shared layout),
+    // so it is left out here and referenced with businessRef.
     {
       "@context": "https://schema.org",
-      "@type": "Product",
-      name: "Microsoft Sentinel",
-      brand: {
-        "@type": "Brand",
-        name: "Microsoft"
-      },
-      category: "Security software",
-      description: "Microsoft Sentinel in Dubai: cloud SIEM with log collection, detection and automated response in the Defender portal, set up and tuned by GS IT.",
-      url: "https://www.gs-it.ae/microsoft-sentinel",
-      image: "https://www.gs-it.ae/images/microsoft/microsoft-sentinel-investigation-graph.webp"
+      "@graph": [
+        {
+          "@type": "WebPage",
+          "@id": `${URL}#webpage`,
+          url: URL,
+          name: "Microsoft Sentinel in Dubai | Cloud SIEM Setup | GS IT",
+          image: IMAGE,
+          mainEntity: { "@id": `${URL}#service` }
+        },
+        {
+          "@type": "Product",
+          "@id": `${URL}#product`,
+          name: "Microsoft Sentinel",
+          brand: { "@type": "Brand", name: "Microsoft" },
+          category: "Cloud SIEM and Security Software",
+          url: URL,
+          image: IMAGE,
+          description: "Microsoft Sentinel provides cloud-based security information and event management, threat detection, investigation and automated response."
+        },
+        {
+          "@type": "Service",
+          "@id": `${URL}#service`,
+          name: "Microsoft Sentinel Services in Dubai",
+          serviceType: "Microsoft Sentinel Implementation and Managed SIEM Services",
+          url: URL,
+          description: "GS IT provides Microsoft Sentinel deployment, security log integration, detection rule configuration, automated response, monitoring and cost optimization services.",
+          image: IMAGE,
+          provider: businessRef,
+          mainEntityOfPage: { "@id": `${URL}#webpage` },
+          isRelatedTo: { "@id": `${URL}#product` },
+          areaServed: [
+            { "@type": "City", name: "Dubai" },
+            { "@type": "Country", name: "United Arab Emirates" }
+          ]
+        }
+      ]
     },
     {
       "@context": "https://schema.org",
@@ -203,7 +237,7 @@ export const page: MicrosoftPageData = {
             ],
             licence: {
               label: "Licensing",
-              text: "Included with Sentinel. Security Copilot licensed separately."
+              text: "Included with Sentinel. Security Copilot is available through eligible Microsoft 365 subscriptions or separately purchased capacity."
             },
             enquire: {
               text: "Ask about it",
@@ -240,7 +274,7 @@ export const page: MicrosoftPageData = {
             points: [
               "Years of retention for compliance and investigations",
               "KQL queries and notebooks on historical data",
-              "Analytics-tier data mirrored to the lake at no extra charge",
+              "Analytics-tier data mirrored to the data lake at no extra charge for the same retention period.",
               "Direct ingestion for high-volume sources"
             ],
             licence: {
@@ -386,7 +420,7 @@ export const page: MicrosoftPageData = {
         answer: "Yes. Microsoft renamed Azure Sentinel to Microsoft Sentinel in 2021. It is the same cloud SIEM, now managed from the Microsoft Defender portal."
       },
       {
-        question: "What changes when the Azure portal retires on 31 March 2027?",
+        question: "What changes when Microsoft Sentinel support in the Azure portal ends on 31 March 2027?",
         answer: "After that date, Sentinel is managed only in the Microsoft Defender portal. Your workspace, data and rules carry over, but analysts work from the Defender portal. We plan and test the move with you before the deadline."
       },
       {
@@ -399,7 +433,11 @@ export const page: MicrosoftPageData = {
       },
       {
         question: "Can GS IT monitor Sentinel around the clock?",
-        answer: "Yes. Round-the-clock monitoring and incident response for Sentinel are available on a GS IT managed service plan. Clients on a GS IT AMC contract also get a 10-minute remote response on critical issues."
+        answer: "Yes. Round-the-clock monitoring and incident response for Sentinel are available on a GS IT managed service plan. Clients on a GS IT AMC contract also get a 10-minute remote response on critical issues.",
+        links: [
+          { text: "Round-the-clock monitoring and incident response", href: "/soc-as-a-service" },
+          { text: "GS IT AMC contract", href: "/it-amc-dubai" }
+        ]
       },
       {
         question: "Do we need Defender XDR or E5 to use Sentinel?",
@@ -412,9 +450,9 @@ export const page: MicrosoftPageData = {
     heading: "Plan your Sentinel rollout\nwith a security specialist",
     highlightLast: 4,
     steps: [
-      "Tell us your users, current plan and what you need.",
-      "We review what you own and what is switched on.",
-      "You get a plan with licences, scope and quote."
+      "Tell us your log sources, estimated data volumes and retention requirements.",
+      "We review your existing security tools, log sources and Microsoft environment.",
+      "You receive an implementation plan, estimated monthly usage costs and a quote."
     ],
     note: "",
     glance: {

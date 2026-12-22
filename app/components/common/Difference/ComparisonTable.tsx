@@ -17,6 +17,8 @@ interface ComparisonTableProps {
   withFirstOnMobile?: boolean;
   // Opt-in: width classes of the fixed scenario column on phones (default "w-[102px] sm:w-[200px]")
   scenarioColClass?: string;
+  // Opt-in: the "Scenario" column label renders as a <p> instead of an <h3> (desktop and mobile). Off keeps the <h3>.
+  scenarioAsText?: boolean;
   headers: {
     scenario: string;
     without: string;
@@ -30,14 +32,16 @@ export default function ComparisonTable({
   gridclass,
   withFirstOnMobile = false,
   scenarioColClass = "w-[102px] sm:w-[200px]",
+  scenarioAsText = false,
 }: ComparisonTableProps) {
+  const ScenarioTag = scenarioAsText ? "p" : "h3";
   // Refs to every `.rowheight` element, grouped by row index across all
   // three desktop columns (scenario / without / with).
   const rowRefs = useRef<HTMLDivElement[][]>(data.map(() => []));
 
   // Refs to the 3 desktop header <h3> elements — equalized the same way,
   // as their own separate "row 0".
-  const headerRefs = useRef<HTMLHeadingElement[]>([]);
+  const headerRefs = useRef<HTMLElement[]>([]);
 
   const setRowRef = (rowIndex: number) => (el: HTMLDivElement | null) => {
     if (!el) return;
@@ -47,7 +51,7 @@ export default function ComparisonTable({
     }
   };
 
-  const setHeaderRef = (el: HTMLHeadingElement | null) => {
+  const setHeaderRef = (el: HTMLElement | null) => {
     if (!el) return;
     if (!headerRefs.current.includes(el)) {
       headerRefs.current.push(el);
@@ -157,9 +161,9 @@ export default function ComparisonTable({
       {/* ── Mobile: fixed Scenario column + Swiper for Without/With ── */}
       <div className="flex md:hidden gap-x-2">
         <div className={`shrink-0 ${scenarioColClass}`}>
-          <h3     ref={setHeaderRef} className=" text-[16px] lg:text-27  leading-[1.75] lg:leading-[1.2967] tracking-[-3%]    text-paragraph  md:font-medium md:mb-6 ps-2 pt-5 pb-5 md:px-4 md:py-6">
+          <ScenarioTag     ref={setHeaderRef} className=" text-[16px] lg:text-27  leading-[1.75] lg:leading-[1.2967] tracking-[-3%]    text-paragraph  md:font-medium md:mb-6 ps-2 pt-5 pb-5 md:px-4 md:py-6">
             {headers.scenario}
-          </h3>
+          </ScenarioTag>
           <hr className="mx-2   border-[#D3D3D3]" />
           <div className="divide-y divide-[#D3D3D3]">
             {data.map((row, i) => (
@@ -192,12 +196,12 @@ export default function ComparisonTable({
       {/* ── Desktop: original fixed 3-column grid, headers + rows equalized via JS ── */}
       <div className={`hidden md:grid ${gridclass || "grid-cols-3 gap-x-4 3xl:gap-x-7.5"}`}>
         <div>
-          <h3
+          <ScenarioTag
             ref={setHeaderRef}
             className="text-[16px] lg:text-27 leading-[1.75] lg:leading-[1.2967] tracking-[-3%] text-paragraph md:font-medium px-4 py-6 flex items-start border-b border-[#D3D3D3]"
           >
             {headers.scenario}
-          </h3>
+          </ScenarioTag>
           <div className="divide-y divide-[#D3D3D3]">
             {data.map((row, i) => (
               <div

@@ -18,14 +18,14 @@ import { bannerData, whatIsCablingData, servicesProvideData, upgradeMilestonesDa
 const Index = () => {
   return (
     <>
-      <BannerMain bannerData={bannerData} classpointdes="lg:max-w-[205px] 2xl:max-w-[206px]"  descstyle="max-w-[62ch]" padding={'pt-[332px]   pb-4 md:py-[82px]  lg:py-[80px] 2xl:py-[128px]  3xl:py-[130px]'} />
+      <BannerMain bannerData={bannerData} useMobbannerAlt classpointdes="lg:max-w-[205px] 2xl:max-w-[206px]"  descstyle="max-w-[62ch]" padding={'pt-[332px]   pb-4 md:py-[82px]  lg:py-[80px] 2xl:py-[128px]  3xl:py-[130px]'} />
       <TrustedBy TrustedbyData={TrustedbyData} />
       <WhatIsCabling data={whatIsCablingData} variant={'subtitle'} subtitleClass="max-w-[133ch]" />
       <BenefitGrid data={servicesProvideData} variant={"defaultBorder"} subtitleClass="max-w-[56ch] lg:max-w-[40ch] 3xl:max-w-[60ch]" />
       <NumberedReasons data={upgradeMilestonesData} variant={"subtitle"} subtitleClass="max-w-[60ch]" />
       {/* "Compare cable types" in the banner links here */}
       <div id="cable-types" className="scroll-mt-8">
-        <OptionTabsCard data={cableChoiceData} variant={"subtitle"} subtitleClass="max-w-[60ch]" />
+        <OptionTabsCard data={cableChoiceData} renderAllPanels variant={"subtitle"} subtitleClass="max-w-[60ch]" />
       </div>
       <ReportCardSection data={qualityVerifyData} variant={"subtitle"} subtitleClass="max-w-[64ch]" />
       <IconCardsFeatured data={handoverData} variant={"subtitle"} subtitleClass="max-w-[60ch]"/>

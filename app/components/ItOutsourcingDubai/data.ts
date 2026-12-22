@@ -345,9 +345,7 @@ export const itOutsourcingDubai: ManagedItPage = {
             id: "low-priority",
             priorityLabel: "Defined scope",
             title: "Project-Based Outsourcing",
-            titleLinks: [
-              { text: "Project-Based Outsourcing", href: "/it-relocation" },
-            ],
+             
             description: "For rollouts, migrations, audits and office moves.",
             onsiteSupportTime: "Per project",
             resolutionApproachTitle: "Scoped and delivered",

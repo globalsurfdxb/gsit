@@ -15,6 +15,7 @@ export interface BentoTile {
   logo?: { src: string; alt: string }; // brand lockup shown at the top of a light/dark tile
   title: string;
   dim: string;
+  dimAsText?: boolean; // opt-in: the dim line sits under the <h3> as plain text, not inside the heading (same look)
   text: string[];
   chips?: string[]; // small tags under the text
   note?: string; // footnote at the bottom of the tile, above a rule
@@ -162,12 +163,13 @@ export default function OverviewBento({ data, variant, subtitleClass, children }
                 )}
 
                 <div className={isPhoto ? "grid p-4" : `flex flex-col gap-2.5 ${tile.list ? "" : "h-full justify-between"}`}>
-                  <h3
-                    className={`text-[20px] font-medium leading-[1.4] tracking-[-0.03em] lg:text-[24px] lg:leading-[1.35] ${
-                      isDark ? "text-white" : "text-[#111]"
-                    }`}
-                  >
-                    {tile.href && tile.hideUrl && tile.href.startsWith("#") ? (
+                  {(() => {
+                  const titleCls = `text-[20px] font-medium leading-[1.4] tracking-[-0.03em] lg:text-[24px] lg:leading-[1.35] ${
+                    isDark ? "text-white" : "text-[#111]"
+                  }`;
+                  const dim = <span className={`block ${isDark ? "opacity-70" : "opacity-50"}`}>{tile.dim}</span>;
+                  const titleContent =
+                    tile.href && tile.hideUrl && tile.href.startsWith("#") ? (
                       <HashButton href={tile.href} className="after:absolute after:inset-0 after:rounded-2xl">
                         {tile.title}
                       </HashButton>
@@ -177,9 +179,19 @@ export default function OverviewBento({ data, variant, subtitleClass, children }
                       </Link>
                     ) : (
                       tile.title
-                    )}
-                    <span className={`block ${isDark ? "opacity-70" : "opacity-50"}`}>{tile.dim}</span>
-                  </h3>
+                    );
+                  return tile.dimAsText ? (
+                    <div className={titleCls}>
+                      <h3>{titleContent}</h3>
+                      <p>{dim}</p>
+                    </div>
+                  ) : (
+                    <h3 className={titleCls}>
+                      {titleContent}
+                      {dim}
+                    </h3>
+                  );
+                  })()}
                   {!tile.textAfterList && paragraphs}
                   {tile.list && (
                     <ul className="mt-2.5 flex list-none flex-col gap-2.5 p-0">
