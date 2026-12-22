@@ -94,8 +94,8 @@ export const enquiry = (page: CyberSolutionPage): EnquiryTabsData => {
     },
     ...shared,
     detailsTitle: "Your details",
-    messageLabel: "Anything else we should know?",
-    messagePlaceholder: "",
+    messageLabel: c.messageLabel ?? "Anything else we should know?",
+    messagePlaceholder: c.messagePlaceholder ?? "",
   };
 };
 

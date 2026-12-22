@@ -91,6 +91,16 @@ export interface Choice {
   buttons?: { text: string; href: string }[]; // full-width outline pill buttons stacked at the bottom (e.g. two Cisco product pages)
 }
 
+// Design option card with a diagram (PlacementCards, e.g. hotel access point placement); featured: the recommended option
+export interface PlacementItem {
+  badge: string; // pill above the diagram, e.g. "Recommended"
+  image: Img; // the diagram
+  title: string;
+  text: string;
+  rows: { label: string; text: string }[]; // e.g. "Best for" / "What to weigh up"
+  featured?: boolean;
+}
+
 // Status pill with a dot: green (e.g. "Healthy"), blue, amber (a warning) or grey
 export interface Tag {
   text: string;
@@ -371,6 +381,13 @@ export type Section =
   | (Base & { type: "outcomes"; items: (IconItem & { outcome: string })[] })
   // Figures in a bordered 2×2 band beside a navy card with ticked lines (MetricsAside)
   | (Base & { type: "metricsAside"; metrics: { value: string; text: string }[]; aside: { title: string; text: string; checks: string[] } })
+  // Design option cards with a diagram, a signal legend and a line under them (PlacementCards)
+  | (Base & {
+      type: "placement";
+      items: PlacementItem[];
+      keyLabels?: { strong: string; weak: string; note?: string };
+      foot?: Rich & { hashLink?: { text: string; href: string } }; // hashLink: a same-page link at the end of the line
+    })
   // Only blocks, e.g. related links or a pricing band
   | (Base & { type: "blocks" });
 

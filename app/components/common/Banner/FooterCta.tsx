@@ -1,11 +1,11 @@
 "use client";
 
 
-import { useEffect, useState } from "react"; 
 import SectionTag from "@/app/components/common/SectionTag";
 import HeadingTag from "@/app/components/common/HeadingTag"; 
 import CustomButton from "../CustomButton";
 import Image from "next/image";
+import type { CSSProperties } from "react";
  
 
 export interface FeatureItem { 
@@ -27,56 +27,47 @@ export interface FeatureItem {
 interface ctaProps {
   data: FeatureItem; 
   descclass?:string;
-  mobileBgSize?: string; // phones: background-size of the photo (default "100% auto")
-  sectionspace?:string;
-  mobileFadeRatio?: string; // phones, opt-in: width/height of the mobile photo (e.g. "1433/1098"); fades its bottom edge into the white below
+  sectionspace?:string; // spacing of the text block; its top padding applies from 768px (phones show the photo above the text)
+  mobileImageRatio?: string; // phones: shape of the photo block above the text, cropped to fit (default "4/3")
+  mobileImagePosition?: string; // phones: which part of the photo the crop keeps (default "center"), e.g. "top"
+  // No longer used: phones now show the photo as its own block above the text. Kept so existing pages still compile.
+  mobileBgSize?: string;
+  mobileFadeRatio?: string;
 }
 
-export default function FooterCta({ data,descclass ,sectionspace="", mobileBgSize = "100% auto", mobileFadeRatio }: ctaProps) {
-  
-   const [isMobile, setIsMobile] = useState(false);
-
-  useEffect(() => {
-    const check = () => setIsMobile(window.innerWidth < 768);
-    check();
-    window.addEventListener("resize", check);
-    return () => window.removeEventListener("resize", check);
-  }, []);
-
-
+export default function FooterCta({ data, descclass, sectionspace = "", mobileImageRatio = "4/3", mobileImagePosition = "center" }: ctaProps) {
   return (
     <section
-      className={`min-h-[60dvh] xl:min-h-[81.913dvh] flex items-center   w-full  rounded-2xl relative overflow-hidden   ${isMobile ? 'bg-top bg-white bg-no-repeat':'bg-right bg-cover'}`}
-    style={data.backgroundImageAlt ? undefined : {
-        backgroundImage: `url('${isMobile ? data.mobbanner : data.backgroundImage}')`,
-        // Phones: the photo across the top at full width (not zoomed to cover the whole section), white below it
-        backgroundSize: isMobile ? mobileBgSize : undefined,
-      }}
-    >  
+      className="relative flex w-full flex-col overflow-hidden rounded-2xl bg-white md:min-h-[60dvh] md:flex-row md:items-center md:bg-cover md:bg-right md:bg-no-repeat md:bg-[image:var(--cta-bg)] xl:min-h-[81.913dvh]"
+      style={data.backgroundImageAlt ? undefined : ({ "--cta-bg": `url('${data.backgroundImage}')` } as CSSProperties)}
+    >
+      {/* Phones: the mobile photo as its own block at the top, cropped to fit, fading into the white text area below */}
+      <div className="relative w-full overflow-hidden rounded-t-2xl md:hidden" style={{ aspectRatio: mobileImageRatio }}>
+        <Image
+          src={data.mobbanner}
+          alt={data.backgroundImageAlt ?? ""}
+          fill
+          sizes="(max-width: 767px) 100vw, 1px"
+          className="object-cover"
+          style={{ objectPosition: mobileImagePosition }}
+        />
+        <div aria-hidden="true" className="absolute inset-x-0 bottom-0 h-1/4 bg-linear-to-b from-transparent to-white" />
+      </div>
+      {/* From 768px: the desktop photo fills the section behind the text */}
       {data.backgroundImageAlt && (
         <Image
-          src={isMobile ? data.mobbanner : data.backgroundImage}
+          src={data.backgroundImage}
           alt={data.backgroundImageAlt}
           fill
-          sizes="100vw"
-          className={`object-cover ${isMobile ? "object-top" : "object-right"}`}
+          sizes="(min-width: 768px) 100vw, 1px"
+          className="hidden object-cover object-right md:block"
         />
       )}
       {/* White behind the text, fading to transparent on the right (desktop) */}
       <div className="hidden md:block absolute inset-0 bg-linear-to-r from-white from-40% via-white/80 via-60% to-transparent" />
-       
-     <div className="md:hidden absolute rounded-2xl bottom-[-1px] h-[70%] w-full bg-[linear-gradient(0deg,#fff_0%,#ffffffc7_50.61%,#ffffffc9_39.61%,#fff0_88.38%)]"
-     ></div>
-      {/* Phones, opt-in: fade the bottom of the photo into the white below it */}
-      {mobileFadeRatio && (
-        <div
-          className="md:hidden absolute top-0 left-0 w-full box-content pb-1.5 bg-linear-to-b from-transparent from-55% to-white to-92%"
-          style={{ aspectRatio: mobileFadeRatio }}
-        />
-      )}
       <div className="container relative z-[1] rounded-2xl">
         <div className="" >
-          <div className={`${sectionspace} py-52 relative w-fit`}>
+          <div className={`${sectionspace} py-52 relative w-fit max-md:pt-2!`}>
             <div className="relative flex flex-col gap-6 2xl:gap-6">
             <div>
               {data.tag && (
