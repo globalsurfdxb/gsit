@@ -28,6 +28,7 @@ interface FaqProps {
   related?: { label: string; links: { text: string; href: string }[] }; // row of link chips under the questions
   subtitleClass?: string; // optional width of the description (default: the variant's)
   questionHeading?: boolean; // opt-in: each question button sits in an <h3> (same look, question text unchanged)
+  showAllOnMobile?: boolean; // opt-in: phones show every question, with no "See All" button
 }
 export default function FaqSection({
   faqHeaderData,
@@ -39,11 +40,12 @@ export default function FaqSection({
   related,
   subtitleClass,
   questionHeading = false,
+  showAllOnMobile = false,
 }: FaqProps) {
   const [openIndex, setOpenIndex] = useState<number | null>(null);
   const [showAll, setShowAll] = useState(false);
 
-  const MOBILE_LIMIT = 5;
+  const MOBILE_LIMIT = showAllOnMobile ? faqData.length : 5;
 
   const half = Math.ceil(faqData.length / 2);
   const sliceList = numberOfListLeft ?? half;
