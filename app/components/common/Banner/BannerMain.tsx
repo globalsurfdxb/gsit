@@ -214,12 +214,12 @@ export default function BannerMain({
   const keypointList =
     keypoints.length > 0 ? (
       <ul
-        className={`mt-5 grid w-fit gap-2 ${
+        className={`mt-5 grid w-full gap-4 ${
           keypointsColumns === 1
             ? "grid-cols-1 xl:mt-6.5 md:gap-y-3"
             : keypointsColumns === 4
-              ? "grid-cols-2 xl:mt-52 md:gap-x-6 md:gap-y-[42px] lg:grid-cols-4"
-              : "grid-cols-1 xl:mt-52 md:gap-x-6 md:gap-y-[42px] md:grid-cols-2"
+              ? "grid-cols-2 xl:mt-52 md:gap-x-6 md:gap-y-5 lg:grid-cols-4"
+              : "grid-cols-1 xl:mt-52 md:gap-x-6 md:gap-y-5 md:grid-cols-2"
         }`}
       >
         {keypoints.map((point, i) => (
