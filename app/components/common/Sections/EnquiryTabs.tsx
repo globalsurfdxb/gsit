@@ -8,6 +8,7 @@ import { keepCaseWords } from "@/app/components/common/KeepCase";
 import { toTitleCase } from "@/app/components/common/titleCase";
 import HeadingTag from "@/app/components/common/Heading/HeadingTag";
 import CustomButton from "@/app/components/common/CustomButton";
+import HashButton from "@/app/components/common/HashButton";
 import { useLenis, type LenisContextType } from "@/app/components/common/Layout/LenisProvider";
 import { submitFormElement } from "@/app/lib/form-submissions";
 import { FORM_KEY_CATEGORIES } from "@/app/types/formSubmission";
@@ -48,10 +49,18 @@ function glanceText(g: NonNullable<EnquiryTabsData["glance"]>) {
     const at = rest.indexOf(l.text);
     if (at < 0) return;
     out.push(<Fragment key={`t${i}`}>{rest.slice(0, at)}</Fragment>);
+    const cls = "text-primary underline underline-offset-[3px] hover:no-underline";
+    // Same-page targets ("#…") as a HashButton, so no address shows on hover
     out.push(
-      <a key={`l${i}`} href={l.href} className="text-primary underline underline-offset-[3px] hover:no-underline">
-        {l.text}
-      </a>,
+      l.href.startsWith("#") ? (
+        <HashButton key={`l${i}`} href={l.href} className={`inline ${cls}`}>
+          {l.text}
+        </HashButton>
+      ) : (
+        <a key={`l${i}`} href={l.href} className={cls}>
+          {l.text}
+        </a>
+      ),
     );
     rest = rest.slice(at + l.text.length);
   });

@@ -4,7 +4,16 @@ import { useState } from "react";
 import { ServiceCard, type ServiceItem } from "@/app/components/common/Sections/ServicesGrid";
 
 // Feature cards split into tabs (e.g. "Core Features" / "Advanced Features"), each tab with a short line under its name
-export default function FeatureTabs({ tabs, columns = 3 }: { tabs: { label: string; sub?: string; items: ServiceItem[] }[]; columns?: 3 | 4 }) {
+// allPanels (opt-in): every tab's cards are in the page HTML, inactive ones hidden with CSS, so search engines see all of them
+export default function FeatureTabs({
+  tabs,
+  columns = 3,
+  allPanels = false,
+}: {
+  tabs: { label: string; sub?: string; items: ServiceItem[] }[];
+  columns?: 3 | 4;
+  allPanels?: boolean;
+}) {
   const [active, setActive] = useState(0);
   return (
     <div className="mt-52">
@@ -25,11 +34,18 @@ export default function FeatureTabs({ tabs, columns = 3 }: { tabs: { label: stri
           </button>
         ))}
       </div>
-      <div role="tabpanel" className={`mt-4 grid gap-3 md:grid-cols-2 ${columns === 3 ? "xl:grid-cols-3" : "xl:grid-cols-4"}`}>
-        {tabs[active].items.map((it) => (
-          <ServiceCard key={it.title} item={it} />
-        ))}
-      </div>
+      {(allPanels ? tabs.map((_, i) => i) : [active]).map((i) => (
+        <div
+          key={i}
+          role="tabpanel"
+          aria-label={tabs[i].label}
+          className={`mt-4 gap-3 md:grid-cols-2 ${columns === 3 ? "xl:grid-cols-3" : "xl:grid-cols-4"} ${i === active ? "grid" : "hidden"}`}
+        >
+          {tabs[i].items.map((it) => (
+            <ServiceCard key={it.title} item={it} />
+          ))}
+        </div>
+      ))}
     </div>
   );
 }

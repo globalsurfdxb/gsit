@@ -7,7 +7,14 @@ import { schemaFilter } from "@/app/components/common/schemaFilter";
 export const solutionMetadata = (page: CyberSolutionPage): Metadata => {
   const s = page.seo;
   const url = `${SITE}/${page.slug}`;
-  const image = { url: `${SITE}${s.image}`, width: s.imageWidth, height: s.imageHeight, alt: s.imageAlt, ...(s.imageType && { type: s.imageType }) };
+  const image = {
+    url: `${SITE}${s.image}`,
+    ...(s.secureUrl && { secureUrl: `${SITE}${s.image}` }),
+    width: s.imageWidth,
+    height: s.imageHeight,
+    alt: s.imageAlt,
+    ...(s.imageType && { type: s.imageType }),
+  };
   return {
     title: s.title,
     description: s.description,
@@ -17,13 +24,14 @@ export const solutionMetadata = (page: CyberSolutionPage): Metadata => {
       type: "website",
       siteName: s.ogSiteName,
       locale: s.ogLocale,
-      url,
+      url: s.ogUrl ?? url,
       title: s.ogTitle,
       description: s.ogDescription,
       images: [image],
     },
     twitter: {
       card: "summary_large_image",
+      ...(s.twitterSite && { site: s.twitterSite }),
       title: s.twitterTitle,
       description: s.twitterDescription,
       images: [{ url: image.url, alt: image.alt }],

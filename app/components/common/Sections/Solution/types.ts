@@ -226,7 +226,7 @@ export type Section =
   // Dark summary card beside "How we deliver" steps
   | (Base & {
       type: "deliver";
-      card: { icon: string; title: string; muted: string; text: string; link?: LinkItem }; // link optional
+      card: { icon: string; title: string; muted: string; text: string; link?: LinkItem; titleAs?: "h3" | "p" }; // link optional; titleAs: optional card title tag (default h3)
       caption: string;
       steps: { icon: string; meta: string; title: string; text: string }[];
     })
@@ -303,7 +303,7 @@ export type Section =
   // Bento tiles (OverviewBento)
   | (Base & { type: "overview"; layout?: BentoData["layout"]; tiles: BentoTile[] })
   // Cards on the shared ServicesGrid; tabs: the cards split into tabs (e.g. core / advanced features)
-  | (Base & { type: "grid"; columns?: 3 | 4; tint?: boolean; items: ServiceItem[]; tabs?: { label: string; sub?: string; items: ServiceItem[] }[] })
+  | (Base & { type: "grid"; columns?: 3 | 4; tint?: boolean; items: ServiceItem[]; tabs?: { label: string; sub?: string; items: ServiceItem[] }[]; allTabsInHtml?: boolean })
   // Problem / solution rows (ProblemSolution)
   | (Base & { type: "problems"; problemLabel: string; solutionLabel: string; rows: ProblemRow[] })
   // Numbered steps as tabs beside a detail panel with what you receive
@@ -389,6 +389,9 @@ export interface CyberSolutionPage {
     imageHeight: number;
     imageAlt: string;
     imageType?: string; // og:image:type, e.g. "image/jpeg" (optional)
+    ogUrl?: string; // optional: og:url when it differs from the page's SITE address, e.g. the live gs-it.ae URL from the handoff
+    secureUrl?: boolean; // optional: adds og:image:secure_url (same address as og:image)
+    twitterSite?: string; // optional: twitter:site, e.g. "@gsituae"
     twitterTitle: string;
     twitterDescription: string;
   };

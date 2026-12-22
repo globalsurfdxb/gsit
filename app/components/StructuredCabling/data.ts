@@ -1,7 +1,7 @@
- import { contactData } from "../common/data";
+ import { contactData, portfolioData } from "../common/data";
 
 export const bannerData = {
-  tag: "Certification-Tested Cabling · Dubai, UAE · Since 2013",
+  tag: `Certification-Tested Cabling · Dubai, UAE · ${portfolioData.years}+ Years`,
   heading: "Structured Cabling Company in Dubai",
   highlightLast: 3,
   subheading: "Tested link by link. Documented port by port.",
@@ -9,6 +9,7 @@ export const bannerData = {
     "GS IT equips UAE offices, industrial warehouses and commercial spaces with Cat6, Cat6A and fiber optic network infrastructure through initial design, installation, testing and documentation.",
   backgroundImage: "/assets/images/structured-cabling/banner.jpeg",
   mobbanner: "/assets/images/structured-cabling/mob-banner.jpeg",
+  mobbannerAlt: "Engineer in a hard hat and safety glasses checking a wired equipment cabinet with a tablet",
    bullets: ["Standards-based designs", "Documented handover", "Dubai & UAE projects"],
   buttons: [
     {
@@ -40,15 +41,15 @@ export const whatIsCablingData = {
     {
       text: "GS IT designs and installs structured cabling systems compliant with ANSI/TIA-568 and ISO/IEC 11801 standards for offices, warehouses and commercial facilities in Dubai and across the UAE. Our team plans layouts to support connected systems, including switching and routing, Wi-Fi, CCTV and access control.",
       links: [
-        { text: "switching and routing", href: "/switching-routing" },
+        { text: "switching and routing", href: "/switching-and-routing-solutions" },
         { text: "Wi-Fi", href: "/wifi-solutions" },
         { text: "CCTV", href: "/cctv-installation-and-maintenance" },
-        { text: "access control", href: "/elv-company-in-dubai" },
+        { text: "access control", href: "/access-control-systems" },
       ],
     },
   ],
   cards: [
-    { icon: "Wifi", title: "Survey & design", text: "Stable connections across all business systems." },
+    { icon: "Wifi", title: "Reliable Connectivity", text: "Stable connections across all business systems." },
     { icon: "Wrench", title: "Easy Troubleshooting", text: "Organized and clearly labeled network cables." },
     { icon: "Scaling", title: "Scalable Infrastructure", text: "Designed to support future expansion and technology upgrades." },
     { icon: "Toolbox", title: "Simplified Maintenance", text: "Easier network management with proper documentation." },
@@ -102,7 +103,7 @@ export const cableChoiceData = {
   note: "Our team recommends cabling according to the approved network design, building conditions and project budget.",
   tabs: [
     {
-      label: "Cat 6",
+      label: "Cat6",
       title: "Cat6 Network Cabling",
       badge: "Everyday desks",
       text: "Copper cabling rated to 250 MHz that suits devices needing up to 1 Gb/s. The TDRA Buildings Telecommunications Network Specifications Manual (V3.0) sets Cat6 as the minimum for building cabling in new developments, with Cat6A as an option.",
@@ -242,26 +243,26 @@ export const cablingTypesData = {
     {
       title: "By Building",
       cards: [
-        { image: `${SC_IMG}/office-cabling.jpeg`,href:"/office-cabling", title: "Office Cabling", text: "Desks, meeting rooms and access points" },
-        { image: `${SC_IMG}/warehouse-cabling.jpeg`,href:"/warehouse-cabling", title: "Warehouse Cabling", text: "Long runs, fibre and protected containment" },
-        { image: `${SC_IMG}/data-centre-cabling1.jpeg`,href:"/data-center-cabling", title: "Data Centre Cabling", text: "High-density copper and fibre between racks" },
-        { image: `${SC_IMG}/villa-cabling.jpeg`,href:"/villa-cabling", title: "Villa Cabling", text: "Concealed cabling with minimal building work" },
+        { image: `${SC_IMG}/office-cabling.jpeg`, alt: "Open-plan office with workstations, task chairs and ceiling lighting",href:"/office-cabling", title: "Office Cabling", text: "Desks, meeting rooms and access points" },
+        { image: `${SC_IMG}/warehouse-cabling.jpeg`, alt: "Warehouse aisle with tall pallet racking stocked with boxed goods",href:"/warehouse-cabling", title: "Warehouse Cabling", text: "Long runs, fiber and protected containment" },
+        { image: `${SC_IMG}/data-centre-cabling1.jpeg`, alt: "Data center hall with rows of server racks on a raised floor",href:"/data-center-cabling", title: "Data Center Cabling", text: "High-density copper and fiber between racks" },
+        { image: `${SC_IMG}/villa-cabling.jpeg`, alt: "Modern villas beside a swimming pool and landscaped garden",href:"/villa-cabling", title: "Villa Cabling", text: "Concealed cabling with minimal building work" },
       ],
     },
     {
       title: "By Connected System",
       cards: [
-        { image: `${SC_IMG}/wifi-cabling.jpeg`,href:"/wifi-cabling", title: "Wi-Fi Cabling", text: "PoE cabling to every access point" },
-        { image: `${SC_IMG}/cctv-cabling.jpeg`,href:"/cctv-cabling", title: "CCTV Cabling", text: "PoE cabling for IP cameras" },
-        { image: `${SC_IMG}/telephone-cabling.jpeg`,href:"/telephonic-cabling", title: "Telephone Cabling", text: "IP, digital and analogue phone systems" },
-        { image: `${SC_IMG}/av-cabling.jpeg`,href:"/audio-video-cabling", title: "Audio/Video Cabling", text: "HDMI, speaker and AV-over-IP links" },
+        { image: `${SC_IMG}/wifi-cabling.jpeg`, alt: "Ethernet cable being plugged into a wireless router on a desk",href:"/wifi-cabling", title: "Wi-Fi Cabling", text: "PoE cabling to every access point" },
+        { image: `${SC_IMG}/cctv-cabling.jpeg`, alt: "Technician routing cables through conduit into a junction box on a wall",href:"/cctv-cabling", title: "CCTV Cabling", text: "PoE cabling for IP cameras" },
+        { image: `${SC_IMG}/telephone-cabling.jpeg`, alt: "Hand reaching for a desk telephone in an office",href:"/telephonic-cabling", title: "Telephone Cabling", text: "IP, digital and analog phone systems" },
+        { image: `${SC_IMG}/av-cabling.jpeg`, alt: "Audio and video cables connected to the back of rack equipment",href:"/audio-video-cabling", title: "Audio/Video Cabling", text: "HDMI, speaker and AV-over-IP links" },
       ],
     },
     {
       title: "Fiber and existing cabling",
       cards: [
-        { image: `${SC_IMG}/opticfibresplicing.jpeg`,href:"/optic-fiber-splicing", title: "Optic Fibre Splicing", text: "Fusion splicing, termination and loss testing" },
-        { image: `${SC_IMG}/cable-rearrangement-repair.jpeg`,href:"/cable-rearrangement-issue-fixing-and-maintenance", title: "Cable Rearrangement & Repair", text: "Fault fixing, re-labelling and rack tidy-ups" },
+        { image: `${SC_IMG}/opticfibresplicing.jpeg`, alt: "Ethernet patch cables beside glowing fiber optic strands",href:"/optic-fiber-splicing", title: "Optic Fiber Splicing", text: "Fusion splicing, termination and loss testing" },
+        { image: `${SC_IMG}/cable-rearrangement-repair.jpeg`, alt: "Technician holding a bundle of labeled cables at a rack",href:"/cable-rearrangement-issue-fixing-and-maintenance", title: "Cable Rearrangement & Repair", text: "Fault fixing, re-labeling and rack tidy-ups" },
       ],
     },
   ],
@@ -298,51 +299,73 @@ export const logoData = [
   { src: `${SC_IMG}/cl5.svg`, alt: "Schneider Electric" },
 ];
 
-// FAQs (restored from the previous version of the page), shown above the closing CTA banner
+// FAQs (restored from the live page; the FAQPage schema is built from these), shown above the closing CTA banner
 export const faqHeaderData = {
   tag: "FAQs",
   heading: "Frequently Asked Questions ",
   highlightLast:3,
   faqData: [
   {
-    question: "What is Structured Cabling?",
-    answer: "A structured cabling system is a standardized, organized infrastructure of cables and hardware (such as copper and fiber) that supports multiple systems like data, voice, and security in a building. It uses a designed, \"structured\" approach with smaller, manageable subsystems to provide reliable, scalable performance, making it easier to manage, troubleshoot, and update network technology.",
+    question: "What is structured cabling?",
+    answer: "Structured cabling is a standards-based system of copper and fiber cables, outlets, patch panels, racks and pathways that connects every network device in a building. It is designed to ANSI/TIA-568 or ISO/IEC 11801, so any outlet can serve a computer, phone, access point or camera, and changes are made by re-patching instead of pulling new cable.",
+  },
+  {
+    question: "Should we install Cat6 or Cat6A?",
+    answer: "Choose Cat6A for most new offices. It carries 10 Gb/s over the full 100 m channel and handles PoE power for access points and cameras better than Cat6. ANSI/TIA-568.2-E recommends Category 6A or higher for PoE. Cat6 runs 10 Gb/s only to about 37–55 m, so it suits desk points where 1 Gb/s is enough.",
+  },
+  {
+    question: "Is Cat7 or Cat8 better for an office?",
+    answer: "Usually neither. Cat7 is an ISO/IEC 11801 category (Class F channel), not a TIA category, and standard office equipment gains nothing from it over Cat6A. Cat8 supports 25 or 40 Gb/s, but only up to 30 m, so it belongs on short switch-to-server links inside a data room, not on desk cabling.",
+  },
+  {
+    question: "When do we need fiber instead of copper?",
+    answer: "Use fiber for runs longer than the 100 m copper channel and for links between floors or buildings. It also suits backbone links that carry a whole floor's traffic. Copper stays the right choice from the floor rack to desks, access points and cameras, because it also delivers PoE power. Most buildings use both.",
+  },
+  {
+    question: "What is the difference between single-mode and multimode fiber?",
+    answer: "Multimode fiber such as OM4 is used inside buildings and data rooms; it carries 10 Gb/s up to about 400 m with lower-cost optics. Single-mode fiber (OS2) carries signals over far longer distances, so it is used for building entry, links between buildings and operator services. The TDRA building manual specifies single-mode fiber to each premises.",
   },
   {
     question: "What is the difference between structured and unstructured cabling?",
-    answer: "Structured cabling is an organized, standardized, and scalable infrastructure designed for long-term reliability and easy maintenance, utilizing patch panels and labeled cables. Unstructured cabling (point-to-point) is an unmanaged, messy approach where cables are added as needed, leading to high maintenance costs and troubleshooting.",
+    answer: "Structured cabling follows a standard design: every outlet runs back to a labeled patch panel in a telecom room, so changes are made by re-patching and faults are traced quickly. Unstructured, point-to-point cabling adds a cable each time a device appears, which leaves undocumented runs, crowded racks and slow troubleshooting.",
   },
   {
-    question: "Why use a structured cabling system?",
-    answer: "A structured cabling system is used to provide an organized, standardized, and scalable telecommunications infrastructure that supports high-speed data, voice, and video systems. It minimizes network downtime, simplifies troubleshooting, and reduces long-term maintenance costs while offering flexibility for future technology upgrades.",
+    question: "Do we still need structured cabling if we use Wi-Fi?",
+    answer: "Yes. Every Wi-Fi access point connects to the network through a cable that also powers it with PoE, and so do IP phones, CCTV cameras, door controllers and meeting-room equipment. Wired links remain the fastest and most reliable option for desks, printers and servers. Good Wi-Fi depends on well-placed, well-tested cabling.",
+    links: [{ text: "Wi-Fi access point", href: "/wifi-cabling" }],
   },
   {
-    question: "What is the difference between Cat6 and Cat6A?",
-    answer: "Cat6 and Cat6A cables differ mainly in bandwidth frequency, maximum distance for 10 Gigabit speeds, and physical thickness. Cat6 supports 10 Gbps up to 55 meters at 250 MHz, while Cat6a supports 10 Gbps up to 100 meters at 500 MHz.",
+    question: "Will cabling work disrupt our office?",
+    answer: "GS IT phases cabling in occupied offices and can work after hours or on weekends. Engineers use trunking and cable management, protect work areas and tidy up after each session, so teams keep working while new points are added or old cabling is replaced.",
   },
   {
-    question: "How long does a structured cabling project take?",
-    answer: "A typical 50-port single-floor structured cabling installation project in Dubai takes 2 to 3 days plus 1 day for testing and labelling. Larger or multi-floor projects are phased across days or weeks to work around your business hours. GS IT provides a project timeline before work begins.",
+    question: "Can GS IT audit or upgrade our existing cabling?",
+    answer: "Yes. A cabling audit tests existing links, identifies faults and undocumented runs, then re-labels and documents what is there. Where an upgrade is needed, such as Cat5e to Cat6A, the work can be phased or new cable run alongside the existing system. Rack tidy-ups are covered by our cable rearrangement service.",
+    links: [{ text: "cable rearrangement service", href: "/cable-rearrangement-issue-fixing-and-maintenance" }],
   },
   {
-    question: "Will the work disrupt my office operations?",
-    answer: "GS IT plans cabling works in phases and can schedule after hours or during weekends for occupied offices. Our engineers work cleanly with trunking and cable management, dust sheets are used and areas tidied after each session.",
+    question: "How many data points does an office need?",
+    answer: "ANSI/TIA-568 calls for at least two outlets per work area, so plan two per desk as a starting point. Then add points for each Wi-Fi access point, camera, access-controlled door, printer and meeting-room display, plus roughly 10–20% spare. GS IT confirms the final count from your floor plan and a site survey.",
   },
   {
-    question: "Do I need structured cabling if I use Wi-Fi?",
-    answer: "Yes, Wi-Fi access points are connected through structured cabling infrastructure, where network cables provide both data connectivity and electrical power using PoE (Power over Ethernet). Structured cabling serves as the backbone of an organization's entire IT network, supporting both wired and wireless devices including computers, IP phones, CCTV systems, printers, access control systems, and meeting room technologies. A properly designed cabling system improves network reliability and simplifies management.",
+    question: "What does cable certification testing include?",
+    answer: "For copper, a certification tester checks wire map, length, insertion loss, crosstalk (NEXT, PS NEXT and ACR-F), return loss, propagation delay, delay skew and resistance against the category limit, and records pass or fail with the margin. For fiber, it measures loss, length and polarity, with an OTDR trace where specified.",
   },
   {
-    question: "What warranty comes with a GS IT cabling installation?",
-    answer: "GS IT provides workmanship warranty coverage on all structured cabling installations, ensuring reliable performance, professional installation quality, and compliance with industry standards. For qualifying projects using certified cabling components and approved infrastructure systems, extended manufacturer-backed warranties may also be available. Warranty coverage can vary depending on the project's scope, selected products, and certification requirements.",
+    question: "What warranty comes with GS IT cabling?",
+    answer: "Every GS IT installation carries a workmanship warranty. For qualifying projects, a manufacturer system warranty of up to 25 years can be added. It requires an installer certified by that manufacturer and one manufacturer's components end to end. Every link must also be tested, with the results submitted and the system registered. Terms depend on the products and program.",
   },
   {
-    question: "Can GS IT audit or upgrade my existing cabling?",
-    answer: "Absolutely. We carry out structured cabling audits for existing installations, testing, re-labelling, and documentation. Where upgrades are needed (e.g., from Cat5e to Cat6A), we can phase the work or run new cables alongside existing infrastructure.",
+    question: "How long does structured cabling last?",
+    answer: "TIA cabling standards plan for a useful life of more than ten years, and manufacturer system warranties run for up to 25 years. In practice the cable usually outlasts several generations of switches and access points, which is why choosing Cat6A and fiber at installation matters more than the equipment connected today.",
   },
   {
-    question: "What are the advantages of structured cabling?",
-    answer: "Structured cabling offers a standardized, organized, and reliable infrastructure that supports high-speed data transmission, significantly reducing network downtime and maintenance costs. Its primary advantages include high flexibility for moves, adds, and changes, enhanced scalability to support future technology upgrades, and improved, cleaner, and more aesthetic organization of data centers and office spaces.",
+    question: "Does structured cabling work in Dubai require approvals?",
+    answer: "Usually yes. Building management and landlords set work permits and access rules, and new buildings follow the TDRA Buildings Telecommunications Network Specifications Manual, with telecom readiness approved by the operator, e& or du. The Dubai Building Code also sets requirements for telecom cabling. GS IT confirms what applies to your building during the survey.",
+  },
+  {
+    question: "How long does installation take, and what affects the cost?",
+    answer: "A typical 50-port, single-floor installation takes two to three days, plus a day for testing and labeling; larger sites are phased. Cost depends on points, cable category, fiber runs, containment, ceiling access, racks and after-hours work. GS IT starts with a free site survey and an itemized BOQ.",
   },
 ],
 };

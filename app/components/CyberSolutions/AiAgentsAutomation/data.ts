@@ -1,21 +1,23 @@
 // Generated word for word from the design handoff (ai50-ganesh-gsit-cloud-ai-handoff/pages/ai-agents-automation.html).
 // The hero, security and integrations illustrations are the handoff's inline SVG / markup (AiArt.tsx).
 import type { CyberSolutionPage } from "../types";
-import { SITE } from "@/app/components/common/site";
+import { SITE, CANONICAL_SITE } from "@/app/components/common/site";
 import { contactData, portfolioData } from "@/app/components/common/data";
 import { CONTACTS, ROBOTS } from "../shared/it-infrastructure-shared";
 
-import { BUSINESS_ID } from "@/app/components/common/businessSchema";
+import { businessRef } from "@/app/components/common/businessSchema";
 const START = "#enquiry";
 const IMG = "/assets/images/ai-agents-automation";
 const SLUG = "ai-agents-automation";
-const TITLE = "AI Agent Development Services Dubai & UAE | AI Agents & Automation | GS IT";
+const PAGE = `${CANONICAL_SITE}/ai-agents-automation`;
+const TITLE = "AI Agent Development & Automation Services Dubai | GS IT";
 const OG_TITLE = "AI Agents & Automation Services in Dubai | GS IT";
 const DESCRIPTION =
-  "AI agent development services in Dubai and across the UAE. GS IT plans, builds and supports AI agents and workflow automation that connect to the systems you already use.";
+  "AI agent development and workflow automation services in Dubai and the UAE. GS IT builds and supports AI agents that connect to the systems you already use.";
 const OG_DESCRIPTION =
   "Workflow automation, document processing and AI agents that connect to your existing systems, delivered and supported by GS IT across the UAE.";
-const OG_ALT = "AI agents and automation services in Dubai by GS IT";
+const OG_ALT = "AI Agents & Automation Services in Dubai hero with department automation diagram";
+const OG_IMAGE = `${SITE}/assets/images/ai-agents-automation/ai-agents-automation-og.jpg`;
 const HERO_ALT = "An AI automation hub connecting finance, sales, documents, email, HR and helpdesk applications";
 
 // 24×24 icons from the design (inner markup, rendered by LucideIcon)
@@ -25,7 +27,7 @@ const SHIELD = '<path d="M12 3 4 6v6c0 4.5 3.4 8 8 9 4.6-1 8-4.5 8-9V6z"/>';
 // Department tab: a navy card with the department's icon, name and line, then its three use cases
 const dept = (label: string, icon: string, text: string, uses: string[]) => ({
   label,
-  items: [{ icon, title: label, description: text, dark: true }, ...uses.map((u) => ({ icon: CHECK, title: u, description: "" }))],
+  items: [{ icon, title: label, description: text, dark: true }, ...uses.map((u) => ({ icon: CHECK, title: u, description: "", heading: "h4" as const }))],
 });
 
 export const aiAgentsAutomation: CyberSolutionPage = {
@@ -42,6 +44,10 @@ export const aiAgentsAutomation: CyberSolutionPage = {
     imageWidth: 1200,
     imageHeight: 630,
     imageAlt: OG_ALT,
+    imageType: "image/jpeg",
+    secureUrl: true,
+    ogUrl: PAGE,
+    twitterSite: "@gsituae",
     twitterTitle: OG_TITLE,
     twitterDescription: OG_DESCRIPTION,
   },
@@ -98,10 +104,10 @@ export const aiAgentsAutomation: CyberSolutionPage = {
         {
           items: [
             { icon: '<rect x="3" y="4" width="6" height="6" rx="1.5"/><rect x="15" y="14" width="6" height="6" rx="1.5"/><path d="M9 7h5a3 3 0 0 1 3 3v4"/>', title: "Workflow Automation", text: { text: "Manage recurring business tasks more efficiently through workflow automation." }, checks: [{ text: "From request submission to approval" }] },
-            { icon: '<path d="M14 9a2 2 0 0 1-2 2H6l-4 3V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2z"/><path d="M18 9h2a2 2 0 0 1 2 2v11l-4-3h-6a2 2 0 0 1-2-2v-1"/>', title: "AI Chatbots & Customer Support", text: { text: "Responsive AI agents extend the reach of your customer service team." }, checks: [{ text: "Handle inquiries, bookings and follow-ups." }] },
+            { icon: '<path d="M14 9a2 2 0 0 1-2 2H6l-4 3V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2z"/><path d="M18 9h2a2 2 0 0 1 2 2v11l-4-3h-6a2 2 0 0 1-2-2v-1"/>', title: "AI Chatbots & Customer Support", text: { text: "Responsive AI agents extend the reach of your customer service team." }, checks: [{ text: "Handle inquiries, bookings and follow-ups" }] },
             { icon: '<rect x="8" y="8" width="13" height="13" rx="2"/><path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h3"/>', title: "Document & Email Automation", text: { text: "Spend less time sorting and processing incoming business information." }, checks: [{ text: "Data capture across emails and documents" }] },
             { icon: '<path d="M2 4h6a4 4 0 0 1 4 4v13a3 3 0 0 0-3-3H2z"/><path d="M22 4h-6a4 4 0 0 0-4 4v13a3 3 0 0 1 3-3h7z"/>', title: "AI Knowledge Assistants", text: { text: "Company knowledge becomes more accessible through AI-powered assistance." }, checks: [{ text: "Answers to everyday workplace queries" }] },
-            { icon: '<path d="M3 3v18h18"/><path d="M8 17v-3M12 17v-6M16 17V9M20 17V6"/><path d="m7 10 4-4 3 3 6-5"/>', title: "Automated Reporting", text: { text: "Routine reports reach the relevant teams with minimal manual preparation." }, checks: [{ text: "Schedule reports across departments." }] },
+            { icon: '<path d="M3 3v18h18"/><path d="M8 17v-3M12 17v-6M16 17V9M20 17V6"/><path d="m7 10 4-4 3 3 6-5"/>', title: "Automated Reporting", text: { text: "Routine reports reach the relevant teams with minimal manual preparation." }, checks: [{ text: "Scheduled reports across departments" }] },
             { icon: '<path d="M9 2v6M15 2v6M6 8h12v4a6 6 0 0 1-12 0z"/><path d="M12 18v4"/>', title: "AI & Business Application Integration", text: { text: "We bring AI functionality into the software your business already uses." }, checks: [{ text: "AI-enabled CRM and productivity tools" }] },
           ],
         },
@@ -118,6 +124,7 @@ export const aiAgentsAutomation: CyberSolutionPage = {
         subhead: "Explore where AI can assist with the responsibilities handled by different teams.",
       },
       items: [],
+      allTabsInHtml: true, // every department panel in the page HTML; inactive ones hidden with CSS
       tabs: [
         dept("Finance & Accounts", '<rect x="3" y="6" width="18" height="12" rx="2"/><circle cx="12" cy="12" r="2.5"/><path d="M6 9h.01M18 15h.01"/>', "Reduce the administrative effort involved in managing financial records and transactions.", [
           "Automated invoice data extraction for staff review",
@@ -191,6 +198,7 @@ export const aiAgentsAutomation: CyberSolutionPage = {
       card: {
         icon: SHIELD, // not shown: the shield illustration (AiArt.tsx) replaces the chip
         title: "AI solutions are configured with appropriate access permissions and approval mechanisms.",
+        titleAs: "p",
         muted: "",
         text: "Available controls depend on the platform selected and are confirmed before deployment.",
       },
@@ -260,7 +268,7 @@ export const aiAgentsAutomation: CyberSolutionPage = {
         { question: "What should businesses look for when choosing an AI automation partner?", answer: "When evaluating the best AI agent development services for your business, consider the provider’s technical expertise and ability to integrate solutions with existing applications. Ongoing support and data protection capabilities are also important factors." },
         { question: "How are incorrect outputs and sensitive actions handled?", answer: "Depending on the selected platform and solution configuration, validation checks and human review can help manage inaccurate or incomplete AI outputs, with approval requirements for automated tasks that need additional oversight." },
         { question: "How can we measure the return on investment?", answer: "Reduced processing times and administrative effort are useful indicators of automation performance. By tracking these improvements over time and comparing them with implementation and operating costs, businesses can assess their return on investment." },
-        { question: "What support is available after handover?", answer: "Our Dubai-based team provides ongoing technical assistance to businesses across the UAE through an annual maintenance contract (AMC) or an agreed support plan. Depending on the implemented solution, this can include troubleshooting and configuration updates." },
+        { question: "What support is available after handover?", answer: "Our Dubai-based team provides ongoing technical assistance to businesses across the UAE through an annual maintenance contract (AMC) or an agreed support plan. Depending on the implemented solution, this can include troubleshooting and configuration updates.", links: [{ text: "annual maintenance contract (AMC)", href: "/it-amc-dubai" }] },
       ],
     },
   ],
@@ -307,202 +315,90 @@ export const aiAgentsAutomation: CyberSolutionPage = {
     engineer: "AI automation specialist",
     submit: "Submit Request",
   },
+  // Schema from the SEO handoff: IDs and URLs on the live domain, images on SITE where the files are served.
+  // The ProfessionalService block is printed site-wide by the shared layout (common/BusinessJsonLd.tsx); these point at it with businessRef.
   jsonLd: [
     {
       "@context": "https://schema.org",
-      "@type": "WebPage",
-      "@id": `${SITE}/ai-agents-automation#webpage`,
-      "url": `${SITE}/ai-agents-automation`,
-      "name": "AI Agent Development Services Dubai & UAE | AI Agents & Automation | GS IT",
-      "description": "AI agent development services in Dubai and across the UAE. GS IT plans, builds and supports AI agents and workflow automation that connect to the systems you already use.",
-      "inLanguage": "en",
-      "isPartOf": {
-        "@type": "WebSite",
-        "@id": `${SITE}/#website`,
-        "url": `${SITE}/`,
-        "name": "GS IT",
-        "publisher": {
-          "@id": BUSINESS_ID
-        }
-      },
-      "publisher": {
-        "@id": BUSINESS_ID
-      },
-      "about": {
-        "@id": `${SITE}/ai-agents-automation#service`
-      },
-      "breadcrumb": {
-        "@id": `${SITE}/ai-agents-automation#breadcrumb`
-      },
-      "mainEntity": {
-        "@id": `${SITE}/ai-agents-automation#service`
-      },
-      "primaryImageOfPage": {
-        "@type": "ImageObject",
-        "@id": `${SITE}/ai-agents-automation#primaryimage`,
-        "url": `${SITE}/assets/images/ai-agents-automation/ai-agents-automation-og.jpg`,
-        "width": 1200,
-        "height": 630,
-        "caption": "AI agents and automation services in Dubai by GS IT"
-      }
+      "@type": "WebSite",
+      "@id": `${CANONICAL_SITE}/#website`,
+      url: `${CANONICAL_SITE}/`,
+      name: "GS IT",
+      inLanguage: "en",
+      publisher: businessRef,
     },
     {
       "@context": "https://schema.org",
-      "@type": "BreadcrumbList",
-      "@id": `${SITE}/ai-agents-automation#breadcrumb`,
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Home",
-          "item": `${SITE}/`
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "Cloud Solutions",
-          "item": `${SITE}/cloud-and-ai-solutions`
-        },
-        {
-          "@type": "ListItem",
-          "position": 3,
-          "name": "AI Agents & Automation",
-          "item": `${SITE}/ai-agents-automation`
-        }
-      ]
+      "@type": "WebPage",
+      "@id": `${PAGE}#webpage`,
+      url: PAGE,
+      name: TITLE,
+      description: DESCRIPTION,
+      inLanguage: "en-US",
+      isPartOf: { "@id": `${CANONICAL_SITE}/#website` },
+      publisher: businessRef,
+      about: { "@id": `${PAGE}#service` },
+      mainEntity: { "@id": `${PAGE}#service` },
+      breadcrumb: { "@id": `${PAGE}#breadcrumb` },
+      primaryImageOfPage: {
+        "@type": "ImageObject",
+        "@id": `${PAGE}#primaryimage`,
+        url: OG_IMAGE,
+        width: 1200,
+        height: 630,
+        caption: OG_ALT,
+      },
     },
     {
       "@context": "https://schema.org",
       "@type": "Service",
-      "@id": `${SITE}/ai-agents-automation#service`,
-      "name": "AI Agents & Automation Services",
-      "serviceType": "AI agents, chatbots, workflow automation, document automation and reporting",
-      "description": "AI agent development services in Dubai and across the UAE. GS IT plans, builds and supports AI agents and workflow automation that connect to the systems you already use.",
-      "url": `${SITE}/ai-agents-automation`,
-      "image": `${SITE}/assets/images/ai-agents-automation/ai-agents-automation-og.jpg`,
-      "mainEntityOfPage": {
-        "@id": `${SITE}/ai-agents-automation#webpage`
-      },
-      "provider": {
-        "@id": BUSINESS_ID
-      },
-      "areaServed": [
-        {
-          "@type": "City",
-          "name": "Dubai"
-        },
-        {
-          "@type": "Country",
-          "name": "United Arab Emirates"
-        }
+      "@id": `${PAGE}#service`,
+      name: "AI Agents & Automation Services",
+      serviceType: "AI agent development and workflow automation",
+      description: "GS IT delivers AI agent development services in Dubai with automation solutions customized to your business processes and existing applications.",
+      url: PAGE,
+      image: OG_IMAGE,
+      mainEntityOfPage: { "@id": `${PAGE}#webpage` },
+      provider: businessRef,
+      areaServed: [
+        { "@type": "City", name: "Dubai" },
+        { "@type": "Country", name: "United Arab Emirates" },
       ],
-      "isRelatedTo": [
-        {
-          "@type": "Service",
-          "name": "Microsoft Copilot",
-          "url": `${SITE}/microsoft-copilot`
-        },
-        {
-          "@type": "Service",
-          "name": "Microsoft 365",
-          "url": `${SITE}/microsoft-365`
-        },
-        {
-          "@type": "Service",
-          "name": "Azure Cloud Solutions",
-          "url": `${SITE}/azure-cloud-solutions`
-        }
-      ]
+      hasOfferCatalog: {
+        "@type": "OfferCatalog",
+        name: "AI Agents & Automation Designed, Built & Supported",
+        itemListElement: [
+          ["Workflow Automation", "Manage recurring business tasks more efficiently through workflow automation."],
+          ["AI Chatbots & Customer Support", "Responsive AI agents extend the reach of your customer service team."],
+          ["Document & Email Automation", "Spend less time sorting and processing incoming business information."],
+          ["AI Knowledge Assistants", "Company knowledge becomes more accessible through AI-powered assistance."],
+          ["Automated Reporting", "Routine reports reach the relevant teams with minimal manual preparation."],
+          ["AI & Business Application Integration", "We bring AI functionality into the software your business already uses."],
+        ].map(([name, description]) => ({ "@type": "Offer", itemOffered: { "@type": "Service", name, description } })),
+      },
+      isRelatedTo: [
+        { "@type": "Service", name: "Microsoft Copilot", url: `${CANONICAL_SITE}/microsoft-copilot` },
+        { "@type": "Service", name: "Microsoft 365", url: `${CANONICAL_SITE}/microsoft-365` },
+        { "@type": "Service", name: "Azure Cloud Solutions", url: `${CANONICAL_SITE}/azure-cloud-solutions` },
+        { "@type": "Service", name: "IT AMC", url: `${CANONICAL_SITE}/it-amc-dubai` },
+      ],
+    },
+    {
+      // Questions and answers are filled from the visible FAQ (CyberSolutions/seo.ts), so the two always match
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "@id": `${PAGE}#faq`,
+      isPartOf: { "@id": `${PAGE}#webpage` },
+      mainEntity: [],
     },
     {
       "@context": "https://schema.org",
-      "@type": "FAQPage",
-      "@id": `${SITE}/ai-agents-automation#faq`,
-      "isPartOf": {
-        "@id": `${SITE}/ai-agents-automation#webpage`
-      },
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "How are AI agents different from chatbots and standard automation?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "AI agents can interpret requests and perform supported actions within connected applications. Chatbots primarily provide a conversational interface, while workflow automation manages predefined business processes. These technologies can work together to support customer service and internal operations."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How much do AI agents and automation cost?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "As an AI agent development company, GS IT provides project-specific quotations based on the scope of automation and the software integrations required. Businesses looking for affordable AI agent development services can start with a smaller implementation and expand as needed."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can we start with a single department or process?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. A GS IT AI agent developer can help identify suitable automation opportunities within a single department or process. The solution is configured around the initial requirements, with the option to incorporate additional processes as business needs evolve."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Will we need additional software licenses?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Additional software licenses may be required depending on the selected platform and functionality. Some automation capabilities are available within existing business software subscriptions. Any additional licensing requirements and associated costs are outlined in the project proposal."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How long does implementation take?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "The timeline depends on the scope of custom AI agent development and the applications involved, with simpler automation requirements generally taking less time to implement. GS IT provides an estimated timeline after reviewing the project requirements."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can AI agents handle Arabic and English documents?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "AI solutions can process Arabic and English documents when supported by the selected platform. Extraction accuracy depends on the document format and quality. We assess representative document samples during implementation to determine suitability."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What should businesses look for when choosing an AI automation partner?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "When evaluating the best AI agent development services for your business, consider the provider’s technical expertise and ability to integrate solutions with existing applications. Ongoing support and data protection capabilities are also important factors."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How are incorrect outputs and sensitive actions handled?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Depending on the selected platform and solution configuration, validation checks and human review can help manage inaccurate or incomplete AI outputs, with approval requirements for automated tasks that need additional oversight."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How can we measure the return on investment?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Reduced processing times and administrative effort are useful indicators of automation performance. By tracking these improvements over time and comparing them with implementation and operating costs, businesses can assess their return on investment."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What support is available after handover?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Our Dubai-based team provides ongoing technical assistance to businesses across the UAE through an annual maintenance contract (AMC) or an agreed support plan. Depending on the implemented solution, this can include troubleshooting and configuration updates."
-          }
-        }
-      ]
-    }
+      "@type": "BreadcrumbList",
+      "@id": `${PAGE}#breadcrumb`,
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: `${CANONICAL_SITE}/` },
+        { "@type": "ListItem", position: 2, name: "AI Agents & Automation Services in Dubai", item: PAGE },
+      ],
+    },
   ],
 };

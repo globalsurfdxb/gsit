@@ -43,3 +43,19 @@ When a CTA's label is too long to fit on one line in its button, give it a short
 3. **It already passes through these components:** `CustomButton`, `BannerMain` and the CyberSolutions and ManagedIt `Hero` buttons, `CtaBand`, `ServiceRows`, `Platform`, `ProcPanel`, and the `FactorGroups` and `ProcessOutputs` note buttons. Add it to another component the same way: an optional prop passed through to `CustomButton`.
 4. **The button needs a wrapper of its own.** `shortText` measures against the button's parent, so a button sharing a row with another button can't tell when it wraps (for example, banner buttons side by side on large screens).
 5. **Leave it off when the label fits.** Without `shortText`, the button works as before.
+
+# Page update from a path: report and checks
+
+When the user gives a page path (for example `/microsoft-365-migration-service`) with details to update, follow this on any branch.
+
+1. **Update only that page.** Find the route under `app/(user)/<path>/page.tsx` and the data/SEO files it imports, and apply the given details there. Don't change other pages.
+2. **Never guess.** Use only the text, values, images and sizes the user gave or that can be read from the repo or the files themselves (for example image width and height). If something is missing or unclear, ask, or mark that item "Not completed" with the reason. Don't invent content, URLs, numbers or alt text.
+3. **LocalBusiness / ProfessionalService schema: don't implement it on the page.** The business block is printed site-wide by the shared layout (`app/components/common/BusinessJsonLd.tsx`). If the handoff includes a `LocalBusiness` or `ProfessionalService` block, leave it out of the page's `jsonLd` and point to it from the common component instead: import from `app/components/common/businessSchema` (`businessRef` for `provider`/`publisher`/`about`, or `BUSINESS_ID`; `businessSchema()` only where a standalone item is truly needed). Never copy the business details into the page.
+4. **Never commit or push.** Leave every change uncommitted; the user commits and pushes.
+5. **Verify before reporting.** Run the checks that apply (at least `npx tsc --noEmit` on the project, and lint on the changed files) and re-read each changed value against the given details.
+6. **End with a status report**, one row per requested item:
+   - **Completed**: done, with the file it's in.
+   - **Not completed**: not done, with the reason (missing detail, unclear, blocked).
+   - **Error**: a check failed, with the error output.
+   - **Verification**: which checks ran and their result.
+   Then one overall line: **Status: Completed** only if every item is completed and every check passed; otherwise **Status: Error** or **Status: Not completed**.

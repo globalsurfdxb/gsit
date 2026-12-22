@@ -10,7 +10,7 @@ export default function GridSection({ s, w = "max-w-[52ch]" }: { s: SectionOf<"g
     <Anchor id={s.id}>
       {s.tabs ? (
         <Shell head={s.head} subtitleClass={w}>
-          <FeatureTabs tabs={s.tabs} columns={s.columns === 4 ? 4 : 3} />
+          <FeatureTabs tabs={s.tabs} columns={s.columns === 4 ? 4 : 3} allPanels={s.allTabsInHtml} />
           <Extras items={s.after} />
         </Shell>
       ) : (

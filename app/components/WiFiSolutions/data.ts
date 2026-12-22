@@ -2,8 +2,8 @@ import { portfolioFormatted } from "@/app/components/common/data";
 import { portfolioData } from "../common/data";
 
 export const bannerData = {
-  tag: "WI-FI SOLUTIONS DUBAI, UAE · SINCE 2013",
-  heading: "Professional Wi-Fi Installation for \n Businesses in Dubai",
+  tag: "WI-FI 6/6E/7 DEPLOYMENT · DUBAI, UAE",
+  heading: "Scalable Wi-Fi Solutions in Dubai for \n Modern Workplaces",
   highlightLast: 3,
   description: "GS IT designs and deploys secure, scalable wireless networks across UAE, built for high-density environments, outdoor coverage, and enterprise-grade performance.",
   backgroundImage: "/assets/images/wi-fi-solutions/banner.jpeg",
@@ -20,14 +20,15 @@ export const bannerData = {
       icon: "/assets/images/icons/fullarrow.svg",
       bgButton: "bg-primary",
       dark: true,
-      href: "/",
+      href: "#our-solutions",
+      hideUrl: true,
     },
     {
       text: "Connect with <uppercase>W</uppercase>i-<uppercase>F</uppercase>i experts",
       icon: "/assets/images/icons/fullarrow.svg",
       bgButton: "bg-white",
       dark: false,
-      href: "/",
+      href: "/contact-it-services-dubai",
     },
   ],
 };
@@ -109,7 +110,7 @@ export const recomData = {
   highlightLast: 11,
   description: "Connect with GS IT for expert Wi-Fi installation in Dubai. We handle everything from design and deployment to ongoing support, backed by SLA commitments.",
 
-  cta: "Book your free consultation ",
+  cta: "Book your free consultation ", 
 };
 
 
@@ -296,12 +297,12 @@ export const usecaseData = {
   },
   {
     id: "corporate-office-spaces",
-    titleLine1: "Wi-Fi Support & Maintenance (AMC)",
+    titleLine1: "Hotel & Hospitality Wi-Fi Solutions",
     titleLine2: "",
-    description: "A dedicated AMC team delivers 24/7 remote support with guaranteed resolution SLAs.",
-    image: "/assets/images/wi-fi-solutions/solution4.jpeg",
+    description: "High-density coverage for guest rooms, lobbies, and events with branded portal access.",
+    image: "/assets/images/wi-fi-solutions/hospitality-wifi.jpeg",
     highlighted: false,
-    url: "",
+    url: "/hospitality-wifi-solutions",
   },
 ],
 };

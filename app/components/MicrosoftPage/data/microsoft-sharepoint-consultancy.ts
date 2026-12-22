@@ -1,14 +1,22 @@
 import { portfolioData, portfolioFormatted } from "@/app/components/common/data";
 // Generated from the Microsoft pages handoff (a131-gsit-microsoft-pages), word for word.
 import type { MicrosoftPageData } from "../types";
+import { SITE, CANONICAL_SITE } from "@/app/components/common/site";
+import { businessRef } from "@/app/components/common/businessSchema";
+
+const URL = `${CANONICAL_SITE}/microsoft-sharepoint-consultancy`;
+const offer = (name: string, description: string, path?: string) => ({
+  "@type": "Offer",
+  itemOffered: { "@type": "Service", name, description, ...(path ? { url: `${CANONICAL_SITE}${path}` } : {}) }
+});
 
 export const page: MicrosoftPageData = {
   slug: "microsoft-sharepoint-consultancy",
   seo: {
     title: "SharePoint Consulting Services in Dubai, UAE | GS IT",
     description: "SharePoint consulting in Dubai: intranets, document management, migration, permissions and Copilot readiness, designed and supported by GS IT.",
-    ogTitle: "SharePoint Consulting Services in Dubai, UAE | GS IT",
-    ogDescription: "SharePoint consulting in Dubai: intranets, document management, migration, permissions and Copilot readiness, designed and supported by GS IT.",
+    ogTitle: "SharePoint Intranets, Document Management and Governance in Dubai",
+    ogDescription: "Get more from the SharePoint you already pay for: an intranet people open, document libraries they can search and permissions ready for Copilot.",
     // Share image: the page's mobile banner
     image: "/assets/images/microsoft/microsoft-365-mob-banner.jpeg",
     imageWidth: 980,
@@ -16,58 +24,82 @@ export const page: MicrosoftPageData = {
     imageType: "image/jpeg",
     imageAlt: "Three colleagues working together on Microsoft 365 at a laptop and monitor"
   },
+  // Schema from the SEO handoff, printed by app/(user)/microsoft-sharepoint-consultancy/page.tsx (IDs on the live domain).
+  // The ProfessionalService block is printed site-wide by the shared layout (common/BusinessJsonLd.tsx); these point at it with businessRef.
   jsonLd: [
     {
       "@context": "https://schema.org",
-      "@type": "Service",
-      name: "SharePoint consulting",
-      serviceType: "SharePoint consulting",
+      "@type": "WebPage",
+      "@id": `${URL}#webpage`,
+      url: URL,
+      name: "SharePoint Consulting Services in Dubai, UAE | GS IT",
       description: "SharePoint consulting in Dubai: intranets, document management, migration, permissions and Copilot readiness, designed and supported by GS IT.",
-      url: "https://www.gs-it.ae/microsoft-sharepoint-consultancy",
-      areaServed: {
-        "@type": "Country",
-        name: "United Arab Emirates"
-      },
-      provider: {
-        "@type": "Organization",
+      inLanguage: "en-US",
+      isPartOf: {
+        "@type": "WebSite",
+        "@id": `${CANONICAL_SITE}/#website`,
+        url: `${CANONICAL_SITE}/`,
         name: "GS IT",
-        url: "https://www.gs-it.ae/"
+        publisher: businessRef
+      },
+      about: { "@id": `${URL}#service` },
+      breadcrumb: { "@id": `${URL}#breadcrumb` },
+      publisher: businessRef,
+      primaryImageOfPage: {
+        "@type": "ImageObject",
+        url: `${SITE}/assets/images/microsoft/microsoft-sharepoint-consultancy-hero.svg`,
+        caption: "SharePoint: Intranet, Libraries, Teams sites, Permissions, Automation, Search"
       }
     },
     {
       "@context": "https://schema.org",
-      "@type": "FAQPage"
+      "@type": "Service",
+      "@id": `${URL}#service`,
+      name: "SharePoint Consulting in Dubai",
+      serviceType: "Microsoft SharePoint consulting",
+      category: "Microsoft 365 services",
+      url: URL,
+      description: "GS IT designs SharePoint around how your teams work: an intranet people open, document libraries they can search, and permissions you can explain to an auditor.",
+      mainEntityOfPage: { "@id": `${URL}#webpage` },
+      provider: businessRef,
+      areaServed: [
+        { "@type": "City", name: "Dubai" },
+        { "@type": "Country", name: "United Arab Emirates" }
+      ],
+      audience: { "@type": "BusinessAudience", audienceType: "Businesses using Microsoft 365" },
+      image: `${SITE}/assets/images/microsoft/microsoft-sharepoint-consultancy-hero.svg`,
+      hasOfferCatalog: {
+        "@type": "OfferCatalog",
+        name: "From a New Intranet to a Governance Review",
+        itemListElement: [
+          offer("Intranet design", "A modern intranet on SharePoint communication sites."),
+          offer("Document management", "Libraries organized for finding, sharing and keeping documents."),
+          offer("Teams and project sites", "A site structure that keeps teams and projects from sprawling."),
+          offer("SharePoint migration", "Content moved from file servers, cloud storage or SharePoint Server.", "/onedrive-sharepoint-file-migration"),
+          offer("Permissions and governance", "A review of who can see what, and rules to keep it that way."),
+          offer("Lists, forms and workflows", "Everyday processes moved off email and spreadsheets.")
+        ]
+      }
     },
     {
       "@context": "https://schema.org",
       "@type": "BreadcrumbList",
+      "@id": `${URL}#breadcrumb`,
       itemListElement: [
-        {
-          "@type": "ListItem",
-          position: 1,
-          name: "Microsoft",
-          item: "https://www.gs-it.ae/microsoft-partner-dubai"
-        },
-        {
-          "@type": "ListItem",
-          position: 2,
-          name: "Microsoft 365",
-          item: "https://www.gs-it.ae/microsoft-365"
-        },
-        {
-          "@type": "ListItem",
-          position: 3,
-          name: "SharePoint consulting",
-          item: "https://www.gs-it.ae/microsoft-sharepoint-consultancy"
-        }
+        { "@type": "ListItem", position: 1, name: "Home", item: `${CANONICAL_SITE}/` },
+        { "@type": "ListItem", position: 2, name: "Microsoft SharePoint Consultancy", item: URL }
       ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage"
     }
   ],
   heroPhoto: true, // full-width photo banner (was a framed illustration)
   heroOverlay: true, // white fade on the left, behind the copy
   hero: {
     tag: "Microsoft SharePoint Consultancy",
-    heading: "SharePoint consulting in Dubai\nintranets, documents and governance",
+    heading: "SharePoint consulting in Dubai\nfor intranets, documents and governance",
     highlightLast: 4,
     description: "If you use Microsoft 365, you already pay for SharePoint. In many companies it is still little more than a shared drive. GS IT designs SharePoint around how your teams work: an intranet people open, document libraries they can search, and permissions you can explain to an auditor.",
     backgroundImage: "/assets/images/microsoft/microsoft-365-banner.jpeg",
@@ -111,13 +143,14 @@ export const page: MicrosoftPageData = {
         tag: "Why SharePoint",
         heading: "The platform you own,\nset up properly",
         highlightLast: 3,
-        subhead: "SharePoint sits behind Teams, OneDrive and Copilot. When it is organised well, everything built on it works better.",
+        subhead: "SharePoint sits behind Teams, OneDrive and Copilot. When it is organized well, everything built on it works better.",
         data: [
           {
             variant: "light",
             big: "One source",
             title: "One version of every document",
             dim: "Libraries and co-authoring",
+            dimAsText: true,
             text: [
               "Teams edit the same file in place, with version history, so email attachments and \"final_v3\" copies stop."
             ]
@@ -126,6 +159,7 @@ export const page: MicrosoftPageData = {
             variant: "light",
             title: "An intranet people open",
             dim: "Communication sites",
+            dimAsText: true,
             text: [
               "News, policies, forms and links in one place, on desktop and in the Teams app."
             ]
@@ -134,6 +168,7 @@ export const page: MicrosoftPageData = {
             variant: "dark",
             title: "Ready for Copilot",
             dim: "Permissions and oversharing",
+            dimAsText: true,
             text: [
               "Copilot answers from whatever each user can open.",
               "Tidy SharePoint permissions before rollout keep sensitive files out of answers."
@@ -165,7 +200,7 @@ export const page: MicrosoftPageData = {
             ],
             licence: {
               label: "Licensing",
-              text: "Built on your existing Microsoft 365 licences."
+              text: "Built on your existing Microsoft 365 licenses."
             },
             enquire: {
               text: "Ask about it",
@@ -177,7 +212,7 @@ export const page: MicrosoftPageData = {
             icon: "<path d=\"M3 6.5A1.5 1.5 0 0 1 4.5 5H9l2 2h8.5A1.5 1.5 0 0 1 21 8.5v9A1.5 1.5 0 0 1 19.5 19h-15A1.5 1.5 0 0 1 3 17.5z\"></path>",
             kicker: "Documents",
             title: "Document management",
-            lead: "Libraries organised for finding, sharing and keeping documents.",
+            lead: "Libraries organized for finding, sharing and keeping documents.",
             points: [
               "Libraries with metadata in place of deep folder trees",
               "Version history and check-out where needed",
@@ -186,7 +221,7 @@ export const page: MicrosoftPageData = {
             ],
             licence: {
               label: "Licensing",
-              text: "Advanced labelling may need E5 or an add-on."
+              text: "Advanced labeling may need Microsoft 365 E5 or an add-on."
             },
             enquire: {
               text: "Ask about it",
@@ -251,7 +286,7 @@ export const page: MicrosoftPageData = {
             ],
             licence: {
               label: "Licensing",
-              text: "Some reports need advanced Microsoft licences."
+              text: "Some reports need advanced Microsoft licenses."
             },
             enquire: {
               text: "Ask about it",
@@ -368,7 +403,8 @@ export const page: MicrosoftPageData = {
     faqData: [
       {
         question: "Do we need to buy SharePoint separately?",
-        answer: "Usually not. SharePoint Online is included in Microsoft 365 Business Basic, Standard and Premium, and in the enterprise plans. Companies that must stay on-premises can use SharePoint Server Subscription Edition."
+        answer: "Usually not. SharePoint Online is included in Microsoft 365 Business Basic, Standard and Premium, and in the enterprise plans. Companies that must stay on-premises can use SharePoint Server Subscription Edition.",
+        links: [{ text: "Microsoft 365 Business Basic, Standard and Premium", href: "/microsoft-365-pricing-plans" }]
       },
       {
         question: "What is the difference between SharePoint, OneDrive and Teams?",
@@ -385,6 +421,10 @@ export const page: MicrosoftPageData = {
       {
         question: "Do we need developers to build an intranet?",
         answer: "No. Modern SharePoint intranets are built with standard pages, web parts and themes. Custom development is only needed for unusual integrations."
+      },
+      {
+        question: "How long does a SharePoint project take?",
+        answer: "It depends on how many sites you need, how much content has to move and how many teams take part. After the discovery workshops, we give you a plan with scope, timeline and quote."
       }
     ]
   },
@@ -393,8 +433,8 @@ export const page: MicrosoftPageData = {
     heading: "Plan your SharePoint project with a SharePoint consultant",
     highlightLast: 5,
     steps: [
-      "Tell us what you are moving and how much.",
-      "We assess it and recommend the method and timeline.",
+      "Tell us what you want SharePoint to do and how many people will use it.",
+      "We review your current setup and recommend the approach and timeline.",
       "You get a plan with scope, timeline and quote."
     ],
     glance: {

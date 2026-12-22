@@ -1,14 +1,22 @@
 import { portfolioData, portfolioFormatted } from "@/app/components/common/data";
 // Generated from the Microsoft pages handoff (a131-gsit-microsoft-pages), word for word.
 import type { MicrosoftPageData } from "../types";
+import { SITE, CANONICAL_SITE } from "@/app/components/common/site";
+import { businessRef } from "@/app/components/common/businessSchema";
+
+const URL = `${CANONICAL_SITE}/microsoft-365-migration-service`;
+const offer = (name: string, description: string, path: string) => ({
+  "@type": "Offer",
+  itemOffered: { "@type": "Service", name, description, url: `${CANONICAL_SITE}${path}` }
+});
 
 export const page: MicrosoftPageData = {
   slug: "microsoft-365-migration-service",
   seo: {
     title: "Microsoft 365 Migration Services in Dubai, UAE | GS IT",
     description: "Microsoft 365 migration in Dubai from Google Workspace, Exchange, file servers or another tenant. Planned, tested, switched and supported by GS IT.",
-    ogTitle: "Microsoft 365 Migration Services in Dubai, UAE | GS IT",
-    ogDescription: "Microsoft 365 migration in Dubai from Google Workspace, Exchange, file servers or another tenant. Planned, tested, switched and supported by GS IT.",
+    ogTitle: "Plan Your Microsoft 365 Migration with GS IT in Dubai",
+    ogDescription: "Google Workspace, Exchange, file servers or another tenant: GS IT copies your data in the background, switches after hours and supports users on day one.",
     // Share image: the page's mobile banner
     image: "/assets/images/microsoft/microsoft-migration-mob-banner.jpeg",
     imageWidth: 980,
@@ -16,60 +24,82 @@ export const page: MicrosoftPageData = {
     imageType: "image/jpeg",
     imageAlt: "IT engineer moving files and folders between two monitors during a migration"
   },
+  // Schema from the SEO handoff, printed by app/(user)/microsoft-365-migration-service/page.tsx (IDs on the live domain).
+  // The ProfessionalService block is printed site-wide by the shared layout (common/BusinessJsonLd.tsx); these point at it with businessRef.
   jsonLd: [
     {
       "@context": "https://schema.org",
-      "@type": "Service",
-      name: "Microsoft 365 migration",
-      serviceType: "Microsoft 365 migration",
+      "@type": "WebPage",
+      "@id": `${URL}#webpage`,
+      url: URL,
+      name: "Microsoft 365 Migration Services in Dubai, UAE | GS IT",
       description: "Microsoft 365 migration in Dubai from Google Workspace, Exchange, file servers or another tenant. Planned, tested, switched and supported by GS IT.",
-      url: "https://www.gs-it.ae/microsoft-365-migration-service",
-      areaServed: {
-        "@type": "Country",
-        name: "United Arab Emirates"
-      },
-      provider: {
-        "@type": "Organization",
+      inLanguage: "en-US",
+      isPartOf: {
+        "@type": "WebSite",
+        "@id": `${CANONICAL_SITE}/#website`,
+        url: `${CANONICAL_SITE}/`,
         name: "GS IT",
-        url: "https://www.gs-it.ae/"
+        publisher: businessRef
+      },
+      about: { "@id": `${URL}#service` },
+      breadcrumb: { "@id": `${URL}#breadcrumb` },
+      publisher: businessRef,
+      primaryImageOfPage: {
+        "@type": "ImageObject",
+        url: `${SITE}/assets/images/microsoft/microsoft-365-migration-service-hero.svg`,
+        caption: "Your current system to Microsoft 365: Email, Calendars, Contacts, Files, Permissions, Teams"
       }
     },
     {
       "@context": "https://schema.org",
-      "@type": "FAQPage"
+      "@type": "Service",
+      "@id": `${URL}#service`,
+      name: "Microsoft 365 Migration Services in Dubai",
+      serviceType: "Microsoft 365 migration",
+      url: URL,
+      description: "GS IT moves businesses onto Microsoft 365 from Google Workspace, on-premises Exchange, file servers and other Microsoft 365 tenants. We copy your data in the background, switch over outside working hours, and stay on to support your users after the move.",
+      provider: businessRef,
+      areaServed: [
+        { "@type": "City", name: "Dubai" },
+        { "@type": "Country", name: "United Arab Emirates" }
+      ],
+      audience: { "@type": "BusinessAudience", audienceType: "Businesses moving email, files and tenants to Microsoft 365" },
+      image: `${SITE}/assets/images/microsoft/microsoft-365-migration-service-hero.svg`,
+      hasOfferCatalog: {
+        "@type": "OfferCatalog",
+        name: "Choose Your Migration by Where You Are Moving From",
+        itemListElement: [
+          offer("Google Workspace migration", "Gmail, calendars, contacts and Google Drive to Microsoft 365.", "/gsuite-microsoft365-migration"),
+          offer("Exchange Online migration", "On-premises Exchange Server mailboxes to Exchange Online.", "/migrate-to-exchange"),
+          offer("Public folder migration", "Exchange public folders to Exchange Online or Microsoft 365 Groups.", "/office-365-public-folder-migration"),
+          offer("File server to SharePoint and OneDrive", "File shares, Box, Dropbox and Google Drive to SharePoint and OneDrive.", "/onedrive-sharepoint-file-migration"),
+          offer("Tenant-to-tenant migration", "Mailboxes, OneDrive, Teams and domains between Microsoft 365 tenants.", "/tenant-to-tenant-migration-services"),
+          offer("Servers to Azure", "Servers and applications moved to Microsoft Azure.", "/cloud-migration")
+        ]
+      }
     },
     {
       "@context": "https://schema.org",
       "@type": "BreadcrumbList",
+      "@id": `${URL}#breadcrumb`,
       itemListElement: [
-        {
-          "@type": "ListItem",
-          position: 1,
-          name: "Microsoft",
-          item: "https://www.gs-it.ae/microsoft-partner-dubai"
-        },
-        {
-          "@type": "ListItem",
-          position: 2,
-          name: "Microsoft 365",
-          item: "https://www.gs-it.ae/microsoft-365"
-        },
-        {
-          "@type": "ListItem",
-          position: 3,
-          name: "Migration",
-          item: "https://www.gs-it.ae/microsoft-365-migration-service"
-        }
+        { "@type": "ListItem", position: 1, name: "Home", item: `${CANONICAL_SITE}/` },
+        { "@type": "ListItem", position: 2, name: "Microsoft 365 Migration Services", item: URL }
       ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage"
     }
   ],
   heroPhoto: true, // full-width photo banner (was a framed illustration)
   heroOverlay: true, // white fade on the left, behind the copy
   hero: {
     tag: "Microsoft Migration Services",
-    heading: "Microsoft 365 migration in Dubai\nmail, files and whole tenants",
+    heading: "Microsoft 365 migration in Dubai\nfor mail, files and whole tenants",
     highlightLast: 5,
-    description: "GS IT moves businesses onto Microsoft 365 from Google Workspace, on-premises Exchange, file servers and other Microsoft 365 tenants. We copy your data in the background, switch over outside working hours, and stay on to support your users after the move.",
+    description: "GS IT moves businesses onto Microsoft 365 (formerly Office 365) from Google Workspace, on-premises Exchange, file servers and other Microsoft 365 tenants. We copy your data in the background, switch over outside working hours, and stay on to support your users after the move.",
     backgroundImage: "/assets/images/microsoft/microsoft-migration-banner.jpeg",
     backgroundImageAlt: "IT engineer moving files and folders between two monitors during a migration",
     mobbanner: "/assets/images/microsoft/microsoft-migration-mob-banner.jpeg",
@@ -91,12 +121,12 @@ export const page: MicrosoftPageData = {
     ],
     points: [
       {
-        value: "End-to-End",
-        desc: "Migration services"
+        value: "6",
+        desc: "Migration types covered"
       },
       {
-        value: "Background",
-        desc: "sync before the switch"
+        value: "5 steps",
+        desc: "From assessment to day-one support"
       },
       {
         value: `${portfolioData.years}+ years`,
@@ -117,7 +147,7 @@ export const page: MicrosoftPageData = {
             variant: "light",
             big: "Pre-sync",
             title: "Data copied before the switch",
-            dim: "Background synchronisation",
+            dim: "Background synchronization",
             text: [
               "Mail and files copy in the background for days or weeks, so the final switch only moves what changed since."
             ]
@@ -150,7 +180,7 @@ export const page: MicrosoftPageData = {
         tag: "Migration types",
         heading: "Choose your migration\nby where you are moving from",
         highlightLast: 6,
-        subhead: "Each type has its own method, tools and risks. Pick the one that matches your current system.",
+        subhead: "Each type has its own method, tools and risks, from cutover, staged and hybrid Exchange moves to IMAP mail migration. Pick the one that matches your current system.",
         data: [
           {
             icon: "<rect x=\"3\" y=\"5\" width=\"18\" height=\"14\" rx=\"2\"></rect><path d=\"M3 7l9 6 9-6\"></path>",
@@ -256,7 +286,7 @@ export const page: MicrosoftPageData = {
           },
           {
             title: "Prepare",
-            text: "Tenant, domains, licences, users and security set up before data moves."
+            text: "Tenant, domains, licenses, users and security set up before data moves."
           },
           {
             title: "Migrate",
@@ -357,7 +387,13 @@ export const page: MicrosoftPageData = {
     faqData: [
       {
         question: "Which Microsoft 365 migration do we need?",
-        answer: "It depends on where your data is now. Gmail and Google Drive need a Google Workspace migration. On-premises Exchange needs an Exchange Online migration. Files on a server or in Box or Dropbox need a file migration. Moving between two Microsoft 365 tenants needs a tenant-to-tenant migration."
+        answer: "It depends on where your data is now. Gmail and Google Drive need a Google Workspace migration. On-premises Exchange needs an Exchange Online migration. Files on a server or in Box or Dropbox need a file migration. Moving between two Microsoft 365 tenants needs a tenant-to-tenant migration.",
+        links: [
+          { text: "Google Workspace migration", href: "/gsuite-microsoft365-migration" },
+          { text: "Exchange Online migration", href: "/migrate-to-exchange" },
+          { text: "need a file migration", href: "/onedrive-sharepoint-file-migration" },
+          { text: "needs a tenant-to-tenant migration", href: "/tenant-to-tenant-migration-services" }
+        ]
       },
       {
         question: "How long does a Microsoft 365 migration take?",
@@ -368,12 +404,18 @@ export const page: MicrosoftPageData = {
         answer: "They should not. Mail keeps arriving in the old system until the MX record changes, then a final sync copies anything that arrived in between. We plan the switch for a quiet window, outside working hours."
       },
       {
-        question: "Do we need Microsoft 365 licences before the migration?",
-        answer: "Yes. Users need Microsoft 365 licences on the new tenant before their data moves in. Tenant-to-tenant moves also need Microsoft's Cross-Tenant User Data Migration add-on for each user. We include the licences in the plan."
+        question: "Do we need Microsoft 365 licenses before the migration?",
+        answer: "Yes. Users need Microsoft 365 licenses on the new tenant before their data moves in. Tenant-to-tenant moves that use Microsoft's native cross-tenant migration also need the Cross-Tenant User Data Migration add-on for each user. We include the licenses in the plan.",
+        links: [{ text: "Users need Microsoft 365 licenses", href: "/microsoft-365" }]
       },
       {
         question: "Do you help users after the migration?",
-        answer: "Yes. We set up Outlook, OneDrive and Teams on user devices, answer questions in the first days and run short training sessions. Ongoing support is available on a GS IT AMC or managed service plan."
+        answer: "Yes. We set up Outlook, OneDrive and Teams on user devices, answer questions in the first days and run short training sessions. Ongoing support is available on a GS IT AMC or managed service plan.",
+        links: [{ text: "a GS IT AMC or managed service plan", href: "/it-amc-dubai" }]
+      },
+      {
+        question: "How do you keep our data secure during the migration?",
+        answer: "Data moves over encrypted connections, using Microsoft's own migration tools or vetted third-party tools, under admin accounts protected by multi-factor authentication. We set up security on the new tenant before any data moves in, and remove the migration accounts and permissions once the move is complete."
       }
     ]
   },
@@ -388,11 +430,11 @@ export const page: MicrosoftPageData = {
     ],
     glance: {
       strong: "Microsoft partner in Dubai",
-      text: `· ${portfolioFormatted.clients}+ UAE clients · ${portfolioData.years}+ years. See every migration type on our Microsoft 365 migration page.`,
+      text: `· ${portfolioFormatted.clients}+ UAE clients · ${portfolioData.years}+ years. See every migration type in the Choose Your Migration section above.`,
       links: [
         {
-          text: "Microsoft 365 migration page",
-          href: "/microsoft-365-migration-service"
+          text: "Choose Your Migration section",
+          href: "#types"
         }
       ]
     },

@@ -27,6 +27,7 @@ cta?: {
     title?: string;
     description?: string;
     button?: string;
+    href?: string; // where the button links
     background?: string; 
 }
 
