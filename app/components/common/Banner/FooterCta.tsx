@@ -18,6 +18,7 @@ export interface FeatureItem {
     description?: string;
     cta: string;
     ctaHref?: string;
+    ctaHideUrl?: boolean; // same-page ctaHref ("#…"): a button instead of a link, so no address shows on hover (default off)
     secondaryCta?: string;
     secondaryCtaHref?: string;
     secondaryIcon?: string; // lucide icon shown before the second button's text (e.g. "Phone"); the button then has no arrow
@@ -100,7 +101,7 @@ export default function FooterCta({ data, descclass, sectionspace = "", mobileIm
             )}
             </div>
             <div className={`pt-6 md:pt-8 flex flex-col md:flex-row md:items-center gap-4`}>
-              <CustomButton  text={data.cta} dark={true} href={data.ctaHref}
+              <CustomButton  text={data.cta} dark={true} href={data.ctaHref} hideUrl={data.ctaHideUrl}
               icon="/assets/images/icons/fullarrow.svg"/>
               {data.secondaryCta && (
                 <CustomButton text={data.secondaryCta} dark={false} bgButton="bg-white" href={data.secondaryCtaHref}

@@ -7,6 +7,7 @@ export const bannerData = {
   description: "GS IT equips your workspaces with interactive screens that turn every meeting, lesson, and presentation into an engaging experience.",
   backgroundImage: "/assets/images/intractivedisplay/banner.jpeg",
   mobbanner: "/assets/images/intractivedisplay/Interactive-display-mob1.jpeg",
+  backgroundImageAlt: "Presenter annotating a chart on a large interactive display",
   points:[
    { value: `${portfolioData.years}+ Years`, desc:"Interactive Display Solutions Across Dubai & UAE"},
    { value:"4K Ultra", desc:"HD resolution"},
@@ -19,7 +20,9 @@ export const bannerData = {
       icon: "/assets/images/icons/fullarrow.svg",
       bgButton: "bg-primary",
       dark: true,
-      href: "/",
+      // Opens the enquiry popup on this page (no address shown on hover)
+      href: "#popup-quote",
+      hideUrl: true,
     }
   ],
 };
@@ -29,8 +32,8 @@ export const overviewData = {
   tag: "Overview",
   heading: "Smart Displays.\n Smarter Workspaces ",
   highlightLast: 2,
-  description: [`GS IT has been delivering interactive display solutions across Dubai and the UAE for ${portfolioData.years} Years. Businesses searching for interactive screens in Dubai trust GS IT to transform their meeting rooms, training centers, boardrooms, and classrooms into environments built for real collaboration.`
-  ,`Every interactive panel GS IT supply is a purpose-built professional tool. Unlike a consumer TV, an interactive flat panel display combines a high-resolution touch surface with built-in processing, integrated AV, and collaboration software all in a single device.`]
+  description: [`GS IT has been delivering interactive display solutions across Dubai and the UAE for ${portfolioData.years}+ years. Businesses searching for interactive screens in Dubai trust GS IT to transform their meeting rooms, training centers, boardrooms, and classrooms into environments built for real collaboration.`
+  ,`Every interactive panel GS IT supplies is a purpose-built professional tool. Unlike a consumer TV, an interactive flat panel display combines a high-resolution touch surface with built-in processing, integrated AV, and collaboration software all in a single device.`]
 
 };
 export const usecaseData = {
@@ -48,6 +51,7 @@ export const usecaseData = {
       description:
         "Create engaging classrooms with Interactive Flat Panel Displays and Interactive Whiteboards, enabling 4K lessons, multi-touch collaboration, real-time annotation, wireless content sharing, and interactive learning experiences. ",
       image: "/assets/images/intractivedisplay/usecase1.jpeg",
+      alt: "Teacher using an interactive display to teach a class of students",
       highlighted: true,
       url: "",
     },
@@ -58,6 +62,7 @@ export const usecaseData = {
       description:
         "Improve patient communication using Interactive Touch Screen Panels and Interactive Wall Displays for digital wayfinding, patient education, self-service information, and collaborative healthcare environments. ",
       image: "/assets/images/intractivedisplay/usecase2.jpeg",
+      alt: "Medical team on a video consultation using a wall-mounted display",
       highlighted: true,
       url: "",
     },
@@ -68,6 +73,7 @@ export const usecaseData = {
       description:
         "Enhance guest experiences with Interactive Touch Screen Panels and Interactive LED Screens for digital concierge services, event schedules, wayfinding, promotions, and seamless visitor engagement. ",
       image: "/assets/images/intractivedisplay/usecase3.jpeg",
+      alt: "Person using a large wall-mounted touch display in a lounge",
       highlighted: true,
       url: "",
     },
@@ -78,6 +84,7 @@ export const usecaseData = {
       description:
         "Drive customer engagement with Interactive LED Screens, Touch Screen Panels, and Video Walls for immersive product demonstrations, digital catalogs, branded experiences, and impactful visual merchandising. ",
       image: "/assets/images/intractivedisplay/usecase4.jpeg",
+      alt: "Retail staff and a customer using an interactive touch kiosk to browse products",
       highlighted: true,
       url: "",
     },
@@ -88,6 +95,7 @@ export const usecaseData = {
       description:
         "Transform meeting rooms with Interactive Flat Panel Displays and Interactive Whiteboards, featuring 4K visuals, wireless connectivity, real-time annotation, hybrid collaboration, and seamless team productivity. ",
       image: "/assets/images/intractivedisplay/usecase5.jpeg",
+      alt: "Colleagues presenting data on an interactive display in a meeting room",
       highlighted: true,
       url: "",
     },
@@ -98,6 +106,7 @@ export const usecaseData = {
       description:
         "Deliver efficient public services using Interactive Video Walls, Wall Displays, and Touch Screen Panels for command centers, information kiosks, digital directories, announcements, and collaborative operations. ",
       image: "/assets/images/intractivedisplay/usecase6.jpeg",
+      alt: "Team reviewing charts on a large interactive video wall",
       highlighted: true,
       url: "",
     },
@@ -151,7 +160,7 @@ export const technicaldata = {
     description:  "Connect laptops, tablets, and mobile devices instantly without cable clutter.",
   },
     {
-    title: "Multiuser User \n Connectivity",
+    title: "Multi-User \n Connectivity",
     description:  "Supports simultaneous interaction, making every interactive touch screen ideal for teamwork.",
   },
     {
@@ -164,7 +173,7 @@ export const technicaldata = {
   },
     {
     title: "Extended Interactive \n Whiteboard",
-    description:  "Clear visuals for presentations, training, and collaboration across every interactive display screen.",
+    description:  "Write, draw, and annotate across the full screen, then save or share the notes with your team.",
   },
     {
     title: "Centralized Tool \n Navigation",
@@ -172,9 +181,39 @@ export const technicaldata = {
   },
     {
     title: "Interactive Touch Monitor \n Experience",
-    description:  "Connect laptops, tablets, and mobile devices instantly without cable clutter.",
+    description:  "Smooth multi-touch response and a natural writing feel for lessons, workshops, and presentations.",
   },
   ]
+};
+
+// New section after "Built for Smarter Collaboration" (handoff gives no tag or intro line)
+export const benefitsData = {
+  tag: "",
+  heading: "Benefits of Interactive Display Solutions",
+  highlightLast: 3,
+  subhead: "",
+  whygs: [
+    {
+      title: "Increased Engagement",
+      description: "Capture and maintain audience attention through interactive presentations and collaborative sessions.",
+    },
+    {
+      title: "Efficient Collaboration",
+      description: "Foster teamwork and creativity with real-time annotation and shared whiteboarding.",
+    },
+    {
+      title: "Enhanced Learning",
+      description: "Give students an immersive learning environment with interactive whiteboards.",
+    },
+    {
+      title: "Professional Presentation",
+      description: "Impress clients and stakeholders with high-quality visuals and interactive elements in business meetings.",
+    },
+    {
+      title: "Better Customer Experiences",
+      description: "Stand out in retail and hospitality with interactive, personalized customer interactions.",
+    },
+  ],
 };
 
 
@@ -184,7 +223,7 @@ export const roomFitItems = {
   heading: "Every Room \n Has the Right Fit",
   highlightLast:4,
   subhead:
-    "GS IT Provides Interactive Displays In A Full Range Of Sizes To Match Any Room Configuration:",
+    "GS IT provides interactive displays in a full range of sizes to match any room configuration:",
 
 items:[
   {
@@ -193,6 +232,7 @@ items:[
     idealFor: "Small meeting rooms and huddle spaces",
     typicalSettings: "Breakout rooms, private offices",
     image: "/assets/images/intractivedisplay/as-1.jpeg",
+    alt: "55-inch interactive display mounted in a small meeting room",
   },
   {
     id: "size-65",
@@ -200,6 +240,7 @@ items:[
     idealFor: "Medium meeting rooms ",
     typicalSettings: "Team meeting rooms, classrooms ",
     image: "/assets/images/intractivedisplay/as-2.jpeg",
+    alt: "65-inch interactive display in a medium meeting room with a conference table",
   },
   {
     id: "size-75",
@@ -207,6 +248,7 @@ items:[
     idealFor: "Standard boardrooms and training rooms ",
     typicalSettings: "Corporate meeting rooms, learning centers ",
     image: "/assets/images/intractivedisplay/as-3.jpeg",
+    alt: "75-inch interactive display in a boardroom with a long meeting table",
   },
   {
     id: "size-86",
@@ -214,6 +256,7 @@ items:[
     idealFor: "Large boardrooms and conference halls ",
     typicalSettings: "Executive boardrooms, large training rooms ",
     image: "/assets/images/intractivedisplay/as-4.jpeg",
+    alt: "86-inch interactive display in a large meeting room",
   },
   {
     id: "size-98",
@@ -221,6 +264,7 @@ items:[
     idealFor: "Auditoriums and presentation theatres ",
     typicalSettings: "Training theatres, events spaces ",
     image: "/assets/images/intractivedisplay/as-5.jpeg",
+    alt: "98-inch interactive display in a large boardroom with video cameras",
   },
   {
     id: "size-105",
@@ -228,6 +272,7 @@ items:[
     idealFor: "Command centers and large-scale setups ",
     typicalSettings: "Control rooms, flagship boardrooms ",
     image: "/assets/images/intractivedisplay/as-6.jpeg",
+    alt: "105-inch interactive display in an executive boardroom with city views",
   },
 ]
 };
@@ -237,13 +282,13 @@ export const partnersHeaderData = {
   highlightLast: 3 ,
 };
   export const logoData= [
-  { src: "/assets/images/intractivedisplay/partner1.svg", alt: "" },
-  { src: "/assets/images/intractivedisplay/partner2.svg", alt: "" },
-  { src: "/assets/images/intractivedisplay/partner3.svg", alt: "" },
-  { src: "/assets/images/intractivedisplay/partner4.svg", alt: "" },
-  { src: "/assets/images/intractivedisplay/partner5.svg", alt: "" },
-  { src: "/assets/images/intractivedisplay/partner6.svg", alt: "" },
-  { src: "/assets/images/intractivedisplay/partner7.svg", alt: "" },
+  { src: "/assets/images/intractivedisplay/partner1.svg", alt: "Clevertouch" },
+  { src: "/assets/images/intractivedisplay/partner2.svg", alt: "Huawei" },
+  { src: "/assets/images/intractivedisplay/partner3.svg", alt: "SMART Technologies" },
+  { src: "/assets/images/intractivedisplay/partner4.svg", alt: "Samsung" },
+  { src: "/assets/images/intractivedisplay/partner5.svg", alt: "MAXHUB" },
+  { src: "/assets/images/intractivedisplay/partner6.svg", alt: "ViewSonic" },
+  { src: "/assets/images/intractivedisplay/partner7.svg", alt: "OneScreen" },
 ]  ;
 export const whygsData = {
   tag: "Why GS IT",
@@ -253,7 +298,7 @@ export const whygsData = {
   whygs:[
   {
     "title": `${portfolioData.years}+ Years \n Experience`,
-    "description": `GS IT has been installing interactive displays for business and education across Dubai since 2013, with a track record covering boardrooms, classrooms, training centers, and retail environments.`,
+    "description": `GS IT has been installing interactive displays for business and education across Dubai for more than ${portfolioData.years} years, with a track record covering boardrooms, classrooms, training centers, and retail environments.`,
     "url":""
   },
   {
@@ -280,20 +325,24 @@ export const whygsData = {
   {
     "title": "Annual Maintenance Contract (AMC) ",
     "description": "Keep your interactive displays performing at their best with GS IT's optional Annual Maintenance Contract, including preventive maintenance, firmware updates, and dedicated technical assistance. ",
-    "url":"#"
+    "url":"/av-annual-maintenance-contract"
   },
 ]
 };
 
 export const recomData = {
-    backgroundImage: "/assets/images/intractivedisplay/cta.jpeg",
-  mobbanner: "/assets/images/intractivedisplay/mobcta.jpg",
+  backgroundImage: "/assets/images/intractivedisplay/cta.jpeg",
+  mobbanner: "/assets/images/intractivedisplay/Smiling-mobcta.webp",
   tag: "",
   heading: "Ready to Upgrade Your Workspace with \n Interactive Displays? ",
-    highlightLast: 9,
-  description: "GS IT helps businesses, schools, and organizations deploy the right interactive display solutions for smarter meetings, better learning, and stronger collaboration. Get started with the right setup today.",
+  highlightLast: 9,
+  description:
+    "GS IT helps businesses, schools, and organizations deploy the right interactive display solutions for smarter meetings, better learning, and stronger collaboration. Get started with the right setup today.",
 
   cta: "Get a free site assessment",
+  // Opens the enquiry popup on this page (no address shown on hover)
+  ctaHref: "#popup-quote",
+  ctaHideUrl: true,
 };
 
 export const faqHeaderData = {
@@ -307,7 +356,8 @@ export const faqHeaderData = {
   },
   {
     question: "What is an interactive whiteboard, and how does it differ from an interactive panel? ",
-    answer: 'An interactive whiteboard is a touch-sensitive surface that replaces the traditional classroom or meeting room board. A modern interactive panel combines the whiteboard functionality with a full HD or 4K display, processing power, making it a complete collaboration device rather than just a writing surface. GS IT supplies both dedicated interactive whiteboards for schools and all-in-one interactive flat panel displays for corporate use. ',
+    answer: 'An interactive whiteboard is a touch-sensitive surface that replaces the traditional classroom or meeting room board. A modern interactive panel combines the whiteboard functionality with a full HD or 4K display and processing power, making it a complete collaboration device rather than just a writing surface. GS IT supplies both dedicated interactive whiteboards for schools and all-in-one interactive flat panel displays for corporate use. ',
+    links: [{ text: "interactive whiteboards for schools", href: "/smart-classroom-av-solutions" }],
   },
   {
     question: "What is the difference between an interactive screen and a regular TV? ",
@@ -316,10 +366,15 @@ export const faqHeaderData = {
   {
     question: "Which screen sizes does GS IT provide? ",
     answer: 'GS IT supplies interactive displays from 55" to 105" to suit rooms of all sizes. A 55" or 65" interactive flat panel is well suited to small meeting rooms and huddle spaces. Larger rooms such as boardrooms, training centers, and auditoriums typically use 86", 98", or 105" panels. ',
+    links: [
+      { text: "small meeting rooms", href: "/meeting-room-solutions" },
+      { text: "boardrooms", href: "/boardroom-av-solutions" },
+    ],
   },
   {
     question: "Can GS IT's interactive display work with Microsoft Teams or Zoom? ",
     answer: "Yes. GS IT's interactive display solutions integrate natively with Microsoft Teams, Zoom, Google Meet, and other video conferencing platforms, allowing teams to run a full meeting directly from the interactive screen without connecting a separate laptop. ",
+    links: [{ text: "video conferencing platforms", href: "/video-conferencing-solutions" }],
   },
   {
     question: "Can remote team members interact during a session? ",
@@ -327,7 +382,8 @@ export const faqHeaderData = {
   },
   {
     question: "How long do interactive displays typically last? ",
-    answer: 'With proper care and maintenance, interactive displays from GS IT typically last 7 to 10 years. GS IT offers preventive maintenance programmes, regular software updates, and hardware servicing to extend the lifespan of every interactive panel and protect your investment. ',
+    answer: 'With proper care and maintenance, interactive displays from GS IT typically last 7 to 10 years. GS IT offers preventive maintenance programs, regular software updates, and hardware servicing to extend the lifespan of every interactive panel and protect your investment. ',
+    links: [{ text: "preventive maintenance", href: "/av-annual-maintenance-contract" }],
   },
   {
     question: "Does GS IT provide installation and training? ",
@@ -340,6 +396,14 @@ export const faqHeaderData = {
   {
     question: "How do I choose the right interactive display for my space?",
     answer: 'The right interactive display depends on room size, number of users, viewing distance, and usage requirements. GS IT assesses your environment and recommends the ideal interactive panel for meeting rooms, classrooms, training centers, or conference spaces. ',
+  },
+  {
+    question: "What is a smart interactive touchscreen display?",
+    answer: "A smart interactive touchscreen display is an interactive panel with its own operating system, processor, and memory, so it can run apps, video calls, and whiteboard software without a separate computer. Most models also include built-in cameras, microphones, and speakers for meetings and classes.",
+  },
+  {
+    question: "What affects the cost of an interactive display project?",
+    answer: 'The main factors are screen size (55" to 105"), the number of rooms, mounting type, the conferencing and wireless presentation tools you need, and the support plan. GS IT assesses your rooms first and then provides a quotation for the right panel size and setup.',
   },
 
 ]
