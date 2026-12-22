@@ -45,7 +45,7 @@ export function Overview({ data }: { data: OverviewData }) {
               {String(i + 1).padStart(2, "0")}
             </span>
             <div>
-              <h3 className="text-[20px] leading-[1.4] font-medium tracking-[-0.03em] text-primary">{it.title}</h3>
+              <h4 className="text-[20px] leading-[1.4] font-medium tracking-[-0.03em] text-primary">{it.title}</h4>
               <p className="mt-2 text-[16px] leading-[1.55] text-paragraph 3xl:text-18">{it.text}</p>
             </div>
           </div>
@@ -95,7 +95,7 @@ export function Process({ data }: { data: ProcessData }) {
                         <span className="rounded-full bg-[#fff4e0] px-2.5 py-1 text-[12px] tracking-[0.02em] text-[#8a5a00] uppercase">{data.siraLabel}</span>
                       )}
                     </div>
-                    <h3 className="text-[19px] leading-[1.4] font-medium tracking-[-0.03em] text-primary">{s.title}</h3>
+                    <h4 className="text-[19px] leading-[1.4] font-medium tracking-[-0.03em] text-primary">{s.title}</h4>
                     <p className="text-[16px] leading-[1.55] text-paragraph">
                       <Linked value={s.text} />
                     </p>

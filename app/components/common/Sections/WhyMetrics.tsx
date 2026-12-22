@@ -5,6 +5,7 @@ import { Linked } from "@/app/components/common/TextLinks";
 export interface WhyItem {
   value?: string; // optional: a point without a figure shows just its title and text
   title: string;
+  titleAs?: "h3" | "p"; // tag of the title under a figure (default h3); "p" for a label that is not a heading
   text?: string; // optional: a figure and its title are enough
 }
 
@@ -30,7 +31,10 @@ export function WhyFigures({ items, columns = 3 }: { items: WhyItem[]; columns?:
               {item.value}
             </b>
           )}
-          <h3 className="text-[18px] font-medium tracking-[-0.03em] text-[#111]">{item.title}</h3>
+          {(() => {
+            const Title = item.titleAs ?? "h3";
+            return <Title className="text-[18px] font-medium tracking-[-0.03em] text-[#111]">{item.title}</Title>;
+          })()}
           {item.text && <p className="text-16 text-paragraph">{item.text}</p>}
         </div>
       ))}

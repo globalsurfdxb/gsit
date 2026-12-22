@@ -2,6 +2,8 @@ import { portfolioData, portfolioFormatted } from "@/app/components/common/data"
 // /cloud-migration, from the cloud migration handoff (ai32gsit-cloud-migration-handoff), word for word.
 import type { MicrosoftPageData } from "../types";
 import { enquiryHref } from "@/app/components/common/Sections/enquiry";
+import { CANONICAL_SITE } from "@/app/components/common/site";
+import { businessRef } from "@/app/components/common/businessSchema";
 
 // Card icons from the design (inner markup of 24×24 outline SVGs)
 const I = {
@@ -43,10 +45,16 @@ const receive = "You receive:";
 const band = (title: string, text: string, button: string, type: string, src: string) => ({
   title,
   text,
-  button: { text: button, href: enquiryHref(type, { src }) },
+  button: { text: button, href: enquiryHref(type, { src }), hideUrl: true }, // same-page enquiry tab: no address on hover
 });
 
+const URL = `${CANONICAL_SITE}/cloud-migration`; // schema addresses on the live domain, as in the SEO handoff
 const SEO_TITLE = "Cloud Migration Services in Dubai & the UAE | GS IT";
+const OG_TITLE = "Cloud Migration in Dubai: Tested Waves, Agreed Rollback | GS IT";
+const OG_DESC =
+  "Move servers and applications to Microsoft Azure in tested waves, with UAE-region hosting options and a rollback path agreed before every cutover.";
+// One alt for the banner on every screen (desktop and mobile show the same hand-and-cloud scene); also the share image alt
+const BANNER_ALT = "Hand reaching toward a glowing cloud icon and a network of connected hexagons above a tablet";
 const SEO_DESC =
   "Cloud migration services in Dubai and the UAE. GS IT moves servers and apps in tested waves, with in-country hosting and a rollback plan for every cutover.";
 
@@ -65,6 +73,10 @@ const faqData = [
     question: "Which Microsoft cloud services will our workloads use?",
     answer:
       "That depends on each application and the licences you already hold. Stable servers often move to Azure virtual machines unchanged. Databases can move to managed Azure SQL services, and email and files to Microsoft 365. Windows Server and SQL Server licences you own may lower Azure costs. We set out the options for your workloads in writing.",
+    links: [
+      { text: "Azure virtual machines", href: "/azure-cloud-solutions" },
+      { text: "Microsoft 365", href: "/microsoft-365-migration-service" },
+    ],
   },
   {
     question: "Can large data volumes move without slowing our office internet?",
@@ -85,6 +97,7 @@ const faqData = [
     question: "Who looks after the cloud environment once migration is complete?",
     answer:
       "Your IT team takes ownership at handover with runbooks and as-built documentation. Monitoring and ongoing support from GS IT are included only for clients with an annual maintenance contract. Without an AMC our scope ends at handover and later requests are quoted separately.",
+    links: [{ text: "annual maintenance contract", href: "/it-amc-dubai" }],
   },
   {
     question: "Can you move workloads from a hosting provider or colocation facility?",
@@ -108,63 +121,82 @@ export const page: MicrosoftPageData = {
   seo: {
     title: SEO_TITLE,
     description: SEO_DESC,
-    ogTitle: SEO_TITLE,
-    ogDescription: SEO_DESC,
-    image: "/assets/images/cloud-migration/cloud-migration-og.jpg", // same crop as the mobile banner
-    imageWidth: 920,
-    imageHeight: 765,
-    imageType: "image/jpeg",
-    imageAlt: "Three colleagues on an office sofa looking at a laptop together",
+    ogTitle: OG_TITLE,
+    ogDescription: OG_DESC,
+    // Share image: the mobile banner (user's choice 2026-12-22); page.tsx reads it from the banner via bannerShareImage
+    image: "/assets/images/cloud-migration/cloud-migration-mbl.webp", // was cloud-migration-og.jpg (920 x 765)
+    imageWidth: 1086,
+    imageHeight: 1448,
+    imageType: "image/webp",
+    imageAlt: BANNER_ALT,
   },
+  // Schema from the SEO handoff, printed by app/(user)/cloud-migration/page.tsx (IDs on the live domain).
+  // The ProfessionalService block is printed site-wide by the shared layout (common/BusinessJsonLd.tsx); these point at it with businessRef.
   jsonLd: [
     {
       "@context": "https://schema.org",
-      "@type": "Service",
-      name: "Cloud migration services",
-      serviceType: "Cloud migration planning, wave-based migration and cutover",
-      provider: {
-        "@type": "Organization",
-        name: "GS IT",
-        url: "https://www.gs-it.ae",
-        address: {
-          "@type": "PostalAddress",
-          streetAddress: "SIT Tower, Dubai Silicon Oasis",
-          postOfficeBoxNumber: "13653",
-          addressLocality: "Dubai",
-          addressCountry: "AE",
-        },
-      },
-      areaServed: { "@type": "Country", name: "United Arab Emirates" },
-      url: "https://www.gs-it.ae/cloud-migration",
-      description: SEO_DESC,
+      "@type": "WebSite",
+      "@id": `${CANONICAL_SITE}/#website`,
+      url: `${CANONICAL_SITE}/`,
+      name: "GS IT",
+      inLanguage: "en",
+      publisher: businessRef,
     },
     {
       "@context": "https://schema.org",
-      "@type": "BreadcrumbList",
-      itemListElement: [
-        {
-          "@type": "ListItem",
-          position: 1,
-          name: "Home",
-          item: "https://www.gs-it.ae/",
-        },
-        {
-          "@type": "ListItem",
-          position: 2,
-          name: "Cloud & AI",
-          item: "https://www.gs-it.ae/cloud-and-ai-solutions",
-        },
-        {
-          "@type": "ListItem",
-          position: 3,
-          name: "Cloud Migration",
-          item: "https://www.gs-it.ae/cloud-migration",
-        },
+      "@type": "WebPage",
+      "@id": `${URL}#webpage`,
+      url: URL,
+      name: SEO_TITLE,
+      description: SEO_DESC,
+      inLanguage: "en",
+      isPartOf: { "@id": `${CANONICAL_SITE}/#website` },
+      publisher: businessRef,
+      about: { "@id": `${URL}#service` },
+      mainEntity: { "@id": `${URL}#service` },
+      breadcrumb: { "@id": `${URL}#breadcrumb` },
+      // primaryImageOfPage: added by page.tsx from the mobile banner (url, real size, banner alt as caption)
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "@id": `${URL}#service`,
+      name: "Cloud Migration Services in Dubai",
+      serviceType: [
+        "Cloud migration planning",
+        "Wave-based server and application migration",
+        "Data center migration",
+        "Hybrid cloud migration",
+        "Cloud-to-cloud migration",
+        "Database migration",
+        "Microsoft 365 and SaaS migration",
+      ],
+      description: SEO_DESC,
+      url: URL,
+      image: { "@id": `${URL}#primaryimage` },
+      mainEntityOfPage: { "@id": `${URL}#webpage` },
+      provider: businessRef,
+      areaServed: [
+        { "@type": "City", name: "Dubai" },
+        { "@type": "Country", name: "United Arab Emirates" },
       ],
     },
     {
       "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "@id": `${URL}#breadcrumb`,
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: `${CANONICAL_SITE}/` },
+        { "@type": "ListItem", position: 2, name: "Cloud & AI Solutions", item: `${CANONICAL_SITE}/cloud-and-ai-solutions` },
+        { "@type": "ListItem", position: 3, name: "Cloud Migration", item: URL },
+      ],
+    },
+    {
+      // Questions and answers are filled from the visible FAQ (withVisibleFaq), so the two always match
+      "@context": "https://schema.org",
       "@type": "FAQPage",
+      "@id": `${URL}#faq`,
+      isPartOf: { "@id": `${URL}#webpage` },
     },
   ],
   heroPhoto: true,
@@ -176,13 +208,12 @@ export const page: MicrosoftPageData = {
     ],
     tag: "Cloud migration in Dubai & the UAE",
     heading:
-      "Cloud Migration Services in the UAE,\nTested Before Your Users Switch",
+      "Cloud Migration Services in Dubai & the UAE,\nTested Before Your Users Switch",
     highlightLast: 5,
     description:
       "You need your servers and applications in the cloud without losing working days or data along the way. GS IT moves them one wave at a time, tests each workload in the cloud before your users switch over, and agrees a way back before every cutover.",
     backgroundImage: "/assets/images/cloud-migration/cloud-migration-hr.webp",
-    backgroundImageAlt:
-      "Three colleagues on an office sofa looking at a laptop together",
+    backgroundImageAlt: BANNER_ALT,
     mobbanner: "/assets/images/cloud-migration/cloud-migration-mbl.webp",
     buttons: [
       {
@@ -193,6 +224,7 @@ export const page: MicrosoftPageData = {
         href: enquiryHref("assess", {
           src: "Hero: Request a migration assessment",
         }),
+        hideUrl: true,
       },
       {
         text: "See how it works",
@@ -200,6 +232,7 @@ export const page: MicrosoftPageData = {
         bgButton: "bg-white",
         dark: false,
         href: "#process",
+        hideUrl: true,
       },
     ],
     points: [
@@ -346,7 +379,7 @@ export const page: MicrosoftPageData = {
         heading: "Cloud Migration Solutions\nfor Each Type of Workload",
         highlightLast: 5,
         subhead:
-          "Our cloud data migration solutions range from a single application to a full data centre or a move from another cloud into Microsoft Azure.",
+          "Cloud migration is the process of moving servers, applications and data from on-premises or hosted systems to a cloud platform such as Microsoft Azure. Our cloud data migration solutions range from a single application to a full data center or a move from another cloud into Microsoft Azure.",
         data: [
           {
             icon: I.move,
@@ -368,8 +401,8 @@ export const page: MicrosoftPageData = {
           },
           {
             icon: I.server,
-            title: "Data Centre Migration",
-            description: "Server rooms and mainframes move to Microsoft Azure.",
+            title: "Data Center Migration",
+            description: "Servers and storage from your server room or data center move to Microsoft Azure.",
           },
           {
             icon: I.hybrid,
@@ -618,6 +651,8 @@ export const page: MicrosoftPageData = {
       table: {
         id: "strategy",
         title: "Choosing the Right Migration Path for Each Application",
+        titleAs: "h2", // styled like the page's other section headings
+        highlightLast: 3,
         intro:
           "A sound cloud migration plan gives each application its own path based on its age and value.",
         columns: ["Application situation", "Path", "Reason it fits"],
@@ -683,7 +718,7 @@ export const page: MicrosoftPageData = {
         heading: "Built on Microsoft\nAzure and Microsoft 365",
         highlightLast: 4,
         subhead:
-          "GS IT migrates workloads to Microsoft Azure and Microsoft 365, and plans each move around the Microsoft licences you already hold.",
+          "GS IT migrates workloads to Microsoft Azure and Microsoft 365, and plans each move around the Microsoft licenses you already hold.",
         data: [
           {
             icon: I.pin,
@@ -693,9 +728,9 @@ export const page: MicrosoftPageData = {
           },
           {
             icon: I.card,
-            title: "Licences You Already Own",
+            title: "Licenses You Already Own",
             description:
-              "Windows Server and SQL Server licences you already hold may lower your Azure running costs. We check eligibility during assessment.",
+              "Windows Server and SQL Server licenses you already hold may lower your Azure running costs. We check eligibility during assessment.",
           },
           {
             icon: I.layers,
@@ -715,7 +750,7 @@ export const page: MicrosoftPageData = {
           ],
           chips: [
             { text: "Microsoft Azure", href: "/azure-cloud-solutions" },
-            { text: "Microsoft 365", href: "/microsoft-365-migration-service" },
+            { text: "Microsoft 365", href: "/microsoft-365" },
           ],
         },
       },
@@ -727,16 +762,19 @@ export const page: MicrosoftPageData = {
         {
           value: `${portfolioFormatted.clients}+`,
           title: "Clients served",
+          titleAs: "p",
           text: "Businesses across the UAE, from single offices to multi-site groups.",
         },
         {
           value: "150+",
           title: "Specialists in-house",
+          titleAs: "p",
           text: "Cloud, network and security teams under one roof.",
         },
         {
           value: "98%",
           title: "Client retention",
+          titleAs: "p",
           text: "Most clients stay with us after the first project.",
         },
       ],
@@ -819,13 +857,13 @@ export const page: MicrosoftPageData = {
             icon: I.layout,
             title: "Free Zone Regulations",
             description:
-              "Specialised plans accommodate data protection laws specific to financial free zones.",
+              "Specialized plans accommodate data protection laws specific to financial free zones.",
           },
           {
             icon: I.bank,
             title: "Sector Requirements",
             description:
-              "We apply customised security controls for banking and healthcare cloud workloads.",
+              "We apply customized security controls for banking and healthcare cloud workloads.",
           },
           {
             icon: I.lock,
@@ -906,6 +944,7 @@ export const page: MicrosoftPageData = {
     heading: "Common Questions\non Cloud Migration Services",
     highlightLast: 4,
     faqData,
+    showAllOnMobile: true, // all 10 questions on phones, no "See All" button
   },
   enquiry: {
     tag: "Get started",
@@ -921,7 +960,7 @@ export const page: MicrosoftPageData = {
     ],
     need: {
       title: "Helpful to have ready",
-      text: "Your server list, key business applications, the end date of any hosting contract, data that must stay in the UAE, and the Microsoft or other licences you already hold. A rough list is fine.",
+      text: "Your server list, key business applications, the end date of any hosting contract, data that must stay in the UAE, and the Microsoft or other licenses you already hold. A rough list is fine.",
     },
     stepsTitle: "What happens next",
     steps: [

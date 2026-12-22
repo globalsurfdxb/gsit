@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import SectionHeader from "@/app/components/common/Heading/SectionHeader";
+import HeadingTag from "@/app/components/common/Heading/HeadingTag";
 import CustomButton from "@/app/components/common/CustomButton";
 import PlanCompareTable, { PlanCompareRows } from "@/app/components/common/Sections/PlanCompareTable";
 import Cta from "@/app/components/common/Cta";
@@ -20,6 +21,8 @@ export interface OptionCard {
 export interface OptionTable {
   id?: string; // anchor, e.g. "vmsizes"
   title?: string; // heading above the table; omit when the section heading covers it
+  titleAs?: "h2" | "h3"; // tag of the title (default h3, small title); "h2": a section heading (HeadingTag: size, title case, blue last words)
+  highlightLast?: number; // with titleAs "h2": words in blue when the heading fits on one line (default 2)
   columns: string[]; // header labels; the last column holds the row link
   rows: { cells: string[]; link?: { text: string; href: string } }[];
   note?: string;
@@ -54,11 +57,16 @@ const cell = "border-b border-[#e3e8f0] px-4 py-3.5 text-left align-top lg:px-5"
 export function OptionTableBlock({ table, first }: { table: OptionTable; first?: boolean }) {
   return (
     <>
-      {table.title && (
-        <h3 id={table.id} className="mt-10 scroll-mt-4 text-[22px] font-medium tracking-[-0.03em] text-[#111]">
-          {table.title}
-        </h3>
-      )}
+      {table.title &&
+        (table.titleAs === "h2" ? (
+          <div id={table.id} className="mt-10 scroll-mt-4">
+            <HeadingTag as="h2" text={table.title} highlightLast={table.highlightLast} />
+          </div>
+        ) : (
+          <h3 id={table.id} className="mt-10 scroll-mt-4 text-[22px] font-medium tracking-[-0.03em] text-[#111]">
+            {table.title}
+          </h3>
+        ))}
       {table.intro && <p className="mt-2 max-w-[70ch] text-16 text-paragraph">{table.intro}</p>}
       {/* The table scrolls sideways on narrow screens instead of squashing the columns */}
       <div className={`${table.title ? "mt-4" : first ? "mt-52" : "mt-10"} overflow-x-auto rounded-2xl border border-[#e3e8f0]`}>

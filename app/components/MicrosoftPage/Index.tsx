@@ -122,7 +122,7 @@ const MicrosoftPage = ({ data }: { data: MicrosoftPageData }) => (
     {data.sections.map((s, i) => (
       <Block key={i} s={s} />
     ))}
-    <FaqSection faqHeaderData={data.faq} faqData={data.faq.faqData} variant="default" />
+    <FaqSection faqHeaderData={data.faq} faqData={data.faq.faqData} variant="default" showAllOnMobile={data.faq.showAllOnMobile} />
     <EnquiryTabs data={data.enquiry} />
     <p className="py-2 text-center text-[13px] text-paragraph">{data.footNote}</p>
   </>

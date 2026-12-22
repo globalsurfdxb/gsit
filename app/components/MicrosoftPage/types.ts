@@ -44,7 +44,8 @@ export interface MicrosoftPageData {
   heroOverlay?: boolean; // white gradient over the left of the photo banner, behind the copy
   heroNoFade?: boolean; // opt-in: no fade at all over the photo banner (the photo carries its own)
   sections: Section[];
-  faq: { tag: string; heading: string; highlightLast: number; faqData: { question: string; answer: string; links?: { text: string; href?: string }[] }[] };
+  // showAllOnMobile: opt-in, phones show every question with no "See All" button
+  faq: { tag: string; heading: string; highlightLast: number; faqData: { question: string; answer: string; links?: { text: string; href?: string }[] }[]; showAllOnMobile?: boolean };
   enquiry: EnquiryTabsData;
   footNote: string;
 }

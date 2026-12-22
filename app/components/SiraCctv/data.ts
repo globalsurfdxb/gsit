@@ -28,14 +28,14 @@ const DOC_TICK_ICON = '<path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5M9 13l2 2 4
 
 export const seo = {
   url: "/sira-approved-cctv-company-dubai",
-  title: "SIRA-Approved CCTV in Dubai: From Security Plan to Certification | GS IT",
+  title: "SIRA-Approved CCTV in Dubai: Plan to Certification | GS IT",
+  // og:title and twitter:title (handoff)
+  shareTitle: "SIRA CCTV Approval in Dubai: SPC Drawings to Certificate | GS IT",
   description:
     "SIRA-approved CCTV in Dubai: camera layouts and SPC drawings, installation to the certified plan, inspection preparation and report corrections.",
   shareDescription:
     "Plan, install or upgrade CCTV to meet SIRA requirements in Dubai, with SPC drawings, inspection preparation and support with corrections after an inspection.",
-  // Share image: the mobile banner, real pixel size
-  image: { url: `${IMG}/sira-approved-cctv-dubai-hero-mobile.webp`, width: 911, height: 823, type: "image/webp" },
-  imageAlt: "Dubai skyline with the SIRA logo",
+  // Share image: follows the banner by itself (bannerShareImage in page.tsx)
 };
 
 export const bannerData: FeatureItem = {
@@ -48,7 +48,7 @@ export const bannerData: FeatureItem = {
   heading: "SIRA-Approved CCTV\n Installation in Dubai",
   highlightLast: 3,
   description:
-    "GS IT takes Dubai businesses through SIRA CCTV approval, from site survey and SPC drawings to installation, VideoGuard setup, the SIRA audit and certification. Already inspected? We review the report and fix what SIRA flagged.",
+    "GS IT, a Dubai CCTV company, takes businesses through SIRA CCTV approval, from site survey and SPC drawings to installation, VideoGuard setup, the SIRA audit and certification. Already inspected? We review the report and fix what SIRA flagged.",
   backgroundImage: `${IMG}/sira-approved-cctv-dubai-hero.webp`,
   backgroundImageAlt: "Dubai skyline with the SIRA logo",
   mobbanner: `${IMG}/sira-approved-cctv-dubai-hero-mobile.webp`, // right side of the banner, without the white fade
@@ -108,19 +108,19 @@ export const whoData: RelatedCardsData = {
   subhead: "It depends on your licensed activity, not only the building. These are the facility types we check most often.",
   linkLabel: "Learn more",
   items: [
-    { image: `${IMG}/sira-warehouses.webp`, title: "Warehouses & Compounds", text: "Entrances, loading bays and yards, with ANPR at vehicle gates.", href: "/warehouse-cctv-surveillance-system" },
-    { image: `${IMG}/sira-retail-stores.webp`, title: "Large & Department Stores", text: "Entrances and cashiers; gold, jewelry and tobacco shops have stricter rules.", href: "/retail-store-cctv-solutions-dubai" },
-    { image: `${IMG}/sira-commercial-buildings.webp`, title: "Commercial Buildings", text: "Entrances, lobbies, lifts and corridors, with ANPR where visitors park.", href: "/commercial-building-cctv-surveillance-system" },
-    { image: `${IMG}/sira-hotels.webp`, title: "Hotels, Leisure & Sports", text: "Entrances, reception, lifts and car parks, with ANPR at hotels.", href: "/hotel-cctv-system-for-hospitality" },
-    { image: `${IMG}/sira-hospitals.webp`, title: "Hospitals & Clinics", text: "Entrances, pharmacy counters, ICU and theatre entrances.", href: "/hospital-cctv-camera-system" },
-    { image: `${IMG}/sira-schools.webp`, title: "Schools", text: "Entrances, corridors, classrooms and play areas; washrooms at the door only.", href: "/cctv-for-schools-and-educational-institutions" },
-    { image: `${IMG}/sira-residential.webp`, title: "Residential Buildings", text: "Entrances, lifts, corridors, pools and the perimeter.", href: "/residential-building-cctv-system" },
-    { image: `${IMG}/sira-temporary-sites.webp`, title: "Exhibitions & Temporary Sites", text: "Entrances, the safe and display tables during the event.", href: "/temporary-site-surveillance-cctv" },
+    { image: `${IMG}/sira-warehouses.webp`, alt: "Dome CCTV camera above warehouse racks with staff packing boxes", title: "Warehouses & Compounds", text: "Entrances, loading bays and yards, with ANPR at vehicle gates.", href: "/warehouse-cctv-surveillance-system" },
+    { image: `${IMG}/sira-retail-stores.webp`, alt: "Supermarket aisle with stocked shelves and a shopping cart", title: "Large & Department Stores", text: "Entrances and cashiers; gold, jewelry and tobacco shops have stricter rules.", href: "/retail-store-cctv-solutions-dubai" },
+    { image: `${IMG}/sira-commercial-buildings.webp`, alt: "Glass office towers against a blue sky", title: "Commercial Buildings", text: "Entrances, lobbies, lifts and corridors, with ANPR where visitors park.", href: "/commercial-building-cctv-surveillance-system" },
+    { image: `${IMG}/sira-hotels.webp`, alt: "Guests checking in at a hotel reception desk in a bright lobby", title: "Hotels, Leisure & Sports", text: "Entrances, reception, lifts and car parks, with ANPR at hotels.", href: "/hotel-cctv-system-for-hospitality" },
+    { image: `${IMG}/sira-hospitals.webp`, alt: "Doctors and nurses in a hospital corridor beside a reception desk", title: "Hospitals & Clinics", text: "Entrances, pharmacy counters, ICU and theater entrances.", href: "/hospital-cctv-camera-system" },
+    { image: `${IMG}/sira-schools.webp`, alt: "Students with backpacks walking across a lawn toward a large building", title: "Schools", text: "Entrances, corridors, classrooms and play areas; washrooms at the door only.", href: "/cctv-for-schools-and-educational-institutions" },
+    { image: `${IMG}/sira-residential.webp`, alt: "Row of two-story houses along a residential street", title: "Residential Buildings", text: "Entrances, lifts, corridors, pools and the perimeter.", href: "/residential-building-cctv-system" },
+    { image: `${IMG}/sira-temporary-sites.webp`, alt: "Bullet CCTV camera on a pole in front of a concrete wall", title: "Exhibitions & Temporary Sites", text: "Entrances, the safe and display tables during the event.", href: "/temporary-site-surveillance-cctv" },
   ],
 };
 
 export const whoNote: TextWithLinks = {
-  text: "The Manual has 43 facility chapters, including fuel stations, banks, exchange houses, pharmacies, factories & data centres. Running a warehouse compound? Read about SIRA requirements for warehouse compounds.",
+  text: "The Manual has 43 facility chapters, including fuel stations, banks, exchange houses, pharmacies, factories & data centers. Running a warehouse compound? Read about SIRA requirements for warehouse compounds.",
   links: [{ text: "SIRA requirements for warehouse compounds", href: "/blogs/sira-security-requirements-warehouse-compounds-dubai" }],
 };
 
@@ -302,7 +302,7 @@ export const whyData: ServicesDataType = {
   subhead: `${portfolioData.years}+ years of security and IT projects in Dubai, with one team from the first drawing to the SIRA certificate.`,
   data: [
     { icon: '<circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.4"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6M15 14.6c3 0 6 2 6 5.4"/>', title: "One Team, Plan to Site", description: "We prepare the SIRA drawings and install the system ourselves, so the plan and the site match at the audit.", highlight: true },
-    { icon: '<circle cx="12" cy="9" r="5"/><path d="m9 13-2 8 5-3 5 3-2-8"/>', title: "SIRA-Certified Engineers", description: "Design and installation to the 2025 Preventive Systems Manual and your facility’s chapter." },
+    { icon: '<circle cx="12" cy="9" r="5"/><path d="m9 13-2 8 5-3 5 3-2-8"/>', title: "SIRA-Approved Engineers", description: "Design and installation to the 2025 Preventive Systems Manual and your facility’s chapter." },
     { icon: '<path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z"/><path d="m9 12 2 2 4-4"/>', title: "Approved Equipment Only", description: "Every camera and recorder model is checked against SIRA’s certified list before ordering." },
     { icon: DOC_TICK_ICON, title: "Audit Attendance & Corrections", description: "We attend the audit, fix any observations and request the re-audit until the report passes." },
     { icon: '<path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5M9 13h6M9 17h4"/>', title: "One Itemized Quotation", description: "Design, submissions, equipment, installation and audit support priced up front." },
@@ -324,7 +324,7 @@ export const relatedData: RelatedCardsData = {
   items: [
     { image: `${IMG}/related-cctv-installation.webp`, title: "CCTV Solutions & Installation", text: "Installation for every type of property in Dubai.", href: "/cctv-solutions" },
     { image: `${IMG}/related-cctv-amc.webp`, title: "CCTV AMC & Maintenance", text: "The maintenance contract SIRA requires after approval.", href: AMC },
-    { image: `${IMG}/related-cctv-cabling.webp`, title: "CCTV Cabling", text: "Neat, reliable cabling for SIRA-compliant systems.", href: "/structured-cabling-company" },
+    { image: `${IMG}/related-cctv-cabling.webp`, title: "CCTV Cabling", text: "Neat, reliable cabling for SIRA-compliant systems.", href: "/cctv-cabling" },
   ],
 };
 
@@ -342,6 +342,10 @@ export const faqHeaderData = {
       question: "Does my business need SIRA-approved CCTV?",
       answer:
         "It depends on your trade license activity and premises. SIRA's rules define which facilities must install security systems to its standards, and the 2025 Manual sets schedules for places such as warehouses, large stores, fuel stations, exchange houses and sports facilities. We check your activity against the current rules during the assessment.",
+      links: [
+        { text: "warehouses", href: "/warehouse-cctv-surveillance-system" },
+        { text: "large stores", href: "/retail-store-cctv-solutions-dubai" },
+      ],
     },
     {
       question: "What is the Security Plan Certification (SPC)?",
@@ -414,6 +418,7 @@ export const enquiryData: EnquiryTabsData = {
   legend: "What do you need?",
   // One tab: the form shows no tab picker, as in the handoff
   tabs: [{ value: "sira", label: "SIRA assessment", title: "Request a SIRA Assessment", pickName: "SIRA assessment", doneName: "SIRA assessment" }],
+  formSubAsParagraph: true, // the line shows as a paragraph under the form title, outside the h3
   formSub: "Share your site and SPC or audit status, and we’ll explain the steps you still need.",
   fields: [
     {

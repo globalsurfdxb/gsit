@@ -522,13 +522,26 @@ export default function EnquiryTabs({
           ) : (
             <form ref={formRef} onSubmit={onSubmit} noValidate aria-labelledby={`${id}-form-title`} className="grid grid-cols-1 gap-5">
               <div className="flex flex-wrap items-center justify-between gap-3">
-                <h3
-                  id={`${id}-form-title`}
-                  className={photo ? "text-24 font-normal tracking-[-0.02em] text-primary" : "text-[20px] font-medium tracking-[-0.02em] text-[#111]"}
-                >
-                  {current.title}
-                  {data.formSub && <span className="mt-1.5 block text-16 font-normal tracking-normal text-paragraph">{data.formSub}</span>}
-                </h3>
+                {data.formSubAsParagraph ? (
+                  // Opt-in: the h3 holds the title only; the line under it is a paragraph, same look
+                  <div>
+                    <h3
+                      id={`${id}-form-title`}
+                      className={photo ? "text-24 font-normal tracking-[-0.02em] text-primary" : "text-[20px] font-medium tracking-[-0.02em] text-[#111]"}
+                    >
+                      {current.title}
+                    </h3>
+                    {data.formSub && <p className="mt-1.5 text-16 font-normal tracking-normal text-paragraph">{data.formSub}</p>}
+                  </div>
+                ) : (
+                  <h3
+                    id={`${id}-form-title`}
+                    className={photo ? "text-24 font-normal tracking-[-0.02em] text-primary" : "text-[20px] font-medium tracking-[-0.02em] text-[#111]"}
+                  >
+                    {current.title}
+                    {data.formSub && <span className="mt-1.5 block text-16 font-normal tracking-normal text-paragraph">{data.formSub}</span>}
+                  </h3>
+                )}
               </div>
 
               {/* Tabs: each one shows its own fields below. A single-tab form skips the picker and sends its type hidden. */}

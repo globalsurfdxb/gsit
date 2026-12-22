@@ -67,7 +67,8 @@ const Index = () => (
     <div id="cost" className="scroll-mt-4 rounded-2xl bg-white">
       <ChecklistColumns data={costData} variant="subtitle" />
       <div className="container -mt-10 pb-82">
-        <CtaBand data={costBand} className="mt-0" />
+        {/* Small screens: the section's bottom padding is only 26px, so the band needs its own gap (16px below the cards' panel) */}
+        <CtaBand data={costBand} className="mt-7.5 lg:mt-0" />
       </div>
     </div>
     <div id="why" className="scroll-mt-4">
