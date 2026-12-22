@@ -24,6 +24,7 @@ export default function Hero({ page }: { page: ManagedItPage }) {
           text: b.text,
           shortText: b.shortText,
           href: b.href,
+          hideUrl: b.hideUrl,
           icon: ARROW,
           bgButton: b.outline ? "bg-white" : "bg-primary",
           dark: !b.outline,
