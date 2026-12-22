@@ -25,6 +25,7 @@ import { toTitleCase } from "@/app/components/common/titleCase";
 export interface FeatureItem {
   backgroundImage: string;
   mobbanner: string;
+  imageAlt?: string; // optional alt for the photo (the phone image carries it); default empty, as before
   tag: string;
   heading: string;
   highlightLast: number;
@@ -438,7 +439,7 @@ export default function FooterCtaWithForm({
         <div className="relative w-full px-3 pt-3 md:hidden">
           <Image
             src={data.mobbanner}
-            alt=""
+            alt={data.imageAlt ?? ""}
             width={900}
             height={900}
             sizes="(max-width: 767px) 100vw, 1px"

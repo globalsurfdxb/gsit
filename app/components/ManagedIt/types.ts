@@ -84,6 +84,7 @@ export type Section =
       "callback",
       {
         image?: string; // not used with plain
+        imageAlt?: string; // optional alt for the photo (default empty)
         imageRatio?: number; // photo height ÷ width: sizes the space above the copy on phones
         plain?: boolean; // white section with no photo: copy and checklist left, bordered form right
         points?: string[]; // checklist under the text

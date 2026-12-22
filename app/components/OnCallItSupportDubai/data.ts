@@ -804,6 +804,7 @@ export const onCallItSupport: ManagedItPage = {
       id: "get-a-quote",
       type: "callback",
       image: `${IMG}/after-hours-on-call-engineer.jpg`,
+      imageAlt: "IT support engineer on a headset talking a client through an on-call request at his workstation",
       imageRatio: 0.383,
       // Phones: right side of the photo, without the white fade on the left
       mobileImage: `${IMG}/after-hours-on-call-engineer-mobile.webp`,

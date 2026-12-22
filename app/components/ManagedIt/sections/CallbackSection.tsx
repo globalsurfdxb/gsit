@@ -10,6 +10,7 @@ export default function CallbackSection({ s }: { s: SectionOf<"callback"> }) {
         data={{
           backgroundImage: s.image ?? "",
           mobbanner: s.mobileImage ?? s.image ?? "",
+          imageAlt: s.imageAlt,
           tag: s.tag,
           heading: s.heading,
           highlightLast: s.highlightLast,
