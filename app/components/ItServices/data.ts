@@ -5,10 +5,10 @@ import { icons } from "lucide-react";
 import { portfolioData } from "../common/data";
 
 export const bannerData = {
-  tag: "IT Services · Dubai, UAE · Since 2013",
+  tag: "IT Services · Dubai & UAE · Since 2013",
   heading: "Complete IT Services \nfor Dubai Businesses ",
   highlightLast: 3,
-  description: `GS IT is a trusted IT service company in Dubai that delivers end-to-end IT services backed by ${portfolioData.years}+ years of experience, ${portfolioData.employees}+ certified engineers, and written SLAs.`,
+  description: `GS IT is a trusted IT service company in Dubai, delivering end-to-end IT services across the UAE backed by ${portfolioData.years}+ years of experience, ${portfolioData.employees}+ experts, and written SLAs.`,
   backgroundImage: "/assets/images/itservice/banner.jpeg",
   mobbanner: "/assets/images/itservice/mobile-banner2.jpeg",
   backgroundImageAlt: "Team meeting around shared desks in a bright open-plan office",
@@ -22,7 +22,7 @@ export const bannerData = {
       href: "#what-we-offer",
     },
     {
-      text: "talk to an IT consultant",
+      text: "Book a consultation",
       icon: "/assets/images/icons/fullarrow.svg",
       bgButton: "bg-white",
       dark: false,
@@ -39,7 +39,7 @@ export const SectionHeaderData = {
   tag: "What We Offer",
   heading: "Your Complete IT Service \nPartner in Dubai ",
   highlightLast: 3,
-  subhead: "Every service is delivered by our in-house engineers. As an IT service provider in Dubai, we take full ownership of your technology environment from day one. Choose ongoing support and maintenance, such as managed IT or an IT AMC, or one-off projects and advice, such as new office IT setup, IT relocation and IT consulting.",
+  subhead: "Every service is delivered by our in-house engineers. As an IT service provider in Dubai, we cover daily support, ongoing maintenance, and IT projects for growing businesses.",
   servicesData : [
   {
     group: "Support & Maintenance",
@@ -61,8 +61,8 @@ export const SectionHeaderData = {
   {
     group: "Support & Maintenance",
     icon: "Headset",
-    title: "IT Support - On-Call & 24/7",
-    description: "Get help with urgent IT issues through on-call support or 24/7 coverage.",
+    title: "On-Call & 24/7 IT Support",
+    description: "Our engineers resolve urgent IT issues through on-call support or 24/7 coverage.",
     href: "/oncall-it-support-dubai",
     featured: false,
   }, 
@@ -70,7 +70,7 @@ export const SectionHeaderData = {
     group: "Support & Maintenance",
     icon: "Waypoints",
     title: "24/7 IT Monitoring (NOC)",
-    description: "Monitor networks and servers around the clock and flag issues early.",
+    description: "Round-the-clock monitoring of networks and servers, with issues flagged early.",
     href: "/24-7-it-monitoring-noc-dubai",
     featured: false,
   }, 
@@ -78,7 +78,7 @@ export const SectionHeaderData = {
     group: "Support & Maintenance",
     icon: "UserPlus",
     title: "IT Outsourcing",
-    description: "Let our specialists manage your IT while you focus on growing your business.",
+    description: "Specialists take over day-to-day IT, leaving your team free to focus on growth.",
     href: "/it-outsourcing-dubai",
     featured: false,
   },
@@ -86,7 +86,7 @@ export const SectionHeaderData = {
     group: "Support & Maintenance",
     icon: "UserPlus",
     title: "Resident & On-Site Engineers",
-    description: "Get a dedicated engineer at your site or arrange on-site support when you need it.",
+    description: "A dedicated engineer based at your site, plus on-site visits when you need them.",
     href: "/resident-it-engineer-amc",
     featured: false,
   }, 
@@ -94,7 +94,7 @@ export const SectionHeaderData = {
     group: "Projects & Advisory",
     icon: "MonitorSmartphone",
     title: "New Office IT Setup",
-    description: "Launch your new office with a fully ready and reliable IT environment.",
+    description: "Reliable IT, fully set up before your team moves into the new office.",
     href: "/new-office-it-setup-dubai",
     featured: false,
   }, 
@@ -102,7 +102,7 @@ export const SectionHeaderData = {
     group: "Projects & Advisory",
     icon: "MapPinPen",
     title: "IT Relocation",
-    description: "Move your IT infrastructure safely with minimal disruption to business operations.",
+    description: "Safe relocation of your IT infrastructure with minimal disruption to business operations.",
     href: "/it-relocation",
     featured: false,
   }, 
@@ -125,7 +125,7 @@ export const rightFitData = {
 // data/businessFitData.ts
 export const businessFitData = {
   business: {
-    title: "You are a Great Fit If... ",
+    title: "You Are a Great Fit If",
     items: [
       {   description: "You are an SME with 5 to 200 users without a full-time internal IT team " },
       {   description: "You are a regional branch needing on-ground UAE IT services " },
@@ -140,7 +140,7 @@ export const businessFitData = {
       { description: "Frequent downtime with slow IT response impacting productivity and revenue " },
       { description: "Working with multiple vendors without clear ownership often leads to delays " },
       { description: "Unpredictable IT service costs with no clarity on monthly spend or support scope " },
-      { description: "Mixed IT, CCTV, AV and cloud environments managed by different providers " },
+      { description: "Mixed IT, CCTV, AV, and cloud environments managed by different providers " },
       { description: "Reactive firefighting rather than proactive infrastructure management " },
     ],
   },
@@ -149,7 +149,7 @@ export const differenceData = {
   tag: "The GS IT difference",
   heading: "Typical IT Service Provider vs GS IT ",
   highlightLast: 2,
-  subhead: "Most IT service providers handle only the basics and outsource the rest. GS IT manages every layer of your technology environment under one accountable team, so nothing slips between vendors, responsibilities stay clear, and issues get resolved faster.",
+  subhead: "Many IT service providers cover the basics and outsource the rest. GS IT manages your full technology environment under one accountable team, so responsibilities stay clear and issues are resolved faster.",
   headers : {
     scenario: "Area of Difference",
     without: "Typical IT Service Provider",
@@ -162,14 +162,19 @@ export const differenceData = {
     with: "Delivers IT, cybersecurity, AV, CCTV, and cloud under one fully managed team "
   },
   {
-    scenario: "When Something Breaks & Cybersecurity Monitoring ",
+    scenario: "When Something Breaks",
     without: "Multiple vendors get involved, causing delays and confusion over ownership ",
-    with: "One accountable team handles the issue end to end, with security monitoring and escalation under the same SLA"
+    with: "One accountable team owns each fix until it is resolved"
   },
   {
-    scenario: "Problem Solving Approach ",
+    scenario: "Cybersecurity Monitoring",
+    without: "Often left to a separate provider or not covered at all",
+    with: "Security monitoring available from the same team that supports your IT"
+  },
+  {
+    scenario: "Problem-Solving Approach",
     without: "Reactive: Action starts only after the issue disrupts operations ",
-    with: "Proactive: Risks are identified and addressed before they impact the business "
+    with: "Proactive: Risks are identified and addressed early to limit business impact"
   },
   {
     scenario: "Response Commitment ",
@@ -177,39 +182,39 @@ export const differenceData = {
     with: "Backed by a written SLA with defined response and resolution commitments "
   },
   {
-    scenario: "On the Ground Support ",
+    scenario: "On-the-Ground Support",
     without: "Primarily remote support with limited local field presence ",
-    with: "Local engineers in Dubai, with onsite support available whenever required "
+    with: "Local engineers in Dubai, with on-site support available when needed"
   },
   {
-    scenario: "Experience and Scale ",
+    scenario: "Experience & Scale",
     without: "Smaller bench, limited history, and narrower delivery capability ",
-    with: `${portfolioData.years}+ years of experience, supporting ${portfolioFormatted.clients}+ UAE businesses with 150+ specialists`
+    with: `${portfolioData.years}+ years of experience, supporting ${portfolioFormatted.clients}+ UAE businesses with ${portfolioData.employees}+ experts`
   },
 ]
 };
 export const whygsData = {
   tag: "Why GS IT",
-  heading: "The Trusted Choice for \n Secure IT Services in Dubai",
+  heading: "The Right Choice for \n Secure IT Services in Dubai",
   highlightLast: 5,
-  subhead: "Most providers react to problems. GS IT prevents them through proactive monitoring, in-house engineers, and a single point of accountability across every system.",
+  subhead: "Problems cost less when preventive measures are taken. GS IT relies on proactive monitoring, in-house engineers, and a single point of accountability across every system.",
   table: [
    {
     icon: "User",
     title: "Single Point of Accountability",
-    description: "One team manages your entire IT estate. No vendor confusion, no blame shifting, and no gaps in responsibility. You always know exactly who owns what.",
+    description: "One team manages your entire IT estate and owns each system end to end, giving you a single contact for any issue.",
     href: "",
   },
    {
     icon: "ShieldCheck",
-    title: "150+ In-House Certified Engineers",
+    title: "100+ Certified Engineers",
     description: "We are Microsoft, Cisco, Sophos, Fortinet, and Huawei certified. The same team that quotes you delivers the work.",
     href: "",
   },
    {
     icon: "FilePenLine",
-    title: "Written SLA. Not Verbal Promises",
-    description: "Critical issues are handled with a remote response time of 0 to 2 minutes. Every commitment is in writing in your contract with penalties if we miss.",
+    title: "SLA-Backed Response Times",
+    description: "Every ticket gets a remote response within 0 to 10 minutes. Resolution targets for each priority level are set out in your contract.",
     href: "",
   },
    {
@@ -227,17 +232,17 @@ export const whygsData = {
    {
     icon: "User",
     title: "Proactive, Not Reactive",
-    description: "Quarterly audits, security system health checks, backup verification, and security monitoring. We catch issues before they cost you.",
+    description: "Quarterly audits, security health checks, and backup verification help catch most issues early.",
     href: "",
   },
 ],
 
 };
 export const partnersData = {
-  tag: " Trusted Technology Alliances",
-  heading: "Technology Partners",
-  highlightLast: 1 ,
-  subhead: "The vendors whose technology we deploy, and who certify our engineers to deploy it.",
+  tag: "Our Partners",
+  heading: "Certified Technology Alliances",
+  highlightLast: 2,
+  subhead: "Technology partners whose solutions have proven themselves in real deployments and continue to earn our trust.",
  };
  export const logoData =[
  {  src: "/assets/images/home/partners/client01.svg", alt: "Sophos MSP Partner", width: 88, height: 80 }, 
@@ -277,97 +282,120 @@ export const partnersData = {
   export const ctabannermData = {
     backgroundImage: "/assets/images/itservice/ctabanner.jpeg",
   mobbanner: "/assets/images/itservice/mobctabanner.jpg",
-  tag: "Get expert recommendations",
-  heading: "Not Sure Which IT Service Fits \nYour Business? ",
-  highlightLast: 8,
-  description:"Tell us your requirements and get expert recommendations for the right solution within minutes.",
+  tag: "Get in Touch",
+  heading: "Need Help Choosing \nthe Right IT Service?",
+  highlightLast: 4,
+  description:"Tell us your requirements and get expert recommendations for the right solution.",
   cta: "Talk to an <uppercase>IT</uppercase> Consultant",
   ctaHref: "/contact-it-services-dubai?source=it-services-dubai",
 };
 // Industries section for this page only: the "Your Industry" card links to the contact page with this page as source
+// Card text for this page only (other pages keep the shared text)
+const industryText: Record<string, string> = {
+  "Government & Public Sector": "Secure systems aligned with UAE regulations.",
+  Healthcare: "Dependable clinical networks, with patient data kept in the UAE.",
+  Education: "Campus Wi-Fi ready for heavy use, plus managed staff and student devices.",
+  Hospitality: "Reliable guest Wi-Fi and SIRA-compliant CCTV for Dubai hotels and resorts.",
+  Retail: "Connected branches and secure checkout systems that keep stores trading.",
+  Logistics: "Round-the-clock network uptime for warehouses and operations centers.",
+  Industrial: "Durable infrastructure linking plant-floor systems safely with corporate IT.",
+  "Your Industry": "Don't see your sector? Tell us about your setup and we will advise on the right support.",
+};
 export const industriesData = {
   ...IndustriesHeaderData,
-  data: IndustriesHeaderData.data.map((item) =>
-    item.title === "Your Industry" ? { ...item, href: "/contact-it-services-dubai?source=it-services-dubai" } : item,
-  ),
+  heading: "IT Expertise Matched \n{{to Your Sector}}",
+  highlightLast: 3,
+  subhead: "Compliance rules and operational demands differ from one sector to the next, and GS IT engineers bring hands-on experience across the UAE's key industries.",
+  data: IndustriesHeaderData.data.map((item) => {
+    const withText = industryText[item.title] ? { ...item, description: industryText[item.title] } : item;
+    return item.title === "Your Industry" ? { ...withText, href: "/contact-it-services-dubai?source=it-services-dubai" } : withText;
+  }),
+};
+// Reviews heading for this page only (the reviews themselves are shared)
+export const testimonialsHeader = {
+  tag: "Client Reviews",
+  heading: "What UAE Businesses \nSay About GS IT",
+  highlightLast: 4,
 };
 export const faqHeaderData = {
-  tag: "QUESTIONS WE GET ASKED",
-  heading: "Frequently Asked Questions",
-  highlightLast:3,
- faqData : [
-  {
-    question: "What are IT services?",
-    answer: "IT services are the support, maintenance, management and project work that keep a company's computers, servers, networks, cloud platforms and security running. At GS IT, they include managed IT, IT AMC, on-call and 24/7 support, NOC monitoring, IT outsourcing, resident engineers, new office IT setup, IT relocation and IT consulting for businesses in Dubai and across the UAE, with response times written into an SLA.",
-  },
-  {
-    question: " What is the difference between Managed IT Services and an IT AMC?",
-    answer: 'A Managed IT Service is a fully outsourced partnership where GS IT proactively monitors, manages, and operates your entire IT environment. An IT AMC (Annual Maintenance Contract) is a structured fixed-fee support agreement focused on maintenance, troubleshooting, and SLA-backed response for a defined set of devices. Both include dedicated engineers and predictable monthly pricing.',
-    links: [
-      { text: "Managed IT Service", href: "/managed-it-services-dubai" },
-      { text: "IT AMC", href: "/it-amc-dubai" },
-    ],
-  },
-  {
-    question: "How quickly can GS IT respond to an IT issue?",
-    answer: 'For critical issues with complete business outage or security incidents, we provide a 0 to 2 minute remote response with immediate escalation to a senior engineer and priority onsite dispatch. High-priority issues (server or network down) receive a 0 to 5 minute remote response and 30 min to 1 hour onsite dispatch. All response times are written into your SLA, not verbal commitments.',
-  },
-  {
-    question: " Do you subcontract any IT work to third parties?",
-    answer: 'No. All services are delivered by our in-house team of 150+ certified engineers based in Dubai. We never subcontract; you always have a single point of accountability with a consistent team that knows your environment and history.',
-  },
-  {
-    question: "Can GS IT manage IT, CCTV, AV, and cloud all under one contract?",
-    answer: 'Yes, this is our core differentiator. GS IT covers Core IT Infrastructure, ELV & Physical Security (CCTV, access control, biometrics), AV & Meeting Room Systems, and Managed Cloud Platforms, all under a single contract, one SLA, and one invoice. This eliminates vendor fragmentation entirely.',
-    links: [
-      { text: "ELV & Physical Security", href: "/elv-company-in-dubai" },
-      { text: "AV & Meeting Room Systems", href: "/audio-video-solutions" },
-      { text: "Managed Cloud Platforms", href: "/cloud-and-ai-solutions" },
-    ],
-  },
-  {
-    question: " How much do IT services cost in Dubai?",
-    answer: 'IT AMC plans start from AED 1,300/month for small teams (5 to 15 users), AED 1,600/month for growing businesses (15 to 40 users), and AED 4,650/month for complex or multi-site environments with 24/7 SLA. Final pricing is scoped after a free device audit based on your user count, SLA tier, compliance needs, and number of locations. All prices exclude 5% UAE VAT.',
-  },
-  {
-    question: " How long does onboarding take?",
-    answer: 'Most clients go from first call to active IT service within 48 hours. The process is: a free 30-minute consultation call → scoped proposal within 24 hours → contract sign and onboarding, with portal access and your dedicated engineer active from day one.',
-  },
-  {
-    question: "What is the use of IT Services?",
-    answer: "IT services map, manage, and secure a company's technology infrastructure, including cloud solutions, cybersecurity, and data management, to enhance productivity, enable digital transformation, and ensure business continuity. They provide expert support for daily operations like troubleshooting and support long-term growth through planned upgrades and infrastructure management.",
-  },
-  {
-    question: "How do I choose an IT provider?",
-    answer: 'Choosing an IT provider involves assessing their security standards, proactive 24/7 monitoring, industry experience, and scalability. Define your specific needs (e.g., cloud, security, helpdesk) and prioritize providers offering clear Service Level Agreements (SLAs), good communication, and positive references. Evaluate providers based on value rather than just cost to ensure long-term, strategic partnership.',
-  },
-  {
-    question: "Do you offer IT services for small businesses and SMEs?",
-    answer: 'Yes, we specialize in IT services for small businesses and SMEs that need reliable support without the cost of a full in-house IT department. Our services include remote support, network management, cybersecurity protection, cloud solutions, and ongoing IT service management. We design scalable solutions that grow with your business, making it easier to control costs while maintaining secure and efficient systems.',
-    links: [
-      { text: "remote support", href: "/remote-it-support-dubai" },
-      { text: "cybersecurity protection", href: "/cyber-security-solutions-dubai" },
-    ],
-  },
-  {
-    question: "What is included in a typical IT service contract?",
-    answer: 'A standard IT service contract typically includes help desk support, system monitoring, maintenance, cybersecurity protection, backup management, and regular performance checks. It also defines response times, service coverage, and responsibilities, ensuring clear accountability and predictable support. This structured approach helps businesses maintain stable IT operations while avoiding unexpected downtime and repair costs.',
-    links: [
-      { text: "system monitoring", href: "/24-7-it-monitoring-noc-dubai" },
-    ],
-  },
-]
+  tag: "FAQs",
+  heading: "Questions We Get Asked",
+  highlightLast: 3,
+  faqData: [
+    {
+      question: "What are IT services?",
+      answer: "IT services are the support and management work that keeps a company's devices, networks, and cloud platforms running. Providers usually deliver them under a service level agreement (SLA) and run them through IT service management (ITSM) practices that set priorities and response times.",
+    },
+    {
+      question: "What is the difference between Managed IT Services and an IT AMC?",
+      answer: "A Managed IT Service is a fully outsourced partnership where GS IT proactively monitors, manages, and operates your entire IT environment. An IT AMC (Annual Maintenance Contract) is a structured fixed-fee support agreement focused on maintenance, troubleshooting, and SLA-backed response for a defined set of devices. Both come with predictable monthly pricing, and higher plans add a dedicated engineer.",
+      links: [
+        { text: "Managed IT Service", href: "/managed-it-services-dubai" },
+        { text: "IT AMC", href: "/it-amc-dubai" },
+      ],
+    },
+    {
+      question: "How quickly can GS IT respond to an IT issue?",
+      answer: "GS IT responds remotely within 0 to 10 minutes for all priority levels. Depending on the plan, an engineer is on-site within 1 to 4 hours when a total outage hits a core system, with same-day restoration as the target. Partial outages receive on-site support within 4 to 8 hours. All response times are written into your SLA, not verbal commitments.",
+    },
+    {
+      question: "Do you subcontract any IT work to third parties?",
+      answer: "No. Our in-house team, including 100+ certified engineers in Dubai, delivers your services and gives you a single point of accountability with people who know your environment.",
+    },
+    {
+      question: "Can GS IT manage IT, CCTV, AV, and cloud all under one contract?",
+      answer: "Yes, this is our core differentiator. GS IT is one of the very few UAE providers that covers core IT and managed cloud platforms alongside CCTV, ELV, and AV systems. Everything runs under a single contract with one SLA and one invoice, so there are no separate vendors to coordinate.",
+      links: [
+        { text: "managed cloud platforms", href: "/cloud-and-ai-solutions" },
+        { text: "ELV", href: "/elv-company-in-dubai" },
+        { text: "AV systems", href: "/audio-video-solutions" },
+      ],
+    },
+    {
+      question: "How much do IT services cost in Dubai?",
+      answer: "The cost of IT services in Dubai depends on the service you choose, along with your number of users and locations. Ongoing support such as managed IT, an IT AMC, or on-call coverage is billed at a fixed monthly fee, while projects like a new office setup or IT relocation are quoted once. Pay-per-incident support is also available for occasional needs. We confirm the exact cost after a free review of your setup.",
+    },
+    {
+      question: "How long does onboarding take?",
+      answer: "Onboarding usually takes a few days for support contracts and two to three weeks for full managed IT. A free 30-minute consultation leads to a scoped proposal within 24 hours, and onboarding starts as soon as the contract is signed.",
+    },
+    {
+      question: "What are IT services used for?",
+      answer: "IT services keep a business's technology running and its teams working without interruption. Day to day, they handle troubleshooting and network management, while IT service management supports long-term growth through planned upgrades.",
+    },
+    {
+      question: "How do I choose an IT provider?",
+      answer: "Start by checking whether the provider puts response times and resolution targets in a written SLA. Look for local engineers who can reach your site quickly, along with experience in your industry. Judge each option on long-term value as well as monthly cost.",
+    },
+    {
+      question: "Do you offer IT services for small businesses and SMEs?",
+      answer: "Yes, we support SMEs with 5 to 200 users that need reliable IT support without the cost of a full in-house IT department. Our IT services for small businesses include remote support and network management, along with cybersecurity and cloud solutions. Fixed monthly pricing keeps costs predictable as the business grows. CCTV and AV support can be added to the same contract when needed.",
+      links: [
+        { text: "remote support", href: "/remote-it-support-dubai" },
+        { text: "cybersecurity", href: "/cyber-security-solutions-dubai" },
+      ],
+    },
+    {
+      question: "What is included in a typical IT service contract?",
+      answer: "A typical IT service contract includes help desk support and system monitoring, along with preventive maintenance and backup management. It also sets out response times and coverage hours for each system, giving both sides clear expectations. At GS IT, these terms are written into an SLA before work begins.",
+      links: [{ text: "system monitoring", href: "/24-7-it-monitoring-noc-dubai" }],
+    },
+    {
+      question: "Can GS IT support businesses with multiple offices in the UAE?",
+      answer: "Yes, GS IT supports companies with several offices across the UAE under one contract and consistent standards. Each site follows the same SLA, with local engineers covering visits across locations.",
+    },
+  ],
 };
 export const diffData = {
-  tag: "The GS IT Difference",
-  heading: "From First Call to Live IT \n Service in Just 48 Hours",
-  highlightLast: 5,
-  description: "No lengthy procurement. No complex onboarding. Most clients are fully supported within two business days.",
+  tag: "How It Works",
+  heading: "From First Call to \nActive IT Support",
+  highlightLast: 3,
+  description: "",
   data:[
   {
     "number": "01",
     "title": "Free Consultation",
-    "description": "Call us or send an enquiry. We discuss your setup, team size, and goals. No obligation, no hard sell, no sales pitch.",
+    "description": "Tell us about your setup, team size, and goals in a short call or connect with us through the contact form.",
     "tag": "DAY 1 · 30 MINUTES"
   },
   {
@@ -379,8 +407,8 @@ export const diffData = {
   {
     "number": "03",
     "title": "Go Live",
-    "description": "Sign the contract, onboard your team, and your dedicated engineer begins supporting your business, and your portal access will be ready from day one.",
-    "tag": "ACTIVE WITHIN 48 HOURS"
+    "description": "Sign the contract and we onboard your team, with a dedicated engineer and portal access ready at go-live.",
+    "tag": "Active Within Days"
   }
 ]
 };
