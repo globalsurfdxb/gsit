@@ -12,6 +12,8 @@ interface Props {
   subtitleClass?: string;
   /** lg column split between the stage list and the detail panel */
   gridCols?: string;
+  /** Tag for the checklist label in each stage panel (default h4) */
+  listTitleTag?: "h3" | "h4";
 }
 
 const pad = (n: number) => String(n).padStart(2, "0");
@@ -32,6 +34,7 @@ export default function HowWeWork({
   variant,
   subtitleClass,
   gridCols = "lg:grid-cols-[minmax(0,0.691fr)_minmax(0,1fr)]",
+  listTitleTag: ListTitle = "h4",
 }: Props) {
   // open === null is only possible on mobile (accordion fully collapsed)
   const [open, setOpen] = useState<number | null>(0);
@@ -87,7 +90,7 @@ export default function HowWeWork({
         ))}
       </div>
 
-      <h4 className="mt-6 text-18 font-medium text-paragraph">{labels.list}</h4>
+      <ListTitle className="mt-6 text-18 font-medium text-paragraph">{labels.list}</ListTitle>
       <ul className="mt-4 grid gap-3">
         {s.list.map((li) => (
           <li key={li} className="flex items-start gap-3 text-18 text-paragraph">

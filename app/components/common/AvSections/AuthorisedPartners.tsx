@@ -11,6 +11,7 @@ interface BlogCard {
   rightDescription?: string;
   subhead?: string;
   imageSrc: string;
+  imageAlt?: string; // alt for the header image (default empty: decorative)
 }
 
 interface LogoItem {
@@ -68,7 +69,7 @@ export default function AuthorisedPartners({
             <div className="flex flex-col gap-2 lg:gap-4 py-4 lg:py-6 pl-4 lg:pl-6 max-w-[550px] border-l-2 border-l-primary">
               <Image
                 src={headerData.imageSrc}
-                alt=""
+                alt={headerData.imageAlt ?? ""}
                 width={100}
                 height={50}
                 className="h-[26px] lg:h-[32px] w-auto self-start"
