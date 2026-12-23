@@ -1,14 +1,20 @@
 import { portfolioData, portfolioFormatted } from "@/app/components/common/data";
 // Generated from the Microsoft pages handoff (a131-gsit-microsoft-pages), word for word.
 import type { MicrosoftPageData } from "../types";
+import { SITE, CANONICAL_SITE } from "@/app/components/common/site";
+import { businessRef } from "@/app/components/common/businessSchema";
+
+const URL = `${CANONICAL_SITE}/onedrive-sharepoint-file-migration`;
+// Schema image: the page's mobile banner (980 × 817, read from the file)
+const IMAGE = `${SITE}/assets/images/microsoft/microsoft-migration-mob-banner.jpeg`;
 
 export const page: MicrosoftPageData = {
   slug: "onedrive-sharepoint-file-migration",
   seo: {
-    title: "File Server Migration to SharePoint and OneDrive | GS IT",
+    title: "File Server Migration to SharePoint & OneDrive in Dubai | GS IT",
     description: "File server migration in Dubai to SharePoint and OneDrive, from file shares, NAS, Box, Dropbox or Google Drive, with permissions mapped by GS IT.",
-    ogTitle: "File Server Migration to SharePoint and OneDrive | GS IT",
-    ogDescription: "File server migration in Dubai to SharePoint and OneDrive, from file shares, NAS, Box, Dropbox or Google Drive, with permissions mapped by GS IT.",
+    ogTitle: "Move Your File Server to SharePoint and OneDrive in Dubai",
+    ogDescription: "Scan, design, pilot, migrate, switch: GS IT moves file shares, NAS and cloud storage into SharePoint and OneDrive with permissions mapped and your team working throughout.",
     // Share image: the page's mobile banner
     image: "/assets/images/microsoft/microsoft-migration-mob-banner.jpeg",
     imageWidth: 980,
@@ -16,23 +22,54 @@ export const page: MicrosoftPageData = {
     imageType: "image/jpeg",
     imageAlt: "IT engineer moving files and folders between two monitors during a migration"
   },
+  // Schema from the SEO handoff (IDs on the live domain); the FAQPage questions follow the visible FAQ.
+  // The ProfessionalService block is printed site-wide by the shared layout (common/BusinessJsonLd.tsx); these point at it with businessRef.
   jsonLd: [
     {
       "@context": "https://schema.org",
-      "@type": "Service",
-      name: "File server migration to SharePoint and OneDrive",
-      serviceType: "File server migration to SharePoint and OneDrive",
+      "@type": "WebSite",
+      "@id": `${CANONICAL_SITE}/#website`,
+      url: `${CANONICAL_SITE}/`,
+      name: "GS IT",
+      inLanguage: "en-US",
+      publisher: businessRef
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "@id": `${URL}#webpage`,
+      url: URL,
+      name: "File Server Migration to SharePoint & OneDrive in Dubai | GS IT",
       description: "File server migration in Dubai to SharePoint and OneDrive, from file shares, NAS, Box, Dropbox or Google Drive, with permissions mapped by GS IT.",
-      url: "https://www.gs-it.ae/onedrive-sharepoint-file-migration",
-      areaServed: {
-        "@type": "Country",
-        name: "United Arab Emirates"
-      },
-      provider: {
-        "@type": "Organization",
-        name: "GS IT",
-        url: "https://www.gs-it.ae/"
+      inLanguage: "en-US",
+      isPartOf: { "@id": `${CANONICAL_SITE}/#website` },
+      about: { "@id": `${URL}#service` },
+      breadcrumb: { "@id": `${URL}#breadcrumb` },
+      publisher: businessRef,
+      // The page's mobile banner, at its real size
+      primaryImageOfPage: {
+        "@type": "ImageObject",
+        url: IMAGE,
+        width: 980,
+        height: 817,
+        caption: "IT engineer moving files and folders between two monitors during a migration"
       }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "@id": `${URL}#service`,
+      name: "File Server Migration to SharePoint and OneDrive in Dubai",
+      serviceType: "File server migration to SharePoint and OneDrive",
+      url: URL,
+      description: "GS IT moves company files from file servers, NAS devices, Box, Dropbox, Google Drive, Egnyte and SharePoint Server into SharePoint, OneDrive and Teams. We scan and design the structure, map permissions, and move content in waves with delta syncs so your team keeps working.",
+      provider: businessRef,
+      areaServed: [
+        { "@type": "City", name: "Dubai" },
+        { "@type": "Country", name: "United Arab Emirates" }
+      ],
+      audience: { "@type": "BusinessAudience", audienceType: "Businesses moving file servers and cloud storage to SharePoint and OneDrive" },
+      image: IMAGE
     },
     {
       "@context": "https://schema.org",
@@ -75,7 +112,7 @@ export const page: MicrosoftPageData = {
     tag: "File Server to SharePoint and OneDrive",
     heading: "File server migration to SharePoint\nand OneDrive",
     highlightLast: 2,
-    description: "GS IT moves company files from file servers, NAS devices and cloud storage into SharePoint, OneDrive and Teams. We design where files should live, map the permissions, and move content in waves so your team keeps working.",
+    description: "GS IT moves company files from file servers, NAS devices and cloud storage into SharePoint, OneDrive and Teams for businesses in Dubai and across the UAE. We design where files should live, map the permissions, and move content in waves so your team keeps working.",
     backgroundImage: "/assets/images/microsoft/microsoft-migration-banner.jpeg",
     backgroundImageAlt: "IT engineer moving files and folders between two monitors during a migration",
     mobbanner: "/assets/images/microsoft/microsoft-migration-mob-banner.jpeg",
@@ -97,7 +134,7 @@ export const page: MicrosoftPageData = {
     ],
     points: [
       {
-        value: "Multiple",
+        value: "6",
         desc: "source types supported"
       },
       {
@@ -118,7 +155,7 @@ export const page: MicrosoftPageData = {
         tag: "Supported sources",
         heading: "From any common\nfile storage",
         highlightLast: 2,
-        subhead: "Microsoft Migration Manager and the SharePoint Migration Tool cover the common sources: file shares, Box, Dropbox and Google Drive. We pick the tool for each source.",
+        subhead: "Microsoft Migration Manager and the SharePoint Migration Tool cover the common sources: file shares, Box, Dropbox, Google Drive, Egnyte and SharePoint Server. We pick the tool for each source.",
         data: [
           {
             id: "file-shares",
@@ -133,7 +170,7 @@ export const page: MicrosoftPageData = {
               "NTFS permissions mapped to Microsoft 365 users and groups"
             ],
             licence: {
-              label: "Licensing",
+              label: "Method",
               text: "Moved with Microsoft Migration Manager."
             },
             enquire: {
@@ -154,7 +191,7 @@ export const page: MicrosoftPageData = {
               "Shared folders mapped to SharePoint"
             ],
             licence: {
-              label: "Licensing",
+              label: "Method",
               text: "Moved with Microsoft Migration Manager."
             },
             enquire: {
@@ -167,6 +204,7 @@ export const page: MicrosoftPageData = {
             icon: "<rect x=\"4\" y=\"4\" width=\"16\" height=\"7\" rx=\"1.5\"></rect><rect x=\"4\" y=\"13\" width=\"16\" height=\"7\" rx=\"1.5\"></rect><path d=\"M8 7.5h.01M8 16.5h.01\"></path>",
             kicker: "On-premises",
             title: "SharePoint Server",
+            titleHref: "/sharepoint-migration",
             lead: "Sites, lists and libraries move from SharePoint Server to SharePoint Online.",
             points: [
               "SharePoint Server 2013, 2016 and 2019",
@@ -174,7 +212,7 @@ export const page: MicrosoftPageData = {
               "Classic pages reviewed for modern SharePoint"
             ],
             licence: {
-              label: "Licensing",
+              label: "Method",
               text: "Moved with the SharePoint Migration Tool."
             },
             enquire: {
@@ -195,8 +233,8 @@ export const page: MicrosoftPageData = {
               "Sharing settings agreed with your team"
             ],
             licence: {
-              label: "Licensing",
-              text: "Part of every file migration."
+              label: "Included",
+              text: "In every file migration."
             },
             enquire: {
               text: "Ask about it",
@@ -244,7 +282,7 @@ export const page: MicrosoftPageData = {
         tag: "Good to know",
         heading: "SharePoint limits\nwe plan around",
         highlightLast: 3,
-        subhead: "SharePoint is not a file server. A few limits shape how files should be organised.",
+        subhead: "SharePoint is not a file server. A few limits shape how files should be organized.",
         data: [
           {
             icon: "<path d=\"M7 3h7l5 5v13H7z\"></path><path d=\"M14 3v5h5M10 13h6M10 17h6\"></path>",
@@ -263,8 +301,8 @@ export const page: MicrosoftPageData = {
           },
           {
             icon: "<path d=\"M4 12a8 8 0 1 0 2.3-5.6L4 8.7\"></path><path d=\"M4 4v4.7h4.7\"></path><path d=\"M12 8v4l3 2\"></path>",
-            title: "Delta sync",
-            description: "Changes made during the move are picked up by incremental syncs."
+            title: "Files that cannot move",
+            description: "Some items are skipped or cannot be exported, such as shortcut files in cloud migrations and Dropbox Paper files. Our scan lists them before the move and we agree how to handle each one."
           }
         ]
       }
@@ -320,7 +358,7 @@ export const page: MicrosoftPageData = {
       },
       {
         question: "Will folder permissions be kept?",
-        answer: "Yes. NTFS and cloud sharing permissions are mapped to Microsoft 365 users and groups. We also take the chance to simplify them, setting access at site or library level where possible."
+        answer: "Yes, for most of them. NTFS and cloud sharing permissions are mapped to Microsoft 365 users and groups. SharePoint permissions work differently from file server permissions, so complex cases such as explicit deny rules are reviewed with you. We also take the chance to simplify access, setting it at site or library level where possible."
       },
       {
         question: "Can users keep working during the migration?",
@@ -333,6 +371,14 @@ export const page: MicrosoftPageData = {
       {
         question: "Can you migrate from Box, Dropbox or Google Drive?",
         answer: "Yes. Microsoft Migration Manager moves content from Box, Dropbox, Google Drive and Egnyte into SharePoint and OneDrive, along with file share content."
+      },
+      {
+        question: "How long does a file server migration take?",
+        answer: "It depends on how much data you have, how many files and how fast your connection is. Small migrations can finish in days, while larger ones run in waves over several weeks. After the scan, your plan sets out the timeline and the cut-over date."
+      },
+      {
+        question: "Are there files that cannot be migrated?",
+        answer: "A few. Files with paths over 400 characters need shortening first, shortcut files are skipped in Box, Dropbox, Google Drive and Egnyte migrations, and Dropbox Paper files cannot be exported. Our scan lists these before the move, so nothing is lost silently."
       }
     ]
   },
