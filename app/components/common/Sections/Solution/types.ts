@@ -85,7 +85,7 @@ export interface Choice {
   text?: Rich;
   // label / value lines under a rule; checks: ticked lines; blue: highlighted value (e.g. "Often a fit when")
   rows?: { label: string; text?: string; checks?: string[]; blue?: boolean }[];
-  link?: { text: string; href: string }; // text link with an arrow at the bottom
+  link?: { text: string; href: string; hideUrl?: boolean }; // text link with an arrow at the bottom; hideUrl: same-page "#…" target as a button, no address on hover
   button?: { text: string; href: string }; // outline pill button at the bottom
   dark?: boolean; // navy card
   checks?: Rich[]; // ticked lines under a rule (e.g. sector cards on the SD-WAN page)
@@ -446,6 +446,7 @@ export interface CyberSolutionPage {
     image?: string;
     imageAlt?: string; // optional alt text for that photo; left off, the photo stays decorative (alt="")
     narrowForm?: boolean; // optional: form card at most 542px wide, like the IT AMC page (BaaS)
+    noImage?: boolean; // optional: photo layout on a plain white section, without the photo or its fade; default off
     steps?: { title: string; text: string }[];
     fields?: EnquiryField[]; // more fields after the select, e.g. hosting
     messageLabel?: string;

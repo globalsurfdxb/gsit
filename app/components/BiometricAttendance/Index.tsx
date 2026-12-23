@@ -34,9 +34,10 @@ const Index = () => {
         padding="pt-[332px] pb-4 md:py-[82px]  lg:py-[80px] 2xl:py-[128px]  3xl:py-[130px]"
         descstyle="max-w-[56ch]"
         classpointdes="lg:w-[170px]  2xl:w-[201.25px]"
+        hideSideFade1300
       />
       <TrustedBy TrustedbyData={TrustedbyData} />
-      <BiometricMethods data={methodsData} variant={"subtitle"} />
+      <BiometricMethods id="biometric-methods" data={methodsData} variant={"subtitle"} />
       <Solutions
         data={solutionsData}
         variant={"defaultBorder"}

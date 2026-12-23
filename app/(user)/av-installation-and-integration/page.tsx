@@ -27,17 +27,23 @@ export const metadata: Metadata = {
   title,
   description:
     // "GS IT mounts and installs displays, audio, cameras and control, makes the interior modifications they need, and integrates everything with your network and meeting platform. Every room is tested before handover.",
-    "GS IT provides AV installation and integration in Dubai, including equipment mounting, cabling, system programming, testing and commissioning.",
+    "GS IT provides AV installation and integration in Dubai, including equipment mounting, cabling, system configuration, testing and commissioning.",
+    
   openGraph: {
-      type: "website",
-      siteName: "GS IT",
-      locale: "en_AE",
-      url: URL,
-      title,
-      description: socialDescription,
-      images: [ogImage],
+    type: "website",
+    siteName: "GS IT",
+    locale: "en_AE",
+    url: URL,
+    title,
+    description: socialDescription,
+    images: [ogImage],
   },
-  twitter: { card: "summary_large_image", title, description: socialDescription, images: [ogImage.url] },
+  twitter: {
+    card: "summary_large_image",
+    title,
+    description: socialDescription,
+    images: [ogImage.url],
+  },
 };
 
 // LocalBusiness, Service and FAQPage, as in the SEO handoff. The FAQ comes from the visible FAQ, so the two cannot drift.

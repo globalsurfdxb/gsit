@@ -1,14 +1,21 @@
 // Generated word for word from the design handoff (ai-40-ganesh-gsit-elv-surveillance-handoff/pages/queue-management-system.html).
 import type { ElvPage } from "../types";
-import { SITE } from "@/app/components/common/site";
+import { CANONICAL_SITE, SITE } from "@/app/components/common/site";
 import { portfolioData } from "@/app/components/common/data";
 import { ELV_ROUTES as ROUTES, ROBOTS, callbackFields } from "./shared";
 
-import { BUSINESS_ID } from "@/app/components/common/businessSchema";
+import { businessRef } from "@/app/components/common/businessSchema";
 const IMG = "/assets/images/queue-management-system";
+// Schema IDs and URLs on the live domain
+const LIVE = `${CANONICAL_SITE}/queue-management-system`;
+// Dedicated share image (1200×630 JPEG), also the schema image
+const SHARE_IMAGE = `${SITE}${IMG}/queue-management-system-og.jpg`;
 const TITLE = "Queue Management System Dubai | Ticket Kiosks | GS IT";
 const DESCRIPTION =
   "Queue management systems in Dubai: ticket kiosks, virtual queuing, calling displays & wait-time reports for service centers. Book a site survey with GS IT.";
+const OG_TITLE = "Smarter Customer Queues and Service Counter Management | GS IT";
+const OG_DESCRIPTION =
+  "Manage customer waiting times with ticket kiosks, virtual queuing, calling displays and real-time queue reporting from GS IT in Dubai.";
 const HERO_ALT = "Customers queuing at a reception counter below a ticket calling display";
 const KICKER = "Access & Building Systems";
 
@@ -18,23 +25,25 @@ export const queueManagementSystem: ElvPage = {
     title: TITLE,
     description: DESCRIPTION,
     robots: ROBOTS,
-    ogTitle: TITLE,
-    ogDescription: DESCRIPTION,
+    ogTitle: OG_TITLE,
+    ogDescription: OG_DESCRIPTION,
+    ogUrl: LIVE,
     image: `${IMG}/queue-management-system-og.jpg`,
     imageWidth: 1200,
     imageHeight: 630,
+    imageType: "image/jpeg",
     imageAlt: HERO_ALT,
-    twitterTitle: TITLE,
-    twitterDescription: DESCRIPTION,
+    twitterTitle: OG_TITLE,
+    twitterDescription: OG_DESCRIPTION,
   },
   hero: {
-    tag: "Queue Management Systems · Dubai, UAE · Since 2013",
+    tag: "Queue Management Systems · Dubai, UAE",
     heading: "Queue Management Systems in Dubai\nfor Busy Service Counters",
     highlightLast: 4,
     description: "GS IT deploys queue management systems that issue tickets, call customers and measure waiting times for businesses across the UAE.",
     buttons: [
-      { text: "Book a Site Survey", href: "#quote", outline: false },
-      { text: "View Solutions", href: "#solutions", outline: true },
+      { text: "Book a Site Survey", href: "#quote", outline: false, hideUrl: true },
+      { text: "View Solutions", href: "#solutions", outline: true, hideUrl: true },
     ],
     points: [
       { value: `${portfolioData.years}+`, desc: "Years in UAE IT Deployment" },
@@ -79,11 +88,11 @@ export const queueManagementSystem: ElvPage = {
         tag: "The difference",
         heading: "A Standing Line\nvs a Queue Management System",
         highlightLast: 5,
-        subhead: "A ticket changes where customers wait, who serves them and what you can measure afterwards.",
+        subhead: "A ticket changes where customers wait, who serves them and what you can measure afterward.",
       },
       columns: ["", "Standing line", "Queue management system"],
       rows: [
-        { label: "Order", values: ["First to push forward", "Ticket number, with priority rules you set"] },
+        { label: "Order", values: ["Order managed manually or by arrival time.", "Ticket number, with priority rules you set"] },
         { label: "Routing", values: ["Customer picks a counter", "System sends each ticket to the right service and staff"] },
         { label: "Waiting area", values: ["Customers stand in line", "Customers sit, or wait outside with a phone ticket"] },
         { label: "Wait data", values: ["None", "Issue, call and close time for every ticket"] },
@@ -104,7 +113,7 @@ export const queueManagementSystem: ElvPage = {
         {
           items: [
             { icon: "<path d=\"M3 8a2 2 0 0 0 0 4v0a2 2 0 0 1 0 4v2h18v-2a2 2 0 0 1 0-4v0a2 2 0 0 0 0-4V6H3z\"/><path d=\"M14 6v12\"/>", title: "Ticket Dispensing Kiosks", text: "Touchscreen kiosks print or send a ticket once the customer picks a service in Arabic or English." },
-            { icon: "<rect x=\"3\" y=\"5\" width=\"18\" height=\"14\" rx=\"2\"/><circle cx=\"9\" cy=\"11\" r=\"2.2\"/><path d=\"M5.5 16a3.5 3.5 0 0 1 7 0M14 10h4M14 13h3\"/>", title: "Emirates ID Ticket Issuance", text: "Customers insert their Emirates ID at the kiosk, so the ticket carries their identity to the counter." },
+            { icon: "<rect x=\"3\" y=\"5\" width=\"18\" height=\"14\" rx=\"2\"/><circle cx=\"9\" cy=\"11\" r=\"2.2\"/><path d=\"M5.5 16a3.5 3.5 0 0 1 7 0M14 10h4M14 13h3\"/>", title: "Emirates ID Ticket Issuance", text: "Where identity verification is required, supported kiosks read the Emirates ID and associate the necessary information with the customer's queue record. Public displays use ticket numbers rather than personal identifiers." },
             { icon: "<rect x=\"7\" y=\"2\" width=\"10\" height=\"20\" rx=\"2\"/><path d=\"M11 18h2\"/>", title: "Virtual Queuing by QR & SMS", text: "Customers join the queue from their phone and get an SMS as their turn approaches." },
             { icon: "<rect x=\"3\" y=\"5\" width=\"18\" height=\"16\" rx=\"2\"/><path d=\"M3 10h18M8 3v4M16 3v4M8 14h3\"/>", title: "Appointment Check-In", text: "Booked customers check in on arrival with their reference and get served close to their reserved time." },
             { icon: "<rect x=\"2\" y=\"4\" width=\"20\" height=\"12\" rx=\"1.5\"/><path d=\"M8 20h8M12 16v4M6 8h5M6 11h3M15 8h3v3h-3z\"/>", title: "Calling Displays & Counter Screens", text: "Main screens and counter displays show the ticket and counter number, with Arabic and English voice calls." },
@@ -134,7 +143,7 @@ export const queueManagementSystem: ElvPage = {
         { icon: "<rect x=\"4\" y=\"3\" width=\"16\" height=\"7\" rx=\"1.5\"/><rect x=\"4\" y=\"14\" width=\"16\" height=\"7\" rx=\"1.5\"/><path d=\"M8 6.5h.01M8 17.5h.01\"/>", title: "Local Buffering During Outages", text: "On platforms that support it, kiosks keep issuing tickets when the link to the central server drops." },
         { icon: "<path d=\"M7 3h8l4 4v14H7z\"/><path d=\"M15 3v4h4M13 11v6M10 14l3 3 3-3\"/>", title: "Data Export & API", text: "Queue data exports to Excel or feeds your BI tools through an API, depending on the license." },
       ],
-      cta: { icon: "<circle cx=\"11\" cy=\"11\" r=\"7\"/><path d=\"m20 20-4-4\"/>", title: "See where your queue loses time", link: { text: "Book a waiting-area survey", href: "#quote" } },
+      cta: { icon: "<circle cx=\"11\" cy=\"11\" r=\"7\"/><path d=\"m20 20-4-4\"/>", title: "See where your queue loses time", link: { text: "Book a waiting-area survey", href: "#quote", hideUrl: true } },
     },
     {
       id: "industries",
@@ -165,19 +174,19 @@ export const queueManagementSystem: ElvPage = {
           text: "Registration, pharmacy and consultation rooms call patients by ticket instead of reading names aloud.",
         },
         {
-          image: { src: `${IMG}/qms-ind-telecom-utility-service-centers.webp`, alt: "Customers checking their phones while waiting in a service lobby", width: 1000, height: 704 },
+          image: { src: `${IMG}/qms-ind-telecom-utility-service-centers.webp`, alt: "Business people standing and walking through an office lobby", width: 1000, height: 704 },
           icon: "<rect x=\"7\" y=\"2\" width=\"10\" height=\"20\" rx=\"2\"/><path d=\"M11 18h2\"/>",
           title: "Telecom & Utility Service Centers",
           text: "Bill payment, new connections and complaints are routed to different counters from one kiosk.",
         },
         {
-          image: { src: `${IMG}/qms-ind-driving-schools-training-centers.webp`, alt: "People queuing behind stanchions with Please Queue Here signs", width: 1000, height: 562 },
+          image: { src: `${IMG}/qms-ind-driving-schools-training-centers.webp`, alt: "People waiting in line behind queue barriers outside a building", width: 1000, height: 562 },
           icon: "<path d=\"M5 16l1.5-5h11L19 16\"/><rect x=\"3\" y=\"16\" width=\"18\" height=\"4\" rx=\"1\"/><path d=\"M7 20v1M17 20v1\"/>",
           title: "Driving Schools & Training Centers",
           text: "Registration, payments and test bookings run through one ticket flow during peak intake periods.",
         },
         {
-          image: { src: `${IMG}/qms-ind-retail-after-sales-centers.webp`, alt: "Shoppers with baskets waiting in a store checkout line", width: 1000, height: 563 },
+          image: { src: `${IMG}/qms-ind-retail-after-sales-centers.webp`, alt: "Shoppers with baskets waiting in line at a supermarket", width: 1000, height: 563 },
           icon: "<path d=\"M5 8h14l-1 13H6z\"/><path d=\"M9 8V6a3 3 0 0 1 6 0v2\"/>",
           title: "Retail & After-Sales Centers",
           text: "Collections, returns and service desks call customers in order without a crowd at the desk.",
@@ -205,6 +214,7 @@ export const queueManagementSystem: ElvPage = {
     {
       id: "ac-partners",
       type: "partners",
+      layout: "slider",
       head: {
         tag: "Our partners",
         heading: "Trusted Technology\nAlliances",
@@ -238,7 +248,7 @@ export const queueManagementSystem: ElvPage = {
       highlight: {
         value: `${portfolioData.years}+`,
         title: `${portfolioData.years}+ Years in UAE IT Deployment`,
-        text: "Our team has deployed networks, displays and security systems for UAE businesses since 2013.",
+        text: "Our team has extensive experience deploying networks, displays and security systems for UAE businesses.",
       },
     },
     {
@@ -311,7 +321,7 @@ export const queueManagementSystem: ElvPage = {
         },
         {
           question: "Can a queue management system connect to the government Happiness Meter?",
-          answer: "It can, if the queue platform has a supported integration, and some vendors already link their systems to the Prime Minister’s Office Happiness Meter. We confirm the integration with the platform vendor and your entity’s digital team during design.",
+          answer: "Yes, where the selected queue management platform supports integration with the relevant government customer feedback system, such as Dubai’s Happiness Meter.",
         },
         {
           question: "Does a queue management system replace our appointment booking system?",
@@ -320,10 +330,12 @@ export const queueManagementSystem: ElvPage = {
         {
           question: "Can we reuse our existing TVs & screens?",
           answer: "Most existing TVs can serve as calling displays if they have an HDMI input and the queue platform supports a media player or browser display. Counter displays and ticket printers usually need to be the vendor’s own models. We check each screen’s size against viewing distance during the survey.",
+          links: [{ text: "calling displays", href: "/digital-signage-solutions" }],
         },
         {
           question: "What happens if the server or internet goes down?",
-          answer: "Most on-premise queue systems keep running during an internet outage, because kiosks, displays and counters talk to a local server. Cloud-based systems need local buffering or an on-site controller to keep issuing tickets when the link drops. We plan for this during design and put the server and network switches on a UPS.",
+          answer: "Most on-premise queue systems keep running during an internet outage, because kiosks, displays and counters talk to a local server. Cloud-based systems need local buffering or an on-site controller to keep issuing tickets when the link drops. We plan for this during design and put the server and network switches on a UPS. If the local queue server itself fails, continued operation depends on whether the system has a supported failover controller, redundant server or offline operating mode.",
+          links: [{ text: "network switches", href: "/switching-and-routing-solutions" }],
         },
         {
           question: "Cloud or on-premise queue management: which suits my business?",
@@ -331,11 +343,12 @@ export const queueManagementSystem: ElvPage = {
         },
         {
           question: "Are there accessibility or compliance requirements for queue systems in the UAE?",
-          answer: "Most UAE government service centers expect priority service for People of Determination, and a queue system enforces it through priority tickets and accessible kiosks. Kiosk screen height, bilingual voice calls and large display text all support this. In Dubai, customer happiness centers have their own chapter in SIRA’s Preventive Systems Manual, so we check it for government sites. Where tickets capture Emirates ID data, UAE Federal Decree-Law No. 45 of 2021 on the Protection of Personal Data applies on the mainland.",
+          answer: "Most UAE government service centers expect priority service for People of Determination, and a queue system enforces it through priority tickets and accessible kiosks. Kiosk screen height, bilingual voice calls and large display text all support this. In Dubai, customer happiness centers have their own chapter in SIRA’s Preventive Systems Manual, so we check it for government sites. Where applicable, Emirates ID data collected by queue management systems must be handled in accordance with UAE Federal Decree-Law No. 45 of 2021 and other relevant data protection requirements.",
         },
         {
           question: "Do you support the queue management system after installation?",
           answer: "Yes, GS IT supports queue management systems after handover under an Annual Maintenance Contract (AMC). The AMC covers ticket printer servicing, display and kiosk faults, software updates and changes to services or rules. Thermal paper rolls are consumables and sit outside the AMC unless agreed. Response times are set in the contract.",
+          links: [{ text: "Annual Maintenance Contract (AMC)", href: ROUTES.itAmc }],
         },
       ],
     },
@@ -343,271 +356,79 @@ export const queueManagementSystem: ElvPage = {
   jsonLd: [
     {
       "@context": "https://schema.org",
+      "@type": "WebSite",
+      "@id": `${CANONICAL_SITE}/#website`,
+      url: `${CANONICAL_SITE}/`,
+      name: "GS IT",
+      publisher: businessRef,
+    },
+    {
+      "@context": "https://schema.org",
       "@type": "WebPage",
-      "@id": `${SITE}/queue-management-system#webpage`,
-      url: `${SITE}/queue-management-system`,
-      name: "Queue Management System Dubai | Ticket Kiosks | GS IT",
-      description: "Queue management systems in Dubai: ticket kiosks, virtual queuing, calling displays & wait-time reports for service centers. Book a site survey with GS IT.",
+      "@id": `${LIVE}#webpage`,
+      url: LIVE,
+      name: TITLE,
+      description: DESCRIPTION,
       inLanguage: "en",
-      isPartOf: {
-        "@type": "WebSite",
-        "@id": `${SITE}/#website`,
-        url: `${SITE}/`,
-        name: "GS IT",
-        publisher: {
-          "@id": BUSINESS_ID
-        }
-      },
-      publisher: {
-        "@id": BUSINESS_ID
-      },
-      about: {
-        "@id": `${SITE}/queue-management-system#service`
-      },
-      breadcrumb: {
-        "@id": `${SITE}/queue-management-system#breadcrumb`
-      },
-      mainEntity: {
-        "@id": `${SITE}/queue-management-system#service`
-      },
-      primaryImageOfPage: {
-        "@type": "ImageObject",
-        "@id": `${SITE}/queue-management-system#primaryimage`,
-        url: `${SITE}/assets/images/queue-management-system/queue-management-system-og.jpg`,
-        width: 1200,
-        height: 630,
-        caption: "Customers queuing at a reception counter below a ticket calling display"
-      }
+      isPartOf: { "@id": `${CANONICAL_SITE}/#website` },
+      publisher: businessRef,
+      mainEntity: { "@id": `${LIVE}#service` },
+      breadcrumb: { "@id": `${LIVE}#breadcrumb` },
+      primaryImageOfPage: { "@type": "ImageObject", url: SHARE_IMAGE, width: 1200, height: 630, caption: HERO_ALT },
     },
     {
       "@context": "https://schema.org",
       "@type": "BreadcrumbList",
-      "@id": `${SITE}/queue-management-system#breadcrumb`,
+      "@id": `${LIVE}#breadcrumb`,
       itemListElement: [
-        {
-          "@type": "ListItem",
-          position: 1,
-          name: "Home",
-          item: `${SITE}/`
-        },
-        {
-          "@type": "ListItem",
-          position: 2,
-          name: "ELV Solutions",
-          item: `${SITE}/elv-company-in-dubai`
-        },
-        {
-          "@type": "ListItem",
-          position: 3,
-          name: "Queue Management Systems",
-          item: `${SITE}/queue-management-system`
-        }
-      ]
+        { "@type": "ListItem", position: 1, name: "Home", item: `${CANONICAL_SITE}/` },
+        { "@type": "ListItem", position: 2, name: "ELV Solutions", item: `${CANONICAL_SITE}/elv-company-in-dubai` },
+        { "@type": "ListItem", position: 3, name: "Queue Management Systems", item: LIVE },
+      ],
     },
     {
       "@context": "https://schema.org",
       "@type": "Service",
-      "@id": `${SITE}/queue-management-system#service`,
+      "@id": `${LIVE}#service`,
       name: "Queue Management Systems in Dubai",
-      serviceType: "Queue Management System Design, Installation & Support",
-      description: "GS IT deploys queue management systems that issue tickets, call customers and measure waiting times for businesses across the UAE.",
-      url: `${SITE}/queue-management-system`,
-      image: `${SITE}/assets/images/queue-management-system/queue-management-system-og.jpg`,
-      mainEntityOfPage: {
-        "@id": `${SITE}/queue-management-system#webpage`
-      },
-      provider: {
-        "@id": BUSINESS_ID
-      },
-      areaServed: {
-        "@type": "Country",
-        name: "United Arab Emirates"
-      },
+      serviceType: "Queue Management System Design, Installation and Support",
+      description:
+        "GS IT designs, installs and supports queue management systems including ticket dispensing kiosks, virtual queuing, calling displays, appointment check-in, customer feedback and centralized queue reporting for businesses across the UAE.",
+      url: LIVE,
+      image: SHARE_IMAGE,
+      provider: businessRef,
+      mainEntityOfPage: { "@id": `${LIVE}#webpage` },
+      areaServed: [
+        { "@type": "City", name: "Dubai" },
+        { "@type": "Country", name: "United Arab Emirates" },
+      ],
       isRelatedTo: [
-        {
-          "@type": "Service",
-          name: "Visitor Management Systems",
-          url: `${SITE}/visitor-management-system`
-        },
-        {
-          "@type": "Service",
-          name: "Access Control Systems",
-          url: `${SITE}/access-control-systems`
-        },
-        {
-          "@type": "Service",
-          name: "Biometric Attendance System",
-          url: `${SITE}/biometric-attendance-solutions-dubai`
-        }
+        { "@type": "Service", name: "Visitor Management Systems", url: `${CANONICAL_SITE}/visitor-management-system` },
+        { "@type": "Service", name: "Access Control Systems", url: `${CANONICAL_SITE}/access-control-systems` },
+        { "@type": "Service", name: "Biometric Attendance Solutions", url: `${CANONICAL_SITE}/biometric-attendance-solutions-dubai` },
       ],
       hasOfferCatalog: {
         "@type": "OfferCatalog",
         name: "Queue Management Solutions for UAE Service Centers",
         itemListElement: [
-          {
-            "@type": "Offer",
-            itemOffered: {
-              "@type": "Service",
-              name: "Ticket Dispensing Kiosks",
-              description: "Touchscreen kiosks print or send a ticket once the customer picks a service in Arabic or English."
-            }
-          },
-          {
-            "@type": "Offer",
-            itemOffered: {
-              "@type": "Service",
-              name: "Emirates ID Ticket Issuance",
-              description: "Customers insert their Emirates ID at the kiosk, so the ticket carries their identity to the counter."
-            }
-          },
-          {
-            "@type": "Offer",
-            itemOffered: {
-              "@type": "Service",
-              name: "Virtual Queuing by QR & SMS",
-              description: "Customers join the queue from their phone and get an SMS as their turn approaches."
-            }
-          },
-          {
-            "@type": "Offer",
-            itemOffered: {
-              "@type": "Service",
-              name: "Appointment Check-In",
-              description: "Booked customers check in on arrival with their reference and get served close to their reserved time."
-            }
-          },
-          {
-            "@type": "Offer",
-            itemOffered: {
-              "@type": "Service",
-              name: "Calling Displays & Counter Screens",
-              description: "Main screens and counter displays show the ticket and counter number, with Arabic and English voice calls."
-            }
-          },
-          {
-            "@type": "Offer",
-            itemOffered: {
-              "@type": "Service",
-              name: "Service-Based Routing",
-              description: "Tickets go to staff trained for that service, so complex cases don't hold up quick ones."
-            }
-          },
-          {
-            "@type": "Offer",
-            itemOffered: {
-              "@type": "Service",
-              name: "Customer Feedback Units",
-              description: "Rating pads at the counter collect a score straight after service, linked to the ticket."
-            }
-          },
-          {
-            "@type": "Offer",
-            itemOffered: {
-              "@type": "Service",
-              name: "Central Monitoring Dashboard",
-              description: "Managers see live waiting counts and service times for every branch on one control room screen."
-            }
-          },
-          {
-            "@type": "Offer",
-            itemOffered: {
-              "@type": "Service",
-              name: "Waiting-Area Signage",
-              description: "Screens show queue status next to announcements, service requirements and document checklists."
-            }
-          }
-        ]
-      }
+          "Ticket Dispensing Kiosks",
+          "Emirates ID Ticket Issuance",
+          "Virtual Queuing by QR & SMS",
+          "Appointment Check-In",
+          "Calling Displays & Counter Screens",
+          "Service-Based Routing",
+          "Customer Feedback Units",
+          "Central Monitoring Dashboard",
+          "Waiting-Area Signage",
+        ].map((name) => ({ "@type": "Offer", itemOffered: { "@type": "Service", name } })),
+      },
     },
     {
       "@context": "https://schema.org",
       "@type": "FAQPage",
-      "@id": `${SITE}/queue-management-system#faq`,
-      isPartOf: {
-        "@id": `${SITE}/queue-management-system#webpage`
-      },
-      mainEntity: [
-        {
-          "@type": "Question",
-          name: "How much does a queue management system cost in Dubai?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Most of the cost of a queue management system comes from the number of kiosks, counters and display screens, plus the software license. Integrations with appointment booking, Emirates ID readers or a feedback platform add to it. Cabling in a live service hall can also cost more when the work must run after hours. GS IT quotes after a waiting-area survey, once services and counters are mapped."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "How long does a queue management installation take?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Most single-branch queue management installations go live on a timeline confirmed at design approval, depending on kiosk lead times and how many services need configuring. Multi-branch rollouts usually start with one pilot branch, then move branch by branch."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "Can customers join the queue from their phone?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Yes, most queue management systems let customers take a ticket by scanning a QR code or opening a web link, then send an SMS as their turn approaches. SMS alerts need a registered sender ID through a UAE SMS provider. Phone tickets work best when the system shows an estimated wait, so customers return on time."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "Can a queue management system connect to the government Happiness Meter?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "It can, if the queue platform has a supported integration, and some vendors already link their systems to the Prime Minister’s Office Happiness Meter. We confirm the integration with the platform vendor and your entity’s digital team during design."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "Does a queue management system replace our appointment booking system?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "No, a queue management system usually works alongside your appointment booking system rather than replacing it. Booked customers check in at the kiosk with their reference and join the queue close to their slot. If you have no booking tool, many queue platforms include a basic appointment module."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "Can we reuse our existing TVs & screens?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Most existing TVs can serve as calling displays if they have an HDMI input and the queue platform supports a media player or browser display. Counter displays and ticket printers usually need to be the vendor’s own models. We check each screen’s size against viewing distance during the survey."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "What happens if the server or internet goes down?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Most on-premise queue systems keep running during an internet outage, because kiosks, displays and counters talk to a local server. Cloud-based systems need local buffering or an on-site controller to keep issuing tickets when the link drops. We plan for this during design and put the server and network switches on a UPS."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "Cloud or on-premise queue management: which suits my business?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "On-premise queue management suits single large sites and entities that must keep data on their own servers. Cloud suits multi-branch networks that want one dashboard without a server at every site, but each branch then needs a stable internet link. If tickets carry Emirates ID details, we check the provider’s hosting region against your data rules."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "Are there accessibility or compliance requirements for queue systems in the UAE?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Most UAE government service centers expect priority service for People of Determination, and a queue system enforces it through priority tickets and accessible kiosks. Kiosk screen height, bilingual voice calls and large display text all support this. In Dubai, customer happiness centers have their own chapter in SIRA’s Preventive Systems Manual, so we check it for government sites. Where tickets capture Emirates ID data, UAE Federal Decree-Law No. 45 of 2021 on the Protection of Personal Data applies on the mainland."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "Do you support the queue management system after installation?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Yes, GS IT supports queue management systems after handover under an Annual Maintenance Contract (AMC). The AMC covers ticket printer servicing, display and kiosk faults, software updates and changes to services or rules. Thermal paper rolls are consumables and sit outside the AMC unless agreed. Response times are set in the contract."
-          }
-        }
-      ]
-    }
+      "@id": `${LIVE}#faq`,
+      isPartOf: { "@id": `${LIVE}#webpage` },
+      // mainEntity: built from the visible FAQ (elvJsonLd), all 10 questions
+    },
   ],
 };

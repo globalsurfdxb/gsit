@@ -230,6 +230,7 @@ export default function PricingGrid({
             icon={"/assets/images/icons/fullarrow.svg"}
             text={banner.buttonText}
             className="!mt-4"
+            hideUrl
           />
           {/* <Link
             href={banner.buttonHref}

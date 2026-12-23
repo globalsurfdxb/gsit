@@ -93,7 +93,7 @@ export default function EnquiryTabs({
 
   // With noDefaultTab and nothing picked yet, the first tab's title and texts stand in
   const current = data.tabs.find((t) => t.value === tab) ?? data.tabs[0];
-  const photo = !!data.image; // background-photo layout
+  const photo = !!data.image || !!data.noImage; // background-photo layout (noImage: same layout on plain white, no photo)
   const labelCls = `${LABEL} ${data.paragraphLabels ? "text-paragraph" : "text-[#111]"}`; // field labels (opt-in #525252)
   // A step is plain text, or a title with its text under it
   const stepText = (step: EnquiryTabsData["steps"][number], titleCls = "") =>
@@ -346,7 +346,7 @@ export default function EnquiryTabs({
       aria-labelledby={`${id}-heading`}
       className={`scroll-mt-8 rounded-2xl py-82 ${dark ? `${dark.bg ?? "bg-[#000c27]"} text-white` : "bg-white"} ${photo ? "relative isolate overflow-clip" : ""}`}
     >
-      {photo && (
+      {photo && !data.noImage && (
         <>
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src={data.image} alt={data.imageAlt ?? ""} aria-hidden={data.imageAlt ? undefined : "true"} loading="lazy" className="absolute inset-0 -z-10 hidden h-full w-full object-cover lg:block" />
@@ -541,7 +541,11 @@ export default function EnquiryTabs({
         {/* Form card */}
         <div
           className={`rounded-2xl p-4.5 sm:p-7 lg:p-8 ${
-            photo ? `border border-white/70 ${dark ? "bg-white/80" : "bg-gray-100/80 lg:bg-white/80"} backdrop-blur-md` : "border border-[#ebf2fd] bg-[#f6fbff]"
+            photo && data.noImage
+              ? "border border-[#e8ecf4] bg-[#f8f9fd]" // no photo behind it: a light grey card on the white section
+              : photo
+              ? `border border-white/70 ${dark ? "bg-white/80" : "bg-gray-100/80 lg:bg-white/80"} backdrop-blur-md`
+              : "border border-[#ebf2fd] bg-[#f6fbff]"
           }  `}
         >
           {status === "done" ? (

@@ -1,32 +1,52 @@
 import { portfolioData, portfolioFormatted } from "@/app/components/common/data";
 // Generated from the Microsoft pages handoff (a131-gsit-microsoft-pages), word for word.
 import type { MicrosoftPageData } from "../types";
+import { CANONICAL_SITE } from "@/app/components/common/site";
+import { businessRef } from "@/app/components/common/businessSchema";
+
+// Schema IDs and URLs on the live domain
+const URL = `${CANONICAL_SITE}/microsoft-365`;
+const offer = (name: string, description: string, id: string) => ({
+  "@type": "Offer",
+  itemOffered: { "@type": "Service", name, description, url: `${URL}#${id}` }
+});
 
 export const page: MicrosoftPageData = {
   slug: "microsoft-365",
   seo: {
-    title: "Microsoft 365 in Dubai | Plans, Licensing and Setup | GS IT",
-    description: `Microsoft 365 Business, Enterprise and Frontline plans in Dubai, with licensing, migration and support from GS IT, trusted by ${portfolioFormatted.clients}+ UAE businesses.`,
-    ogTitle: "Microsoft 365 in Dubai | GS IT",
-    ogDescription: `Microsoft 365 Business, Enterprise and Frontline plans in Dubai, with licensing, migration and support from GS IT, trusted by ${portfolioFormatted.clients}+ UAE businesses.`,
-    // Share image: the page's mobile banner
+    title: "Microsoft 365 in Dubai | Licensing, Setup & Support | GS IT",
+    description: "Microsoft 365 is a complete solution that creates a seamless work environment, accessible anytime and on any device. Get free expert consulting in Dubai.",
+    ogTitle: "Microsoft 365 for Dubai Businesses, Licensed by GS IT",
+    ogDescription: "Match each user to the right Microsoft 365 plan. GS IT licenses, sets up and supports Business, Enterprise and Frontline for teams across the UAE.",
+    // Share image: app/(user)/microsoft-365/page.tsx takes it from the banner (mobile banner, real size and type, banner alt)
     image: "/assets/images/microsoft/microsoft-365-mob-banner.jpeg",
     imageWidth: 980,
     imageHeight: 817,
     imageType: "image/jpeg",
     imageAlt: "Three colleagues working together on Microsoft 365 at a laptop and monitor"
   },
+  // Schema from the SEO handoff, each block printed as its own script by app/(user)/microsoft-365/page.tsx.
+  // The ProfessionalService block is printed site-wide by the shared layout (common/BusinessJsonLd.tsx); these point at it with businessRef.
+  // primaryImageOfPage and the Service image are set from the banner in page.tsx.
   jsonLd: [
     {
       "@context": "https://schema.org",
       "@type": "CollectionPage",
-      name: "Microsoft 365 plans in Dubai",
-      url: "https://www.gs-it.ae/microsoft-365",
+      "@id": `${URL}#webpage`,
+      url: URL,
+      name: "Microsoft 365 in Dubai | Licensing, Setup & Support | GS IT",
+      description: "Microsoft 365 (formerly Office 365) licensing in Dubai: the right plan for each user, tenant setup and ongoing support from GS IT. Get a quote.",
+      inLanguage: "en-US",
       isPartOf: {
         "@type": "WebSite",
+        "@id": `${CANONICAL_SITE}/#website`,
+        url: `${CANONICAL_SITE}/`,
         name: "GS IT",
-        url: "https://www.gs-it.ae/"
+        publisher: businessRef
       },
+      about: { "@id": `${URL}#service` },
+      breadcrumb: { "@id": `${URL}#breadcrumb` },
+      publisher: businessRef,
       mainEntity: {
         "@type": "ItemList",
         itemListElement: [
@@ -83,11 +103,46 @@ export const page: MicrosoftPageData = {
     },
     {
       "@context": "https://schema.org",
-      "@type": "FAQPage"
+      "@type": "Service",
+      "@id": `${URL}#service`,
+      name: "Microsoft 365 Licensing and Support in Dubai",
+      serviceType: "Microsoft 365 licensing, setup and support",
+      category: "Microsoft 365 licensing",
+      url: URL,
+      description: "Business, enterprise and frontline Microsoft 365 plans for UAE teams, matched to how each person works. GS IT licenses them, moves your mail and files across, and supports your users after go-live.",
+      provider: businessRef,
+      areaServed: [
+        { "@type": "City", name: "Dubai" },
+        { "@type": "Country", name: "United Arab Emirates" }
+      ],
+      audience: { "@type": "BusinessAudience", audienceType: "UAE businesses adopting or renewing Microsoft 365" },
+      hasOfferCatalog: {
+        "@type": "OfferCatalog",
+        name: "Every Current Plan, from One Partner",
+        itemListElement: [
+          offer("Microsoft 365 Business Basic", "Business email, Teams and cloud storage with web and mobile Office apps, for staff who work mainly in the browser.", "business-basic"),
+          offer("Microsoft 365 Business Standard", "Everything in Business Basic, plus the full desktop Office apps on every device your team uses.", "business-standard"),
+          offer("Microsoft 365 Business Premium", "Everything in Business Standard, plus the security and device management a business needs once staff work outside the office.", "business-premium"),
+          offer("Microsoft 365 Copilot for business plans", "Copilot inside the apps your team already uses, at a price built for companies under 300 users.", "copilot-business"),
+          offer("Microsoft 365 E3 and E5", "Enterprise plans for organizations over 300 users, or smaller teams with heavier compliance needs.", "e3-e5"),
+          offer("Microsoft 365 E7", "Microsoft's top suite for companies rolling out AI across the business.", "e7"),
+          offer("Microsoft 365 F1 and F3", "Lower-cost plans for shift, retail, site and field staff who share devices or work from a phone.", "frontline"),
+          offer("Standalone apps and add-ons", "Single products for users who need one tool, not a full suite.", "add-ons")
+        ]
+      }
+    },
+    {
+      // Questions and answers follow the visible FAQ (withVisibleFaq)
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "@id": `${URL}#faq`,
+      url: URL,
+      isPartOf: { "@id": `${URL}#webpage` }
     },
     {
       "@context": "https://schema.org",
       "@type": "BreadcrumbList",
+      "@id": `${URL}#breadcrumb`,
       itemListElement: [
         {
           "@type": "ListItem",
@@ -106,9 +161,10 @@ export const page: MicrosoftPageData = {
   ],
   heroPhoto: true, // full-width photo banner (was a framed product shot)
   heroOverlay: true, // white fade on the left, behind the copy
+  heroTabletOverlay: true, // tablets: white fade behind the copy, so the text does not run over the people
   hero: {
     tag: "Microsoft 365 Products & Licensing",
-    heading: "Microsoft 365 in Dubai\nplans, licensing and setup",
+    heading: "Microsoft 365 in Dubai:\nplans, licensing and setup",
     highlightLast: 4,
     description: "Business, enterprise and frontline Microsoft 365 plans for UAE teams, matched to how each person works. GS IT licenses them, moves your mail and files across, and supports your users after go-live.",
     backgroundImage: "/assets/images/microsoft/microsoft-365-banner.jpeg",
@@ -120,20 +176,24 @@ export const page: MicrosoftPageData = {
         icon: "ArrowDown",
         bgButton: "bg-primary",
         dark: true,
-        href: "#plans"
+        href: "#plans",
+
+        hideUrl: true
       },
       {
         text: "Get a quote",
         icon: "",
         bgButton: "bg-white",
         dark: false,
-        href: "#enq=quote&src=Hero%3A+Get+a+quote"
+        href: "#enq=quote&src=Hero%3A+Get+a+quote",
+
+        hideUrl: true
       }
     ],
     points: [
       {
         value: "Up to 300",
-        desc: "users on each Business plan"
+        desc: "users in total across Business plans"
       },
       {
         value: "1 TB",
@@ -159,6 +219,7 @@ export const page: MicrosoftPageData = {
             big: "Per user",
             title: "Pay for how each person works",
             dim: "Plans mix in one tenant",
+            dimAsText: true, // h3 holds the title only; the dim line sits under it as plain text
             text: [
               "A finance manager, a sales rep and a warehouse supervisor rarely need the same plan. Assign each user the plan that fits, and stop paying for features nobody opens."
             ]
@@ -167,6 +228,7 @@ export const page: MicrosoftPageData = {
             variant: "light",
             title: "Security that comes with the plan",
             dim: "Business Premium, E3, E5",
+            dimAsText: true,
             text: [
               "Phishing protection, device management and conditional sign-in come inside the higher plans. Switched on and tuned, they can replace separate antivirus, device management and email filtering tools."
             ]
@@ -175,6 +237,7 @@ export const page: MicrosoftPageData = {
             variant: "dark",
             title: "AI when you are ready",
             dim: "Copilot Chat and Microsoft 365 Copilot",
+            dimAsText: true,
             text: [
               "Every user gets Copilot Chat for secure AI chat at work.",
               "Add Microsoft 365 Copilot for the teams that will use it most, and expand once the results are clear."
@@ -203,7 +266,7 @@ export const page: MicrosoftPageData = {
           {
             kicker: "Under 300 users",
             title: "Hybrid and mobile teams",
-            text: "Staff on laptops and phones at home, on site or travelling, handling client data.",
+            text: "Staff on laptops and phones at home, on site or traveling, handling client data.",
             points: [
               "Business Premium",
               "Add Copilot for heavy users"
@@ -250,7 +313,9 @@ export const page: MicrosoftPageData = {
             },
             enquire: {
               text: "Ask about it",
-              href: "#enq=quote&model=Microsoft+365+Business+Basic&src=Product%3A+Microsoft+365+Business+Basic"
+              href: "#enq=quote&model=Microsoft+365+Business+Basic&src=Product%3A+Microsoft+365+Business+Basic",
+
+              hideUrl: true
             }
           },
           {
@@ -272,7 +337,9 @@ export const page: MicrosoftPageData = {
             },
             enquire: {
               text: "Ask about it",
-              href: "#enq=quote&model=Microsoft+365+Business+Standard&src=Product%3A+Microsoft+365+Business+Standard"
+              href: "#enq=quote&model=Microsoft+365+Business+Standard&src=Product%3A+Microsoft+365+Business+Standard",
+
+              hideUrl: true
             }
           },
           {
@@ -284,7 +351,7 @@ export const page: MicrosoftPageData = {
             points: [
               "Microsoft Defender for Business on laptops and phones",
               "Defender for Office 365 Plan 1 against phishing and unsafe links",
-              "Intune to enrol, configure and wipe company devices",
+              "Intune to enroll, configure and wipe company devices",
               "Entra ID P1 with Conditional Access and MFA",
               "Purview Information Protection sensitivity labels",
               "Also sold as Business Premium with Copilot"
@@ -295,7 +362,9 @@ export const page: MicrosoftPageData = {
             },
             enquire: {
               text: "Ask about it",
-              href: "#enq=quote&model=Microsoft+365+Business+Premium&src=Product%3A+Microsoft+365+Business+Premium"
+              href: "#enq=quote&model=Microsoft+365+Business+Premium&src=Product%3A+Microsoft+365+Business+Premium",
+
+              hideUrl: true
             }
           },
           {
@@ -307,13 +376,13 @@ export const page: MicrosoftPageData = {
             points: [
               "Copilot in Word, Excel, PowerPoint, Outlook and Teams",
               "Works from your mail, files and meetings, within each user's existing permissions",
-              "Business Standard with Copilot or Business Premium with Copilot as one licence",
+              "Business Standard with Copilot or Business Premium with Copilot as one license",
               "Copilot Business as an add-on to Basic, Standard or Premium",
               "Up to 300 Copilot seats per tenant"
             ],
             licence: {
               label: "Licensing",
-              text: "Per user. Larger organisations use Microsoft 365 Copilot."
+              text: "Per user. Larger organizations use Microsoft 365 Copilot."
             },
             link: {
               text: "Learn more",
@@ -321,7 +390,9 @@ export const page: MicrosoftPageData = {
             },
             enquire: {
               text: "Ask about it",
-              href: "#enq=quote&model=Microsoft+365+Copilot&src=Product%3A+Microsoft+365+Copilot+for+business+plans"
+              href: "#enq=quote&model=Microsoft+365+Copilot&src=Product%3A+Microsoft+365+Copilot+for+business+plans",
+
+              hideUrl: true
             }
           },
           {
@@ -329,7 +400,7 @@ export const page: MicrosoftPageData = {
             icon: "<circle cx=\"9\" cy=\"8\" r=\"3.2\"></circle><circle cx=\"17\" cy=\"9.5\" r=\"2.5\"></circle><path d=\"M3 20c.6-3.3 2.9-5 6-5s5.4 1.7 6 5M15 15.3c2.6-.3 4.6 1.2 5.2 4.7\"></path>",
             kicker: "Enterprise",
             title: "Microsoft 365 E3 and E5",
-            lead: "Enterprise plans for organisations over 300 users, or smaller teams with heavier compliance needs.",
+            lead: "Enterprise plans for organizations over 300 users, or smaller teams with heavier compliance needs.",
             points: [
               "E3: desktop apps, Intune, Entra ID P1, Defender for Endpoint P1 and Defender for Office 365 P1",
               "E3 now includes select Intune Suite capabilities, such as Remote Help",
@@ -343,7 +414,9 @@ export const page: MicrosoftPageData = {
             },
             enquire: {
               text: "Ask about it",
-              href: "#enq=quote&model=Microsoft+365+E3+or+E5&src=Product%3A+Microsoft+365+E3+and+E5"
+              href: "#enq=quote&model=Microsoft+365+E3+or+E5&src=Product%3A+Microsoft+365+E3+and+E5",
+
+              hideUrl: true
             }
           },
           {
@@ -364,7 +437,9 @@ export const page: MicrosoftPageData = {
             },
             enquire: {
               text: "Ask about it",
-              href: "#enq=quote&model=Microsoft+365+E7&src=Product%3A+Microsoft+365+E7"
+              href: "#enq=quote&model=Microsoft+365+E7&src=Product%3A+Microsoft+365+E7",
+
+              hideUrl: true
             }
           },
           {
@@ -385,7 +460,9 @@ export const page: MicrosoftPageData = {
             },
             enquire: {
               text: "Ask about it",
-              href: "#enq=quote&model=Microsoft+365+F1+or+F3&src=Product%3A+Microsoft+365+F1+and+F3"
+              href: "#enq=quote&model=Microsoft+365+F1+or+F3&src=Product%3A+Microsoft+365+F1+and+F3",
+
+              hideUrl: true
             }
           },
           {
@@ -407,7 +484,9 @@ export const page: MicrosoftPageData = {
             },
             enquire: {
               text: "Ask about it",
-              href: "#enq=quote&model=Microsoft+365+add-ons&src=Product%3A+Standalone+apps+and+add-ons"
+              href: "#enq=quote&model=Microsoft+365+add-ons&src=Product%3A+Standalone+apps+and+add-ons",
+
+              hideUrl: true
             }
           }
         ],
@@ -431,7 +510,9 @@ export const page: MicrosoftPageData = {
             icon: "",
             bgButton: "bg-white",
             dark: false,
-            href: "#enq=quote&src=Plans%3A+Get+a+quote"
+            href: "#enq=quote&src=Plans%3A+Get+a+quote",
+
+            hideUrl: true
           }
         ]
       }
@@ -444,7 +525,7 @@ export const page: MicrosoftPageData = {
         highlightLast: 2,
         subhead: "We sync your mail and files in advance, then switch over outside working hours.",
         image: "/assets/images/microsoft/microsoft-365-migration-workspace.webp",
-        alt: "Moving mail and files from another platform to Microsoft 365",
+        alt: "Monitor showing Google Docs, Sheets and Gmail moving to Word, Excel and Outlook in Microsoft 365",
         text: "We move mail, calendars, contacts and files from Google Workspace, Exchange Server and other platforms, and set up the devices and security on the new tenant before cutover. Once files are in, SharePoint consulting gives them a structure your team can find their way around.",
         links: [
           {
@@ -499,7 +580,9 @@ export const page: MicrosoftPageData = {
             icon: "",
             bgButton: "bg-white",
             dark: false,
-            href: "#enq=migrate&src=Migration%3A+Plan+a+migration"
+            href: "#enq=migrate&src=Migration%3A+Plan+a+migration",
+
+            hideUrl: true
           }
         ]
       }
@@ -507,7 +590,7 @@ export const page: MicrosoftPageData = {
     {
       type: "options",
       data: {
-        tag: "Licences and support",
+        tag: "Licenses and support",
         heading: "The right plan per user,\nchecked at every renewal",
         highlightLast: 4,
         subhead: "Microsoft 365 is licensed per user. We size the mix from your headcount and roles, then review it before each renewal so you stop paying for unused seats.",
@@ -525,7 +608,7 @@ export const page: MicrosoftPageData = {
           {
             kicker: "Right-sizing",
             title: "Seats that get used",
-            text: "We compare assigned licences with real sign-ins and remove the ones nobody uses."
+            text: "We compare assigned licenses with real sign-ins and remove the ones nobody uses."
           },
           {
             kicker: "Support",
@@ -540,14 +623,18 @@ export const page: MicrosoftPageData = {
             icon: "ArrowRight",
             bgButton: "bg-primary",
             dark: true,
-            href: "#enq=renewal&src=Licences%3A+Renew+or+add+users"
+            href: "#enq=renewal&src=Licenses%3A+Renew+or+add+users",
+
+            hideUrl: true
           },
           {
             text: "Get a quote",
             icon: "",
             bgButton: "bg-white",
             dark: false,
-            href: "#enq=quote&src=Licences%3A+Get+a+quote"
+            href: "#enq=quote&src=Licenses%3A+Get+a+quote",
+
+            hideUrl: true
           }
         ]
       }
@@ -556,7 +643,7 @@ export const page: MicrosoftPageData = {
       type: "steps",
       data: {
         tag: "How we deliver",
-        heading: "From licence plan\nto a team that is up and running",
+        heading: "From license plan\nto a team that is up and running",
         highlightLast: 8,
         subhead: "Each step ends with something you can check, from the plan to the handover notes.",
         data: [
@@ -570,7 +657,7 @@ export const page: MicrosoftPageData = {
           },
           {
             title: "Set up",
-            text: "Tenant, domains, licences, MFA and device policies."
+            text: "Tenant, domains, licenses, MFA and device policies."
           },
           {
             title: "Migrate",
@@ -578,7 +665,7 @@ export const page: MicrosoftPageData = {
           },
           {
             title: "Support",
-            text: "User help, admin changes and licence reviews after go-live."
+            text: "User help, admin changes and license reviews after go-live."
           }
         ]
       }
@@ -591,15 +678,21 @@ export const page: MicrosoftPageData = {
     faqData: [
       {
         question: "Which Microsoft 365 plan is right for a small business in Dubai?",
-        answer: "For most teams under 300 users, Business Standard covers desktop Office apps, email and Teams. Business Premium adds Defender for Business, Intune and Entra ID P1, so we recommend it when staff use laptops and phones outside the office or handle client data."
+        answer: "For most teams under 300 users, Business Standard covers desktop Office apps, email and Teams. Business Premium adds Defender for Business, Intune and Entra ID P1, so we recommend it when staff use laptops and phones outside the office or handle client data.",
+        links: [
+          { text: "Defender for Business", href: "/microsoft-defender" },
+          { text: "Intune", href: "/microsoft-intune" },
+          { text: "Entra ID P1", href: "/microsoft-entra" }
+        ]
       },
       {
         question: "Can we mix Microsoft 365 plans in one company?",
-        answer: "Yes. Plans are assigned per user, so office staff can have Business Premium while warehouse or shop staff use Frontline F3. Business plans are capped at 300 users each, and enterprise plans can be combined with them in the same tenant."
+        answer: "Yes. Plans are assigned per user, so office staff can have Business Premium while warehouse or shop staff use Frontline F3. Business plans are capped at 300 users in total across Basic, Standard and Premium, and enterprise plans can be combined with them in the same tenant."
       },
       {
         question: "What is the difference between Copilot Chat and Microsoft 365 Copilot?",
-        answer: "Copilot Chat is secure AI chat, included at no extra cost with eligible Microsoft 365 plans. Microsoft 365 Copilot is a paid licence that works inside Word, Excel, PowerPoint, Outlook and Teams, using your own mail, files and meetings, limited to what each user can already open."
+        answer: "Copilot Chat is secure AI chat, included at no extra cost with eligible Microsoft 365 plans. Microsoft 365 Copilot is a paid license that works inside Word, Excel, PowerPoint, Outlook and Teams, using your own mail, files and meetings, limited to what each user can already open.",
+        links: [{ text: "Microsoft 365 Copilot", href: "/microsoft-copilot" }]
       },
       {
         question: "Do we still get Teams with Microsoft 365?",
@@ -611,7 +704,24 @@ export const page: MicrosoftPageData = {
       },
       {
         question: "Is Microsoft 365 priced per user?",
-        answer: "Yes. Microsoft 365 is licensed per user, on annual or monthly terms. We quote against your actual user mix, so you are not paying for premium seats that some staff do not need."
+        answer: "Yes. Microsoft 365 is licensed per user, on annual or monthly terms. We quote against your actual user mix, so you are not paying for premium seats that some staff do not need.",
+        links: [{ text: "annual or monthly terms", href: "/microsoft-365-pricing-plans" }]
+      },
+      {
+        question: "What is Microsoft 365?",
+        answer: "Microsoft 365, formerly Office 365, is Microsoft's subscription for business email, Teams meetings, file storage in OneDrive and SharePoint, and Office apps such as Word, Excel and PowerPoint. Higher plans add security and device management. Each user is licensed individually, so you can mix plans across your team."
+      },
+      {
+        question: "Is my data safe with Microsoft 365?",
+        answer: "Microsoft 365 includes encryption and multi-factor authentication, and Business Premium and enterprise plans add tools such as Defender and Intune to protect mail, devices and files. How well your data is protected depends on how these are set up. GS IT switches on and tunes the protections that come with your plan."
+      },
+      {
+        question: "Which apps are included in Microsoft 365?",
+        answer: "Most plans include Word, Excel, PowerPoint, Outlook, OneNote, OneDrive and SharePoint, plus Planner, Lists, Forms, Bookings and To Do. Teams is included when you choose a version with Teams. Business Standard, Business Premium and the enterprise plans add desktop apps that keep working offline and sync when you reconnect. Power BI Pro comes with E5 and E7 and is an add-on for other plans."
+      },
+      {
+        question: "Is Microsoft 365 available for schools and universities?",
+        answer: "Yes. Microsoft offers separate Education plans, such as A3 and A5, for eligible schools, colleges and universities. They are licensed differently from the business plans on this page, so tell us your staff and student numbers and we will advise on the right option."
       }
     ]
   },
@@ -622,7 +732,7 @@ export const page: MicrosoftPageData = {
     steps: [
       "Tell us your headcount, roles and current email system.",
       "We recommend the plan mix and the migration approach.",
-      "You get a proposal with licences, scope, timeline and quote."
+      "You get a proposal with licenses, scope, timeline and quote."
     ],
     note: "Clicked Ask about it on a plan? The form is already filled in with what you picked.",
     glance: {
@@ -639,10 +749,10 @@ export const page: MicrosoftPageData = {
     tabs: [
       {
         value: "quote",
-        label: "New licences",
+        label: "New licenses",
         title: "Request a Microsoft 365 quote",
-        pickName: "New licences",
-        doneName: "new licences",
+        pickName: "New licenses",
+        doneName: "new licenses",
         modelField: "plan"
       },
       {
@@ -655,7 +765,7 @@ export const page: MicrosoftPageData = {
       {
         value: "renewal",
         label: "Renewal or add users",
-        title: "Renew or change licences",
+        title: "Renew or change licenses",
         pickName: "Renewal or add users",
         doneName: "renewal or add users",
         modelField: "plan"

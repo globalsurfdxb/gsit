@@ -3,6 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import CustomButton from "@/app/components/common/CustomButton";
+import HashButton from "@/app/components/common/HashButton";
 import HeadingTag from "@/app/components/common/Heading/HeadingTag";
 import LucideIcon from "@/app/components/common/LucideIcon";
 import { CheckCircle, DARK, Shell, Squares, TINT } from "@/app/components/common/Sections/Solution/ui";
@@ -191,9 +192,10 @@ export function Features({ s }: { s: Of<"features"> }) {
             </div>
           </li>
         ))}
-        {s.cta && (
-          <li className="flex">
-            <Link href={s.cta.link.href} className={`flex flex-1 flex-col justify-between gap-4 rounded-2xl p-6 ${DARK}`}>
+        {s.cta && (() => {
+          const cls = `flex flex-1 flex-col justify-between gap-4 rounded-2xl p-6 ${DARK}`;
+          const body = (
+            <>
               <div className="flex flex-col gap-4">
                 <Chip icon={s.cta.icon} tone="dark" />
                 <h3 className={`${TITLE} !text-white`}>{s.cta.title}</h3>
@@ -202,9 +204,24 @@ export function Features({ s }: { s: Of<"features"> }) {
                 {s.cta.link.text}
                 <ArrowRight aria-hidden="true" className="size-[18px]" strokeWidth={1.5} />
               </span>
-            </Link>
-          </li>
-        )}
+            </>
+          );
+          // hideUrl on a "#…" target: a button, so no address shows on hover
+          const hide = s.cta.link.hideUrl && s.cta.link.href.startsWith("#");
+          return (
+            <li className="flex">
+              {hide ? (
+                <HashButton href={s.cta.link.href} className={cls}>
+                  {body}
+                </HashButton>
+              ) : (
+                <Link href={s.cta.link.href} className={cls}>
+                  {body}
+                </Link>
+              )}
+            </li>
+          );
+        })()}
       </ul>
     </Shell>
   );

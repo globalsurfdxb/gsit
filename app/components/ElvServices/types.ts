@@ -52,7 +52,8 @@ export type Section =
   // Numbered photo cards with a small label, e.g. entry points from the gate to the critical zones
   | (Base & { type: "coverage"; items: { image: Img; label: string; title: string; text: string }[] })
   // Tinted icon cards, the last a navy call-to-action card
-  | (Base & { type: "features"; items: IconItem[]; cta?: { icon: string; title: string; link: Link } })
+  // cta.link.hideUrl: same-page target, no address on hover
+  | (Base & { type: "features"; items: IconItem[]; cta?: { icon: string; title: string; link: Link & { hideUrl?: boolean } } })
   // Photo cards with an icon badge, e.g. industries served
   | (Base & { type: "industries"; items: (IconItem & { image: Img })[] })
   // Icon cards in a grid with dividers (IconCardGrid), e.g. where a system applies

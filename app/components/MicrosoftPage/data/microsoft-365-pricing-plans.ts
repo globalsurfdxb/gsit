@@ -1,14 +1,24 @@
 import { portfolioData, portfolioFormatted } from "@/app/components/common/data";
 // Generated from the Microsoft pages handoff (a131-gsit-microsoft-pages), word for word.
 import type { MicrosoftPageData } from "../types";
+import { SITE, CANONICAL_SITE } from "@/app/components/common/site";
+import { businessRef } from "@/app/components/common/businessSchema";
+
+const URL = `${CANONICAL_SITE}/microsoft-365-pricing-plans`;
+// Schema image: the page's mobile banner (980 × 817, read from the file)
+const IMAGE = `${SITE}/assets/images/microsoft/microsoft-365-mob-banner.jpeg`;
+const offer = (name: string, description: string) => ({
+  "@type": "Offer",
+  itemOffered: { "@type": "Service", name, description }
+});
 
 export const page: MicrosoftPageData = {
   slug: "microsoft-365-pricing-plans",
   seo: {
     title: "Microsoft 365 Pricing and Plans in Dubai, UAE | GS IT",
-    description: "Compare Microsoft 365 plans in Dubai: Business, Enterprise and Frontline features, how pricing works and Copilot options. Quotes from GS IT.",
-    ogTitle: "Microsoft 365 Pricing and Plans in Dubai, UAE | GS IT",
-    ogDescription: "Compare Microsoft 365 plans in Dubai: Business, Enterprise and Frontline features, how pricing works and Copilot options. Quotes from GS IT.",
+    description: "Microsoft 365 pricing in Dubai: how per-user costs work, Business and Enterprise plans compared, annual or monthly terms and Copilot. Get a GS IT quote.",
+    ogTitle: "Microsoft 365 Pricing and Plans for UAE Businesses | GS IT",
+    ogDescription: "See what decides your Microsoft 365 price, compare Business Basic, Standard and Premium with E3, E5 and E7, then get an itemized quote from GS IT.",
     // Share image: the page's mobile banner
     image: "/assets/images/microsoft/microsoft-365-mob-banner.jpeg",
     imageWidth: 980,
@@ -16,20 +26,64 @@ export const page: MicrosoftPageData = {
     imageType: "image/jpeg",
     imageAlt: "Three colleagues working together on Microsoft 365 at a laptop and monitor"
   },
+  // Schema from the SEO handoff (IDs on the live domain); the FAQPage questions follow the visible FAQ.
+  // The ProfessionalService block is printed site-wide by the shared layout (common/BusinessJsonLd.tsx); these point at it with businessRef.
   jsonLd: [
     {
       "@context": "https://schema.org",
       "@type": "WebPage",
-      name: "Microsoft 365 pricing and plans",
-      url: "https://www.gs-it.ae/microsoft-365-pricing-plans",
-      description: "Compare Microsoft 365 plans in Dubai: Business, Enterprise and Frontline features, how pricing works and Copilot options. Quotes from GS IT.",
-      about: {
-        "@type": "Product",
-        name: "Microsoft 365",
-        brand: {
-          "@type": "Brand",
-          name: "Microsoft"
-        }
+      "@id": `${URL}#webpage`,
+      url: URL,
+      name: "Microsoft 365 Pricing and Plans in Dubai, UAE | GS IT",
+      description: "Microsoft 365 pricing in Dubai: how per-user costs work, Business and Enterprise plans compared, annual or monthly terms and Copilot. Get a GS IT quote.",
+      inLanguage: "en-US",
+      isPartOf: {
+        "@type": "WebSite",
+        "@id": `${CANONICAL_SITE}/#website`,
+        url: `${CANONICAL_SITE}/`,
+        name: "GS IT",
+        publisher: businessRef
+      },
+      about: { "@id": `${URL}#service` },
+      breadcrumb: { "@id": `${URL}#breadcrumb` },
+      publisher: businessRef,
+      // The page's mobile banner, at its real size
+      primaryImageOfPage: {
+        "@type": "ImageObject",
+        url: IMAGE,
+        width: 980,
+        height: 817,
+        caption: "Three colleagues working together on Microsoft 365 at a laptop and monitor"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "@id": `${URL}#service`,
+      name: "Microsoft 365 Licensing and Plan Advice in Dubai",
+      serviceType: "Microsoft 365 licensing and plan selection",
+      category: "Microsoft 365 licensing",
+      url: URL,
+      description: "GS IT compares Microsoft 365 Business, Enterprise and Frontline plans, recommends the plan mix and terms that fit your users, and sends a quote with every license itemized.",
+      provider: businessRef,
+      areaServed: [
+        { "@type": "City", name: "Dubai" },
+        { "@type": "Country", name: "United Arab Emirates" }
+      ],
+      audience: { "@type": "BusinessAudience", audienceType: "Businesses buying Microsoft 365 licenses" },
+      image: IMAGE,
+      hasOfferCatalog: {
+        "@type": "OfferCatalog",
+        name: "Microsoft 365 plans compared",
+        itemListElement: [
+          offer("Microsoft 365 Business Basic", "Web and mobile Office apps, business email, 1 TB OneDrive storage and Teams for up to 300 users."),
+          offer("Microsoft 365 Business Standard", "Adds the desktop Office apps and Teams webinars to Business Basic, for up to 300 users."),
+          offer("Microsoft 365 Business Premium", "Business Standard plus Defender for Business, Intune device management and Entra ID P1 Conditional Access."),
+          offer("Microsoft 365 E3", "Enterprise plan with Defender for Endpoint P1, Entra ID P1 and core Purview."),
+          offer("Microsoft 365 E5", "Enterprise plan with Defender for Endpoint P2, Entra ID P2, advanced Purview and Security Copilot."),
+          offer("Microsoft 365 E7", "Enterprise plan with Microsoft 365 Copilot, Entra Suite, advanced Purview and Security Copilot included."),
+          offer("Microsoft 365 Frontline F1 and F3", "Lower-cost plans for shift and field staff.")
+        ]
       }
     },
     {
@@ -112,7 +166,7 @@ export const page: MicrosoftPageData = {
       },
       {
         value: "Up to 300",
-        desc: "users per Business plan"
+        desc: "users across Business plans"
       }
     ]
   },
@@ -128,7 +182,7 @@ export const page: MicrosoftPageData = {
           {
             kicker: "Per user",
             title: "Licensed per person",
-            text: "Each user needs a licence. Shared mailboxes for teams do not."
+            text: "Each user needs a license. Shared mailboxes for teams do not."
           },
           {
             kicker: "Term",
@@ -156,7 +210,7 @@ export const page: MicrosoftPageData = {
         tag: "Business plans",
         heading: "Business plans\nside by side",
         highlightLast: 3,
-        subhead: "For companies with up to 300 users per plan. Business Premium adds device and identity security for staff who work outside the office.",
+        subhead: "For companies with up to 300 users in total across Business plans. Business Premium adds device and identity security for staff who work outside the office.",
         data: [],
         table: {
           style: "compare",
@@ -232,7 +286,8 @@ export const page: MicrosoftPageData = {
               ]
             }
           ],
-          note: "Microsoft changes plan contents from time to time. We confirm the current inclusions in your quote."
+          // Two notes in one: the note box prints one paragraph (no line breaks), so they are joined with a space
+          note: "Microsoft 365 Apps for business gives the desktop Office apps without Teams or business email, for companies that already host mail elsewhere. Microsoft 365 Copilot Business is a separate AI add-on for companies with up to 300 users. Microsoft changes plan contents from time to time. We confirm the current inclusions in your quote."
         },
         buttons: [
           {
@@ -249,9 +304,9 @@ export const page: MicrosoftPageData = {
       type: "options",
       data: {
         tag: "Enterprise plans",
-        heading: "Enterprise plans\nfor larger organisations",
+        heading: "Enterprise plans\nfor larger organizations",
         highlightLast: 3,
-        subhead: "For organisations over 300 users, or smaller ones with stricter security and compliance needs. Available with or without Teams.",
+        subhead: "For organizations over 300 users, or smaller ones with stricter security and compliance needs. Available with or without Teams.",
         data: [],
         table: {
           style: "compare",
@@ -435,7 +490,12 @@ export const page: MicrosoftPageData = {
       },
       {
         question: "What is the difference between Business Basic, Standard and Premium?",
-        answer: "Business Basic has web and mobile Office apps, email and Teams. Business Standard adds the desktop apps. Business Premium adds Defender for Business, Intune device management and Entra ID P1 Conditional Access."
+        answer: "Business Basic has web and mobile Office apps, email and Teams. Business Standard adds the desktop apps. Business Premium adds Defender for Business, Intune device management and Entra ID P1 Conditional Access.",
+        links: [
+          { text: "Defender for Business", href: "/microsoft-defender" },
+          { text: "Intune", href: "/microsoft-intune" },
+          { text: "Entra ID P1", href: "/microsoft-entra" }
+        ]
       },
       {
         question: "How big is the mailbox on Microsoft 365 Business plans?",
@@ -443,11 +503,24 @@ export const page: MicrosoftPageData = {
       },
       {
         question: "Can we have different plans for different users?",
-        answer: "Yes. Plans are assigned per user, so office staff, field staff and frontline workers can each have the plan that fits. Business plans are limited to 300 users each."
+        answer: "Yes. Plans are assigned per user, so office staff, field staff and frontline workers can each have the plan that fits. Business plans are limited to 300 users in total."
       },
       {
         question: "Do we pay extra for Copilot?",
-        answer: "Copilot Chat is included for Microsoft 365 users. Microsoft 365 Copilot inside the apps is an add-on, or part of Business Standard with Copilot, Business Premium with Copilot and Microsoft 365 E7."
+        answer: "Copilot Chat is included for Microsoft 365 users. Microsoft 365 Copilot inside the apps is an add-on, or part of Business Standard with Copilot, Business Premium with Copilot and Microsoft 365 E7.",
+        links: [{ text: "Microsoft 365 Copilot", href: "/microsoft-copilot" }]
+      },
+      {
+        question: "Which Microsoft 365 plan suits a small business or startup?",
+        answer: "Most small businesses start with Business Standard, which adds the desktop Office apps to email, Teams and OneDrive. Choose Business Premium if staff work on laptops and phones outside the office or handle client data, because it adds Defender, Intune and Conditional Access. Business Basic suits teams that only need web and mobile apps."
+      },
+      {
+        question: "Can we move to a higher plan later?",
+        answer: "Yes. Plans can be changed as the company grows, including from Business plans to Enterprise plans. Business plans are limited to 300 users in total, so companies that pass that limit move to an Enterprise plan. We time the change to your renewal and confirm any terms in your quote."
+      },
+      {
+        question: "How many devices can each user install the Microsoft 365 apps on?",
+        answer: "On Business Standard and Business Premium, each user can install the desktop apps on up to five PCs or Macs, five tablets and five phones. Business Basic includes web and mobile apps only."
       }
     ]
   },
@@ -458,7 +531,7 @@ export const page: MicrosoftPageData = {
     steps: [
       "Tell us your user count, roles and current plan.",
       "We recommend the plan mix and terms that fit.",
-      "You get a quote with every licence itemised."
+      "You get a quote with every license itemized."
     ],
     glance: {
       strong: "Microsoft partner in Dubai",

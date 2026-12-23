@@ -25,13 +25,14 @@ interface WifiServicesProps {
   data: WifiServicesData;
   subtitleClass?: string;
   variant?: "default" | "defaultBorder" | "subtitle" | "subtitleBorder";
+  id?: string; // optional section anchor for same-page links, e.g. #biometric-methods (default none)
 }
 
-export default function ServicesCard({ data, subtitleClass, variant }: WifiServicesProps) {
+export default function ServicesCard({ data, subtitleClass, variant, id }: WifiServicesProps) {
   const lastIndex = data.items.length - 1;
 
   return (
-    <section className="bg-white rounded-2xl py-82">
+    <section id={id} className={`bg-white rounded-2xl py-82${id ? " scroll-mt-8" : ""}`}>
       <div className="container">
         {/* Header */}
         
