@@ -22,6 +22,10 @@ export interface EnquiryField {
   options?: (string | EnquiryOption)[];
   groups?: { label: string; options: (string | EnquiryOption)[] }[]; // select: options in labelled groups (after any plain options)
   placeholder?: string;
+  // Optional, date fields: picked from the site's calendar pop-up (common/forms/CalendarField) instead of the browser's
+  // date box. Past dates can't be picked; with `required`, the form asks for a date before sending.
+  calendar?: boolean;
+  required?: boolean; // calendar fields only: a date must be picked (red * on the label)
   // On these tabs, show the field only while another field is empty or has one of these values
   onlyWhen?: { field: string; values: string[]; tabs: string[] };
 }

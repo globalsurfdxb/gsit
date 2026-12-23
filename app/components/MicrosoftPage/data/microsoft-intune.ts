@@ -98,7 +98,7 @@ export const page: MicrosoftPageData = {
     tag: "Microsoft Intune",
     heading: "Microsoft Intune in Dubai\ndevice management from the cloud",
     highlightLast: 5,
-    description: "Microsoft Intune enrols, configures, secures and updates company laptops and phones from the cloud, with no management server in your office. GS IT sets up Intune, moves your devices onto it and manages them after go-live.",
+    description: "Microsoft Intune enrolls, configures, secures and updates company laptops and phones from the cloud, with no management server in your office. GS IT sets up Intune, moves your devices onto it and manages them after go-live.",
     backgroundImage: "/assets/images/microsoft/microsoft-intune-banner.jpeg",
     backgroundImageAlt: "IT admin setting up a laptop, tablet and phone at a desk",
     mobbanner: "/assets/images/microsoft/microsoft-intune-mob-banner.jpeg",
@@ -274,8 +274,8 @@ export const page: MicrosoftPageData = {
             points: [
               "Cloud PKI certificates for Wi-Fi, VPN and email",
               "No on-premises certificate authority to run",
-              "Enterprise App Management catalogue of packaged Windows apps",
-              "Automatic app updates from the catalogue"
+              "Enterprise App Management catalog of packaged Windows apps",
+              "Automatic app updates from the catalog"
             ],
             licence: {
               label: "Licensing",
@@ -293,7 +293,7 @@ export const page: MicrosoftPageData = {
             title: "Tunnel for MAM and specialty devices",
             lead: "Mobile access and management for devices outside the usual laptop and phone.",
             points: [
-              "Per-app VPN on personal phones without full enrolment",
+              "Per-app VPN on personal phones without full enrollment",
               "Management of specialty devices such as AR and VR headsets",
               "Firmware-over-the-air updates for supported Android devices"
             ],
@@ -401,14 +401,14 @@ export const page: MicrosoftPageData = {
           },
           {
             title: "Design",
-            text: "Enrolment methods, compliance rules, apps and update policies."
+            text: "Enrollment methods, compliance rules, apps and update policies."
           },
           {
             title: "Pilot",
             text: "A test group enrolled and checked against everyday work."
           },
           {
-            title: "Enrol",
+            title: "Enroll",
             text: "Devices moved in waves, with Autopilot for new and reset laptops."
           },
           {
@@ -457,7 +457,7 @@ export const page: MicrosoftPageData = {
           {
             icon: "<rect x=\"4\" y=\"4\" width=\"7\" height=\"7\" rx=\"1.5\"></rect><rect x=\"13\" y=\"4\" width=\"7\" height=\"7\" rx=\"1.5\"></rect><rect x=\"4\" y=\"13\" width=\"7\" height=\"7\" rx=\"1.5\"></rect><rect x=\"13\" y=\"13\" width=\"7\" height=\"7\" rx=\"1.5\"></rect>",
             title: "All Microsoft security products",
-            description: "Compare the full range and what each licence includes.",
+            description: "Compare the full range and what each license includes.",
             link: {
               text: "Learn more",
               href: "/microsoft-365-security"
@@ -489,7 +489,7 @@ export const page: MicrosoftPageData = {
         answer: "Yes. Intune manages macOS, iOS and iPadOS alongside Windows, Android and Linux devices from one console. Apple Business Manager supports automated enrollment of eligible company-owned Apple devices, while other enrollment options are also available."
       },
       {
-        question: "Which licence includes Intune?",
+        question: "Which license includes Intune?",
         answer: "Intune Plan 1 is included in Business Premium, Microsoft 365 E3, E5, F1 and F3. Microsoft is gradually adding Remote Help, Advanced Analytics and Intune Plan 2 to eligible commercial E3 and E5 subscriptions. E5 also adds Endpoint Privilege Management, Cloud PKI and Enterprise App Management. We confirm availability in your tenant before recommending add-ons.",
         links: [{ text: "Business Premium", href: "/microsoft-365-pricing-plans" }]
       }
@@ -502,7 +502,7 @@ export const page: MicrosoftPageData = {
     steps: [
       "Tell us your users, current plan and what you need.",
       "We review what you own and what is switched on.",
-      "You get a plan with licences, scope and quote."
+      "You get a plan with licenses, scope and quote."
     ],
     note: "",
     glance: {
@@ -527,16 +527,16 @@ export const page: MicrosoftPageData = {
       },
       {
         value: "quote",
-        label: "New licences",
-        title: "Request a Intune quote",
-        pickName: "New licences",
-        doneName: "new licences",
+        label: "New licenses",
+        title: "Request an Intune quote",
+        pickName: "New licenses",
+        doneName: "new licenses",
         modelField: "product"
       },
       {
         value: "renewal",
         label: "Renewal or add users",
-        title: "Renew or change licences",
+        title: "Renew or change licenses",
         pickName: "Renewal or add users",
         doneName: "renewal or add users",
         modelField: "product"

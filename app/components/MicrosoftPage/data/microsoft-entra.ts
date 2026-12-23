@@ -1,14 +1,20 @@
 import { portfolioData, portfolioFormatted } from "@/app/components/common/data";
 // Generated from the Microsoft pages handoff (a131-gsit-microsoft-pages), word for word.
 import type { MicrosoftPageData } from "../types";
+import { SITE, CANONICAL_SITE } from "@/app/components/common/site";
+import { businessRef } from "@/app/components/common/businessSchema";
+
+// og:url and schema IDs on the live domain; images stay on SITE, where the files are served
+const URL = `${CANONICAL_SITE}/microsoft-entra`;
+const IMAGE = `${SITE}/assets/images/microsoft/microsoft-entra-mob-banner.jpeg`;
 
 export const page: MicrosoftPageData = {
   slug: "microsoft-entra",
   seo: {
     title: "Microsoft Entra ID in Dubai | Identity and Access | GS IT",
     description: `Microsoft Entra ID in Dubai: MFA, Conditional Access, passkeys and identity governance, designed and rolled out by GS IT for ${portfolioFormatted.clients}+ UAE businesses.`,
-    ogTitle: "Microsoft Entra in Dubai | GS IT",
-    ogDescription: `Microsoft Entra ID in Dubai: MFA, Conditional Access, passkeys and identity governance, designed and rolled out by GS IT for ${portfolioFormatted.clients}+ UAE businesses.`,
+    ogTitle: "Microsoft Entra Identity and Access Solutions | GS IT",
+    ogDescription: "Secure employee sign-ins, manage privileged access and protect business applications with Microsoft Entra solutions from GS IT in Dubai.",
     // Share image: the page's mobile banner
     image: "/assets/images/microsoft/microsoft-entra-mob-banner.jpeg",
     imageWidth: 980,
@@ -17,18 +23,44 @@ export const page: MicrosoftPageData = {
     imageAlt: "Employee signing in with face recognition on a phone next to a laptop"
   },
   jsonLd: [
+    // From the SEO handoff. Its Organization item is the site-wide business entity (printed by the shared layout),
+    // so it is left out here and referenced with businessRef.
     {
       "@context": "https://schema.org",
-      "@type": "Product",
-      name: "Microsoft Entra",
-      brand: {
-        "@type": "Brand",
-        name: "Microsoft"
-      },
-      category: "Security software",
-      description: `Microsoft Entra ID in Dubai: MFA, Conditional Access, passkeys and identity governance, designed and rolled out by GS IT for ${portfolioFormatted.clients}+ UAE businesses.`,
-      url: "https://www.gs-it.ae/microsoft-entra",
-      image: "https://www.gs-it.ae/images/microsoft/microsoft-entra-identity-team.webp"
+      "@graph": [
+        {
+          "@type": "WebPage",
+          "@id": `${URL}#webpage`,
+          name: "Microsoft Entra ID in Dubai",
+          url: URL,
+          description: "Microsoft Entra identity and access management solutions, licensing, implementation and support in Dubai.",
+          image: IMAGE,
+          publisher: businessRef,
+          mainEntity: { "@id": `${URL}#service` }
+        },
+        {
+          "@type": "Service",
+          "@id": `${URL}#service`,
+          name: "Microsoft Entra Solutions",
+          serviceType: "Microsoft Entra Identity and Access Management",
+          description: "Microsoft Entra licensing, implementation and support covering Conditional Access, MFA, identity governance and secure application access.",
+          url: URL,
+          image: IMAGE,
+          provider: businessRef,
+          areaServed: { "@type": "Country", name: "United Arab Emirates" },
+          mainEntityOfPage: { "@id": `${URL}#webpage` }
+        },
+        {
+          "@type": "Product",
+          "@id": `${URL}#product`,
+          name: "Microsoft Entra",
+          brand: { "@type": "Brand", name: "Microsoft" },
+          category: "Identity and Access Management Software",
+          description: "Microsoft identity and network access solutions for businesses.",
+          url: URL,
+          image: IMAGE
+        }
+      ]
     },
     {
       "@context": "https://schema.org",
@@ -75,14 +107,16 @@ export const page: MicrosoftPageData = {
         icon: "ArrowDown",
         bgButton: "bg-primary",
         dark: true,
-        href: "#products"
+        href: "#products",
+        hideUrl: true
       },
       {
         text: "Request a review",
         icon: "",
         bgButton: "bg-white",
         dark: false,
-        href: "#enq=review&src=Hero%3A+Request+a+review"
+        href: "#enq=review&src=Hero%3A+Request+a+review",
+        hideUrl: true
       }
     ],
     points: [
@@ -105,8 +139,8 @@ export const page: MicrosoftPageData = {
       type: "bento",
       data: {
         tag: "What Entra does",
-        heading: "Every attack needs a login,\nso protect the login",
-        highlightLast: 4,
+        heading: "Protect every sign-in\nand control access",
+        highlightLast: 3,
         subhead: "A stolen password is the cheapest way into a business. Entra makes the password matter less, checks every sign-in and removes access the day someone leaves.",
         data: [
           {
@@ -123,7 +157,7 @@ export const page: MicrosoftPageData = {
             title: "Access that checks the conditions",
             dim: "Conditional Access",
             text: [
-              "Each sign-in is checked against the user, device, location and risk, then allowed, challenged or blocked."
+              "Conditional Access evaluates configured user, device and location signals to allow, challenge or block access. Risk-based policies require Entra ID P2 or an eligible Entra Suite license."
             ]
           },
           {
@@ -165,7 +199,8 @@ export const page: MicrosoftPageData = {
             },
             enquire: {
               text: "Ask about it",
-              href: "#enq=quote&model=Entra+ID+P1&src=Product%3A+Entra+ID+P1"
+              href: "#enq=quote&model=Entra+ID+P1&src=Product%3A+Entra+ID+P1",
+              hideUrl: true
             }
           },
           {
@@ -186,7 +221,8 @@ export const page: MicrosoftPageData = {
             },
             enquire: {
               text: "Ask about it",
-              href: "#enq=quote&model=Entra+ID+P2&src=Product%3A+Entra+ID+P2"
+              href: "#enq=quote&model=Entra+ID+P2&src=Product%3A+Entra+ID+P2",
+              hideUrl: true
             }
           },
           {
@@ -207,7 +243,8 @@ export const page: MicrosoftPageData = {
             },
             enquire: {
               text: "Ask about it",
-              href: "#enq=quote&model=Entra+ID+Governance&src=Product%3A+Entra+ID+Governance"
+              href: "#enq=quote&model=Entra+ID+Governance&src=Product%3A+Entra+ID+Governance",
+              hideUrl: true
             }
           },
           {
@@ -220,7 +257,7 @@ export const page: MicrosoftPageData = {
               "Per-app access through the Global Secure Access client",
               "MFA and Conditional Access on legacy internal apps",
               "No inbound VPN ports to expose",
-              "Works for staff at home, on site or travelling"
+              "Works for staff at home, on site or traveling"
             ],
             licence: {
               label: "Licensing",
@@ -228,7 +265,8 @@ export const page: MicrosoftPageData = {
             },
             enquire: {
               text: "Ask about it",
-              href: "#enq=quote&model=Entra+Private+Access&src=Product%3A+Entra+Private+Access"
+              href: "#enq=quote&model=Entra+Private+Access&src=Product%3A+Entra+Private+Access",
+              hideUrl: true
             }
           },
           {
@@ -249,7 +287,8 @@ export const page: MicrosoftPageData = {
             },
             enquire: {
               text: "Ask about it",
-              href: "#enq=quote&model=Entra+Internet+Access&src=Product%3A+Entra+Internet+Access"
+              href: "#enq=quote&model=Entra+Internet+Access&src=Product%3A+Entra+Internet+Access",
+              hideUrl: true
             }
           },
           {
@@ -266,11 +305,12 @@ export const page: MicrosoftPageData = {
             ],
             licence: {
               label: "Licensing",
-              text: "Billed by usage."
+              text: "Verified ID includes up to 50,000 credential transactions per month at no charge. External ID core features are free for the first 50,000 monthly active users. Additional features and usage are subject to applicable licensing."
             },
             enquire: {
               text: "Ask about it",
-              href: "#enq=quote&model=Verified+ID+and+External+ID&src=Product%3A+Verified+ID+and+External+ID"
+              href: "#enq=quote&model=Verified+ID+and+External+ID&src=Product%3A+Verified+ID+and+External+ID",
+              hideUrl: true
             }
           }
         ]
@@ -285,6 +325,7 @@ export const page: MicrosoftPageData = {
         subhead: "Check what you own before buying add-ons. This is how Microsoft packages Entra in the three most common plans.",
         data: [],
         table: {
+          freezeFirstColumn: true,
           columns: [
             "Capability",
             "Business Premium",
@@ -341,14 +382,16 @@ export const page: MicrosoftPageData = {
             icon: "ArrowRight",
             bgButton: "bg-primary",
             dark: true,
-            href: "#enq=review&src=Licensing%3A+Check+what+we+own"
+            href: "#enq=review&src=Licensing%3A+Check+what+we+own",
+            hideUrl: true
           },
           {
             text: "Get a quote",
             icon: "",
             bgButton: "bg-white",
             dark: false,
-            href: "#enq=quote&src=Licensing%3A+Get+a+quote"
+            href: "#enq=quote&src=Licensing%3A+Get+a+quote",
+            hideUrl: true
           }
         ]
       }
@@ -423,7 +466,7 @@ export const page: MicrosoftPageData = {
           {
             icon: "<rect x=\"4\" y=\"4\" width=\"7\" height=\"7\" rx=\"1.5\"></rect><rect x=\"13\" y=\"4\" width=\"7\" height=\"7\" rx=\"1.5\"></rect><rect x=\"4\" y=\"13\" width=\"7\" height=\"7\" rx=\"1.5\"></rect><rect x=\"13\" y=\"13\" width=\"7\" height=\"7\" rx=\"1.5\"></rect>",
             title: "All Microsoft security products",
-            description: "Compare the full range and what each licence includes.",
+            description: "Compare the full range and what each license includes.",
             link: {
               text: "Learn more",
               href: "/microsoft-365-security"
@@ -440,19 +483,24 @@ export const page: MicrosoftPageData = {
     faqData: [
       {
         question: "Is Microsoft Entra ID the same as Azure Active Directory?",
-        answer: "Yes. Microsoft renamed Azure Active Directory to Microsoft Entra ID in 2023. The features, licences and sign-in experience stayed the same. Entra is now the family name for all of Microsoft's identity and network access products."
+        answer: "Yes. Microsoft renamed Azure Active Directory to Microsoft Entra ID in 2023. The features, licenses and sign-in experience stayed the same. Entra is now the family name for all of Microsoft's identity and network access products."
       },
       {
         question: "Do we need Entra ID P1 or P2?",
-        answer: "P1 covers MFA, Conditional Access and single sign-on, and covers the everyday sign-in security needs. P2 adds risk-based policies and just-in-time admin access, which matter when you have privileged accounts or a higher-risk profile."
+        answer: "P1 covers MFA, Conditional Access and single sign-on, and covers the everyday sign-in security needs. P2 adds risk-based policies and just-in-time admin access, which matter when you have privileged accounts or a higher-risk profile.",
+        links: [
+          { text: "single sign-on", href: "/identity-and-access-management-solutions" },
+          { text: "just-in-time admin access", href: "/privileged-access-management-dubai" }
+        ]
       },
       {
         question: "Can Microsoft Entra replace our VPN?",
-        answer: "For many businesses, yes. Entra Private Access gives users per-app access to internal apps and file shares, checked by Conditional Access, without opening VPN ports. We review your apps first, since some legacy systems need extra planning."
+        answer: "For many businesses, yes. Entra Private Access gives users per-app access to internal apps and file shares, checked by Conditional Access, without opening VPN ports. We review your apps first, since some legacy systems need extra planning.",
+        links: [{ text: "per-app access to internal apps and file shares", href: "/secure-remote-access-dubai" }]
       },
       {
         question: "Will Conditional Access lock our users out?",
-        answer: "Not if it is rolled out properly. We run new policies in report-only mode first, keep emergency access accounts outside the policies, and enforce by group, so problems show up in a small pilot."
+        answer: "A staged rollout reduces the risk of lockouts. We run new policies in report-only mode first, keep emergency access accounts outside the policies, and enforce by group, so problems show up in a small pilot."
       },
       {
         question: "Does Entra work with our on-premises Active Directory?",
@@ -467,7 +515,7 @@ export const page: MicrosoftPageData = {
     steps: [
       "Tell us your users, current plan and what you need.",
       "We review what you own and what is switched on.",
-      "You get a plan with licences, scope and quote."
+      "You get a plan with licenses, scope and quote."
     ],
     note: "",
     glance: {
@@ -492,16 +540,16 @@ export const page: MicrosoftPageData = {
       },
       {
         value: "quote",
-        label: "New licences",
-        title: "Request a Entra quote",
-        pickName: "New licences",
-        doneName: "new licences",
+        label: "New licenses",
+        title: "Request an Entra quote",
+        pickName: "New licenses",
+        doneName: "new licenses",
         modelField: "product"
       },
       {
         value: "renewal",
         label: "Renewal or add users",
-        title: "Renew or change licences",
+        title: "Renew or change licenses",
         pickName: "Renewal or add users",
         doneName: "renewal or add users",
         modelField: "product"
@@ -570,7 +618,8 @@ export const page: MicrosoftPageData = {
       {
         name: "renewal_date",
         label: "Next renewal date",
-        type: "month",
+        type: "date",
+        calendar: true, // the site's calendar pop-up; past dates can't be picked
         show: [
           "renewal"
         ]

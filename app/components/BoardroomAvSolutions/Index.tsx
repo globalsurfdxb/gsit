@@ -24,12 +24,14 @@ const data = fillPortfolio(rawData);
 
 const Index = () => (
   <>
-    {/* customFade="none": no white overlay over the banner photo (the desktop banner photo has its own light fade behind the copy) */}
+    {/* customFade="none": no white overlay over the banner photo (the desktop banner photo has its own light fade behind the copy).
+        tabletOverlay: white fade from the left on md to xl only (768–1279px), so the copy stays readable over the photo */}
     <BannerMain
       bannerData={data.bannerData as BannerData}
       contentWidthLg="60"
       customFade="none"
-      contentClass="md:!max-w-[65%]"
+      tabletOverlay
+      contentClass="md:!max-w-[75%]"
     />
     <TrustedBy TrustedbyData={TrustedbyData} />
     {/* Overview cards: on phones the grey of the card gradient starts top left (mirrored angle); tablet and up keep the default (top right) */}
