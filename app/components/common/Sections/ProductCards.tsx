@@ -12,6 +12,7 @@ export interface ProductCard {
   image?: string; // optional banner across the top of the card, linked to the product page
   kicker: string;
   title: string;
+  titleHref?: string; // opt-in: the title (still an H3) links to another page; off by default
   lead: string;
   points: string[];
   licence: { label: string; text: string }; // e.g. "Licensing" ...
@@ -96,7 +97,18 @@ export default function ProductCards({ data, variant, subtitleClass, id }: Props
                 </span>
                 <span className="text-[13px] font-medium uppercase tracking-[0.06em] text-primary">{p.kicker}</span>
               </div>
-              <h3 className="text-[22px] font-medium leading-[1.2] tracking-[-0.02em] text-[#111] lg:text-[26px]">{p.title}</h3>
+              <h3 className="text-[22px] font-medium leading-[1.2] tracking-[-0.02em] text-[#111] lg:text-[26px]">
+                {p.titleHref ? (
+                  <Link
+                    href={p.titleHref}
+                    className="rounded-sm underline-offset-[5px] outline-offset-4 transition-colors hover:text-primary hover:underline focus-visible:text-primary focus-visible:underline focus-visible:outline-2 focus-visible:outline-primary"
+                  >
+                    {p.title}
+                  </Link>
+                ) : (
+                  p.title
+                )}
+              </h3>
               <p className="text-16 text-paragraph">{p.lead}</p>
 
               <ul className="grid gap-2 border-t border-[#e3e8f0] pt-3.5">
