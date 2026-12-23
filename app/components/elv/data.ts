@@ -5,7 +5,7 @@ export const bannerData = {
   tag: "PHYSICAL SECURITY & ELV SOLUTIONS DUBAI, UAE · SINCE 2013  ",
   heading: "ELV Company in Dubai for \n Integrated Security Systems & Solutions",
   highlightLast: 5,
-  description: "GS IT designs integrated ELV and security systems including CCTV, access control, and communication technologies operating together instead of in isolation.",
+  description: "GS IT designs integrated ELV and security systems across the UAE, with CCTV, access control and communication technologies working together as one coordinated setup.",
   backgroundImage: "/assets/images/elv/banner.jpeg", 
   mobbanner: "/assets/images/elv/banner-mobile1.jpeg", 
   mobbannerAlt: "Engineers reviewing building system plans",
@@ -73,18 +73,18 @@ export const differenceData = {
   table: [
   {
     scenario: "Security Incident",
-    without: "Issues are noticed only after checking footage later, with no support for immediate action",
+    without: "Incidents surface only when someone reviews footage later, leaving no window for immediate action",
     with: "ELV CCTV systems capture events instantly, with anomaly alerts that support quick and informed response"
   }, 
   {
     scenario: "Unauthorized Access Attempts",
     without: "Attempts can go unnoticed until someone checks logs later, which leaves gaps in visibility",
-    with: "Access attempts are flagged instantly with clear visibility into what happened and where"
+    with: "Access attempts are flagged in real time, with clear visibility into what happened and where"
   },
   {
     scenario: "Compliance Inspection",
     without: "Gaps surface during inspection, which leads to delays and extra work",
-    with: "Regular health checks support compliance, and documentation stays ready for approvals."
+    with: "Regular health checks support compliance, and documentation stays ready for approvals"
   },
   {
     scenario: "Remote Monitoring",
@@ -152,7 +152,7 @@ export const BusinessImpactData = {
   {
     icon: "CircleDotDashed",
     title: "Centralized Operational Control",
-    description: "Managing multiple locations becomes simpler since everything can be monitored and handled from one place.",
+    description: "Teams monitor and manage multiple locations from a single platform, which shortens response times across sites.",
     href: "",
   },
   {
@@ -185,28 +185,28 @@ export const businessData = {
   table: [
    {
     icon: "",
-    title: "SIRA Certification (Dubai)",
-    description: "GS IT holds an active SIRA license and manages documentation and audit coordination.   ",
+    title: "SIRA Approval (Dubai)",
+    description: "GS IT is SIRA-approved and manages documentation, submissions and audit coordination.",
     href: "",
   }, 
    {
     icon: "",
     title: "ANSI/TIA-568 & ISO/IEC 11801 Cabling Standards",
-    description: "Cabling done to UAE standards supports warranty eligibility and future upgrades.",
+    description: "Cabling done to these standards supports warranty eligibility and future upgrades.",
     href: "",
   }, 
    
    {
     icon: "",
     title: "Dubai Municipality & DEWA Requirements",
-    description: "Systems aligned with Dubai authority norms speed up approvals and occupancy sign-off.",
+    description: "Systems aligned with Dubai authority norms support smoother approvals and occupancy sign-off.",
     href: "",
   }, 
    
    {
     icon: "",
     title: "Oyoon Integration (Dubai Police)",
-    description: "We link CCTV to Oyoon for sites that must provide monitoring access to Dubai police. ",
+    description: "We link CCTV to Oyoon for sites that must provide monitoring access to Dubai Police.",
     href: "",
   }, 
 ],
@@ -216,19 +216,19 @@ export const businessData = {
   tag: "Industries We Serve",
   heading: "ELV & Physical Security \n Solutions Across Every Sector",
   highlightLast: 4,  
-   subhead: "Our ELV and physical security expertise spans diverse industries across Dubai and the UAE, each with unique regulatory, operational, and security requirements that we already understand. ",
+   subhead: "Our ELV and physical security expertise spans industries across Dubai and the UAE, each with its own regulatory, operational and security requirements.",
   
   data : [
   {
     icon: "Hospital",
     title: "Commercial Buildings & Offices",
-    description: "Access levels are defined, activity is monitored, and entry points stay under control.",
+    description: "Defined access levels, activity monitoring and controlled entry points keep workplaces secure.",
     href: "",
   },
   {
     icon: "HeartHandshake",
     title: "Hospitality & Hotels",
-    description: "Guest areas remain open, while staff movement and backend access stay secured.",
+    description: "Guest areas stay open to visitors while staff and back-of-house access remain protected.",
     href: "",
   },
   {
@@ -240,7 +240,7 @@ export const businessData = {
   {
     icon: "HouseHeart",
     title: "Healthcare",
-    description: "Restricted zones are enforced through tightly controlled access and constant monitoring.",
+    description: "Tightly controlled access and continuous monitoring protect restricted clinical zones.",
     href: "",
   },
   {
@@ -252,24 +252,24 @@ export const businessData = {
   {
     icon: "Warehouse",
     title: "Warehouses & Logistics",
-    description: "Perimeters are secured, and both vehicle and personnel entry are tracked in real time.",
+    description: "Perimeter security and real-time tracking of vehicles and staff protect goods and people.",
     href: "",
   },
   {
     icon: "MapPinHouse",
     title: "Residential & Mixed-Use",
-    description: "Entry is managed across shared spaces without complicating everyday resident access.",
+    description: "Managed entry keeps homes and shared spaces secure.",
     href: "",
   },
   {
     icon: "Landmark",
     title: "Government & Public",
-    description: "Compliance requirements are met through systems built for secure and traceable operations.",
+    description: "Secure, traceable systems help public facilities meet strict compliance requirements.",
     href: "",
   },
 ],
 cta:{
-  title: "Don’t see your industry? ",
+  title: "Don't see your industry?",
   description:`Trusted by ${portfolioFormatted.clients}+ clients, our team adapts systems to the requirements of your industry.`,
   button:"Let's Connect",
   background:"bg-[#F5F9FC]",
@@ -312,18 +312,18 @@ export const clientLogoData = [
   subhead: "Choosing the right ELV contractor in Dubai means choosing a team with proven expertise, regulatory approval, and genuine commitment to long-term system performance, not just installation. ",
   whygs:[
   {
-    "title": "SIRA Approved ELV Integrator",
-    "description": "We hold valid SIRA certification and handle all documentation and procedures, so your project goes to inspection with fewer delays or retrofits.",
+    "title": "SIRA-Approved ELV Integrator",
+    "description": "We hold valid SIRA approval and handle all documentation and procedures, so your project goes to inspection with fewer delays or retrofits.",
    "url":""
   },
   {
     "title": `${portfolioData.years}+ Years of UAE Experience`,
-    "description": `Over ${portfolioData.years} years of delivering ELV and security solutions across the UAE means we know local authority needs, common site challenges, and what works.`,
+    "description": `Over ${portfolioData.years} years of delivering ELV and security solutions across the UAE means we know local authority needs and how to address common site challenges.`,
    "url":""
   },
   {
     "title": "End-to-End Integration Expertise",
-    "description": "We design unified ELV systems integrating all subsystems like CCTV, access control, PA systems, and telephony into a connected infrastructure.",
+    "description": "We design unified ELV systems integrating subsystems such as CCTV, access control, PA and telephony into a connected infrastructure.",
    "url":""
   },
   {
@@ -384,7 +384,7 @@ export const offerData = {
           titleLine1: "SIRA CCTV",
           titleLine2: "Solutions",
           description:
-            "SIRA-compliant CCTV with submission and approval handled end to end.",
+            "SIRA-compliant CCTV with submission and approval managed for you.",
           image: "/assets/images/elv/cs2.jpeg",
           highlighted: false,
           url: "/sira-approved-cctv-company-dubai",
@@ -560,38 +560,38 @@ export const elvOverviewData = {
       id: "highlighted-note",
       type: "highlight",
       description:
-        "Not all ELV companies in Dubai handle authority approvals end-to-end. GS IT's SIRA-certified team designs systems with compliance in mind from the start, reducing approval delays, rework, and inspection issues.",
+        "Not all ELV companies in Dubai manage authority approvals in-house. GS IT's SIRA-approved team designs systems with compliance in mind from the start, reducing approval delays, rework, and inspection issues.",
     },
   ],
 };
 export const workData = {
   tag: "How We Work ",
-  heading: "Our ELV Project Delivery Process ",
-  highlightLast: 1, 
+  heading: "Our ELV Project \n Delivery Process",
+  highlightLast: 2, 
   subhead: "As an experienced ELV system integrator in Dubai, GS IT follows a structured delivery approach, providing regulatory documentation where required.",
  data: [
   {
     "number": "01",
     "title": "Site Survey & Consultation",
-    "description": "Site conditions and compliance needs are reviewed before solution planning begins.",
+    "description": "Engineers review site conditions and compliance needs before planning begins.",
     "url":""
   }, 
    {
     "number": "02",
     "title": "System Design & BOQ",
-    "description": "Floor plans, BOQ, and cable layouts prepared and submitted for client approval.",
+    "description": "Floor plans, BOQ and cable layouts go to the client for approval.",
     "url":""
   }, 
    {
     "number": "03", 
     "title": "SIRA & Authority Approvals",
-    "description": "SIRA and other authority approvals are coordinated before and during installation.",
+    "description": "Our team coordinates SIRA and other authority approvals before and during installation.",
     "url":""
   }, 
    {
     "number": "04",
     "title": "Installation & Commissioning",
-    "description": "Systems installed, configured, and tested to UAE and manufacturer standards.",
+    "description": "Installation, configuration and testing follow UAE and manufacturer standards.",
     "url":""
   }, 
    {
@@ -611,10 +611,10 @@ export const workData = {
 export const recomData = {
     backgroundImage: "/assets/images/elv/ftbanner.jpeg", 
   mobbanner: "/assets/images/elv/mobftbanner.jpg", 
-  tag: "Get expert recommendations",
-  heading: "Need help choosing the right ELV and \n security systems in Dubai? ",
+  tag: "Get in Touch",
+  heading: "Need the Right ELV & \n Security Systems in Dubai?",
   highlightLast: 4,
-  cta: "Book a site survey",
+  cta: "Book your consultation",
   ctaHref: "/contact-it-services-dubai",
   points:['Free Initial Consultation','Clear Recommendation','Transparent Pricing','Fast Turnaround'  ]
 }; 
@@ -631,11 +631,11 @@ export const faqHeaderData = {
   },
   {
     question: "Why are ELV solutions important?",
-    answer: "ELV solutions help maintain visibility and control across a facility. They support monitoring, improve response time, and reduce operational gaps. Well-planned physical security solutions also make environments easier to manage without adding complexity.",
+    answer: "ELV solutions keep a facility safe, connected and easier to run by linking security and communication systems into one setup. They help teams respond faster and reduce operational gaps. Well-planned physical security solutions also simplify compliance with authority requirements.",
   },
   {
     question: "How long does an ELV system installation typically take?",
-    answer: "Timelines depend on project scope. A small office setup can be completed within a few days. Larger ELV systems in Dubai take longer, especially when multiple areas are involved, and approvals must be cleared before final handover.",
+    answer: "Timelines depend on project scope. A small office setup can be completed within a few days. Larger ELV systems in Dubai take longer, especially when multiple areas are involved, and approvals must be cleared before final handover. GS IT confirms the schedule after the site survey.",
   },
   {
     question: "What role do ELV systems play in Dubai businesses?",
@@ -655,7 +655,7 @@ export const faqHeaderData = {
   },
   {
     question: "What does an ELV AMC contract typically cover?",
-    answer: "A standard AMC covers scheduled preventive maintenance, emergency call-outs, fault diagnosis, software updates, and support for SIRA compliance. A CCTV AMC focuses on surveillance systems, while broader ELV AMC packages extend support to access control, PA, intercom, and structured cabling.",
+    answer: "A standard AMC covers scheduled preventive maintenance, emergency call-outs, fault diagnosis, software updates, and support for SIRA compliance. A CCTV AMC focuses on surveillance systems, while broader ELV AMC packages extend support to access control, PA, intercom, and structured cabling. Contract scope is customized to the systems installed at each site.",
   },
   {
     question: "What makes GS IT distinctive in the industry?",
@@ -663,7 +663,7 @@ export const faqHeaderData = {
   },
   {
     question: "Does GS IT offer post-installation ELV services?",
-    answer: "Post-installation support focuses on keeping systems reliable. This includes periodic checks, performance tuning, and issue resolution when needed. Ongoing maintenance services help low voltage security systems operate smoothly even when requirements evolve.",
+    answer: "Yes, GS IT offers post-installation ELV services, including periodic checks, performance tuning and issue resolution when needed. Ongoing maintenance services help low voltage security systems operate smoothly even when requirements evolve.",
   },
 ]
 };

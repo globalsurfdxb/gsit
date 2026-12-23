@@ -6,8 +6,8 @@ export const bannerData = {
   heading: "Scalable Enterprise & \n Campus Wi-Fi Solutions",
   highlightLast: 3,
   description: "GS IT plans and installs enterprise and campus Wi-Fi solutions for organizations running large multi-building sites across the UAE.",
-  backgroundImage: "/assets/images/campuswi-fi/banner.jpeg",
-  mobbanner: "/assets/images/campuswi-fi/14.jpg",
+  backgroundImage: "/assets/images/campuswi-fi/enterprise-wifi-banner.jpg",
+  mobbanner: "/assets/images/campuswi-fi/enterprise-wifi-mob-banner.jpg", // also the share image (page.tsx)
   points: [
     { value: `${portfolioData.years}+`, desc: "Delivering Wi-Fi solutions across the UAE" },
     { value: "Wi-Fi 6 / 6E / 7", desc: "Current standards specified & installed" },

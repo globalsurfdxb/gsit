@@ -78,8 +78,8 @@ export const page: MicrosoftPageData = {
       { label: "Migration", href: "/microsoft-365-migration-service" },
       { label: "IMAP" }
     ],
-    tag: "IMAP Email Migration",
-    heading: "IMAP email migration to Microsoft 365 from hosted mail to Exchange Online",
+    tag: "from hosted mail to Exchange Online",
+    heading: "IMAP email migration to Microsoft 365 ",
     highlightLast: 6,
     description: "Many UAE companies still run email on a hosting provider's mail server, cPanel or Zoho. GS IT moves that email to Exchange Online in Microsoft 365, moves the calendars and contacts that IMAP cannot carry, and switches your domain's mail outside working hours.",
     backgroundImage: "/assets/images/microsoft/microsoft-migration-banner.jpeg",
