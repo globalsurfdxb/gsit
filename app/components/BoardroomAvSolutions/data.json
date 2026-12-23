@@ -4,8 +4,9 @@
     "heading": "Executive Boardroom AV \n Solutions in Dubai",
     "highlightLast": 3,
     "description": "Run meetings where every voice is clear, every slide is visible, and nothing delays the agenda. GS IT designs, programs, and supports your boardroom setup, covering the AV, cabling, network, and security with one point of accountability.",
-    "backgroundImage": "/assets/images/boardroom/banner.jpeg",
-    "mobbanner": "/assets/images/boardroom/12.jpeg",
+    "backgroundImage": "/assets/images/boardroom/banner3.webp",
+    "mobbanner": "/assets/images/boardroom/boadroom-mbl.jpg",
+    "backgroundImageAlt": "Executive boardroom with a ring-shaped conference table, a wall-mounted display and floor-to-ceiling windows",
     "buttons": [
       {
         "text": "Size your boardroom",
@@ -13,14 +14,16 @@
         "hoverScroll": true,
         "bgButton": "bg-primary",
         "dark": true,
-        "href": "#sizing"
+        "href": "#sizing",
+        "hideUrl": true
       },
       {
         "text": "Book a free site survey",
         "icon": "ArrowRight",
         "bgButton": "bg-white",
         "dark": false,
-        "href": "#contact"
+        "href": "#contact",
+        "hideUrl": true
       }
     ],
     "points": [
@@ -51,6 +54,7 @@
       {
         "type": "image",
         "image": "/assets/images/boardroom/overview1.jpeg",
+        "alt": "Executive boardroom with a long white table, gooseneck microphones and a projection screen",
         "title": ""
       },
       {
@@ -63,7 +67,7 @@
         "type": "card",
         "icon": "Astroid",
         "title": "AI-Powered Professional Setup",
-        "description": "AI framing and smart voice features are chosen and configured."
+        "description": "AI framing and smart voice features are selected and configured for your room."
       },
       {
         "type": "card",
@@ -80,6 +84,7 @@
       {
         "type": "image",
         "image": "/assets/images/boardroom/overview2.jpeg",
+        "alt": "Board members seated at a boardroom table with microphones and touch screens while one member speaks",
         "title": ""
       }
     ]
@@ -88,7 +93,7 @@
     "tag": "Sizing Guide",
     "heading": "Matching AV Equipment to \n Boardroom Dimensions & Seating",
     "highlightLast": 4,
-    "subhead": "Seat count, height, and table length decide the design of a boardroom AV set up long before any product decision is made.",
+    "subhead": "Seat count, height, and table length decide the design of a boardroom AV setup long before any product decision is made.",
     "specs": [
       {
         "key": "disp",
@@ -226,7 +231,8 @@
       "title": "Not sure which tier fits your room?",
       "description": "Share your seat count and room size. Our engineers will point you to the right level.",
       "button": "Discuss your boardroom",
-      "href": "#contact"
+      "href": "#contact",
+      "hideUrl": true
     }
   },
   "systemData": {
@@ -585,7 +591,7 @@
         "problem": {
           "title": "Cables and hardware clutter the board table",
           "text": "Loose cables, adapters and visible hardware clutter the table and spoil the finish.",
-          "tagline": "A clumsy and negligent appearance"
+          "tagline": "A cluttered, unprofessional look"
         },
         "solution": {
           "title": "Hardware hidden, sharing made wireless",
@@ -595,10 +601,10 @@
       }
     ]
   },
-  
+
   "reviewsHeader": {
     "tag": "Client Reviews",
-    "heading": "Trusted by \n {clients_formatted}+ Dubai Businesses",
+    "heading": "Trusted by \n {clients_formatted}+ UAE Businesses",
     "highlightLast": 3
   },
  "whyData": {
@@ -656,6 +662,7 @@
     "heading": "The Platforms \n Behind Every Room",
     "highlightLast": 3,
     "imageSrc": "/assets/images/video-conf/GS.AV.svg",
+    "imageAlt": "GS AV",
     "rightDescription": "We integrate proven hardware from industry-leading manufacturers, selected to fit your room requirements and existing IT standards."
   },
   "partnersCategories": [
@@ -886,7 +893,7 @@
       "title": "After handover",
       "text": "Want to protect your boardroom AV reliability long-term? GS IT's AMC provides scheduled preventive maintenance and quick remote troubleshooting for your space.",
       "button": "Explore AV AMC",
-      "href": "#contact"
+      "href": "/av-annual-maintenance-contract"
     }
   },
   "faqHeaderData": {
@@ -920,7 +927,13 @@
       },
       {
         "question": "How is confidential audio kept from leaving the boardroom?",
-        "answer": "We study your room dimensions and physical build to design an integrated boardroom AV system that minimizes sound leakage. Acoustic masking emitters outside the room obscure residual speech bleed. We provide the best boardroom video conferencing solutions with calls running on a dedicated network segment, kept apart from guest Wi-Fi and managed under your existing IT security policies."
+        "answer": "We study your room dimensions and physical build to design an integrated boardroom AV system that minimizes sound leakage. Acoustic masking emitters outside the room obscure residual speech bleed. Calls run on a dedicated network segment, kept apart from guest Wi-Fi and managed under your existing IT security policies.",
+        "links": [
+          {
+            "text": "dedicated network segment",
+            "href": "/network-solutions"
+          }
+        ]
       },
       {
         "question": "Can we try the equipment before it is ordered?",
@@ -932,7 +945,13 @@
       },
       {
         "question": "Who supports the room after handover?",
-        "answer": "Your internal IT staff manage day-to-day operations using the training and documentation provided at handover. For ongoing maintenance, an optional AV AMC agreement adds quick remote troubleshooting, scheduled preventive visits, and SLA-backed response times."
+        "answer": "Your internal IT staff manage day-to-day operations using the training and documentation provided at handover. For ongoing maintenance, an optional AV AMC agreement adds quick remote troubleshooting, scheduled preventive visits, and SLA-backed response times.",
+        "links": [
+          {
+            "text": "optional AV AMC agreement",
+            "href": "/av-annual-maintenance-contract"
+          }
+        ]
       }
     ]
   },
@@ -950,7 +969,7 @@
       "One Team from Drawing Through Handover"
     ],
     "cta": "Talk to an AV specialist",
-    "ctaHref": "/",
+    "ctaHref": "/contact-it-services-dubai",
     "secondaryCta": "{phone}",
     "secondaryCtaHref": "{phone_href}"
   },
@@ -963,24 +982,24 @@
       {
         "title": "Structured Cabling",
         "description": "Tested data routes feeding boardroom AV racks.",
-        "href": "/"
+        "href": "/structured-cabling-company"
       },
       {
         "title": "Network Infrastructure",
         "description": "Optimized network design for corporate AV traffic.",
-        "href": "/"
+        "href": "/network-solutions"
       },
       {
         "title": "ELV Systems",
         "description": "SIRA compliant CCTV & ELV systems integration.",
-        "href": "/"
+        "href": "/elv-company-in-dubai"
       },
       {
         "title": "Meeting Room Automation",
         "description": "Smart control for lighting, shades, and climate.",
-        "href": "/"
+        "href": "/av-control-room-automation"
       }
     ]
-  } 
- 
+  }
+
 }

@@ -33,7 +33,7 @@ export interface SizingGuideData {
   rules?: Rule[];
   // Optional row of "Title · text" columns between the panel and the rules
   industries?: { title: string; text: string }[];
-  cta: { title: string; description: string; button: string; href: string };
+  cta: { title: string; description: string; button: string; href: string; hideUrl?: boolean }; // hideUrl: same-page href ("#…") shows no address on hover
 }
 
 interface Props {
@@ -42,6 +42,9 @@ interface Props {
   subtitleClass?: string;
   ruleTitleClass?: string;
   ruleTextClass?: string;
+  /** Opt-in: every tier's panel and rules are in the HTML (others hidden), so search engines can read all tiers.
+   *  Off: only the selected tier is rendered, as before. */
+  renderAllTiers?: boolean;
 }
 
 export default function SizingGuide({
@@ -50,11 +53,13 @@ export default function SizingGuide({
   subtitleClass,
   ruleTitleClass = "text-[#2b2b2b]",
   ruleTextClass = "text-paragraphlte",
+  renderAllTiers = false,
 }: Props) {
   const [active, setActive] = useState(0);
-  const tier = data.tiers[active]!;
   const count = data.tiers.length;
-  const rules = tier.rules ?? data.rules ?? [];
+  // renderAllTiers: one panel per tier (ids sz-panel-0…), the unselected ones hidden; otherwise just the selected one
+  const shown = renderAllTiers ? data.tiers.map((_, i) => i) : [active];
+  const panelId = (i: number) => (renderAllTiers ? `sz-panel-${i}` : "sz-panel");
 
   const onKey = (e: KeyboardEvent<HTMLButtonElement>, i: number) => {
     if (e.key !== "ArrowRight" && e.key !== "ArrowLeft") return;
@@ -80,7 +85,7 @@ export default function SizingGuide({
                 type="button"
                 role="tab"
                 aria-selected={selected}
-                aria-controls="sz-panel"
+                aria-controls={panelId(i)}
                 tabIndex={selected ? 0 : -1}
                 onClick={() => setActive(i)}
                 onKeyDown={(e) => onKey(e, i)}
@@ -107,10 +112,15 @@ export default function SizingGuide({
           })}
         </div>
 
+        {shown.map((ti) => {
+          const tier = data.tiers[ti]!;
+          return (
         <div
-          id="sz-panel"
+          key={ti}
+          id={panelId(ti)}
           role="tabpanel"
-          aria-labelledby={`sz-tab-${active}`}
+          aria-labelledby={`sz-tab-${ti}`}
+          hidden={ti !== active}
           className="mt-6 grid gap-6 lg:mt-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] lg:gap-[52px]"
         >
           {/* Room photo */}
@@ -144,6 +154,8 @@ export default function SizingGuide({
             </div>
           </div>
         </div>
+          );
+        })}
 
         {/* Who this section serves */}
         {data.industries && (
@@ -159,9 +171,14 @@ export default function SizingGuide({
         )}
 
         {/* Design rules: per tier when given, otherwise shared across tabs */}
-        {rules.length > 0 && (
+        {/* renderAllTiers: per-tier rules for every tier (others hidden); shared rules are printed once */}
+        {(data.tiers.some((t) => t.rules) && renderAllTiers ? shown : [active]).map((ti) => {
+          const tier = data.tiers[ti]!;
+          const rules = tier.rules ?? data.rules ?? [];
+          return rules.length > 0 && (
           <div
-            key={tier.rules ? `rules-${active}` : "rules"}
+            key={tier.rules ? `rules-${renderAllTiers ? ti : active}` : "rules"}
+            hidden={ti !== active}
             aria-live={tier.rules ? "polite" : undefined}
             className={`${data.industries ? "mt-8 lg:mt-12" : "mt-8"} grid gap-6 md:grid-cols-3 lg:gap-4 ${tier.rules ? styles.anim : ""}`}
           >
@@ -173,7 +190,8 @@ export default function SizingGuide({
               </div>
             ))}
           </div>
-        )}
+          );
+        })}
 
         {/* Inline CTA */}
         <div className="mt-52 flex flex-col items-start justify-between gap-6 rounded-2xl bg-[#F5F8FC] p-6 lg:flex-row lg:items-center lg:px-6 lg:py-8">
@@ -181,7 +199,7 @@ export default function SizingGuide({
             <h3 className="text-24 font-medium tracking-[-0.03em] text-primary">{data.cta.title}</h3>
             <p className="mt-2 text-18 text-paragraph">{data.cta.description}</p>
           </div>
-          <CustomButton text={data.cta.button} icon="ArrowRight" bgButton="bg-primary" dark href={data.cta.href} className="shrink-0" />
+          <CustomButton text={data.cta.button} icon="ArrowRight" bgButton="bg-primary" dark href={data.cta.href} hideUrl={data.cta.hideUrl} className="shrink-0" />
         </div>
       </div>
     </section>

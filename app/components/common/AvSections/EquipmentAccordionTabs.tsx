@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, type KeyboardEvent } from "react";
+import { useEffect, useRef, useState, type KeyboardEvent } from "react";
 import { ChevronDown } from "lucide-react";
 import SectionHeader from "@/app/components/common/Heading/SectionHeader";
 import LucideIcon from "@/app/components/common/LucideIcon";
@@ -26,18 +26,44 @@ interface Props {
   variant: "default" | "defaultBorder" | "subtitle" | "subtitleBorder";
   subtitleClass?: string;
   gridcount?: "2" | "3" | "4" | "5" | "6";
+  /** Tag for each group label above its cards (default h3) */
+  groupTitleTag?: "h3" | "p";
 }
 
-/** Pill tabs (one per system), each holding collapsible equipment groups with a card grid. */
-export default function EquipmentAccordionTabs({ data, variant, subtitleClass, gridcount = "4" }: Props) {
+/** Pill tabs (one per system), each holding collapsible equipment groups with a card grid.
+ *  Every tab's panel is in the HTML (unselected ones hidden), so search engines can read all tabs. */
+export default function EquipmentAccordionTabs({ data, variant, subtitleClass, gridcount = "4", groupTitleTag: GroupTitle = "h3" }: Props) {
   const [activeId, setActiveId] = useState(data.tabs[0]!.id);
   // Toggled groups keyed `${tabId}:${index}`; untouched groups fall back to "first group open"
   const [toggled, setToggled] = useState<Record<string, boolean>>({});
   const active = data.tabs.find((t) => t.id === activeId) ?? data.tabs[0]!;
   const count = data.tabs.length;
 
-  const isOpen = (i: number) => toggled[`${active.id}:${i}`] ?? i === 0;
-  const toggle = (i: number) => setToggled((s) => ({ ...s, [`${active.id}:${i}`]: !isOpen(i) }));
+  // Small screens: the tab row scrolls sideways. When a tab is chosen, slide the row (smoothly) so the whole tab
+  // is in view. Only the row scrolls, never the page; nothing moves on first load.
+  const tabListRef = useRef<HTMLDivElement>(null);
+  const firstRender = useRef(true);
+  useEffect(() => {
+    if (firstRender.current) {
+      firstRender.current = false;
+      return;
+    }
+    const list = tabListRef.current;
+    const tab = document.getElementById(`eq-tab-${activeId}`);
+    if (!list || !tab) return;
+    const pad = 16;
+    const l = list.getBoundingClientRect();
+    const t = tab.getBoundingClientRect();
+    let delta = 0;
+    if (t.left < l.left) delta = t.left - l.left - pad;
+    else if (t.right > l.right) delta = t.right - l.right + pad;
+    if (!delta) return;
+    const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    list.scrollBy({ left: delta, behavior: reduce ? "auto" : "smooth" });
+  }, [activeId]);
+
+  const isOpen = (tabId: string, i: number) => toggled[`${tabId}:${i}`] ?? i === 0;
+  const toggle = (tabId: string, i: number) => setToggled((s) => ({ ...s, [`${tabId}:${i}`]: !isOpen(tabId, i) }));
 
   const onKey = (e: KeyboardEvent<HTMLButtonElement>, i: number) => {
     if (e.key !== "ArrowRight" && e.key !== "ArrowLeft") return;
@@ -52,7 +78,7 @@ export default function EquipmentAccordionTabs({ data, variant, subtitleClass, g
       <div className="container">
         <SectionHeader data={data} variant={variant} subtitleClass={subtitleClass} />
 
-        <div role="tablist" aria-label="Systems" className="mt-52 flex flex-nowrap gap-3 overflow-x-auto scrollbar-hide 2xl:gap-7.5">
+        <div ref={tabListRef} role="tablist" aria-label="Systems" className="mt-52 flex flex-nowrap gap-3 overflow-x-auto scrollbar-hide 2xl:gap-7.5">
           {data.tabs.map((tab, i) => {
             const selected = tab.id === active.id;
             return (
@@ -62,7 +88,7 @@ export default function EquipmentAccordionTabs({ data, variant, subtitleClass, g
                 type="button"
                 role="tab"
                 aria-selected={selected}
-                aria-controls="eq-panel"
+                aria-controls={`eq-panel-${tab.id}`}
                 tabIndex={selected ? 0 : -1}
                 onClick={() => setActiveId(tab.id)}
                 onKeyDown={(e) => onKey(e, i)}
@@ -78,23 +104,31 @@ export default function EquipmentAccordionTabs({ data, variant, subtitleClass, g
           })}
         </div>
 
-        <div id="eq-panel" role="tabpanel" aria-labelledby={`eq-tab-${active.id}`} className="mt-6 lg:mt-8">
-          {active.groups.map((g, i) => {
-            const open = isOpen(i);
-            const panelId = `eq-${active.id}-${i}`;
+        {data.tabs.map((tab) => (
+        <div
+          key={tab.id}
+          id={`eq-panel-${tab.id}`}
+          role="tabpanel"
+          aria-labelledby={`eq-tab-${tab.id}`}
+          hidden={tab.id !== active.id}
+          className="mt-6 lg:mt-8"
+        >
+          {tab.groups.map((g, i) => {
+            const open = isOpen(tab.id, i);
+            const panelId = `eq-${tab.id}-${i}`;
             return (
               <div key={panelId} className="border-b border-[#D3D3D3]">
                 <button
                   type="button"
                   aria-expanded={open}
                   aria-controls={panelId}
-                  onClick={() => toggle(i)}
+                  onClick={() => toggle(tab.id, i)}
                   className="flex w-full cursor-pointer items-center gap-4 py-6 text-left"
                 >
                   <span className="grid size-12 shrink-0 place-items-center rounded-lg bg-[#F5F8FD] text-primary lg:size-14">
                     <LucideIcon name={g.icon} className="size-6" strokeWidth={1} />
                   </span>
-                  <h3 className="flex-1 text-24 font-medium tracking-[-3%] text-primary">{g.title}</h3>
+                  <GroupTitle className="flex-1 text-24 font-medium tracking-[-3%] text-primary">{g.title}</GroupTitle>
                   <ChevronDown
                     strokeWidth={1}
                     className={`size-7 shrink-0 text-primary transition-transform duration-300 ${open ? "rotate-180" : ""}`}
@@ -115,6 +149,7 @@ export default function EquipmentAccordionTabs({ data, variant, subtitleClass, g
             );
           })}
         </div>
+        ))}
       </div>
     </section>
   );
