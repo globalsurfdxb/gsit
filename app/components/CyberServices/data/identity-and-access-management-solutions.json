@@ -346,10 +346,10 @@
     "heading": "Identity & Access Management Solutions \n with MFA & SSO",
     "highlightLast": 3,
     "description": "GS IT deploys identity and access management, multi-factor authentication and single sign-on that verify every user across cloud and on-premises systems for businesses across the UAE.",
-    "backgroundImage": "/assets/images/identity-and-access-management-solutions/iam-hero-key-cabinet.webp",
-    "backgroundImageAlt": "Employee presenting a key fob to the reader on a secure key cabinet",
-    "mobbanner": "/assets/images/identity-and-access-management-solutions/key-security.jpg",
-    "mobbannerAlt": "Employee presenting a key fob to the reader on a secure key cabinet",
+    "backgroundImage": "/assets/images/identity-and-access-management-solutions/iam-banner.jpg",
+    "backgroundImageAlt": "Employee approving a sign-in request on a smartphone with the matching number shown on a laptop",
+    "mobbanner": "/assets/images/identity-and-access-management-solutions/iam-mob-banner.jpg",
+    "mobbannerAlt": "Employee approving a sign-in request on a smartphone with the matching number shown on a laptop",
     "buttons": [
       {
         "text": "Book an Access Review",

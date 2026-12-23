@@ -49,18 +49,14 @@ export const data: EnvPageData = {
     "tag": "CCTV Solutions · Warehouses",
     "heading": "Warehouse CCTV Systems\n in Dubai",
     "highlightLast": 2,
-    "description": "We survey, design, install and hand over CCTV for warehouses, from the gate and yard to loading bays and racking aisles. Part of our CCTV solutions in Dubai.",
+    "description": "We survey, design, install and hand over CCTV for warehouses, from the gate and yard to loading bays and racking aisles.",
     "descriptionLinks": [
       {
         "text": "CCTV solutions in Dubai",
         "href": "/cctv-solutions"
       }
     ],
-    "keypoints": [
-      "Camera plan drawn for your racking & bays",
-      "Plates read at the gate, goods seen at the dock",
-      "SIRA-certified CCTV partner for regulated warehouses"
-    ],
+    
     "backgroundImage": "/assets/images/cctv-warehouse/warehouse-cctv-systems-dubai-hero.webp",
     "mobbanner": "/assets/images/cctv-warehouse/warehouse-cctv-systems-dubai-mob-banner.jpeg",
     "buttons": [

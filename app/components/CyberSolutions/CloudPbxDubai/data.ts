@@ -22,7 +22,7 @@ export const cloudPbxDubai: CyberSolutionPage = {
     ogTitle: "Cloud PBX & Cloud Phone System in Dubai | GS IT",
     ogDescription:
       "Cloud-hosted business phone systems for Dubai and UAE businesses: UAE numbers, auto-attendant, mobile and desktop apps, and multi-office calling, set up and supported by GS IT.",
-    image: `${IMG}/mob-banner.jpeg`, // share image = mobile banner (was cloud-pbx-dubai-og.jpg, 1200 x 630)
+    image: `${IMG}/cloud-pbx-dubai-mob-banner.jpg`, // share image = mobile banner (was cloud-pbx-dubai-og.jpg, 1200 x 630)
     imageWidth: 1612,
     imageHeight: 1530,
     imageAlt: "Cloud PBX connecting desk phones, laptops and mobile phones for a business in Dubai",
@@ -48,12 +48,12 @@ export const cloudPbxDubai: CyberSolutionPage = {
       { value: "Number Migration", desc: "Planned with your operator" },
     ],
     image: {
-      src: `${IMG}/banner.jpeg`,
-      alt: "Cloud PBX hosted telephony illustration: incoming calls pass through a cloud phone system with call routing, an IVR auto-attendant and call queues to extensions, softphones, mobiles and headsets, with the Dubai skyline behind",
+      src: `${IMG}/cloud-pbx-dubai-banner.jpg`,
+      alt: "Office worker smiling on a desk phone call while colleagues meet at a table behind her",
       width: 3712,
       height: 1530,
     },
-    mobbanner: `${IMG}/mob-banner.jpeg`,
+    mobbanner: `${IMG}/cloud-pbx-dubai-mob-banner.jpg`,
   },
   sections: [
     { type: "logos", label: "Trusted By", logos: CLIENT_LOGOS },
@@ -417,6 +417,7 @@ export const cloudPbxDubai: CyberSolutionPage = {
     {
       type: "logos",
       label: "Cloud PBX Partners",
+      logoClass: "h-[28px] lg:h-[34px] 3xl:h-[40px] max-w-full object-contain mx-auto", // smaller than the default logo strip (42 / 50 / 58px)
       logos: [partnerLogo("3cx-logo.png", "3CX logo"), partnerLogo("yeastar-logo.png", "Yeastar logo"), partnerLogo("microsoft-logo-3.png", "Microsoft logo")],
     },
     {

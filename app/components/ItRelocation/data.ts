@@ -91,7 +91,7 @@ export const itRelocation: ManagedItPage = {
       id: "overview",
       overview: {
         tag: "Overview",
-        heading: "Your IT Relocation,\nManaged by Engineers",
+        heading: "End-to-End IT Relocation \nWith a Single Partner",
         highlightLast: 3,
         paragraphs: [
           {
@@ -825,6 +825,7 @@ export const itRelocation: ManagedItPage = {
       highlightLast: 3,
       text: "Our engineers manage the IT relocation for you, with a quote based on your systems, sites and timeline.",
       points: ["Planning & site survey", "Secure transport", "Reconnection & testing", "Handover with updated records"],
+      note: "*Weekend cutovers, including a single server room, are typically possible for small and mid-sized businesses. Larger enterprises may need more time, and the exact schedule is confirmed in your written move plan.",
       // button: { text: "Get a relocation quote", href: "#cb-name" }, // Hidden: the form beside this section is the only action
       form: {
         title: "Request a Call Back",

@@ -29,9 +29,9 @@ const Index = () => (
     <TeamSection s={section(page, 3, "team")} /> {/* #team */}
     <ChecklistsSection s={section(page, 4, "checklists")} /> {/* #right-fit */}
     <TiersSection s={section(page, 5, "tiers")} /> {/* #plans */}
-    <TiersSection s={section(page, 6, "tiers")} /> {/* #sla */}
-    <ReviewsSection s={section(page, 7, "reviews")} /> {/* #reviews */}
+    <TiersSection s={section(page, 6, "tiers")} /> {/* #sla */} 
     <CtaBarSection s={section(page, 8, "ctaBar")} /> {/* #discovery-call */}
+     <ReviewsSection s={section(page, 7, "reviews")} /> {/* #reviews */}
     <IconGridSection s={section(page, 9, "iconGrid")} /> {/* #industries */}
     <StepsSection s={section(page, 10, "steps")} /> {/* #getting-started */}
     <RelatedSection s={section(page, 11, "related")} /> {/* #related */}

@@ -345,11 +345,7 @@
   "backgroundImageAlt": "XDR hub connecting endpoint, identity, email, network and cloud security signals",
   "mobbanner": "/assets/images/cybersecurity/security-pages/mob-xdr-hero-data-hub.webp",
   "mobbannerAlt": "XDR hub connecting endpoint, identity, email, network and cloud security signals",
-  "keypoints": [
-   "Compare Sophos, Microsoft, CrowdStrike & Cortex XDR",
-   "Check connectors, licensing & response actions",
-   "Plan who monitors & responds"
-  ],
+   
   "buttons": [
    {
     "text": "Discuss Your Requirements",

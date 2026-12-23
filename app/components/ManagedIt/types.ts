@@ -25,7 +25,7 @@ export type Rich = { text: string; links?: Link[] };
 export type CtaBar = { kicker?: string; title: string; text: string; button: Link };
 
 // Bordered box: copy on the left, ticked lines on the right, optional button under the copy
-export type InfoBox = { title: string; text: string; checks: string[]; button?: Link };
+export type InfoBox = { title: string; text: string; links?: Link[]; checks: string[]; button?: Link }; // links: phrases in the text that link; "\n" in the text starts a new line
 
 type Sec<T extends string, P> = { type: T; id?: string } & P;
 
@@ -88,6 +88,7 @@ export type Section =
         imageRatio?: number; // photo height ÷ width: sizes the space above the copy on phones
         plain?: boolean; // white section with no photo: copy and checklist left, bordered form right
         points?: string[]; // checklist under the text
+        note?: string; // optional short note after the points
         mobileImage?: string; // optional phone photo (default: image)
         mobileImageRatio?: number; // its height ÷ width; used instead of imageRatio when mobileImage is set
         mobileImageFade?: boolean; // phones: white fade over the bottom of the photo, into the copy (default off)
@@ -123,7 +124,7 @@ export interface ManagedItPage {
     heading: string;
     highlightLast: number;
     description: string;
-    buttons: (Link & { outline: boolean; shortText?: string; mobileText?: string })[]; // shortText: shown when the full label would wrap; mobileText: shown on phones only
+    buttons: (Link & { outline: boolean; transparent?: boolean; shortText?: string; mobileText?: string })[]; // shortText: shown when the full label would wrap; mobileText: shown on phones only; transparent: outline button with no white fill
     points: { value: string; desc: string }[];
     image: Img; // desktop background
     mobileImage: Img;
@@ -131,6 +132,7 @@ export interface ManagedItPage {
     mobileImageRatio?: string; // optional: phones crop the mobile photo to this width/height (e.g. "4/3") to make it shorter
     mobileImagePosition?: string; // optional: part of the photo the phone crop keeps (CSS object-position, default "center")
     noFade?: boolean; // opt-in: no white fade layer over the desktop photo
+    tabletOverlay?: boolean; // opt-in: tablets (768–1279px) keep the desktop photo with a white fade from the left
   };
   trustedBy: { src: string; alt: string }[];
   trustedBySmall?: boolean; // shorter logos, centred in their slots
