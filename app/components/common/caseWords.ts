@@ -29,7 +29,7 @@ export const CASE_WORDS: string[] = [
   "DisplayLink", "AirPlay", "LED", "LCD", "TFT", "HD", "UHD", "HDR", "CMOS", "RGB", "TV", "PC", "VESA", "KVM",
   "HFOV", "DFOV", "VFOV", "FoV", "DFoV", "HFoV", "WDR", "LiDAR", "tVOC", "EDLA", "MAXHUB", "ClickShare", "IR", "CEC",
   "RCA", "OPS", "AVC", "MP", "AR", "BSS", "HAC", "DLED", "NTSC", "VGA", "DP", "SPDIF", "TVOC", "SD", "COB", "RSS", "MPEG", "WMV", "MKV", "FLV", "TS", "MP3", "JPG", "JPEG",
-  "HDCP", "RS-232", "AVB",
+  "HDCP", "RS-232", "AVB", "BGM",
   "BMP", "PNG", "GIF", "GOB", "SMD",
 
   // Networking and connectivity
@@ -66,7 +66,7 @@ export const CASE_WORDS: string[] = [
   "GHz", "MHz", "kHz", "dB", "dBA", "dBi", "dBm", "kV", "kW", "mA", "mAh", "Hz", "VAC", "RH", "Wh",
 
   // Operating systems and software
-  "macOS", "iOS", "IOS", "ChromeOS", "webOS", "RoomOS", "CollabOS", "HarmonyOS", "VideoOS", "iPhone", "iPad",
+  "macOS", "iOS", "iPadOS", "IOS", "ChromeOS", "webOS", "RoomOS", "CollabOS", "HarmonyOS", "VideoOS", "iPhone", "iPad",
   "MacBook", "SharePoint", "OneDrive", "PowerPoint", "YouTube", "ChatGPT", "InfoPath",
 
   // Fortinet
@@ -112,7 +112,7 @@ export const NAME_WORDS: string[] = [
   "Zoom Rooms", "Google Meet", "Google", "Android", "Apple", "Samsung", "Hikvision", "Dahua", "Bosch",
   "Honeywell", "Genetec", "Avigilon", "Kramer", "Dell", "Lenovo", "Wandr", "Lessn", "Scrybe", "Amplifyr", "Schoology", "Moodle", "Google Classroom", "Chromebook",
   "Hubware", "Mali", "Facebook", "Instagram", "Canva", "Bluetooth", "Cortex", "Dante",
-  "Zimbra", "Zoho", "Zoho Mail", "Plesk", "Gmail", "Google Workspace", "Exchange Online",
+  "Zimbra", "Zoho", "Zoho Mail", "Plesk", "Gmail", "Google Workspace", "Exchange Online", "Sony",
 
   // Product names made of everyday words, kept as whole phrases only ("Plan Teams calling", "Get a Cyber Protect
   // Cloud proposal"); the single words stay ordinary

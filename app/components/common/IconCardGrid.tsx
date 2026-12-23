@@ -56,6 +56,7 @@ interface WhatWeOfferProps {
   titleMargin?: number;
   iconLeft?: boolean; // icon beside the title instead of above it
   cardTitleAs?: "h3" | "h4"; // tag of each card title (default h3)
+  id?: string; // optional section anchor for same-page links, e.g. #solutions (default none)
 }
 
 export default function IconCardGrid({
@@ -72,9 +73,10 @@ export default function IconCardGrid({
   titleMargin,
   iconLeft,
   cardTitleAs,
+  id,
 }: WhatWeOfferProps) {
   return (
-    <section className="bg-white rounded-2xl py-82">
+    <section id={id} className={`bg-white rounded-2xl py-82${id ? " scroll-mt-8" : ""}`}>
       <div className="container">
         <SectionHeader
           data={data}

@@ -1,8 +1,16 @@
+import type { Metadata } from "next";
 import MicrosoftPage from "@/app/components/MicrosoftPage/Index";
 import { microsoftJsonLd, microsoftMetadata } from "@/app/components/MicrosoftPage/metadata";
 import { page as data } from "@/app/components/MicrosoftPage/data/microsoft-purview";
+import { canonicalUrl } from "@/app/components/common/site";
 
-export const metadata = microsoftMetadata(data);
+const base = microsoftMetadata(data);
+
+// og:url on the live domain, same as the canonical; title, description and share image come from data.seo
+export const metadata: Metadata = {
+  ...base,
+  openGraph: { ...base.openGraph, url: canonicalUrl(`/${data.slug}`) },
+};
 
 export default function Page() {
   return (

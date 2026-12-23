@@ -4,10 +4,14 @@ import ContrastTable from "@/app/components/common/Sections/ContrastTable";
 import FooterCtaWithForm from "@/app/components/common/Banner/FooterCtaWithForm";
 import TalkFirstLine from "@/app/components/common/Banner/TalkFirstLine";
 import FaqSection from "@/app/components/common/Faq/FaqSection";
+import TechPartners from "@/app/components/common/PartnersSlider";
 import { Amc, Compliance, Coverage, Features, Fundamentals, Industries, Overview, Partners, Related, Risks, Solutions, Steps, Why } from "./Sections";
 import type { ElvPage, Section } from "./types";
 
 const ARROW = "/assets/images/icons/fullarrow.svg";
+// Slider logo size: these logos are cropped tight (the home page's SVGs have padding built in),
+// so each one is held to the visible area of a home logo, keeping its own shape
+const LOGO_SIZE = "h-auto max-h-[26px] max-w-full lg:max-h-[34px] lg:max-w-[140px] 2xl:max-h-[44px] 2xl:max-w-[165px]";
 
 function Block({ s }: { s: Section }) {
   switch (s.type) {
@@ -43,7 +47,18 @@ function Block({ s }: { s: Section }) {
     case "steps":
       return <Steps s={s} />;
     case "partners":
-      return <Partners s={s} />;
+      if (s.layout !== "slider") return <Partners s={s} />;
+      // Same slider as the home page's clients section
+      return (
+        <div id={s.id} className="scroll-mt-8">
+          <TechPartners
+            headerData={s.head}
+            variant="default"
+            subtitleClass="lg:max-w-[32ch] xl:max-w-[45ch]"
+            logo={s.logos.map((l) => ({ src: l.src, alt: l.alt, className: LOGO_SIZE }))}
+          />
+        </div>
+      );
     case "why":
       return <Why s={s} />;
     case "amc":
@@ -109,6 +124,7 @@ export default function ElvService({ page }: { page: ElvPage }) {
             icon: ARROW,
             bgButton: b.outline ? "bg-white" : "bg-primary",
             dark: !b.outline,
+            hideUrl: b.hideUrl,
           })),
           points: h.points,
         }}
