@@ -9,12 +9,12 @@ const COLS = {
   2: "md:grid-cols-2",
   3: "md:grid-cols-2 xl:grid-cols-3",
   4: "md:grid-cols-2 xl:grid-cols-4",
-  5: "md:grid-cols-2 lg:grid-cols-6 2xl:grid-cols-5", // see SPAN5
+  5: "md:grid-cols-2 lg:grid-cols-6 3xl:grid-cols-5", // see SPAN5
 };
 
-// Five cards: two to a row (the last full width), then three over two from 1024px, then one row from 1440px
+// Five cards: two to a row (the last full width), then three over two from 1024px, then one row on 3xl
 const SPAN5 = (i: number, n: number) =>
-  `${i === n - 1 ? "md:col-span-2" : ""} ${i < 3 ? "lg:col-span-2" : "lg:col-span-3"} 2xl:col-span-1`;
+  `${i === n - 1 ? "md:col-span-2" : ""} ${i < 3 ? "lg:col-span-2" : "lg:col-span-3"} 3xl:col-span-1`;
 
 // One option, brand or comparison card: icon or logo, pills, title, text, label / value rows and a link or button
 function ChoiceCard({ c, className = "" }: { c: Choice; className?: string }) {

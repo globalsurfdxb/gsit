@@ -2,6 +2,7 @@ import React from "react";
 import Image from "next/image";
 import SectionHeader from "../../common/Heading/SectionHeader";
 import { Linked, type TextWithLinks } from "@/app/components/common/TextLinks";
+import ScrollNudge from "@/app/components/common/ScrollNudge";
 
 type Cell = { status: string; text: string };
 type ComparisonTableSectionProps = {
@@ -156,8 +157,8 @@ export const ComparisonTableSection: React.FC<ComparisonTableSectionProps> = ({
           subtitleClass={`w-full !mt-2 ${subtitleClass}`}
         />
 
-        {/* Table */}
-        <div
+        {/* Table (phones and tablets: nudges left and back when it comes into view, showing the columns to the right) */}
+        <ScrollNudge
           role="region"
           aria-label={data.ariaLabel ?? "IT AMC coverage comparison"}
           tabIndex={0}
@@ -281,7 +282,7 @@ export const ComparisonTableSection: React.FC<ComparisonTableSectionProps> = ({
               </tbody>
             </table>
           </div>
-        </div>
+        </ScrollNudge>
 
         {/* Footer cards */}
         {footers && (

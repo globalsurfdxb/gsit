@@ -210,8 +210,8 @@ export const infrastructureData = {
           titleLine2: "",
           description:
             "Core switches and edge routers configured for reliable uptime and consistent speed.",
-          image: "/assets/images/it-infrastructure/networking2.jpeg",
-          alt: "IT technician inspecting network equipment in server racks",
+          image: "/assets/images/it-infrastructure/switching-routing.jpg",
+          alt: "Hand plugging a blue fiber patch cable into a network switch port",
           highlighted: true,
           url: "/switching-and-routing-solutions",
         },

@@ -107,7 +107,7 @@ export default function OverviewBento({ data, variant, subtitleClass, children }
                 className={`min-w-0 rounded-2xl ${tile.href ? "relative" : ""} ${span} ${
                   isPhoto
                     ? "overflow-hidden border border-[#efefef] bg-white"
-                    : `flex flex-col justify-between gap-5 p-6 ${isDark ? DARK : risk ? "border border-[#f0f0f5] bg-[#fafafd]" : LIGHT}`
+                    : `flex flex-col justify-between gap-5 p-4 md:p-6 ${isDark ? DARK : risk ? "border border-[#f0f0f5] bg-[#fafafd]" : LIGHT}`
                 }`}
               >
                 {isPhoto && tile.image && (
