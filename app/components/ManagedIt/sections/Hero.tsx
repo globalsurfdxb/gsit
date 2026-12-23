@@ -23,6 +23,7 @@ export default function Hero({ page }: { page: ManagedItPage }) {
         buttons: h.buttons.map((b) => ({
           text: b.text,
           shortText: b.shortText,
+          mobileText: b.mobileText,
           href: b.href,
           hideUrl: b.hideUrl,
           icon: ARROW,

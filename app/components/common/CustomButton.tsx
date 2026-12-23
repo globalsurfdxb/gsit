@@ -23,6 +23,9 @@ interface ButtonProps {
   // (measured on the real width, so it works at any screen size). Left off: the button behaves as before.
   // Measures against the button's parent, so give the button a wrapper of its own (not a row shared with other buttons).
   shortText?: string;
+  // Optional label for phones only (below md): shown instead of text on small screens, whether or not text fits.
+  // The full text stays in the HTML for search engines and screen readers. Left off: the button behaves as before.
+  mobileText?: string;
   // Same-page links only ("#section", "#enq=…", "#popup-…"): render a <button> that does the same thing, so the browser
   // shows no address at the bottom of the window on hover. The target goes in data-href. Left off: a normal link.
   hideUrl?: boolean;
@@ -113,6 +116,7 @@ export default function CustomButton({
   className,
   boxShadow,
   shortText,
+  mobileText,
   hideUrl = false,
   submit = false,
   disabled = false,
@@ -200,6 +204,11 @@ export default function CustomButton({
             )}
           </span>
         </>
+      ) : mobileText ? (
+        <span className={labelText}>
+          <span aria-hidden="true" className="md:hidden">{parseUppercaseTags(mobileText)}</span>
+          <span className="max-md:sr-only">{parseUppercaseTags(text)}</span>
+        </span>
       ) : (
         <span className={labelText}>
           {parseUppercaseTags(text)}

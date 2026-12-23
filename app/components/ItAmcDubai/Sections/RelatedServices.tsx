@@ -24,8 +24,9 @@ interface sectionSixData {
   data: sectionSixData;  
     variant: "default" | "defaultBorder" | "subtitle" |"subtitleBorder"; 
   subtitleClass?:string;
+  desktopGrid?: boolean; // optional: on desktop (lg+) show every card in a 4-column grid instead of the slider; phones and tablets keep the slider
 } 
-export default function RelatedServices({ data,subtitleClass,variant}: xtsProps) {  
+export default function RelatedServices({ data,subtitleClass,variant,desktopGrid = false}: xtsProps) {  
   const [activeIndex, setActiveIndex] = useState<number | null>(null);
   const [snapIndex, setSnapIndex] = useState(0);
   const [slideCount, setSlideCount] = useState(0);
@@ -43,7 +44,31 @@ export default function RelatedServices({ data,subtitleClass,variant}: xtsProps)
         <SectionHeader data={data}  subtitleClass={subtitleClass}variant={variant} />
 
         <div className="mt-4 lg:mt-52">
+          {desktopGrid && (
+            <div className="hidden lg:grid grid-cols-3 2xl:grid-cols-4 gap-6">
+              {data.relatedServicesData.map((item, i) => (
+                <div
+                  key={i}
+                  className="flex"
+                  onMouseLeave={() => {
+                    setActiveIndex((current) => (current === i ? null : current));
+                  }}
+                >
+                  <RelatedServiceCard
+                    icon={item.icon}
+                    title={item.title}
+                    href={item.href}
+                    active={activeIndex === i}
+                    onHover={() => {
+                      setActiveIndex(i);
+                    }}
+                  />
+                </div>
+              ))}
+            </div>
+          )}
           <Swiper
+            className={desktopGrid ? "lg:!hidden" : undefined}
             modules={[Autoplay]}
             autoplay={{
               delay: 3000,
