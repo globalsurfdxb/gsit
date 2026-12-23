@@ -5,23 +5,26 @@ import { portfolioData } from "@/app/components/common/data";
 
 export const bannerData = {
   tag: "Biometric Attendance Solutions · Dubai, UAE",
-  heading: "Every Hour, Accurately Tracked \nBiometric Attendance for Dubai",
-  highlightLast: 4,
-  description: "Fingerprint, face, iris and voice verification unified into one attendance platform built to stop buddy-punching and put every branch on one clean record, wherever you operate in the UAE. ",
+  heading: "Biometric Attendance \nSolutions in Dubai",
+  highlightLast: 3,
+  description:
+    "Fingerprint, facial, iris and voice verification options, depending on the selected system, help reduce buddy-punching and centralize attendance records across your UAE locations.",
   bannercta: "",
-  backgroundImage: "/assets/images/biometric-attendance/banner.jpeg",
-  mobbanner: "/assets/images/biometric-attendance/banner.jpeg",
+  backgroundImage: "/assets/images/biometric-attendance/bio-metric-hero.jpg",
+  mobbanner: "/assets/images/biometric-attendance/biometric-hero-mbl.webp",
+  backgroundImageAlt: "Employee scanning a fingerprint on a biometric attendance terminal",
   buttons: [
     {
       text: "Explore the solutions",
-      href: "#",
+      href: "#biometric-methods",
+      hideUrl: true,
       icon: "/assets/images/icons/fullarrow.svg",
       bgButton: "bg-primary",
       dark: true,
     },
     {
       text: "Talk to an expert",
-      href: "#",
+      href: "/contact-it-services-dubai",
       icon: "/assets/images/icons/fullarrow.svg",
       bgButton: "bg-white",
       dark: false,
@@ -55,31 +58,31 @@ export const methodsData = {
   items: [
     {
       image: "/assets/images/biometric-attendance/method-facial.jpeg",
-      imageAlt: "",
+      imageAlt: "Employee using a wall-mounted facial recognition reader",
       title: "Facial Recognition",
       description: "Contactless capture at the door for shared, high traffic entrances. There is no surface to touch and no card to remember.",
     },
     {
       image: "/assets/images/biometric-attendance/method-fingerprint.jpeg",
-      imageAlt: "",
+      imageAlt: "Finger placed on a biometric attendance terminal",
       title: "Fingerprint Recognition",
       description: "A popular choice because it is fast, affordable per user and difficult for someone else to use on your behalf.",
     },
     {
       image: "/assets/images/biometric-attendance/method-iris.jpeg",
-      imageAlt: "",
+      imageAlt: "Man looking into an iris scanner with a red light",
       title: "Iris Recognition",
       description: "Each person has a unique iris pattern that can be read from a short distance. It is ideal for high security sites where accuracy matters.",
     },
     {
       image: "/assets/images/biometric-attendance/method-hand-geometry.jpeg",
-      imageAlt: "",
+      imageAlt: "Hand placed on a digital palm scanning surface",
       title: "Hand Geometry Recognition",
-      description: "Measures palm size, finger length, and hand shape. It works well in dusty or gloved environments such as warehouses and work sites.",
+      description: "Measures palm size, finger length and hand shape. Suitable readers can be used in industrial environments, although conventional hand geometry recognition requires the hand to be uncovered.",
     },
     {
       image: "/assets/images/biometric-attendance/method-voice.jpeg",
-      imageAlt: "",
+      imageAlt: "Man pressing a button on a wall-mounted entry panel",
       title: "Voice Recognition",
       description: "Verifies a person through their voice, including pitch, tone, and speaking pattern. It is useful for authenticating employees who clock in remotely.",
     },
@@ -136,7 +139,7 @@ export const solutionsData = {
     {
       icon: "UserCheck",
       title: "Offline Attendance Recording",
-      description: "Keeps recording attendance even when the internet is unavailable and syncs the data once connectivity returns.",
+      description: "Supported devices record attendance locally when the internet is unavailable and synchronize records when connectivity returns.",
       featured: false,
       href: "#",
     },
@@ -179,13 +182,13 @@ export const processData = {
 
 export const benefitsData = {
   tag: "Benefits",
-  heading: "What Changes \nOnce Buddy-Punching Stops",
+  heading: "Benefits of \nBiometric Attendance Solutions",
   highlightLast: 3,
   subhead: "The right system keeps attendance simple and accurate, reducing disputes while giving organizations clearer records and less administrative work.",
   servicesData: [
     {
       icon: "ShieldPlus",
-      title: "Fraud Proof Records",
+      title: "Reduced Attendance Fraud",
       description: "A credential cannot be easily shared with a colleague, helping ensure each clock in is linked to the right employee.",
       href: "#",
       featured: false,
@@ -214,7 +217,7 @@ export const benefitsData = {
     {
       icon: "ShieldCheck",
       title: "Better Data Security",
-      description: "Secure biometric data with encryption and controlled access to help protect sensitive employee information.",
+      description: "Protect biometric templates with appropriate encryption, restricted access and defined retention periods in accordance with applicable UAE data protection requirements.",
       href: "#",
       featured: false,
     },
@@ -237,13 +240,13 @@ export const industriesData = {
     {
       icon: "GraduationCap", // Schools
       title: "Schools",
-      description: "Track staff and student attendance together, with parent notifications on arrival.",
+      description: "Manage staff attendance and, where appropriate and legally permitted, student attendance with supported parent notifications.",
       href: "",
     },
     {
       icon: "Hospital", // Hospitals & Clinics
       title: "Hospitals & Clinics",
-      description: "Contactless face verification keeps hygiene standards intact on clinical floors.",
+      description: "Contactless facial verification reduces shared-surface contact in clinical environments.",
       href: "",
     },
     {
@@ -261,7 +264,7 @@ export const industriesData = {
     {
       icon: "Factory", // Manufacturing & Construction
       title: "Manufacturing & Construction",
-      description: "Rugged devices and hand-geometry options that hold up to gloves and dust.\n",
+      description: "Rugged attendance devices and suitable contactless verification for workers wearing gloves or operating in dusty environments.",
       href: "",
     },
     {
@@ -280,7 +283,7 @@ export const industriesData = {
   industryCTA: {
     title: "Your Environment",
     description: "Share your workforce details to plan the right attendance solution.",
-    href: "#",
+    href: "/contact-it-services-dubai",
   },
 };
 
@@ -327,34 +330,36 @@ export const partnersHeaderData = {
 export const partnerslogoData = [
   {
     src: "/assets/images/biometric-attendance/partner-suprema.svg",
-    alt: "",
+    alt: "Suprema logo",
   },
   {
     src: "/assets/images/biometric-attendance/partner-2n.svg",
-    alt: "",
+    alt: "2N logo",
   },
   {
     src: "/assets/images/biometric-attendance/partner-zkteco.svg",
-    alt: "",
+    alt: "ZKTeco logo",
   },
   {
     src: "/assets/images/biometric-attendance/partner-anviz.svg",
-    alt: "",
+    alt: "Anviz logo",
   },
   {
     src: "/assets/images/biometric-attendance/partner-essl.svg",
-    alt: "",
+    alt: "eSSL logo",
   },
 ];
 
 export const recomData = {
   backgroundImage: "/assets/images/biometric-attendance/cta-banner.jpeg",
-  mobbanner: "/assets/images/biometric-attendance/cta-banner.jpeg",
+  mobbanner: "/assets/images/biometric-attendance/biometric-cta-mbl.webp",
   tag: "",
   heading: "Ready to Simplify Attendance \nManagement?",
   highlightLast: 6,
-  description: "Partner with GS IT for biometric attendance solutions built around your workforce, branches, budget, and timeline.",
+  description:
+    "Partner with GS IT for biometric attendance solutions built around your workforce, branches, budget, and timeline.",
   cta: "Get Consultation",
+  ctaHref: "/contact-it-services-dubai",
   points: [],
 };
 
@@ -364,44 +369,45 @@ export const faqHeaderData = {
   highlightLast: 3,
   faqData: [
     {
-      question: "What are biometric attendance solutions? ",
-      answer: "Biometric attendance solutions use unique physical traits such as fingerprints, facial features, iris patterns or voice to verify employees and record attendance accurately. ",
+      question: "What are biometric attendance solutions?",
+      answer: "Biometric attendance solutions use unique physical traits such as fingerprints, facial features, iris patterns or voice to verify employees and record attendance accurately.",
     },
     {
-      question: "What are the benefits of biometric attendance solutions? ",
-      answer: "They improve attendance accuracy, reduce proxy punching, simplify administration and provide reliable working hour records for payroll, workforce planning and employee management. ",
+      question: "What are the benefits of biometric attendance solutions?",
+      answer: "They improve attendance accuracy, reduce proxy punching, simplify administration and provide reliable working hour records for payroll, workforce planning and employee management.",
     },
     {
-      question: "How do biometric attendance solutions work? ",
-      answer: "Employees register their biometric details, which are securely stored as digital templates. During clock in, captured data is compared and attendance is recorded. ",
+      question: "How do biometric attendance solutions work?",
+      answer: "Employees register their biometric details, which are securely stored as digital templates. During clock in, captured data is compared and attendance is recorded.",
     },
     {
-      question: "Which industries can use biometric attendance solutions? ",
-      answer: "Biometric attendance solutions support offices, schools, hospitals, banks, hotels, manufacturing, construction, government organizations and retail businesses with different workforce and attendance requirements. ",
+      question: "Which industries can use biometric attendance solutions?",
+      answer: "Biometric attendance solutions support offices, schools, hospitals, banks, hotels, manufacturing, construction, government organizations and retail businesses with different workforce and attendance requirements.",
     },
     {
-      question: "Can biometric attendance solutions support remote employees? ",
-      answer: "Yes, cloud based solutions can support remote and hybrid employees through approved mobile verification methods, allowing attendance records to remain accessible across locations. ",
+      question: "Can biometric attendance solutions support remote employees?",
+      answer: "Yes, cloud based solutions can support remote and hybrid employees through approved mobile verification methods, allowing attendance records to remain accessible across locations.",
     },
     {
-      question: "How can I implement biometric attendance solutions in Dubai? ",
-      answer: "\n\nGS IT reviews your workforce, locations, shifts and existing systems before recommending, configuring, installing and integrating a biometric attendance solution suited to your requirements. ",
+      question: "How can I implement biometric attendance solutions in Dubai?",
+      answer: "GS IT reviews your workforce, locations, shifts and existing systems before recommending, configuring, installing and integrating a biometric attendance solution suited to your requirements.",
     },
     {
-      question: "Can biometric attendance solutions integrate with HR and payroll software? ",
-      answer: "Yes, biometric attendance solutions can connect with HRMS, ERP and payroll platforms, allowing attendance data to synchronize automatically and reducing manual processing and errors. ",
+      question: "Can biometric attendance solutions integrate with HR and payroll software?",
+      answer: "Yes, biometric attendance solutions can connect with HRMS, ERP and payroll platforms, allowing attendance data to synchronize automatically and reducing manual processing and errors.",
     },
     {
-      question: " Can biometric attendance solutions support multiple locations? ",
-      answer: "\n\nYes, scalable solutions can manage employees and devices across multiple branches through centralized administration, giving businesses consistent attendance policies and visibility across different locations. ",
+      question: "Can biometric attendance solutions support multiple locations?",
+      answer: "Yes, scalable solutions can manage employees and devices across multiple branches through centralized administration, giving businesses consistent attendance policies and visibility across different locations.",
     },
     {
-      question: "Which biometric method is best for my business? ",
-      answer: "The right method depends on your workforce, location, security requirements and operating conditions. GS IT can recommend fingerprint, facial, iris or other options.  ",
+      question: "Which biometric method is best for my business?",
+      answer: "The right method depends on your workforce, location, security requirements and operating conditions. GS IT can recommend fingerprint, facial, iris or other options.",
     },
     {
-      question: "How does GS IT support biometric attendance solutions? ",
-      answer: "GS IT provides installation, configuration, calibration, updates and ongoing technical support to help businesses maintain accurate attendance tracking as their workforce and locations grow. ",
+      question: "How does GS IT support biometric attendance solutions?",
+      answer: "GS IT provides installation, configuration, calibration, updates and ongoing technical support to help businesses maintain accurate attendance tracking as their workforce and locations grow.",
+      links: [{ text: "ongoing technical support", href: "/it-amc-dubai" }],
     },
   ],
 };

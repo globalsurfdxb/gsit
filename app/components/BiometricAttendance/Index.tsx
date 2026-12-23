@@ -36,7 +36,7 @@ const Index = () => {
         classpointdes="lg:w-[170px]  2xl:w-[201.25px]"
       />
       <TrustedBy TrustedbyData={TrustedbyData} />
-      <BiometricMethods data={methodsData} variant={"subtitle"} />
+      <BiometricMethods id="biometric-methods" data={methodsData} variant={"subtitle"} />
       <Solutions
         data={solutionsData}
         variant={"defaultBorder"}
