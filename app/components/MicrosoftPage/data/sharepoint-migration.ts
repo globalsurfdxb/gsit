@@ -1,38 +1,64 @@
 import { portfolioData, portfolioFormatted } from "@/app/components/common/data";
 // Generated from the Microsoft pages handoff (a131-gsit-microsoft-pages), word for word.
 import type { MicrosoftPageData } from "../types";
+import { SITE, CANONICAL_SITE } from "@/app/components/common/site";
+import { businessRef } from "@/app/components/common/businessSchema";
+
+const URL = `${CANONICAL_SITE}/sharepoint-migration`;
+// Schema image: the page's mobile banner (980 × 817, read from the file)
+const IMAGE = `${SITE}/assets/images/microsoft/microsoft-migration-mob-banner.jpeg`;
 
 export const page: MicrosoftPageData = {
   slug: "sharepoint-migration",
   seo: {
-    title: "SharePoint Migration to SharePoint Online in Dubai | GS IT",
-    description: "SharePoint Server 2013, 2016 and 2019 migration in Dubai to SharePoint Online. Sites, lists, libraries and permissions moved and checked by GS IT.",
-    ogTitle: "SharePoint Migration to SharePoint Online in Dubai | GS IT",
-    ogDescription: "SharePoint Server 2013, 2016 and 2019 migration in Dubai to SharePoint Online. Sites, lists, libraries and permissions moved and checked by GS IT.",
+    title: "SharePoint On-Premises to Online Migration in Dubai | GS IT",
+    description: "SharePoint Server 2010 to 2019 migration in Dubai to SharePoint Online. Sites, libraries and permissions moved, workflows rebuilt, all checked by GS IT.",
+    ogTitle: "SharePoint Server Out of Support? Move to SharePoint Online | GS IT",
+    ogDescription: "SharePoint Server 2016 and 2019 no longer get security updates. GS IT assesses your farm, moves a pilot site first, then migrates the rest in batches.",
     // Share image: the page's mobile banner
     image: "/assets/images/microsoft/microsoft-migration-mob-banner.jpeg",
     imageWidth: 980,
     imageHeight: 817,
     imageType: "image/jpeg",
-    imageAlt: "IT engineer moving files and folders between two monitors during a migration"
+    // og:image:alt / twitter:image:alt from the SEO handoff; the banner's own alt (hero.backgroundImageAlt) is unchanged
+    imageAlt: "Engineer at a desk with two monitors showing folders being copied to the cloud"
   },
+  // Schema from the SEO handoff (IDs on the live domain); the FAQPage questions follow the visible FAQ.
+  // The ProfessionalService block is printed site-wide by the shared layout (common/BusinessJsonLd.tsx); provider points at it with businessRef.
+  // The handoff's WebPage has no isPartOf (#website), so this page has no WebSite block.
   jsonLd: [
     {
       "@context": "https://schema.org",
-      "@type": "Service",
-      name: "SharePoint migration to SharePoint Online",
-      serviceType: "SharePoint migration to SharePoint Online",
-      description: "SharePoint Server 2013, 2016 and 2019 migration in Dubai to SharePoint Online. Sites, lists, libraries and permissions moved and checked by GS IT.",
-      url: "https://www.gs-it.ae/sharepoint-migration",
-      areaServed: {
-        "@type": "Country",
-        name: "United Arab Emirates"
-      },
-      provider: {
-        "@type": "Organization",
-        name: "GS IT",
-        url: "https://www.gs-it.ae/"
+      "@type": "WebPage",
+      "@id": `${URL}#webpage`,
+      url: URL,
+      name: "SharePoint On-Premises to Online Migration in Dubai | GS IT",
+      description: "SharePoint Server 2010 to 2019 migration in Dubai to SharePoint Online. Sites, libraries and permissions moved, workflows rebuilt, all checked by GS IT.",
+      inLanguage: "en",
+      about: { "@id": `${URL}#service` },
+      breadcrumb: { "@id": `${URL}#breadcrumb` },
+      // The page's mobile banner, at its real size
+      primaryImageOfPage: {
+        "@type": "ImageObject",
+        url: IMAGE,
+        width: 980,
+        height: 817
       }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "@id": `${URL}#service`,
+      name: "SharePoint migration to SharePoint Online",
+      serviceType: "SharePoint Server to SharePoint Online migration",
+      description: "SharePoint Server 2010 to 2019 migration in Dubai to SharePoint Online. Sites, libraries and permissions moved, workflows rebuilt, all checked by GS IT.",
+      url: URL,
+      mainEntityOfPage: { "@id": `${URL}#webpage` },
+      provider: businessRef,
+      areaServed: [
+        { "@type": "City", name: "Dubai" },
+        { "@type": "Country", name: "United Arab Emirates" }
+      ]
     },
     {
       "@context": "https://schema.org",
@@ -130,12 +156,12 @@ export const page: MicrosoftPageData = {
             lead: "Out-of-the-box sites and their content move to SharePoint Online.",
             points: [
               "Sites, lists and document libraries",
-              "Metadata and permissions",
+              "Metadata, version history and permissions",
               "Navigation and standard web parts",
               "SharePoint Server 2010, 2013, 2016 and 2019"
             ],
             licence: {
-              label: "Licensing",
+              label: "Tool",
               text: "Moved with the SharePoint Migration Tool or a specialist tool."
             },
             enquire: {
@@ -155,7 +181,7 @@ export const page: MicrosoftPageData = {
               "Custom server code is reviewed in the assessment"
             ],
             licence: {
-              label: "Licensing",
+              label: "Approach",
               text: "Scope and approach agreed during the assessment."
             },
             enquire: {
@@ -166,7 +192,7 @@ export const page: MicrosoftPageData = {
           {
             id: "modern",
             icon: "<rect x=\"4\" y=\"4\" width=\"7\" height=\"7\" rx=\"1.5\"></rect><rect x=\"13\" y=\"4\" width=\"7\" height=\"7\" rx=\"1.5\"></rect><rect x=\"4\" y=\"13\" width=\"7\" height=\"7\" rx=\"1.5\"></rect><rect x=\"13\" y=\"13\" width=\"7\" height=\"7\" rx=\"1.5\"></rect>",
-            kicker: "Modernised",
+            kicker: "Modernized",
             title: "Classic to modern",
             lead: "Sites are brought up to date so they work well in Microsoft 365 and Teams.",
             points: [
@@ -175,7 +201,7 @@ export const page: MicrosoftPageData = {
               "Search tested before go-live"
             ],
             licence: {
-              label: "Licensing",
+              label: "Approach",
               text: "Agreed with you site by site."
             },
             enquire: {
@@ -203,11 +229,11 @@ export const page: MicrosoftPageData = {
           rows: [
             { cells: ["Microsoft support", "Always current, run by Microsoft", "Supported, with regular updates you install"] },
             { cells: ["Servers to run", "None", "Your own SharePoint farm"] },
-            { cells: ["Licensing", "Included in Microsoft 365 plans", "Subscription licences for the server and users"] },
+            { cells: ["Licensing", "Included in Microsoft 365 plans", "Subscription licenses for the server and users"] },
             { cells: ["Teams and OneDrive", "Built in", "Through a hybrid setup"] },
             { cells: ["Custom server code", "Not supported, so it is rebuilt", "Supported"] }
           ],
-          note: "Some organisations must keep certain data on their own servers. We help you decide site by site."
+          note: "Some organizations must keep certain data on their own servers. We help you decide site by site."
         },
         buttons: [
           {
@@ -228,7 +254,7 @@ export const page: MicrosoftPageData = {
         highlightLast: 5,
         subhead: "A pilot site shows what moves cleanly and what needs work, before the bulk of the content moves.",
         data: [
-          { title: "Assess", text: "The farm scanned: sites, sizes, workflows and customisations." },
+          { title: "Assess", text: "The farm scanned: sites, sizes, workflows and customizations." },
           { title: "Plan", text: "What moves, what is rebuilt and what is archived, with users mapped." },
           { title: "Pilot", text: "One site moved and checked with its owners." },
           { title: "Migrate", text: "Sites moved in batches, with repeat passes for changed files." },
@@ -323,6 +349,10 @@ export const page: MicrosoftPageData = {
       {
         question: "Can SharePoint content move into Microsoft Teams?",
         answer: "Yes. Microsoft's migration tool can move content to SharePoint Online, OneDrive or Teams. Each team has its own SharePoint site, so libraries can land straight in a team's Files tab."
+      },
+      {
+        question: "How long does a SharePoint migration take?",
+        answer: "It depends on how much data you have, how many sites and libraries there are, how many workflows and custom solutions need rebuilding, and how complex the permissions are. We find these in the assessment, then give you a plan with scope, timeline and quote. A pilot site moves first, so you see what moves cleanly before the bulk of the content."
       }
     ]
   },

@@ -1,14 +1,24 @@
 import { portfolioData, portfolioFormatted } from "@/app/components/common/data";
 // Generated from the Microsoft pages handoff (a131-gsit-microsoft-pages), word for word.
 import type { MicrosoftPageData } from "../types";
+import { SITE, CANONICAL_SITE } from "@/app/components/common/site";
+import { businessRef } from "@/app/components/common/businessSchema";
+
+const URL = `${CANONICAL_SITE}/gsuite-microsoft365-migration`;
+// Schema image: the page's mobile banner (980 × 817, read from the file)
+const IMAGE = `${SITE}/assets/images/microsoft/microsoft-migration-mob-banner.jpeg`;
+const offer = (name: string, description: string) => ({
+  "@type": "Offer",
+  itemOffered: { "@type": "Service", name, description }
+});
 
 export const page: MicrosoftPageData = {
   slug: "gsuite-microsoft365-migration",
   seo: {
     title: "Google Workspace to Microsoft 365 Migration Dubai | GS IT",
     description: "Google Workspace (G Suite) to Microsoft 365 migration in Dubai: Gmail, calendars, contacts and Google Drive, moved by GS IT outside working hours.",
-    ogTitle: "Google Workspace to Microsoft 365 Migration Dubai | GS IT",
-    ogDescription: "Google Workspace (G Suite) to Microsoft 365 migration in Dubai: Gmail, calendars, contacts and Google Drive, moved by GS IT outside working hours.",
+    ogTitle: "Move from Google Workspace to Microsoft 365 with GS IT in Dubai",
+    ogDescription: "Gmail, calendars, contacts and Drive copied in the background while Google stays live, then switched after hours by GS IT, with support on day one.",
     // Share image: the page's mobile banner
     image: "/assets/images/microsoft/microsoft-migration-mob-banner.jpeg",
     imageWidth: 980,
@@ -16,22 +26,67 @@ export const page: MicrosoftPageData = {
     imageType: "image/jpeg",
     imageAlt: "IT engineer moving files and folders between two monitors during a migration"
   },
+  // Schema from the SEO handoff (IDs on the live domain); the FAQPage questions follow the visible FAQ.
+  // The ProfessionalService block is printed site-wide by the shared layout (common/BusinessJsonLd.tsx); these point at it with businessRef.
+  // The handoff has no WebSite block; its WebPage refers to #website, so the WebSite block from /onedrive-sharepoint-file-migration is added.
   jsonLd: [
     {
       "@context": "https://schema.org",
-      "@type": "Service",
-      name: "Google Workspace to Microsoft 365 migration",
-      serviceType: "Google Workspace to Microsoft 365 migration",
+      "@type": "WebSite",
+      "@id": `${CANONICAL_SITE}/#website`,
+      url: `${CANONICAL_SITE}/`,
+      name: "GS IT",
+      inLanguage: "en-US",
+      publisher: businessRef
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "@id": `${URL}#webpage`,
+      url: URL,
+      name: "Google Workspace to Microsoft 365 Migration Dubai | GS IT",
       description: "Google Workspace (G Suite) to Microsoft 365 migration in Dubai: Gmail, calendars, contacts and Google Drive, moved by GS IT outside working hours.",
-      url: "https://www.gs-it.ae/gsuite-microsoft365-migration",
-      areaServed: {
-        "@type": "Country",
-        name: "United Arab Emirates"
-      },
-      provider: {
-        "@type": "Organization",
-        name: "GS IT",
-        url: "https://www.gs-it.ae/"
+      inLanguage: "en-US",
+      isPartOf: { "@id": `${CANONICAL_SITE}/#website` },
+      publisher: businessRef,
+      about: { "@id": `${URL}#service` },
+      mainEntity: { "@id": `${URL}#service` },
+      breadcrumb: { "@id": `${URL}#breadcrumb` },
+      // The page's mobile banner, at its real size
+      primaryImageOfPage: {
+        "@type": "ImageObject",
+        "@id": `${URL}#primaryimage`,
+        url: IMAGE,
+        contentUrl: IMAGE,
+        width: 980,
+        height: 817,
+        caption: "IT engineer moving files and folders between two monitors during a migration"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "@id": `${URL}#service`,
+      name: "Google Workspace to Microsoft 365 Migration in Dubai",
+      serviceType: "Google Workspace to Microsoft 365 migration",
+      url: URL,
+      description: "Google Workspace (G Suite) to Microsoft 365 migration in Dubai: Gmail, calendars, contacts and Google Drive, moved by GS IT outside working hours.",
+      image: IMAGE,
+      mainEntityOfPage: { "@id": `${URL}#webpage` },
+      provider: businessRef,
+      areaServed: [
+        { "@type": "City", name: "Dubai" },
+        { "@type": "Country", name: "United Arab Emirates" }
+      ],
+      hasOfferCatalog: {
+        "@type": "OfferCatalog",
+        name: "What moves from Google Workspace to Microsoft 365",
+        itemListElement: [
+          offer("Gmail to Outlook", "Email, labels and attachments move to Exchange Online mailboxes."),
+          offer("Google Drive to OneDrive", "Each user's Drive moves to their OneDrive."),
+          offer("Shared drives to SharePoint", "Shared drives become SharePoint sites or Teams, so teams keep one place for their files."),
+          offer("What we rebuild instead", "Google Groups, shared and resource calendars and out-of-office settings are set up as their Microsoft 365 equivalents.")
+        ]
       }
     },
     {
@@ -92,7 +147,7 @@ export const page: MicrosoftPageData = {
     tag: "G Suite to M365 Migration",
     heading: "Google Workspace to Microsoft 365 migration Gmail, calendars and Drive",
     highlightLast: 5,
-    description: "GS IT moves businesses in Dubai and across the UAE from Google Workspace, formerly G Suite, to Microsoft 365. Gmail, calendars, contacts and Google Drive move with Microsoft's own migration tools, Google files convert to Word, Excel and PowerPoint, and the final switch happens outside working hours.",
+    description: "GS IT moves businesses in Dubai and across the UAE from Google Workspace (formerly G Suite) to Microsoft 365 (formerly Office 365). Gmail, calendars, contacts and Google Drive move with Microsoft's own migration tools, Google files convert to Word, Excel and PowerPoint, and the final switch happens outside working hours.",
     backgroundImage: "/assets/images/microsoft/microsoft-migration-banner.jpeg",
     backgroundImageAlt: "IT engineer moving files and folders between two monitors during a migration",
     mobbanner: "/assets/images/microsoft/microsoft-migration-mob-banner.jpeg",
@@ -150,7 +205,7 @@ export const page: MicrosoftPageData = {
               "Contacts"
             ],
             licence: {
-              label: "Licensing",
+              label: "Method",
               text: "Moved with the Google Workspace migration in Microsoft 365."
             },
             enquire: {
@@ -171,7 +226,7 @@ export const page: MicrosoftPageData = {
               "Version history where available"
             ],
             licence: {
-              label: "Licensing",
+              label: "Method",
               text: "Moved with Microsoft Migration Manager."
             },
             enquire: {
@@ -191,7 +246,7 @@ export const page: MicrosoftPageData = {
               "Mapped to SharePoint libraries or Teams channels"
             ],
             licence: {
-              label: "Licensing",
+              label: "Method",
               text: "Moved with Microsoft Migration Manager."
             },
             enquire: {
@@ -212,7 +267,7 @@ export const page: MicrosoftPageData = {
               "Google Chat history kept in Google, or exported, as you choose"
             ],
             licence: {
-              label: "Licensing",
+              label: "Scope",
               text: "Agreed during the assessment."
             },
             enquire: {
@@ -227,7 +282,7 @@ export const page: MicrosoftPageData = {
       type: "steps",
       data: {
         tag: "How we deliver",
-        heading: "Planned in weeks,\nswitched in one evening",
+        heading: "Planned in weeks,\nswitched out of hours",
         highlightLast: 4,
         subhead: "The heavy lifting happens before the switch, so the cutover window stays short.",
         data: [
@@ -267,6 +322,7 @@ export const page: MicrosoftPageData = {
             big: "No pause",
             title: "Google stays live",
             dim: "Background copy",
+            dimAsText: true,
             text: [
               "Users keep working in Gmail and Drive while the first copy runs."
             ]
@@ -275,6 +331,7 @@ export const page: MicrosoftPageData = {
             variant: "light",
             title: "Nothing missed at the switch",
             dim: "Final sync",
+            dimAsText: true,
             text: [
               "After the MX change, a final sync picks up mail and files that changed during the move."
             ]
@@ -283,6 +340,7 @@ export const page: MicrosoftPageData = {
             variant: "dark",
             title: "Office formats from day one",
             dim: "File conversion",
+            dimAsText: true,
             text: [
               "Google Docs, Sheets and Slides open as Word, Excel and PowerPoint files after the move.",
               "Users work in the apps they will keep."
@@ -347,7 +405,8 @@ export const page: MicrosoftPageData = {
     faqData: [
       {
         question: "What data moves from Google Workspace to Microsoft 365?",
-        answer: "Gmail messages and labels, calendars, contacts, Google Drive files and shared drives, including sharing permissions. Google Docs, Sheets and Slides convert to Word, Excel and PowerPoint. Google Groups and resource calendars are rebuilt as their Microsoft 365 equivalents."
+        answer: "Gmail messages and labels, calendars, contacts, Google Drive files and shared drives, including sharing permissions. Google Docs, Sheets and Slides convert to Word, Excel and PowerPoint. Google Groups and resource calendars are rebuilt as their Microsoft 365 equivalents.",
+        links: [{ text: "Google Drive files and shared drives", href: "/onedrive-sharepoint-file-migration" }]
       },
       {
         question: "Do Google Docs convert to Word and Excel?",
@@ -364,6 +423,14 @@ export const page: MicrosoftPageData = {
       {
         question: "Is this the same as a G Suite migration?",
         answer: "Yes. Google renamed G Suite to Google Workspace in 2020. The migration is the same: Gmail, Calendar, Contacts and Drive to Microsoft 365."
+      },
+      {
+        question: "Do we need Google administrator access for the migration?",
+        answer: "Yes. A Google Workspace administrator must approve access to your Gmail and Drive data, and we need administrator access to your Microsoft 365 tenant. We walk your administrator through the approval steps during the assessment."
+      },
+      {
+        question: "Will there be downtime when we move from Google Workspace?",
+        answer: "Very little. Users keep working in Gmail and Drive while data copies in the background. Only the MX record change happens in the agreed out-of-hours window, followed by a final sync."
       }
     ]
   },
