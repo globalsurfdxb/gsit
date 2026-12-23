@@ -1,14 +1,20 @@
 import { portfolioData, portfolioFormatted } from "@/app/components/common/data";
 // Generated from the Microsoft pages handoff (a131-gsit-microsoft-pages), word for word.
 import type { MicrosoftPageData } from "../types";
+import { SITE, CANONICAL_SITE } from "@/app/components/common/site";
+import { businessRef } from "@/app/components/common/businessSchema";
+
+// og:url and schema IDs on the live domain; images stay on SITE, where the files are served
+const URL = `${CANONICAL_SITE}/microsoft-purview`;
+const IMAGE = `${SITE}/assets/images/microsoft/microsoft-purview-mob-banner.jpeg`;
 
 export const page: MicrosoftPageData = {
   slug: "microsoft-purview",
   seo: {
     title: "Microsoft Purview in Dubai | Data Protection and DLP | GS IT",
     description: "Microsoft Purview in Dubai: sensitivity labels, DLP, insider risk, eDiscovery and Copilot data protection, set up and supported by GS IT in the UAE.",
-    ogTitle: "Microsoft Purview in Dubai | GS IT",
-    ogDescription: "Microsoft Purview in Dubai: sensitivity labels, DLP, insider risk, eDiscovery and Copilot data protection, set up and supported by GS IT in the UAE.",
+    ogTitle: "Protect Business Data with Microsoft Purview | GS IT",
+    ogDescription: "Strengthen data protection and compliance across Microsoft 365 with Purview sensitivity labels, DLP, data governance and implementation support from GS IT.",
     // Share image: the page's mobile banner
     image: "/assets/images/microsoft/microsoft-purview-mob-banner.jpeg",
     imageWidth: 980,
@@ -17,18 +23,44 @@ export const page: MicrosoftPageData = {
     imageAlt: "Compliance officer reviewing protected documents on a monitor and tablet"
   },
   jsonLd: [
+    // From the SEO handoff. Its Organization item is the site-wide business entity (printed by the shared layout),
+    // so it is left out here and referenced with businessRef.
     {
       "@context": "https://schema.org",
-      "@type": "Product",
-      name: "Microsoft Purview",
-      brand: {
-        "@type": "Brand",
-        name: "Microsoft"
-      },
-      category: "Security software",
-      description: "Microsoft Purview in Dubai: sensitivity labels, DLP, insider risk, eDiscovery and Copilot data protection, set up and supported by GS IT in the UAE.",
-      url: "https://www.gs-it.ae/microsoft-purview",
-      image: "https://www.gs-it.ae/images/microsoft/microsoft-purview-graphic.webp"
+      "@graph": [
+        {
+          "@type": "WebPage",
+          "@id": `${URL}#webpage`,
+          name: "Microsoft Purview in Dubai",
+          url: URL,
+          description: "Microsoft Purview data protection, governance, compliance, licensing and implementation services in Dubai.",
+          image: IMAGE,
+          publisher: businessRef,
+          mainEntity: { "@id": `${URL}#service` }
+        },
+        {
+          "@type": "Service",
+          "@id": `${URL}#service`,
+          name: "Microsoft Purview Solutions",
+          serviceType: "Microsoft Purview Data Protection and Compliance Services",
+          description: "Microsoft Purview licensing, deployment and support covering sensitivity labels, data loss prevention, insider risk management, eDiscovery and data governance.",
+          url: URL,
+          image: IMAGE,
+          provider: businessRef,
+          areaServed: { "@type": "Country", name: "United Arab Emirates" },
+          mainEntityOfPage: { "@id": `${URL}#webpage` }
+        },
+        {
+          "@type": "Product",
+          "@id": `${URL}#product`,
+          name: "Microsoft Purview",
+          brand: { "@type": "Brand", name: "Microsoft" },
+          category: "Data Protection and Compliance Software",
+          description: "Microsoft data security, governance and compliance solutions for businesses.",
+          url: URL,
+          image: IMAGE
+        }
+      ]
     },
     {
       "@context": "https://schema.org",
@@ -65,7 +97,7 @@ export const page: MicrosoftPageData = {
     tag: "Microsoft Purview",
     heading: "Microsoft Purview in Dubai\ndata protection and compliance",
     highlightLast: 4,
-    description: "Microsoft Purview finds sensitive data in mail, files, Teams and Copilot, labels it, stops it leaving the company and keeps the records auditors ask for. GS IT designs your labels and policies and rolls them out without blocking everyday work.",
+    description: "Microsoft Purview finds sensitive data in mail, files, Teams and Copilot, classifies it, helps control how it is shared and maintains records for compliance and auditing. GS IT designs your labels and policies and rolls them out without blocking everyday work.",
     backgroundImage: "/assets/images/microsoft/microsoft-purview-banner.jpeg",
     backgroundImageAlt: "Compliance officer reviewing protected documents on a monitor and tablet",
     mobbanner: "/assets/images/microsoft/microsoft-purview-mob-banner.jpeg",
@@ -75,14 +107,16 @@ export const page: MicrosoftPageData = {
         icon: "ArrowDown",
         bgButton: "bg-primary",
         dark: true,
-        href: "#products"
+        href: "#products",
+        hideUrl: true
       },
       {
         text: "Request a review",
         icon: "",
         bgButton: "bg-white",
         dark: false,
-        href: "#enq=review&src=Hero%3A+Request+a+review"
+        href: "#enq=review&src=Hero%3A+Request+a+review",
+        hideUrl: true
       }
     ],
     points: [
@@ -115,7 +149,7 @@ export const page: MicrosoftPageData = {
             title: "Protection that follows the file",
             dim: "Information Protection",
             text: [
-              "A document labelled Confidential can stay encrypted and limited to named people, even after it is emailed outside the company."
+              "A document labeled Confidential can stay encrypted and limited to named people, even after it is emailed outside the company."
             ]
           },
           {
@@ -132,7 +166,7 @@ export const page: MicrosoftPageData = {
             dim: "DSPM for AI",
             text: [
               "Purview shows which sensitive files Copilot and AI agents can reach.",
-              "DLP can stop Copilot from processing prompts that contain sensitive information."
+              "DLP can restrict Copilot's external web searches when prompts contain configured sensitive information."
             ]
           }
         ]
@@ -145,7 +179,7 @@ export const page: MicrosoftPageData = {
         tag: "Purview capabilities",
         heading: "Data security,\ncompliance and privacy",
         highlightLast: 3,
-        subhead: "Business Premium and E3 include the core. E5 adds automatic labelling, insider risk and premium eDiscovery and audit.",
+        subhead: "Business Premium and E3 include the core. E5 adds automatic labeling, insider risk and premium eDiscovery and audit.",
         data: [
           {
             id: "purview-information-protection",
@@ -156,16 +190,17 @@ export const page: MicrosoftPageData = {
             points: [
               "Labels in Office apps, PDFs, Teams and SharePoint sites",
               "Encryption and access limits by label",
-              "Recommended and automatic labelling",
+              "Recommended and automatic labeling",
               "Visual markings such as headers and watermarks"
             ],
             licence: {
               label: "Licensing",
-              text: "Manual labels in Business Premium and E3. Automatic labelling in E5."
+              text: "Manual labels in Business Premium and E3. Automatic labeling in E5."
             },
             enquire: {
               text: "Ask about it",
-              href: "#enq=quote&model=Information+Protection&src=Product%3A+Information+Protection"
+              href: "#enq=quote&model=Information+Protection&src=Product%3A+Information+Protection",
+              hideUrl: true
             }
           },
           {
@@ -177,16 +212,17 @@ export const page: MicrosoftPageData = {
             points: [
               "Exchange, SharePoint, OneDrive and Teams",
               "Endpoint DLP on Windows and Mac devices",
-              "DLP for Microsoft 365 Copilot prompts and responses",
+              "DLP controls for sensitive Copilot prompts and access to protected files and emails.",
               "Policy tips that explain the rule to the user"
             ],
             licence: {
               label: "Licensing",
-              text: "Email and files in Business Premium and E3. Teams chat and devices in E5."
+              text: "Email and file DLP in Business Premium and E3. Teams chat, endpoint DLP and advanced Copilot data protection require eligible E5 or equivalent licenses. Prompt protection is available to Copilot and Copilot Chat users."
             },
             enquire: {
               text: "Ask about it",
-              href: "#enq=quote&model=Data+Loss+Prevention&src=Product%3A+Data+Loss+Prevention"
+              href: "#enq=quote&model=Data+Loss+Prevention&src=Product%3A+Data+Loss+Prevention",
+              hideUrl: true
             }
           },
           {
@@ -194,11 +230,11 @@ export const page: MicrosoftPageData = {
             icon: "<circle cx=\"12\" cy=\"8\" r=\"4\"></circle><path d=\"M4 21c1-4 4-6 8-6s7 2 8 6\"></path>",
             kicker: "Insider risk",
             title: "Insider Risk and Communication Compliance",
-            lead: "Spots risky behaviour, such as data theft by departing staff, with privacy controls built in.",
+            lead: "Spots risky behavior, such as data theft by departing staff, with privacy controls built in.",
             points: [
               "Policies for data theft and data leaks",
               "Adaptive protection that tightens DLP for risky users",
-              "Pseudonymised user names by default",
+              "Pseudonymized user names by default",
               "Communication compliance for inappropriate messages"
             ],
             licence: {
@@ -207,7 +243,8 @@ export const page: MicrosoftPageData = {
             },
             enquire: {
               text: "Ask about it",
-              href: "#enq=quote&model=Insider+Risk+and+Communication+Compliance&src=Product%3A+Insider+Risk+and+Communication+Compliance"
+              href: "#enq=quote&model=Insider+Risk+and+Communication+Compliance&src=Product%3A+Insider+Risk+and+Communication+Compliance",
+              hideUrl: true
             }
           },
           {
@@ -228,7 +265,8 @@ export const page: MicrosoftPageData = {
             },
             enquire: {
               text: "Ask about it",
-              href: "#enq=quote&model=Data+Security+Posture+Management&src=Product%3A+Data+Security+Posture+Management"
+              href: "#enq=quote&model=Data+Security+Posture+Management&src=Product%3A+Data+Security+Posture+Management",
+              hideUrl: true
             }
           },
           {
@@ -249,7 +287,8 @@ export const page: MicrosoftPageData = {
             },
             enquire: {
               text: "Ask about it",
-              href: "#enq=quote&model=eDiscovery+and+Audit&src=Product%3A+eDiscovery+and+Audit"
+              href: "#enq=quote&model=eDiscovery+and+Audit&src=Product%3A+eDiscovery+and+Audit",
+              hideUrl: true
             }
           },
           {
@@ -270,7 +309,8 @@ export const page: MicrosoftPageData = {
             },
             enquire: {
               text: "Ask about it",
-              href: "#enq=quote&model=Retention%2C+Compliance+Manager+and+Priva&src=Product%3A+Retention%2C+Compliance+Manager+and+Priva"
+              href: "#enq=quote&model=Retention%2C+Compliance+Manager+and+Priva&src=Product%3A+Retention%2C+Compliance+Manager+and+Priva",
+              hideUrl: true
             }
           }
         ]
@@ -285,6 +325,7 @@ export const page: MicrosoftPageData = {
         subhead: "Check what you own before buying add-ons. This is how Microsoft packages Purview in the three most common plans.",
         data: [],
         table: {
+          freezeFirstColumn: true,
           columns: [
             "Capability",
             "Business Premium",
@@ -341,14 +382,16 @@ export const page: MicrosoftPageData = {
             icon: "ArrowRight",
             bgButton: "bg-primary",
             dark: true,
-            href: "#enq=review&src=Licensing%3A+Check+what+we+own"
+            href: "#enq=review&src=Licensing%3A+Check+what+we+own",
+            hideUrl: true
           },
           {
             text: "Get a quote",
             icon: "",
             bgButton: "bg-white",
             dark: false,
-            href: "#enq=quote&src=Licensing%3A+Get+a+quote"
+            href: "#enq=quote&src=Licensing%3A+Get+a+quote",
+            hideUrl: true
           }
         ]
       }
@@ -423,7 +466,7 @@ export const page: MicrosoftPageData = {
           {
             icon: "<rect x=\"4\" y=\"4\" width=\"7\" height=\"7\" rx=\"1.5\"></rect><rect x=\"13\" y=\"4\" width=\"7\" height=\"7\" rx=\"1.5\"></rect><rect x=\"4\" y=\"13\" width=\"7\" height=\"7\" rx=\"1.5\"></rect><rect x=\"13\" y=\"13\" width=\"7\" height=\"7\" rx=\"1.5\"></rect>",
             title: "All Microsoft security products",
-            description: "Compare the full range and what each licence includes.",
+            description: "Compare the full range and what each license includes.",
             link: {
               text: "Learn more",
               href: "/microsoft-365-security"
@@ -444,7 +487,11 @@ export const page: MicrosoftPageData = {
       },
       {
         question: "Do we need Microsoft 365 E5 for Purview?",
-        answer: "Not to start. Business Premium and E3 include sensitivity labels, DLP for email and files, retention and standard eDiscovery. E5 adds automatic labelling, insider risk management, Teams and endpoint DLP, and premium eDiscovery and audit."
+        answer: "Not to start. Business Premium and E3 include sensitivity labels, DLP for email and files, retention and standard eDiscovery. E5 adds automatic labeling, insider risk management, Teams and endpoint DLP, and premium eDiscovery and audit.",
+        links: [
+          { text: "Business Premium", href: "/microsoft-365-pricing-plans" },
+          { text: "DLP for email and files", href: "/dlp-solutions" }
+        ]
       },
       {
         question: "Will DLP policies block normal work?",
@@ -452,11 +499,12 @@ export const page: MicrosoftPageData = {
       },
       {
         question: "How does Purview protect data in Microsoft 365 Copilot?",
-        answer: "Copilot respects sensitivity labels and existing permissions. Purview DLP can stop Copilot processing prompts that contain sensitive information, and DSPM for AI shows which sensitive files Copilot users can reach."
+        answer: "Copilot respects sensitivity labels and existing permissions. Purview DLP can restrict external web searches when prompts contain configured sensitive information and, with eligible licensing, restrict Copilot from processing protected files and emails. DSPM for AI helps identify sensitive data exposure and AI-related data security risks.",
+        links: [{ text: "Copilot", href: "/microsoft-copilot" }]
       },
       {
         question: "Does Purview make us compliant with the UAE data protection law?",
-        answer: "Purview gives you labelling, DLP, retention and audit records that support obligations under the UAE Personal Data Protection Law. It does not make you compliant on its own. Your policies and processes still need to meet the law."
+        answer: "Purview gives you labeling, DLP, retention and audit records that support obligations under the UAE Personal Data Protection Law. It does not make you compliant on its own. Your policies and processes still need to meet the law."
       }
     ]
   },
@@ -467,7 +515,7 @@ export const page: MicrosoftPageData = {
     steps: [
       "Tell us your users, current plan and what you need.",
       "We review what you own and what is switched on.",
-      "You get a plan with licences, scope and quote."
+      "You get a plan with licenses, scope and quote."
     ],
     note: "",
     glance: {
@@ -492,16 +540,16 @@ export const page: MicrosoftPageData = {
       },
       {
         value: "quote",
-        label: "New licences",
+        label: "New licenses",
         title: "Request a Purview quote",
-        pickName: "New licences",
-        doneName: "new licences",
+        pickName: "New licenses",
+        doneName: "new licenses",
         modelField: "product"
       },
       {
         value: "renewal",
         label: "Renewal or add users",
-        title: "Renew or change licences",
+        title: "Renew or change licenses",
         pickName: "Renewal or add users",
         doneName: "renewal or add users",
         modelField: "product"

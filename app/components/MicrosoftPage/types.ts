@@ -16,7 +16,8 @@ import type { ArchitectureData } from "@/app/components/common/Sections/Architec
 // Page data for the Microsoft pages (partner, category and product pages) and other pages built from the same
 // design system (e.g. /cloud-migration). One file per page in ./data. Every section is a common section.
 
-export type Button = { text: string; icon: string; bgButton: string; dark: boolean; href: string };
+// hideUrl: optional, same-page href ("#…") as a button, so no address shows on hover (see CustomButton)
+export type Button = { text: string; icon: string; bgButton: string; dark: boolean; href: string; hideUrl?: boolean };
 
 type Block<T extends string, D> = { type: T; id?: string; data: D };
 

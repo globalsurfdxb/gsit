@@ -17,6 +17,7 @@ import FieldError from "@/app/components/common/forms/FieldError";
 import { inputFilterFor } from "@/app/components/common/forms/inputFilters";
 import { fieldErrorsFrom, formErrorMessage, validateContact, validateNumberControls } from "@/app/lib/form-validation";
 import FormSelect from "@/app/components/common/forms/FormSelect";
+import CalendarField, { isoDate } from "@/app/components/common/forms/CalendarField";
 
 // Types and the enquiryHref() link helper live in ./enquiry (a plain module, so server data files can use them)
 import type { EnquiryField, EnquiryOption, EnquiryTabsData } from "./enquiry";
@@ -182,14 +183,28 @@ export default function EnquiryTabs({
   async function onSubmit(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
     const form = e.currentTarget;
+    // Calendar fields (opt-in): a date when required, and never a past one
+    const today = isoDate(new Date());
+    const calendarErrs: Record<string, string> = {};
+    for (const f of fields) {
+      if (!f.calendar) continue;
+      const v = values[f.name] ?? "";
+      if (!v && f.required) calendarErrs[f.name] = "Please choose a date.";
+      else if (v && v < today) calendarErrs[f.name] = "Please choose a future date.";
+    }
     const errs = {
       ...validateContact(values, { phoneRequired: true }),
       ...validateNumberControls(form),
+      ...calendarErrs,
     };
     setErrors(errs);
-    const firstInvalidField = fields.find((field) => errs[field.name])?.name ?? CONTACT.find((field) => errs[field.name])?.name;
-    if (firstInvalidField) {
-      (form.elements.namedItem(firstInvalidField) as HTMLElement | null)?.focus();
+    const firstInvalid = fields.find((field) => errs[field.name]) ?? CONTACT.find((field) => errs[field.name]);
+    if (firstInvalid) {
+      // A calendar field's value sits in a hidden input: focus its button instead
+      const target = "calendar" in firstInvalid && firstInvalid.calendar
+        ? document.getElementById(`${id}-${firstInvalid.name}`)
+        : (form.elements.namedItem(firstInvalid.name) as HTMLElement | null);
+      target?.focus();
       return;
     }
 
@@ -259,8 +274,24 @@ export default function EnquiryTabs({
       <div key={f.name} className={`relative grid min-w-0 grid-cols-1 content-start gap-1.5 ${f.full && !f.halfIn?.includes(tab) ? "sm:col-span-2" : ""}`}>
         <label htmlFor={fid} className={labelCls}>
           {f.label}
+          {f.calendar && f.required && <span className="text-[#c41a1a]" aria-hidden="true"> *</span>}
         </label>
-        {f.type === "select" ? (
+        {f.calendar ? (
+          <>
+            <CalendarField
+              id={fid}
+              name={f.name}
+              value={value}
+              onChange={(next) => set(f.name, next)}
+              min={isoDate(new Date())}
+              invalid={!!errors[f.name]}
+              describedBy={`${fid}-err`}
+              dialogLabel={`Choose the ${f.label.toLowerCase()}`}
+              className={input}
+            />
+            <FieldError id={`${fid}-err`} message={errors[f.name]} floating />
+          </>
+        ) : f.type === "select" ? (
           <div className="relative">
             <input type="hidden" name={f.name} value={value} />
             {/* Same dropdown as the home page form: scrolls like the page and never locks it */}
@@ -486,7 +517,16 @@ export default function EnquiryTabs({
                   ))}
                 </ul>
               )}
-              {data.note && <p className="mt-1 border-t border-[#e3e8f0] pt-4 text-16 text-paragraph">{data.note}</p>}
+              {/* Top line only when the ticks row sits above; otherwise the steps list's own bottom line already separates it */}
+              {data.note && (
+                <p
+                  className={`mt-1 text-16 text-paragraph ${
+                    data.steps.length > 0 && !(data.ticks && data.ticksAfterSteps) ? "" : "border-t border-[#e3e8f0] pt-4"
+                  }`}
+                >
+                  {data.note}
+                </p>
+              )}
               {data.glance && (
                 <p className="rounded-xl bg-bgF5F9FC px-4 py-3 text-16 text-paragraph">
                   <b className="font-medium text-[#111]">{data.glance.strong}</b> {glanceText(data.glance)}

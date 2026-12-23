@@ -63,7 +63,7 @@ function Block({ s }: { s: Section }) {
             {s.buttons && (
               <div className="mt-5 flex flex-wrap gap-4">
                 {s.buttons.map((b) => (
-                  <CustomButton key={b.text} text={b.text} icon={b.icon} bgButton={b.bgButton} dark={b.dark} href={b.href} />
+                  <CustomButton key={b.text} text={b.text} icon={b.icon} bgButton={b.bgButton} dark={b.dark} href={b.href} hideUrl={b.hideUrl} />
                 ))}
               </div>
             )}

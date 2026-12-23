@@ -1,14 +1,20 @@
 import { portfolioData, portfolioFormatted } from "@/app/components/common/data";
 // Generated from the Microsoft pages handoff (a131-gsit-microsoft-pages), word for word.
 import type { MicrosoftPageData } from "../types";
+import { SITE, CANONICAL_SITE } from "@/app/components/common/site";
+import { businessRef } from "@/app/components/common/businessSchema";
+
+// og:url and schema IDs on the live domain; images stay on SITE, where the files are served
+const URL = `${CANONICAL_SITE}/microsoft-defender`;
+const IMAGE = `${SITE}/assets/images/microsoft/microsoft-defender-mob-banner.jpeg`;
 
 export const page: MicrosoftPageData = {
   slug: "microsoft-defender",
   seo: {
-    title: "Microsoft Defender in Dubai | Endpoint Security | GS IT",
+    title: "Microsoft Defender in Dubai | Licensing & Setup | GS IT",
     description: `Microsoft Defender in Dubai for laptops, servers, email and identities. Licensed, deployed and supported by GS IT for ${portfolioFormatted.clients}+ UAE businesses.`,
-    ogTitle: "Microsoft Defender in Dubai | GS IT",
-    ogDescription: `Microsoft Defender in Dubai for laptops, servers, email and identities. Licensed, deployed and supported by GS IT for ${portfolioFormatted.clients}+ UAE businesses.`,
+    ogTitle: "Microsoft Defender Security Solutions | GS IT Dubai",
+    ogDescription: "Protect your business endpoints, email, identities and cloud applications with Microsoft Defender licensing, deployment and security support from GS IT.",
     // Share image: the page's mobile banner
     image: "/assets/images/microsoft/microsoft-defender-mob-banner.jpeg",
     imageWidth: 980,
@@ -17,18 +23,44 @@ export const page: MicrosoftPageData = {
     imageAlt: "Security analyst watching threat alerts across three monitors"
   },
   jsonLd: [
+    // From the SEO handoff. Its Organization item is the site-wide business entity (printed by the shared layout),
+    // so it is left out here and referenced with businessRef.
     {
       "@context": "https://schema.org",
-      "@type": "Product",
-      name: "Microsoft Defender",
-      brand: {
-        "@type": "Brand",
-        name: "Microsoft"
-      },
-      category: "Security software",
-      description: `Microsoft Defender in Dubai for laptops, servers, email and identities. Licensed, deployed and supported by GS IT for ${portfolioFormatted.clients}+ UAE businesses.`,
-      url: "https://www.gs-it.ae/microsoft-defender",
-      image: "https://www.gs-it.ae/images/microsoft/microsoft-defender-portal.webp"
+      "@graph": [
+        {
+          "@type": "WebPage",
+          "@id": `${URL}#webpage`,
+          url: URL,
+          name: "Microsoft Defender in Dubai",
+          description: "Microsoft Defender security solutions, licensing, deployment and support in Dubai.",
+          image: IMAGE,
+          publisher: businessRef,
+          mainEntity: { "@id": `${URL}#service` }
+        },
+        {
+          "@type": "Service",
+          "@id": `${URL}#service`,
+          name: "Microsoft Defender Security Solutions",
+          serviceType: "Microsoft Defender Implementation and Security Services",
+          description: "Microsoft Defender licensing, configuration, deployment and support for endpoint, email, identity and cloud security.",
+          url: URL,
+          image: IMAGE,
+          provider: businessRef,
+          areaServed: { "@type": "Country", name: "United Arab Emirates" },
+          mainEntityOfPage: { "@id": `${URL}#webpage` }
+        },
+        {
+          "@type": "Product",
+          "@id": `${URL}#product`,
+          name: "Microsoft Defender",
+          brand: { "@type": "Brand", name: "Microsoft" },
+          category: "Cybersecurity Software",
+          description: "Microsoft security solutions for endpoints, email, identities, servers and cloud applications.",
+          url: URL,
+          image: IMAGE
+        }
+      ]
     },
     {
       "@context": "https://schema.org",
@@ -65,7 +97,7 @@ export const page: MicrosoftPageData = {
     tag: "Microsoft Defender",
     heading: "Microsoft Defender in Dubai\nfor devices, email and identities",
     highlightLast: 5,
-    description: "Microsoft Defender protects laptops, servers, phones, email, user accounts and cloud apps, and joins what it finds into one incident in the Defender portal. GS IT licenses it, deploys it and tunes it to your environment.",
+    description: "Microsoft Defender protects laptops, servers, phones, email, user accounts and cloud apps. With the appropriate products and licenses, Defender XDR correlates related security alerts into incidents in the Defender portal. GS IT licenses it, deploys it and tunes it to your environment.",
     backgroundImage: "/assets/images/microsoft/microsoft-defender-banner.jpeg",
     backgroundImageAlt: "Security analyst watching threat alerts across three monitors",
     mobbanner: "/assets/images/microsoft/microsoft-defender-mob-banner.jpeg",
@@ -75,14 +107,16 @@ export const page: MicrosoftPageData = {
         icon: "ArrowDown",
         bgButton: "bg-primary",
         dark: true,
-        href: "#products"
+        href: "#products",
+        hideUrl: true
       },
       {
         text: "Request a review",
         icon: "",
         bgButton: "bg-white",
         dark: false,
-        href: "#enq=review&src=Hero%3A+Request+a+review"
+        href: "#enq=review&src=Hero%3A+Request+a+review",
+        hideUrl: true
       }
     ],
     points: [
@@ -145,7 +179,7 @@ export const page: MicrosoftPageData = {
         tag: "Defender products",
         heading: "Protection for each\nplace an attack starts",
         highlightLast: 4,
-        subhead: "Start with the products your licence already includes, then add the ones that close your biggest gaps.",
+        subhead: "Start with the products your license already includes, then add the ones that close your biggest gaps.",
         data: [
           {
             id: "defender-for-business",
@@ -166,7 +200,8 @@ export const page: MicrosoftPageData = {
             },
             enquire: {
               text: "Ask about it",
-              href: "#enq=quote&model=Defender+for+Business&src=Product%3A+Defender+for+Business"
+              href: "#enq=quote&model=Defender+for+Business&src=Product%3A+Defender+for+Business",
+              hideUrl: true
             }
           },
           {
@@ -174,7 +209,7 @@ export const page: MicrosoftPageData = {
             icon: "<rect x=\"3\" y=\"4\" width=\"14\" height=\"10\" rx=\"1.5\"></rect><path d=\"M7 18h6\"></path><rect x=\"17\" y=\"9\" width=\"5\" height=\"11\" rx=\"1.2\"></rect>",
             kicker: "Enterprise endpoints",
             title: "Defender for Endpoint",
-            lead: "Endpoint protection and response for larger organisations, in two plans.",
+            lead: "Endpoint protection and response for larger organizations, in two plans.",
             points: [
               "Plan 1: antivirus, attack surface reduction and device control",
               "Plan 2: endpoint detection and response and threat hunting",
@@ -187,7 +222,8 @@ export const page: MicrosoftPageData = {
             },
             enquire: {
               text: "Ask about it",
-              href: "#enq=quote&model=Defender+for+Endpoint&src=Product%3A+Defender+for+Endpoint"
+              href: "#enq=quote&model=Defender+for+Endpoint&src=Product%3A+Defender+for+Endpoint",
+              hideUrl: true
             }
           },
           {
@@ -208,7 +244,8 @@ export const page: MicrosoftPageData = {
             },
             enquire: {
               text: "Ask about it",
-              href: "#enq=quote&model=Defender+for+Office+365&src=Product%3A+Defender+for+Office+365"
+              href: "#enq=quote&model=Defender+for+Office+365&src=Product%3A+Defender+for+Office+365",
+              hideUrl: true
             }
           },
           {
@@ -229,7 +266,8 @@ export const page: MicrosoftPageData = {
             },
             enquire: {
               text: "Ask about it",
-              href: "#enq=quote&model=Defender+for+Identity&src=Product%3A+Defender+for+Identity"
+              href: "#enq=quote&model=Defender+for+Identity&src=Product%3A+Defender+for+Identity",
+              hideUrl: true
             }
           },
           {
@@ -250,7 +288,8 @@ export const page: MicrosoftPageData = {
             },
             enquire: {
               text: "Ask about it",
-              href: "#enq=quote&model=Defender+for+Cloud+Apps&src=Product%3A+Defender+for+Cloud+Apps"
+              href: "#enq=quote&model=Defender+for+Cloud+Apps&src=Product%3A+Defender+for+Cloud+Apps",
+              hideUrl: true
             }
           },
           {
@@ -271,7 +310,8 @@ export const page: MicrosoftPageData = {
             },
             enquire: {
               text: "Ask about it",
-              href: "#enq=quote&model=Defender+for+Cloud&src=Product%3A+Defender+for+Cloud"
+              href: "#enq=quote&model=Defender+for+Cloud&src=Product%3A+Defender+for+Cloud",
+              hideUrl: true
             }
           }
         ]
@@ -286,6 +326,7 @@ export const page: MicrosoftPageData = {
         subhead: "Check what you own before buying add-ons. This is how Microsoft packages Defender in the three most common plans.",
         data: [],
         table: {
+          freezeFirstColumn: true,
           columns: [
             "Capability",
             "Business Premium",
@@ -334,14 +375,16 @@ export const page: MicrosoftPageData = {
             icon: "ArrowRight",
             bgButton: "bg-primary",
             dark: true,
-            href: "#enq=review&src=Licensing%3A+Check+what+we+own"
+            href: "#enq=review&src=Licensing%3A+Check+what+we+own",
+            hideUrl: true
           },
           {
             text: "Get a quote",
             icon: "",
             bgButton: "bg-white",
             dark: false,
-            href: "#enq=quote&src=Licensing%3A+Get+a+quote"
+            href: "#enq=quote&src=Licensing%3A+Get+a+quote",
+            hideUrl: true
           }
         ]
       }
@@ -416,7 +459,7 @@ export const page: MicrosoftPageData = {
           {
             icon: "<rect x=\"4\" y=\"4\" width=\"7\" height=\"7\" rx=\"1.5\"></rect><rect x=\"13\" y=\"4\" width=\"7\" height=\"7\" rx=\"1.5\"></rect><rect x=\"4\" y=\"13\" width=\"7\" height=\"7\" rx=\"1.5\"></rect><rect x=\"13\" y=\"13\" width=\"7\" height=\"7\" rx=\"1.5\"></rect>",
             title: "All Microsoft security products",
-            description: "Compare the full range and what each licence includes.",
+            description: "Compare the full range and what each license includes.",
             link: {
               text: "Learn more",
               href: "/microsoft-365-security"
@@ -433,7 +476,8 @@ export const page: MicrosoftPageData = {
     faqData: [
       {
         question: "Can Microsoft Defender replace our current antivirus?",
-        answer: "Usually yes, on Business Premium or Microsoft 365 E3 or E5. Defender covers antivirus, detection and response on Windows, Mac and mobile. We run it alongside your current tool during the pilot, then remove the old agent so the two do not conflict."
+        answer: "Usually, yes. Business Premium includes Defender for Business, Microsoft 365 E3 includes Defender for Endpoint Plan 1, and E5 includes Plan 2. Endpoint detection and response (EDR) is included in Defender for Business and Endpoint Plan 2, but not Plan 1. We review device coverage and run a staged pilot before replacing your existing security tool.",
+        links: [{ text: "Business Premium", href: "/microsoft-365-pricing-plans" }]
       },
       {
         question: "What is the difference between Defender for Business and Defender for Endpoint?",
@@ -445,11 +489,16 @@ export const page: MicrosoftPageData = {
       },
       {
         question: "Does Defender protect servers?",
-        answer: "Yes. Windows and Linux servers are protected through Defender for Servers in Defender for Cloud, or through the Defender for Business servers add-on for smaller companies. Servers on-premises connect through Azure Arc."
+        answer: "Yes. Windows and Linux servers are protected through Defender for Servers in Defender for Cloud, or through the Defender for Business servers add-on for smaller companies. On-premises servers can connect through Azure Arc or other supported onboarding methods, depending on the plan.",
+        links: [{ text: "Azure Arc", href: "/azure-cloud-solutions" }]
       },
       {
         question: "Can GS IT monitor our Defender alerts?",
-        answer: "Yes. We configure alerting and respond to critical issues for clients on a GS IT AMC contract, with a 10-minute remote response. Round-the-clock monitoring of your Microsoft security alerts is available on a GS IT managed service plan."
+        answer: "Yes. We configure alerting and respond to critical issues for clients on a GS IT AMC contract, with a 10-minute remote response. Round-the-clock monitoring of your Microsoft security alerts is available on a GS IT managed service plan.",
+        links: [
+          { text: "GS IT AMC contract", href: "/it-amc-dubai" },
+          { text: "Round-the-clock monitoring of your Microsoft security alerts", href: "/soc-as-a-service" }
+        ]
       }
     ]
   },
@@ -460,7 +509,7 @@ export const page: MicrosoftPageData = {
     steps: [
       "Tell us your users, current plan and what you need.",
       "We review what you own and what is switched on.",
-      "You get a plan with licences, scope and quote."
+      "You get a plan with licenses, scope and quote."
     ],
     note: "",
     glance: {
@@ -485,16 +534,16 @@ export const page: MicrosoftPageData = {
       },
       {
         value: "quote",
-        label: "New licences",
+        label: "New licenses",
         title: "Request a Defender quote",
-        pickName: "New licences",
-        doneName: "new licences",
+        pickName: "New licenses",
+        doneName: "new licenses",
         modelField: "product"
       },
       {
         value: "renewal",
         label: "Renewal or add users",
-        title: "Renew or change licences",
+        title: "Renew or change licenses",
         pickName: "Renewal or add users",
         doneName: "renewal or add users",
         modelField: "product"

@@ -2,12 +2,13 @@ import { portfolioFormatted } from "@/app/components/common/data";
 import { portfolioData } from "../common/data";
 
 export const bannerData = {
-  tag: "BGM System Integrators · Dubai, UAE · Since 2013",
+  tag: "BGM System Integrators · Dubai, UAE",
   heading: "Multi-Zone Audio & \n Background Music Solutions in Dubai",
   highlightLast: 5,
   description: "GS IT designs and installs multi-zone BGM solutions for all commercial sites in the UAE with speaker coverage planned area by area from a measured site survey.",
   backgroundImage: "/assets/images/bgm-solutions/banner.jpeg",
   mobbanner: "/assets/images/bgm-solutions/mob-banner.jpeg",
+  backgroundImageAlt: "Black wall-mounted background music speaker beside a light strip on a white wall",
   points: [
     { value: `${portfolioData.years}+ Years`, desc: "Delivering AV & IT projects in the UAE" },
     { value: "100V Line", desc: "Distribution for long speaker runs across floors" },
@@ -20,14 +21,15 @@ export const bannerData = {
       icon: "/assets/images/icons/fullarrow.svg",
       bgButton: "bg-primary",
       dark: true,
-      href: "/",
+      href: "#solutions",
+      hideUrl: true,
     },
     {
       text: "Talk to <uppercase>BGM</uppercase> experts",
       icon: "/assets/images/icons/fullarrow.svg",
       bgButton: "bg-white",
       dark: false,
-      href: "/",
+      href: "/contact-it-services-dubai",
     },
   ],
 };
@@ -103,11 +105,13 @@ export const servicesData = {
   {
     type: "image",
     image: "/assets/images/bgm-solutions/overview1.jpeg",
+    alt: "Hand adjusting the volume dial on a fabric-covered smart speaker",
     title: "",
   },
   {
     type: "image",
     image: "/assets/images/bgm-solutions/overview2.jpeg",
+    alt: "Two black loudspeakers mounted on a pole among palm trees outdoors",
     title: "",
   },
   {
@@ -168,7 +172,7 @@ export const throwDistanceData = {
   tablecolumn: [
   { key: "key1", label: "Space Type" },
   { key: "key2", label: "Typical Zones" },
-  { key: "key3", label: "Distance for 6 m Wide Image" },
+  { key: "key3", label: "Speaker Layout" },
   { key: "key4", label: "Source Setup" },
 ],
 items: [
@@ -213,6 +217,7 @@ cta: {
   title: "Need a custom BGM layout for your commercial space?",
   description:"Every property demands a distinct zone configuration; our engineers build specialized BGM sound system customized to your exact layout.",
   button:'Book a consultation',
+  href: "/contact-it-services-dubai",
   background:"bg-[#F5F9FC]", 
 }
 };
@@ -223,15 +228,15 @@ export const partnersHeaderData = {
   highlightLast: 1,
 }
 export const partnerslogoData = [
-  { src: "/assets/images/bgm-solutions/partner1.svg", alt: "" },
-  { src: "/assets/images/bgm-solutions/partner2.svg", alt: "" },
-  { src: "/assets/images/bgm-solutions/partner3.svg", alt: "" },
-  { src: "/assets/images/bgm-solutions/partner4.svg", alt: "" },
-  { src: "/assets/images/bgm-solutions/partner5.svg", alt: "" },  
-  { src: "/assets/images/bgm-solutions/partner6.svg", alt: "" },  
-  { src: "/assets/images/bgm-solutions/partner7.svg", alt: "" },
-  { src: "/assets/images/bgm-solutions/partner8.svg", alt: "" },
-  { src: "/assets/images/bgm-solutions/partner9.svg", alt: "" },   
+  { src: "/assets/images/bgm-solutions/partner1.svg", alt: "Sony" },
+  { src: "/assets/images/bgm-solutions/partner2.svg", alt: "Marshall" },
+  { src: "/assets/images/bgm-solutions/partner3.svg", alt: "Bose" },
+  { src: "/assets/images/bgm-solutions/partner4.svg", alt: "Bowers & Wilkins" },
+  { src: "/assets/images/bgm-solutions/partner5.svg", alt: "JBL" },  
+  { src: "/assets/images/bgm-solutions/partner6.svg", alt: "Denon" },  
+  { src: "/assets/images/bgm-solutions/partner7.svg", alt: "Shure" },
+  { src: "/assets/images/bgm-solutions/partner8.svg", alt: "Sonos" },
+  { src: "/assets/images/bgm-solutions/partner9.svg", alt: "Yamaha" },   
 ];
 
 
@@ -241,12 +246,14 @@ export const partnerslogoData = [
 export const recomData = {
   backgroundImage: "/assets/images/bgm-solutions/ctabanner.jpeg",
   mobbanner: "/assets/images/bgm-solutions/mob-ctabanner.jpeg",
+  backgroundImageAlt: "Black wall-mounted background music speaker above a wooden reception desk in a bright lobby",
   tag: "",
   heading: "Start your BGM project with \n complete engineering support and \n custom design.",
   highlightLast: 13,
   description: "Talk to our technical specialists to align zone requirements, coverage needs, and installation schedules.",
   points:["Site Walkthrough at No Cost","Existing Cabling Assessed for Reuse","Room Left for Future Upgrades","Extended Support through AMC"],
-  cta: "Book a consultaton ",
+  cta: "Book a consultation",
+  ctaHref: "/contact-it-services-dubai",
 };
 
  
@@ -277,10 +284,11 @@ export const faqHeaderData = {
   {
     question: "Will the BGM systems run over our existing office network?",
     answer: "Yes, a background music system for office use typically runs over standard IT cabling alongside existing network traffic. We review switch capacity and PoE availability during the initial survey to set up required VLAN and QoS parameters. If your current network handles heavy data traffic, the audio distribution is separated into its own network segment.",
+    links: [{ text: "standard IT cabling", href: "/structured-cabling-company" }],
   },
   {
     question: "Which manufacturers do you work with?",
-    answer: "As an experienced background music provider, GS IT partners with leading brands like Biamp, Bose, QSC, Crestron, and Yamaha to supply reliable BGM systems. Selection depends on your specific acoustic needs and physical mounting space. Equipment choices are finalized only after the coverage design is fully approved.",
+    answer: "As an experienced background music provider, GS IT supplies reliable BGM systems from leading audio brands such as Bose, JBL, Yamaha, Shure and Sony. Selection depends on your specific acoustic needs and physical mounting space. Equipment choices are finalized only after the coverage design is fully approved.",
   },
   {
     question: "How long does an installation usually take?",
@@ -289,6 +297,7 @@ export const faqHeaderData = {
   {
     question: "What happens if a speaker or amplifier fails after a handover?",
     answer: "Hardware issues fall under the standard manufacturer warranty. On-site labor and hardware replacement by our engineers are included for clients with an active GS IT AMC contract. Non-contract sites can request pay-as-you-go service calls, though remote monitoring is only provided under the AMC.",
+    links: [{ text: "GS IT AMC contract", href: "/av-annual-maintenance-contract" }],
   },
   {
     question: "Can we add zones later without replacing the system?",
@@ -297,6 +306,14 @@ export const faqHeaderData = {
   {
     question: "Do you deliver BGM projects outside Dubai?",
     answer: "Yes, we provide background music services across the entire UAE, including Abu Dhabi, Sharjah, and the Northern Emirates. Headquartered in Dubai Silicon Oasis, our team handles commercial installations for all business background music setups. Mobilization timelines are outlined clearly during the quotation phase.",
+  },
+  {
+    question: "What is a BGM system and what does it do for a business?",
+    answer: "A BGM (background music) system plays managed music and announcements across one or more zones of a commercial site. Each zone can have its own volume and source, so a lobby, a restaurant and a car park can each sound right for their purpose. For hotels, malls, offices and clinics it sets the atmosphere, keeps sound consistent and lets staff make live announcements over the music.",
+  },
+  {
+    question: "What affects the cost of a BGM system?",
+    answer: "Cost depends on the number of zones, the area covered, the speaker type and finish, whether weatherproof outdoor units are needed, the amplifier and control equipment, and how much new cabling the site requires. GS IT confirms these during the site survey and quotes once the coverage design is agreed.",
   },
 ],
 };
@@ -313,31 +330,37 @@ export const WifiServicesData = {
  items: [
   {
     image: "/assets/images/bgm-solutions/speaker1.jpeg",
+    imageAlt: "Flush-mounted round speakers set into a white suspended ceiling",
     title: "In-Ceiling Audio Systems",
     description: "Flush-mounted units install cleanly into suspended or plastered ceiling surfaces.",
   },
   {
     image: "/assets/images/bgm-solutions/speaker2.jpeg",
+    imageAlt: "Black surface-mount speaker fixed to an indoor wall",
     title: "Surface-Mount Wall Speakers",
     description: "Slim indoor models attach directly to walls where ceiling access is restricted.",
   },
   {
     image: "/assets/images/bgm-solutions/speaker3.jpeg",
+    imageAlt: "Weatherproof wall speaker with water droplets mounted on a bamboo frame",
     title: "Weatherproof Wall Speakers",
     description: "Sealed wall enclosures provide full-range music across outdoor patios and decks.",
   },
   {
     image: "/assets/images/bgm-solutions/speaker4.jpeg",
+    imageAlt: "Black pendant loudspeaker hanging from a suspended ceiling",
     title: "Pendant & Open-Ceiling Loudspeakers",
     description: "Suspended hardware projects audio downward via high, open plenum structures.",
   },
   {
     image: "/assets/images/bgm-solutions/speaker5.jpeg",
+    imageAlt: "Slim floor-standing column speaker beside an armchair in a living space",
     title: "Column & Slim Line-Array Speakers",
     description: "Narrow sound beams reduce echo across tall, hard-surfaced lobby environments.",
   },
   {
     image: "/assets/images/bgm-solutions/speaker6.jpeg",
+    imageAlt: "White weatherproof horn speaker mounted on an outdoor pole with a junction box",
     title: "Weatherproof & High-Output Horns",
     description: "Durable enclosures carry voice and audio across wide outdoor service areas.",
   },
@@ -396,7 +419,7 @@ export const IndustriesHeaderData = {
 industryCTA: {
   title: "Your Environment",
   description: `Trusted by ${portfolioFormatted.clients}+ clients, we can adapt the BGM setups to your venue.`,
-  href: "/",
+  href: "/contact-it-services-dubai",
 },
 };
 export const postdevelopmentData = {

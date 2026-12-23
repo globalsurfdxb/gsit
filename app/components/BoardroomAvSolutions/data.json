@@ -956,8 +956,8 @@
     ]
   },
   "ctaData": {
-    "backgroundImage": "/assets/images/ballroom/ctabanner.jpeg",
-    "mobbanner": "/assets/images/ballroom/mob-cta.jpeg",
+    "backgroundImage": "/assets/images/ballroom/boadroom-cta.webp",
+    "mobbanner": "/assets/images/ballroom/boadroom-cta-mbl.webp",
     "tag": "Planning a Boardroom AV Project?",
     "heading": "Start With the Room. \n We'll Size the System to It.",
     "highlightLast": 10,
