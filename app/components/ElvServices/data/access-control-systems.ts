@@ -1,11 +1,13 @@
 // Generated word for word from the design handoff (ai-40-ganesh-gsit-elv-surveillance-handoff/pages/access-control-systems.html).
 import type { ElvPage } from "../types";
-import { SITE } from "@/app/components/common/site";
+import { CANONICAL_SITE } from "@/app/components/common/site";
 import { portfolioData, portfolioFormatted } from "@/app/components/common/data";
 import { ELV_ROUTES as ROUTES, ROBOTS, callbackFields } from "./shared";
 
-import { BUSINESS_ID } from "@/app/components/common/businessSchema";
+import { businessRef } from "@/app/components/common/businessSchema";
 const IMG = "/assets/images/access-control-systems";
+// Schema IDs and URLs on the live domain
+const LIVE = `${CANONICAL_SITE}/access-control-systems`;
 const TITLE = "Access Control Systems Dubai | Secure Your Premises | GS IT";
 const DESCRIPTION =
   "Access control systems in Dubai for doors, gates & lifts. GS IT surveys, designs & installs card, biometric & ANPR entry. Book a site survey.";
@@ -22,6 +24,8 @@ export const accessControlSystems: ElvPage = {
     robots: ROBOTS,
     ogTitle: OG_TITLE,
     ogDescription: OG_DESCRIPTION,
+    ogUrl: LIVE,
+    // Share image: replaced in page.tsx by the mobile banner (bannerShareImage); kept as the fallback
     image: `${IMG}/access-control-systems-og.jpg`,
     imageWidth: 920,
     imageHeight: 765,
@@ -36,8 +40,8 @@ export const accessControlSystems: ElvPage = {
     description:
       "GS IT designs and installs access control systems that manage every door, gate and lift for businesses across the UAE. You decide who gets in. The system remembers the rest.",
     buttons: [
-      { text: "Book a Site Survey", href: "#quote", outline: false },
-      { text: "View Solutions", href: "#solutions", outline: true },
+      { text: "Book a Site Survey", href: "#quote", outline: false, hideUrl: true },
+      { text: "View Solutions", href: "#solutions", outline: true, hideUrl: true },
     ],
     points: [
       { value: `${portfolioData.years}+`, desc: "Years in UAE IT Deployment" },
@@ -92,31 +96,31 @@ export const accessControlSystems: ElvPage = {
       },
       items: [
         {
-          image: { src: `${IMG}/vehicle-access-control-system.webp`, alt: "Vehicle Access Control System", width: 263, height: 192 },
+          image: { src: `${IMG}/vehicle-access-control-system.webp`, alt: "Driver presenting an access credential to a vehicle entry reader", width: 263, height: 192 },
           label: "Vehicle entry",
           title: "Validates Plates & Tags at the Entry Gate",
           text: "Number plate recognition (ANPR) or a windscreen RFID tag clears approved vehicles at the gate, and others wait for a quick manual check.",
         },
         {
-          image: { src: `${IMG}/commercial-access-control-system.webp`, alt: "Commercial Access Control Systems", width: 263, height: 192 },
+          image: { src: `${IMG}/commercial-access-control-system.webp`, alt: "Exterior of a large commercial building", width: 263, height: 192 },
           label: "Lobby",
           title: "Turnstiles & Flap Barriers Manage Foot Traffic",
           text: "Staff badge through the gates without breaking stride, while visitors sign in and receive a temporary pass at the desk.",
         },
         {
-          image: { src: `${IMG}/elevator-access-control-system.webp`, alt: "Elevator Access Control System", width: 263, height: 192 },
+          image: { src: `${IMG}/elevator-access-control-system.webp`, alt: "Hand holding an access card next to an elevator control panel", width: 263, height: 192 },
           label: "Vertical movement",
           title: "Elevators Stop at Permitted Floors Only",
           text: "A credential presented inside the lift decides which floor buttons respond, keeping people to the floors they can access.",
         },
         {
-          image: { src: `${IMG}/office-access-control-system.webp`, alt: "Office Access Control System", width: 263, height: 192 },
+          image: { src: `${IMG}/office-access-control-system.webp`, alt: "Biometric keypad reader beside a glass office door", width: 263, height: 192 },
           label: "Interior doors",
           title: "Doors Open Only to the Right Personnel",
           text: "Each suite, department and meeting room has a reader that scans a credential and checks the role before letting anyone in.",
         },
         {
-          image: { src: `${IMG}/data-center-access-control-system.webp`, alt: "Data Center Access Control System", width: 263, height: 192 },
+          image: { src: `${IMG}/data-center-access-control-system.webp`, alt: "Access card held near a keypad and access control reader", width: 263, height: 192 },
           label: "High-security areas",
           title: "Strict Controls for Sensitive Rooms",
           text: "Confidential areas allow only approved staff through a tighter credential check, such as card plus fingerprint, with each entry and exit logged for review.",
@@ -132,6 +136,7 @@ export const accessControlSystems: ElvPage = {
         highlightLast: 4,
         subhead: "We design, install and manage access control solutions across the UAE, customized to your specific requirements.",
       },
+      itemHeading: "h4",
       groups: [
         {
           title: "Building Access Control Solutions",
@@ -165,7 +170,7 @@ export const accessControlSystems: ElvPage = {
       heading: "Need Reliable AMC Support\nfor Your Access Control Systems?",
       highlightLast: 5,
       text: "Locks, readers and controllers need scheduled checks, firmware updates and battery tests to keep every entry point working. Our AMC plans cover preventive visits and fault response across the UAE.",
-      button: { text: "Discuss an AMC Plan", href: "#quote" },
+      button: { text: "Discuss an AMC Plan", href: "#quote", hideUrl: true },
     },
     {
       id: "features",
@@ -228,6 +233,7 @@ export const accessControlSystems: ElvPage = {
     {
       id: "ac-partners",
       type: "partners",
+      layout: "slider",
       head: {
         tag: "Our partners",
         heading: "Trusted Technology\nAlliances",
@@ -248,15 +254,16 @@ export const accessControlSystems: ElvPage = {
       head: { tag: "The GS IT model", heading: "One Partner.\nComplete Security Coverage.", highlightLast: 3, subhead: "" },
       lead: {
         badge: "The GS IT approach",
+        prefix: "Trusted by",
         value: `${portfolioFormatted.clients}+`,
-        label: "Businesses across the UAE trust us with their facility protection",
-        text: `GS IT designs, deploys, and maintains your access control, CCTV and network as one coordinated system, backed by ${portfolioData.years}+ years of IT deployment in the UAE. That integrated approach is why over ${portfolioFormatted.clients} businesses across the UAE trust us with their facility protection.`,
+        label: "UAE Businesses",
+        text: `GS IT designs, deploys, and maintains your access control, CCTV and network as one coordinated system, backed by ${portfolioData.years}+ years of IT deployment in the UAE. Over ${portfolioFormatted.clients} businesses across the UAE trust GS IT for IT and technology solutions.`,
       },
       items: [
         { icon: "<rect x=\"9\" y=\"2.5\" width=\"6\" height=\"5\" rx=\"1\"/><rect x=\"2\" y=\"16.5\" width=\"6\" height=\"5\" rx=\"1\"/><rect x=\"16\" y=\"16.5\" width=\"6\" height=\"5\" rx=\"1\"/><path d=\"M12 7.5V12M5 16.5v-3h14v3\"/>", title: "Network & Security Under One Team", text: "The engineers who cable your doors also configure the switches and VLANs your controllers run on." },
         { icon: "<path d=\"M12 3v18M5 7h14M5 7l-3 7a3.5 3.5 0 0 0 6 0zM19 7l-3 7a3.5 3.5 0 0 0 6 0z\"/>", title: "Vendor-Neutral Hardware Choice", text: "We recommend the reader and controller brand that fits your site, not the one with the best margin." },
-        { icon: "<path d=\"M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z\"/><path d=\"M8.5 12l2.5 2.5 4.5-5\"/>", title: "Compliance Checked Before Ordering", text: "Every Dubai design is checked against SIRA requirements before hardware is ordered, so nothing gets replaced later." },
-        { icon: "<path d=\"M12 3c1 3 4 5 4 9a4 4 0 0 1-8 0c0-2 1-3 2-4 0 2 1 3 2 3 0-3-1-5 0-8z\"/><path d=\"M5 21h14\"/>", title: "Fire Alarm Release Wired In", text: "Doors on escape routes are wired to release when the fire alarm triggers, as UAE fire code requires." },
+        { icon: "<path d=\"M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z\"/><path d=\"M8.5 12l2.5 2.5 4.5-5\"/>", title: "Compliance Checked Before Ordering", text: "We check the applicable SIRA requirements before ordering hardware to reduce the risk of noncompliant equipment and rework." },
+        { icon: "<path d=\"M12 3c1 3 4 5 4 9a4 4 0 0 1-8 0c0-2 1-3 2-4 0 2 1 3 2 3 0-3-1-5 0-8z\"/><path d=\"M5 21h14\"/>", title: "Fire Alarm Release Wired In", text: "Access-controlled escape-route doors are designed for safe emergency egress, with fire-alarm release provided where required by the applicable UAE Fire and Life Safety Code and approved design." },
         { icon: "<path d=\"M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5z\"/>", title: "Work Outside Business Hours", text: "Drilling, cabling and lock changes in occupied offices can run in evenings or at weekends." },
         { icon: "<path d=\"M7 3h8l4 4v14H7z\"/><path d=\"M15 3v4h4M10 12h6M10 16h6\"/>", title: "As-Built Records at Handover", text: "You receive door schedules, wiring drawings, configuration backups and test results for every reader and lock." },
       ],
@@ -267,14 +274,14 @@ export const accessControlSystems: ElvPage = {
       head: { tag: "Compliance", heading: "Keeps You Prepared\nfor Regulatory Audits", highlightLast: 3, subhead: "" },
       lead: "Access control regulations vary across industries and emirates, making compliant logging essential during authority evaluations. In Dubai, the Security Industry Regulatory Agency (SIRA) sets specifications for access control systems and locks in its Preventive Systems Manual.",
       text: "GS IT designs access control solutions in Dubai against these SIRA requirements and hands over audit-ready documentation for regulatory approvals. Where you store fingerprint or face data, the system also has to meet UAE Federal Decree-Law No. 45 of 2021 on Personal Data Protection, or DIFC and ADGM data rules for free zone sites.",
-      button: { text: "Plan a SIRA-Compliant Setup", href: "#quote" },
+      button: { text: "Plan a SIRA-Compliant Setup", href: "#quote", hideUrl: true },
       card: {
         logo: { src: `${IMG}/logo-sira.webp`, alt: "SIRA, Security Industry Regulatory Agency logo", width: 80, height: 80 },
         title: "SIRA-Aligned Delivery",
         sub: "Dubai & UAE regulatory standards",
         checks: [
           "SIRA Preventive Systems Manual checked at design",
-          "Fire alarm release on escape-route doors",
+          "Fire-alarm release where required for access-controlled escape routes",
           "Equipment certificates, configuration records & test results",
         ],
       },
@@ -341,11 +348,12 @@ export const accessControlSystems: ElvPage = {
           question: "Do you integrate access control with our existing security stack?",
           answer:
             "Yes, access control can connect to your existing CCTV and intercoms, usually on the same management platform. That’s often where the real value shows up: an unusual door event can trigger a camera to record automatically. Cameras that support ONVIF, or that have a driver for the chosen platform, connect most directly. Older equipment gets assessed case by case. Where it can’t integrate directly, we plan a phased replacement, so the whole system doesn’t need to change at once.",
+          links: [{ text: "CCTV", href: "/cctv-solutions" }],
         },
         {
           question: "What are the compliance requirements for access control systems in the UAE?",
           answer:
-            "Most compliance requirements for access control systems in the UAE cover approved equipment, record-keeping and data retention for entry logs, and they vary by emirate and type of premises. In Dubai, the Security Industry Regulatory Agency (SIRA) sets specifications for access control systems and locks in its Preventive Systems Manual. We check each design against these requirements before any hardware gets ordered. Doors on escape routes must release when the fire alarm triggers, under the UAE Fire and Life Safety Code of Practice. Stored fingerprint or face data also falls under UAE Federal Decree-Law No. 45 of 2021 on Personal Data Protection, with separate rules in DIFC and ADGM. After installation, we hand over equipment certificates, configuration records and test results for inspections.",
+            "Most compliance requirements for access control systems in the UAE cover approved equipment, record-keeping and data retention for entry logs, and they vary by emirate and type of premises. In Dubai, the Security Industry Regulatory Agency (SIRA) sets specifications for access control systems and locks in its Preventive Systems Manual. We check each design against these requirements before any hardware gets ordered. Access-controlled escape-route doors must provide safe emergency egress, with fire-alarm release where required by the applicable UAE Fire and Life Safety Code and approved design. Stored fingerprint or face data also falls under UAE Federal Decree-Law No. 45 of 2021 on Personal Data Protection, with separate rules in DIFC and ADGM. After installation, we hand over equipment certificates, configuration records and test results for inspections.",
         },
         {
           question: "How scalable is the system if my business expands to multiple locations?",
@@ -360,7 +368,7 @@ export const accessControlSystems: ElvPage = {
         {
           question: "What happens if the access control system goes offline or there’s a network failure?",
           answer:
-            "Most enterprise door controllers keep working on locally stored permissions when the network drops. The controller at each door holds its own copy of who’s allowed through, so daily access doesn’t depend on constant connectivity. Once the network returns, activity that happened offline syncs back to the central system automatically. A power cut is different: each lock follows its fail-safe or fail-secure setting, and a UPS on the controllers keeps doors working for a limited time. Some cloud-only readers need a live connection, so we check this before choosing hardware.",
+            "Most enterprise door controllers keep working on locally stored permissions when the network drops. The controller at each door holds its own copy of who’s allowed through, so daily access doesn’t depend on constant connectivity. Once the network returns, activity that happened offline syncs back to the central system automatically. A power cut is different: each lock follows its fail-safe or fail-secure setting, and a UPS on the controllers keeps doors working for a limited time. Emergency exit arrangements must still meet applicable fire and life safety requirements. Some cloud-only readers need a live connection, so we check this before choosing hardware.",
         },
         {
           question: "How long does access control installation take for a single site?",
@@ -391,291 +399,92 @@ export const accessControlSystems: ElvPage = {
       ],
     },
   ],
+  // Schema from the SEO handoff. ProfessionalService is printed site-wide by the shared layout (BusinessJsonLd),
+  // so it is referenced with businessRef and not repeated. page.tsx sets the WebPage and Service image from the
+  // mobile banner, and the FAQPage questions follow the visible FAQ.
   jsonLd: [
     {
       "@context": "https://schema.org",
+      "@type": "WebSite",
+      "@id": `${CANONICAL_SITE}/#website`,
+      url: `${CANONICAL_SITE}/`,
+      name: "GS IT",
+      publisher: businessRef,
+    },
+    {
+      "@context": "https://schema.org",
       "@type": "WebPage",
-      "@id": `${SITE}/access-control-systems#webpage`,
-      url: `${SITE}/access-control-systems`,
-      name: "Access Control Systems Dubai | Secure Your Premises | GS IT",
-      description: "Access control systems in Dubai for doors, gates & lifts. GS IT surveys, designs & installs card, biometric & ANPR entry. Book a site survey.",
+      "@id": `${LIVE}#webpage`,
+      url: LIVE,
+      name: TITLE,
+      description: DESCRIPTION,
+      publisher: businessRef,
+      mainEntity: { "@id": `${LIVE}#service` },
+      breadcrumb: { "@id": `${LIVE}#breadcrumb` },
       inLanguage: "en",
-      isPartOf: {
-        "@type": "WebSite",
-        "@id": `${SITE}/#website`,
-        url: `${SITE}/`,
-        name: "GS IT",
-        publisher: {
-          "@id": BUSINESS_ID
-        }
-      },
-      publisher: {
-        "@id": BUSINESS_ID
-      },
-      about: {
-        "@id": `${SITE}/access-control-systems#service`
-      },
-      breadcrumb: {
-        "@id": `${SITE}/access-control-systems#breadcrumb`
-      },
-      mainEntity: {
-        "@id": `${SITE}/access-control-systems#service`
-      },
-      primaryImageOfPage: {
-        "@type": "ImageObject",
-        "@id": `${SITE}/access-control-systems#primaryimage`,
-        url: `${SITE}/assets/images/access-control-systems/access-control-systems-og.jpg`,
-        width: 920,
-        height: 765,
-        caption: "Access control systems in Dubai: fingerprint reader, RFID card reader, turnstile and mobile access"
-      }
+      isPartOf: { "@id": `${CANONICAL_SITE}/#website` },
     },
     {
       "@context": "https://schema.org",
       "@type": "BreadcrumbList",
-      "@id": `${SITE}/access-control-systems#breadcrumb`,
+      "@id": `${LIVE}#breadcrumb`,
       itemListElement: [
-        {
-          "@type": "ListItem",
-          position: 1,
-          name: "Home",
-          item: `${SITE}/`
-        },
-        {
-          "@type": "ListItem",
-          position: 2,
-          name: "ELV Solutions",
-          item: `${SITE}/elv-company-in-dubai`
-        },
-        {
-          "@type": "ListItem",
-          position: 3,
-          name: "Access Control Systems",
-          item: `${SITE}/access-control-systems`
-        }
-      ]
+        { "@type": "ListItem", position: 1, name: "Home", item: `${CANONICAL_SITE}/` },
+        { "@type": "ListItem", position: 2, name: "ELV Solutions", item: `${CANONICAL_SITE}/elv-company-in-dubai` },
+        { "@type": "ListItem", position: 3, name: "Access Control Systems", item: LIVE },
+      ],
     },
     {
       "@context": "https://schema.org",
       "@type": "Service",
-      "@id": `${SITE}/access-control-systems#service`,
+      "@id": `${LIVE}#service`,
       name: "Access Control Solutions in Dubai",
-      serviceType: "Access Control System Design, Installation & Maintenance",
-      description: "GS IT designs and installs access control systems that manage every door, gate and lift for businesses across the UAE. You decide who gets in. The system remembers the rest.",
-      url: `${SITE}/access-control-systems`,
-      image: `${SITE}/assets/images/access-control-systems/access-control-systems-og.jpg`,
-      mainEntityOfPage: {
-        "@id": `${SITE}/access-control-systems#webpage`
-      },
-      provider: {
-        "@id": BUSINESS_ID
-      },
-      areaServed: {
-        "@type": "Country",
-        name: "United Arab Emirates"
-      },
+      serviceType: "Access Control System Design, Installation and Maintenance",
+      description: "GS IT designs, installs and maintains access control systems for doors, gates and lifts across businesses in the UAE.",
+      url: LIVE,
+      provider: businessRef,
+      mainEntityOfPage: { "@id": `${LIVE}#webpage` },
+      areaServed: { "@type": "Country", name: "United Arab Emirates" },
       isRelatedTo: [
-        {
-          "@type": "Service",
-          name: "Visitor Management Systems",
-          url: `${SITE}/visitor-management-system`
-        },
-        {
-          "@type": "Service",
-          name: "Queue Management Systems",
-          url: `${SITE}/queue-management-system`
-        },
-        {
-          "@type": "Service",
-          name: "Intercom Systems",
-          url: `${SITE}/intercom-systems`
-        },
-        {
-          "@type": "Service",
-          name: "Biometric Attendance System",
-          url: `${SITE}/biometric-attendance-solutions-dubai`
-        }
+        { "@type": "Service", name: "Visitor Management Systems", url: `${CANONICAL_SITE}/visitor-management-system` },
+        { "@type": "Service", name: "Queue Management Systems", url: `${CANONICAL_SITE}/queue-management-system` },
+        { "@type": "Service", name: "Intercom Systems", url: `${CANONICAL_SITE}/intercom-systems` },
+        { "@type": "Service", name: "Biometric Attendance Solutions", url: `${CANONICAL_SITE}/biometric-attendance-solutions-dubai` },
       ],
       hasOfferCatalog: {
         "@type": "OfferCatalog",
-        name: "Automated Access Mobility & Perimeter Control",
+        name: "Automated Access, Mobility & Perimeter Control",
         itemListElement: [
           {
             "@type": "OfferCatalog",
             name: "Building Access Control Solutions",
             itemListElement: [
-              {
-                "@type": "Offer",
-                itemOffered: {
-                  "@type": "Service",
-                  name: "Door Access Control Systems",
-                  description: "Card readers and keypads with electric locks restrict access at main entries, staff suites and shared doors."
-                }
-              },
-              {
-                "@type": "Offer",
-                itemOffered: {
-                  "@type": "Service",
-                  name: "Biometric Access Control",
-                  description: "Face and fingerprint readers unlock a door only when the scan matches an enrolled staff member."
-                }
-              },
-              {
-                "@type": "Offer",
-                itemOffered: {
-                  "@type": "Service",
-                  name: "Flap Barriers & Turnstiles",
-                  description: "Physical speed gates pair with badge scanners to control pedestrian entry at lobbies and staff entrances."
-                }
-              },
-              {
-                "@type": "Offer",
-                itemOffered: {
-                  "@type": "Service",
-                  name: "Elevator & Floor-Level Control",
-                  description: "Lift controls limit elevator stops to authorized floors based on badge rights, where the lift system supports it."
-                }
-              },
-              {
-                "@type": "Offer",
-                itemOffered: {
-                  "@type": "Service",
-                  name: "Visitor Management Systems",
-                  description: "Digital kiosks log guests, issue temporary passes, and alert host staff on arrival."
-                }
-              },
-              {
-                "@type": "Offer",
-                itemOffered: {
-                  "@type": "Service",
-                  name: "Centralized Access Management",
-                  description: "One management platform holds door policies, schedules and user rights for every facility location you run."
-                }
-              }
-            ]
+              "Door Access Control Systems",
+              "Biometric Access Control",
+              "Flap Barriers & Turnstiles",
+              "Elevator & Floor-Level Control",
+              "Visitor Management Systems",
+              "Centralized Access Management",
+            ].map((name) => ({ "@type": "Offer", itemOffered: { "@type": "Service", name } })),
           },
           {
             "@type": "OfferCatalog",
             name: "Vehicle Access & Parking Management",
             itemListElement: [
-              {
-                "@type": "Offer",
-                itemOffered: {
-                  "@type": "Service",
-                  name: "Automated Parking & Occupancy Guidance",
-                  description: "Bay sensors and overhead LED indicators guide drivers straight to available slots."
-                }
-              },
-              {
-                "@type": "Offer",
-                itemOffered: {
-                  "@type": "Service",
-                  name: "Visitor & Ticketed Parking Systems",
-                  description: "Automated pay kiosks and QR ticket dispensers handle guest validation and payment at the exit barrier."
-                }
-              },
-              {
-                "@type": "Offer",
-                itemOffered: {
-                  "@type": "Service",
-                  name: "Gate Access Control & Perimeter Security",
-                  description: "RFID/ANPR barriers manage daily traffic, while PAS 68 or IWA 14-1 rated bollards resist hostile vehicle impacts."
-                }
-              }
-            ]
-          }
-        ]
-      }
+              "Automated Parking & Occupancy Guidance",
+              "Visitor & Ticketed Parking Systems",
+              "Gate Access Control & Perimeter Security",
+            ].map((name) => ({ "@type": "Offer", itemOffered: { "@type": "Service", name } })),
+          },
+        ],
+      },
     },
     {
       "@context": "https://schema.org",
       "@type": "FAQPage",
-      "@id": `${SITE}/access-control-systems#faq`,
-      isPartOf: {
-        "@id": `${SITE}/access-control-systems#webpage`
-      },
-      mainEntity: [
-        {
-          "@type": "Question",
-          name: "Do you integrate access control with our existing security stack?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Yes, access control can connect to your existing CCTV and intercoms, usually on the same management platform. That’s often where the real value shows up: an unusual door event can trigger a camera to record automatically. Cameras that support ONVIF, or that have a driver for the chosen platform, connect most directly. Older equipment gets assessed case by case. Where it can’t integrate directly, we plan a phased replacement, so the whole system doesn’t need to change at once."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "What are the compliance requirements for access control systems in the UAE?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Most compliance requirements for access control systems in the UAE cover approved equipment, record-keeping and data retention for entry logs, and they vary by emirate and type of premises. In Dubai, the Security Industry Regulatory Agency (SIRA) sets specifications for access control systems and locks in its Preventive Systems Manual. We check each design against these requirements before any hardware gets ordered. Doors on escape routes must release when the fire alarm triggers, under the UAE Fire and Life Safety Code of Practice. Stored fingerprint or face data also falls under UAE Federal Decree-Law No. 45 of 2021 on Personal Data Protection, with separate rules in DIFC and ADGM. After installation, we hand over equipment certificates, configuration records and test results for inspections."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "How scalable is the system if my business expands to multiple locations?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Most access control platforms scale to multiple locations, because each new site joins the same central platform. Enterprise access control solutions let a business run one site or ten from a single dashboard. Permissions, schedules, and reporting stay consistent across each site you operate. The practical limits are the platform’s door and user licenses and the link between branches, which we size during design."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "Does access control replace a separate time attendance system?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "It can, if the access control platform can export clock-in data to your HR or payroll system. Clock-in and clock-out times then come straight from door and gate activity, with no separate time-tracking device needed. This works best when the HR system supports an open API or a standard data export such as CSV. We agree with you which doors count as clock-in points before go-live."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "What happens if the access control system goes offline or there’s a network failure?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Most enterprise door controllers keep working on locally stored permissions when the network drops. The controller at each door holds its own copy of who’s allowed through, so daily access doesn’t depend on constant connectivity. Once the network returns, activity that happened offline syncs back to the central system automatically. A power cut is different: each lock follows its fail-safe or fail-secure setting, and a UPS on the controllers keeps doors working for a limited time. Some cloud-only readers need a live connection, so we check this before choosing hardware."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "How long does access control installation take for a single site?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Most single-site access control installations take two to four weeks, depending on the number of entry points involved. Multi-site or high-security projects take longer because of additional cabling, lift integration and testing. Lead times for biometric readers or rated bollards can add time before work starts. We confirm an exact timeline only after the site assessment."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "What happens if an employee loses their access card or phone?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Most lost access cards and phone credentials can be deactivated from the admin dashboard within minutes of you reporting them. Once the change reaches the door controllers, the lost card or phone stops opening doors, even if someone else finds it. A replacement credential can be issued the same day without touching anyone else’s access."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "Cloud or on-premise access control: which suits my business?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Cloud and on-premise access control both work, and the right choice depends on your network, your IT team and your data rules. On-premise keeps the server and logs on your site, which suits businesses that must hold data locally. Cloud management lets you change rights and view reports from anywhere, but it depends on a stable internet link. Many systems also support a hybrid setup, with door controllers on-premise and the dashboard in the cloud. If your sector requires data to stay in the UAE, we confirm the cloud provider’s hosting region before you commit."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "What determines the cost of an access control system in Dubai?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Most access control costs come from three things: the number of doors, the credential type and whether cloud hosting is involved. Glass doors, fire-rated doors and lift integration add cost because they need specific locks or interfaces. Projects range from a single-door card reader to a multi-building biometric rollout with visitor management included. GS IT provides a detailed quote after the site assessment, once the actual scope is clear."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "Do you provide support after the access control system is installed?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Yes, GS IT supports access control systems after handover through an Annual Maintenance Contract (AMC). AMC visits cover lock alignment, door closer checks, controller battery tests and firmware updates for readers and controllers. Ongoing management and fault response are included only under an AMC contract, and support outside one is quoted per visit. Response times are set in the contract. See our AMC support plans."
-          }
-        }
-      ]
-    }
+      "@id": `${LIVE}#faq`,
+      isPartOf: { "@id": `${LIVE}#webpage` },
+      // mainEntity: built from the visible FAQ (elvJsonLd), all 10 questions
+    },
   ],
 };

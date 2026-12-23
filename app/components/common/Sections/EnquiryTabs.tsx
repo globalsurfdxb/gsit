@@ -517,7 +517,16 @@ export default function EnquiryTabs({
                   ))}
                 </ul>
               )}
-              {data.note && <p className="mt-1 border-t border-[#e3e8f0] pt-4 text-16 text-paragraph">{data.note}</p>}
+              {/* Top line only when the ticks row sits above; otherwise the steps list's own bottom line already separates it */}
+              {data.note && (
+                <p
+                  className={`mt-1 text-16 text-paragraph ${
+                    data.steps.length > 0 && !(data.ticks && data.ticksAfterSteps) ? "" : "border-t border-[#e3e8f0] pt-4"
+                  }`}
+                >
+                  {data.note}
+                </p>
+              )}
               {data.glance && (
                 <p className="rounded-xl bg-bgF5F9FC px-4 py-3 text-16 text-paragraph">
                   <b className="font-medium text-[#111]">{data.glance.strong}</b> {glanceText(data.glance)}

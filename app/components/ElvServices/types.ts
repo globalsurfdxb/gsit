@@ -47,6 +47,7 @@ export type Section =
   | (Base & {
       type: "solutions";
       groups: { title?: string; icon?: string; count?: string; image?: Img; items: (IconItem & { link?: Link })[] }[];
+      itemHeading?: "h3" | "h4"; // tag for the card titles (default h3); h4 sits them under the group titles
     })
   // Numbered photo cards with a small label, e.g. entry points from the gate to the critical zones
   | (Base & { type: "coverage"; items: { image: Img; label: string; title: string; text: string }[] })
@@ -58,23 +59,23 @@ export type Section =
   | (Base & { type: "sites"; items: IconItem[] })
   // Numbered steps without cards
   | (Base & { type: "steps"; items: { title: string; text: string }[] })
-  // Partner logos in bordered tiles
-  | (Base & { type: "partners"; logos: Img[] })
+  // Partner logos in bordered tiles; layout "slider": the home page's logo slider (PartnersSlider), subhead beside the heading
+  | (Base & { type: "partners"; logos: Img[]; layout?: "tiles" | "slider" })
   // Tinted reason cards; highlight: a navy card with a large figure at the end; lead: a navy banner above the cards
   | (Base & {
       type: "why";
       items: IconItem[];
       highlight?: { value: string; title: string; text: string };
-      lead?: { badge: string; value: string; label: string; text: string };
+      lead?: { badge: string; prefix?: string; value: string; label: string; text: string }; // prefix: small line above the figure
     })
   // Photo beside a panel with a heading, a line of text and a button (no section header)
-  | { type: "amc"; id: string; image: Img; heading: string; highlightLast: number; text: string; button: Link }
+  | { type: "amc"; id: string; image: Img; heading: string; highlightLast: number; text: string; button: Link & { hideUrl?: boolean } }
   // Text and a button beside a card with a logo, a title and ticked lines
   | (Base & {
       type: "compliance";
       lead: string;
       text: string;
-      button: Link;
+      button: Link & { hideUrl?: boolean };
       card: { logo: Img; title: string; sub: string; checks: string[] };
     })
   // Titled groups: small numbered cards, or icon cards with the last one navy
@@ -124,7 +125,7 @@ export interface ElvPage {
     heading: string;
     highlightLast: number;
     description: string;
-    buttons: (Link & { outline: boolean })[];
+    buttons: (Link & { outline: boolean; hideUrl?: boolean })[]; // hideUrl: same-page target, no address on hover
     points: { value: string; desc: string }[];
     image: Img;
     mobileImage?: string; // own crop for phones; omit to reuse image.src

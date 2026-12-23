@@ -96,6 +96,7 @@ const Index = () => (
       <ContactCta
         data={data.ctaData as CtaData}
         descclass="max-w-[65ch]"
+        hideOverlay
         sectionspace="pt-[393px] pb-4 md:py-82 2xl:py-[100px]  3xl:py-[135.5px]"
       />
     </div>

@@ -31,12 +31,13 @@ interface ctaProps {
   sectionspace?:string; // spacing of the text block; its top padding applies from 768px (phones show the photo above the text)
   mobileImageRatio?: string; // phones: shape of the photo block above the text, cropped to fit (default "4/3")
   mobileImagePosition?: string; // phones: which part of the photo the crop keeps (default "center"), e.g. "top"
+  hideOverlay?: boolean; // from 768px: leave out the white gradient over the photo (default off)
   // No longer used: phones now show the photo as its own block above the text. Kept so existing pages still compile.
   mobileBgSize?: string;
   mobileFadeRatio?: string;
 }
 
-export default function FooterCta({ data, descclass, sectionspace = "", mobileImageRatio = "4/3", mobileImagePosition = "center" }: ctaProps) {
+export default function FooterCta({ data, descclass, sectionspace = "", mobileImageRatio = "4/3", mobileImagePosition = "center", hideOverlay = false }: ctaProps) {
   return (
     <section
       className="relative flex w-full flex-col overflow-hidden rounded-2xl bg-white md:min-h-[60dvh] md:flex-row md:items-center md:bg-cover md:bg-right md:bg-no-repeat md:bg-[image:var(--cta-bg)] xl:min-h-[81.913dvh]"
@@ -65,7 +66,9 @@ export default function FooterCta({ data, descclass, sectionspace = "", mobileIm
         />
       )}
       {/* White behind the text, fading to transparent on the right (desktop) */}
-      <div className="hidden md:block absolute inset-0 bg-linear-to-r from-white from-40% via-white/80 via-60% to-transparent" />
+      {!hideOverlay && (
+        <div className="hidden md:block absolute inset-0 bg-linear-to-r from-white from-40% via-white/80 via-60% to-transparent" />
+      )}
       <div className="container relative z-[1] rounded-2xl">
         <div className="" >
           <div className={`${sectionspace} py-52 relative w-fit max-md:pt-2!`}>
