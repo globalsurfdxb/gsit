@@ -73,6 +73,8 @@ interface BannerProps {
   contentWidth3xl?: string;
   contentMaxWidth?: number;
   darkMode?: boolean;
+  // With darkMode: heading highlight and point values in the primary colour from 768px up (phones keep the light blue on navy)
+  darkAccentPrimary?: boolean;
   // With darkMode: a hex colour (e.g. "#22242c") for the fades and the phone background, in place of the default navy.
   // For photos that are already dark (AV control & room automation page).
   darkTone?: string;
@@ -197,6 +199,7 @@ export default function BannerMain({
   contentWidth3xl = "57",
   contentMaxWidth,
   darkMode = false,
+  darkAccentPrimary = false,
   darkTone,
   desktopOverlay = false,
   sideFadeWide = false,
@@ -484,7 +487,7 @@ export default function BannerMain({
                   <HeadingTag
                     as="h1"
                     highlightLast={bannerData.highlightLast}
-                    className={`${darkMode ? "headingstyle" : ""} text-heading  lg:!whitespace-pre-normal md:!whitespace-pre-line  `}
+                    className={`${darkMode ? (darkAccentPrimary ? "headingstyle accentprimary" : "headingstyle") : ""} text-heading  lg:!whitespace-pre-normal md:!whitespace-pre-line  `}
                     text={bannerData.heading}
                   />
                   {bannerData.subheading && (
@@ -561,7 +564,7 @@ export default function BannerMain({
                         {bannerData.points?.map((point, i) => (
                           <div key={i} className={`${classpointdes}`}>
                             <p
-                              className={`${darkMode ? "!text-[#BFD9FF]" : "text-primary"} text-24 variant font-medium !leading-[1.6] lg:!leading-[1.3334] tracking-[-3%] `}
+                              className={`${darkMode ? (darkAccentPrimary ? "!text-[#BFD9FF] md:!text-primary" : "!text-[#BFD9FF]") : "text-primary"} text-24 variant font-medium !leading-[1.6] lg:!leading-[1.3334] tracking-[-3%] `}
                             >
                               {point.value}
                             </p>

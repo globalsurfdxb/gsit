@@ -65,18 +65,14 @@ export const data: EnvPageData = {
     "tag": "CCTV Solutions · Villas & Homes",
     "heading": "CCTV Camera for Home & Villa\n Installation in Dubai",
     "highlightLast": 3,
-    "description": "Home security cameras deter crime, send instant alerts and give you evidence if something goes wrong. GS IT provides villa and home CCTV installation in Dubai for villas, townhouses and apartments, with night vision and live view on your phone. Part of our CCTV solutions in Dubai.",
+    "description": "Home security cameras deter crime, send instant alerts and give you evidence if something goes wrong. GS IT provides villa and home CCTV installation in Dubai for villas, townhouses and apartments, with night vision and live view on your phone. ",
     "descriptionLinks": [
       {
         "text": "CCTV solutions in Dubai",
         "href": "/cctv-solutions"
       }
     ],
-    "keypoints": [
-      "Wired or Wi-Fi cameras for your home",
-      "Live view & alerts on your phone",
-      "Placed to respect your neighbors’ privacy"
-    ],
+    
     "backgroundImage": "/assets/images/cctv-home/villa-home-cctv-camera-dubai-hero.webp",
     "mobbanner": "/assets/images/cctv-home/villa-home-cctv-camera-dubai-mob-banner.jpeg",
     "buttons": [

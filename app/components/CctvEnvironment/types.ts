@@ -278,6 +278,9 @@ export interface EnvPageData {
     offers: string[];
   };
   banner: FeatureItem;
+  bannerNoFade?: boolean; // opt-in: no fade over the desktop banner photo (1280px+); tablets keep a white fade from the left (not with bannerDark)
+  bannerDark?: boolean; // opt-in: white copy and navy phone background, for dark or saturated banner photos
+  bannerAccentPrimary?: boolean; // with bannerDark: heading highlight and point values in the primary colour (768px+)
   clients?: boolean | string[]; // show the "Our clients" logo strip under the hero (all logos, or only these alts)
   sections: EnvSection[];
   faq: { tag: string; heading: string; highlightLast: number; subhead: string; contact?: boolean; faqData: { question: string; answer: string }[] };

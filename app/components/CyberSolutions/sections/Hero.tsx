@@ -9,18 +9,21 @@ const ARROW = "/assets/images/icons/fullarrow.svg";
 // darkTone: white copy on a fade in this hex colour, for dark navy banner photos (e.g. the IoT page); leave off for the usual white fade
 // desktopOverlay: the full-width fade over the desktop photo (default on); false uses the banner's standard side fade instead
 // sideFadeWide: with desktopOverlay false, keep that side fade on wide screens (1715px+) too
+// noFade: no fade over the desktop photo (1280px+); tablets keep a white fade from the left so the copy stays readable
 export default function Hero({
   page,
   art,
   darkTone,
   desktopOverlay = true,
   sideFadeWide = false,
+  noFade = false,
 }: {
   page: CyberSolutionPage;
   art?: ReactNode;
   darkTone?: string;
   desktopOverlay?: boolean;
   sideFadeWide?: boolean;
+  noFade?: boolean;
 }) {
   const h = page.hero;
   return (
@@ -51,6 +54,8 @@ export default function Hero({
       keypointsColumns={1}
       desktopOverlay={desktopOverlay}
       sideFadeWide={sideFadeWide}
+      customFade={noFade ? "none" : undefined}
+      tabletOverlay={noFade}
       darkMode={!!darkTone}
       darkTone={darkTone}
       contentWidthLg="57"

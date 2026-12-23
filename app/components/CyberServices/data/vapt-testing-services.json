@@ -329,11 +329,7 @@
   "backgroundImageAlt": "Security assessment dashboard with risk alerts beside a shield and magnifying glass",
   "mobbanner": "/assets/images/cybersecurity/security-pages/vapt-assessment-dashboard.webp",
   "mobbannerAlt": "Security assessment dashboard with risk alerts beside a shield and magnifying glass",
-  "keypoints": [
-   "Authorized security testing",
-   "Network, apps & cloud",
-   "Risk-focused findings"
-  ],
+   
   "buttons": [
    {
     "text": "Discuss Your Requirements",

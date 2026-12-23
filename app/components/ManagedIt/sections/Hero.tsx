@@ -27,7 +27,8 @@ export default function Hero({ page }: { page: ManagedItPage }) {
           href: b.href,
           hideUrl: b.hideUrl,
           icon: ARROW,
-          bgButton: b.outline ? "bg-white" : "bg-primary",
+          bgButton: b.transparent ? "bg-transparent" : b.outline ? "bg-white" : "bg-primary",
+          hoverBg: b.transparent ? "bg-white/40" : undefined,
           dark: !b.outline,
         })),
         points: h.points,
@@ -39,6 +40,7 @@ export default function Hero({ page }: { page: ManagedItPage }) {
       contentWidthLg="57"
       mobileImageRatio={h.mobileImageRatio}
       mobileImagePosition={h.mobileImagePosition}
+      tabletOverlay={h.tabletOverlay}
     />
       <TrustedBy TrustedbyData={page.trustedBy} small={page.trustedBySmall} />
     </>

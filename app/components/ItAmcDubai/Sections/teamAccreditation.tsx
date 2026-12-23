@@ -181,7 +181,7 @@ export const TeamAccreditationSection: React.FC<
         />
 
         {/* Team roles */}
-        <IconRoleGrid items={teams} columns={columns} fallbackIcons={ICON_MAP} />
+        <IconRoleGrid items={teams} columns={columns} fallbackIcons={ICON_MAP} strokeWidth={1} />
 
         {/* Key accreditation */}
         <div className="mt-52 p-4 lg:p-6 rounded-[16x] bg-[#FDFDFD]  ">
