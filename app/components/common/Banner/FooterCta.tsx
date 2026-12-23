@@ -31,13 +31,14 @@ interface ctaProps {
   sectionspace?:string; // spacing of the text block; its top padding applies from 768px (phones show the photo above the text)
   mobileImageRatio?: string; // phones: shape of the photo block above the text, cropped to fit (default "4/3")
   mobileImagePosition?: string; // phones: which part of the photo the crop keeps (default "center"), e.g. "top"
+  smoothMobileFade?: boolean; // phones, opt-in: a taller, gradual fade from the photo into the white text area (default: short fade)
   hideOverlay?: boolean; // from 768px: leave out the white gradient over the photo (default off)
   // No longer used: phones now show the photo as its own block above the text. Kept so existing pages still compile.
   mobileBgSize?: string;
   mobileFadeRatio?: string;
 }
 
-export default function FooterCta({ data, descclass, sectionspace = "", mobileImageRatio = "4/3", mobileImagePosition = "center", hideOverlay = false }: ctaProps) {
+export default function FooterCta({ data, descclass, sectionspace = "", mobileImageRatio = "4/3", mobileImagePosition = "center", smoothMobileFade = false, hideOverlay = false }: ctaProps) {
   return (
     <section
       className="relative flex w-full flex-col overflow-hidden rounded-2xl bg-white md:min-h-[60dvh] md:flex-row md:items-center md:bg-cover md:bg-right md:bg-no-repeat md:bg-[image:var(--cta-bg)] xl:min-h-[81.913dvh]"
@@ -53,7 +54,11 @@ export default function FooterCta({ data, descclass, sectionspace = "", mobileIm
           className="object-cover"
           style={{ objectPosition: mobileImagePosition }}
         />
-        <div aria-hidden="true" className="absolute inset-x-0 bottom-0 h-1/4 bg-linear-to-b from-transparent to-white" />
+        {smoothMobileFade ? (
+          <div aria-hidden="true" className="absolute inset-x-0 bottom-0 h-3/5 bg-[linear-gradient(180deg,rgba(255,255,255,0)_0%,rgba(255,255,255,0.12)_25%,rgba(255,255,255,0.4)_50%,rgba(255,255,255,0.75)_72%,rgba(255,255,255,0.94)_88%,#fff_100%)]" />
+        ) : (
+          <div aria-hidden="true" className="absolute inset-x-0 bottom-0 h-1/4 bg-linear-to-b from-transparent to-white" />
+        )}
       </div>
       {/* From 768px: the desktop photo fills the section behind the text */}
       {data.backgroundImageAlt && (

@@ -84,6 +84,9 @@ export const onCallItSupport: ManagedItPage = {
       ...MOBILE_HERO_IMAGE,
       alt: HERO_ALT,
     },
+    // Phones: a shorter crop of the photo, keeping the engineer's face and headset
+    mobileImageRatio: "4/3",
+    mobileImagePosition: "center 25%",
   },
   trustedBy: [
     {

@@ -19,7 +19,7 @@ const data = fillPortfolio(rawData);
 // AV installation & integration services page. Same layout family as the AV consulting page.
 const Index = () => (
   <>
-    <BannerMain bannerData={data.bannerData as BannerData} descstyle="max-w-[62ch]" desktopOverlay />
+    <BannerMain bannerData={data.bannerData as BannerData} descstyle="max-w-[62ch]" desktopOverlay mobileImageRatio="716/732" mobileImagePosition="center 30%" />
     <TrustedBy TrustedbyData={TrustedbyData} />
     <OverviewBento data={data.overviewData as BentoData} variant={"subtitleBorder"} subtitleClass="max-w-[110ch]" />
     <FactorGroups id="programming" data={data.installationData as FactorGroupsData} variant={"subtitle"} subtitleClass="max-w-[110ch]" groupHeadings hideUrls />

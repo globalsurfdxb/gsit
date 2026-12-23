@@ -132,6 +132,22 @@ export default function Index({ data, gridcount, variant, subtitleClass, classde
     }
   };
 
+  // Phones: the arrows above the tabs switch to the previous / next tab and scroll it into the middle of the row
+  const activeIndex = Math.max(0, data.cardData.findIndex((tab) => tab.id === activeTab));
+  const stepTab = (dir: "prev" | "next") => {
+    const index = activeIndex + (dir === "next" ? 1 : -1);
+    const tab = data.cardData[index];
+    if (!tab) return;
+    setActiveTab(tab.id);
+    requestAnimationFrame(() => {
+      const container = scrollRef.current;
+      const btn = tabRefs.current[index];
+      if (!container || !btn) return;
+      const left = btn.offsetLeft - container.offsetLeft - (container.clientWidth - btn.offsetWidth) / 2;
+      container.scrollTo({ left, behavior: "smooth" });
+    });
+  };
+
   const handleTabClick = (tabId: string, index: number) => {
     setActiveTab(tabId);
     // Wait a tick so layout/active-state styling settles before measuring.
@@ -143,9 +159,32 @@ export default function Index({ data, gridcount, variant, subtitleClass, classde
       <div className="container">
         <SectionHeader data={data} variant={variant} subtitleClass={subtitleClass} />
 
-        <div className="group relative mb-4 2xl:mb-10.5 mt-52 overflow-hidden rounded-[32px]">
+        {/* Phones and tablets: prev / next arrows in a row above the tabs (top right), so they never cover a tab;
+            each click opens the previous / next tab */}
+        {(canScrollPrev || canScrollNext) && (
+          <div className="lg:hidden mt-52 flex items-center justify-end gap-2">
+            {(["prev", "next"] as const).map((dir) => {
+              const enabled = dir === "prev" ? activeIndex > 0 : activeIndex < data.cardData.length - 1;
+              const Arrow = dir === "prev" ? ArrowLeft : ArrowRight;
+              return (
+                <button
+                  key={dir}
+                  type="button"
+                  onClick={() => stepTab(dir)}
+                  disabled={!enabled}
+                  aria-label={dir === "prev" ? "Previous tab" : "Next tab"}
+                  className="cursor-pointer w-10 h-10 rounded-full bg-white flex items-center justify-center shadow-[0px_0px_7px_1px_#dcd9d9] transition-opacity disabled:opacity-40 disabled:cursor-default"
+                >
+                  <Arrow className="w-7 h-7 text-primary" strokeWidth={1} />
+                </button>
+              );
+            })}
+          </div>
+        )}
+
+        <div className={`group relative mb-4 2xl:mb-10.5 ${canScrollPrev || canScrollNext ? "mt-3 lg:mt-52" : "mt-52"} overflow-hidden rounded-[32px]`}>
           {canScrollPrev && (
-            <div>
+            <div className="hidden lg:block">
               <div className="hidden lg:block absolute w-[15%] h-full left-0 top-0 blur-lg bg-[linear-gradient(270deg,#ffffff8f_3.29%,#ffffff_23.29%,#ffffffde_94.24%)] transition-opacity duration-300 group-hover:opacity-0"></div>
               <button
                 type="button"
@@ -185,7 +224,7 @@ export default function Index({ data, gridcount, variant, subtitleClass, classde
           </div>
 
           {canScrollNext && (
-            <div>
+            <div className="hidden lg:block">
               <div className="hidden lg:block absolute w-[15%] h-full -right-2 top-0 blur-lg bg-[linear-gradient(90deg,#ffffff8f_3.29%,#ffffff_23.29%,#ffffffde_94.24%)] transition-opacity duration-300 group-hover:opacity-0"></div>
               <button
                 type="button"

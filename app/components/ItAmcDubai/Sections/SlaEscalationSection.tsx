@@ -126,7 +126,7 @@ export const SlaEscalationSection: React.FC<SlaEscalationSectionProps> = ({
                       {item.priorityLabel}
                     </span>
 
-                    <h3 className="mb-2 text-[22px] font-medium leading-[1.59] text-primary">
+                    <h3 className="mb-2 text-[22px] font-medium leading-[1.2] lg:leading-[1.59] text-primary">
                       {item.titleLinks ? <Linked value={{ text: item.title, links: item.titleLinks }} className="" /> : item.title}
                     </h3>
                     <p className="text-[16px] leading-[1.4] lg:leading-[1.625] text-paragraph">
@@ -148,7 +148,7 @@ export const SlaEscalationSection: React.FC<SlaEscalationSectionProps> = ({
                     <div className="mb-4 text-18  font-semibold leading-[1.777] text-paragraph">
                       {labels.metric}
                     </div>
-                    <div className="text-[48px] font-extrabold !leading-[1] text-primary md:text-[48px]">
+                    <div className="text-[48px] wrap-break-word font-extrabold !leading-[1] text-primary md:text-[48px]">
                       {item.onsiteSupportTime}
                     </div>
                   </div>
