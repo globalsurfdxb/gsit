@@ -14,7 +14,7 @@ export interface MediaBlockData {
   text: string;
   links?: { text: string; href: string }[]; // phrases in the text that link to another page (first match of each)
   chips?: { text: string; href?: string }[]; // tags under the text; with href they link to a page
-  buttons?: { text: string; icon: string; bgButton: string; dark: boolean; href: string }[];
+  buttons?: { text: string; icon: string; bgButton: string; dark: boolean; href: string; hideUrl?: boolean }[]; // hideUrl: same-page href ("#…") as a button, no address on hover
 }
 
 interface Props {
@@ -82,7 +82,7 @@ export default function MediaBlock({ data, variant, subtitleClass, id }: Props) 
             {data.buttons && (
               <div className="mt-6 flex flex-wrap gap-4">
                 {data.buttons.map((b) => (
-                  <CustomButton key={b.text} text={b.text} icon={b.icon} bgButton={b.bgButton} dark={b.dark} href={b.href} />
+                  <CustomButton key={b.text} text={b.text} icon={b.icon} bgButton={b.bgButton} dark={b.dark} href={b.href} hideUrl={b.hideUrl} />
                 ))}
               </div>
             )}

@@ -81,6 +81,9 @@ interface BannerProps {
   desktopOverlay?: boolean;
   // Opt-in, without desktopOverlay: keep the side fade behind the copy on wide screens (1715px+), where it is otherwise hidden
   sideFadeWide?: boolean;
+  // Opt-in, without desktopOverlay: white side fade only from 768px to 1299px, none from 1300px up,
+  // for photos with their own fade baked in (default off)
+  hideSideFade1300?: boolean;
   // Tablet and desktop: a semi-transparent black layer over the image, under the text.
   blackOverlay?: boolean;
   // Custom fade over the image on tablet and desktop (all sizes, incl. 3xl), in place of the default one (Yeastar page).
@@ -197,6 +200,7 @@ export default function BannerMain({
   darkTone,
   desktopOverlay = false,
   sideFadeWide = false,
+  hideSideFade1300 = false,
   blackOverlay = false,
   customFade,
   tabletOverlay = false,
@@ -385,7 +389,7 @@ export default function BannerMain({
           />
         ) : (
           <div
-            className={`hidden rounded-2xl md:block ${sideFadeWide ? "" : "3xl:hidden"} -left-13 md:left-0 absolute inset-0 md:max-w-[100%] 2xl:max-w-[90%]`}
+            className={`hidden rounded-2xl md:block ${hideSideFade1300 ? "min-[1300px]:hidden" : sideFadeWide ? "" : "3xl:hidden"} -left-13 md:left-0 absolute inset-0 md:max-w-[100%] 2xl:max-w-[90%]`}
             style={{
               backgroundImage: toneFade
                 ? toneFade
@@ -553,7 +557,7 @@ export default function BannerMain({
 
                   {bannerData.points && bannerData.points.length > 1 && (
                     <div className="mt-52">
-                      <div className="w-full grid grid-cols-2  xl:flex gap-4  xl:gap-7  3xl:gap-10.5">
+                      <div className="w-full md:max-w-[70%] grid grid-cols-2  xl:flex gap-4  xl:gap-7  3xl:gap-10.5">
                         {bannerData.points?.map((point, i) => (
                           <div key={i} className={`${classpointdes}`}>
                             <p

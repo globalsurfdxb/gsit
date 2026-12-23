@@ -73,6 +73,7 @@ export interface EnquiryTabsData {
   imageAlt?: string; // optional alt text for that photo; without it the photo stays decorative (alt="", hidden from screen readers)
   paragraphLabels?: boolean; // optional: field labels in the paragraph colour (#525252) instead of #111 (cyber pages)
   narrowForm?: boolean; // optional: form card at most 542px wide from lg, like the IT AMC page (BaaS)
+  noImage?: boolean; // optional: photo layout on a plain white section, without the photo or its fade; default off
   endpoint: string;
   submitText: string;
   sendingText: string;

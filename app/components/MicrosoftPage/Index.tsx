@@ -114,7 +114,10 @@ const MicrosoftPage = ({ data }: { data: MicrosoftPageData }) => (
         descstyle="max-w-[60ch]"
         desktopOverlay={data.heroOverlay}
         // "none": an empty fade layer in place of the default white one
+        contentWidthLg="60"
         customFade={data.heroNoFade ? "none" : undefined}
+        tabletOverlay={data.heroTabletOverlay}
+        contentClass="md:!max-w-[65%]"
       />
     ) : (
       <BannerMain bannerData={data.hero} descstyle="max-w-[60ch]" productShot framed />

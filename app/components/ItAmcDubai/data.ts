@@ -35,6 +35,7 @@ export const BannerFormItem = {
       dark: true,
       href: "#amc-scope",
       hoverScroll: true,
+      hideUrl: true,
     },
     {
       // text: "30 Minutes IT consultation",
@@ -43,6 +44,7 @@ export const BannerFormItem = {
       bgButton: "bg-transparent",
       dark: false,
       href: "#get-a-quote",
+      hideUrl: true,
     },
   ],
   points: [
@@ -1743,6 +1745,7 @@ export const gettingStartedData = {
     description:
       "Changing providers shouldn't put your daily operations at risk. Our team plans the handover with you and runs it alongside your current support, so your users stay covered during the move.",
     buttonText: "Switching <uppercase> IT AMC</uppercase> provider",
+    shortText: "Switching provider",
     buttonHref: "/switching-it-amc-provider-dubai",
     benefits: [
       "The audit is free, before you commit to anything.",

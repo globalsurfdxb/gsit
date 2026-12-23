@@ -28,7 +28,7 @@ export interface ProductCardsData {
   data: ProductCard[];
   note?: string; // small print under the buttons
   noteLinks?: { text: string; href: string }[]; // phrases in the note that link to another page
-  buttons?: { text: string; icon: string; bgButton: string; dark: boolean; href: string }[]; // under the cards
+  buttons?: { text: string; icon: string; bgButton: string; dark: boolean; href: string; hideUrl?: boolean }[]; // under the cards; hideUrl: same-page href ("#…") as a button, no address on hover
 }
 
 interface Props {
@@ -126,7 +126,7 @@ export default function ProductCards({ data, variant, subtitleClass, id }: Props
         {data.buttons && (
           <div className="mt-5 flex flex-wrap gap-4">
             {data.buttons.map((b) => (
-              <CustomButton key={b.text} text={b.text} icon={b.icon} bgButton={b.bgButton} dark={b.dark} href={b.href} />
+              <CustomButton key={b.text} text={b.text} icon={b.icon} bgButton={b.bgButton} dark={b.dark} href={b.href} hideUrl={b.hideUrl} />
             ))}
           </div>
         )}
