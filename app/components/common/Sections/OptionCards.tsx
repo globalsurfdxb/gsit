@@ -30,6 +30,7 @@ export interface OptionTable {
   pill?: number; // index of a column shown as small tags, e.g. a migration path
   style?: "compare" | "compareRows"; // compare: column cards + CTA box (PlanCompareTable); compareRows: striped rows (PlanCompareRows)
   highlight?: number; // with style "compare": column to feature (default: last)
+  freezeFirstColumn?: boolean; // keep row labels visible while plan columns scroll on narrow screens
 }
 
 export interface OptionCardsData {
@@ -69,12 +70,23 @@ export function OptionTableBlock({ table, first }: { table: OptionTable; first?:
         ))}
       {table.intro && <p className="mt-2 max-w-[70ch] text-16 text-paragraph">{table.intro}</p>}
       {/* The table scrolls sideways on narrow screens instead of squashing the columns */}
-      <div className={`${table.title ? "mt-4" : first ? "mt-52" : "mt-10"} overflow-x-auto rounded-2xl border border-[#e3e8f0]`}>
-        <table className="w-full min-w-[560px] border-collapse text-16">
+      <div
+        tabIndex={table.freezeFirstColumn ? 0 : undefined}
+        role={table.freezeFirstColumn ? "region" : undefined}
+        aria-label={table.freezeFirstColumn ? "Plan comparison table" : undefined}
+        className={`${table.title ? "mt-4" : first ? "mt-52" : "mt-10"} overflow-x-auto rounded-2xl border border-[#e3e8f0]`}
+      >
+        <table className={`w-full min-w-[560px] border-collapse text-16 ${table.freezeFirstColumn ? "table-fixed" : ""}`}>
+          {table.freezeFirstColumn && (
+            <colgroup>
+              <col className="w-[28%] md:w-[40%]" />
+              {table.columns.slice(1).map((_, i) => <col key={i} className="w-[24%] md:w-[20%]" />)}
+            </colgroup>
+          )}
           <thead className="bg-bgF5F9FC">
             <tr>
               {table.columns.map((c, i) => (
-                <th key={i} scope="col" className={`${cell} text-[14px] font-medium text-[#111]`}>
+                <th key={i} scope="col" className={`${cell} text-[14px] font-medium text-[#111] ${table.freezeFirstColumn && i === 0 ? "sticky left-0 z-10 bg-bgF5F9FC shadow-[inset_-1px_0_0_#e3e8f0,6px_0_8px_-6px_rgb(17_74_159_/_0.18)] md:static md:shadow-none" : ""}`}>
                   {i === table.columns.length - 1 && table.rows.some((r) => r.link) ? <span className="sr-only">{c}</span> : c}
                 </th>
               ))}
@@ -85,7 +97,7 @@ export function OptionTableBlock({ table, first }: { table: OptionTable; first?:
               <tr key={r.cells[0]} className="last:[&>*]:border-b-0">
                 {r.cells.map((v, i) =>
                   i === 0 ? (
-                    <th key={i} scope="row" className={`${cell} font-medium text-[#111]`}>
+                    <th key={i} scope="row" className={`${cell} font-medium text-[#111] ${table.freezeFirstColumn ? "sticky left-0 z-[1] bg-white shadow-[inset_-1px_0_0_#e3e8f0,6px_0_8px_-6px_rgb(17_74_159_/_0.18)] md:static md:shadow-none" : ""}`}>
                       {v}
                     </th>
                   ) : (

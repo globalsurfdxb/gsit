@@ -25,9 +25,10 @@ export const microsoftMetadata = (data: MicrosoftPageData): Metadata => {
   };
 };
 
-// Product / Service / FAQPage / BreadcrumbList from the handoff, pointed at this site; the FAQPage questions follow the visible FAQ
+// Product / Service / FAQPage / BreadcrumbList from the handoff; the FAQPage questions follow the visible FAQ.
+// Page URLs and IDs stay on the live domain (same as the canonical), so businessRef matches the site-wide
+// ProfessionalService; only the handoff's /images/ files are pointed at SITE, where they are served.
 export const microsoftJsonLd = (data: MicrosoftPageData) =>
   JSON.stringify(withVisibleFaq(data.jsonLd, data.faq.faqData), schemaFilter)
     .replaceAll("https://www.gs-it.ae/images/", `${SITE}/assets/images/`)
-    .replaceAll("https://www.gs-it.ae", SITE)
     .replace(/</g, "\\u003c");

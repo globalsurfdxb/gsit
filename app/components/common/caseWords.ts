@@ -66,7 +66,7 @@ export const CASE_WORDS: string[] = [
   "GHz", "MHz", "kHz", "dB", "dBA", "dBi", "dBm", "kV", "kW", "mA", "mAh", "Hz", "VAC", "RH", "Wh",
 
   // Operating systems and software
-  "macOS", "iOS", "IOS", "ChromeOS", "webOS", "RoomOS", "CollabOS", "HarmonyOS", "VideoOS", "iPhone", "iPad",
+  "macOS", "iOS", "iPadOS", "IOS", "ChromeOS", "webOS", "RoomOS", "CollabOS", "HarmonyOS", "VideoOS", "iPhone", "iPad",
   "MacBook", "SharePoint", "OneDrive", "PowerPoint", "YouTube", "ChatGPT", "InfoPath",
 
   // Fortinet
