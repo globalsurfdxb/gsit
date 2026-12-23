@@ -18,7 +18,7 @@ import { logosData } from "../home/data";
 const Index = () => {
   return (
     <>
-      <BannerMain bannerData={bannerData} descstyle="max-w-[42ch]" padding={'pt-[280px]   pb-4 md:py-[82px]  lg:py-[80px] 2xl:py-[128px]  3xl:pt-[165.5px] 3xl:pb-[164.5px]'} />
+      <BannerMain bannerData={bannerData} descstyle="max-w-[53ch] 3xl:max-w-[42ch]" padding={'pt-[280px]   pb-4 md:py-[82px]  lg:py-[80px] 2xl:py-[128px]  3xl:pt-[165.5px] 3xl:pb-[164.5px]'} />
      <ClientPartner headerData={clientsHeaderData} variant={'default'} subtitleClass="lg:max-w-[32ch] xl:max-w-[45ch] " logo={logosData} />
            <div id="what-we-offer" className="scroll-mt-24"><WhatWeOffer data={SectionHeaderData} variant={'defaultBorder'} subtitleClass="lg:max-w-[30ch] xl:max-w-[54ch]" arrow={true} cardTitleAs="h4" /></div>
       <WhoisThisFor
@@ -38,7 +38,7 @@ const Index = () => {
       <Testimonials data={testimonialsData.review} header={testimonialsHeader} />
       <IndustriesWeServe data={industriesData} variant={'subtitle'} />
       <TechPartners headerData={partnersData} logo={logoData} variant={'sidesubmenu'} border={true} />
-      <CtaBanner data={ctabannermData} descclass="max-w-[58ch]" sectionspace="pt-[391px] pb-4 md:py-82 2xl:py-[100px]  3xl:pt-[231px] 3xl:pb-[164px]" />
+      <CtaBanner data={ctabannermData} descclass="max-w-[58ch]" mobileImagePosition="top" mobileImageRatio="716/600" smoothMobileFade sectionspace="pt-[391px] pb-4 md:py-82 2xl:py-[100px]  3xl:pt-[231px] 3xl:pb-[164px]" />
       <FaqSection faqHeaderData={faqHeaderData} faqData={faqHeaderData.faqData} variant={'default'} />
     </>
   );

@@ -2,6 +2,7 @@
 
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import { Swiper, SwiperSlide } from "swiper/react";
+import type { Swiper as SwiperType } from "swiper";
 import "swiper/css";
 
 export interface ComparisonRow {
@@ -118,6 +119,33 @@ export default function ComparisonTable({
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
+  // Phones: each time the table comes into view, the columns slide a little to the left and back, showing that
+  // another column sits to the right. Runs again after the table leaves the screen and comes back; skipped when
+  // the user has already swiped to the other column or prefers reduced motion.
+  const swiperRef = useRef<SwiperType | null>(null);
+  const mobileRef = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    const el = mobileRef.current;
+    if (!el || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    const timers: ReturnType<typeof setTimeout>[] = [];
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.intersectionRatio < 0.6) return; // also called when it scrolls out: only nudge on the way in
+        const swiper = swiperRef.current;
+        if (!swiper || swiper.destroyed || swiper.isEnd || swiper.activeIndex !== 0) return;
+        const nudge = Math.min(80, Math.abs(swiper.maxTranslate()));
+        timers.push(setTimeout(() => !swiper.destroyed && swiper.translateTo(-nudge, 500), 300));
+        timers.push(setTimeout(() => !swiper.destroyed && swiper.activeIndex === 0 && swiper.translateTo(0, 500), 1100));
+      },
+      { threshold: 0.6 }, // fires when 60% comes into view, and again after it drops below and comes back
+    );
+    observer.observe(el);
+    return () => {
+      observer.disconnect();
+      timers.forEach(clearTimeout);
+    };
+  }, [withFirst]);
+
   // Phone slides: "without" and "with" columns (swiped beside the fixed scenario column)
   const withoutSlide = (
     <SwiperSlide key="without" style={{ width: 175, flexShrink: 0 }}>
@@ -159,7 +187,7 @@ export default function ComparisonTable({
   return (
     <div className="relative rounded-3xl bg-[#F3F6FB] p-2 md:p-6 mt-6 md:mt-52 overflow-auto">
       {/* ── Mobile: fixed Scenario column + Swiper for Without/With ── */}
-      <div className="flex md:hidden gap-x-2">
+      <div ref={mobileRef} className="flex md:hidden gap-x-2">
         <div className={`shrink-0 ${scenarioColClass}`}>
           <ScenarioTag     ref={setHeaderRef} className=" text-[16px] lg:text-27  leading-[1.75] lg:leading-[1.2967] tracking-[-3%]    text-paragraph  md:font-medium md:mb-6 ps-2 pt-5 pb-5 md:px-4 md:py-6">
             {headers.scenario}
@@ -187,6 +215,9 @@ export default function ComparisonTable({
             simulateTouch={true}
             allowTouchMove={true}
             className="!overflow-visible"
+            onSwiper={(swiper) => {
+              swiperRef.current = swiper;
+            }}
           >
             {withFirst ? [withSlide, withoutSlide] : [withoutSlide, withSlide]}
           </Swiper>
