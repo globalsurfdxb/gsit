@@ -6,7 +6,7 @@ import type { PartnerCard } from "@/app/components/ItAmcDubai/OnePartnerSection"
 // Data shapes for the Managed IT service pages (IT Relocation, On-Call & 24/7 IT Support, Resident & On-Site Engineers)
 
 export type Img = { src: string; alt: string; width: number; height: number };
-export type Link = { text: string; href: string; hideUrl?: boolean }; // hideUrl: optional, for same-page targets ("#…"): no address shows on hover
+export type Link = { text: string; href: string; hideUrl?: boolean; mobileText?: string }; // hideUrl: optional, for same-page targets ("#…"): no address shows on hover; mobileText: optional label on phones only (CtaBarView)
 
 // Section heading. variant: "split" puts the intro line beside the heading with a rule under it,
 // "stack" puts it under the heading; "stackRule" adds the rule to the stacked layout.
@@ -77,7 +77,7 @@ export type Section =
   // Google reviews (shared testimonials)
   | Sec<"reviews", { head: Head }>
   // Related services slider (IT AMC related block)
-  | Sec<"related", { head: Head; items: { icon: string; title: string; href: string }[] }>
+  | Sec<"related", { head: Head; items: { icon: string; title: string; href: string }[]; desktopGrid?: boolean }> // desktopGrid: optional, desktop shows all cards in a 4-column grid instead of the slider
   | Sec<"faq", { head: Head; items: { question: string; answer: string; links?: { text: string; href?: string }[] }[] }>
   // Call-back section with the form
   | Sec<
@@ -123,7 +123,7 @@ export interface ManagedItPage {
     heading: string;
     highlightLast: number;
     description: string;
-    buttons: (Link & { outline: boolean; shortText?: string })[]; // shortText: shown when the full label would wrap
+    buttons: (Link & { outline: boolean; shortText?: string; mobileText?: string })[]; // shortText: shown when the full label would wrap; mobileText: shown on phones only
     points: { value: string; desc: string }[];
     image: Img; // desktop background
     mobileImage: Img;

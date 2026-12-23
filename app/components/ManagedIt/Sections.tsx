@@ -81,7 +81,15 @@ export function CtaBarView({ c }: { c: CtaBar }) {
         const cls = "inline-flex shrink-0 items-center justify-center gap-2 self-start rounded-full bg-white px-6 py-3 text-[16px] text-primary transition-colors hover:bg-[#eef5ff] md:self-center";
         const inner = (
           <>
-            {c.button.text}
+            {c.button.mobileText ? (
+              // Phones show the short label; the full text stays in the HTML and for screen readers
+              <span>
+                <span aria-hidden="true" className="md:hidden">{c.button.mobileText}</span>
+                <span className="max-md:sr-only">{c.button.text}</span>
+              </span>
+            ) : (
+              c.button.text
+            )}
             <ArrowRight aria-hidden="true" className="size-[18px]" strokeWidth={1.5} />
           </>
         );

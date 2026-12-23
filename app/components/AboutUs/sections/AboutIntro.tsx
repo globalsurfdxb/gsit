@@ -92,8 +92,8 @@ export default function AboutIntro({ data }: AboutIntroProps) {
           <div>
             <div className="">
               <div className="flex  gap-2">
-                <span className="min-w-2.5 min-h-2.5 w-2.5 h-2.5 bg-primary relative top-2 "></span>
-                <span className="text-paragraph text-[12px] leading-[2.167] md:leading-[1.6255] lg:leading-[1.625] 3xl:leading-[1.445] md:text-18 uppercase">
+                <span className="min-w-2.5 min-h-2.5 w-2.5 h-2.5 bg-primary relative top-1 md:top-2 "></span>
+                <span className="text-paragraph text-[12px] leading-[1.5] md:leading-[1.6255] lg:leading-[1.625] 3xl:leading-[1.445] md:text-18 uppercase">
                   {data.tag}</span>
                   </div>
                   <div className="pt-4 xl:pt-6.5 flex flex-col lg:flex-row justify-between items-baseline lg:items-center">

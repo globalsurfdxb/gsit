@@ -120,7 +120,7 @@ export const itOutsourcingDubai: ManagedItPage = {
     description:
       "GS IT provides IT outsourcing services across the UAE. Our team can run your IT end to end or support your own staff with helpdesk, 24/7 monitoring, on-site engineers, security and procurement.",
     buttons: [
-      { text: "Compare engagement models", href: "#models", outline: false, hideUrl: true },
+      { text: "Compare engagement models", mobileText: "Compare models", href: "#models", outline: false, hideUrl: true },
       { text: "Book a consultation", href: "#get-a-quote", outline: true, hideUrl: true },
     ],
     points: [
@@ -362,7 +362,7 @@ export const itOutsourcingDubai: ManagedItPage = {
       cta: {
         title: "Not sure which model fits?",
         text: "We will review your IT, your team and your growth plans, and recommend the right split between GS IT and your own staff.",
-        button: { text: "Discuss your requirements", href: "#get-a-quote" },
+        button: { text: "Discuss your requirements", mobileText: "Discuss your needs", href: "#get-a-quote", hideUrl: true },
       },
     },
     {
