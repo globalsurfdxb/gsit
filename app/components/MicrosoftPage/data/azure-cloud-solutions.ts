@@ -1,14 +1,20 @@
 import { portfolioData, portfolioFormatted } from "@/app/components/common/data";
 // Generated from the Microsoft pages handoff (a131-gsit-microsoft-pages), word for word.
 import type { MicrosoftPageData } from "../types";
+import { SITE, CANONICAL_SITE } from "@/app/components/common/site";
+import { businessRef } from "@/app/components/common/businessSchema";
+
+// og:url and schema IDs on the live domain; images stay on SITE, where the files are served
+const URL = `${CANONICAL_SITE}/azure-cloud-solutions`;
+const IMAGE = `${SITE}/assets/images/microsoft/azure-cloud-solutions-photo-mob-banner.jpeg`;
 
 export const page: MicrosoftPageData = {
   slug: "azure-cloud-solutions",
   seo: {
     title: "Azure Cloud Solutions in Dubai | Hosted in the UAE | GS IT",
     description: "Azure cloud solutions in Dubai: servers, virtual desktops, backup and disaster recovery in Azure UAE regions, migrated and managed by GS IT.",
-    ogTitle: "Azure Cloud Solutions in Dubai | GS IT",
-    ogDescription: "Azure cloud solutions in Dubai: servers, virtual desktops, backup and disaster recovery in Azure UAE regions, migrated and managed by GS IT.",
+    ogTitle: "Microsoft Azure Cloud Solutions and Services | GS IT",
+    ogDescription: "Build, migrate and manage your Microsoft Azure environment with GS IT. Explore cloud servers, virtual desktops, hybrid cloud and disaster recovery solutions in Dubai.",
     // Share image: the page's mobile banner
     image: "/assets/images/microsoft/azure-cloud-solutions-photo-mob-banner.jpeg",
     imageWidth: 980,
@@ -17,57 +23,48 @@ export const page: MicrosoftPageData = {
     imageAlt: "Cloud engineer explaining a cloud architecture diagram on a monitor",
   },
   jsonLd: [
+    // From the SEO handoff. Its Organization item is the site-wide business entity (printed by the shared layout),
+    // so it is left out here and referenced with businessRef.
     {
       "@context": "https://schema.org",
-      "@type": "CollectionPage",
-      name: "Azure cloud solutions in Dubai",
-      url: "https://www.gs-it.ae/azure-cloud-solutions",
-      isPartOf: {
-        "@type": "WebSite",
-        name: "GS IT",
-        url: "https://www.gs-it.ae/"
-      },
-      mainEntity: {
-        "@type": "ItemList",
-        itemListElement: [
-          {
-            "@type": "ListItem",
-            position: 1,
-            name: "Azure Virtual Machines",
-            url: "https://www.gs-it.ae/azure-cloud-solutions#virtual-machines"
-          },
-          {
-            "@type": "ListItem",
-            position: 2,
-            name: "Azure Virtual Desktop and Windows 365",
-            url: "https://www.gs-it.ae/azure-cloud-solutions#virtual-desktops"
-          },
-          {
-            "@type": "ListItem",
-            position: 3,
-            name: "Azure Backup and Site Recovery",
-            url: "https://www.gs-it.ae/azure-cloud-solutions#backup-dr"
-          },
-          {
-            "@type": "ListItem",
-            position: 4,
-            name: "Azure Files and Storage",
-            url: "https://www.gs-it.ae/azure-cloud-solutions#storage"
-          },
-          {
-            "@type": "ListItem",
-            position: 5,
-            name: "Azure networking and security",
-            url: "https://www.gs-it.ae/azure-cloud-solutions#networking"
-          },
-          {
-            "@type": "ListItem",
-            position: 6,
-            name: "Azure Arc and Azure Local",
-            url: "https://www.gs-it.ae/azure-cloud-solutions#hybrid"
-          }
-        ]
-      }
+      "@graph": [
+        {
+          "@type": "CollectionPage",
+          "@id": `${URL}#webpage`,
+          name: "Azure Cloud Solutions in Dubai",
+          url: URL,
+          description: "Microsoft Azure cloud solutions, migration, deployment and managed support in Dubai.",
+          image: IMAGE,
+          publisher: businessRef,
+          mainEntity: [{ "@id": `${URL}#service` }, { "@id": `${URL}#services` }]
+        },
+        {
+          "@type": "Service",
+          "@id": `${URL}#service`,
+          name: "Microsoft Azure Cloud Solutions",
+          serviceType: "Azure Cloud Implementation and Managed Services",
+          description: "Azure cloud infrastructure, virtual desktops, backup, disaster recovery, networking, migration and hybrid cloud management services.",
+          url: URL,
+          image: IMAGE,
+          provider: businessRef,
+          areaServed: { "@type": "Country", name: "United Arab Emirates" },
+          mainEntityOfPage: { "@id": `${URL}#webpage` }
+        },
+        {
+          "@type": "ItemList",
+          "@id": `${URL}#services`,
+          name: "Microsoft Azure Cloud Services",
+          numberOfItems: 6,
+          itemListElement: [
+            { "@type": "ListItem", position: 1, name: "Azure Virtual Machines", url: `${URL}#virtual-machines` },
+            { "@type": "ListItem", position: 2, name: "Azure Virtual Desktop and Windows 365", url: `${URL}#virtual-desktops` },
+            { "@type": "ListItem", position: 3, name: "Azure Backup and Site Recovery", url: `${URL}#backup-dr` },
+            { "@type": "ListItem", position: 4, name: "Azure Files and Storage", url: `${URL}#storage` },
+            { "@type": "ListItem", position: 5, name: "Azure networking and security", url: `${URL}#networking` },
+            { "@type": "ListItem", position: 6, name: "Azure Arc and Azure Local", url: `${URL}#hybrid` }
+          ]
+        }
+      ]
     },
     {
       "@context": "https://schema.org",
@@ -98,7 +95,7 @@ export const page: MicrosoftPageData = {
     tag: "Microsoft partner in Dubai",
     heading: "Azure cloud solutions in Dubai\nhosted in the UAE",
     highlightLast: 4,
-    description: "Run servers, virtual desktops, backup and disaster recovery on Microsoft Azure, from data centre regions in Dubai and Abu Dhabi. GS IT designs the environment, migrates your workloads and keeps the monthly bill under control.",
+    description: "Run servers, virtual desktops, backup and disaster recovery on Microsoft Azure, from data center regions in Dubai and Abu Dhabi. GS IT designs the environment, migrates your workloads and keeps the monthly bill under control.",
     // Previous hero: framed illustration /assets/images/microsoft/azure-cloud-solutions-hero.svg
     backgroundImage: "/assets/images/microsoft/azure-cloud-solutions-photo-banner.jpeg",
     backgroundImageAlt: "Cloud engineer explaining a cloud architecture diagram on a monitor",
@@ -109,14 +106,16 @@ export const page: MicrosoftPageData = {
         icon: "ArrowDown",
         bgButton: "bg-primary",
         dark: true,
-        href: "#services"
+        href: "#services",
+        hideUrl: true
       },
       {
         text: "Get an Azure quote",
         icon: "",
         bgButton: "bg-white",
         dark: false,
-        href: "#enq=quote&src=Hero%3A+Get+an+Azure+quote"
+        href: "#enq=quote&src=Hero%3A+Get+an+Azure+quote",
+        hideUrl: true
       }
     ],
     points: [
@@ -149,7 +148,7 @@ export const page: MicrosoftPageData = {
             title: "Hosted in Dubai and Abu Dhabi",
             dim: "UAE North and UAE Central",
             text: [
-              "Workloads and backups can stay inside the UAE, with recovery between the two regions."
+              "Supported workloads and backups can remain within the UAE, with in-country recovery subject to service availability and UAE Central access."
             ]
           },
           {
@@ -157,7 +156,7 @@ export const page: MicrosoftPageData = {
             title: "Pay for what runs",
             dim: "Reservations, savings plans, autoscale",
             text: [
-              "Always-on servers go on reserved pricing. Everything else scales down when it is not needed, so the bill follows real use."
+              "We assess eligible always-on workloads for reservations or savings plans and configure autoscaling where appropriate."
             ]
           },
           {
@@ -191,7 +190,7 @@ export const page: MicrosoftPageData = {
               "Hosting for line-of-business apps, file and database servers",
               "Availability zones for high availability within Dubai",
               "Reserved instances and savings plans for always-on servers",
-              "Azure Hybrid Benefit to reuse Windows Server and SQL Server licences",
+              "Azure Hybrid Benefit to reuse eligible Windows Server and SQL Server licenses.",
               "Scale sets that add capacity automatically"
             ],
             licence: {
@@ -200,7 +199,8 @@ export const page: MicrosoftPageData = {
             },
             enquire: {
               text: "Ask about it",
-              href: "#enq=quote&model=Azure+Virtual+Machines&src=Product%3A+Azure+Virtual+Machines"
+              href: "#enq=quote&model=Azure+Virtual+Machines&src=Product%3A+Azure+Virtual+Machines",
+              hideUrl: true
             }
           },
           {
@@ -208,17 +208,17 @@ export const page: MicrosoftPageData = {
             icon: "<rect x=\"3\" y=\"4\" width=\"18\" height=\"12\" rx=\"1.5\"></rect><path d=\"M8 20h8M12 16v4\"></path>",
             kicker: "Desktop as a service",
             title: "Azure Virtual Desktop and Windows 365",
-            lead: "Secure Windows desktops delivered from the cloud, so staff can work from any device without company data on it.",
+            lead: "Secure Windows desktops delivered from the cloud, with access from supported devices and policies that help prevent local storage of company data.",
             points: [
               "Azure Virtual Desktop with multi-session Windows 11",
               "Windows 365 Cloud PCs at a fixed price per user",
               "Access from Windows, Mac, iOS, Android and the browser",
               "Managed with Intune, protected by Entra Conditional Access",
-              "Suits contractors, call centres and remote teams"
+              "Suits contractors, call centers and remote teams"
             ],
             licence: {
               label: "Licensing",
-              text: "Azure Virtual Desktop by usage. Windows 365 per user per month."
+              text: "Azure Virtual Desktop: eligible user licenses plus Azure resource usage. Windows 365: per user, per month."
             },
             link: {
               text: "Learn more",
@@ -226,7 +226,8 @@ export const page: MicrosoftPageData = {
             },
             enquire: {
               text: "Ask about it",
-              href: "#enq=quote&model=Azure+Virtual+Desktop+or+Windows+365&src=Product%3A+Azure+Virtual+Desktop+and+Windows+365"
+              href: "#enq=quote&model=Azure+Virtual+Desktop+or+Windows+365&src=Product%3A+Azure+Virtual+Desktop+and+Windows+365",
+              hideUrl: true
             }
           },
           {
@@ -239,7 +240,7 @@ export const page: MicrosoftPageData = {
               "Backup for Azure VMs, on-premises servers, SQL and files",
               "Immutable vaults and soft delete against ransomware",
               "Site Recovery replication with tested failover",
-              "Failover from UAE North to UAE Central inside the UAE",
+              "In-country failover between UAE North and UAE Central, subject to service availability and regional access.",
               "Recovery drills documented for your auditors"
             ],
             licence: {
@@ -248,7 +249,8 @@ export const page: MicrosoftPageData = {
             }, 
             enquire: {
               text: "Ask about it",
-              href: "#enq=quote&model=Azure+Backup+and+Site+Recovery&src=Product%3A+Azure+Backup+and+Site+Recovery"
+              href: "#enq=quote&model=Azure+Backup+and+Site+Recovery&src=Product%3A+Azure+Backup+and+Site+Recovery",
+              hideUrl: true
             }
           },
           {
@@ -256,7 +258,7 @@ export const page: MicrosoftPageData = {
             icon: "<ellipse cx=\"12\" cy=\"6\" rx=\"8\" ry=\"3\"></ellipse><path d=\"M4 6v12c0 1.7 3.6 3 8 3s8-1.3 8-3V6M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3\"></path>",
             kicker: "Storage",
             title: "Azure Files and Storage",
-            lead: "Cloud file shares and storage that replace ageing file servers, with access controlled by your Microsoft accounts.",
+            lead: "Cloud file shares and storage that replace aging file servers, with access controlled by your Microsoft accounts.",
             points: [
               "Azure Files shares mapped as network drives",
               "Azure File Sync to keep a fast local cache in the office",
@@ -270,7 +272,8 @@ export const page: MicrosoftPageData = {
             },
             enquire: {
               text: "Ask about it",
-              href: "#enq=quote&model=Azure+Files+and+Storage&src=Product%3A+Azure+Files+and+Storage"
+              href: "#enq=quote&model=Azure+Files+and+Storage&src=Product%3A+Azure+Files+and+Storage",
+              hideUrl: true
             }
           },
           {
@@ -292,7 +295,8 @@ export const page: MicrosoftPageData = {
             },
             enquire: {
               text: "Ask about it",
-              href: "#enq=quote&model=Azure+networking+and+security&src=Product%3A+Azure+networking+and+security"
+              href: "#enq=quote&model=Azure+networking+and+security&src=Product%3A+Azure+networking+and+security",
+              hideUrl: true
             }
           },
           {
@@ -300,7 +304,7 @@ export const page: MicrosoftPageData = {
             icon: "<path d=\"M7 18a4 4 0 0 1-.6-8A5.5 5.5 0 0 1 17 8.5 3.8 3.8 0 0 1 17.5 16\"></path><rect x=\"9\" y=\"14\" width=\"8\" height=\"6\" rx=\"1\"></rect>",
             kicker: "Hybrid",
             title: "Azure Arc and Azure Local",
-            lead: "One set of tools for servers in Azure, in your data centre and in other clouds.",
+            lead: "One set of tools for servers in Azure, in your data center and in other clouds.",
             points: [
               "Azure Arc brings on-premises servers into Azure management",
               "Update, policy and Defender for Cloud on every server",
@@ -309,11 +313,12 @@ export const page: MicrosoftPageData = {
             ],
             licence: {
               label: "Licensing",
-              text: "Azure Arc core features at no charge; add-on services billed per server."
+              text: "Azure Arc core management features are available at no additional charge, with costs for enabled Azure services. Azure Local is generally licensed per physical core, subject to applicable licensing benefits."
             },
             enquire: {
               text: "Ask about it",
-              href: "#enq=quote&model=Azure+Arc+and+Azure+Local&src=Product%3A+Azure+Arc+and+Azure+Local"
+              href: "#enq=quote&model=Azure+Arc+and+Azure+Local&src=Product%3A+Azure+Arc+and+Azure+Local",
+              hideUrl: true
             }
           }
         ]
@@ -327,14 +332,15 @@ export const page: MicrosoftPageData = {
           icon: "ArrowRight",
           bgButton: "bg-primary",
           dark: true,
-          href: ""
+          href: "/cloud-migration"
         },
         {
           text: "Plan an Azure migration",
           icon: "",
           bgButton: "bg-white",
           dark: false,
-          href: "#enq=migrate&src=Migration%3A+Plan+an+Azure+migration"
+          href: "#enq=migrate&src=Migration%3A+Plan+an+Azure+migration",
+          hideUrl: true
         }
       ],
       data: {
@@ -360,7 +366,7 @@ export const page: MicrosoftPageData = {
             text: "Remaining workloads in waves, with cutovers outside working hours."
           },
           {
-            title: "Optimise",
+            title: "Optimize",
             text: "Right-sizing, reservations and monthly cost reviews."
           }
         ]
@@ -386,8 +392,8 @@ export const page: MicrosoftPageData = {
           },
           {
             kicker: "Hybrid Benefit",
-            title: "Reuse your licences",
-            text: "Existing Windows Server and SQL Server licences applied to Azure."
+            title: "Reuse your licenses",
+            text: "Existing Windows Server and SQL Server licenses applied to Azure."
           },
           {
             kicker: "Reviews",
@@ -402,7 +408,8 @@ export const page: MicrosoftPageData = {
             icon: "ArrowRight",
             bgButton: "bg-primary",
             dark: true,
-            href: "#enq=review&src=Cost%3A+Review+my+Azure+costs"
+            href: "#enq=review&src=Cost%3A+Review+my+Azure+costs",
+            hideUrl: true
           }
         ]
       }
@@ -417,7 +424,7 @@ export const page: MicrosoftPageData = {
         data: [
           {
             title: "Assess",
-            text: "Workloads, performance, licences and data residency needs."
+            text: "Workloads, performance, licenses and data residency needs."
           },
           {
             title: "Design and estimate",
@@ -445,28 +452,30 @@ export const page: MicrosoftPageData = {
     highlightLast: 2,
     faqData: [
       {
-        question: "Does Microsoft Azure have data centres in the UAE?",
+        question: "Does Microsoft Azure have data centers in the UAE?",
         answer: "Yes. Azure has two UAE regions: UAE North in Dubai, with three availability zones, and UAE Central in Abu Dhabi, its paired region for in-country disaster recovery. UAE Central has restricted access and is used mainly for disaster recovery, so production normally runs in UAE North."
       },
       {
         question: "Can our data stay in the UAE on Azure?",
-        answer: "Yes, for the services you deploy in the UAE regions. You choose the region for each virtual machine, database and storage account. We design the environment so production data and backups stay in UAE North and UAE Central where your policy requires it."
+        answer: "Yes, for eligible regional Azure services configured to meet your data residency requirements. We review the services, available regions, replication and backup settings to design production and recovery workloads that remain within the UAE where supported. UAE Central access and service availability are confirmed before deployment."
       },
       {
         question: "How is Azure billed?",
-        answer: "Azure is billed by usage: compute hours, storage, data transfer and the services you run. Reserved instances and savings plans lower the cost of servers that run all the time, and Azure Hybrid Benefit lets you reuse existing Windows Server and SQL Server licences."
+        answer: "Azure is billed by usage: compute hours, storage, data transfer and the services you run. Reserved instances and savings plans lower the cost of servers that run all the time, and Azure Hybrid Benefit lets you reuse eligible Windows Server and SQL Server licenses."
       },
       {
         question: "Should we choose Azure Virtual Desktop or Windows 365?",
-        answer: "Windows 365 gives each user a dedicated Cloud PC at a fixed monthly price per user, which suits predictable teams. Azure Virtual Desktop shares session hosts across users and is billed by usage, which suits larger or shift-based teams. We size both against your users before you decide."
+        answer: "Windows 365 gives each user a dedicated Cloud PC at a fixed monthly price. Azure Virtual Desktop supports pooled or personal desktops, with costs based on eligible user licenses and Azure resource usage. We size both against your users before you decide.",
+        links: [{ text: "Windows 365", href: "/microsoft-windows-365-cloud-pc" }]
       },
       {
         question: "Can we keep some servers on-premises?",
-        answer: "Yes. Azure Arc brings on-premises servers into the same management, policy and security tools as Azure, and Azure Local runs Azure services on hardware in your own data centre."
+        answer: "Yes. Azure Arc brings on-premises servers into the same management, policy and security tools as Azure, and Azure Local runs Azure services on hardware in your own data center."
       },
       {
         question: "Do you manage Azure after migration?",
-        answer: "Yes. We monitor performance, apply updates, manage backups, review costs every month and handle changes. Clients on a GS IT AMC contract get a 10-minute remote response on critical issues."
+        answer: "Yes. We monitor performance, apply updates, manage backups, review costs every month and handle changes. Clients on a GS IT AMC contract get a 10-minute remote response on critical issues.",
+        links: [{ text: "GS IT AMC contract", href: "/it-amc-dubai" }]
       }
     ]
   },
@@ -584,7 +593,7 @@ export const page: MicrosoftPageData = {
         empty: "Select",
         options: [
           "Own server room",
-          "Data centre or colocation",
+          "Data center or colocation",
           "Another cloud provider",
           "Already on Azure"
         ]
