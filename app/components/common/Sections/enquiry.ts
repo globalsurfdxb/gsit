@@ -24,6 +24,7 @@ export interface EnquiryField {
   placeholder?: string;
   // Optional, date fields: picked from the site's calendar pop-up (common/forms/CalendarField) instead of the browser's
   // date box. Past dates can't be picked; with `required`, the form asks for a date before sending.
+  // Month fields: a month grid by year (sent as YYYY-MM); months before the current one can't be picked.
   calendar?: boolean;
   required?: boolean; // calendar fields only: a date must be picked (red * on the label)
   // On these tabs, show the field only while another field is empty or has one of these values

@@ -113,6 +113,8 @@ const MicrosoftPage = ({ data }: { data: MicrosoftPageData }) => (
         bannerData={data.hero}
         descstyle="max-w-[60ch]"
         desktopOverlay={data.heroOverlay}
+        hideOverlayFrom={data.heroOverlayHideFrom}
+        overlayFade={data.heroOverlayFade}
         // "none": an empty fade layer in place of the default white one
         contentWidthLg="60"
         customFade={data.heroNoFade ? "none" : undefined}

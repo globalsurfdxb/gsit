@@ -17,7 +17,7 @@ import FieldError from "@/app/components/common/forms/FieldError";
 import { inputFilterFor } from "@/app/components/common/forms/inputFilters";
 import { fieldErrorsFrom, formErrorMessage, validateContact, validateNumberControls } from "@/app/lib/form-validation";
 import FormSelect from "@/app/components/common/forms/FormSelect";
-import CalendarField, { isoDate } from "@/app/components/common/forms/CalendarField";
+import CalendarField, { isoDate, isoMonth } from "@/app/components/common/forms/CalendarField";
 
 // Types and the enquiryHref() link helper live in ./enquiry (a plain module, so server data files can use them)
 import type { EnquiryField, EnquiryOption, EnquiryTabsData } from "./enquiry";
@@ -183,14 +183,17 @@ export default function EnquiryTabs({
   async function onSubmit(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
     const form = e.currentTarget;
-    // Calendar fields (opt-in): a date when required, and never a past one
+    // Calendar fields (opt-in): a date (month fields: a month) when required, and never a past one
     const today = isoDate(new Date());
+    const thisMonth = isoMonth(new Date());
     const calendarErrs: Record<string, string> = {};
     for (const f of fields) {
       if (!f.calendar) continue;
       const v = values[f.name] ?? "";
-      if (!v && f.required) calendarErrs[f.name] = "Please choose a date.";
-      else if (v && v < today) calendarErrs[f.name] = "Please choose a future date.";
+      const isMonth = f.type === "month";
+      if (!v && f.required) calendarErrs[f.name] = isMonth ? "Please choose a month." : "Please choose a date.";
+      else if (v && v < (isMonth ? thisMonth : today))
+        calendarErrs[f.name] = isMonth ? "Please choose this month or a later one." : "Please choose a future date.";
     }
     const errs = {
       ...validateContact(values, { phoneRequired: true }),
@@ -283,7 +286,8 @@ export default function EnquiryTabs({
               name={f.name}
               value={value}
               onChange={(next) => set(f.name, next)}
-              min={isoDate(new Date())}
+              mode={f.type === "month" ? "month" : "date"}
+              min={f.type === "month" ? isoMonth(new Date()) : isoDate(new Date())}
               invalid={!!errors[f.name]}
               describedBy={`${fid}-err`}
               dialogLabel={`Choose the ${f.label.toLowerCase()}`}

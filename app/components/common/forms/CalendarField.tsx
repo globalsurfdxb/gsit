@@ -6,6 +6,7 @@ import { CalendarDays, ChevronLeft, ChevronRight } from "lucide-react";
 // Date field with the site's calendar pop-up (same look as the Barco demo form's "Preferred date").
 // The picked date is sent in a hidden input as YYYY-MM-DD and shown as dd-mm-yyyy.
 // Dates before `min` can't be picked.
+// Opt-in mode="month": a month grid by year instead; the month is sent as YYYY-MM and shown as "December 2026".
 
 export const isoDate = (d: Date) =>
   `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
@@ -15,6 +16,14 @@ const displayDate = (value: string) => {
   const [year, month, day] = value.split("-");
   return `${day}-${month}-${year}`;
 };
+
+export const isoMonth = (d: Date) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}`;
+
+const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+
+// "2026-12" → "December 2026"
+const displayMonth = (value: string) =>
+  value ? new Date(`${value}-01T12:00:00`).toLocaleDateString("en", { month: "long", year: "numeric" }) : "";
 
 const monthIndex = (d: Date) => d.getFullYear() * 12 + d.getMonth();
 
@@ -27,20 +36,25 @@ export default function CalendarField({
   invalid,
   describedBy,
   dialogLabel = "Choose a date",
-  placeholder = "dd-mm-yyyy",
+  placeholder,
   className = "",
+  mode = "date",
 }: {
   id: string; // id of the trigger button, for the field's <label htmlFor>
   name: string; // form field name of the hidden input
-  value: string; // YYYY-MM-DD or ""
+  value: string; // YYYY-MM-DD (month mode: YYYY-MM) or ""
   onChange: (value: string) => void;
-  min?: string; // earliest date that can be picked, YYYY-MM-DD
+  min?: string; // earliest date that can be picked, YYYY-MM-DD (month mode: earliest month, YYYY-MM)
   invalid?: boolean;
   describedBy?: string;
   dialogLabel?: string;
   placeholder?: string;
   className?: string; // field classes for the trigger button
+  mode?: "date" | "month"; // optional: "month" picks a month and year only
 }) {
+  const monthMode = mode === "month";
+  // A value or min as a date at noon (month mode: the 1st of that month)
+  const parse = (v: string) => new Date(`${monthMode ? `${v}-01` : v}T12:00:00`);
   const [open, setOpen] = useState(false);
   const [placement, setPlacement] = useState<"above" | "below">("below");
   const [maxHeight, setMaxHeight] = useState<number>();
@@ -96,11 +110,19 @@ export default function CalendarField({
     const day = i - firstWeekday + 1;
     return day >= 1 && day <= daysInMonth ? new Date(visibleMonth.getFullYear(), visibleMonth.getMonth(), day) : null;
   });
-  const canGoBack = !min || monthIndex(visibleMonth) > monthIndex(new Date(`${min}T12:00:00`));
+  // Month mode pages by year, the date calendar by month
+  const canGoBack = !min || (monthMode ? visibleMonth.getFullYear() > parse(min).getFullYear() : monthIndex(visibleMonth) > monthIndex(parse(min)));
+  const step = (by: number) =>
+    setVisibleMonth(monthMode ? new Date(visibleMonth.getFullYear() + by, 0, 1) : new Date(visibleMonth.getFullYear(), visibleMonth.getMonth() + by, 1));
+  const pick = (next: string) => {
+    onChange(next);
+    setOpen(false);
+    triggerRef.current?.focus();
+  };
 
   const toggle = () => {
     if (!open) {
-      const seed = value ? new Date(`${value}T12:00:00`) : min ? new Date(`${min}T12:00:00`) : new Date();
+      const seed = value ? parse(value) : min ? parse(min) : new Date();
       setVisibleMonth(new Date(seed.getFullYear(), seed.getMonth(), 1));
     }
     setOpen((o) => !o);
@@ -120,7 +142,7 @@ export default function CalendarField({
         // aria-invalid isn't allowed on a button: the red border comes from a class, the message from describedBy
         className={`${className} flex items-center justify-between text-left ${value ? "" : "!text-[#9a9a9a]"} ${invalid ? "!border-[#c41a1a]" : ""}`}
       >
-        <span>{value ? displayDate(value) : placeholder}</span>
+        <span>{value ? (monthMode ? displayMonth(value) : displayDate(value)) : (placeholder ?? (monthMode ? "Select month" : "dd-mm-yyyy"))}</span>
         <CalendarDays aria-hidden="true" className="size-[18px] shrink-0 text-[#111]" />
       </button>
       {open && (
@@ -136,25 +158,55 @@ export default function CalendarField({
           <div className="mb-3 flex items-center justify-between">
             <button
               type="button"
-              aria-label="Previous month"
+              aria-label={monthMode ? "Previous year" : "Previous month"}
               disabled={!canGoBack}
-              onClick={() => setVisibleMonth(new Date(visibleMonth.getFullYear(), visibleMonth.getMonth() - 1, 1))}
+              onClick={() => step(-1)}
               className="grid size-8 place-items-center rounded-lg text-[#374151] hover:bg-[#f1f5f9] disabled:cursor-not-allowed disabled:text-[#c5cbd5]"
             >
               <ChevronLeft aria-hidden="true" className="size-4" />
             </button>
             <p className="m-0 text-sm font-medium text-[#111]">
-              {visibleMonth.toLocaleDateString("en", { month: "long", year: "numeric" })}
+              {monthMode ? visibleMonth.getFullYear() : visibleMonth.toLocaleDateString("en", { month: "long", year: "numeric" })}
             </p>
             <button
               type="button"
-              aria-label="Next month"
-              onClick={() => setVisibleMonth(new Date(visibleMonth.getFullYear(), visibleMonth.getMonth() + 1, 1))}
+              aria-label={monthMode ? "Next year" : "Next month"}
+              onClick={() => step(1)}
               className="grid size-8 place-items-center rounded-lg text-[#374151] hover:bg-[#f1f5f9]"
             >
               <ChevronRight aria-hidden="true" className="size-4" />
             </button>
           </div>
+          {monthMode ? (
+            <div className="grid grid-cols-3 gap-1.5">
+              {MONTHS.map((label, m) => {
+                const iso = isoMonth(new Date(visibleMonth.getFullYear(), m, 1));
+                const selected = iso === value;
+                const disabled = !!min && iso < min;
+                const current = iso === isoMonth(new Date());
+                return (
+                  <button
+                    key={iso}
+                    type="button"
+                    disabled={disabled}
+                    aria-label={displayMonth(iso)}
+                    aria-pressed={selected}
+                    onClick={() => pick(iso)}
+                    className={`h-10 rounded-lg text-[13px] transition-colors ${
+                      selected
+                        ? "bg-primary font-medium text-white"
+                        : disabled
+                          ? "cursor-not-allowed text-[#c5cbd5]"
+                          : `text-[#111] hover:bg-[#eef3fb] ${current ? "font-medium ring-1 ring-inset ring-primary/40" : ""}`
+                    }`}
+                  >
+                    {label}
+                  </button>
+                );
+              })}
+            </div>
+          ) : (
+          <>
           <div className="grid grid-cols-7 text-center text-xs text-[#6b7280]" aria-hidden="true">
             {["Su", "Mo", "Tu", "We", "Th", "Fr", "Sa"].map((weekday) => (
               <span key={weekday} className="py-1.5">
@@ -175,11 +227,7 @@ export default function CalendarField({
                   disabled={disabled}
                   aria-label={day.toLocaleDateString("en", { weekday: "long", month: "long", day: "numeric", year: "numeric" })}
                   aria-pressed={selected}
-                  onClick={() => {
-                    onChange(iso);
-                    setOpen(false);
-                    triggerRef.current?.focus();
-                  }}
+                  onClick={() => pick(iso)}
                   className={`mx-auto grid size-9 place-items-center rounded-full text-[13px] transition-colors ${
                     selected ? "bg-primary font-medium text-white" : disabled ? "cursor-not-allowed text-[#c5cbd5]" : "text-[#111] hover:bg-[#eef3fb]"
                   }`}
@@ -189,6 +237,8 @@ export default function CalendarField({
               );
             })}
           </div>
+          </>
+          )}
         </div>
       )}
     </div>

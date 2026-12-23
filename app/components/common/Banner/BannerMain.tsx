@@ -79,6 +79,14 @@ interface BannerProps {
   // Full-width overlay on every desktop size (md and up, including 3xl),
   // replacing the default overlay that is hidden from 3xl.
   desktopOverlay?: boolean;
+  // Opt-in: hide every overlay over the photo (white or tone fade, tablet fade, black layer) from this screen width up,
+  // in px, e.g. 1280 (xl) or 1340. Smaller screens keep it. Off by default.
+  hideOverlayFrom?: number;
+  // Opt-in, with desktopOverlay (white): a soft fade in place of the default one, set per screen width in % of the banner.
+  // solid: white up to here; end: fully clear from here; between them the white thins out smoothly.
+  // from: screen width in px it applies from (leave out on the first entry), e.g.
+  // [{ solid: 35, end: 90 }, { from: 1024, solid: 30, end: 80 }]
+  overlayFade?: OverlayFadeStep[];
   // Opt-in, without desktopOverlay: keep the side fade behind the copy on wide screens (1715px+), where it is otherwise hidden
   sideFadeWide?: boolean;
   // Opt-in, without desktopOverlay: white side fade only from 768px to 1299px, none from 1300px up,
@@ -188,6 +196,34 @@ function HeroBadge({
   );
 }
 
+export type OverlayFadeStep = { from?: number; solid: number; end: number };
+
+// The soft fade: white to --fade-solid, then thinning out on an ease curve until --fade-end (both set per width in CSS)
+const SOFT_FADE_STEPS = [0, 0.15, 0.3, 0.45, 0.6, 0.75, 0.9, 1];
+const SOFT_FADE = `linear-gradient(90deg, #fff 0%, ${SOFT_FADE_STEPS.map((t) => {
+  const alpha = +(1 - t * t * (3 - 2 * t)).toFixed(3);
+  return `rgb(255 255 255 / ${alpha}) calc(var(--fade-solid) + (var(--fade-end) - var(--fade-solid)) * ${t})`;
+}).join(", ")})`;
+
+// One class per fade setting, and its CSS: the stops for each screen width, smallest first
+const overlayFadeCss = (steps: OverlayFadeStep[]) => {
+  const clean = steps
+    .map((s) => {
+      const solid = Math.min(100, Math.max(0, s.solid));
+      return { from: s.from && s.from > 0 ? Math.round(s.from) : 0, solid, end: Math.min(100, Math.max(solid, s.end)) };
+    })
+    .sort((a, b) => a.from - b.from);
+  const key = clean.map((s) => `${s.from}-${s.solid}-${s.end}`).join("_").replace(/\./g, "p");
+  const cls = `banner-fade-${key}`;
+  const css = clean
+    .map((s) => {
+      const rule = `.${cls} { --fade-solid: ${s.solid}%; --fade-end: ${s.end}%; }`;
+      return s.from ? `@media (min-width: ${s.from}px) { ${rule} }` : rule;
+    })
+    .join(" ");
+  return { cls, css };
+};
+
 export default function BannerMain({
   bannerData,
   padding,
@@ -199,6 +235,8 @@ export default function BannerMain({
   darkMode = false,
   darkTone,
   desktopOverlay = false,
+  hideOverlayFrom,
+  overlayFade,
   sideFadeWide = false,
   hideSideFade1300 = false,
   blackOverlay = false,
@@ -279,6 +317,13 @@ export default function BannerMain({
   // darkTone fades: phone image into the copy, then the desktop photo from the copy side
   const tone = darkMode ? darkTone : undefined;
   const toneFade = tone && `linear-gradient(90deg, ${tone} 0%, ${tone}f0 28%, ${tone}8c 44%, ${tone}00 60%)`;
+
+  // hideOverlayFrom: one class per width, hidden by a media query printed once (see the <style> below)
+  const hidePx = hideOverlayFrom && hideOverlayFrom > 0 ? Math.round(hideOverlayFrom) : 0;
+  const hideCls = hidePx ? `banner-overlay-hide-${hidePx}` : "";
+  const withHide = (cls: string) => (hideCls ? `${cls} ${hideCls}` : cls);
+  // overlayFade: the soft white fade, its stops set per screen width (white desktopOverlay only)
+  const fade = overlayFade?.length && desktopOverlay && !toneFade && !darkMode ? overlayFadeCss(overlayFade) : null;
 
   return (
     <section className={`rounded-2xl ${productShot ? "bg-white" : art ? "bg-white lg:bg-transparent" : ""}`}>
@@ -375,21 +420,23 @@ export default function BannerMain({
             style={{ backgroundImage: `url('${bannerData.backgroundImage}')` }}
           />
         ) : art ? null : customFade ? (
-          <div aria-hidden="true" className="hidden md:block absolute inset-0 rounded-2xl" style={{ backgroundImage: customFade }} />
+          <div aria-hidden="true" className={withHide("hidden md:block absolute inset-0 rounded-2xl")} style={{ backgroundImage: customFade }} />
         ) : desktopOverlay ? (
           <div
-            className={`hidden absolute inset-0 rounded-2xl ${bannerData.tabletImage ? "xl:block" : "md:block"}`}
+            className={withHide(`hidden absolute inset-0 rounded-2xl ${bannerData.tabletImage ? "xl:block" : "md:block"}${fade ? ` ${fade.cls}` : ""}`)}
             style={{
               backgroundImage: toneFade
                 ? toneFade
                 : darkMode
                 ? "linear-gradient(90deg, #0d418ea1 0%, #0d418ea1 46%, #082c646b 62%, #1253b400 82%)"
+                : fade
+                ? SOFT_FADE
                 : "linear-gradient(90deg, #fff 0%, #fff 46%, rgb(255 255 255 / 70%) 62%, rgb(255 255 255 / 0) 82%)",
             }}
           />
         ) : (
           <div
-            className={`hidden rounded-2xl md:block ${hideSideFade1300 ? "min-[1300px]:hidden" : sideFadeWide ? "" : "3xl:hidden"} -left-13 md:left-0 absolute inset-0 md:max-w-[100%] 2xl:max-w-[90%]`}
+            className={withHide(`hidden rounded-2xl md:block ${hideSideFade1300 ? "min-[1300px]:hidden" : sideFadeWide ? "" : "3xl:hidden"} -left-13 md:left-0 absolute inset-0 md:max-w-[100%] 2xl:max-w-[90%]`)}
             style={{
               backgroundImage: toneFade
                 ? toneFade
@@ -402,11 +449,20 @@ export default function BannerMain({
         {tabletOverlay && !art && !productShot && (
           <div
             aria-hidden="true"
-            className="absolute inset-0 hidden rounded-2xl md:block xl:hidden"
+            className={withHide("absolute inset-0 hidden rounded-2xl md:block xl:hidden")}
             style={{ backgroundImage: "linear-gradient(90deg, #fff 0%, #fff 50%, rgb(255 255 255 / 75%) 66%, rgb(255 255 255 / 0) 88%)" }}
           />
         )}
-        {blackOverlay && <div aria-hidden="true" className="hidden md:block absolute inset-0 rounded-2xl bg-black/55" />}
+        {blackOverlay && <div aria-hidden="true" className={withHide("hidden md:block absolute inset-0 rounded-2xl bg-black/55")} />}
+        {hideCls && (
+          // React puts this in <head> once per width, however many banners use it
+          <style href={hideCls} precedence="default">{`@media (min-width: ${hidePx}px) { .${hideCls} { display: none !important; } }`}</style>
+        )}
+        {fade && (
+          <style href={fade.cls} precedence="default">
+            {fade.css}
+          </style>
+        )}
 
         {/* Desktop badge sits in the banner's bottom-right corner (inside the photo frame for productShot) */}
         {bannerData.badge && (
