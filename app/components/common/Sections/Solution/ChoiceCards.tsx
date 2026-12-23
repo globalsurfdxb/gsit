@@ -2,6 +2,7 @@
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { Linked } from "@/app/components/common/TextLinks";
+import HashButton from "@/app/components/common/HashButton";
 import type { Choice } from "./types";
 import { Chip, DARK, Tick } from "./ui";
 
@@ -99,15 +100,26 @@ function ChoiceCard({ c, className = "" }: { c: Choice; className?: string }) {
           ))}
         </ul>
       )}
-      {c.link && (
-        <Link
-          href={c.link.href}
-          className={`group/more mt-auto inline-flex items-center gap-1.5 self-start pt-2 text-16 font-medium hover:underline ${d ? "text-white" : "text-primary"}`}
-        >
-          {c.link.text}
-          <ArrowRight aria-hidden="true" strokeWidth={1.5} className="size-4 transition-transform duration-300 group-hover/more:translate-x-1" />
-        </Link>
-      )}
+      {c.link &&
+        (() => {
+          const cls = `group/more mt-auto inline-flex items-center gap-1.5 self-start pt-2 text-16 font-medium hover:underline ${d ? "text-white" : "text-primary"}`;
+          const inner = (
+            <>
+              {c.link.text}
+              <ArrowRight aria-hidden="true" strokeWidth={1.5} className="size-4 transition-transform duration-300 group-hover/more:translate-x-1" />
+            </>
+          );
+          // hideUrl on a same-page "#…" target: a button, so no address shows on hover
+          return c.link.hideUrl && c.link.href.startsWith("#") && c.link.href.length > 1 ? (
+            <HashButton href={c.link.href} className={cls}>
+              {inner}
+            </HashButton>
+          ) : (
+            <Link href={c.link.href} className={cls}>
+              {inner}
+            </Link>
+          );
+        })()}
       {c.button && (
         <Link
           href={c.button.href}
