@@ -37,6 +37,8 @@ export default function Hero({ page }: { page: ManagedItPage }) {
       // noFade: an empty fade layer in place of the white one
       customFade={h.noFade ? "none" : undefined}
       contentWidthLg="57"
+      mobileImageRatio={h.mobileImageRatio}
+      mobileImagePosition={h.mobileImagePosition}
     />
       <TrustedBy TrustedbyData={page.trustedBy} small={page.trustedBySmall} />
     </>

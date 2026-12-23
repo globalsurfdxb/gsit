@@ -111,6 +111,10 @@ interface BannerProps {
   // Inline illustration (e.g. an animated SVG) in place of the photos: on top on phones, in the right half from 768px.
   // The element fills its box; give it its own background. backgroundImage / mobbanner are not shown when it is set.
   art?: ReactNode;
+  // Phones, opt-in: crop the mobile photo to this width/height (e.g. "4/3") so it takes less height;
+  // mobileImagePosition picks the part kept (CSS object-position, e.g. "center 25%"). Left off: the photo at its own shape.
+  mobileImageRatio?: string;
+  mobileImagePosition?: string;
 }
 // Partner badge: label above a logo on a white card
 function HeroBadge({
@@ -213,6 +217,8 @@ export default function BannerMain({
   subtitleClassName = "",
   contentClass = "",
   art,
+  mobileImageRatio,
+  mobileImagePosition = "center",
 }: BannerProps) {
   const descW = parseMaxW(descstyle);
   const keypoints = (bannerData.keypoints ?? []).filter((p) => p.trim() !== "");
@@ -296,7 +302,8 @@ export default function BannerMain({
             sizes="(max-width: 767px) 100vw, 1px"
             quality={75}
             alt={(useMobbannerAlt ? bannerData.mobbannerAlt : undefined) ?? bannerData.backgroundImageAlt ?? ""}
-            className="w-full rounded-t-2xl min-h-[340px] object-cover"
+            className={`w-full rounded-t-2xl object-cover ${mobileImageRatio ? "" : "min-h-[340px]"}`}
+            style={mobileImageRatio ? { aspectRatio: mobileImageRatio, objectPosition: mobileImagePosition } : undefined}
           />
 
           <div

@@ -146,6 +146,9 @@ export const itOutsourcingDubai: ManagedItPage = {
       height: 765,
     },
     tabletImage: `${IMG}/it-oout-source-hero.jpg`,
+    // Phones: a shorter crop of the photo, keeping the faces and the pointing hand
+    mobileImageRatio: "4/3",
+    mobileImagePosition: "center 30%",
 
   },
   trustedBy: [

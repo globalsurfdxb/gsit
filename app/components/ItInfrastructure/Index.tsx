@@ -34,7 +34,7 @@ const Index = () => {
       <TechPartners headerData={partnersData} variant={'subtitle'} logo={logoData} />
       <WhyGsit data={whygsData} variant={'subtitleBorder'} subtitleClass="max-w[200ch]" />
       <Testimonials data={testimonialsData.review} header={testimonialsData.Header} />
-      <ExpertRecommendations data={recomData} descclass="max-w-[48ch]" sectionspace="pt-[393px] pb-4 md:py-82 2xl:py-[100px]  3xl:py-[131.5px]" />
+      <ExpertRecommendations data={recomData} descclass="max-w-[48ch]" mobileImagePosition="top" mobileImageRatio="716/600" sectionspace="pt-[393px] pb-4 md:py-82 2xl:py-[100px]  3xl:py-[131.5px]" />
       <BusinessImpact sectionData={BusinessImpactData} variant={'subtitleBorder'} linkvariant={'link'} subtitleClass='max-w-[130ch]'
         gridCols='grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 2xl:grid-cols-4' classheight="min-h-[196px] lg:min-h-[288px]" />
       <FaqSection faqHeaderData={faqHeaderData} faqData={faqHeaderData.faqData} variant={'default'} />

@@ -1131,7 +1131,7 @@ export const seo = {
     url: `${SITE}/video-conferencing-solutions`,
     // The mobile banner (716×686, its real size), not the desktop banner.jpeg
     image: {
-      url: `{SITE}/assets/images/video-conf/video-conf-mob1.jpeg`,
+      url: `${SITE}/assets/images/video-conf/video-conf-mob1.jpeg`,
       width: 716,
       height: 686,
       type: "image/jpeg",

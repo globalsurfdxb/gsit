@@ -1346,8 +1346,8 @@ export const teamAccreditationData = {
     partners: [
       {
         id: "p-1",
-        name: "Microsoft Certified Professional accreditation",
-        imageSrc: "/assets/images/itamc/certificates/Frame 7.svg",
+        name: "Microsoft 365 Certified: Endpoint Administrator Associate certification",
+        imageSrc: "/assets/images/itamc/certificates/microsoft-365-endpoint-administrator.svg",
       },
       {
         id: "p-2",

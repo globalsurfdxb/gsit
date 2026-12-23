@@ -128,6 +128,8 @@ export interface ManagedItPage {
     image: Img; // desktop background
     mobileImage: Img;
     tabletImage?: string; // optional photo for 768–1279px, behind a white fade
+    mobileImageRatio?: string; // optional: phones crop the mobile photo to this width/height (e.g. "4/3") to make it shorter
+    mobileImagePosition?: string; // optional: part of the photo the phone crop keeps (CSS object-position, default "center")
     noFade?: boolean; // opt-in: no white fade layer over the desktop photo
   };
   trustedBy: { src: string; alt: string }[];
