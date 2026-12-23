@@ -195,6 +195,7 @@ export const GettingStartedSection: React.FC<GettingStartedSectionProps> = ({
               dark={true}
               icon={"/assets/images/icons/fullarrow.svg"}
               text={switchBanner.buttonText}
+              shortText={switchBanner.shortText}
             />
           </div>
 

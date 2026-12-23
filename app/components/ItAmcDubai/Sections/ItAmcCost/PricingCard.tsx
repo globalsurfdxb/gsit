@@ -206,6 +206,7 @@ export default function PricingCard({ plan }: { plan: PricingPlan }) {
         text={plan.buttonText}
         bgButton={`${popular?"bg-primary":"bg-white"}`}
         className=" !w-full !mt-4"
+        hideUrl
       />
       {/* <Link
         href={plan.buttonHref}

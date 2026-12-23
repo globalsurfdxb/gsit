@@ -44,6 +44,7 @@ export interface MicrosoftPageData {
   heroPhoto?: boolean; // hero image is a full background photo (default: a framed product shot on the right)
   heroOverlay?: boolean; // white gradient over the left of the photo banner, behind the copy
   heroNoFade?: boolean; // opt-in: no fade at all over the photo banner (the photo carries its own)
+  heroTabletOverlay?: boolean; // opt-in: extra white fade from the left on tablets only (768–1279px), so the copy stays readable over the photo
   sections: Section[];
   // showAllOnMobile: opt-in, phones show every question with no "See All" button
   faq: { tag: string; heading: string; highlightLast: number; faqData: { question: string; answer: string; links?: { text: string; href?: string }[] }[]; showAllOnMobile?: boolean };
