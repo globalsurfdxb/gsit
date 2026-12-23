@@ -120,6 +120,8 @@ const MicrosoftPage = ({ data }: { data: MicrosoftPageData }) => (
         customFade={data.heroNoFade ? "none" : undefined}
         tabletOverlay={data.heroTabletOverlay}
         contentClass="md:!max-w-[65%]"
+        darkMode
+        darkModeDesktopOnly // phones keep the light hero
       />
     ) : (
       <BannerMain bannerData={data.hero} descstyle="max-w-[60ch]" productShot framed />
