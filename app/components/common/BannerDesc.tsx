@@ -32,9 +32,10 @@ interface WhatWeOfferProps {
   mobileFit?: boolean; // phones: photo across the top at full width (not zoomed to cover the section), white below
   headingAs?: "h1" | "h2"; // tag of the heading (default h1)
   mobileFadeRatio?: string; // phones, opt-in: width/height of the mobile photo (e.g. "1535/1024"); fades its bottom edge into the white below
+  strongOverlay?: boolean; // desktop, opt-in: a wider, more opaque white overlay behind the text (also on 3xl screens); default off
 }
 
-export default function BannerDesc({ data, spacey="py-82 2xl:py-[152px]",maxw="max-w-[61ch]", mobileFit = false, headingAs = "h1", mobileFadeRatio }: WhatWeOfferProps) {
+export default function BannerDesc({ data, spacey="py-82 2xl:py-[152px]",maxw="max-w-[61ch]", mobileFit = false, headingAs = "h1", mobileFadeRatio, strongOverlay = false }: WhatWeOfferProps) {
  
  
 
@@ -68,7 +69,11 @@ export default function BannerDesc({ data, spacey="py-82 2xl:py-[152px]",maxw="m
         </>
       )}
 
-         <div className="hidden rounded-2xl md:block 3xl:hidden -left-13 md:left-0 absolute inset-0 md:max-w-[90%] 2xl:max-w-[75%] 3xl:max-w-[1222px] bg-[linear-gradient(270.05deg,rgba(227,226,228,0)_0.04%,rgba(255,255,255,0.8)_23.62%,#FFFFFF_55.84%,#FFFFFF_93.96%)]  " />
+         {strongOverlay ? (
+           <div className="hidden rounded-2xl md:block absolute inset-0 md:max-w-full 2xl:max-w-[85%] 3xl:max-w-[1400px] bg-[linear-gradient(270.05deg,#ffffff26_0%,#ffffffcc_30%,#fffffffa_58%_100%)] 3xl:3xl:max-w-[1400px] 3xl:bg-[linear-gradient(270.05deg,#ffffff00_0%,#ffffffd9_30%,#ffffff00_50%_100%)]" />
+         ) : (
+           <div className="hidden rounded-2xl md:block 3xl:hidden -left-13 md:left-0 absolute inset-0 md:max-w-[90%] 2xl:max-w-[75%] 3xl:max-w-[1222px] bg-[linear-gradient(270.05deg,rgba(227,226,228,0)_0.04%,rgba(255,255,255,0.8)_23.62%,#FFFFFF_55.84%,#FFFFFF_93.96%)]  " />
+         )}
           <div className="md:hidden absolute rounded-2xl bottom-[-1px] h-[70%] w-full bg-[linear-gradient(0deg,#fff_0%,#ffffffc7_50.61%,#ffffffc9_39.61%,#fff0_88.38%)]"
      ></div>
       {/* Phones, opt-in: fade the bottom of the photo into the white below it */}
