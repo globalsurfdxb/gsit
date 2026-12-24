@@ -261,7 +261,7 @@ export const solutionsMenu = {
           items: [
             { label: "Managed IT Services", href: "/it-services-dubai" },
             { label: "IT AMC", href: "/it-amc-dubai" },
-            { label: "IT Support - On-Call & 24/7", href: "/oncall-it-support-dubai" },
+            { label: "On-Call IT Support", href: "/oncall-it-support-dubai" },
             { label: "24/7 IT Monitoring (NOC)" },
             { label: "IT Outsourcing" },
             { label: "Resident & On-Site Engineers", href: "/resident-onsite-engineers-dubai" },

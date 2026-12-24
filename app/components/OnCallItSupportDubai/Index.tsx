@@ -1,4 +1,3 @@
-import { managedItJsonLd } from "@/app/components/ManagedIt/seo";
 import { section } from "@/app/components/ManagedIt/sections/pick";
 import Hero from "@/app/components/ManagedIt/sections/Hero";
 import IntroSection from "@/app/components/ManagedIt/sections/IntroSection";
@@ -18,7 +17,6 @@ import { onCallItSupport as page } from "./data";
 // Sections in the order of data.ts: section(page, i, type) reads entry i and checks its type
 const Index = () => (
   <>
-    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: managedItJsonLd(page) }} />
     <Hero page={page} />
     <IntroSection s={section(page, 0, "intro")} /> {/* #overview */}
     <IconGridSection s={section(page, 1, "iconGrid")} /> {/* #common-requests */}
