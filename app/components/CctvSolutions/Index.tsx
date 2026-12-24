@@ -20,7 +20,7 @@ import Projects, { type ProjectsData } from "./sections/Projects";
 import WhyUs, { type WhyUsData } from "./sections/WhyUs";
 import GetStarted, { type GetStartedData } from "./sections/GetStarted";
 import HeadingTag from "@/app/components/common/Heading/HeadingTag";
-import rawData from "./data.json";
+import rawData from "./data";
 
 const data = fillPortfolio(rawData);
 const chip = "rounded-full border border-[#d3d3d3] bg-white px-4 py-2 text-18 !leading-[1.2] text-primary";

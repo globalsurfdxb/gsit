@@ -1,35 +1,62 @@
+import { Check } from "lucide-react";
 import BannerMain from "@/app/components/common/Banner/BannerMain";
 import TrustedBy from "@/app/components/common/TrustedBy";
-import Testimonials from "../common/Testimonials";
-import FooterCta from "../common/Banner/FooterCta";
-import FaqSection from '@/app/components/common/Faq/FaqSection';
-import Benefits from '@/app/components/common/IconCardGrid';
-import TechPartners from "@/app/components/common/PartnersSlider";
-import ConnectMonitorRespond from "../common/Boxgrid/GridwithImageCard";
-import HowWeDeliverIt from '@/app/components/common/Numbox/NumberBox';
+import Testimonials from "@/app/components/common/Testimonials";
+import EnquiryTabs from "@/app/components/common/Sections/EnquiryTabs";
+import TalkFirstLine from "@/app/components/common/Banner/TalkFirstLine";
+import RelatedCards from "@/app/components/common/Sections/RelatedCards";
 import { TrustedbyData, testimonialsData } from "@/app/components/common/data";
-import WhyChooseUsSection from "../common/WhyChooseUsSection";
-import UseCase from "@/app/components/common/ImageCard";
-import {
-  bannerData, recomData, postdevelopmentData,
-  serverChoicesData, faqHeaderData, servicesData, technicalComponentsData, partnersData, logoData, whyChooseUsData
-} from "./data";
+import CapabilityOutcomes from "@/app/components/common/AvSections/CapabilityOutcomes";
+import Overview from "@/app/components/common/Boxgrid/GridwithImageCard";
+import RoomSystems from "@/app/components/common/AvSections/RoomSystems";
+import PartnerGroups from "@/app/components/common/AvSections/PartnerGroups";
+import WhyChooseUs from "@/app/components/common/AvSections/WhyChooseUs";
+import DeploymentStages from "@/app/components/common/AvSections/DeploymentStages";
+import AmcSection from "@/app/components/common/AvSections/AmcSection";
+// Page's own sections, where no shared component has the design's layout
+import ComponentTabs from "./sections/ComponentTabs";
+import ProblemSolution from "./sections/ProblemSolution";
+import FaqGroups from "./sections/FaqGroups";
+import { data } from "./data";
 
-const Index = () => {
-  return (
-    <>
-      <BannerMain bannerData={bannerData} classpointdes="max-w-[18.324ch] " descstyle="max-w-[52ch]" padding={'pt-[332px] pb-4 md:py-[82px]  lg:py-[80px] 2xl:py-[128px]  3xl:py-[231.5px]'} />
-      <TrustedBy TrustedbyData={TrustedbyData} />
-      <ConnectMonitorRespond data={serverChoicesData} cardType="two" variant={'subtitle'} subtitleClass="" />
-      <HowWeDeliverIt approachData={postdevelopmentData} variant={'subtitleBorder'} subtitleClass="max-w-[240ch]" gridclass="grid-cols-1 md:grid-cols-2 lg:grid-cols-3 3xl:grid-cols-3   2xl:!gap-x-7.5   " />
-      <Benefits data={servicesData} gridcount={3} variant={'subtitle'} subtitleClass="" />
-      <UseCase data={technicalComponentsData} variant={'subtitle'} />
-      <WhyChooseUsSection data={whyChooseUsData} variant="subtitle" />
-      <Testimonials data={testimonialsData.review} header={testimonialsData.Header} />
-      <TechPartners headerData={partnersData} variant={'subtitle'} logo={logoData} />
-      <FooterCta data={recomData} descclass="max-w-[67ch]" sectionspace="pt-[393px] pb-4 md:py-82 2xl:py-[100px]  3xl:py-[225.5px]" />
-      <FaqSection faqHeaderData={faqHeaderData} faqData={faqHeaderData.faqData} variant={'default'} />
-    </>
-  );
-};
+// /crisis-room-av-solutions, built from the approved page design. The site's shared header, footer, banner,
+// Trusted By, client reviews, enquiry form and related cards stand in for the design's own versions of them.
+const Index = () => (
+  <>
+    <BannerMain bannerData={data.bannerData} descstyle="max-w-[52ch]" desktopOverlay tabletOverlay />
+    <TrustedBy TrustedbyData={TrustedbyData} />
+    <Overview data={data.overviewData} variant="defaultBorder" />
+    <RoomSystems data={data.roomsData} variant="defaultBorder" />
+    <ComponentTabs data={data.componentsData} />
+    <PartnerGroups data={data.partnersData} variant="defaultBorder" />
+    <CapabilityOutcomes data={data.capabilitiesData} />
+    <ProblemSolution data={data.problemsData} />
+    <Testimonials data={testimonialsData.review} header={data.reviewsHeader} />
+    <WhyChooseUs data={data.whyData} variant="defaultBorder" />
+    <DeploymentStages data={data.deploymentData} variant="defaultBorder" />
+    <AmcSection data={data.amcData} variant="defaultBorder" />
+    <FaqGroups data={data.faqData} />
+    <EnquiryTabs
+      id="contact"
+      data={data.ctaData}
+      afterIntro={
+        <>
+          <ul className="mb-6 grid gap-3">
+            {data.ctaChecks.map((c) => (
+              <li key={c} className="flex items-center gap-2 text-18 text-primary">
+                <span className="grid size-5 shrink-0 place-items-center rounded-full bg-primary text-white">
+                  <Check aria-hidden="true" strokeWidth={3} className="size-[11px]" />
+                </span>
+                {c}
+              </li>
+            ))}
+          </ul>
+          <TalkFirstLine />
+        </>
+      }
+    />
+    <RelatedCards data={data.relatedData} variant="defaultBorder" />
+  </>
+);
+
 export default Index;

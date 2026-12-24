@@ -1,5 +1,6 @@
 import SectionHeader from "@/app/components/common/Heading/SectionHeader";
 import LucideIcon from "@/app/components/common/LucideIcon";
+import Link from "next/link";
 import CustomButton from "@/app/components/common/CustomButton";
 
 export interface AmcData {
@@ -9,7 +10,8 @@ export interface AmcData {
   subhead: string;
   lead: { title: string; text: string; kpis: { value: string; label: string }[] };
   items: { icon: string; title: string; text: string }[];
-  cta: { title: string; text: string; button: string; href: string };
+  // link (optional): a text link after the call-out text; hideUrl (optional): same-page button (#enq=…) shows no address
+  cta: { title: string; text: string; button: string; href: string; link?: { text: string; href: string }; hideUrl?: boolean };
 }
 
 interface Props {
@@ -58,9 +60,19 @@ export default function AmcSection({ data, variant, subtitleClass }: Props) {
         <div className="mt-[30px] flex flex-col items-start justify-between gap-6 rounded-2xl border border-dashed border-[#D3D3D3] px-7 py-6 lg:flex-row lg:items-center">
           <div>
             <h3 className="mb-1.5 text-24 font-medium tracking-[-0.03em] text-primary">{cta.title}</h3>
-            <p className="max-w-[70ch] text-[17px] text-paragraph">{cta.text}</p>
+            <p className="max-w-[70ch] text-[17px] text-paragraph">
+              {cta.text}
+              {cta.link && (
+                <>
+                  {" "}
+                  <Link href={cta.link.href} className="text-primary underline decoration-1 underline-offset-[3px] hover:decoration-2">
+                    {cta.link.text}
+                  </Link>
+                </>
+              )}
+            </p>
           </div>
-          <CustomButton text={cta.button} icon="ArrowRight" bgButton="bg-primary" dark href={cta.href} className="shrink-0" />
+          <CustomButton text={cta.button} icon="ArrowRight" bgButton="bg-primary" dark href={cta.href} hideUrl={cta.hideUrl} className="shrink-0" />
         </div>
       </div>
     </section>
