@@ -12,7 +12,7 @@ import HashButton from "@/app/components/common/HashButton";
 export interface EnvironmentItem {
   id: string;
   tab: string; // tab title, e.g. "Retail stores"
-  tabSub: string; // grey line under the tab title
+  tabSub?: string; // optional: grey line under the tab title
   label: string; // small line above the panel title
   title: string;
   description: string;
@@ -83,7 +83,7 @@ export default function EnvironmentTabs({ data }: { data: EnvironmentData }) {
   };
 
   return (
-    <section className="bg-white py-82 rounded-2xl">
+    <section id="environments" className="scroll-mt-8 bg-white py-82 rounded-2xl">
       <div className="container">
         <SectionHeader data={data} subtitleClass="max-w-[64ch]" />
 
@@ -118,7 +118,7 @@ export default function EnvironmentTabs({ data }: { data: EnvironmentData }) {
                     }`}
                   >
                     <span className={`block ${isActive ? "text-primary" : "text-[#333]"}`}>{t.tab}</span>
-                    <span className={`block ${isActive ? "text-primary" : "text-paragraphlte"}`}>{t.tabSub}</span>
+                    {t.tabSub && <span className={`block ${isActive ? "text-primary" : "text-paragraphlte"}`}>{t.tabSub}</span>}
                     <span
                       className={`absolute inset-x-0 -bottom-px h-px bg-primary transition-opacity ${
                         isActive ? "opacity-100" : "opacity-0"
@@ -189,7 +189,7 @@ export default function EnvironmentTabs({ data }: { data: EnvironmentData }) {
                   >
                     <span>
                       <span className={`block text-18 ${isOpen ? "text-primary" : "text-[#333]"}`}>{t.tab}</span>
-                      <span className={`block text-16 ${isOpen ? "text-primary" : "text-paragraphlte"}`}>{t.tabSub}</span>
+                      {t.tabSub && <span className={`block text-16 ${isOpen ? "text-primary" : "text-paragraphlte"}`}>{t.tabSub}</span>}
                     </span>
                     <ChevronDown
                       aria-hidden="true"
