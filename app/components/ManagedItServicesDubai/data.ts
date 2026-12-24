@@ -411,7 +411,7 @@ export const managedItServicesDubai: ManagedItPage = {
       accreditation: {
         title: "Certifications & Partner Accreditations",
         subtitle:
-          "Engineer certifications and GS IT partner accreditations across the cloud, security and networking platforms we manage for you.",
+          "Engineer certifications and GS IT partner accreditations across the cloud, AV, ELV, security and networking platforms we manage for you.",
       },
     },
     {
