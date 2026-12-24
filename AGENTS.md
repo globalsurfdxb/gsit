@@ -58,6 +58,25 @@ Whenever the user gives an SEO task for a page, bring that page's schema in line
    - If the handoff's FAQ schema is worded differently from the visible FAQ, the visible FAQ wins. Say so in the report.
 3. **Check and report.** Open the page and confirm it has one ProfessionalService block, and one FAQPage block with the same questions and answers as the visible FAQ. List both in the status report.
 
+# SEO files: one per page
+
+All of a page's SEO (head tags and JSON-LD) lives in its own SEO file, and the route's `page.tsx` only imports it. A later SEO update then needs only that file, plus the page's data file when visible content changes. Follow this on any branch.
+
+1. **Where the file goes.**
+   - Folder with one page: `app/components/<Folder>/seo.ts`.
+   - Folder with several pages: `app/components/<Folder>/seo/<page-slug>.seo.ts`, for example `app/components/CctvEnvironment/seo/retail-store-cctv-solutions-dubai.seo.ts`. The slug matches the route folder and the data file name.
+2. **What it exports.** `<pageName>Metadata` and `<pageName>JsonLd()`, for example `retailStoreCctvMetadata` and `retailStoreCctvJsonLd`. If the share image needs async work (`bannerShareImage`), export an async function for the metadata instead, and call it from the page's `generateMetadata`.
+3. **What goes where.**
+   - The SEO file: meta title and description, canonical, robots, OG and Twitter tags, the share image with its alt and size, the breadcrumb label, and all schema values and blocks. Page URLs and `@id`s use `canonicalUrl` (live domain), and the FAQPage uses the helper in `common/faqSchema.ts`.
+   - The data file: only visible page content, including banner alt text and FAQs.
+   - `page.tsx`: no SEO text or schema. It exports the metadata, prints the JSON-LD script and renders `Index`. Export the metadata from `page.tsx`, never from `Index.tsx`: Next.js reads it only from the route.
+4. **Reference.** `app/components/AvProgramming/seo.ts` with `app/(user)/av-programming/page.tsx` shows the structure; it is older, so take its URLs and FAQ schema from the rules here, not from it. For a folder with several pages, see the CCTV retail example in point 1.
+5. **Pages not in this form yet.** When the user gives an SEO task for a page that isn't in this form, move that page's SEO into its SEO file as part of the task. Only that page: never convert other pages unless the user asks.
+   - If the shared type of the page's data requires SEO fields (such as `seo` and `service` in `EnvPageData`), give that data file a content-only type (such as `EnvPageContent`) instead of changing the shared type.
+   - Leave shared SEO helpers (such as `CctvEnvironment/seo.ts`) where they are for the pages that still use them.
+6. **Moving SEO changes no output** except the updates the user asked for. Before the move, save the page's `<head>` tags and JSON-LD from the local site, then compare them after and report any difference.
+7. **The other rules still apply** inside the SEO file: "Share image: OG and Twitter", "SEO updates: ProfessionalService and FAQ schema" and "Page update from a path".
+
 # Page update from a path: report and checks
 
 When the user gives a page path (for example `/microsoft-365-migration-service`) with details to update, follow this on any branch.
