@@ -5,8 +5,8 @@ import type { EnvPageData } from "../types";
 export const data: EnvPageData = {
   "slug": "/cctv-for-schools-and-educational-institutions",
   "seo": {
-    "title": "CCTV for Schools & Educational Institutions in Dubai | Campus Security Cameras | GS IT",
-    "description": "CCTV for schools, nurseries, colleges and universities in Dubai: SIRA-compliant campus design, privacy areas kept camera-free, encrypted storage, ANPR at gates and 24/7 support.",
+    "title": "CCTV for Schools in Dubai | Campus Security | GS IT",
+    "description": "CCTV systems for schools, nurseries, colleges and universities in Dubai, with campus-wide coverage, privacy-conscious camera placement and remote monitoring.",
     "image": "/assets/images/cctv-schools/school-cctv-system-dubai-hero.jpg",
     "imageWidth": 960,
     "imageHeight": 430,
@@ -59,6 +59,7 @@ export const data: EnvPageData = {
      
     "backgroundImage": "/assets/images/cctv-schools/school-cctv-system-dubai-hero.webp",
     "mobbanner": "/assets/images/cctv-schools/school-cctv-system-dubai-hero.webp",
+    "backgroundImageAlt": "School campus buildings and courtyard surrounded by trees",
     "buttons": [
       {
         "text": "Get a Free Consultation",
@@ -81,7 +82,7 @@ export const data: EnvPageData = {
         "desc": "Surveillance projects in the UAE"
       },
       {
-        "value": "SIRA certified",
+        "value": "SIRA approved",
         "desc": "Designs for educational facilities"
       },
       {
@@ -175,7 +176,7 @@ export const data: EnvPageData = {
             "links": [
               {
                 "text": "access control",
-                "href": "/elv-company-in-dubai"
+                "href": "/access-control-systems"
               }
             ]
           }
@@ -453,7 +454,7 @@ export const data: EnvPageData = {
           },
           "button": {
             "text": "Explore <uppercase>SIRA CCTV</uppercase> Services",
-            "href": "/cctv-solutions"
+            "href": "/sira-approved-cctv-company-dubai"
           }
         },
         {
@@ -705,7 +706,13 @@ export const data: EnvPageData = {
       },
       {
         "question": "How much does CCTV for a school cost in Dubai?",
-        "answer": "Cost depends on the size of the campus, the number of buildings and cameras, camera types, storage for 31-day retention and integration with access control or PA systems. After a site survey, GS IT provides an itemized quotation."
+        "answer": "Cost depends on the size of the campus, the number of buildings and cameras, camera types, storage for 31-day retention and integration with access control or PA systems. After a site survey, GS IT provides an itemized quotation.",
+        "links": [
+          {
+            "text": "PA systems",
+            "href": "/professional-audio-pa-systems"
+          }
+        ]
       }
     ]
   },
@@ -714,7 +721,7 @@ export const data: EnvPageData = {
     "tag": "Free consultation",
     "heading": "Setting Up Campus CCTV at\n Your School?",
     "highlightLast": 2,
-    "text": "Connect with our SIRA-certified team. We’ll review your campus and recommend a system that protects students and staff and respects their privacy.",
+    "text": "Connect with our SIRA-approved team. We’ll review your campus and recommend a system that protects students and staff and respects their privacy.",
     "image": "/assets/images/cctv-schools/school-cctv-system-dubai-hero.webp",
     "steps": [
       {
