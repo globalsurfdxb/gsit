@@ -11,7 +11,7 @@ export const bannerData = {
   mobbannerAlt: "Video conference room with dual displays, ceiling camera, table microphones and touch control panels",
    points:[
    { value: `${portfolioData.years}+`, desc:"Years in UAE",icon:""},
-   { value:`500+`, desc:"AV Projects completed",icon:""},
+   { value:`500+`, desc:"AV projects completed",icon:""},
    { value:`${portfolioData.av_engineers}+`, desc:"Certified AV engineers",icon:""},
    { value:`${portfolioData.google_score}`, desc:"Google rating",icon:"/assets/images/icons/stars.svg"}
   ],
@@ -404,7 +404,7 @@ export const AvProfessionalSolutionsData = {
       title: "AV Integration & Installation",
       imageAlt: "Hand adjusting an audio interface connected to network and AV cables",
       description:
-        "We integrate AV equipment and handle professional installation, connecting displays, audio, conferencing, and control systems for dependable day-to-day operation.",
+        "Professional installation connects displays, audio, conferencing and control systems for dependable day-to-day operation.",
       image: "/assets/images/avsolution/ser2.jpeg",
       href: "/av-installation-and-integration",
     },
@@ -412,7 +412,7 @@ export const AvProfessionalSolutionsData = {
       title: "AV Programming",
       imageAlt: "Engineer programming an AV control system on a touch panel beside an equipment rack",
       description:
-        "We program AV control systems to simplify device management, automate routine functions, and give users straightforward control over connected equipment.",
+        "Programmed control systems simplify device management, automate routine functions and give users straightforward control over connected equipment.",
       image: "/assets/images/avsolution/av-programming.jpg",
       href: "/av-programming",
     },
@@ -428,12 +428,12 @@ export const AvProfessionalSolutionsData = {
 };
 export const CompetitorData = {
   tag: "Competitor Comparison",
-  heading: "Why GS IT vs Other AV \n Companies in Dubai? ",
-  highlightLast: 3, 
+  heading: "GS IT vs \n Other AV Companies in Dubai",
+  highlightLast: 5, 
   highlight_first:false,
   subhead: "When evaluating audio visual companies in Dubai, GS IT stands apart with a structured, space-specific and fully integrated approach. We go beyond a general solutions listing and design each environment around how it will be used.",
   headers : {
-    scenario: "Scenario",
+    scenario: "Aspect",
     without: "Typical AV Setups",
     with: "GS IT ",
   },
@@ -472,7 +472,7 @@ export const CompetitorData = {
 };
 export const  OverviewData = {
   tag: "Understanding Audio Video Solutions",
-  heading: "Smart AV. One Solution. \n Flawless Communication.",
+  heading: "Smart AV. One Solution. \n Clearer Communication.",
   highlightLast: 2,
   subhead:
     "GS IT is an experienced AV solution provider delivering complete audio and visual solutions for businesses of every size across the UAE. Every AV solution we design is built around your space, your workflow, and communication goals.",
@@ -488,7 +488,7 @@ export const  OverviewData = {
     {
       id: "spaces",
       titleLine1: "Spaces",
-      titleLine2: "that Perform",
+      titleLine2: "That Perform",
       description: "AV designed around each room's size, acoustics and purpose, with one simple way to start a meeting.",
       highlighted: true,
     },
@@ -577,9 +577,9 @@ export const partnersHeaderData = {
     backgroundImage: "/assets/images/avsolution/cta.jpeg", 
   mobbanner: "/assets/images/avsolution/mobcta.jpg", 
   tag: "Get started",
-  heading: "Transform Your Spaces {{with Intelligent AV Solutions from GS IT}} ",
-  highlightLast: 6,
-  description:"Better meetings, clearer communication, and effortless collaboration across every environment.",
+  heading: "Transform Your Spaces with \n Intelligent AV Solutions",
+  highlightLast: 3,
+  description:"GS IT helps your teams meet, present and collaborate with less friction in every space.",
   cta: "Book your consultation", 
 }; 
 
@@ -623,12 +623,12 @@ export const faqHeaderData = {
   },   
   {
     question: "Why choose GS IT as your audio video company in Dubai?",
-    answer: "GS IT is a reputable audio video company in Dubai and trusted audio video solution provider with more than 14 years of experience in providing customized AV solutions for diverse industries. Our team specializes in understanding your business requirements and creating systems that improve productivity and communication. We offer complete services, including installation, integration, maintenance, consultancy, and 24/7 remote support. We deploy innovative AV technology to achieve your objectives, with a focus on reliability and responsive service.",
+    answer: "GS IT is a reputable audio video company in Dubai and trusted audio video solution provider with more than 14 years of experience in providing customized AV solutions for diverse industries. Our team specializes in understanding your business requirements and creating systems that improve productivity and communication. We offer complete services, including installation, integration, maintenance, consultancy, and remote support up to 24/7, depending on plan. We deploy innovative AV technology to achieve your objectives, with a focus on reliability and responsive service.",
   },   
   {
     question: "How does GS IT ensure seamless installation of audio visual systems in Dubai?",
-    answer: "GS IT ensures seamless installation of audio visual systems through meticulous planning, expert execution, and thorough testing. Our process begins with a comprehensive needs assessment and site evaluation. We then design and install AV systems using advanced tools and technologies. Our team ensures all components are integrated flawlessly and provides training for your staff to maximize system usage. Post-installation support and maintenance services keep your systems running smoothly.",
-    links: [{ text: "design and install AV systems", href: "/av-installation-and-integration" }],
+    answer: "GS IT ensures seamless installation of audio visual systems through meticulous planning, expert execution, and thorough testing. After a needs assessment and site evaluation, the team designs, and installs AV systems using advanced tools and technologies. Post-installation training, support and maintenance services keep your systems running smoothly.",
+    links: [{ text: "installs AV systems", href: "/av-installation-and-integration" }],
   },   
   {
     question: "What are the maintenance requirements for audio visual solutions?",
@@ -637,7 +637,7 @@ export const faqHeaderData = {
   },
   {
     question: "How long does it take to install audio visual solutions in Dubai?",
-    answer: "The installation timeline depends on project scale and complexity. A conference room setup may take 1-2 days, while complex auditorium systems can take weeks or months. After the initial consultation and site assessment, we provide a detailed timeline covering site survey and planning, infrastructure preparation, equipment installation, system configuration and testing, and user training.",
+    answer: "The installation timeline depends on project scale and complexity. A conference room setup may take 1 to 2 days, while complex auditorium systems can take weeks or months. After the initial consultation and site assessment, we provide a detailed timeline covering site survey and planning, infrastructure preparation, equipment installation, system configuration and testing, and user training.",
   },
   {
     question: "How do you choose the right audio video solutions provider in Dubai?",
@@ -657,8 +657,8 @@ export const ctaEnquiryData: EnquiryTabsData = {
   note: "",
   legend: "What do you need?",
   tabs: [
-    { value: "new", label: "New AV Solutions", title: "Plan a new AV project", pickName: "New AV project", doneName: "AV project" },
-    { value: "upgrade", label: "Renew or extend", title: "Upgrade your existing AV", pickName: "Upgrade existing AV", doneName: "AV upgrade" },
+    { value: "new", label: "New AV project", title: "Plan a new AV project", pickName: "New AV project", doneName: "AV project" },
+    { value: "upgrade", label: "Upgrade or extend", title: "Upgrade your existing AV", pickName: "Upgrade existing AV", doneName: "AV upgrade" },
     { value: "multi", label: "Multiple rooms or sites", title: "AV for multiple rooms or sites", pickName: "Multiple rooms or sites", doneName: "multi-site AV" },
     { value: "expert", label: "Talk to an AV specialist", title: "Talk to an AV specialist", pickName: "Talk to an AV specialist", doneName: "consultation" },
   ],
@@ -667,21 +667,21 @@ export const ctaEnquiryData: EnquiryTabsData = {
       name: "space_type", label: "Type of space", type: "select", show: ["new", "upgrade", "multi"], full: true, halfIn: ["multi"], empty: "Not sure yet",
       options: ["Meeting and boardrooms", "Training and conference rooms", "Auditoriums and event spaces", "Video walls and LED displays", "Command and control rooms"],
     },
-    { name: "project_type", label: "Project type", type: "select", show: ["multi"], noEmpty: true, options: ["New AV Solutions", "Renew or extend"] },
+    { name: "project_type", label: "Project type", type: "select", show: ["multi"], noEmpty: true, options: ["New AV project", "Upgrade or extend"] },
     { name: "rooms", label: "Number of rooms", type: "select", show: ["new", "upgrade", "multi"], empty: "Select", options: ["1", "2 to 5", "6 to 15", "16 to 50", "Over 50"] },
     { name: "sites", label: "Number of locations", type: "number", show: ["multi"], placeholder: "2" },
     { name: "timeline", label: "Timeline", type: "select", show: ["new", "upgrade", "multi"], empty: "Not fixed yet", options: ["Immediately", "Within 1 month", "1 to 3 months", "3 months or more"] },
     { name: "current_setup", label: "Current setup and what you would like to change", type: "textarea", show: ["upgrade"], full: true, placeholder: "e.g. 4 meeting rooms with old projectors, want wireless sharing and video calls" },
   ],
   linkFields: ["space_type"],
-  initial: { project_type: "New AV Solutions" },
+  initial: { project_type: "New AV project" },
   detailsTitle: "Your details",
   messageLabel: "Anything else we should know?",
   messagePlaceholder: "Location, room sizes, platforms you use",
   page: "av-solutions",
   formKey: "service_tabbed_enquiry",
   endpoint: "/api/lets-talk",
-  submitText: "Get my AV recommendation",
+  submitText: "Submit request",
   sendingText: "Sending…",
   smallText: "A GS IT AV specialist will review your request and reply with next steps.",
   errorText: "Sorry, your request did not send. Please try again, or call {phone}.",
