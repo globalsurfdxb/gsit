@@ -13,10 +13,12 @@ import TableSection from "../sections/TableSection";
 import ReviewsSection from "../sections/ReviewsSection";
 import FaqBlock from "../sections/FaqBlock";
 import Enquiry from "../sections/Enquiry";
-import { nextGenerationFirewall as page } from "./data";
+import type { CyberSolutionPage } from "../types";
 
+// The page joined from ./data.ts (content) and ./seo.ts (meta and schema) by app/(user)/next-generation-firewall/page.tsx.
+// jsonLd arrives with the banner share image already set as the WebPage primary image.
 // Sections in the order of data.ts: section(page, i, type) reads entry i and checks its type
-const Index = () => (
+const Index = ({ page }: { page: CyberSolutionPage }) => (
   <>
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: solutionJsonLd(page) }} />
     <Hero page={page} />

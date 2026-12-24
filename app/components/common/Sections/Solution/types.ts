@@ -151,7 +151,7 @@ export interface LinkCard {
 // Blocks that can follow a section's main content
 export type Extra =
   // Light band with a question and buttons
-  | { kind: "band"; title: string; text?: string; buttons: CtaBandButton[] }
+  | { kind: "band"; title: string; text?: string; buttons: CtaBandButton[]; fitButtons?: boolean } // fitButtons: optional, long labels swap to shortText instead of overflowing on small screens
   // Light band with a title, an optional line beside a blue rule, ticked lines and a button
   | { kind: "checks"; title: string; text?: string; checks: string[]; button?: { text: string; href: string } }
   | { kind: "sample"; sample: Sample }
@@ -325,7 +325,7 @@ export type Section =
   // Numbered step cards (ProcedureSteps)
   | (Base & { type: "procedure"; items: StepItem[] })
   // Definition: a bold lead, paragraphs, label / value facts and a diagram
-  | (Base & { type: "what"; lead?: { strong?: string; text?: string }; paragraphs: string[]; facts?: { label: string; text: string }[]; diagram?: "ngfw" | "cloud"; image?: { src: string; alt: string; width: number; height: number; caption?: string } })
+  | (Base & { type: "what"; lead?: { strong?: string; text?: string }; paragraphs: string[]; facts?: { label: string; text: string }[]; diagram?: "ngfw" | "cloud"; diagramScroll?: boolean; image?: { src: string; alt: string; width: number; height: number; caption?: string } }) // diagramScroll: optional, below 1024px the diagram card stays inside the screen and scrolls sideways with its slim bar
   // Option, brand or comparison cards, optionally in titled groups
   | (Base & { type: "choices"; columns?: 2 | 3 | 4 | 5; photo?: boolean /* 16:9 photo cards with a plain number (BaaS) */; groups: { title?: string; items: Choice[] }[] })
   // Ticked list beside a navy table of what a quote is made of
@@ -415,6 +415,7 @@ export interface CyberSolutionPage {
     twitterTitle: string;
     twitterDescription: string;
   };
+  hideOverlayFrom?: number; // optional: hide the fade over the hero photo from this screen width up, in px (e.g. 1400); smaller screens keep it
   hero: {
     crumbs?: CrumbItem[]; // breadcrumb above the tag; leave href off the current page
     tag: string;
