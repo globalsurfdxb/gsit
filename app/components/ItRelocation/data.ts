@@ -67,7 +67,8 @@ export const itRelocation: ManagedItPage = {
     ],
     image: { ...HERO, alt: HERO_ALT },
     mobileImage: { ...HERO_MOBILE, alt: HERO_ALT },
-    noFade: true, // no white overlay over the banner photo
+    noFade: true, // no white overlay over the banner photo on desktop
+    tabletOverlay: true, // below desktop (768–1279px): white fade from the left so the copy stays readable
   },
   trustedBy: [
     {
