@@ -102,7 +102,8 @@ export interface ProcessSection {
   columns?: 3 | 5; // steps per row on desktop
   steps: { title: string; text: TextWithLinks }[];
   image?: { src: string; alt: string; caption?: string; position?: string };
-  panel?: { title: string; titleTag?: "h2" | "h3"; text: string; buttons: Btn[]; checklist: string[] }; // titleTag: opt-in heading level (default h3)
+  panel?: { title: string; titleTag?: "h2" | "h3"; text: string; buttons: Btn[]; checklist: string[] }; // titleTag: opt-in heading level of the title (default h3, same look)
+
 }
 
 export interface WhySection {
@@ -294,6 +295,7 @@ export interface EnvPageData {
   clients?: boolean | string[]; // show the "Our clients" logo strip under the hero (all logos, or only these alts)
   sections: EnvSection[];
   headVariant?: HeadVariant; // heading look for every section ("default" = site standard); a section's own head.variant wins
-  faq: { tag: string; heading: string; highlightLast: number; subhead: string; contact?: boolean; faqData: { question: string; answer: string; links?: { text: string; href: string }[] }[] };
+  // links: optional, phrases in an answer that link to another page (passed through to FaqSection)
+  faq: { tag: string; heading: string; highlightLast: number; subhead: string; contact?: boolean; faqData: { question: string; answer: string; links?: { text: string; href?: string }[] }[] };
   consult: ConsultData;
 }

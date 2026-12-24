@@ -4,12 +4,12 @@ import type { EnvPageData } from "../types";
 export const data: EnvPageData = {
   "slug": "/residential-building-cctv-system",
   "seo": {
-    "title": "Residential Building CCTV in Dubai | Apartment & Community Surveillance | GS IT",
-    "description": "SIRA-compliant CCTV for residential buildings, apartment towers and villa communities in Dubai: shared areas only, 31-day recording, intercom and access control integration, and AMC support.",
+    "title": "Residential Building CCTV Installation in Dubai | GS IT",
+    "description": "CCTV for apartment buildings, villa compounds and gated communities in Dubai. Secure shared areas with camera installation and ongoing maintenance.",
     "image": "/assets/images/cctv-residential-building/residential-building-cctv-dubai-hero.jpg",
     "imageWidth": 920,
     "imageHeight": 765,
-    "imageAlt": "Two cars parked in a residential basement car park with a dome security camera on a pillar",
+    "imageAlt": "Dome security camera on a pillar in a residential building basement car park",
     "crumb": "Residential Building CCTV"
   },
   "service": {
@@ -55,6 +55,7 @@ export const data: EnvPageData = {
       }
     ], 
     "backgroundImage": "/assets/images/cctv-residential-building/residential-building-cctv-dubai-hero.webp",
+    "backgroundImageAlt": "Dome security camera on a pillar in a residential building basement car park",
     "mobbanner": "/assets/images/cctv-residential-building/residential-building-cctv-dubai-mob-banner.jpeg",
     "buttons": [
       {
@@ -78,7 +79,7 @@ export const data: EnvPageData = {
         "desc": "Surveillance projects in the UAE"
       },
       {
-        "value": "SIRA certified",
+        "value": "SIRA approved",
         "desc": "Licensed technicians"
       },
       {
@@ -157,7 +158,7 @@ export const data: EnvPageData = {
             "links": [
               {
                 "text": "access control",
-                "href": "/elv-company-in-dubai"
+                "href": "/access-control-systems"
               }
             ]
           }
@@ -432,7 +433,7 @@ export const data: EnvPageData = {
           },
           "button": {
             "text": "Explore  <uppercase>SIRA CCTV</uppercase> Services",
-            "href": "/cctv-solutions"
+            "href": "/sira-approved-cctv-company-dubai"
           }
         },
         {
@@ -514,6 +515,7 @@ export const data: EnvPageData = {
       },
       "panel": {
         "title": "Get a free residential CCTV consultation",
+        "titleTag": "h2",
         "text": "Tell us about your building or community, its gates and its existing cameras. We’ll plan a SIRA-compliant system for the shared areas.",
         "buttons": [
           {
@@ -687,7 +689,13 @@ export const data: EnvPageData = {
       },
       {
         "question": "How much does a residential building CCTV system cost?",
-        "answer": "Cost depends on the size of the building or community, the number of cameras, storage for 31-day retention, integration with intercoms and access control, and the maintenance contract. After a site survey, GS IT provides an itemized quotation."
+        "answer": "Cost depends on the size of the building or community, the number of cameras, storage for 31-day retention, integration with intercoms and access control, and the maintenance contract. After a site survey, GS IT provides an itemized quotation.",
+        "links": [
+          {
+            "text": "intercoms",
+            "href": "/intercom-systems"
+          }
+        ]
       }
     ]
   },

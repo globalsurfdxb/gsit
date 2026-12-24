@@ -260,14 +260,10 @@ function Sira({ data }: { data: SiraSection }) {
   );
 }
 
-// Consultation panel title: h3 by default, h2 when the page opts in (panel.titleTag); same look either way
-const PanelTitle = ({ tag: Tag = "h3", children }: { tag?: "h2" | "h3"; children: React.ReactNode }) => (
-  <Tag className="text-[24px] leading-[1.5] font-medium tracking-[-0.03em] text-primary">{children}</Tag>
-);
-
 /* ---------- Installation process: numbered steps, photo + consultation panel ---------- */
 function Process({ data }: { data: ProcessSection }) {
   const five = data.columns === 5;
+  const PanelTitle = data.panel?.titleTag ?? "h3"; // heading level of the panel title (default h3, same look)
   return (
     <Section id={data.id}>
       <AmcHead data={data.head} />
@@ -304,7 +300,7 @@ function Process({ data }: { data: ProcessSection }) {
             <div className="flex flex-col gap-8 rounded-2xl border border-[#e9e9e9] bg-linear-to-r from-[#f4f4f433] to-[#f0f0f033] p-6">
               <div className="flex max-w-[557px] flex-col gap-8">
                 <div>
-                  <PanelTitle tag={data.panel.titleTag}>{data.panel.title}</PanelTitle>
+                  <PanelTitle className="text-[24px] leading-[1.5] font-medium tracking-[-0.03em] text-primary">{data.panel.title}</PanelTitle>
                   <p className="mt-4 text-[18px] leading-[1.445] text-paragraph">{data.panel.text}</p>
                 </div>
                 <div className="flex flex-wrap gap-4">
