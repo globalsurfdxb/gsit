@@ -6,6 +6,7 @@ import SendingText from "@/app/components/common/forms/SendingText";
 import FormSelect from "@/app/components/common/forms/FormSelect";
 import RecaptchaCheckbox from "@/app/components/common/forms/RecaptchaCheckbox";
 import FieldError from "@/app/components/common/forms/FieldError";
+import CalendarField, { isoDate } from "@/app/components/common/forms/CalendarField";
 import { keepNameChars, keepPhoneChars } from "@/app/components/common/forms/inputFilters";
 import RequiredMark, { withoutStar } from "@/app/components/common/forms/RequiredMark";
 import { fieldErrorsFrom, type FormFieldErrors } from "@/app/lib/form-validation";
@@ -42,6 +43,9 @@ export default function CallbackForm({ data }: { data: CallbackFormData }) {
   const [status, setStatus] = useState<Status>("idle");
   const [errorMessage, setErrorMessage] = useState("");
   const [fieldErrors, setFieldErrors] = useState<FormFieldErrors>({});
+  const [contractEnds, setContractEnds] = useState("");
+  // Only read when the calendar is open (in the browser), so server and browser never disagree
+  const today = isoDate(new Date());
   const { labels } = data;
 
   async function onSubmit(e: React.FormEvent<HTMLFormElement>) {
@@ -57,6 +61,7 @@ export default function CallbackForm({ data }: { data: CallbackFormData }) {
         formKey: "it_amc_switching_callback",
       });
       form.reset();
+      setContractEnds("");
       setStatus("success");
     } catch (cause) {
       setStatus("error");
@@ -94,7 +99,16 @@ export default function CallbackForm({ data }: { data: CallbackFormData }) {
         </Field>
 
         <Field label={labels.contract} htmlFor="cb-contract">
-          <input id="cb-contract" name="ContractEnds" type="date" className={inputClass} />
+          {/* Site calendar pop-up; the date is sent in a hidden input as YYYY-MM-DD. The contract end is ahead: today or later. */}
+          <CalendarField
+            id="cb-contract"
+            name="ContractEnds"
+            value={contractEnds}
+            onChange={setContractEnds}
+            min={today}
+            dialogLabel={`Choose the ${withoutStar(labels.contract).toLowerCase()}`}
+            className={inputClass}
+          />
         </Field>
 
         <Field label={labels.users} htmlFor="cb-users">
