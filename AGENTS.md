@@ -58,6 +58,19 @@ Whenever the user gives an SEO task for a page, bring that page's schema in line
    - If the handoff's FAQ schema is worded differently from the visible FAQ, the visible FAQ wins. Say so in the report.
 3. **Check and report.** Open the page and confirm it has one ProfessionalService block, and one FAQPage block with the same questions and answers as the visible FAQ. List both in the status report.
 
+# Banner layout: bullets, stat grid and CTAs
+
+Whenever you work on a page, look at its hero banner data (for example `banner` in the page's data file). Bullets are the points between the description and the buttons (`keypoints`, or the same list under another name). The stat grid is the row of stats under the buttons (`points`, for example "14+ years / Deployments across the UAE"). Follow this on any branch.
+
+1. **Bullets and a stat grid: remove the bullets.** A banner never has both. Keep the stat grid, delete the bullets, and list the removed bullets in the report.
+2. **Bullets but no stat grid: tell the user.** Leave the banner as it is. The user shares it with the SEO team, who will turn the bullets into a stat grid. List the bullets in the report.
+3. **No bullets and no stat grid: tell the user.** Leave the banner as it is. The user shares it with the SEO team.
+4. **A stat grid and no bullets** is correct. Nothing to report.
+5. **Only one CTA: tell the user.** Most banners have two buttons. If the banner has one, name the page and the button; the user shares it with the SEO team. Don't add a button yourself.
+6. **No links in the banner description: remove them.** If the description text has an internal link (`descriptionLinks`, or the same list under another name), delete the link and keep the text exactly as it is. This applies even when the SEO handoff asks for the link. List each removed link (its text and address) in the report.
+
+Put each one in the status report as its own item.
+
 # Page update from a path: report and checks
 
 When the user gives a page path (for example `/microsoft-365-migration-service`) with details to update, follow this on any branch.
