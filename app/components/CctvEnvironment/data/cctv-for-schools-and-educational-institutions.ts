@@ -1,49 +1,9 @@
-import { contactData } from "@/app/components/common/data";
-import type { EnvPageData } from "../types";
+import type { EnvPageContent } from "../types";
 
 // Generated from the CCTV handoff page cctv-for-schools-and-educational-institutions.html
-export const data: EnvPageData = {
+// Visible page content only. Head tags and JSON-LD live in ../seo/cctv-for-schools-and-educational-institutions.seo.ts
+export const data: EnvPageContent = {
   "slug": "/cctv-for-schools-and-educational-institutions",
-  "seo": {
-    "title": "CCTV for Schools in Dubai | Campus Security | GS IT",
-    "description": "CCTV systems for schools, nurseries, colleges and universities in Dubai, with campus-wide coverage, privacy-conscious camera placement and remote monitoring.",
-    "image": "/assets/images/cctv-schools/school-cctv-system-dubai-hero.jpg",
-    "imageWidth": 960,
-    "imageHeight": 430,
-    "imageAlt": "School campus buildings and courtyard surrounded by trees",
-    "crumb": "School CCTV"
-  },
-  "service": {
-    "name": "CCTV for Educational Institutions in Dubai",
-    "serviceType": "School and campus CCTV installation",
-    "description": "Campus survey, SIRA-compliant design and installation, classroom, corridor, gate and boundary cameras, AI alerts, encrypted storage, access control and PA integration, and maintenance for nurseries, schools, colleges, universities and training centers in Dubai.",
-    "audience": {
-      "type": "EducationalAudience",
-      "name": "Schools, nurseries, colleges and universities in Dubai"
-    },
-    "related": [
-      {
-        "name": "CCTV Solutions and Installation in Dubai",
-        "url": "/cctv-solutions"
-      },
-      {
-        "name": "CCTV AMC services",
-        "url": "/cctv-amc-services-dubai"
-      },
-      {
-        "name": "Access control systems",
-        "url": "/elv-company-in-dubai"
-      }
-    ],
-    "offers": [
-      "Campus Survey & SIRA-Compliant Design",
-      "Classroom, Corridor & Hall Cameras",
-      "Gate, Grounds & Boundary Security",
-      "AI Alerts & Multi-Camera Dashboard",
-      "Secure Storage & Encrypted Access",
-      "Access Control & PA Integration"
-    ]
-  },
   "banner": {
      
     "tag": "CCTV Solutions · Schools & Campuses",
@@ -96,6 +56,7 @@ export const data: EnvPageData = {
     ]
   },
   "clients": true,
+  "headVariant": "default",
   "sections": [
     {
       "type": "caps",

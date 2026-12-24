@@ -1,49 +1,9 @@
-import { contactData } from "@/app/components/common/data";
-import type { EnvPageData } from "../types";
+import type { EnvPageContent } from "../types";
 
 // Generated from the CCTV handoff page residential-building-cctv-system.html
-export const data: EnvPageData = {
+// Visible page content only. Head tags and JSON-LD live in ../seo/residential-building-cctv-system.seo.ts
+export const data: EnvPageContent = {
   "slug": "/residential-building-cctv-system",
-  "seo": {
-    "title": "Residential Building CCTV Installation in Dubai | GS IT",
-    "description": "CCTV for apartment buildings, villa compounds and gated communities in Dubai. Secure shared areas with camera installation and ongoing maintenance.",
-    "image": "/assets/images/cctv-residential-building/residential-building-cctv-dubai-hero.jpg",
-    "imageWidth": 920,
-    "imageHeight": 765,
-    "imageAlt": "Dome security camera on a pillar in a residential building basement car park",
-    "crumb": "Residential Building CCTV"
-  },
-  "service": {
-    "name": "Residential Building CCTV Systems in Dubai",
-    "serviceType": "Residential building CCTV installation",
-    "description": "Site survey, SIRA-compliant design and installation, cameras for shared areas, 31-day recording, smart alerts, intercom, access control and alarm integration, and AMC for apartment towers, villa compounds, gated communities and mixed-use buildings in Dubai.",
-    "audience": {
-      "type": "BusinessAudience",
-      "name": "Building owners, owners' associations and property managers in Dubai"
-    },
-    "related": [
-      {
-        "name": "CCTV Solutions and Installation in Dubai",
-        "url": "/cctv-solutions"
-      },
-      {
-        "name": "CCTV AMC services",
-        "url": "/cctv-amc-services-dubai"
-      },
-      {
-        "name": "Access control systems",
-        "url": "/elv-company-in-dubai"
-      }
-    ],
-    "offers": [
-      "Site Survey & SIRA-Compliant Design",
-      "Cameras for Every Shared Area",
-      "Recording & Storage",
-      "Smart Alerts & Mobile Viewing",
-      "Intercom, Access Control & Alarm Integration",
-      "Maintenance & AMC"
-    ]
-  },
   "banner": { 
     "tag": "CCTV Solutions · Residential Buildings",
     "heading": "Smart Residential Building CCTV\n Systems in Dubai",
@@ -94,6 +54,7 @@ export const data: EnvPageData = {
     ]
   },
   "clients": true,
+  "headVariant": "default",
   "sections": [
     {
       "type": "caps",

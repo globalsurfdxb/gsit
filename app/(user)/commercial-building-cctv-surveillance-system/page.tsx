@@ -1,14 +1,27 @@
+import type { Metadata } from "next";
 import Index from "@/app/components/CctvEnvironment/Index";
-import { envMetadata, ldScript } from "@/app/components/CctvEnvironment/seo";
+import { envPageJsonLd, envShareMetadata } from "@/app/components/CctvEnvironment/seo";
 import { data } from "@/app/components/CctvEnvironment/data/commercial-building-cctv-surveillance-system";
+import { bannerShareImage } from "@/app/components/common/bannerShareImage";
 
-export const metadata = envMetadata(data);
+// Share image: follows the banner by itself (mobile banner, its real size and type, the banner alt)
+export async function generateMetadata(): Promise<Metadata> {
+  return envShareMetadata(data);
+}
 
-const page = () => (
-  <>
-    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: ldScript(data) }} />
-    <Index data={data} />
-  </>
-);
-
-export default page;
+export default async function Page() {
+  const jsonLd = envPageJsonLd(data, await bannerShareImage(data.banner));
+  return (
+    <>
+      {/* One script per block: WebPage, Service, FAQPage (BreadcrumbList while breadcrumb schema is on) */}
+      {jsonLd.map((item) => (
+        <script
+          key={String(item["@type"])}
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(item).replace(/</g, "\\u003c") }}
+        />
+      ))}
+      <Index data={data} />
+    </>
+  );
+}

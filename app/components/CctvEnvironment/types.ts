@@ -1,5 +1,6 @@
 import type { FeatureItem } from "@/app/components/common/Banner/BannerMain";
 import type { TextWithLinks } from "@/app/components/common/TextLinks";
+import type { HeadVariant } from "@/app/components/CctvAmc/Sections/parts";
 
 // Data for the CCTV environment pages (schools, hospitals, offices…), built from the
 // "ai27gsit-cctv-handoff" split-hero template. Sections render in the order given.
@@ -9,11 +10,14 @@ export interface Head {
   heading: string; // "\n" splits the grey line from the blue line
   highlightLast: number;
   intro?: TextWithLinks;
+  variant?: HeadVariant; // this section's heading look; when left out, the page's headVariant applies
 }
 
 export interface Btn {
   text: string;
+  shortText?: string; // optional: shown in place of text only when text would wrap onto two lines
   href: string;
+  hideUrl?: boolean; // opt-in for same-page targets ("#…"): rendered as a button, so no address shows on hover
 }
 
 // Line under a section's cards: optional button + note
@@ -99,6 +103,7 @@ export interface ProcessSection {
   steps: { title: string; text: TextWithLinks }[];
   image?: { src: string; alt: string; caption?: string; position?: string };
   panel?: { title: string; titleTag?: "h2" | "h3"; text: string; buttons: Btn[]; checklist: string[] }; // titleTag: opt-in heading level of the title (default h3, same look)
+
 }
 
 export interface WhySection {
@@ -268,7 +273,12 @@ export interface EnvPageData {
     imageHeight: number;
     imageAlt: string;
     crumb: string; // breadcrumb label of this page
+    ogTitle?: string; // opt-in: og:/twitter: title when it differs from the page title
+    ogDescription?: string; // opt-in: og:/twitter: description when it differs from the meta description
   };
+  // opt-in: the SEO handoff's schema blocks, printed in place of the generated ones (envPageJsonLd in seo.ts).
+  // The FAQPage questions follow the visible FAQ; the WebPage and Service images follow the banner.
+  jsonLd?: Record<string, unknown>[];
   service: {
     name: string;
     serviceType: string;
@@ -281,9 +291,14 @@ export interface EnvPageData {
   bannerNoFade?: boolean; // opt-in: no fade over the desktop banner photo (1280px+); tablets keep a white fade from the left (not with bannerDark)
   bannerDark?: boolean; // opt-in: white copy and navy phone background, for dark or saturated banner photos
   bannerAccentPrimary?: boolean; // with bannerDark: heading highlight and point values in the primary colour (768px+)
+  bannerOverlayHideFrom?: number; // opt-in: hide the fade over the banner photo from this screen width up, in px (e.g. 1400); smaller screens keep it
   clients?: boolean | string[]; // show the "Our clients" logo strip under the hero (all logos, or only these alts)
   sections: EnvSection[];
+  headVariant?: HeadVariant; // heading look for every section ("default" = site standard); a section's own head.variant wins
   // links: optional, phrases in an answer that link to another page (passed through to FaqSection)
   faq: { tag: string; heading: string; highlightLast: number; subhead: string; contact?: boolean; faqData: { question: string; answer: string; links?: { text: string; href?: string }[] }[] };
   consult: ConsultData;
 }
+
+// Visible page content only: for a page whose SEO (seo and service) lives in its own file under ../seo/ (AGENTS.md "SEO files: one per page")
+export type EnvPageContent = Omit<EnvPageData, "seo" | "service">;
