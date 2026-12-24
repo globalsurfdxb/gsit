@@ -1,6 +1,6 @@
 import type { ReactNode } from "react";
 import BannerMain from "@/app/components/common/Banner/BannerMain";
-import type { CyberSolutionPage } from "../types";
+import type { CyberSolutionContent } from "../types";
 
 const ARROW = "/assets/images/icons/fullarrow.svg";
 
@@ -18,7 +18,7 @@ export default function Hero({
   sideFadeWide = false,
   noFade = false,
 }: {
-  page: CyberSolutionPage;
+  page: CyberSolutionContent; // a full CyberSolutionPage fits too
   art?: ReactNode;
   darkTone?: string;
   desktopOverlay?: boolean;

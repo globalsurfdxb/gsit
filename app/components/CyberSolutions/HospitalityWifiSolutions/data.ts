@@ -1,20 +1,13 @@
 // Built word for word from the design handoff (gsit-wifi-pages-handoff/pages/hospitality-wifi-solutions.html), on the shared solution-page sections.
-import type { CyberSolutionPage } from "../types";
-import { SITE, CANONICAL_SITE } from "@/app/components/common/site";
+// Visible content only: the head tags and JSON-LD are in ./seo.ts (AGENTS.md "SEO files: one per page").
+import type { CyberSolutionContent } from "../types";
 import { portfolioData, portfolioFormatted } from "@/app/components/common/data";
-import { businessRef } from "@/app/components/common/businessSchema";
 import { CONTACTS, ROUTES } from "../shared/it-infrastructure-shared";
 
 const SLUG = "hospitality-wifi-solutions";
-const URL = `${CANONICAL_SITE}/${SLUG}`; // og:url and schema on the live domain, as in the handoff
 const FORM = "#enquiry";
 const IMG = "/assets/images/hospitality-wifi";
 const HERO_ALT = "Guest working on a laptop beside a resort pool, with a Wi-Fi access point on the ceiling above";
-
-const TITLE = "Wi-Fi for Hotels in Dubai | Hotel WiFi Solutions | GS IT";
-const DESCRIPTION =
-  "Wi-Fi for hotels, resorts and serviced apartments in Dubai. GS IT designs, installs and supports guest, staff and event networks. Book a survey today.";
-const SOCIAL_DESCRIPTION = "Guest, staff and event Wi-Fi for hotels across the UAE, planned from a site survey and supported after opening.";
 
 // Icons from the design (inner markup of 24×24 outline SVGs)
 const I = {
@@ -32,26 +25,9 @@ const I = {
   clock: "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 7v5l3 2\"/>",
 };
 
-export const hospitalityWifiSolutions: CyberSolutionPage = {
+export const hospitalityWifiSolutions: CyberSolutionContent = {
   slug: SLUG,
-  seo: {
-    title: TITLE,
-    description: DESCRIPTION,
-    robots: "index, follow, max-image-preview:large",
-    ogSiteName: "GS IT",
-    ogLocale: "en_AE",
-    ogUrl: URL,
-    ogTitle: TITLE,
-    ogDescription: SOCIAL_DESCRIPTION,
-    // Share image: the page's mobile banner (its real size and type)
-    image: `${IMG}/hotel-wifi-hero-960.webp`,
-    imageWidth: 960,
-    imageHeight: 425,
-    imageType: "image/webp",
-    imageAlt: "Guest working on a laptop beside a resort pool",
-    twitterTitle: TITLE,
-    twitterDescription: SOCIAL_DESCRIPTION,
-  },
+  pageName: "Hospitality Wi-Fi Solutions", // the enquiry form's product_page (was read from the breadcrumb schema)
   hero: {
     crumbs: [{ label: "Home", href: "/" }, { label: "Wi-Fi Solutions", href: ROUTES.wifi }, { label: "Hospitality Wi-Fi" }],
     tag: "Hospitality Wi-Fi solutions",
@@ -312,7 +288,7 @@ export const hospitalityWifiSolutions: CyberSolutionPage = {
               text: {
                 text: "The same network can carry hotel IPTV, digital signage, access control and CCTV. We plan them together so they do not compete.",
                 links: [
-                  { text: "hotel IPTV", href: "/iptv-dubai" },
+                  { text: "hotel IPTV", href: "/hospitality-iptv" },
                   { text: "digital signage", href: "/digital-signage-solutions" },
                   { text: "access control", href: "/access-control-systems" },
                 ],
@@ -412,6 +388,7 @@ export const hospitalityWifiSolutions: CyberSolutionPage = {
           question: "Can you upgrade our Wi-Fi without closing the hotel?",
           answer:
             "Yes. Work is planned floor by floor around the rooms you can release, and each switchover is agreed with your team in advance. Existing cabling is tested first, and sound cable can be reused, which means less time inside guest rooms. Noisy work is scheduled around your guests.",
+          links: [{ text: "Existing cabling is tested first", href: ROUTES.cabling }],
         },
         {
           question: "How much internet bandwidth does a hotel need?",
@@ -422,6 +399,7 @@ export const hospitalityWifiSolutions: CyberSolutionPage = {
           question: "How do you keep guest Wi-Fi separate from hotel systems?",
           answer:
             "Guests, staff, payment terminals and building systems each get their own network on the same equipment. Firewall rules control what can pass between them, and guest devices are blocked from seeing one another. A guest can reach the internet but not your reservations, locks or cameras.",
+          links: [{ text: "Firewall rules", href: ROUTES.ngfw }],
         },
         {
           question: "Are there rules for offering guest Wi-Fi in the UAE?",
@@ -432,6 +410,11 @@ export const hospitalityWifiSolutions: CyberSolutionPage = {
           question: "Do you support hotel Wi-Fi after installation?",
           answer:
             "Yes. You can add the Wi-Fi to an annual maintenance contract or choose a managed service with remote monitoring and health checks. Remote support is available 24/7, and clients on an annual maintenance contract get a 10-minute remote response to critical faults. Equipment also carries its manufacturer’s warranty.",
+          // Each phrase links its first match, in order: only the first "annual maintenance contract" is linked
+          links: [
+            { text: "annual maintenance contract", href: ROUTES.itAmc },
+            { text: "managed service", href: ROUTES.managedWifi },
+          ],
         },
       ],
     },
@@ -466,32 +449,4 @@ export const hospitalityWifiSolutions: CyberSolutionPage = {
     engineer: "Wi-Fi specialist",
     submit: "Book a site survey",
   },
-  // ProfessionalService is printed site-wide by the shared layout; the Service points to it (businessRef)
-  jsonLd: [
-    {
-      "@context": "https://schema.org",
-      "@type": "Service",
-      name: "Hospitality Wi-Fi Solutions",
-      serviceType: "Hotel Wi-Fi design, installation and support",
-      description: DESCRIPTION,
-      url: URL,
-      image: `${SITE}${IMG}/hotel-wifi-og.jpg`,
-      areaServed: { "@type": "Country", name: "United Arab Emirates" },
-      provider: businessRef,
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "BreadcrumbList",
-      itemListElement: [
-        { "@type": "ListItem", position: 1, name: "Home", item: `${CANONICAL_SITE}/` },
-        { "@type": "ListItem", position: 2, name: "Wi-Fi Solutions", item: `${CANONICAL_SITE}${ROUTES.wifi}` },
-        { "@type": "ListItem", position: 3, name: "Hospitality Wi-Fi Solutions", item: URL },
-      ],
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "FAQPage",
-      mainEntity: [], // rebuilt from the visible FAQ by solutionJsonLd
-    },
-  ],
 };
