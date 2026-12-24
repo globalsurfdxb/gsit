@@ -811,7 +811,7 @@ export const costScopeData = {
   Cta: {
     title: "Not sure which plan fits your business?",
     description:
-      "Tell us your team size and we'll scope an exact monthly cost — free, no commitment, reply within 30 minutes.",
+      "Tell us your team size and we'll scope an exact monthly cost — free, no commitment, reply within one business day.",
     button: "Get a Free Consultation",
     href: "#get-a-quote",
     background: "bg-[#F5F9FC]",
