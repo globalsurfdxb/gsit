@@ -299,3 +299,8 @@ export interface EnvPageData {
   faq: { tag: string; heading: string; highlightLast: number; subhead: string; contact?: boolean; faqData: { question: string; answer: string; links?: { text: string; href?: string }[] }[] };
   consult: ConsultData;
 }
+
+// A page's SEO kept in its own file (seo/<page-slug>.ts): meta, OG/Twitter, schema and Service details.
+// The page joins it with its content (data/<page-slug>.ts): { ...content, ...seo }.
+export type EnvPageSeo = Pick<EnvPageData, "seo" | "jsonLd" | "service">;
+export type EnvPageContent = Omit<EnvPageData, "seo" | "jsonLd" | "service">;

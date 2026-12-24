@@ -1,26 +1,10 @@
 // Generated word for word from the design handoff (pages/device-management-solutions.html).
+// Page content only: meta, OG/Twitter and schema are in ./seo.ts (joined in app/(user)/device-management-solutions/page.tsx).
 import type { CyberSolutionPage } from "../types";
-import { SITE } from "@/app/components/common/site";
 import { contactData, portfolioData } from "@/app/components/common/data";
 
-import { BUSINESS_ID } from "@/app/components/common/businessSchema";
-export const deviceManagement: CyberSolutionPage = {
+export const data: Omit<CyberSolutionPage, "seo" | "jsonLd"> = {
   slug: "device-management-solutions",
-  seo: {
-    title: "Mobile Device Management Dubai | MDM & UEM Solutions | GS IT",
-    description: "GS IT provides mobile device management in Dubai: MDM & UEM solutions for Android, iOS, Windows & Mac, with enrollment, app & compliance management.",
-    robots: "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
-    ogSiteName: "GS IT - IT Solutions Company Dubai",
-    ogLocale: "en_AE",
-    ogTitle: "Mobile Device Management Dubai | MDM & UEM Solutions | GS IT",
-    ogDescription: "MDM services in Dubai for corporate & BYOD devices. Enroll, configure & manage phones, tablets & laptops from one console with GS IT.",
-    image: "/assets/images/cybersecurity/device-management-solutions/mdm-mob-banner.jpeg", // share image = mobile banner (was secure-multi-device.jpg, still used further down the page)
-    imageWidth: 920,
-    imageHeight: 765,
-    imageAlt: "Hands holding a smartphone above an open laptop keyboard",
-    twitterTitle: "Mobile Device Management Dubai | MDM & UEM Solutions | GS IT",
-    twitterDescription: "MDM services in Dubai for corporate & BYOD devices. Enroll, configure & manage phones, tablets & laptops from one console with GS IT.",
-  },
   hero: {
     crumbs: [
    {
@@ -44,11 +28,13 @@ export const deviceManagement: CyberSolutionPage = {
         text: "Talk to an MDM expert",
         href: "#quote-form",
         outline: false,
+        hideUrl: true,
       },
       {
         text: "Explore MDM services",
         href: "#offer",
         outline: true,
+        hideUrl: true,
       },
     ],
     points: [
@@ -57,7 +43,7 @@ export const deviceManagement: CyberSolutionPage = {
         desc: "Supporting Business IT Across the UAE",
       },
       {
-        value: "Every OS",
+        value: "Multi-Platform",
         desc: "Android, iOS, Windows & macOS Devices",
       },
       {
@@ -89,7 +75,7 @@ export const deviceManagement: CyberSolutionPage = {
       },
       image: {
         src: "/assets/images/cybersecurity/device-management-solutions/be-banner.jpg",
-        alt: "Employees using a tablet, smartphone and laptop managed from a central device management platform",
+        alt: "Employees using a smartphone, tablet and laptop at a meeting table",
         width: 1400,
         height: 596,
       },
@@ -312,7 +298,7 @@ export const deviceManagement: CyberSolutionPage = {
       variant: "devices",
       head: {
         tag: "Device Coverage",
-        heading: "Android, iOS & Windows\nDevice Management",
+        heading: "Android, iOS, Windows & macOS\nDevice Management",
         highlightLast: 2,
         subhead: "Platform and feature availability varies by management product, operating system version and enrollment method.",
       },
@@ -598,6 +584,7 @@ export const deviceManagement: CyberSolutionPage = {
       button: {
         text: "Request a Consultation",
         href: "#quote-form",
+        hideUrl: true,
       },
       checks: [
         "Device Environment Review",
@@ -651,6 +638,7 @@ export const deviceManagement: CyberSolutionPage = {
         {
           question: "Do you provide Microsoft Intune services in Dubai?",
           answer: "GS IT can assess whether Microsoft Intune suits your environment, particularly if you already use Microsoft 365, and plan a Microsoft Intune deployment covering enrollment, configuration profiles, compliance policies and app assignment. The final platform is confirmed during the assessment.",
+          links: [{ text: "Microsoft Intune", href: "/microsoft-intune" }],
         },
         {
           question: "Is mobile device management the same as endpoint security?",
@@ -682,6 +670,7 @@ export const deviceManagement: CyberSolutionPage = {
     formId: "quote-form",
     formTitle: "Talk to an MDM Expert",
     formSub: "Tell us about your devices & we will help scope the right solution.",
+    formSubAsParagraph: true, // the line under the form title is a <p>, outside the h3
     select: {
       name: "Devices",
       label: "Number of devices",
@@ -689,272 +678,4 @@ export const deviceManagement: CyberSolutionPage = {
     },
     submit: "Request a Consultation",
   },
-  jsonLd: [
-    {
-      "@context": "https://schema.org",
-      "@type": "WebPage",
-      "@id": `${SITE}/device-management-solutions#webpage`,
-      url: `${SITE}/device-management-solutions`,
-      name: "Mobile Device Management Dubai | MDM & UEM Solutions | GS IT",
-      description: "GS IT provides mobile device management in Dubai: MDM & UEM solutions for Android, iOS, Windows & Mac, with enrollment, app & compliance management.",
-      inLanguage: "en",
-      isPartOf: {
-        "@type": "WebSite",
-        "@id": `${SITE}/#website`,
-        url: `${SITE}/`,
-        name: "GS IT",
-        publisher: {
-          "@id": BUSINESS_ID,
-        },
-      },
-      primaryImageOfPage: {
-        "@type": "ImageObject",
-        url: `${SITE}/assets/images/cybersecurity/device-management-solutions/mdm-banner.webp`,
-        width: 1672,
-        height: 941,
-      },
-      breadcrumb: {
-        "@id": `${SITE}/device-management-solutions#breadcrumb`,
-      },
-      about: {
-        "@id": `${SITE}/device-management-solutions#service`,
-      },
-      mainEntity: {
-        "@id": `${SITE}/device-management-solutions#service`,
-      },
-      publisher: {
-        "@id": BUSINESS_ID,
-      },
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "BreadcrumbList",
-      "@id": `${SITE}/device-management-solutions#breadcrumb`,
-      itemListElement: [
-        {
-          "@type": "ListItem",
-          position: 1,
-          name: "Home",
-          item: `${SITE}/`,
-        },
-        {
-          "@type": "ListItem",
-          position: 2,
-          name: "Cybersecurity",
-          item: `${SITE}/cyber-security-solutions-dubai`,
-        },
-        {
-          "@type": "ListItem",
-          position: 3,
-          name: "Mobile Device Management",
-          item: `${SITE}/device-management-solutions`,
-        },
-      ],
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "Service",
-      "@id": `${SITE}/device-management-solutions#service`,
-      name: "Mobile Device Management Services in Dubai",
-      serviceType: "Mobile Device Management (MDM) & Unified Endpoint Management (UEM)",
-      alternateName: [
-        "MDM Services Dubai",
-        "MDM Solutions Dubai",
-        "Unified Endpoint Management Dubai",
-        "UEM Solutions Dubai",
-      ],
-      url: `${SITE}/device-management-solutions`,
-      description: "MDM and UEM services for businesses: device enrollment and provisioning, configuration and compliance management, mobile application management, BYOD management and remote device management for Android, iOS, Windows and macOS devices.",
-      image: {
-        "@type": "ImageObject",
-        url: `${SITE}/assets/images/cybersecurity/device-management-solutions/mdm-banner.webp`,
-        width: 1672,
-        height: 941,
-      },
-      provider: {
-        "@id": BUSINESS_ID,
-      },
-      areaServed: [
-        {
-          "@type": "City",
-          name: "Dubai",
-        },
-        {
-          "@type": "Country",
-          name: "United Arab Emirates",
-        },
-      ],
-      audience: {
-        "@type": "BusinessAudience",
-        name: "Businesses in Dubai and the UAE",
-      },
-      mainEntityOfPage: {
-        "@id": `${SITE}/device-management-solutions#webpage`,
-      },
-      hasOfferCatalog: {
-        "@type": "OfferCatalog",
-        name: "Device Management Services",
-        itemListElement: [
-          {
-            "@type": "Offer",
-            itemOffered: {
-              "@type": "Service",
-              name: "Mobile Device Management (MDM)",
-              description: "MDM services in Dubai to enroll and administer smartphones and tablets, apply settings and manage device policies from one console.",
-            },
-          },
-          {
-            "@type": "Offer",
-            itemOffered: {
-              "@type": "Service",
-              name: "Unified Endpoint Management (UEM)",
-              description: "Unified endpoint management in Dubai that brings mobiles, laptops and desktops into one administration approach across operating systems.",
-            },
-          },
-          {
-            "@type": "Offer",
-            itemOffered: {
-              "@type": "Service",
-              name: "Corporate Device Management",
-              description: "Corporate mobile device management for company-issued devices, with repeatable enrollment, configuration and app assignment.",
-            },
-          },
-          {
-            "@type": "Offer",
-            itemOffered: {
-              "@type": "Service",
-              name: "BYOD Management Solutions",
-              description: "Clear rules for approved employee-owned devices, keeping business apps and work data separate from personal use.",
-            },
-          },
-          {
-            "@type": "Offer",
-            itemOffered: {
-              "@type": "Service",
-              name: "Mobile Application Management (MAM)",
-              description: "Deploy, update and protect approved business apps, including work-app-only control on personal devices where supported.",
-            },
-          },
-          {
-            "@type": "Offer",
-            itemOffered: {
-              "@type": "Service",
-              name: "Microsoft Intune Deployment",
-              description: "Microsoft Intune services in Dubai for Microsoft 365 environments, covering enrollment, configuration profiles, compliance and apps.",
-            },
-          },
-        ],
-      },
-      isRelatedTo: [
-        {
-          "@type": "Service",
-          name: "Endpoint Security Solution in Dubai",
-          url: `${SITE}/endpoint-security`,
-        },
-        {
-          "@type": "Service",
-          name: "Email Security Solutions in Dubai",
-          url: `${SITE}/email-security`,
-        },
-      ],
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "FAQPage",
-      "@id": `${SITE}/device-management-solutions#faq`,
-      isPartOf: {
-        "@id": `${SITE}/device-management-solutions#webpage`,
-      },
-      mainEntity: [
-        {
-          "@type": "Question",
-          name: "What is mobile device management (MDM)?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Mobile device management (MDM) lets an organization's IT team enroll, configure and administer supported smartphones and tablets through a central platform. Depending on the platform and configuration, administrators can apply policies, deploy business apps, review device status and perform remote actions such as lock or wipe.",
-          },
-        },
-        {
-          "@type": "Question",
-          name: "What is the difference between MDM and UEM?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "MDM focuses on mobile devices such as smartphones and tablets. Unified endpoint management (UEM) extends central administration across supported device types and operating systems, which can include mobiles, laptops and desktops. Businesses with mixed device estates usually look at UEM solutions or unified endpoint management services.",
-          },
-        },
-        {
-          "@type": "Question",
-          name: "Why do businesses in Dubai use mobile device management?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Mobile device management in Dubai suits teams that often work across offices, client sites and remote locations on a mix of company and personal devices. Mobile device management for businesses centralizes enrollment, configuration, app deployment and compliance, so IT can manage every device consistently without handling each one in person.",
-          },
-        },
-        {
-          "@type": "Question",
-          name: "Can MDM manage company-owned and employee-owned (BYOD) devices?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Yes. MDM platforms can support corporate-owned devices and approved bring-your-own-device (BYOD) models. The available controls depend on the operating system, enrollment method, platform and the organization's privacy requirements.",
-          },
-        },
-        {
-          "@type": "Question",
-          name: "Which devices can be managed through MDM or UEM?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Depending on the platform, supported devices can include Android phones and tablets, Apple iPhones and iPads, Windows computers and macOS devices. Compatibility is confirmed during the solution assessment.",
-          },
-        },
-        {
-          "@type": "Question",
-          name: "What is mobile application management (MAM)?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Mobile application management (MAM) controls business apps and the work data inside them rather than the whole device. It is often used on personal devices, where the company needs to protect work apps without managing the employee's personal content.",
-          },
-        },
-        {
-          "@type": "Question",
-          name: "Can administrators manage devices remotely?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Yes. Remote device management services let authorized administrators apply configurations, review device status and carry out supported remote actions, such as lock, retire or wipe, without handling each device in person.",
-          },
-        },
-        {
-          "@type": "Question",
-          name: "Does MDM let the company see personal data on an employee's phone?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Not necessarily. Visibility and control depend on the operating system, enrollment model and platform. BYOD deployments should define what the organization can manage and what stays private before any device is enrolled.",
-          },
-        },
-        {
-          "@type": "Question",
-          name: "Do you provide Microsoft Intune services in Dubai?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "GS IT can assess whether Microsoft Intune suits your environment, particularly if you already use Microsoft 365, and plan a Microsoft Intune deployment covering enrollment, configuration profiles, compliance policies and app assignment. The final platform is confirmed during the assessment.",
-          },
-        },
-        {
-          "@type": "Question",
-          name: "Is mobile device management the same as endpoint security?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "No. Mobile device management configures, manages and controls company devices through enrollment, app deployment, security policies, compliance checks and remote wipe. Endpoint security protects laptops, desktops and servers by preventing, detecting and responding to threats such as ransomware. Most businesses use both: MDM manages the device and endpoint security protects it.",
-          },
-        },
-        {
-          "@type": "Question",
-          name: "How is an MDM or UEM solution implemented?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "A typical project starts with a review of device types, ownership, users and business needs. The platform and enrollment approach are then selected, policies are configured, devices are enrolled, apps are assigned and administrators are shown how to manage the environment.",
-          },
-        },
-      ],
-    },
-  ],
 };

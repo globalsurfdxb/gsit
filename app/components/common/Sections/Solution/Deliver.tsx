@@ -1,4 +1,5 @@
 import type { ReactNode } from "react";
+import HashButton from "@/app/components/common/HashButton";
 import SectionHeader from "@/app/components/common/Heading/SectionHeader";
 import type { Head, LinkItem } from "./types";
 import { Chip, DARK, Squares, TINT } from "./ui";
@@ -6,7 +7,7 @@ import { Chip, DARK, Squares, TINT } from "./ui";
 interface Props {
   id?: string;
   head: Head;
-  card: { icon: string; title: string; muted: string; text: string; link?: LinkItem; titleAs?: "h3" | "p" }; // titleAs: optional, the card title's tag (default h3, same look) // link: optional (the AI agents security card has none)
+  card: { icon: string; title: string; muted: string; text: string; link?: LinkItem & { hideUrl?: boolean }; titleAs?: "h3" | "p" }; // link.hideUrl: optional, same-page "#…" link as a button, no address on hover // titleAs: optional, the card title's tag (default h3, same look) // link: optional (the AI agents security card has none)
   caption: string; // empty: no caption line
   art?: ReactNode; // optional illustration in the card instead of the icon chip (AI agents security shield)
   steps: { icon: string; meta: string; title: string; text: string }[];
@@ -31,18 +32,24 @@ export default function Deliver({ id, head, card, caption, steps, art, subtitleC
               </CardTitle>
               <p className="mt-4 max-w-[52ch] text-[16px] leading-[1.5] 3xl:text-[18px] 3xl:leading-[1.445]">{card.text}</p>
             </div>
-            {card.link && (
-            <a
-              href={card.link!.href}
-              className="group relative inline-flex items-center gap-2 self-start border-b border-white/50 pb-1 text-[16px] font-medium text-white"
-            >
-              {card.link!.text}
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.5} strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" className="size-5 transition-transform duration-300 group-hover:translate-x-1">
-                <path d="M5 12h14" />
-                <path d="m12 5 7 7-7 7" />
-              </svg>
-            </a>
-            )}
+            {card.link && (() => {
+              const linkClass = "group relative inline-flex items-center gap-2 self-start border-b border-white/50 pb-1 text-[16px] font-medium text-white";
+              const inner = (
+                <>
+                  {card.link!.text}
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.5} strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" className="size-5 transition-transform duration-300 group-hover:translate-x-1">
+                    <path d="M5 12h14" />
+                    <path d="m12 5 7 7-7 7" />
+                  </svg>
+                </>
+              );
+              const { href, hideUrl } = card.link!;
+              return hideUrl && href.startsWith("#") && href.length > 1 ? (
+                <HashButton href={href} className={linkClass}>{inner}</HashButton>
+              ) : (
+                <a href={href} className={linkClass}>{inner}</a>
+              );
+            })()}
           </article>
 
           <div className={`rounded-2xl max-sm:px-3! px-5 py-2 lg:px-8 ${TINT}`}>

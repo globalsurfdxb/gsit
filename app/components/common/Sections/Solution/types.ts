@@ -237,7 +237,7 @@ export type Section =
   // Dark summary card beside "How we deliver" steps
   | (Base & {
       type: "deliver";
-      card: { icon: string; title: string; muted: string; text: string; link?: LinkItem; titleAs?: "h3" | "p" }; // link optional; titleAs: optional card title tag (default h3)
+      card: { icon: string; title: string; muted: string; text: string; link?: LinkItem & { hideUrl?: boolean }; titleAs?: "h3" | "p" }; // link optional (hideUrl: optional, same-page "#…" link as a button, no address on hover); titleAs: optional card title tag (default h3)
       caption: string;
       steps: { icon: string; meta: string; title: string; text: string }[];
     })
@@ -298,7 +298,7 @@ export type Section =
       heading: string;
       highlightLast: number;
       text: string;
-      button: LinkItem;
+      button: LinkItem & { hideUrl?: boolean }; // hideUrl: optional, same-page "#…" target as a button, no address on hover
       checks: string[];
       image?: string; // optional background photo; empty or left off: the shared cybersecurity photo
       mobImage?: string; // optional phone photo; default: image, else the shared phone photo
@@ -438,6 +438,7 @@ export interface CyberSolutionPage {
     formId: string;
     formTitle: string;
     formSub: string;
+    formSubAsParagraph?: boolean; // optional: formSub as a <p> under the form title instead of inside its <h3> (default off)
     select?: { name: string; label: string; options: (string | { label: string; value: string })[]; empty?: string }; // empty: blank first option, e.g. "Select an option"; leave off for a form without one (call center)
     engineer?: string; // who replies, in the line under the button (default "security engineer"), e.g. "network engineer"
     submit: string;

@@ -8,15 +8,7 @@ import type { QuoteData } from "./Sections/QuoteForm";
 const IMG = "/assets/images/cctv-amc";
 const QUOTE = "#amc-quote";
 
-export const seo = {
-  url: "/cctv-amc-services-dubai",
-  title: "CCTV AMC Dubai | CCTV Annual Maintenance Contract | GS IT",
-  description:
-    "CCTV AMC in Dubai from GS IT: preventive maintenance visits, repairs, DVR/NVR and recording checks, with comprehensive or non-comprehensive contracts.",
-  image: `${IMG}/cctv-amc-maintenance-dubai-hero.jpg`, // social / structured data image
-  imageAlt: "Technician in a hard hat fixing a bullet CCTV camera to a wall with a screwdriver",
-};
-
+// Meta, OG/Twitter and schema are in ./seo.ts
 export const bannerData: FeatureItem = {
   crumbs: [
     { label: "Home", href: "/" },
@@ -28,15 +20,12 @@ export const bannerData: FeatureItem = {
   highlightLast: 3,
   description:
     "GS IT keeps business CCTV systems in Dubai working and inspection-ready. Our annual maintenance contracts include regular servicing visits, help when something breaks and a written report after every visit.",
-  keypoints: [
-    "4+ preventive visits a year, with a report after each",
-    "Repairs for cameras, DVR/NVR, cabling and power",
-    "Comprehensive or non-comprehensive AMC",
-  ],
   backgroundImage: `${IMG}/cctv-amc-maintenance-dubai-hero.webp`,
   mobbanner: `${IMG}/cctv-amc-maintenance-dubai-mob-banner.jpeg`,
+  // One alt for every screen; also the share image alt
+  backgroundImageAlt: "Technician in a hard hat adjusting a bullet CCTV camera with a screwdriver during a maintenance visit",
   buttons: [
-    { text: "Request a CCTV AMC Quote", icon: "ArrowRight", bgButton: "bg-primary", dark: true, href: QUOTE },
+    { text: "Request a CCTV AMC Quote", icon: "ArrowRight", bgButton: "bg-primary", dark: true, href: QUOTE, hideUrl: true },
     { text: "Call {phone}", icon: "", bgButton: "bg-white", dark: false, href: "{phone_href}" },
   ],
   points: [
@@ -138,7 +127,7 @@ export const plansData: PlansData = {
         { label: "Repair labor", value: "Your quote lists the repair work covered by the annual fee." },
         { label: "Replacement parts", value: "The annual fee covers parts listed in your contract." },
       ],
-      button: { text: "Request a Comprehensive AMC Quote", href: QUOTE },
+      button: { text: "Request a Comprehensive AMC Quote", shortText: "Request a quote", href: QUOTE },
     },
     {
       title: "Non-Comprehensive AMC",
@@ -149,7 +138,7 @@ export const plansData: PlansData = {
         { label: "Repair labor", value: "Your quote states whether labor is included or charged per repair." },
         { label: "Replacement parts", value: "GS IT quotes each part for approval before replacement." },
       ],
-      button: { text: "Request a Non-Comprehensive AMC Quote", href: QUOTE },
+      button: { text: "Request a Non-Comprehensive AMC Quote", shortText: "Request a quote", href: QUOTE },
     },
   ],
 };
@@ -244,7 +233,7 @@ export const problemsData: ProblemsData = {
           "You need a one-off service or health check",
           "The system is new or was recently serviced",
         ],
-        button: { text: "Request a repair visit", href: QUOTE },
+        button: { text: "Request a repair visit", shortText: "Request a repair", href: QUOTE },
       },
       {
         main: true,
@@ -256,7 +245,7 @@ export const problemsData: ProblemsData = {
           "You want scheduled preventive visits and reports",
           "Your facility is regulated by SIRA, which requires an AMC",
         ],
-        button: { text: "Request a <uppercase>CCTV AMC</uppercase> quote", href: QUOTE },
+        button: { text: "Request a <uppercase>CCTV AMC</uppercase> quote", shortText: "Request a quote", href: QUOTE },
       },
     ],
   },
@@ -364,7 +353,7 @@ export const relatedLinks = {
   links: [
     { text: "CCTV company in Dubai", href: "/cctv-solutions" },
     { text: "CCTV installation and maintenance services", href: "/cctv-installation-and-maintenance" },
-    { text: "CCTV cabling", href: "/structured-cabling-company" },
+    { text: "CCTV cabling", href: "/cctv-cabling" },
     { text: "IT AMC", href: "/it-amc-dubai" },
   ],
 };

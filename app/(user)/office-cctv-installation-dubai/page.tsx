@@ -1,8 +1,13 @@
 import type { Metadata } from "next";
 import Index from "@/app/components/CctvEnvironment/Index";
 import { envPageJsonLd, envShareMetadata } from "@/app/components/CctvEnvironment/seo";
-import { data } from "@/app/components/CctvEnvironment/data/office-cctv-installation-dubai";
+import type { EnvPageData } from "@/app/components/CctvEnvironment/types";
+import { data as content } from "@/app/components/CctvEnvironment/data/office-cctv-installation-dubai";
+import { pageSeo } from "@/app/components/CctvEnvironment/seo/office-cctv-installation-dubai";
 import { bannerShareImage } from "@/app/components/common/bannerShareImage";
+
+// Page content (data/…) and this page's own SEO file (seo/…): meta, OG/Twitter, schema and Service details
+const data: EnvPageData = { ...content, ...pageSeo };
 
 // Share image: follows the banner by itself (mobile banner, its real size and type, the banner alt)
 export async function generateMetadata(): Promise<Metadata> {
