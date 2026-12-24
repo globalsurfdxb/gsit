@@ -11,10 +11,12 @@ import OwnerMatrixSection from "../sections/OwnerMatrixSection";
 import MetricsAsideSection from "../sections/MetricsAsideSection";
 import FaqBlock from "../sections/FaqBlock";
 import Enquiry from "../sections/Enquiry";
-import { webHosting as page } from "./data";
+import type { CyberSolutionPage } from "../types";
 
+// The page joined from ./data.ts (content) and ./seo.ts (meta and schema) by app/(user)/web-hosting/page.tsx.
+// jsonLd arrives with the banner share image already set as the WebPage primary image.
 // Sections in the order of data.ts: section(page, i, type) reads entry i and checks its type
-const Index = () => (
+const Index = ({ page }: { page: CyberSolutionPage }) => (
   <>
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: solutionJsonLd(page) }} />
     <Hero page={page} />

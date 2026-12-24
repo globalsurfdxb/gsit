@@ -308,6 +308,7 @@ export type Section =
       items: { question: string; answer: string; links?: { text: string; href?: string }[] }[];
       left?: number; // questions in the left column (default: half)
       related?: { label: string; links: { text: string; href: string }[] };
+      showAllOnMobile?: boolean; // optional: phones show every question, with no "See All" button (default off)
     })
   // Logo strip beside a label (TrustedBy)
   | { type: "logos"; label: string; logos: { src: string; alt: string; className?: string }[]; small?: boolean; logoClass?: string } // small: shorter logos, centred in their slots; logoClass: own logo height classes

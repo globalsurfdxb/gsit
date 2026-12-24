@@ -57,3 +57,8 @@ export interface MicrosoftPageData {
   enquiry: EnquiryTabsData;
   footNote: string;
 }
+
+// A page's SEO (meta, OG/Twitter, schema) kept in its own file under ./seo, and its content under ./data;
+// the page joins them as { ...content, ...pageSeo }.
+export type MicrosoftPageSeo = Pick<MicrosoftPageData, "seo" | "jsonLd">;
+export type MicrosoftPageContent = Omit<MicrosoftPageData, "seo" | "jsonLd">;
