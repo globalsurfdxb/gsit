@@ -1,71 +1,18 @@
 import { portfolioData, portfolioFormatted } from "@/app/components/common/data";
 // Generated from the Microsoft pages handoff (a131-gsit-microsoft-pages), word for word.
-import type { MicrosoftPageData } from "../types";
+// Page content only: meta, OG/Twitter and schema are in ../seo/microsoft-copilot-for-security.ts.
+import type { MicrosoftPageContent } from "../types";
 
-export const page: MicrosoftPageData = {
+export const page: MicrosoftPageContent = {
   slug: "microsoft-copilot-for-security",
-  seo: {
-    title: "Microsoft Security Copilot in Dubai | AI Security | GS IT",
-    description: "Microsoft Security Copilot in Dubai, formerly Copilot for Security: AI agents in Defender, Entra, Intune and Purview, set up and supported by GS IT.",
-    ogTitle: "Microsoft Security Copilot in Dubai | GS IT",
-    ogDescription: "Microsoft Security Copilot in Dubai, formerly Copilot for Security: AI agents in Defender, Entra, Intune and Purview, set up and supported by GS IT.",
-    // Share image: the page's mobile banner
-    image: "/assets/images/microsoft/microsoft-copilot-for-security-mob-banner.jpeg",
-    imageWidth: 980,
-    imageHeight: 817,
-    imageType: "image/jpeg",
-    imageAlt: "Security analyst asking an AI assistant questions on a monitor"
-  },
-  jsonLd: [
-    {
-      "@context": "https://schema.org",
-      "@type": "Product",
-      name: "Microsoft Security Copilot",
-      brand: {
-        "@type": "Brand",
-        name: "Microsoft"
-      },
-      category: "Security software",
-      description: "Microsoft Security Copilot in Dubai, formerly Copilot for Security: AI agents in Defender, Entra, Intune and Purview, set up and supported by GS IT.",
-      url: "https://www.gs-it.ae/microsoft-copilot-for-security",
-      image: "https://www.gs-it.ae/images/microsoft/microsoft-security-copilot-defender-portal.webp"
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "FAQPage"
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "BreadcrumbList",
-      itemListElement: [
-        {
-          "@type": "ListItem",
-          position: 1,
-          name: "Microsoft",
-          item: "https://www.gs-it.ae/microsoft-partner-dubai"
-        },
-        {
-          "@type": "ListItem",
-          position: 2,
-          name: "Microsoft security",
-          item: "https://www.gs-it.ae/microsoft-365-security"
-        },
-        {
-          "@type": "ListItem",
-          position: 3,
-          name: "Microsoft Security Copilot",
-          item: "https://www.gs-it.ae/microsoft-copilot-for-security"
-        }
-      ]
-    }
-  ],
   heroPhoto: true, // full-width photo banner (was a framed product shot)
   heroOverlay: true, // white fade on the left, behind the copy
+  heroDescWidth: "max-w-[54ch]", // banner description width
   hero: {
     tag: "Microsoft Copilot for Security",
     heading: "Microsoft Security Copilot in Dubai\nAI for security and IT teams",
     highlightLast: 6,
-    description: "Microsoft Security Copilot, formerly Copilot for Security, brings AI assistance and agents into Defender, Entra, Intune and Purview. It summarises incidents, writes hunting queries and triages alerts. If you have Microsoft 365 E5 or E7, it is included. GS IT switches it on, connects it to your tools and trains your team to use it.",
+    description: "Microsoft Security Copilot, formerly Copilot for Security, brings AI assistance and agents into Defender, Entra, Intune and Purview. It summarizes incidents, writes hunting queries and triages alerts. If you have Microsoft 365 E5 or E7, it is included. GS IT switches it on, connects it to your tools and trains your team to use it.",
     backgroundImage: "/assets/images/microsoft/microsoft-copilot-for-security-banner.jpeg",
     backgroundImageAlt: "Security analyst asking an AI assistant questions on a monitor",
     mobbanner: "/assets/images/microsoft/microsoft-copilot-for-security-mob-banner.jpeg",
@@ -75,14 +22,16 @@ export const page: MicrosoftPageData = {
         icon: "ArrowDown",
         bgButton: "bg-primary",
         dark: true,
-        href: "#products"
+        href: "#products",
+        hideUrl: true
       },
       {
         text: "Request a review",
         icon: "",
         bgButton: "bg-white",
         dark: false,
-        href: "#enq=review&src=Hero%3A+Request+a+review"
+        href: "#enq=review&src=Hero%3A+Request+a+review",
+        hideUrl: true
       }
     ],
     points: [
@@ -165,7 +114,8 @@ export const page: MicrosoftPageData = {
             },
             enquire: {
               text: "Ask about it",
-              href: "#enq=quote&model=Security+Copilot+in+Defender&src=Product%3A+Security+Copilot+in+Defender"
+              href: "#enq=quote&model=Security+Copilot+in+Defender&src=Product%3A+Security+Copilot+in+Defender",
+              hideUrl: true
             }
           },
           {
@@ -177,7 +127,7 @@ export const page: MicrosoftPageData = {
             points: [
               "Risky user and sign-in summaries",
               "Explanations of why a sign-in was blocked",
-              "Conditional Access optimisation agent",
+              "Conditional Access optimization agent",
               "Plain-language access questions"
             ],
             licence: {
@@ -186,7 +136,8 @@ export const page: MicrosoftPageData = {
             },
             enquire: {
               text: "Ask about it",
-              href: "#enq=quote&model=Security+Copilot+in+Entra&src=Product%3A+Security+Copilot+in+Entra"
+              href: "#enq=quote&model=Security+Copilot+in+Entra&src=Product%3A+Security+Copilot+in+Entra",
+              hideUrl: true
             }
           },
           {
@@ -207,7 +158,8 @@ export const page: MicrosoftPageData = {
             },
             enquire: {
               text: "Ask about it",
-              href: "#enq=quote&model=Security+Copilot+in+Intune&src=Product%3A+Security+Copilot+in+Intune"
+              href: "#enq=quote&model=Security+Copilot+in+Intune&src=Product%3A+Security+Copilot+in+Intune",
+              hideUrl: true
             }
           },
           {
@@ -228,7 +180,8 @@ export const page: MicrosoftPageData = {
             },
             enquire: {
               text: "Ask about it",
-              href: "#enq=quote&model=Security+Copilot+in+Purview&src=Product%3A+Security+Copilot+in+Purview"
+              href: "#enq=quote&model=Security+Copilot+in+Purview&src=Product%3A+Security+Copilot+in+Purview",
+              hideUrl: true
             }
           },
           {
@@ -249,7 +202,8 @@ export const page: MicrosoftPageData = {
             },
             enquire: {
               text: "Ask about it",
-              href: "#enq=quote&model=Standalone+portal+and+Sentinel&src=Product%3A+Standalone+portal+and+Sentinel"
+              href: "#enq=quote&model=Standalone+portal+and+Sentinel&src=Product%3A+Standalone+portal+and+Sentinel",
+              hideUrl: true
             }
           }
         ]
@@ -266,7 +220,7 @@ export const page: MicrosoftPageData = {
           {
             kicker: "Microsoft 365 E5 and E7",
             title: "Included capacity",
-            text: "A monthly allowance that scales with your licence count. Unused capacity does not roll over."
+            text: "A monthly allowance that scales with your license count. Unused capacity does not roll over."
           },
           {
             kicker: "Other customers",
@@ -291,7 +245,8 @@ export const page: MicrosoftPageData = {
             icon: "ArrowRight",
             bgButton: "bg-primary",
             dark: true,
-            href: "#enq=quote&src=Billing%3A+Get+a+cost+estimate"
+            href: "#enq=quote&src=Billing%3A+Get+a+cost+estimate",
+            hideUrl: true
           }
         ]
       }
@@ -366,7 +321,7 @@ export const page: MicrosoftPageData = {
           {
             icon: "<rect x=\"4\" y=\"4\" width=\"7\" height=\"7\" rx=\"1.5\"></rect><rect x=\"13\" y=\"4\" width=\"7\" height=\"7\" rx=\"1.5\"></rect><rect x=\"4\" y=\"13\" width=\"7\" height=\"7\" rx=\"1.5\"></rect><rect x=\"13\" y=\"13\" width=\"7\" height=\"7\" rx=\"1.5\"></rect>",
             title: "All Microsoft security products",
-            description: "Compare the full range and what each licence includes.",
+            description: "Compare the full range and what each license includes.",
             link: {
               text: "Learn more",
               href: "/microsoft-365-security"
@@ -383,11 +338,20 @@ export const page: MicrosoftPageData = {
     faqData: [
       {
         question: "Is Security Copilot the same as Microsoft 365 Copilot?",
-        answer: "No. Microsoft 365 Copilot works in Word, Excel, Outlook and Teams for everyday work. Security Copilot is built for security and IT teams, inside Defender, Entra, Intune, Purview and Sentinel."
+        answer: "No. Microsoft 365 Copilot works in Word, Excel, Outlook and Teams for everyday work. Security Copilot is built for security and IT teams, inside Defender, Entra, Intune, Purview and Sentinel.",
+        links: [
+          { text: "Microsoft 365 Copilot", href: "/microsoft-copilot" },
+          { text: "Defender", href: "/microsoft-defender" },
+          { text: "Entra", href: "/microsoft-entra" },
+          { text: "Intune", href: "/microsoft-intune" },
+          { text: "Purview", href: "/microsoft-purview" },
+          { text: "Sentinel", href: "/microsoft-sentinel" }
+        ]
       },
       {
-        question: "Is Security Copilot included in our licence?",
-        answer: "If you have Microsoft 365 E5 or E7, yes, with a monthly capacity allowance based on your licence count. Microsoft is activating it in phases. Other customers buy capacity in Security Compute Units, billed per hour."
+        question: "Is Security Copilot included in our license?",
+        answer: "If you have Microsoft 365 E5 or E7, yes, with a monthly capacity allowance based on your license count. Microsoft is activating it in phases. Other customers buy capacity in Security Compute Units, billed per hour.",
+        links: [{ text: "Microsoft 365 E5 or E7", href: "/microsoft-365-pricing-plans" }]
       },
       {
         question: "What is a Security Compute Unit?",
@@ -395,11 +359,20 @@ export const page: MicrosoftPageData = {
       },
       {
         question: "Does Security Copilot replace our security analysts?",
-        answer: "No. It handles the first pass: summarising incidents, triaging alerts and drafting queries. People still decide what to do. Smaller IT teams get more from the same headcount."
+        answer: "No. It handles the first pass: summarizing incidents, triaging alerts and drafting queries. People still decide what to do. Smaller IT teams get more from the same headcount."
       },
       {
         question: "Was this product called Copilot for Security?",
         answer: "Yes. Microsoft launched it as Microsoft Copilot for Security in 2024 and later renamed it Microsoft Security Copilot. The product and licensing carried over."
+      },
+      {
+        question: "What do we need before we start with Security Copilot?",
+        answer: "If you have Microsoft 365 E5 or E7, Microsoft activates Security Copilot for you, so we first check your eligibility and which Microsoft security products you use. Other customers need an Azure subscription to provision capacity. Either way, GS IT sets up the roles and access your analysts need before anyone starts prompting.",
+        links: [{ text: "Azure subscription", href: "/azure-cloud-solutions" }]
+      },
+      {
+        question: "Does Security Copilot work with non-Microsoft security tools?",
+        answer: "Yes. Plugins connect Security Copilot to third-party security and IT tools, and promptbooks let analysts repeat the same investigation. We set up the plugins for the tools you already run during the Set up stage."
       }
     ]
   },
@@ -410,7 +383,7 @@ export const page: MicrosoftPageData = {
     steps: [
       "Tell us your users, current plan and what you need.",
       "We review what you own and what is switched on.",
-      "You get a plan with licences, scope and quote."
+      "You get a plan with licenses, scope and quote."
     ],
     note: "",
     glance: {
@@ -435,16 +408,16 @@ export const page: MicrosoftPageData = {
       },
       {
         value: "quote",
-        label: "New licences",
+        label: "New licenses",
         title: "Request a Security Copilot quote",
-        pickName: "New licences",
-        doneName: "new licences",
+        pickName: "New licenses",
+        doneName: "new licenses",
         modelField: "product"
       },
       {
         value: "renewal",
         label: "Renewal or add users",
-        title: "Renew or change licences",
+        title: "Renew or change licenses",
         pickName: "Renewal or add users",
         doneName: "renewal or add users",
         modelField: "product"

@@ -272,6 +272,7 @@ export const data: Omit<CyberSolutionPage, "seo" | "jsonLd"> = {
         subhead: "Pricing for web hosting in Dubai depends on a few planning decisions. Knowing them early makes budgeting easier.",
       },
       columns: 2,
+      stackOnPhone: true, // up to 430px: icon above the title and text
       items: [
         {
           icon: I.server,

@@ -111,7 +111,7 @@ const MicrosoftPage = ({ data }: { data: MicrosoftPageData }) => (
     {data.heroPhoto ? (
       <BannerMain
         bannerData={data.hero}
-        descstyle="max-w-[60ch]"
+        descstyle={data.heroDescWidth ?? "max-w-[60ch]"}
         desktopOverlay={data.heroOverlay}
         hideOverlayFrom={data.heroOverlayHideFrom}
         overlayFade={data.heroOverlayFade}
@@ -125,7 +125,7 @@ const MicrosoftPage = ({ data }: { data: MicrosoftPageData }) => (
         darkModeDesktopOnly
       />
     ) : (
-      <BannerMain bannerData={data.hero} descstyle="max-w-[60ch]" productShot framed />
+      <BannerMain bannerData={data.hero} descstyle={data.heroDescWidth ?? "max-w-[60ch]"} productShot framed />
     )}
     {data.sections.map((s, i) => (
       <Block key={i} s={s} />

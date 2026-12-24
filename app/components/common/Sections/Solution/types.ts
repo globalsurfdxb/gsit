@@ -359,7 +359,7 @@ export type Section =
   // plain: no outer box, larger photo and title (interactive display screen sizes); initial: the tab open on load (default 0)
   | (Base & { type: "typeTabs"; label: string; items: TypeTab[]; plain?: boolean; initial?: number })
   // Bordered cards with an icon beside a title and text (SideIconCards); columns 2 or 3
-  | (Base & { type: "sideCards"; columns?: 2 | 3; compact?: boolean; items: IconItem[] })
+  | (Base & { type: "sideCards"; columns?: 2 | 3; compact?: boolean; stackOnPhone?: boolean; items: IconItem[] }) // stackOnPhone: optional, icon above the title and text up to 430px
   // Numbered rows: title, why it matters and a "points to" pill (FactorRows)
   | (Base & { type: "factorRows"; items: { title: string; text: string; fit: string }[] })
   // Layer cards with a tag and depth bars, over a navy panel with zone pills beside a light panel (LayerCards)
