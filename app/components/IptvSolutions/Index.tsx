@@ -23,7 +23,7 @@ const Index = () => {
       <TrustedBy TrustedbyData={TrustedbyData} />
       <Overview data={serverChoicesData} cardType="two" variant={'subtitleBorder'} subtitleClass="" />
       <LearningEnvironments data={learningEnvironmentsData} variant="subtitleBorder" />
-      <Oursolutions data={usecaseData} gridcount="3" variant={'subtitleBorder'} />
+      <Oursolutions id="iptv-solutions" data={usecaseData} gridcount="3" variant={'subtitleBorder'} />
       <BusinessOutcomes data={servicesData} gridcount={3} variant={'default'} subtitleClass="lg:max-w-[32ch] xl:max-w-[42ch]" />
       <LicensingComplianceSection data={licensingComplianceData} variant="subtitleBorder" />
       <ExecutionWorkflow approachData={postdevelopmentData} variant={'subtitleBorder'}  classdesc="max-w-[68ch]" subtitleClass="max-w-[240ch]" gridclass="grid-cols-1 md:grid-cols-2 lg:grid-cols-3 3xl:grid-cols-3   2xl:!gap-x-7.5   " />

@@ -1,15 +1,22 @@
 import { ArrowRight, Cpu } from "lucide-react";
 import SectionHeader from "@/app/components/common/Heading/SectionHeader";
 
+// A list column of the diagram. text: optional small paragraph under the list (default none)
+export interface FlowColumn {
+  title: string;
+  items: string[];
+  text?: string;
+}
+
 export interface ControlFlowData {
   tag: string;
   heading: string;
   highlightLast: number;
   subhead: string;
   label: string; // what the diagram shows, for screen readers
-  inputs: { title: string; items: string[] }; // what starts an action
+  inputs: FlowColumn; // what starts an action
   core: { title: string; text: string }; // what decides, in the navy card
-  outputs: { title: string; items: string[] }; // what it drives
+  outputs: FlowColumn; // what it drives
   band: { strong: string; text: string }; // full-width layer under the three columns
   note?: string; // small print under the diagram
 }
@@ -20,7 +27,7 @@ interface Props {
   subtitleClass?: string;
 }
 
-function ListColumn({ col }: { col: ControlFlowData["inputs"] }) {
+function ListColumn({ col }: { col: FlowColumn }) {
   return (
     <div className="min-w-0 rounded-2xl border border-[#efefef] bg-[#fcfcfc] p-4 md:p-[22px]">
       <p className="mb-3 text-[12px] font-medium uppercase tracking-[0.06em] text-primary">{col.title}</p>
@@ -31,6 +38,7 @@ function ListColumn({ col }: { col: ControlFlowData["inputs"] }) {
           </li>
         ))}
       </ul>
+      {col.text && <p className="mt-3 text-[14px] text-paragraph">{col.text}</p>}
     </div>
   );
 }

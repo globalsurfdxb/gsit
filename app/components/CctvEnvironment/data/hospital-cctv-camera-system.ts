@@ -1,48 +1,9 @@
-import type { EnvPageData } from "../types";
+import type { EnvPageContent } from "../types";
 
 // Generated from the CCTV handoff page hospital-cctv-camera-system.html
-export const data: EnvPageData = {
+// Visible page content only. Head tags and JSON-LD live in ../seo/hospital-cctv-camera-system.seo.ts
+export const data: EnvPageContent = {
   "slug": "/hospital-cctv-camera-system",
-  "seo": {
-    "title": "Hospital CCTV Solutions in Dubai | Healthcare & Clinic Surveillance | GS IT",
-    "description": "Hospital and clinic CCTV in Dubai: SIRA-compliant design, patient privacy by layout, encrypted storage, access control integration and 24/7 support for healthcare facilities.",
-    "image": "/assets/images/cctv-hospital/hospital-cctv-system-dubai-hero.jpg",
-    "imageWidth": 920,
-    "imageHeight": 765,
-    "imageAlt": "Doctor and nurse talking in a hospital reception area with a ceiling CCTV camera",
-    "crumb": "Hospital CCTV"
-  },
-  "service": {
-    "name": "Hospital CCTV Solutions in Dubai",
-    "serviceType": "Hospital and clinic CCTV installation",
-    "description": "Site survey and risk assessment, SIRA-compliant design and installation, healthcare-grade cameras, central monitoring, encrypted storage, access control integration and maintenance for hospitals, clinics, pharmacies and labs in Dubai.",
-    "audience": {
-      "type": "BusinessAudience",
-      "name": "Hospital, clinic and pharmacy operators in Dubai"
-    },
-    "related": [
-      {
-        "name": "CCTV Solutions and Installation in Dubai",
-        "url": "/cctv-solutions"
-      },
-      {
-        "name": "CCTV AMC services",
-        "url": "/cctv-amc-services-dubai"
-      },
-      {
-        "name": "Access control systems",
-        "url": "/elv-company-in-dubai"
-      }
-    ],
-    "offers": [
-      "Site Survey & Risk Assessment",
-      "SIRA-Compliant Design & Installation",
-      "Healthcare-Grade Cameras",
-      "Central Monitoring & Analytics",
-      "Encrypted Storage & Remote Access",
-      "Access Control Integration"
-    ]
-  },
   "banner": {
     "crumbs": [
       {
@@ -70,6 +31,7 @@ export const data: EnvPageData = {
     
     "backgroundImage": "/assets/images/cctv-hospital/hospital-cctv-system-dubai-hero.webp",
     "mobbanner": "/assets/images/cctv-hospital/hospital-cctv-system-dubai-mob-banner.jpeg",
+    "backgroundImageAlt": "Doctor and nurse talking at a hospital reception with a ceiling CCTV camera and a patient in a wheelchair",
     "buttons": [
       {
         "text": "Get a Free Consultation",
@@ -92,7 +54,7 @@ export const data: EnvPageData = {
         "desc": "Regulated surveillance projects"
       },
       {
-        "value": "SIRA certified",
+        "value": "SIRA approved",
         "desc": "Healthcare-ready designs"
       },
       {
@@ -134,14 +96,14 @@ export const data: EnvPageData = {
           "icon": "<path d=\"M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z\"/><path d=\"M8.5 12l2.5 2.5 4.5-5\"/>",
           "title": "SIRA-Compliant Design & Installation",
           "text": {
-            "text": "Layouts engineered to SIRA standards, installed by certified technicians with minimal disruption to medical activity."
+            "text": "Layouts engineered to SIRA standards, installed by SIRA-approved engineers with minimal disruption to medical activity."
           },
           "outcome": {
             "text": "You get: wired cabling and cameras from one team.",
             "links": [
               {
                 "text": "wired cabling",
-                "href": "/structured-cabling-company"
+                "href": "/cctv-cabling"
               }
             ]
           }
@@ -187,9 +149,62 @@ export const data: EnvPageData = {
             "links": [
               {
                 "text": "access control",
-                "href": "/elv-company-in-dubai"
+                "href": "/access-control-systems"
               }
             ]
+          }
+        }
+      ]
+    },
+    {
+      "type": "caps",
+      "id": "hp-benefits",
+      "head": {
+        "tag": "Benefits",
+        "heading": "Benefits of Video Surveillance\n in Hospitals",
+        "highlightLast": 2
+      },
+      "items": [
+        {
+          "icon": "<path d=\"M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z\"/><path d=\"M14 3v6h6M8 13h8M8 17h5\"/>",
+          "title": "Regulatory readiness",
+          "text": {
+            "text": "Designed in line with SIRA requirements to help hospitals prepare for inspections."
+          }
+        },
+        {
+          "icon": "<rect x=\"3\" y=\"4\" width=\"18\" height=\"12\" rx=\"1.5\"/><path d=\"M7 20h10M12 16v4\"/>",
+          "title": "Stronger incident evidence",
+          "text": {
+            "text": "Recorded footage gives clear visual proof when facts must be verified."
+          }
+        },
+        {
+          "icon": "<path d=\"M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z\"/>",
+          "title": "Improved patient safety",
+          "text": {
+            "text": "Sensitive areas can be monitored without compromising patient privacy."
+          }
+        },
+        {
+          "icon": "<path d=\"M13 2L4 14h7l-1 8 9-12h-7z\"/>",
+          "title": "Faster emergency response",
+          "text": {
+            "text": "Live feeds let security teams assess incidents and act without delay."
+          }
+        },
+        {
+          "icon": "<rect x=\"5\" y=\"11\" width=\"14\" height=\"10\" rx=\"2\"/><path d=\"M8 11V7a4 4 0 0 1 8 0v4M12 15v2\"/>",
+          "title": "Medical asset protection",
+          "text": {
+            "text": "High-value equipment under continuous surveillance is less likely to be lost or misused."
+          }
+        },
+        {
+          "icon": "<circle cx=\"12\" cy=\"7\" r=\"4\"/><path d=\"M5 21v-2a7 7 0 0 1 14 0v2\"/>",
+          "title": "Staff safety support",
+          "text": {
+            "text": "Visible surveillance discourages aggressive behavior and supports the safety of hospital personnel."
           }
         }
       ]
@@ -438,7 +453,7 @@ export const data: EnvPageData = {
           },
           "button": {
             "text": "Explore  <uppercase>SIRA CCTV</uppercase> Services",
-            "href": "/cctv-solutions"
+            "href": "/sira-approved-cctv-company-dubai"
           }
         },
         {
@@ -491,7 +506,7 @@ export const data: EnvPageData = {
         {
           "title": "Professional installation",
           "text": {
-            "text": "Certified technicians install cameras with minimal disruption to ongoing medical activity."
+            "text": "SIRA-approved engineers install cameras with minimal disruption to ongoing medical activity."
           }
         },
         {
@@ -520,6 +535,7 @@ export const data: EnvPageData = {
       },
       "panel": {
         "title": "Get a free hospital CCTV consultation",
+        "titleTag": "h2",
         "text": "Tell us about your facility, departments and existing cameras. We’ll plan a SIRA-compliant system around your workflows.",
         "buttons": [
           {
@@ -557,7 +573,7 @@ export const data: EnvPageData = {
             "width": 88,
             "height": 68
           },
-          "title": "SIRA-certified expertise",
+          "title": "SIRA-approved expertise",
           "text": {
             "text": "Hospital CCTV installation that follows SIRA-approved specifications for compliance in Dubai."
           }

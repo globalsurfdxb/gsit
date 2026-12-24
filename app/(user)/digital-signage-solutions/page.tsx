@@ -1,13 +1,20 @@
-import type { Metadata } from "next";
 import Index from "../../components/DigitalSignageSolutions/Index";
-import { canonicalUrl } from "@/app/components/common/site";
+import {
+  digitalSignageSolutionsMetadata,
+  digitalSignageSolutionsJsonLd,
+} from "../../components/DigitalSignageSolutions/seo";
 
-export const metadata: Metadata = {
-  alternates: { canonical: canonicalUrl("/digital-signage-solutions") },
-};
+// Async: the share image is read from the banner file (bannerShareImage)
+export const generateMetadata = digitalSignageSolutionsMetadata;
 
-const page = async () => {
-    return <Index />;
-};
+const page = () => (
+  <>
+    <script
+      type="application/ld+json"
+      dangerouslySetInnerHTML={{ __html: digitalSignageSolutionsJsonLd() }}
+    />
+    <Index />
+  </>
+);
 
 export default page;

@@ -2,15 +2,17 @@
 
 export const bannerData = {
   tag: "Digital Signage Solutions  ·  Dubai, UAE  ·  Since 2013",
-  heading: "Capture Attention and Drive Results \n with Digital Signage Solutions  ",
-  highlightLast: 4,
-  description: "Trusted digital signage company in Dubai, delivers end-to-end display solutions for businesses of every size.",
+  heading: "Digital Signage \n Solutions in Dubai",
+  highlightLast: 3,
+  description: "GS IT is a digital signage company in Dubai that designs, supplies, installs and supports display systems for businesses of every size.",
   backgroundImage: "/assets/images/digitalsignage/banner.jpg",
+  // One alt for every screen size; also the share image alt (seo.ts)
+  backgroundImageAlt: "Freestanding digital signage kiosk displaying GS IT branding",
   mobbanner: "/assets/images/digitalsignage/digital-signage-mobile.webp",
   points:[
    { value: `${portfolioData.years}+`, desc:"Years of Experience"},
-   { value:"500+", desc:"Installation across UAE"},
-   { value:"End to end ", desc:"Digital signage services"},
+   { value:"500+", desc:"Installations across the UAE"},
+   { value:"End-to-End", desc:"Digital Signage Services"},
    { value:"Certified", desc:"Technology Partners"}
   ],
   buttons: [
@@ -19,14 +21,15 @@ export const bannerData = {
       icon: "/assets/images/icons/fullarrow.svg",
       bgButton: "bg-primary",
       dark: true,
-      href: "/",
+      href: "#smart-digital-signage",
+      hideUrl: true,
     },
     {
       text: "Get a free consultation",
       icon: "/assets/images/icons/fullarrow.svg",
       bgButton: "bg-white",
       dark: false,
-      href: "/",
+      href: "/contact-it-services-dubai",
     },
   ],
 };
@@ -86,7 +89,7 @@ export const digitalsignageData = {
   heading: "Transform Spaces with \n Smart Digital Signage ",
   highlightLast: 3,
   subhead:
-    "Improve business communication with digital signage solutions that make it easy to create, manage, schedule, and display engaging content across every screen. ",
+    "Improve business communication with digital signage solutions that make it easy to create, manage, schedule, and display engaging content across every screen.<br /><br />A digital signage system combines commercial screens, media players, a distribution network and a content management system (CMS). Each display can play shared or location-specific content, with a video wall processor used where required for multi-screen installations.",
 
   cardsitem: [
     {
@@ -94,8 +97,9 @@ export const digitalsignageData = {
       titleLine1: "Display Screens",
       titleLine2: "",
       description:
-        "High-brightness digital displays designed for attention grabbing business communication.",
+        "Commercial digital displays designed for clear, attention-grabbing business communication.",
       image: "/assets/images/digitalsignage/ds1.jpeg",
+      alt: "Commercial digital signage displays in a business environment",
       highlighted: true,
       url: "",
     },
@@ -106,6 +110,7 @@ export const digitalsignageData = {
       description:
         "Dedicated media players deliver smooth and reliable content playback across all screens.",
       image: "/assets/images/digitalsignage/ds2.jpeg",
+      alt: "Digital signage media player with network, USB and HDMI ports",
       highlighted: true,
       url: "",
     },
@@ -114,8 +119,10 @@ export const digitalsignageData = {
       titleLine1: "Content Management System",
       titleLine2: "",
       description:
-        "Centralized Content Management System for scheduling and multi-screen management.",
+        "Centralized content management software for scheduling and managing content across multiple screens.",
       image: "/assets/images/digitalsignage/ds3.jpeg",
+      // Written from the photo: the handoff's "dashboard showing screen groups and scheduled playlists" isn't what it shows
+      alt: "Hand touching a floating CMS icon beside network and web icons, with a laptop in front",
       highlighted: true,
       url: "",
     },
@@ -124,8 +131,8 @@ export const digitalsignageData = {
 };
 export const diffData = {
   tag: "The GS IT Difference",
-  heading: "Built Different. \n Powered by Expertise. ",
-  highlightLast: 3,
+  heading: "Digital Signage \n Service Capabilities",
+  highlightLast: 2,
   subhead: "Discover the capabilities that make GS IT a trusted digital signage partner for businesses across the UAE.",
   headers : {
     scenario: "Capability",
@@ -163,21 +170,21 @@ export const  longtermValueData = {
   heading: "The Real Impact of \n Digital Signage on Business",
   highlightLast: 4,
   image: "/assets/images/structured-cabling/main.jpeg",
-  subhead: "Digital signage delivers real, quantifiable results for businesses across every sector.",
+  subhead: "Digital signage can help businesses improve communication, engagement and content management across different environments.",
 
   cards: [
     {
       id: "design",
       titleLine1: "Boost ",
       titleLine2: "Brand Visibility",
-      description: "Digital signage displays make your brand impossible to ignore, reinforcing identity at every customer touchpoint.",
+      description: "Digital signage displays help reinforce brand identity across key customer touchpoints.",
       highlighted: true,
     },
     {
       id: "spaces",
       titleLine1: "Increase ",
       titleLine2: "Sales and Revenue",
-      description: "Promotional content on digital advertising screens drives impulse decisions and upsells at the point of purchase.",
+      description: "Promotional content at the point of purchase can help highlight offers and encourage additional purchases.",
     },
     {
       id: "spaces",
@@ -189,7 +196,7 @@ export const  longtermValueData = {
       id: "spaces",
       titleLine1: "Cut Printing and ",
       titleLine2: "Static Signage Costs",
-      description: "Replace costly printed materials with a digital signage system that updates instantly at zero print cost.",
+      description: "Reduce recurring print costs by updating announcements and promotional content digitally.",
     },
     {
       id: "spaces",
@@ -205,21 +212,21 @@ export const  longtermValueData = {
     },
     {
       id: "spaces",
-      titleLine1: "Support Multi-",
-      titleLine2: "Location Campaigns",
-      description: "Manage content across multiple sites from one platform, ensuring brand consistency for digital signage companies operating at a scale.",
+      titleLine1: "Support ",
+      titleLine2: "Multi-Location Campaigns",
+      description: "Manage content across multiple sites from one platform to maintain brand consistency across your business locations.",
     },
     {
       id: "spaces",
       titleLine1: "Enable Real-Time ",
       titleLine2: "Content Updates",
-      description: "Respond instantly to changing promotions, news, or emergencies without reprinting or manual intervention.",
+      description: "Update promotions, news and important announcements remotely when displays are connected to the management platform.",
     },
     {
       id: "spaces",
       titleLine1: "Increase ",
       titleLine2: "Audience Engagement",
-      description: "Dynamic visuals and motion content on digital signs for businesses attract 400% more views than static displays.",
+      description: "Dynamic visuals and motion content can help draw attention to messages that might be overlooked on static displays.",
     },
   ],
 };
@@ -228,6 +235,7 @@ export const featuresData = {
   tag: "Features",
   heading: "Smart Features for \n Better Digital Displays",
   highlightLast: 3,
+  subhead: "Advanced features depend on the selected CMS, hardware, integrations and agreed project scope.",
   servicesData: [
   {
     icon: "MonitorSmartphone",
@@ -246,35 +254,35 @@ export const featuresData = {
   {
     icon: "Radar",
     title: "Real-time Engagement Tracking",
-    description: "See exactly how people respond to your content, as it happens.",
+    description: "With compatible analytics tools, measure supported engagement indicators as data becomes available.",
     href: "",
     featured: true,
   },
   {
     icon: "UserStar",
     title: "Audience Demographic Insights",
-    description: "Understand who is actually watching with age, gender, and behavior patterns.",
+    description: "Where supported and appropriate, use configured audience analytics to review aggregate engagement and demographic trends.",
     href: "",
     featured: true,
   },
   {
     icon: "RadioOff",
-    title: "Works Without Internet",
-    description: "Your screens keep running and collecting data even if the connection drops.",
+    title: "Offline Content Playback",
+    description: "Compatible media players can continue playing locally cached content when internet connectivity is interrupted; remote updates and cloud-dependent features require connectivity.",
     href: "",
     featured: true,
   },
   {
     icon: "ShieldCheck",
-    title: "Privacy-safe Data Collection",
-    description: "Get audience insights without storing personal information or compliance headaches.",
+    title: "Privacy-Conscious Audience Analytics",
+    description: "Configure analytics, data access and retention according to the selected platform and your organization’s privacy requirements.",
     href: "",
     featured: true,
   },
   {
     icon: "FileText",
     title: "Personalized Content Targeting",
-    description: "Show different content to different audiences, automatically matched to who is watching.",
+    description: "Where supported, schedule or adapt content using approved audience segments, locations and contextual rules.",
     href: "",
     featured: true,
   },
@@ -288,28 +296,28 @@ export const featuresData = {
   {
     icon: "ThermometerSun",
     title: "Smart Weather-based Content",
-    description: "Automatically switch content based on real-time weather conditions.",
+    description: "With a compatible weather-data integration, adjust scheduled content based on configured weather conditions.",
     href: "",
     featured: true,
   },
   {
     icon: "/assets/images/icons/ad.svg",
     title: "Automated Campaign Optimization",
-    description: "Let the system fine-tune your campaigns for better results, with less manual work.",
+    description: "Supported campaign tools can adjust content rotation based on configured rules and available performance data.",
     href: "",
     featured: true,
   },
   {
     icon: "UserSearch",
     title: "Personalized Product Recommendations",
-    description: "Show customers products they're more likely to want, based on real data.",
+    description: "With suitable integrations, display product recommendations based on agreed contextual or audience criteria.",
     href: "",
     featured: true,
   },
   {
     icon: "FileText",
     title: "Data-driven Ad Buying",
-    description: "Buy and place ads more efficiently using real audience data instead of guesswork.",
+    description: "Where supported by the selected advertising platform, use audience and campaign data to inform ad placement decisions.",
     href: "",
     featured: true,
   },
@@ -368,7 +376,7 @@ export const usecaseData = {
   industryCTA: {
     title: "Your Industry",
     description: "Let’s discuss digital signage solutions for your industry and business needs.",
-    href: "/",
+    href: "/contact-it-services-dubai",
   },
 };
 export const howweworkData = {
@@ -406,7 +414,7 @@ export const howweworkData = {
       {
         number: "06",
         title: "Annual Maintenance Contract (AMC)",
-        description: "Optional AMC provides preventive maintenance, remote troubleshooting, software updates, and on-site support for uninterrupted digital signage performance.",
+        description: "An optional AMC provides agreed preventive maintenance, remote troubleshooting, software updates and on-site support to help maintain digital signage reliability.",
       },
     ],
   };
@@ -418,13 +426,13 @@ export const howweworkData = {
 
   };
   export const logoData= [
-  { src: "/assets/images/digitalsignage/partner1.svg", alt: "" },
-  { src: "/assets/images/digitalsignage/partner2.svg", alt: "" },
-  { src: "/assets/images/digitalsignage/partner3.svg", alt: "" },
-  { src: "/assets/images/digitalsignage/partner4.svg", alt: "" },
-  { src: "/assets/images/digitalsignage/partner5.svg", alt: "" },
-  { src: "/assets/images/digitalsignage/partner6.svg", alt: "" },
-  { src: "/assets/images/digitalsignage/partner7.svg", alt: "" },
+  { src: "/assets/images/digitalsignage/partner1.svg", alt: "Barco" },
+  { src: "/assets/images/digitalsignage/partner2.svg", alt: "Planar" },
+  { src: "/assets/images/digitalsignage/partner3.svg", alt: "Samsung" },
+  { src: "/assets/images/digitalsignage/partner4.svg", alt: "Panasonic" },
+  { src: "/assets/images/digitalsignage/partner5.svg", alt: "LG" },
+  { src: "/assets/images/digitalsignage/partner6.svg", alt: "Sony" },
+  { src: "/assets/images/digitalsignage/partner7.svg", alt: "NEC" },
 ]  ;
 export const whygsData = {
   tag: "Why GS IT",
@@ -454,7 +462,7 @@ export const whygsData = {
   },
   {
     title: "Scalable for \n Any Business Size",
-    description: "Whether you are deploying one digital advertising screen or a network of hundreds of digital signage screens across multiple locations, our solutions scale without complexity.",
+    description: "Whether you need one digital advertising screen or hundreds across multiple locations, we plan the platform and network around your requirements.",
     url: "",
   },
   {
@@ -477,6 +485,7 @@ export const recomData = {
   description: "Connect with the GS IT team to design and deploy the right digital signage solution for your business. From selecting the ideal display technology to seamless installation and support, we help you create engaging digital experiences that improve communication and customer engagement.",
 
   cta: "Get a free Consultation",
+  ctaHref: "/contact-it-services-dubai",
 };
 
 export const faqHeaderData = {
@@ -497,7 +506,7 @@ export const faqHeaderData = {
     answer: "Yes. GS IT, as one of the established digital signage companies in Dubai, offers commercial-grade digital signage display solutions for businesses of all sizes. Our digital signage services cover everything from a single digital advertising screen to enterprise-wide deployments across multiple sites. We supply, install, and support LED digital signage screens, LCD digital signage displays, digital kiosks, and interactive digital signage solutions across retail, corporate, hospitality, healthcare, education, and transportation sectors in the UAE.",
   },
   {
-    question: "What factors to be considered when choosing a digital signage solution?",
+    question: "What factors should be considered when choosing a digital signage solution?",
     answer: "Key factors include viewing environment (indoor versus outdoor), screen size and resolution, content type (static, video, interactive), network connectivity requirements, ease of content management, scalability, and total cost of ownership. For outdoor digital signage displays, brightness ratings, IP-rated protection, and operating temperature range are critical. For interactive digital signage solutions, touch technology, durability, and software compatibility should be evaluated. GS IT helps assess all these factors during the consultation phase to recommend the most suitable digital signage system for your specific needs.",
   },
   {
@@ -507,6 +516,7 @@ export const faqHeaderData = {
   {
     question: "What are the primary uses of digital signage screens?",
     answer: "Digital signage screens are used for wayfinding, advertising, menu boards, internal communication, queue management, emergency notifications, and customer information. In retail environments, digital signage displays drive product awareness and promotions. In corporate offices, they share live data, KPIs, and company news. In healthcare, they guide patients and share important information. In transportation hubs, they deliver real-time schedules and alerts. Interactive digital signage solutions extend these uses further with self-service, product exploration, and customer engagement applications.",
+    links: [{ text: "queue management", href: "/queue-management-system" }],
   },
   {
     question: "How user-friendly is the content management system (CMS)?",
@@ -518,11 +528,11 @@ export const faqHeaderData = {
   },
   {
     question: "What security features are included in the digital signage system?",
-    answer: "Security is built into both the software and hardware components of digital signage systems. Data is typically protected through encrypted transmission and secure cloud storage, while login controls such as multi-factor authentication help prevent unauthorized access. Displays can also be fitted with tamper-resistant casings to protect the physical equipment. Regular updates and security testing help maintain system stability and support compliance with current data protection practices.",
+    answer: "Security features depend on the selected CMS, media players and deployment model. Options may include encrypted communication, role-based access, multi-factor authentication and secure storage, with tamper-resistant enclosures where needed. GS IT configures agreed controls and maintenance arrangements according to your environment.",
   },
   {
     question: "Which digital signage option drives better audience engagement?",
-    answer: "The most effective option depends on where the display is installed and how far viewers are from the screen. LED displays are more suitable for large areas or outdoor environments where visibility from a distance is important. LCD displays work best indoors where viewers are closer and need clear, detailed visuals. In many cases, using a mix of both technologies provides the strongest results by matching the display type to each specific location.",
+    answer: "The right display depends on viewing distance, brightness, site conditions and content. Direct-view LED displays are often suitable for large-format or high-brightness installations, while commercial LCD displays, typically with LED backlighting, are useful for closer viewing and detailed content. We select indoor- or outdoor-rated equipment based on the installation environment and audience needs.",
   },
 ]
 };
