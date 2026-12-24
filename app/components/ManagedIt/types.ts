@@ -139,3 +139,8 @@ export interface ManagedItPage {
   sections: Section[];
   jsonLd: Record<string, unknown>[];
 }
+
+// Head tags of one page
+export type ManagedItSeo = ManagedItPage["seo"];
+// Visible content of one page, for a page that keeps its head tags and JSON-LD in its own seo.ts
+export type ManagedItContent = Omit<ManagedItPage, "seo" | "jsonLd">;

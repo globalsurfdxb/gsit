@@ -4,7 +4,8 @@ import type { ManagedItPage } from "./types";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
 
 // Head tags for a Managed IT page, from the handoff's <head>
-export const managedItMetadata = (page: ManagedItPage): Metadata => {
+// Takes a whole page, or just its slug and seo (a page with its own seo.ts)
+export const managedItMetadata = (page: Pick<ManagedItPage, "slug" | "seo">): Metadata => {
   const s = page.seo;
   const url = `${SITE}/${page.slug}`;
   const ogUrl = s.ogUrl ?? url;
@@ -22,7 +23,8 @@ export const managedItMetadata = (page: ManagedItPage): Metadata => {
 };
 
 // The handoff's JSON-LD blocks; the FAQPage answers are rebuilt from the visible FAQ so the two always match
-export const managedItJsonLd = (page: ManagedItPage) => {
+// Takes a whole page, or just its sections and JSON-LD (a page with its own seo.ts)
+export const managedItJsonLd = (page: Pick<ManagedItPage, "sections" | "jsonLd">) => {
   const faq = page.sections.find((s) => s.type === "faq");
   const blocks = page.jsonLd.map((b) =>
     b["@type"] === "FAQPage" && faq?.type === "faq"

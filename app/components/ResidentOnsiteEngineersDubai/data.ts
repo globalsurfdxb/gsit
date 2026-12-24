@@ -192,7 +192,7 @@ export const residentOnsiteEngineers: ManagedItPage = {
         ],
         disclaimer:
           "Visit frequency, hours and locations are agreed in your proposal. You can move between models as your needs change. For urgent one-off faults, see",
-        disclaimerLink: { text: "On-Call & 24/7 IT Support", href: "/oncall-it-support-dubai" },
+        disclaimerLink: { text: "On-Call IT Support", href: "/oncall-it-support-dubai" },
       },
       cta: {
         title: "Not sure which model fits?",
@@ -458,8 +458,8 @@ export const residentOnsiteEngineers: ManagedItPage = {
         },
         {
           question: "What if we only need help when something breaks?",
-          answer: "If IT faults are occasional, GS IT’s On-Call & 24/7 IT Support may suit you better. It is billed per approved request, with on-site visits arranged when a fault needs them. A resident or scheduled engineer suits offices with steady, daily IT needs.",
-          links: [{ text: "On-Call & 24/7 IT Support", href: "/oncall-it-support-dubai" }],
+          answer: "If IT faults are occasional, GS IT’s On-Call IT Support may suit you better. It is billed per approved request, with on-site visits arranged when a fault needs them. A resident or scheduled engineer suits offices with steady, daily IT needs.",
+          links: [{ text: "On-Call IT Support", href: "/oncall-it-support-dubai" }],
         },
         {
           question: "Can an on-site engineer support multiple locations?",
@@ -614,7 +614,7 @@ export const residentOnsiteEngineers: ManagedItPage = {
       isRelatedTo: [
         {
           "@type": "Service",
-          name: "On-Call & 24/7 IT Support",
+          name: "On-Call IT Support",
           url: `${SITE}/oncall-it-support-dubai`
         },
         {
@@ -706,7 +706,7 @@ export const residentOnsiteEngineers: ManagedItPage = {
           name: "What if we only need help when something breaks?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "If IT faults are occasional, GS IT’s On-Call & 24/7 IT Support may suit you better. It is billed per approved request, with on-site visits arranged when a fault needs them. A resident or scheduled engineer suits offices with steady, daily IT needs."
+            text: "If IT faults are occasional, GS IT’s On-Call IT Support may suit you better. It is billed per approved request, with on-site visits arranged when a fault needs them. A resident or scheduled engineer suits offices with steady, daily IT needs."
           }
         },
         {
