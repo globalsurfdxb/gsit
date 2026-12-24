@@ -10,6 +10,7 @@ import RecaptchaCheckbox from "@/app/components/common/forms/RecaptchaCheckbox";
 import FieldError from "@/app/components/common/forms/FieldError";
 import { inputFilterFor } from "@/app/components/common/forms/inputFilters";
 import { fieldErrorsFrom, validateNumberControls, type FormFieldErrors } from "@/app/lib/form-validation";
+import CalendarField from "@/app/components/common/forms/CalendarField";
 import type { RequestFormData } from "./data";
 
 type Status = "idle" | "sending" | "error";
@@ -76,6 +77,7 @@ export default function RequestForm({ data }: { data: RequestFormData }) {
   const [tried, setTried] = useState(false);
   const [productsErr, setProductsErr] = useState(false);
   const [dateErr, setDateErr] = useState(false);
+  const [date, setDate] = useState("");
   const [message, setMessage] = useState("");
   const [fieldErrors, setFieldErrors] = useState<FormFieldErrors>({});
 
@@ -107,12 +109,12 @@ export default function RequestForm({ data }: { data: RequestFormData }) {
     const form = e.currentTarget;
     const ok = form.checkValidity();
     const productsOk = !data.productsRequired || picked.length > 0;
-    const dateInput = form.querySelector<HTMLInputElement>("input[name=date]");
-    const dateOk = !dateInput || dateInput.validity.valid;
+    // Demo date (site calendar pop-up, sent in a hidden input): required, today or later
+    const dateOk = !data.date || (date !== "" && (!minDate || date >= minDate));
     setTried(true);
     setProductsErr(Boolean(category) && !productsOk);
     setDateErr(!dateOk);
-    if (!ok || !productsOk) {
+    if (!ok || !productsOk || !dateOk) {
       // Number fields (quantities, rooms) get their own message, e.g. "Number of rooms
       // must be at least 1.", instead of the generic "fill in the highlighted fields".
       const numberErrors = numberFieldErrors(form);
@@ -121,7 +123,10 @@ export default function RequestForm({ data }: { data: RequestFormData }) {
       const onlyNumbers =
         productsOk && invalidControls.length > 0 && invalidControls.every((el) => el instanceof HTMLInputElement && el.type === "number");
       setMessage(onlyNumbers ? Object.values(numberErrors).join(" ") : data.invalidText);
-      if (!focusFirstInvalid(form)) form.querySelector<HTMLElement>("input[name=products]")?.focus();
+      if (!focusFirstInvalid(form)) {
+        if (!productsOk) form.querySelector<HTMLElement>("input[name=products]")?.focus();
+        else if (!dateOk) document.getElementById("r-date")?.focus();
+      }
       return;
     }
 
@@ -301,13 +306,18 @@ export default function RequestForm({ data }: { data: RequestFormData }) {
                 {data.date.label}
                 <Req />
               </label>
-              <input
+              <CalendarField
                 id="r-date"
                 name="date"
-                type="date"
-                required
+                value={date}
+                onChange={(next) => {
+                  setDate(next);
+                  setDateErr(false);
+                }}
                 min={minDate}
-                onChange={() => setDateErr(false)}
+                invalid={dateErr}
+                describedBy="r-date-error"
+                dialogLabel={`Choose the ${data.date.label.toLowerCase()}`}
                 className={`${fieldCls} cursor-pointer`}
               />
               <FieldError id="r-date-error" message={dateErr ? data.date.error : undefined} floating />

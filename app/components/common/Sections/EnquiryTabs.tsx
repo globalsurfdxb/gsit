@@ -17,7 +17,7 @@ import FieldError from "@/app/components/common/forms/FieldError";
 import { inputFilterFor } from "@/app/components/common/forms/inputFilters";
 import { fieldErrorsFrom, formErrorMessage, validateContact, validateNumberControls } from "@/app/lib/form-validation";
 import FormSelect from "@/app/components/common/forms/FormSelect";
-import CalendarField, { isoDate } from "@/app/components/common/forms/CalendarField";
+import CalendarField, { isoDate, isoMonth } from "@/app/components/common/forms/CalendarField";
 
 // Types and the enquiryHref() link helper live in ./enquiry (a plain module, so server data files can use them)
 import type { EnquiryField, EnquiryOption, EnquiryTabsData } from "./enquiry";
@@ -33,6 +33,19 @@ const opt = (o: string | EnquiryOption): EnquiryOption => (typeof o === "string"
 const val = (o: EnquiryOption) => o.value ?? o.label;
 // Every option of a select field, grouped or not
 const allOptions = (f: EnquiryField) => [...(f.options ?? []), ...(f.groups ?? []).flatMap((g) => g.options)].map(opt);
+// Month and date fields use the site's calendar pop-up (common/forms/CalendarField), never the browser's own picker
+const usesPicker = (f: EnquiryField) => f.calendar || f.type === "month" || f.type === "date";
+// Which dates a month/date field allows, from what it asks for: a purchase is in the past; an expiry can be either
+// (a licence that already ran out can still be renewed); a target, renewal, contract end or preferred date is ahead.
+// `when` in the data overrides it.
+const dateWhen = (f: EnquiryField): "future" | "past" | "any" =>
+  f.when ?? (/purchase|bought|installed/i.test(f.label) ? "past" : /expir/i.test(f.label) ? "any" : "future");
+// min/max for the picker and the check before sending (month fields: YYYY-MM, date fields: YYYY-MM-DD)
+const dateRange = (f: EnquiryField) => {
+  const now = f.type === "month" ? isoMonth(new Date()) : isoDate(new Date());
+  const when = dateWhen(f);
+  return { min: when === "future" ? now : undefined, max: when === "past" ? now : undefined };
+};
 const visible = (o: EnquiryOption, tab: string) => !(o.onlyIn && !o.onlyIn.includes(tab)) && !o.hideIn?.includes(tab);
 
 const input =
@@ -183,14 +196,18 @@ export default function EnquiryTabs({
   async function onSubmit(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
     const form = e.currentTarget;
-    // Calendar fields (opt-in): a date when required, and never a past one
-    const today = isoDate(new Date());
+    // Month and date fields: one is picked when required, and it sits in the range the field allows (see dateRange)
     const calendarErrs: Record<string, string> = {};
     for (const f of fields) {
-      if (!f.calendar) continue;
+      if (!usesPicker(f)) continue;
       const v = values[f.name] ?? "";
-      if (!v && f.required) calendarErrs[f.name] = "Please choose a date.";
-      else if (v && v < today) calendarErrs[f.name] = "Please choose a future date.";
+      const isMonth = f.type === "month";
+      const { min, max } = dateRange(f);
+      if (!v && f.required) calendarErrs[f.name] = isMonth ? "Please choose a month." : "Please choose a date.";
+      else if (v && min && v < min)
+        calendarErrs[f.name] = isMonth ? "Please choose this month or a later one." : "Please choose today or a later date.";
+      else if (v && max && v > max)
+        calendarErrs[f.name] = isMonth ? "Please choose this month or an earlier one." : "Please choose today or an earlier date.";
     }
     const errs = {
       ...validateContact(values, { phoneRequired: true }),
@@ -200,8 +217,8 @@ export default function EnquiryTabs({
     setErrors(errs);
     const firstInvalid = fields.find((field) => errs[field.name]) ?? CONTACT.find((field) => errs[field.name]);
     if (firstInvalid) {
-      // A calendar field's value sits in a hidden input: focus its button instead
-      const target = "calendar" in firstInvalid && firstInvalid.calendar
+      // A month or date field's value sits in a hidden input: focus its picker button instead
+      const target = "show" in firstInvalid && usesPicker(firstInvalid)
         ? document.getElementById(`${id}-${firstInvalid.name}`)
         : (form.elements.namedItem(firstInvalid.name) as HTMLElement | null);
       target?.focus();
@@ -276,14 +293,16 @@ export default function EnquiryTabs({
           {f.label}
           {f.calendar && f.required && <span className="text-[#c41a1a]" aria-hidden="true"> *</span>}
         </label>
-        {f.calendar ? (
+        {usesPicker(f) ? (
           <>
             <CalendarField
               id={fid}
               name={f.name}
               value={value}
               onChange={(next) => set(f.name, next)}
-              min={isoDate(new Date())}
+              mode={f.type === "month" ? "month" : "date"}
+              // Only dates that fit the question can be picked (see dateRange)
+              {...dateRange(f)}
               invalid={!!errors[f.name]}
               describedBy={`${fid}-err`}
               dialogLabel={`Choose the ${f.label.toLowerCase()}`}

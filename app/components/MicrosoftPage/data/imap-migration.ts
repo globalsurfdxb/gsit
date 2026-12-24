@@ -122,7 +122,7 @@ export const page: MicrosoftPageData = {
     highlightLast: 6,
     description:
       "Many UAE companies still run email on a hosting provider's mail server, cPanel or Zoho. GS IT moves that email to Exchange Online in Microsoft 365 (formerly Office 365), moves the calendars and contacts that IMAP cannot carry, and switches your domain's mail outside working hours.",
-    backgroundImage: "/assets/images/microsoft/microsoft-migration-banner.webp",
+    backgroundImage: "/assets/images/microsoft/imap-migration-banner.jpeg",
     backgroundImageAlt:
       "IT engineer moving files and folders between two monitors during a migration",
     mobbanner: "/assets/images/microsoft/Frame 2085665445.jpg",

@@ -44,6 +44,20 @@ When a CTA's label is too long to fit on one line in its button, give it a short
 4. **The button needs a wrapper of its own.** `shortText` measures against the button's parent, so a button sharing a row with another button can't tell when it wraps (for example, banner buttons side by side on large screens).
 5. **Leave it off when the label fits.** Without `shortText`, the button works as before.
 
+# SEO updates: ProfessionalService and FAQ schema
+
+Whenever the user gives an SEO task for a page, bring that page's schema in line with these rules too, even if the task doesn't mention schema. Change only the page in the task; never roll this out to other pages unless the user asks.
+
+1. **ProfessionalService: every page has it, except the careers and blog pages.** It comes from `professionalServiceSchema` in `app/components/common/businessSchema.ts`, and the shared layout already prints it (`common/BusinessJsonLd.tsx`). So check that the page shows it exactly once:
+   - Don't paste the business block from the handoff. Use `businessRef` for `provider`, `publisher` or `about`.
+   - If the page has a business block of its own, remove it and point its references at `businessRef`. If that block has a rating or reviews, ask first.
+   - If the page is under a path in `BUSINESS_SCHEMA_EXCLUDED` (such as `/store`) and isn't a careers or blog page, add `professionalServiceSchema` to that page's own JSON-LD. Leave the shared list as it is.
+2. **FAQ: the FAQPage schema always comes from the visible FAQ**, through `app/components/common/faqSchema.ts`: `withVisibleFaq(blocks, faqData)`, or `mainEntity: faqQuestions(faqData)`. When FAQs are added, edited or removed, change the page's FAQ data and the schema follows.
+   - Never type or paste questions into the schema. If the page has a typed copy, replace it with the helper.
+   - If the page shows an FAQ but has no `FAQPage` block, add one with the helper.
+   - If the handoff's FAQ schema is worded differently from the visible FAQ, the visible FAQ wins. Say so in the report.
+3. **Check and report.** Open the page and confirm it has one ProfessionalService block, and one FAQPage block with the same questions and answers as the visible FAQ. List both in the status report.
+
 # Page update from a path: report and checks
 
 When the user gives a page path (for example `/microsoft-365-migration-service`) with details to update, follow this on any branch.
