@@ -300,5 +300,7 @@ export interface EnvPageData {
   consult: ConsultData;
 }
 
-// Visible page content only: for a page whose SEO (seo and service) lives in its own file under ../seo/ (AGENTS.md "SEO files: one per page")
-export type EnvPageContent = Omit<EnvPageData, "seo" | "service">;
+// A page's SEO kept in its own file under seo/: meta, OG/Twitter, schema and Service details.
+// The page joins it with its visible content (data/<page-slug>.ts): { ...content, ...seo }.
+export type EnvPageSeo = Pick<EnvPageData, "seo" | "jsonLd" | "service">;
+export type EnvPageContent = Omit<EnvPageData, "seo" | "jsonLd" | "service">;

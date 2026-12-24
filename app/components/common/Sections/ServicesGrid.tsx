@@ -37,7 +37,7 @@ export interface ServicesDataType {
   highlightLast: number;
   subhead: string;
   data: ServiceItem[];
-  buttons?: { text: string; href: string; dark?: boolean }[]; // optional actions under the grid
+  buttons?: { text: string; href: string; dark?: boolean; hideUrl?: boolean }[]; // optional actions under the grid; hideUrl: optional, same-page "#…" target as a button, no address on hover
   note?: { label: string; text: string }; // optional info box under the grid, e.g. "Please note: ..."
   aside?: string; // optional short line under the grid with a blue rule on its left
   related?: { text: string; links: TextLink[] }; // optional line of links under the grid, e.g. related partner pages
@@ -209,6 +209,7 @@ export default function ServicesGrid({ data, variant, subtitleClass, columns = 4
                 key={b.text}
                 text={b.text}
                 href={b.href}
+                hideUrl={b.hideUrl}
                 dark={!!b.dark}
                 bgButton={b.dark ? "bg-primary" : "bg-white"}
                 icon={b.dark ? "/assets/images/icons/fullarrow.svg" : ""}

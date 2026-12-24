@@ -50,6 +50,7 @@ export interface MicrosoftPageData {
   heroOverlayFade?: OverlayFadeStep[];
   heroNoFade?: boolean; // opt-in: no fade at all over the photo banner (the photo carries its own)
   heroDark?: boolean; // opt-in, photo banner: dark hero (navy fade, white text) from 768px up; phones keep the light hero
+  heroDescWidth?: string; // opt-in: width of the banner description, e.g. "max-w-[54ch]" (default max-w-[60ch])
   heroTabletOverlay?: boolean; // opt-in: extra white fade from the left on tablets only (768–1279px), so the copy stays readable over the photo
   sections: Section[];
   // showAllOnMobile: opt-in, phones show every question with no "See All" button
@@ -57,3 +58,8 @@ export interface MicrosoftPageData {
   enquiry: EnquiryTabsData;
   footNote: string;
 }
+
+// A page's SEO (meta, OG/Twitter, schema) kept in its own file under ./seo, and its content under ./data;
+// the page joins them as { ...content, ...pageSeo }.
+export type MicrosoftPageSeo = Pick<MicrosoftPageData, "seo" | "jsonLd">;
+export type MicrosoftPageContent = Omit<MicrosoftPageData, "seo" | "jsonLd">;

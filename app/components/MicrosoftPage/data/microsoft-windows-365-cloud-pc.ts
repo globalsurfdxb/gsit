@@ -1,68 +1,17 @@
 import { portfolioData, portfolioFormatted } from "@/app/components/common/data";
 // Generated from the Microsoft pages handoff (a131-gsit-microsoft-pages), word for word.
-import type { MicrosoftPageData } from "../types";
+import type { MicrosoftPageContent } from "../types";
 
-export const page: MicrosoftPageData = {
+// Content for /microsoft-windows-365-cloud-pc. Its SEO (meta, OG/Twitter, schema) is in ../seo/microsoft-windows-365-cloud-pc.ts.
+
+export const page: MicrosoftPageContent = {
   slug: "microsoft-windows-365-cloud-pc",
-  seo: {
-    title: "Windows 365 Cloud PC in Dubai | Setup and Support | GS IT",
-    description: "Windows 365 Cloud PC in Dubai: a full Windows desktop streamed to any device. GS IT sizes, sets up, secures and supports Cloud PCs for UAE businesses.",
-    ogTitle: "Windows 365 Cloud PC in Dubai | GS IT",
-    ogDescription: "Windows 365 Cloud PC in Dubai: a full Windows desktop streamed to any device. GS IT sizes, sets up, secures and supports Cloud PCs for UAE businesses.",
-    // Share image: the page's mobile banner
-    image: "/assets/images/microsoft/microsoft-windows-365-cloud-pc-mob-banner.jpeg",
-    imageWidth: 980,
-    imageHeight: 817,
-    imageType: "image/jpeg",
-    imageAlt: "Professional working on a laptop with the same desktop on a tablet"
-  },
-  jsonLd: [
-    {
-      "@context": "https://schema.org",
-      "@type": "Product",
-      name: "Windows 365 Cloud PC",
-      brand: {
-        "@type": "Brand",
-        name: "Microsoft"
-      },
-      category: "Cloud PC service",
-      description: "Windows 365 Cloud PC in Dubai: a full Windows desktop streamed to any device. GS IT sizes, sets up, secures and supports Cloud PCs for UAE businesses.",
-      url: "https://www.gs-it.ae/microsoft-windows-365-cloud-pc"
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "FAQPage"
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "BreadcrumbList",
-      itemListElement: [
-        {
-          "@type": "ListItem",
-          position: 1,
-          name: "Microsoft",
-          item: "https://www.gs-it.ae/microsoft-partner-dubai"
-        },
-        {
-          "@type": "ListItem",
-          position: 2,
-          name: "Microsoft 365",
-          item: "https://www.gs-it.ae/microsoft-365"
-        },
-        {
-          "@type": "ListItem",
-          position: 3,
-          name: "Windows 365",
-          item: "https://www.gs-it.ae/microsoft-windows-365-cloud-pc"
-        }
-      ]
-    }
-  ],
   heroPhoto: true, // full-width photo banner (was a framed illustration)
-  heroOverlay: true, // white fade on the left, behind the copy
+  heroOverlay: true,
+  heroOverlayHideFrom: 1400, // white fade on the left, behind the copy
   hero: {
-    
-    
+
+
     tag: "Microsoft Cloud PC",
     heading: "Windows 365 Cloud PC in Dubai\nyour Windows desktop on any device",
     highlightLast: 6,
@@ -76,14 +25,16 @@ export const page: MicrosoftPageData = {
         icon: "ArrowDown",
         bgButton: "bg-primary",
         dark: true,
-        href: "#editions"
+        href: "#editions",
+        hideUrl: true
       },
       {
         text: "Plan a Cloud PC setup",
         icon: "",
         bgButton: "bg-white",
         dark: false,
-        href: "#enq=review&src=Hero%3A+Plan+a+Cloud+PC+setup"
+        href: "#enq=review&src=Hero%3A+Plan+a+Cloud+PC+setup",
+        hideUrl: true
       }
     ],
     points: [
@@ -153,7 +104,7 @@ export const page: MicrosoftPageData = {
             icon: "<circle cx=\"9\" cy=\"8\" r=\"3.2\"></circle><circle cx=\"17\" cy=\"9.5\" r=\"2.5\"></circle><path d=\"M3 20c.6-3.3 2.9-5 6-5s5.4 1.7 6 5M15 15.3c2.6-.3 4.6 1.2 5.2 4.7\"></path>",
             kicker: "Up to 300 users",
             title: "Windows 365 Business",
-            lead: "Simple Cloud PCs for smaller companies, with no other licences needed.",
+            lead: "Simple Cloud PCs for smaller companies, with no other licenses needed.",
             points: [
               "One personal Cloud PC per user",
               "Set up from the Microsoft 365 admin center",
@@ -166,7 +117,8 @@ export const page: MicrosoftPageData = {
             },
             enquire: {
               text: "Ask about it",
-              href: "#enq=quote&model=Windows+365+Business&src=Product%3A+Windows+365+Business"
+              href: "#enq=quote&model=Windows+365+Business&src=Product%3A+Windows+365+Business",
+              hideUrl: true
             }
           },
           {
@@ -187,7 +139,8 @@ export const page: MicrosoftPageData = {
             },
             enquire: {
               text: "Ask about it",
-              href: "#enq=quote&model=Windows+365+Enterprise&src=Product%3A+Windows+365+Enterprise"
+              href: "#enq=quote&model=Windows+365+Enterprise&src=Product%3A+Windows+365+Enterprise",
+              hideUrl: true
             }
           },
           {
@@ -197,18 +150,19 @@ export const page: MicrosoftPageData = {
             title: "Windows 365 Flex",
             lead: "Formerly Windows 365 Frontline. Cloud PCs shared by staff who are not online at the same time.",
             points: [
-              "Dedicated mode: one licence covers up to three users, one active at a time",
+              "Dedicated mode: one license covers up to three users, one active at a time",
               "Shared mode: one Cloud PC used by a pool of users in turn",
               "Shared mode also delivers single apps through Windows 365 Cloud Apps",
               "Suits shifts, part-time staff, training rooms and kiosks"
             ],
             licence: {
               label: "Licensing",
-              text: "Per licence. Same prerequisites as Enterprise."
+              text: "Per license. Same prerequisites as Enterprise."
             },
             enquire: {
               text: "Ask about it",
-              href: "#enq=quote&model=Windows+365+Flex&src=Product%3A+Windows+365+Flex"
+              href: "#enq=quote&model=Windows+365+Flex&src=Product%3A+Windows+365+Flex",
+              hideUrl: true
             }
           },
           {
@@ -225,11 +179,12 @@ export const page: MicrosoftPageData = {
             ],
             licence: {
               label: "Licensing",
-              text: "Annual licence per user. Same prerequisites as Enterprise."
+              text: "Annual license per user. Same prerequisites as Enterprise."
             },
             enquire: {
               text: "Ask about it",
-              href: "#enq=quote&model=Windows+365+Reserve&src=Product%3A+Windows+365+Reserve"
+              href: "#enq=quote&model=Windows+365+Reserve&src=Product%3A+Windows+365+Reserve",
+              hideUrl: true
             }
           }
         ]
@@ -259,7 +214,7 @@ export const page: MicrosoftPageData = {
             },
             {
               cells: [
-                "Other licences needed",
+                "Other licenses needed",
                 "None",
                 "Windows Enterprise, Intune, Entra ID P1"
               ]
@@ -315,14 +270,16 @@ export const page: MicrosoftPageData = {
             icon: "ArrowRight",
             bgButton: "bg-primary",
             dark: true,
-            href: "#enq=review&src=Table%3A+Check+what+we+need"
+            href: "#enq=review&src=Table%3A+Check+what+we+need",
+            hideUrl: true
           },
           {
             text: "Get a quote",
             icon: "",
             bgButton: "bg-white",
             dark: false,
-            href: "#enq=quote&src=Table%3A+Get+a+quote"
+            href: "#enq=quote&src=Table%3A+Get+a+quote",
+            hideUrl: true
           }
         ]
       }
@@ -374,7 +331,7 @@ export const page: MicrosoftPageData = {
           },
           {
             icon: "<circle cx=\"12\" cy=\"12\" r=\"9\"></circle><path d=\"M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z\"></path>",
-            title: "Remote and travelling staff",
+            title: "Remote and traveling staff",
             description: "The same desktop from home, the office or abroad."
           },
           {
@@ -403,10 +360,10 @@ export const page: MicrosoftPageData = {
             icon: "<rect x=\"3\" y=\"4\" width=\"18\" height=\"12\" rx=\"1.5\"></rect><path d=\"M8 20h8M12 16v4\"></path>",
             title: "Azure Virtual Desktop",
             description: "Shared, multi-session desktops billed by usage.",
-            // link: {
-            //   text: "Learn more",
-            //   href: "/desktop-as-a-service"
-            // }
+            link: {
+              text: "Learn more",
+              href: "/azure-cloud-solutions"
+            }
           },
           {
             icon: "<rect x=\"3\" y=\"4\" width=\"14\" height=\"10\" rx=\"1.5\"></rect><path d=\"M7 18h6\"></path><rect x=\"17\" y=\"9\" width=\"5\" height=\"11\" rx=\"1.2\"></rect>",
@@ -446,19 +403,30 @@ export const page: MicrosoftPageData = {
     faqData: [
       {
         question: "What is the difference between Windows 365 and Azure Virtual Desktop?",
-        answer: "Windows 365 gives each user a personal Cloud PC at a fixed monthly price, with Microsoft running the infrastructure. Azure Virtual Desktop shares session hosts between users and is billed by usage, which suits larger or shift-based teams. We size both against your users before you decide."
+        answer: "Windows 365 gives each user a personal Cloud PC at a fixed monthly price, with Microsoft running the infrastructure. Azure Virtual Desktop shares session hosts between users and is billed by usage, which suits larger or shift-based teams. We size both against your users before you decide.",
+        links: [
+          { text: "Azure Virtual Desktop", href: "/azure-cloud-solutions" }
+        ]
       },
       {
         question: "Should we choose Windows 365 Business or Enterprise?",
-        answer: "Business suits companies under 300 users that want simple Cloud PCs with no other licences. Enterprise suits companies that manage devices in Intune, need their own network or hybrid join, or want to choose the Azure region. It needs Windows Enterprise, Intune and Entra ID P1, included in Business Premium, E3 and E5."
+        answer: "Business suits companies under 300 users that want simple Cloud PCs with no other licenses. Enterprise suits companies that manage devices in Intune, need their own network or hybrid join, or want to choose the Azure region. It needs Windows Enterprise, Intune and Entra ID P1, included in Business Premium, E3 and E5.",
+        links: [
+          { text: "Intune", href: "/microsoft-intune" },
+          { text: "Entra ID P1", href: "/microsoft-entra" },
+          { text: "Business Premium", href: "/microsoft-365-pricing-plans" }
+        ]
       },
       {
         question: "Can our Cloud PCs be hosted in the UAE?",
-        answer: "Yes, with Windows 365 Enterprise and Flex. UAE North is a supported Cloud PC region, and the provisioning policy decides where Cloud PCs are created. With Windows 365 Business, the location follows your billing address."
+        answer: "Yes, with Windows 365 Enterprise and Flex. UAE North is a supported Cloud PC region, and the provisioning policy decides where Cloud PCs are created. With Windows 365 Business, the location follows your billing address.",
+        links: [
+          { text: "UAE North", href: "/azure-cloud-solutions" }
+        ]
       },
       {
         question: "What happened to Windows 365 Frontline?",
-        answer: "Microsoft renamed Windows 365 Frontline to Windows 365 Flex in 2026. The product, licensing and features did not change. One licence still covers up to three users in dedicated mode, or a pool of users in shared mode."
+        answer: "Microsoft renamed Windows 365 Frontline to Windows 365 Flex in 2026. The product, licensing and features did not change. One license still covers up to three users in dedicated mode, or a pool of users in shared mode."
       },
       {
         question: "Is Windows 365 Link available in the UAE?",
@@ -477,7 +445,7 @@ export const page: MicrosoftPageData = {
     steps: [
       "Tell us who will use it and what plan you have now.",
       "We check what you own and what needs fixing first.",
-      "You get a plan with licences, scope and quote."
+      "You get a plan with licenses, scope and quote."
     ],
     note: "Clicked Ask about it on an option? The form is already filled in with what you picked.",
     glance: {
@@ -502,10 +470,10 @@ export const page: MicrosoftPageData = {
       },
       {
         value: "quote",
-        label: "Licences",
+        label: "Licenses",
         title: "Request a Windows 365 quote",
-        pickName: "Licences",
-        doneName: "licences",
+        pickName: "Licenses",
+        doneName: "licenses",
         modelField: "product"
       },
       {

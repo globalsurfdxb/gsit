@@ -10,10 +10,12 @@ import WhySection from "../sections/WhySection";
 import CtaSection from "../sections/CtaSection";
 import FaqBlock from "../sections/FaqBlock";
 import Enquiry from "../sections/Enquiry";
-import { deviceManagement as page } from "./data";
+import type { CyberSolutionPage } from "../types";
 
+// The page joined from ./data.ts (content) and ./seo.ts (meta and schema) by app/(user)/device-management-solutions/page.tsx.
+// jsonLd arrives with the banner share image already set as the WebPage and Service image.
 // Sections in the order of data.ts: section(page, i, type) reads entry i and checks its type
-const Index = () => (
+const Index = ({ page }: { page: CyberSolutionPage }) => (
   <>
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: solutionJsonLd(page) }} />
     <Hero page={page} />

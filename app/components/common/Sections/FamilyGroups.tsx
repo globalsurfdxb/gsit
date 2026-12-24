@@ -4,6 +4,7 @@ import { ArrowRight } from "lucide-react";
 import { Fragment } from "react";
 import SectionHeader from "@/app/components/common/Heading/SectionHeader";
 import CustomButton from "@/app/components/common/CustomButton";
+import HashButton from "@/app/components/common/HashButton";
 
 export interface Family {
   id: string; // anchor used by the jump links
@@ -17,8 +18,9 @@ export interface Family {
   // kicker: small uppercase label above the title, e.g. "Office access"
   categories: { kicker?: string; title: string; text: string; links?: { text: string; href: string }[] }[];
   foot?: { label: string; chips: string[] }; // e.g. "Ranges:" with Meraki, Catalyst...
-  link?: { text: string; href: string };
-  enquire?: { text: string; href: string }; // second button, e.g. "Ask about it"; shows both as buttons
+  // hideUrl (link, enquire): optional, same-page "#…" target as a button, so no address shows on hover (see CustomButton)
+  link?: { text: string; href: string; hideUrl?: boolean };
+  enquire?: { text: string; href: string; hideUrl?: boolean }; // second button, e.g. "Ask about it"; shows both as buttons
   contain?: boolean; // show the image whole on a light panel (an illustration) instead of filling the box
   wide?: boolean; // span both columns, with the categories four to a row (e.g. "Still running older software?")
   button?: boolean; // show a lone link as a filled button instead of a text link
@@ -33,6 +35,7 @@ export interface FamilyGroupsData {
   // Band under the cards: chips (e.g. platform names) and/or a button (e.g. "Talk to an expert")
   platforms?: { strong: string; text: string; chips?: string[]; button?: { text: string; href: string } };
   navLabel?: string; // aria-label of the jump links, defaults to "Cisco product families"
+  hideJumpUrls?: boolean; // optional: the jump links become buttons (HashButton), so no address shows on hover (default off)
   mediaClass?: string; // photo box, defaults to "aspect-video"
 }
 
@@ -74,15 +77,18 @@ export default function FamilyGroups({ data, variant, subtitleClass }: Props) {
 
         {data.data.some((f) => f.jumpLabel) && (
           <nav aria-label={data.navLabel ?? "Cisco product families"} className="mt-5 flex flex-wrap gap-2">
-            {data.data.filter((f) => f.jumpLabel).map((f) => (
-              <a
-                key={f.id}
-                href={`#${f.id}`}
-                className="rounded-3xl border border-[#ebf2fd] bg-[#eef5ff] px-3.5 py-1.5 text-[14px] text-primary transition-colors duration-300 hover:border-primary"
-              >
-                {f.jumpLabel}
-              </a>
-            ))}
+            {data.data.filter((f) => f.jumpLabel).map((f) => {
+              const cls = "rounded-3xl border border-[#ebf2fd] bg-[#eef5ff] px-3.5 py-1.5 text-[14px] text-primary transition-colors duration-300 hover:border-primary";
+              return data.hideJumpUrls ? (
+                <HashButton key={f.id} href={`#${f.id}`} className={cls}>
+                  {f.jumpLabel}
+                </HashButton>
+              ) : (
+                <a key={f.id} href={`#${f.id}`} className={cls}>
+                  {f.jumpLabel}
+                </a>
+              );
+            })}
           </nav>
         )}
 
@@ -157,18 +163,19 @@ export default function FamilyGroups({ data, variant, subtitleClass }: Props) {
 
                 {f.enquire ? (
                   <div className="mt-auto flex flex-wrap gap-3 pt-3.5">
-                    {f.link && <CustomButton text={f.link.text} icon="ArrowRight" bgButton="bg-primary" dark href={f.link.href} />}
+                    {f.link && <CustomButton text={f.link.text} icon="ArrowRight" bgButton="bg-primary" dark href={f.link.href} hideUrl={f.link.hideUrl} />}
                     <CustomButton
                       text={f.enquire.text}
                       icon={f.link ? "" : "ArrowRight"}
                       bgButton={f.link ? "bg-white" : "bg-primary"}
                       dark={!f.link}
                       href={f.enquire.href}
+                      hideUrl={f.enquire.hideUrl}
                     />
                   </div>
                 ) : f.link && f.button ? (
                   <div className="mt-auto pt-3.5">
-                    <CustomButton text={f.link.text} icon="ArrowRight" bgButton="bg-primary" dark href={f.link.href} />
+                    <CustomButton text={f.link.text} icon="ArrowRight" bgButton="bg-primary" dark href={f.link.href} hideUrl={f.link.hideUrl} />
                   </div>
                 ) : (
                   f.link && (

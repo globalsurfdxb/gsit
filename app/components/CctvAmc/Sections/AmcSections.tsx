@@ -73,10 +73,13 @@ export function Inclusions({ data }: { data: InclusionsData }) {
   );
 }
 
+// Card CTA: shortText is shown only when the full label would wrap (CustomButton measures it)
+type CtaButton = { text: string; shortText?: string; href: string };
+
 /* ---------- Plans: comprehensive (dark) vs non-comprehensive ---------- */
 export interface PlansData {
   head: HeadData;
-  plans: { main?: boolean; title: string; text: string; rows: { label: string; value: string }[]; button: { text: string; href: string } }[];
+  plans: { main?: boolean; title: string; text: string; rows: { label: string; value: string }[]; button: CtaButton }[];
 }
 
 export function Plans({ data }: { data: PlansData }) {
@@ -109,7 +112,9 @@ export function Plans({ data }: { data: PlansData }) {
             <div className="mt-auto">
               <CustomButton
                 text={p.button.text}
+                shortText={p.button.shortText}
                 href={p.button.href}
+                hideUrl
                 icon="ArrowRight"
                 bgButton="bg-white"
                 dark={false}
@@ -233,7 +238,7 @@ export interface ProblemsData {
   choice: {
     title: string;
     text: string;
-    options: { main?: boolean; title: string; text: string; label: string; points: string[]; button: { text: string; href: string } }[];
+    options: { main?: boolean; title: string; text: string; label: string; points: string[]; button: CtaButton }[];
   };
 }
 
@@ -255,7 +260,7 @@ export function Problems({ data }: { data: ProblemsData }) {
       </ul>
       <div className="mt-52 grid items-stretch gap-3 rounded-2xl border border-[#e9e9e9] bg-linear-to-r from-[#eef4fd] to-white p-6 lg:grid-cols-3 lg:gap-6 lg:p-8">
         <div>
-          <h3 className="text-[24px] leading-[1.4] font-medium tracking-[-0.03em] text-primary">{choice.title}</h3>
+          <h2 className="text-[24px] leading-[1.4] font-medium tracking-[-0.03em] text-primary">{choice.title}</h2>
           <p className="mt-2.5 text-[16px] leading-[1.55] text-paragraph">{choice.text}</p>
         </div>
         {choice.options.map((o) => (
@@ -272,7 +277,9 @@ export function Problems({ data }: { data: ProblemsData }) {
             <div className="mt-auto pt-2">
               <CustomButton
                 text={o.button.text}
+                shortText={o.button.shortText}
                 href={o.button.href}
+                hideUrl
                 icon="ArrowRight"
                 bgButton="bg-white"
                 dark={false}

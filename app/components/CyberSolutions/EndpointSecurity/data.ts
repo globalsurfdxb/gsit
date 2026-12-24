@@ -1,26 +1,10 @@
 // Generated word for word from the design handoff (pages/endpoint-security.html).
+// Page content only: meta, OG/Twitter and schema are in ./seo.ts (joined in app/(user)/endpoint-security/page.tsx).
 import type { CyberSolutionPage } from "../types";
-import { SITE } from "@/app/components/common/site";
 import { contactData, portfolioData } from "@/app/components/common/data";
 
-import { BUSINESS_ID } from "@/app/components/common/businessSchema";
-export const endpointSecurity: CyberSolutionPage = {
+export const data: Omit<CyberSolutionPage, "seo" | "jsonLd"> = {
   slug: "endpoint-security",
-  seo: {
-    title: "Endpoint Security Solution Dubai | Endpoint Protection | GS IT",
-    description: "GS IT delivers an advanced endpoint security solution in Dubai: endpoint protection platform, EDR, DLP, patch & privilege management for business devices.",
-    robots: "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
-    ogSiteName: "GS IT - IT Solutions Company Dubai",
-    ogLocale: "en_AE",
-    ogTitle: "Endpoint Security Solution Dubai | Endpoint Protection | GS IT",
-    ogDescription: "Endpoint protection & EDR for laptops, desktops, servers & POS systems, managed from one console by GS IT in Dubai & the UAE.",
-    image: "/assets/images/cybersecurity/endpoint-security/endpoint-banner.webp",
-    imageWidth: 1672,
-    imageHeight: 941,
-    imageAlt: "Laptop protected by endpoint security with connected desktop, tablet, phone and server icons",
-    twitterTitle: "Endpoint Security Solution Dubai | Endpoint Protection | GS IT",
-    twitterDescription: "Endpoint protection & EDR for laptops, desktops, servers & POS systems, managed from one console by GS IT in Dubai & the UAE.",
-  },
   hero: {
      crumbs: [
    {
@@ -36,19 +20,21 @@ export const endpointSecurity: CyberSolutionPage = {
    }
   ],
     tag: "Endpoint Security Solution Dubai, UAE · Since 2013",
-    heading: "Securing Your Digital Perimeter:\nEndpoint Security Solution in Dubai",
-    highlightLast: 5,
+    heading: "Endpoint Security\nSolutions in Dubai",
+    highlightLast: 3,
     description: "GS IT’s advanced endpoint security solutions protect laptops and desktops alongside each server on the network through prevention and detection built into a unified control layer.",
     buttons: [
       {
         text: "Explore what we offer",
         href: "#offer",
         outline: false,
+        hideUrl: true,
       },
       {
         text: "Talk to security experts",
         href: "#hero-form",
         outline: true,
+        hideUrl: true,
       },
     ],
     points: [
@@ -57,7 +43,7 @@ export const endpointSecurity: CyberSolutionPage = {
         desc: "Strengthening IT Security of Businesses",
       },
       {
-        value: "Every Device",
+        value: "Business Devices",
         desc: "Laptops, Desktops, Servers & POS Systems",
       },
       {
@@ -94,6 +80,7 @@ export const endpointSecurity: CyberSolutionPage = {
         link: {
           text: "Talk to security experts",
           href: "#hero-form",
+          hideUrl: true,
         },
       },
       caption: "How we deliver",
@@ -156,7 +143,7 @@ export const endpointSecurity: CyberSolutionPage = {
         {
           icon: "<path d=\"M21 12a9 9 0 0 1-15.5 6.2L3 16\"/><path d=\"M3 12A9 9 0 0 1 18.5 5.8L21 8\"/><path d=\"M21 3v5h-5M3 21v-5h5\"/>",
           title: "Exploitable Outdated Software",
-          text: "Delayed updates open known backdoors that automated hacker scripts easily scan for.",
+          text: "Unpatched software leaves known vulnerabilities that attackers can exploit.",
           fix: {
             label: "How we stop it:",
             text: "vulnerability & patch management",
@@ -165,7 +152,7 @@ export const endpointSecurity: CyberSolutionPage = {
         {
           icon: "<circle cx=\"12\" cy=\"5\" r=\"2.5\"/><circle cx=\"5\" cy=\"19\" r=\"2.5\"/><circle cx=\"19\" cy=\"19\" r=\"2.5\"/><path d=\"M12 7.5v4M12 11.5 6.5 17M12 11.5l5.5 5.5\"/>",
           title: "Lateral Network Movement Risks",
-          text: "Once a shared password leaks, attackers get easy access to navigate your entire system.",
+          text: "Compromised credentials can allow attackers to move between systems and access sensitive resources.",
           fix: {
             label: "How we stop it:",
             text: "automated device isolation",
@@ -183,7 +170,7 @@ export const endpointSecurity: CyberSolutionPage = {
         {
           icon: "<circle cx=\"9\" cy=\"8\" r=\"3.5\"/><path d=\"M2.5 20a6.5 6.5 0 0 1 13 0\"/><path d=\"M16 4.5a3.5 3.5 0 0 1 0 7M18 14a6 6 0 0 1 3.5 6\"/>",
           title: "Outgrown Legacy Access Controls",
-          text: "Systems built for small teams fail fast when headcount increases, causing total chaos.",
+          text: "Access policies designed for smaller teams can become difficult to manage as device numbers and user roles grow.",
           fix: {
             label: "How we stop it:",
             text: "endpoint privilege management",
@@ -197,8 +184,8 @@ export const endpointSecurity: CyberSolutionPage = {
       variant: "caps",
       head: {
         tag: "What We Offer",
-        heading: "Endpoint Security\nStrengthening Solutions",
-        highlightLast: 2,
+        heading: "Endpoint Security Services\nfor Dubai Businesses",
+        highlightLast: 3,
         subhead: "Endpoint protection solutions covering prevention, detection, and access control for devices.",
       },
       items: [
@@ -230,7 +217,7 @@ export const endpointSecurity: CyberSolutionPage = {
         {
           icon: "<circle cx=\"8\" cy=\"15\" r=\"4\"/><path d=\"m11 12 9-9M17 6l3 3M15 8l2 2\"/>",
           title: "Endpoint Privilege Management",
-          text: "Restricting admin rights ensures a compromised device cannot infect the whole network.",
+          text: "Restricting administrative privileges helps limit unauthorized access and reduces the risk of lateral movement.",
         },
       ],
     },
@@ -241,7 +228,7 @@ export const endpointSecurity: CyberSolutionPage = {
         tag: "EPP vs. EDR",
         heading: "Endpoint Protection vs.\nEndpoint Detection & Response",
         highlightLast: 4,
-        subhead: "An endpoint protection platform (EPP) stops known threats before they run, while endpoint detection and response (EDR) finds and investigates the attacks that get past it. Most businesses need both.",
+        subhead: "An endpoint protection platform (EPP) helps prevent malware and other threats using signatures, reputation and behavioral analysis. EDR monitors endpoint activity to detect, investigate and respond to threats that bypass preventive controls. Most businesses benefit from both.",
       },
       caption: "Comparison",
       label: "Endpoint detection and response compared with endpoint protection platform",
@@ -374,7 +361,7 @@ export const endpointSecurity: CyberSolutionPage = {
       variant: "devices",
       head: {
         tag: "Endpoint Coverage",
-        heading: "Devices That Fall Under\nEndpoint Security Services",
+        heading: "Devices Covered by Our\nEndpoint Security Services",
         highlightLast: 3,
         subhead: "Enterprise endpoint security solutions must protect all network assets, from a single laptop to thousands of distributed devices.",
       },
@@ -413,7 +400,7 @@ export const endpointSecurity: CyberSolutionPage = {
         tag: "Operational Flow",
         heading: "How Endpoint Protection\nActually Works",
         highlightLast: 2,
-        subhead: "A short walkthrough of how security endpoint solutions actually operate behind the scenes on a device.",
+        subhead: "Here is how endpoint security works on company devices, from agent deployment to centrally enforced policies.",
       },
       items: [
         {
@@ -429,7 +416,7 @@ export const endpointSecurity: CyberSolutionPage = {
         {
           number: "03",
           title: "Threat Detected & Isolated",
-          description: "Automated filters instantly quarantine malware before damage spreads.",
+          description: "Depending on the configured policies, the platform can quarantine malicious files or isolate affected devices to limit the spread of threats.",
         },
         {
           number: "04",
@@ -489,7 +476,7 @@ export const endpointSecurity: CyberSolutionPage = {
         tag: "Why Choose Us",
         heading: "Building Resilient\nEndpoint Architecture",
         highlightLast: 2,
-        subhead: "By partnering with leading endpoint security companies, we deliver security endpoint solutions with the visibility needed to secure your distributed network assets.",
+        subhead: "We work with leading endpoint security vendors to give your IT team visibility into device activity and threats across distributed business environments.",
       },
       items: [
         {
@@ -534,6 +521,7 @@ export const endpointSecurity: CyberSolutionPage = {
       button: {
         text: "Connect with Us",
         href: "#hero-form",
+        hideUrl: true,
       },
       checks: [
         "Assessment Before Any Rollout",
@@ -558,11 +546,13 @@ export const endpointSecurity: CyberSolutionPage = {
         },
         {
           question: "What is the difference between an endpoint security solution and a firewall?",
-          answer: "A firewall filters traffic entering and leaving your network from the outside. Endpoint protection secures the device itself no matter where it connects from, including home Wi-Fi or a coffee shop. Most businesses run both together since a firewall cannot see what happens once a device leaves the office network.",
+          answer: "A firewall filters network traffic between trusted and untrusted networks. Endpoint protection helps secure the device itself, including when it connects from home, a hotel or a public Wi-Fi network. Most businesses use both, because network firewalls can only inspect traffic routed through them, while endpoint agents can monitor activity on the device.",
+          links: [{ text: "firewall", href: "/next-generation-firewall" }],
         },
         {
           question: "What types of devices need endpoint protection?",
           answer: "Endpoint protection services focus on laptops, desktops and the servers running your core applications, including virtual machines. Windows-based point of sale terminals count too since they handle payment data. Smartphones and tablets are usually managed through mobile device management (MDM), which works alongside endpoint security rather than replacing it.",
+          links: [{ text: "mobile device management (MDM)", href: "/device-management-solutions" }],
         },
         {
           question: "Does endpoint security slow down employee devices?",
@@ -622,6 +612,7 @@ export const endpointSecurity: CyberSolutionPage = {
     formId: "hero-form",
     formTitle: "Talk to Security Experts",
     formSub: "Tell us about your devices & an engineer will reach out.",
+    formSubAsParagraph: true, // the line under the form title is a <p>, outside the h3
     select: {
       name: "devices",
       label: "Number of devices",
@@ -629,275 +620,4 @@ export const endpointSecurity: CyberSolutionPage = {
     },
     submit: "Talk to Security Experts",
   },
-  jsonLd: [
-    {
-      "@context": "https://schema.org",
-      "@type": "WebPage",
-      "@id": `${SITE}/endpoint-security#webpage`,
-      url: `${SITE}/endpoint-security`,
-      name: "Endpoint Security Solution Dubai | Endpoint Protection | GS IT",
-      description: "GS IT delivers an advanced endpoint security solution in Dubai: endpoint protection platform, EDR, DLP, patch & privilege management for business devices.",
-      inLanguage: "en",
-      isPartOf: {
-        "@type": "WebSite",
-        "@id": `${SITE}/#website`,
-        url: `${SITE}/`,
-        name: "GS IT",
-        publisher: {
-          "@id": BUSINESS_ID,
-        },
-      },
-      primaryImageOfPage: {
-        "@type": "ImageObject",
-        url: `${SITE}/assets/images/cybersecurity/endpoint-security/endpoint-banner.webp`,
-        width: 1672,
-        height: 941,
-      },
-      breadcrumb: {
-        "@id": `${SITE}/endpoint-security#breadcrumb`,
-      },
-      about: {
-        "@id": `${SITE}/endpoint-security#service`,
-      },
-      mainEntity: {
-        "@id": `${SITE}/endpoint-security#service`,
-      },
-      publisher: {
-        "@id": BUSINESS_ID,
-      },
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "BreadcrumbList",
-      "@id": `${SITE}/endpoint-security#breadcrumb`,
-      itemListElement: [
-        {
-          "@type": "ListItem",
-          position: 1,
-          name: "Home",
-          item: `${SITE}/`,
-        },
-        {
-          "@type": "ListItem",
-          position: 2,
-          name: "Cybersecurity",
-          item: `${SITE}/cyber-security-solutions-dubai`,
-        },
-        {
-          "@type": "ListItem",
-          position: 3,
-          name: "Endpoint Security",
-          item: `${SITE}/endpoint-security`,
-        },
-      ],
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "Service",
-      "@id": `${SITE}/endpoint-security#service`,
-      name: "Endpoint Security Solution in Dubai",
-      serviceType: "Endpoint Protection Service",
-      alternateName: ["Endpoint Security Services", "Endpoint Protection Solutions"],
-      url: `${SITE}/endpoint-security`,
-      description: "Endpoint protection platform (EPP), endpoint detection and response (EDR), vulnerability & patch management, device control, endpoint DLP and endpoint privilege management for laptops, desktops, servers and POS systems.",
-      image: {
-        "@type": "ImageObject",
-        url: `${SITE}/assets/images/cybersecurity/endpoint-security/endpoint-banner.webp`,
-        width: 1672,
-        height: 941,
-      },
-      provider: {
-        "@id": BUSINESS_ID,
-      },
-      areaServed: [
-        {
-          "@type": "City",
-          name: "Dubai",
-        },
-        {
-          "@type": "Country",
-          name: "United Arab Emirates",
-        },
-      ],
-      audience: {
-        "@type": "BusinessAudience",
-        name: "Businesses in Dubai and the UAE",
-      },
-      mainEntityOfPage: {
-        "@id": `${SITE}/endpoint-security#webpage`,
-      },
-      hasOfferCatalog: {
-        "@type": "OfferCatalog",
-        name: "Endpoint security solutions",
-        itemListElement: [
-          {
-            "@type": "Offer",
-            itemOffered: {
-              "@type": "Service",
-              name: "Endpoint Protection Platform (EPP)",
-              description: "Prevents and blocks malware using signature, reputation and behavioral analysis before it can run.",
-            },
-          },
-          {
-            "@type": "Offer",
-            itemOffered: {
-              "@type": "Service",
-              name: "Endpoint Detection & Response (EDR)",
-              description: "Continuous behavioral tracking flags stealthy, deep threats that slip past basic filters.",
-            },
-          },
-          {
-            "@type": "Offer",
-            itemOffered: {
-              "@type": "Service",
-              name: "Vulnerability & Patch Management",
-              description: "Automated update loops close system backdoors before hackers can exploit them.",
-            },
-          },
-          {
-            "@type": "Offer",
-            itemOffered: {
-              "@type": "Service",
-              name: "Device Control & USB Policies",
-              description: "Restricts USB drives and external media so infected storage cannot bypass your network defenses.",
-            },
-          },
-          {
-            "@type": "Offer",
-            itemOffered: {
-              "@type": "Service",
-              name: "Endpoint Data Loss Prevention (DLP)",
-              description: "Stops users from leaking files by blocking unapproved uploads and unsafe copy-pasting.",
-            },
-          },
-          {
-            "@type": "Offer",
-            itemOffered: {
-              "@type": "Service",
-              name: "Endpoint Privilege Management",
-              description: "Restricting admin rights ensures a compromised device cannot infect the whole network.",
-            },
-          },
-        ],
-      },
-      isRelatedTo: [
-        {
-          "@type": "Service",
-          name: "Email Security Solutions in Dubai",
-          url: `${SITE}/email-security`,
-        },
-        {
-          "@type": "Service",
-          name: "Mobile Device Management Services in Dubai",
-          url: `${SITE}/device-management-solutions`,
-        },
-      ],
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "FAQPage",
-      "@id": `${SITE}/endpoint-security#faq`,
-      isPartOf: {
-        "@id": `${SITE}/endpoint-security#webpage`,
-      },
-      mainEntity: [
-        {
-          "@type": "Question",
-          name: "What is endpoint security and why does my business need it?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Endpoint security is the practice of protecting laptops, desktops and servers from malware and unauthorized access. Every device connected to your network is a possible entry point for attackers. Businesses evaluating endpoint security solutions in Dubai typically handle client data or financial records, where a single infected device could trigger a companywide breach.",
-          },
-        },
-        {
-          "@type": "Question",
-          name: "What is the difference between an endpoint security solution and a firewall?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "A firewall filters traffic entering and leaving your network from the outside. Endpoint protection secures the device itself no matter where it connects from, including home Wi-Fi or a coffee shop. Most businesses run both together since a firewall cannot see what happens once a device leaves the office network.",
-          },
-        },
-        {
-          "@type": "Question",
-          name: "What types of devices need endpoint protection?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Endpoint protection services focus on laptops, desktops and the servers running your core applications, including virtual machines. Windows-based point of sale terminals count too since they handle payment data. Smartphones and tablets are usually managed through mobile device management (MDM), which works alongside endpoint security rather than replacing it.",
-          },
-        },
-        {
-          "@type": "Question",
-          name: "Does endpoint security slow down employee devices?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Modern business endpoint security tools run as lightweight background agents built to use minimal memory and processing power. Most employees never notice a difference during normal daily tasks. Occasional scans or updates may cause brief slowdowns, but these can be scheduled to avoid disrupting active work hours.",
-          },
-        },
-        {
-          "@type": "Question",
-          name: "How does endpoint detection and response differ from standard antivirus?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Endpoint detection and response (EDR) continuously records device activity instead of only scanning files on a schedule. This lets security teams spot attacks that use no known virus signature, then trace exactly how the intrusion happened. Standard antivirus simply cannot provide that level of visibility.",
-          },
-        },
-        {
-          "@type": "Question",
-          name: "Can endpoint security services cover remote and personal devices?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Yes for remote laptops. Endpoint protection agents stay active wherever the device connects, so a laptop on home or hotel Wi-Fi keeps the same protection it has in the office. Personal phones are usually handled through mobile device management instead. Coverage is mapped out during the initial assessment before any end point security solutions get applied.",
-          },
-        },
-        {
-          "@type": "Question",
-          name: "What should businesses look for in an endpoint protection platform?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Look for real-time threat detection, centralized management and support for every device type your team actually uses. A strong endpoint protection platform should also include reporting that makes audits straightforward. Most endpoint security companies highlight these same fundamentals, so compare based on fit rather than marketing.",
-          },
-        },
-        {
-          "@type": "Question",
-          name: "How are endpoint security services different from network security?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Network security protects the pathways data travels through, such as routers and internal traffic. Endpoint protection secures the individual devices themselves regardless of which network they use. A device secured this way stays protected on a hotel Wi-Fi network just as it would inside your office. This is the core value proper end point security solutions provide for distributed teams.",
-          },
-        },
-        {
-          "@type": "Question",
-          name: "Do small businesses need enterprise-grade endpoint security services?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Endpoint protection for business use does not always need to match enterprise scale, but small businesses still face the same attack methods larger companies do. Enterprise endpoint security solutions can usually be scaled down to match a smaller device count and budget. Most endpoint security enterprise deployments share the same core controls regardless of company size.",
-          },
-        },
-        {
-          "@type": "Question",
-          name: "How long does it take to roll out endpoint protection across a company?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "A typical rollout takes one to three weeks depending on how many devices are involved and how they are currently managed. Discovery and policy design happen first, so agents get deployed with rules already tuned to your environment, which keeps disruption to daily work to a minimum.",
-          },
-        },
-        {
-          "@type": "Question",
-          name: "What is the difference between EPP and EDR?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "An endpoint protection platform (EPP) prevents and blocks threats using signatures, reputation and behavioral analysis. Endpoint detection and response (EDR) records detailed device activity to spot suspicious behavior, investigate how an attack started and respond by isolating devices. Most businesses use both, often in one product or subscription.",
-          },
-        },
-        {
-          "@type": "Question",
-          name: "Is endpoint security the same as mobile device management (MDM)?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "No. Endpoint security protects the device by preventing, detecting and responding to threats. Mobile device management configures, manages and controls company devices through enrollment, app deployment, security policies and remote wipe. In simple terms, endpoint security protects the device and MDM manages it.",
-          },
-        },
-      ],
-    },
-  ],
 };

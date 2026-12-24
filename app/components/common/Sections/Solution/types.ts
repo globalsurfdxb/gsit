@@ -237,7 +237,7 @@ export type Section =
   // Dark summary card beside "How we deliver" steps
   | (Base & {
       type: "deliver";
-      card: { icon: string; title: string; muted: string; text: string; link?: LinkItem; titleAs?: "h3" | "p" }; // link optional; titleAs: optional card title tag (default h3)
+      card: { icon: string; title: string; muted: string; text: string; link?: LinkItem & { hideUrl?: boolean }; titleAs?: "h3" | "p" }; // link optional (hideUrl: optional, same-page "#…" link as a button, no address on hover); titleAs: optional card title tag (default h3)
       caption: string;
       steps: { icon: string; meta: string; title: string; text: string }[];
     })
@@ -298,7 +298,7 @@ export type Section =
       heading: string;
       highlightLast: number;
       text: string;
-      button: LinkItem;
+      button: LinkItem & { hideUrl?: boolean }; // hideUrl: optional, same-page "#…" target as a button, no address on hover
       checks: string[];
       image?: string; // optional background photo; empty or left off: the shared cybersecurity photo
       mobImage?: string; // optional phone photo; default: image, else the shared phone photo
@@ -308,6 +308,7 @@ export type Section =
       items: { question: string; answer: string; links?: { text: string; href?: string }[] }[];
       left?: number; // questions in the left column (default: half)
       related?: { label: string; links: { text: string; href: string }[] };
+      showAllOnMobile?: boolean; // optional: phones show every question, with no "See All" button (default off)
     })
   // Logo strip beside a label (TrustedBy)
   | { type: "logos"; label: string; logos: { src: string; alt: string; className?: string }[]; small?: boolean; logoClass?: string } // small: shorter logos, centred in their slots; logoClass: own logo height classes
@@ -358,7 +359,7 @@ export type Section =
   // plain: no outer box, larger photo and title (interactive display screen sizes); initial: the tab open on load (default 0)
   | (Base & { type: "typeTabs"; label: string; items: TypeTab[]; plain?: boolean; initial?: number })
   // Bordered cards with an icon beside a title and text (SideIconCards); columns 2 or 3
-  | (Base & { type: "sideCards"; columns?: 2 | 3; compact?: boolean; items: IconItem[] })
+  | (Base & { type: "sideCards"; columns?: 2 | 3; compact?: boolean; stackOnPhone?: boolean; items: IconItem[] }) // stackOnPhone: optional, icon above the title and text up to 430px
   // Numbered rows: title, why it matters and a "points to" pill (FactorRows)
   | (Base & { type: "factorRows"; items: { title: string; text: string; fit: string }[] })
   // Layer cards with a tag and depth bars, over a navy panel with zone pills beside a light panel (LayerCards)
@@ -439,6 +440,7 @@ export interface CyberSolutionPage {
     formId: string;
     formTitle: string;
     formSub: string;
+    formSubAsParagraph?: boolean; // optional: formSub as a <p> under the form title instead of inside its <h3> (default off)
     select?: { name: string; label: string; options: (string | { label: string; value: string })[]; empty?: string }; // empty: blank first option, e.g. "Select an option"; leave off for a form without one (call center)
     engineer?: string; // who replies, in the line under the button (default "security engineer"), e.g. "network engineer"
     submit: string;

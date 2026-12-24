@@ -4,7 +4,20 @@ import { CAP, CARD_T, IconChip } from "./ui";
 // Bordered cards with an icon chip beside the title and text (web hosting "What's included" and "Pricing factors").
 // columns 3: one, two from 768px, three from 1280px (border tints on hover); columns 2: one, two from 768px, roomier.
 // compact (interactive display use cases): no border, smaller padding and a plain 16px title; three to a row from 768px.
-export default function SideIconCards({ items, columns = 3, compact, className = "mt-52" }: { items: IconItem[]; columns?: 2 | 3; compact?: boolean; className?: string }) {
+// stackOnPhone (optional, default off): up to 430px the icon sits above the title and text.
+export default function SideIconCards({
+  items,
+  columns = 3,
+  compact,
+  stackOnPhone = false,
+  className = "mt-52",
+}: {
+  items: IconItem[];
+  columns?: 2 | 3;
+  compact?: boolean;
+  stackOnPhone?: boolean;
+  className?: string;
+}) {
   const three = columns === 3;
   if (compact)
     return (
@@ -25,7 +38,7 @@ export default function SideIconCards({ items, columns = 3, compact, className =
       {items.map((c) => (
         <article
           key={c.title}
-          className={`flex min-w-0 items-start gap-[18px] rounded-2xl border border-[#efefef] bg-[#fcfcfc] ${
+          className={`flex min-w-0 items-start gap-[18px] ${stackOnPhone ? "max-[430px]:flex-col max-[430px]:gap-4" : ""} rounded-2xl border border-[#efefef] bg-[#fcfcfc] ${
             three ? "p-6 transition-[border-color,box-shadow] duration-300 hover:border-[#c7d9fb] hover:shadow-[0_12px_30px_-16px_rgba(17,74,159,.2)]" : "p-7"
           }`}
         >

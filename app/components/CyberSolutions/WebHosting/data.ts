@@ -1,20 +1,14 @@
 // Generated word for word from the design handoff (web-hosting.html, 21 Dec 2026), on the shared solution-page sections.
+// Page content only: meta, OG/Twitter and schema are in ./seo.ts, joined by app/(user)/web-hosting/page.tsx.
 import type { CyberSolutionPage } from "../types";
-import { SITE } from "@/app/components/common/site";
-import { contactData, portfolioData, portfolioFormatted } from "@/app/components/common/data";
-import { CONTACTS, ROBOTS, SITE_NAME } from "../shared/it-infrastructure-shared";
+import { portfolioData, portfolioFormatted } from "@/app/components/common/data";
+import { CONTACTS } from "../shared/it-infrastructure-shared";
 
 const SLUG = "web-hosting";
 const FORM = "#hosting-enquiry";
 const IMG = "/assets/images/web-hosting";
 const HERO = `${IMG}/web-hosting-hero.webp`;
 const CLOUD_AI = "/cloud-and-ai-solutions";
-
-const TITLE = "Web Hosting in Dubai | Managed, Cloud & VPS Hosting | GS IT";
-const DESCRIPTION =
-  "Managed web hosting in Dubai and across the UAE. GS IT plans, migrates and supports shared, VPS, dedicated and cloud hosting for business websites.";
-const OG_TITLE = "Web Hosting in Dubai | GS IT";
-const OG_DESCRIPTION = "Fast, protected hosting for business websites, with migration and ongoing support from GS IT engineers in the UAE.";
 
 // Icons from the design (inner markup of 24×24 outline SVGs)
 const I = {
@@ -32,24 +26,8 @@ const I = {
   redirect: '<path d="M4 7h16M4 12h10M4 17h7"/><path d="m16 15 2 2 4-4"/>',
 };
 
-export const webHosting: CyberSolutionPage = {
+export const data: Omit<CyberSolutionPage, "seo" | "jsonLd"> = {
   slug: SLUG,
-  seo: {
-    title: TITLE,
-    description: DESCRIPTION,
-    robots: ROBOTS,
-    ogSiteName: SITE_NAME,
-    ogLocale: "en_AE",
-    ogTitle: OG_TITLE,
-    ogDescription: OG_DESCRIPTION,
-    image: HERO, // share image: no mobile banner, so the desktop banner
-    imageWidth: 1926,
-    imageHeight: 817,
-    imageType: "image/webp",
-    imageAlt: "IT engineer reviewing website server performance in a Dubai office, for GS IT web hosting",
-    twitterTitle: OG_TITLE,
-    twitterDescription: OG_DESCRIPTION,
-  },
   hero: {
     crumbs: [{ label: "Home", href: "/" }, { label: "Cloud & AI", href: CLOUD_AI }, { label: "Web Hosting" }],
     tag: "Business website hosting · Dubai & UAE · Since 2013",
@@ -82,7 +60,7 @@ export const webHosting: CyberSolutionPage = {
         tag: "Hosting types",
         heading: "Match the Server\nto the Site",
         highlightLast: 3,
-        subhead: "Our website hosting solutions vary in server resources, administrator access and monthly cost. Each type suits a different size of website.",
+        subhead: "Our website hosting solutions vary in server resources, administrator access and monthly cost. Each type suits a different size of website, and both Windows and Linux environments are supported.",
       },
       label: "Hosting types",
       items: [
@@ -294,6 +272,7 @@ export const webHosting: CyberSolutionPage = {
         subhead: "Pricing for web hosting in Dubai depends on a few planning decisions. Knowing them early makes budgeting easier.",
       },
       columns: 2,
+      stackOnPhone: true, // up to 430px: icon above the title and text
       items: [
         {
           icon: I.server,
@@ -336,7 +315,7 @@ export const webHosting: CyberSolutionPage = {
           "GS IT has supported UAE businesses since 2013. As a web hosting company in Dubai that also manages networks, we can tell whether a slow site comes from the server, the code or the connection.",
       },
       metrics: [
-        { value: `${portfolioData.employees}+`, text: "Engineers covering cloud platforms, networking and cybersecurity." },
+        { value: `${portfolioData.employees}+`, text: "IT specialists covering cloud platforms, networking and cybersecurity." },
         { value: `${portfolioFormatted.clients}+`, text: "Public and private sector clients supported across the Emirates." },
         { value: "98%", text: "Client retention, earned through support that continues after launch." },
         { value: "10 min", text: "Remote response on critical issues for clients with an AMC." },
@@ -358,6 +337,7 @@ export const webHosting: CyberSolutionPage = {
         contact: true,
       },
       left: 5,
+      showAllOnMobile: true, // all 10 questions on phones, no "See All" button
       items: [
         {
           question: "What is web hosting, and what does a managed service add?",
@@ -373,6 +353,7 @@ export const webHosting: CyberSolutionPage = {
           question: "Can our website be hosted on servers located in the UAE?",
           answer:
             "Yes, UAE web hosting is available through cloud regions inside the country, which keeps customer data local and shortens load times for visitors in the region. We confirm the region during setup and record it in your hosting documentation.",
+          links: [{ text: "cloud regions", href: CLOUD_AI }],
         },
         {
           question: "Do you offer free web hosting?",
@@ -383,6 +364,7 @@ export const webHosting: CyberSolutionPage = {
           question: "Does web hosting include business email?",
           answer:
             "Yes, our web hosting service can include mailboxes on your own domain, which is often enough for smaller teams. If you already use a dedicated email platform, you can keep it. In that case, we add the DNS records that link it to your domain.",
+          links: [{ text: "dedicated email platform", href: "/microsoft-365" }],
         },
         {
           question: "Can you host a website that another agency built?",
@@ -393,6 +375,7 @@ export const webHosting: CyberSolutionPage = {
           question: "How often are backups taken on enterprise web hosting plans?",
           answer:
             "Enterprise plans can run backups several times a day, which suits online stores and portals where orders or records change constantly. Most company websites need only one backup a day. We agree on the retention period with you during setup. Backup copies are held on storage separate from the live server.",
+          links: [{ text: "Backup copies", href: "/backup-as-a-service" }],
         },
         {
           question: "What happens if our website gets a sudden surge in visitors?",
@@ -437,51 +420,4 @@ export const webHosting: CyberSolutionPage = {
     engineer: "hosting engineer",
     submit: "Request assessment",
   },
-  jsonLd: [
-    {
-      "@context": "https://schema.org",
-      "@type": "Service",
-      name: "Web Hosting",
-      serviceType: "Managed web hosting: shared, VPS, dedicated and cloud hosting",
-      description: "Business web hosting planned, migrated and managed by GS IT for organizations across the UAE.",
-      provider: {
-        "@type": "Organization",
-        name: "GS IT",
-        url: SITE,
-        telephone: contactData.phoneTel,
-        email: contactData.email,
-        address: {
-          "@type": "PostalAddress",
-          streetAddress: "SIT Tower, Dubai Silicon Oasis",
-          postOfficeBoxNumber: "13653",
-          addressLocality: "Dubai",
-          addressCountry: "AE",
-        },
-      },
-      areaServed: { "@type": "Country", name: "United Arab Emirates" },
-      url: `${SITE}/${SLUG}`,
-      hasOfferCatalog: {
-        "@type": "OfferCatalog",
-        name: "Hosting types",
-        itemListElement: ["Shared Hosting", "VPS Hosting", "Dedicated Servers", "Cloud Hosting"].map((name) => ({
-          "@type": "Offer",
-          itemOffered: { "@type": "Service", name },
-        })),
-      },
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "BreadcrumbList",
-      itemListElement: [
-        { "@type": "ListItem", position: 1, name: "Home", item: `${SITE}/` },
-        { "@type": "ListItem", position: 2, name: "Cloud & AI", item: `${SITE}${CLOUD_AI}` },
-        { "@type": "ListItem", position: 3, name: "Web Hosting", item: `${SITE}/${SLUG}` },
-      ],
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "FAQPage",
-      mainEntity: [], // rebuilt from the visible FAQ by solutionJsonLd
-    },
-  ],
 };
