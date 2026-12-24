@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Index from "@/app/components/CctvSolutions/Index";
-import data from "@/app/components/CctvSolutions/data.json";
+import data from "@/app/components/CctvSolutions/data";
 import { SITE, canonicalUrl } from "@/app/components/common/site";
 import { bannerShareImage } from "@/app/components/common/bannerShareImage";
 import { businessRef } from "@/app/components/common/businessSchema";

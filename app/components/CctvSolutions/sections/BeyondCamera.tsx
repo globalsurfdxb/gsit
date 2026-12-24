@@ -1,4 +1,4 @@
-import Image from "next/image";
+import LogoSlider from "@/app/components/common/LogoSlider";
 import SectionHeader from "@/app/components/common/Heading/SectionHeader";
 import IconFeatures, { type IconFeature } from "./IconFeatures";
 
@@ -14,7 +14,7 @@ export interface BeyondCameraData {
   subhead: string;
   features: IconFeature[];
   aiAddons: { title: string; items: TitledItem[]; note: string };
-  // `logo` is optional: without it the brand name is shown as text
+  // Logos rotate in the shared LogoSlider (as in Trusted By); a partner without a `logo` is left out
   partners: { title: string; items: { name: string; logo?: string }[] };
   platform: { title: string; items: TitledItem[]; note: string };
 }
@@ -54,17 +54,15 @@ export default function BeyondCamera({ data }: { data: BeyondCameraData }) {
         {/* Technology partners */}
         <div className="mt-10 border-b border-[#D3D3D3] pb-8 lg:mt-14 lg:pb-10">
           <h3 className={subTitle}>{partners.title}</h3>
-          <ul className="mt-6 grid grid-cols-3 items-center gap-6 md:grid-cols-6 lg:mt-8">
-            {partners.items.map((p) => (
-              <li key={p.name} className="flex h-10 items-center justify-center">
-                {p.logo ? (
-                  <Image src={p.logo} alt={p.name} width={140} height={40} className="h-10 w-auto object-contain lg:h-14" />
-                ) : (
-                  <span className="text-24 font-semibold tracking-[-3%] text-[#333]">{p.name}</span>
-                )}
-              </li>
-            ))}
-          </ul>
+          {/* Same rotating logo strip as Trusted By: a few logos at a time, one slot fading to the next logo */}
+          <div className="mt-6 lg:mt-8">
+            <LogoSlider
+              partnersData={partners.items.filter((p) => p.logo).map((p) => ({ src: p.logo!, alt: p.name }))}
+              slidecount={5}
+              // Every logo in the same 270:73 box, scaled to fit (the logo files share that canvas)
+              imgheight="h-11 w-[163px] lg:h-[62px] lg:w-[229px] object-contain mx-auto"
+            />
+          </div>
         </div>
 
         {/* How we choose your platform */}
