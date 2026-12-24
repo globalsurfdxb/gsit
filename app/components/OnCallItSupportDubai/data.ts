@@ -1,22 +1,10 @@
 // Generated word for word from the design handoff (ai-41-ganesh-gsit-managed-it-handoff/pages/on-call-it-support-dubai.html).
-import type { ManagedItPage } from "@/app/components/ManagedIt/types";
-import { SITE, CANONICAL_SITE } from "@/app/components/common/site";
+import type { ManagedItContent } from "@/app/components/ManagedIt/types";
 import { FOUNDED_YEAR, portfolioData, portfolioFormatted } from "@/app/components/common/data";
-import { businessRef } from "@/app/components/common/businessSchema";
 
 const IMG = "/assets/images/on-call-it-support";
-const PAGE_URL = `${CANONICAL_SITE}/oncall-it-support-dubai`;
-const ROBOTS = "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1";
-const TITLE = "On-Call IT Support in Dubai | 24/7 & One-Time IT Help | GS IT";
-const DESCRIPTION =
-  "Get 24/7 on-call IT support in Dubai from GS IT. Resolve urgent technical issues with expert assistance whenever your business needs it.";
-// Share text and image alt from the SEO handoff (OG and Twitter use the same)
-const SHARE_TITLE = "Need an IT Engineer Now? On-Call IT Support in Dubai";
-const SHARE_DESCRIPTION =
-  "Raise a request any time, see the cost before work starts and pay only for the fix. GS IT engineers cover devices, network, email and security.";
-// One alt for the hero on every screen, the share image and the schema image (the same photo, cropped for phones)
+// One alt for the hero on every screen; seo.ts uses it for the share image and the schema image too
 const HERO_ALT = "Smiling IT support engineer taking a call on a headset at his computer";
-const SHARE_ALT = HERO_ALT;
 // Desktop hero and schema image (WebP: the JPG was over 1 MB)
 const HERO_IMAGE = { src: `${IMG}/oncall-it-support-dubai-hero.webp`, width: 2784, height: 1148 };
 // Phone hero photo: also the OG and Twitter share image (size read from the file)
@@ -30,28 +18,15 @@ const G = {
   red: "linear-gradient(179.93deg, rgba(230, 62, 49, 0.1) 0.06%, rgba(255, 255, 255, 0.1) 110.4%)",
 };
 
-export const onCallItSupport: ManagedItPage = {
+// Page content. Head tags and JSON-LD are in ./seo.ts.
+export const onCallItSupport: ManagedItContent = {
   slug: "oncall-it-support-dubai",
-  seo: {
-    title: TITLE,
-    description: DESCRIPTION,
-    robots: ROBOTS,
-    ogTitle: SHARE_TITLE,
-    ogDescription: SHARE_DESCRIPTION,
-    image: MOBILE_HERO_IMAGE.src,
-    imageType: "image/webp",
-    imageWidth: MOBILE_HERO_IMAGE.width,
-    imageHeight: MOBILE_HERO_IMAGE.height,
-    imageAlt: SHARE_ALT,
-    twitterTitle: SHARE_TITLE,
-    twitterDescription: SHARE_DESCRIPTION,
-  },
   hero: {
     tag: `On-Call IT Support · Dubai & UAE · Since ${FOUNDED_YEAR}`,
-    heading: "On-Call & 24/7\nIT Support in Dubai",
+    heading: "On-Call \nIT Support in Dubai",
     highlightLast: 4,
     description:
-      "GS IT provides on-call IT support to businesses across the UAE. You can raise an issue any time, day or night, and an engineer will assess it and confirm the scope and cost with you before starting the fix.",
+      "GS IT provides on-call IT support to businesses across the UAE. Raise an issue when something stops working, and an engineer will assess it and confirm the scope and cost with you before starting the fix.",
     buttons: [
       {
         text: "Connect with us",
@@ -71,7 +46,7 @@ export const onCallItSupport: ManagedItPage = {
         value: `${portfolioData.years}+ Years`,
         desc: "Serving businesses across the UAE",
       },
-      { value: "24/7", desc: "Requests accepted day or night" },
+      { value: "100+", desc: "Certified engineers" },
       { value: "Per Request", desc: "Billed per approved request" },
       { value: "Multi-Domain", desc: "IT, network, security, AV and ELV" },
     ],
@@ -733,7 +708,7 @@ export const onCallItSupport: ManagedItPage = {
         {
           question: "Do you offer 24/7 IT support in Dubai?",
           answer:
-            "Yes. On-call support is available 24/7, including weekends and UAE public holidays. Work outside business hours is charged at a separate rate, which is shared with you for approval before the engineer starts.",
+            "On-call support is not a 24/7 service. Requests are handled Monday to Friday, 8:30am to 5:30pm. After-hours help can be arranged on request, subject to engineer availability, at a separate rate you approve first. If you need guaranteed cover, support hours and response times can be agreed in an IT AMC.",
         },
         {
           question: "How much does on-call IT support cost?",
@@ -867,120 +842,6 @@ export const onCallItSupport: ManagedItPage = {
           },
         ],
       },
-    },
-  ],
-  // Schema from the SEO handoff: WebSite, WebPage, Service and FAQPage (ProfessionalService comes from the shared layout).
-  // Page IDs and links on the live domain; image files on SITE. The FAQPage answers are rebuilt from the visible FAQ (managedItJsonLd).
-  jsonLd: [
-    {
-      "@context": "https://schema.org",
-      "@type": "WebSite",
-      "@id": `${CANONICAL_SITE}/#website`,
-      url: `${CANONICAL_SITE}/`,
-      name: "GS IT",
-      inLanguage: "en",
-      publisher: businessRef,
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "WebPage",
-      "@id": `${PAGE_URL}#webpage`,
-      url: PAGE_URL,
-      name: TITLE,
-      description:
-        "On-call IT support in Dubai for one-time and 24/7 IT issues. Pay per request, approve the cost first, and get fixes for devices, network, email and security.",
-      inLanguage: "en",
-      isPartOf: { "@id": `${CANONICAL_SITE}/#website` },
-      publisher: businessRef,
-      about: { "@id": `${PAGE_URL}#service` },
-      mainEntity: { "@id": `${PAGE_URL}#service` },
-      breadcrumb: { "@id": `${PAGE_URL}#breadcrumb` },
-      primaryImageOfPage: {
-        "@type": "ImageObject",
-        "@id": `${PAGE_URL}#primaryimage`,
-        url: `${SITE}${HERO_IMAGE.src}`,
-        contentUrl: `${SITE}${HERO_IMAGE.src}`,
-        width: HERO_IMAGE.width,
-        height: HERO_IMAGE.height,
-        caption: HERO_ALT,
-      },
-    },
-    // Hidden for now with every page's breadcrumb schema (schemaFilter)
-    {
-      "@context": "https://schema.org",
-      "@type": "BreadcrumbList",
-      "@id": `${PAGE_URL}#breadcrumb`,
-      itemListElement: [
-        {
-          "@type": "ListItem",
-          position: 1,
-          name: "Home",
-          item: `${CANONICAL_SITE}/`,
-        },
-        {
-          "@type": "ListItem",
-          position: 2,
-          name: "Managed IT Services",
-          item: `${CANONICAL_SITE}/managed-it-services-dubai`,
-        },
-        {
-          "@type": "ListItem",
-          position: 3,
-          name: "On-Call & 24/7 IT Support",
-          item: PAGE_URL,
-        },
-      ],
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "Service",
-      "@id": `${PAGE_URL}#service`,
-      name: "On-Call & 24/7 IT Support in Dubai",
-      serviceType: [
-        "On-call IT support",
-        "24/7 IT support",
-        "Emergency IT support",
-        "Pay-per-request IT support",
-      ],
-      description:
-        "Pay-per-request IT support in Dubai, available 24/7. GS IT engineers triage each request, agree scope and cost before work starts, and resolve faults across devices, networks, servers, email, security and meeting rooms.",
-      url: PAGE_URL,
-      image: { "@id": `${PAGE_URL}#primaryimage` },
-      mainEntityOfPage: { "@id": `${PAGE_URL}#webpage` },
-      provider: businessRef,
-      areaServed: [
-        { "@type": "City", name: "Dubai" },
-        { "@type": "Country", name: "United Arab Emirates" },
-      ],
-      audience: {
-        "@type": "BusinessAudience",
-        audienceType:
-          "Small offices without IT staff, companies with a lone IT lead, retail and F&B outlets, clinics, warehouses and late-trading businesses",
-      },
-      isRelatedTo: [
-        {
-          "@type": "Service",
-          name: "IT AMC Services",
-          url: `${CANONICAL_SITE}/it-amc-dubai`,
-        },
-        {
-          "@type": "Service",
-          name: "Resident and On-Site Engineers",
-          url: `${CANONICAL_SITE}/resident-it-engineer-amc`,
-        },
-        {
-          "@type": "Service",
-          name: "Managed IT Services",
-          url: `${CANONICAL_SITE}/managed-it-services-dubai`,
-        },
-      ],
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "FAQPage",
-      "@id": `${PAGE_URL}#faq`,
-      isPartOf: { "@id": `${PAGE_URL}#webpage` },
-      mainEntity: [], // filled from the visible FAQ
     },
   ],
 };

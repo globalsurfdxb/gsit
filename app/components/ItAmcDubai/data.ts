@@ -1463,12 +1463,12 @@ export const coverageModelsData = {
     },
     {
       id: "demand-support",
-      href: "/oncall-it-support-dubai",
+      href: "/24-7-it-monitoring-noc-dubai",
       cue: "Learn more",
-      tag: "PAY PER INCIDENT",
-      title: "Demand & Issue-Based Support",
+      tag: "PROACTIVE MONITORING",
+      title: "24/7 IT Monitoring & NOC",
       description:
-        "Pay only when you need support. On-call assistance is billed per incident or visit, with no contract commitment.",
+        "Our in-house NOC watches your network, servers, cloud and backups, and fixes most issues remotely. Take it standalone or with your AMC.",
     },
     {
       id: "resident-engineer",
@@ -1694,7 +1694,7 @@ export const pricingPlansData = {
   bottomBanner: {
     title: "Not sure which plan fits your business?",
     description:
-      "Tell us your team size and we'll scope a clear monthly cost for free, with no commitment and a reply within 30 minutes.",
+      "Tell us your team size and we'll scope a clear monthly cost for free, with no commitment and a reply within one business day.",
     buttonText: "Get a consultation",
     buttonHref: "#get-a-quote",
   },

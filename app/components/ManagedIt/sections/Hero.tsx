@@ -1,11 +1,11 @@
 import BannerMain from "@/app/components/common/Banner/BannerMain";
 import TrustedBy from "@/app/components/common/TrustedBy";
-import type { ManagedItPage } from "../types";
+import type { ManagedItContent } from "../types";
 
 const ARROW = "/assets/images/icons/fullarrow.svg";
 
 // Page banner over the hero photo, then the client logo strip
-export default function Hero({ page }: { page: ManagedItPage }) {
+export default function Hero({ page }: { page: ManagedItContent }) {
   const h = page.hero;
   return (
     <>

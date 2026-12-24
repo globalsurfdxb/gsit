@@ -61,7 +61,7 @@ export const SectionHeaderData = {
   {
     group: "Support & Maintenance",
     icon: "Headset",
-    title: "On-Call & 24/7 IT Support",
+    title: "On-Call IT Support",
     description: "Our engineers resolve urgent IT issues through on-call support or 24/7 coverage.",
     href: "/oncall-it-support-dubai",
     featured: false,
