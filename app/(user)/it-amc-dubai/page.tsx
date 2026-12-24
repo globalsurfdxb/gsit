@@ -68,7 +68,7 @@ const jsonLd = {
                 itemListElement: [
                     ["Comprehensive AMC", "Full coverage including hardware, software, labor, and parts, with one flat monthly cost and zero surprise bills."],
                     ["Non-Comprehensive AMC", "Covers labor and preventive maintenance, while parts and hardware are replaced at cost, ideal for newer environments."],
-                    ["Demand / Issue Based Support", "Pay only when you need support, with no contract commitment, and on call assistance billed per incident or visit."],
+                    ["24/7 IT Monitoring & NOC", "Our in-house NOC watches your network, servers, cloud and backups, and fixes most issues remotely. Take it standalone or with your AMC."],
                     ["Resident Engineer AMC", "A dedicated GS IT engineer is stationed at your premises full time, giving your own IT department without the hiring cost."],
                     ["Remote Only Support", "Reliable off-site technical assistance with expert IT engineers available around the clock for support."],
                     ["Structured Handover", "Already under AMC elsewhere? Upgrade to GS IT in 3 days with no service gaps. Learn more."],
