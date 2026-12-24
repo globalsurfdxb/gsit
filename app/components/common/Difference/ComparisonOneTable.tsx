@@ -33,6 +33,7 @@ cta?: {
 
   theme?: "light" | "dark";  
   gridclass?:string;
+  headerAs?: "h3" | "p"; // tag of the two column labels (default h3); same look either way
 }
 
 const THEME_CLASSES = {
@@ -57,7 +58,8 @@ export default function ComparisonOneTable({
   headers,
   cta,
   theme = "light",
-  gridclass="grid-cols-2 xl:grid-cols-[528px_auto]"
+  gridclass="grid-cols-2 xl:grid-cols-[528px_auto]",
+  headerAs: HeaderTag = "h3",
 }: ComparisonTableProps) {
   const t = THEME_CLASSES[theme];
 
@@ -65,9 +67,9 @@ export default function ComparisonOneTable({
   // three desktop columns (scenario / without / with).
   const rowRefs = useRef<HTMLDivElement[][]>(data.map(() => []));
 
-  // Refs to the 3 desktop header <h3> elements — equalized the same way,
+  // Refs to the header label elements (h3, or p with headerAs) — equalized the same way,
   // as their own separate "row 0".
-  const headerRefs = useRef<HTMLHeadingElement[]>([]);
+  const headerRefs = useRef<HTMLElement[]>([]);
 
   const setRowRef = (rowIndex: number) => (el: HTMLDivElement | null) => {
     if (!el) return;
@@ -77,7 +79,7 @@ export default function ComparisonOneTable({
     }
   };
 
-  const setHeaderRef = (el: HTMLHeadingElement | null) => {
+  const setHeaderRef = (el: HTMLElement | null) => {
     if (!el) return;
     if (!headerRefs.current.includes(el)) {
       headerRefs.current.push(el);
@@ -128,9 +130,9 @@ export default function ComparisonOneTable({
       {/* ── Mobile: fixed Scenario column + Swiper for Without/With ── */}
       <div className="flex md:hidden gap-x-2">
         <div className="shrink-0 w-[150px] sm:w-[200px]  ">
-          <h3 ref={setHeaderRef} className=" text-[16px] lg:text-27  leading-[1.75] lg:leading-[1.2967] tracking-[-3%]    text-paragraph  md:font-medium md:mb-6 ps-2 pt-5 pb-5 md:px-4 md:py-6">
+          <HeaderTag ref={setHeaderRef} className=" text-[16px] lg:text-27  leading-[1.75] lg:leading-[1.2967] tracking-[-3%]    text-paragraph  md:font-medium md:mb-6 ps-2 pt-5 pb-5 md:px-4 md:py-6">
             {headers.scenario}
-          </h3>
+          </HeaderTag>
           <hr className="mx-2   border-[#D3D3D3]" />
           <div className="divide-y divide-[#D3D3D3]">
             {data.map((row, i) => (
@@ -157,9 +159,9 @@ export default function ComparisonOneTable({
           >
             <SwiperSlide>
               <div className={`relative rounded-2xl ${t.panelBg}`}>
-                <h3 ref={setHeaderRef} className={`text-[16px] lg:text-27  leading-[1.75] lg:leading-[1.2967] tracking-[-3%] ${t.headerText}  md:font-medium  md:mb-6 ps-2 md:px-5 pt-5 pb-5 md:pb-0`}>
+                <HeaderTag ref={setHeaderRef} className={`text-[16px] lg:text-27  leading-[1.75] lg:leading-[1.2967] tracking-[-3%] ${t.headerText}  md:font-medium  md:mb-6 ps-2 md:px-5 pt-5 pb-5 md:pb-0`}>
                   {headers.with}
-                </h3>{" "}
+                </HeaderTag>{" "}
                 <hr className={`mx-2 ${t.border}`} />
                 <div className={`divide-y ${t.divider}`}>
                   {data.map((row, i) => (
@@ -179,12 +181,12 @@ export default function ComparisonOneTable({
       {/* ── Desktop: original fixed 3-column grid, headers + rows equalized via JS ── */}
       <div className={`${gridclass} hidden md:grid  gap-x-4 3xl:gap-x-7.5`}>
         <div className="px-6">
-          <h3
+          <HeaderTag
             ref={setHeaderRef}
             className="text-[16px] lg:text-27 leading-[1.75] lg:leading-[1.2967] tracking-[-3%] text-paragraph md:font-medium px-4 py-6 flex items-start border-b border-[#D3D3D3]"
           >
             {headers.scenario}
-          </h3>
+          </HeaderTag>
           <div className="divide-y divide-[#D3D3D3]">
             {data.map((row, i) => (
               <div
@@ -200,12 +202,12 @@ export default function ComparisonOneTable({
         </div>
 
         <div className={`relative rounded-2xl ${t.panelBg}`}>
-          <h3
+          <HeaderTag
             ref={setHeaderRef}
             className={`text-[16px] lg:text-27 leading-[1.75] lg:leading-[1.2967] tracking-[-3%] md:font-medium ${t.headerText} px-4 py-6 flex items-start border-b ${t.border}`}
           >
             {headers.with}
-          </h3>
+          </HeaderTag>
           <div className={`divide-y ${t.divider}`}>
             {data.map((row, i) => (
               <div
