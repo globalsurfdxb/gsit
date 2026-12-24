@@ -9,6 +9,7 @@ import type { ProcessOutputsData } from "@/app/components/AvConsultingDesign/Sec
 import type { WhyCertifiedData } from "@/app/components/AvConsultingDesign/Sections/WhyCertified";
 
 // Professional audio & PA systems page (/professional-audio-pa-systems)
+// Visible page content only. Head tags and JSON-LD live in ./seo.ts
 
 const years = portfolioData.years;
 const clients = portfolioData.clients;
@@ -24,14 +25,6 @@ const space = (title: string, text: string, pick: string) => ({
   text,
   href: enquiryHref("new", { src: `Space: ${title}`, fields: { space_type: pick } }),
 });
-
-export const seo = {
-  title: "Professional Audio & PA Systems in Dubai | GS IT",
-  description:
-    "Professional audio and PA systems in Dubai. GS IT designs, installs and tunes paging, background music, hall sound and meeting room audio for buildings.",
-  url: "https://www.gs-it.ae/professional-audio-pa-systems",
-  image: BANNER,
-};
 
 export const bannerData: BannerData = {
   tag: "Pro Audio & Public Address · Dubai, UAE · Since 2013",
@@ -163,15 +156,14 @@ export const includedData: FactorGroupsData = {
   logos: {
     strong: "Audio Brands We Design & Install With.",
     text: "We choose PA equipment from the range that suits each space and works with anything already installed.",
-    // Shure and Sennheiser link to their partner pages once those pages are live
     brands: [
       { name: "JBL", logo: "/assets/images/partners/jbl-by-harman.webp", href: "/jbl-partner-dubai" },
       { name: "Bose Professional", logo: "/assets/images/partners/bose.svg", href: "/bose-professional-partner-dubai" },
       { name: "QSC & Q-SYS", logo: "/assets/images/partners/q-sys.webp", href: "/qsc-partner-dubai" },
       { name: "Yamaha", logo: "/assets/images/partners/yamaha.svg", href: "/yamaha-audio-partner-dubai" },
       { name: "Biamp", logo: "/assets/images/partners/biamp.webp", href: "/biamp-partner-dubai" },
-      { name: "Shure", logo: "/assets/images/partners/shure.svg" },
-      { name: "Sennheiser", logo: "/assets/images/partners/sennheiser.svg" },
+      { name: "Shure", logo: "/assets/images/partners/shure.svg", href: "/shure-partner-dubai" },
+      { name: "Sennheiser", logo: "/assets/images/partners/sennheiser.svg", href: "/sennheiser-partner-dubai" },
     ],
   },
   note: {
@@ -215,6 +207,7 @@ export const flowData: ControlFlowData = {
       "Subwoofers for Music",
       "Weather-Rated Outdoor Speakers",
     ],
+    text: "Speaker selection may include surface-mounted, pendant, point-source, powered or weather-rated landscape speakers, chosen to suit the acoustics, coverage and intended use of each space.",
   },
   band: {
     strong: "Control & network layer.",
@@ -387,7 +380,8 @@ export const faqData = {
     {
       question: "Can announcements be made from our phone system?",
       answer:
-        "Yes, staff can page through the PA system from a desk phone when your IP phone platform supports SIP paging. Most current audio processors accept these calls directly, and we confirm compatibility with your phone system during design.",
+        "Yes, staff can page through a PA system from a desk phone when the IP phone platform and paging equipment support SIP paging. Depending on the selected audio processor, a compatible SIP interface or gateway may be needed. We confirm compatibility with your phone system during design.",
+      links: [{ text: "IP phone platform", href: "/ip-telephone-solutions-dubai" }],
     },
     {
       question: "Do you supply a PA system for band performances and live events?",
@@ -403,6 +397,7 @@ export const faqData = {
       question: "What is Dante, and do we need it?",
       answer:
         "Dante is a protocol that carries audio over a standard computer network, and it is most useful when a system spans several rooms or floors. Sources and zones can then be added through the network with fewer dedicated cable runs. For a small single-zone setup, conventional audio cabling usually works well.",
+      links: [{ text: "conventional audio cabling", href: "/audio-video-cabling" }],
     },
     {
       question: "How long does professional sound system installation take?",
