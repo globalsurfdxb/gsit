@@ -5,10 +5,11 @@ import { fillPortfolio } from "@/app/components/common/fillPortfolio";
 import { clientLogos } from "@/app/components/CctvAmc/data";
 import { EnvSectionView } from "./Sections";
 import ConsultCta from "./ConsultCta";
-import type { EnvPageData } from "./types";
+import type { EnvPageContent } from "./types";
 
-// CCTV environment page (split-hero template from the CCTV handoff): hero, clients, the page's sections in order, FAQs, consultation form
-const Index = ({ data: raw }: { data: EnvPageData }) => {
+// CCTV environment page (split-hero template from the CCTV handoff): hero, clients, the page's sections in order, FAQs, consultation form.
+// Takes the visible content only (it never reads seo or service), so pages with or without their own SEO file both fit.
+const Index = ({ data: raw }: { data: EnvPageContent }) => {
   const data = fillPortfolio(raw); // {phone}, {phone_href}, {years} tokens
   const logos = Array.isArray(data.clients) ? clientLogos.filter((l) => (data.clients as string[]).includes(l.alt)) : clientLogos;
   return (

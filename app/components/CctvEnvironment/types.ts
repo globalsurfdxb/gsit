@@ -299,3 +299,6 @@ export interface EnvPageData {
   faq: { tag: string; heading: string; highlightLast: number; subhead: string; contact?: boolean; faqData: { question: string; answer: string; links?: { text: string; href?: string }[] }[] };
   consult: ConsultData;
 }
+
+// Visible page content only: for a page whose SEO (seo and service) lives in its own file under ../seo/ (AGENTS.md "SEO files: one per page")
+export type EnvPageContent = Omit<EnvPageData, "seo" | "service">;
