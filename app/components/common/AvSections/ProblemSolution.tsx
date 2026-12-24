@@ -17,7 +17,7 @@ export interface ProblemsDataType {
   problemLabel: string;
   solutionLabel: string;
   rows: { problem: Cell; solution: Cell & { icon: string } }[];
-  cta?: { title: string; description: string; button: string; href: string };
+  cta?: { title: string; description: string; button: string; href: string; hideUrl?: boolean }; // hideUrl: same-page button (#enq=…) shows no address
 }
 
 interface Props {
@@ -94,7 +94,7 @@ export default function ProblemSolution({ data, variant, subtitleClass }: Props)
               <h3 className="text-24 font-medium tracking-[-0.03em] text-primary">{data.cta.title}</h3>
               <p className="mt-1.5 text-18 text-paragraph">{data.cta.description}</p>
             </div>
-            <CustomButton text={data.cta.button} icon="ArrowRight" bgButton="bg-primary" dark href={data.cta.href} className="shrink-0" />
+            <CustomButton text={data.cta.button} icon="ArrowRight" bgButton="bg-primary" dark href={data.cta.href} hideUrl={data.cta.hideUrl} className="shrink-0" />
           </div>
         )}
       </div>
