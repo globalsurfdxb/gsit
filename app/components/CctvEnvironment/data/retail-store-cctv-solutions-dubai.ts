@@ -1,61 +1,19 @@
-import type { EnvPageData } from "../types";
+import type { EnvPageContent } from "../types";
 
 // Generated from the CCTV handoff page retail-store-cctv-solutions-dubai.html
-export const data: EnvPageData = {
+// Visible page content only. Head tags and JSON-LD live in ../seo/retail-store-cctv-solutions-dubai.seo.ts
+export const data: EnvPageContent = {
   "slug": "/retail-store-cctv-solutions-dubai",
-  "seo": {
-    "title": "Retail Store CCTV Solutions in Dubai | SIRA & POS-Integrated | GS IT",
-    "description": "Retail store CCTV in Dubai for every shop format: SIRA-certified installation, POS-integrated surveillance, AI analytics and 24/7 remote viewing across your branches.",
-    "image": "/assets/images/cctv-retail-store/retail-store-cctv-dubai-hero.jpg",
-    "imageWidth": 1237,
-    "imageHeight": 620,
-    "imageAlt": "Supermarket aisle with fully stocked shelves",
-    "crumb": "Retail Store CCTV"
-  },
-  "service": {
-    "name": "Retail Store CCTV Solutions in Dubai",
-    "serviceType": "Retail store CCTV installation",
-    "description": "SPC drawings and camera planning, supply and installation, POS-integrated surveillance, retail analytics, remote multi-store access, SIRA approval support and maintenance for retail stores in Dubai.",
-    "audience": {
-      "type": "BusinessAudience",
-      "name": "Retailers and store owners in Dubai"
-    },
-    "related": [
-      {
-        "name": "CCTV Solutions and Installation in Dubai",
-        "url": "/cctv-solutions"
-      },
-      {
-        "name": "CCTV AMC services",
-        "url": "/cctv-amc-services-dubai"
-      }
-    ],
-    "offers": [
-      "SPC Drawings & Camera Plan",
-      "Supply & Installation",
-      "Recording & Remote Access",
-      "Upgrade Existing Systems",
-      "SIRA Approval Support",
-      "Maintenance & 24/7 Support",
-      "POS-integrated surveillance",
-      "Retail video analytics"
-    ]
-  },
   "banner": {
     
     "tag": "CCTV Solutions · Retail Stores",
     "heading": "Retail Store CCTV\n Solutions in Dubai",
     "highlightLast": 3,
     "description": "GS IT designs retail video surveillance around your store’s layout, transaction flow and compliance obligations, to protect stock, staff and customers. Part of our CCTV solutions in Dubai.",
-    "descriptionLinks": [
-      {
-        "text": "CCTV solutions in Dubai",
-        "href": "/cctv-solutions"
-      }
-    ],
     "keypoints": [],
     "backgroundImage": "/assets/images/cctv-retail-store/retail-store-cctv-dubai-hero.webp",
     "mobbanner": "/assets/images/cctv-retail-store/retail-store-cctv-dubai-hero.webp",
+    "backgroundImageAlt": "Supermarket aisle with stocked shelves, a retail space protected by store CCTV",
     "buttons": [
       {
         "text": "Book Your Retail CCTV Audit",
@@ -78,7 +36,7 @@ export const data: EnvPageData = {
         "desc": "Security projects in the UAE"
       },
       {
-        "value": "SIRA certified",
+        "value": "SIRA approved",
         "desc": "Technicians & SPC drawings"
       },
       {
@@ -116,7 +74,7 @@ export const data: EnvPageData = {
           "icon": "<path d=\"M9 4L3 6v14l6-2 6 2 6-2V4l-6 2z\"/><path d=\"M9 4v14M15 6v14\"/>",
           "title": "SPC Drawings & Camera Plan",
           "text": {
-            "text": "Our SIRA-certified technicians survey the store and prepare SPC and SVG drawings that map every camera to its zone."
+            "text": "Our SIRA-approved technicians survey the store and prepare SPC and SVG drawings that map every camera to its zone."
           },
           "outcome": {
             "text": "You get: a layout ready for SIRA approval."
@@ -133,7 +91,7 @@ export const data: EnvPageData = {
             "links": [
               {
                 "text": "cabling",
-                "href": "/structured-cabling-company"
+                "href": "/cctv-cabling"
               }
             ]
           }
@@ -169,7 +127,7 @@ export const data: EnvPageData = {
             "links": [
               {
                 "text": "SIRA CCTV support",
-                "href": "/cctv-solutions"
+                "href": "/sira-approved-cctv-company-dubai"
               }
             ]
           }
@@ -392,7 +350,7 @@ export const data: EnvPageData = {
           },
           "button": {
             "text": "Explore  <uppercase>SIRA CCTV</uppercase> Services",
-            "href": "/cctv-solutions"
+            "href": "/sira-approved-cctv-company-dubai"
           }
         },
         {

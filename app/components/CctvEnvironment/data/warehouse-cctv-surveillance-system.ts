@@ -1,48 +1,9 @@
-import type { EnvPageData } from "../types";
+import type { EnvPageContent } from "../types";
 
 // Generated from the CCTV handoff page warehouse-cctv-surveillance-system.html
-export const data: EnvPageData = {
+// Visible page content only. Head tags and JSON-LD live in ../seo/warehouse-cctv-surveillance-system.seo.ts
+export const data: EnvPageContent = {
   "slug": "/warehouse-cctv-surveillance-system",
-  "seo": {
-    "title": "Warehouse CCTV Systems & Installation in Dubai | GS IT",
-    "description": "Warehouse CCTV installation in Dubai for gates, yards, loading bays and racking aisles, with site surveys, SIRA-compliant design and maintenance support.",
-    "image": "/assets/images/cctv-warehouse/warehouse-cctv-systems-dubai-hero.jpg",
-    "imageWidth": 920,
-    "imageHeight": 765,
-    "imageAlt": "Racking aisles stacked with boxed stock in a large warehouse",
-    "crumb": "Warehouse CCTV"
-  },
-  "service": {
-    "name": "Warehouse CCTV Systems in Dubai",
-    "serviceType": "Warehouse CCTV installation",
-    "description": "Site survey and camera plan, supply and installation, recording and remote viewing, upgrades and SIRA-approved CCTV systems for warehouses in Dubai.",
-    "audience": {
-      "type": "BusinessAudience",
-      "name": "Warehouse and logistics operators in Dubai"
-    },
-    "related": [
-      {
-        "name": "CCTV Solutions and Installation in Dubai",
-        "url": "/cctv-solutions"
-      },
-      {
-        "name": "CCTV AMC services",
-        "url": "/cctv-amc-services-dubai"
-      },
-      {
-        "name": "Warehouse cabling",
-        "url": "/warehouse-cabling"
-      }
-    ],
-    "offers": [
-      "Site Survey & Camera Plan",
-      "Supply & Installation",
-      "Recording, Storage & Remote Viewing",
-      "Upgrade or Expand an Existing System",
-      "SIRA-Approved Systems",
-      "Maintenance after Handover"
-    ]
-  },
   "banner": {
     
     "tag": "CCTV Solutions · Warehouses",

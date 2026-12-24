@@ -78,7 +78,7 @@ export const sectionthreeData = {
     {
       id: 1,
       type: "image" as const,
-      image: "/assets/images/itamc/amc-team.jpg",
+      image: "/assets/images/itamc/amc-team.jpeg",
       alt: "GS IT IT AMC support team providing technical assistance",
     },
     {
@@ -108,7 +108,7 @@ export const sectionthreeData = {
     {
       id: 6,
       type: "image" as const,
-      image: "/assets/images/itamc/amc-team-2.jpg",
+      image: "/assets/images/itamc/amc-team-2.jpeg",
       alt: "IT support engineers managing business IT systems",
     },
   ],

@@ -1,5 +1,6 @@
 /* eslint-disable @next/next/no-img-element */
 import SectionHeader from "@/app/components/common/Heading/SectionHeader";
+import LucideIcon from "@/app/components/common/LucideIcon";
 
 export interface PartnerGroupsData {
   tag: string;
@@ -10,15 +11,19 @@ export interface PartnerGroupsData {
   groups: { title: string; brands: { name: string; logo?: string }[] }[];
   // Optional "Certified Engineers" band under the groups: badge images with their names
   certs?: { title: string; text: string; items: { name: string; image: string }[] };
+  // Optional row of credential cards under the groups: icon (lucide name or design SVG markup), title and text
+  creds?: { icon: string; title: string; text: string }[];
 }
 
 interface Props {
   data: PartnerGroupsData;
   variant: "default" | "defaultBorder" | "subtitle" | "subtitleBorder";
   subtitleClass?: string;
+  // Every logo in the same fixed box, scaled to fit (best with logo files trimmed to their drawing)
+  uniformLogos?: boolean;
 }
 
-export default function PartnerGroups({ data, variant, subtitleClass }: Props) {
+export default function PartnerGroups({ data, variant, subtitleClass, uniformLogos = false }: Props) {
   return (
     <section className="bg-white py-82 rounded-2xl">
       <div className="container">
@@ -32,7 +37,16 @@ export default function PartnerGroups({ data, variant, subtitleClass }: Props) {
                 {g.brands.map((b) => (
                   <div key={b.name} className="grid h-16 place-items-center text-center">
                     {b.logo ? (
-                      <img src={b.logo} alt={b.name} loading="lazy" className="h-auto max-h-8 w-auto max-w-[80%] object-contain lg:max-h-10" />
+                      <img
+                        src={b.logo}
+                        alt={b.name}
+                        loading="lazy"
+                        className={
+                          uniformLogos
+                            ? "h-9 w-[80%] max-w-[120px] object-contain lg:h-10"
+                            : "h-auto max-h-8 w-auto max-w-[80%] object-contain lg:max-h-10"
+                        }
+                      />
                     ) : (
                       <span className="text-[17px] font-medium tracking-[-0.02em] text-paragraph">{b.name}</span>
                     )}
@@ -42,6 +56,22 @@ export default function PartnerGroups({ data, variant, subtitleClass }: Props) {
             </div>
           ))}
         </div>
+
+        {data.creds && (
+          <ul className="mt-6 grid gap-3 md:grid-cols-2 md:gap-5 xl:grid-cols-4">
+            {data.creds.map((c) => (
+              <li key={c.title} className="flex gap-3.5 rounded-[14px] bg-[#F6F6F6] p-4 md:block md:p-[22px]">
+                <span className="grid size-10 shrink-0 place-items-center rounded-lg bg-[#EEF5FF] text-primary md:mb-4">
+                  <LucideIcon name={c.icon} className="size-5" strokeWidth={1.6} />
+                </span>
+                <div>
+                  <h3 className="mb-1.5 text-[19px] font-medium leading-[1.35] tracking-[-0.02em] text-primary">{c.title}</h3>
+                  <p className="text-[15px] leading-[1.55] text-paragraph">{c.text}</p>
+                </div>
+              </li>
+            ))}
+          </ul>
+        )}
 
         {data.certs && (
           <div className="mt-6 grid gap-6 rounded-2xl bg-[#F6F6F6] p-5 md:p-7 lg:grid-cols-[minmax(0,1fr)_minmax(0,2fr)] lg:items-center">
