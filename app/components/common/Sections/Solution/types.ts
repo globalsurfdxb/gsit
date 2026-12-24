@@ -395,6 +395,7 @@ export type Section =
 
 export interface CyberSolutionPage {
   slug: string;
+  pageName?: string; // optional: the enquiry form's product_page; left off, it is the last BreadcrumbList name in jsonLd (then the slug)
   seo: {
     title: string;
     description: string;
@@ -466,3 +467,7 @@ export interface CyberSolutionPage {
   };
   jsonLd: Record<string, unknown>[];
 }
+
+// Page content only, without seo and jsonLd: for a page whose head tags and JSON-LD live in its own seo.ts
+// (AGENTS.md "SEO files: one per page"). Set pageName on it, as there is no breadcrumb to take the form's page name from.
+export type CyberSolutionContent = Omit<CyberSolutionPage, "seo" | "jsonLd">;

@@ -1,52 +1,9 @@
-import type { EnvPageData } from "../types";
+import type { EnvPageContent } from "../types";
 
 // Generated from the CCTV handoff page home-cctv-camera.html
-export const data: EnvPageData = {
+// Visible page content only. Head tags and JSON-LD live in ../seo/home-cctv-camera.seo.ts
+export const data: EnvPageContent = {
   "slug": "/home-cctv-camera",
-  "seo": {
-    "title": "CCTV Camera for Home & Villa Installation in Dubai | GS IT",
-    "description": "Villa & home CCTV installation in Dubai: wired or Wi-Fi security cameras for villas, townhouses and apartments, with night vision and live view on your phone.",
-    "image": "/assets/images/cctv-home/villa-home-cctv-camera-dubai-hero.jpg",
-    "imageWidth": 920,
-    "imageHeight": 765,
-    "imageAlt": "Dome security camera on a villa boundary wall beside a palm-lined street",
-    "crumb": "Villa & Home CCTV"
-  },
-  "service": {
-    "name": "Villa and Home CCTV Installation in Dubai",
-    "serviceType": "Home and villa CCTV installation",
-    "description": "Home survey, indoor and outdoor cameras, wired or Wi-Fi installation, mobile viewing and alerts, NVR or cloud recording, smart home and intercom integration, and maintenance for villas, townhouses and apartments in Dubai.",
-    "audience": {
-      "type": "Audience",
-      "audienceType": "Homeowners and tenants in Dubai"
-    },
-    "related": [
-      {
-        "name": "CCTV Solutions and Installation in Dubai",
-        "url": "/cctv-solutions"
-      },
-      {
-        "name": "Residential building CCTV",
-        "url": "/residential-building-cctv-system"
-      },
-      {
-        "name": "CCTV AMC services",
-        "url": "/cctv-amc-services-dubai"
-      },
-      {
-        "name": "Access control systems",
-        "url": "/elv-company-in-dubai"
-      }
-    ],
-    "offers": [
-      "Home Survey & Camera Plan",
-      "Indoor & Outdoor Cameras",
-      "Wired or Wi-Fi Installation",
-      "Mobile App, Alerts & Perimeter Zoning",
-      "Recording: NVR or Cloud",
-      "Smart Home & Intercom Integration"
-    ]
-  },
   "banner": {
     "crumbs": [
       {
@@ -74,6 +31,7 @@ export const data: EnvPageData = {
     
     "backgroundImage": "/assets/images/cctv-home/villa-home-cctv-camera-dubai-hero.webp",
     "mobbanner": "/assets/images/cctv-home/villa-home-cctv-camera-dubai-mob-banner.jpeg",
+    "backgroundImageAlt": "Dome security camera on a villa wall beside a palm tree and a garden gate",
     "buttons": [
       {
         "text": "Get a Free Consultation",
@@ -152,7 +110,7 @@ export const data: EnvPageData = {
             "links": [
               {
                 "text": "cabling",
-                "href": "/structured-cabling-company"
+                "href": "/cctv-cabling"
               }
             ]
           },
@@ -297,8 +255,8 @@ export const data: EnvPageData = {
         {
           "label": "Wired",
           "title": [
-            "Most",
-            "reliable"
+            "Wired CCTV:",
+            "most reliable"
           ],
           "kind": "tick",
           "items": [
@@ -311,8 +269,8 @@ export const data: EnvPageData = {
         {
           "label": "Wi-Fi",
           "title": [
-            "Quickest",
-            "to install"
+            "Wi-Fi CCTV:",
+            "quickest to install"
           ],
           "kind": "tick",
           "items": [
@@ -435,6 +393,7 @@ export const data: EnvPageData = {
       },
       "panel": {
         "title": "Get a free villa & home CCTV consultation",
+        "titleTag": "h2",
         "text": "Tell us about your villa or apartment, its entrances and what worries you most. We’ll recommend the cameras and setup that fit.",
         "buttons": [
           {
@@ -462,7 +421,7 @@ export const data: EnvPageData = {
         "heading": "Why Choose GS IT for\n Villa & Home CCTV?",
         "highlightLast": 4,
         "intro": {
-          "text": "Years of experience, home security camera systems tailored to each villa and apartment, and support that continues after installation."
+          "text": "Years of experience, SIRA-approved installation, home security camera systems tailored to each villa and apartment, and support that continues after installation."
         }
       },
       "items": [
@@ -533,7 +492,7 @@ export const data: EnvPageData = {
         },
         {
           "image": "/assets/images/cctv-env/residential-cctv-sv2-main1.jpg",
-          "alt": "CCTV camera monitoring a residential building entrance",
+          "alt": "CCTV cameras on a pole beside a residential apartment building",
           "title": "Residential building CCTV",
           "text": "For towers, villa compounds and communities.",
           "href": "/residential-building-cctv-system"
@@ -550,7 +509,7 @@ export const data: EnvPageData = {
           "alt": "Network cabinet with blue patch cables",
           "title": "CCTV cabling",
           "text": "Neat, reliable cabling for wired cameras.",
-          "href": "/structured-cabling-company"
+          "href": "/cctv-cabling"
         }
       ]
     }
@@ -584,11 +543,17 @@ export const data: EnvPageData = {
       },
       {
         "question": "Will my cameras record my neighbor’s property?",
-        "answer": "No. We angle every camera toward your own property and can mask areas such as a neighbor’s windows or garden, so they are never recorded."
+        "answer": "No. We angle every camera toward your own property and can mask areas such as a neighbor’s windows or garden, so those areas are not recorded."
       },
       {
         "question": "Can home CCTV work with my smart home system?",
-        "answer": "Yes. Cameras can be linked with smart home systems, video intercoms and alarms, so you can control them from your phone or by voice."
+        "answer": "Yes. Cameras can be linked with smart home systems, video intercoms and alarms, so you can control them from your phone or by voice.",
+        "links": [
+          {
+            "text": "video intercoms",
+            "href": "/intercom-systems"
+          }
+        ]
       },
       {
         "question": "Can I check on my children or pets while I’m away?",
@@ -600,7 +565,13 @@ export const data: EnvPageData = {
       },
       {
         "question": "Do you offer maintenance for home CCTV systems?",
-        "answer": "Yes. We provide maintenance and repairs to keep your cameras performing, plus 24/7 remote support. See our CCTV maintenance plans."
+        "answer": "Yes. We provide maintenance and repairs to keep your cameras performing, plus 24/7 remote support. See our CCTV maintenance plans.",
+        "links": [
+          {
+            "text": "CCTV maintenance plans",
+            "href": "/cctv-amc-services-dubai"
+          }
+        ]
       },
       {
         "question": "How much does CCTV installation cost for a villa in Dubai?",
@@ -613,6 +584,10 @@ export const data: EnvPageData = {
       {
         "question": "Can I install CCTV in my apartment in Dubai?",
         "answer": "Yes, inside your own apartment. Wi-Fi indoor cameras or a smart door camera need little or no drilling. Corridors and other shared areas are managed by the building, so check with your landlord or building management before covering them or drilling."
+      },
+      {
+        "question": "Is GS IT a SIRA-approved home CCTV provider in Dubai?",
+        "answer": "Yes. GS IT is a SIRA-approved CCTV provider in Dubai, with SIRA-approved engineers, so your villa or home system is installed by an approved team."
       }
     ]
   },

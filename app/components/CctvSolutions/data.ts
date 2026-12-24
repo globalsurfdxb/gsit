@@ -2,7 +2,7 @@
 const data = {
   bannerData: {
     tag: "CCTV solutions provider · Dubai & UAE",
-    heading: "CCTV Company in Dubai for\n commercial & residential sites",
+    heading: "CCTV Company in Dubai for\n Commercial & Residential Sites",
     highlightLast: 4,
     description: "GS IT designs, supplies and installs CCTV systems across the UAE, with camera coverage and recording planned for your site. We also manage SIRA compliance for regulated facilities in Dubai.",
     backgroundImage: "/assets/images/cctv-solutions/banner.jpg",
@@ -58,23 +58,23 @@ const data = {
     },
     items: [
       {
-        title: "Survey & design",
-        subtitle: "For the right camera placement",
+        title: "Survey & Design",
+        subtitle: "For the Right Camera Placement",
         description: "Site walk, risk zones and a coverage plan that shows what every camera sees.",
       },
       {
         title: "Cameras",
-        subtitle: "Matched to each zone",
+        subtitle: "Matched to Each Zone",
         description: "Bullet, dome, PTZ, ANPR, thermal and multi-sensor, chosen by distance, light and detail needed.",
       },
       {
-        title: "Recording & storage",
-        subtitle: "Sized to your retention",
+        title: "Recording & Storage",
+        subtitle: "Sized to Your Retention",
         description: "NVRs and storage planned for the days of footage you must keep, with failover where it matters.",
       },
       {
-        title: "VMS, network & integration",
-        subtitle: "One view of every site",
+        title: "VMS, Network & Integration",
+        subtitle: "One View of Every Site",
         description: "Video management, a secure camera network and links to access control, intercom and alarms.",
       },
     ],
@@ -87,9 +87,9 @@ const data = {
     items: [
       {
         id: "commercial",
-        tab: "Commercial buildings",
+        tab: "Commercial Buildings",
         label: "Multi-tenant towers and business centers",
-        title: "Commercial building CCTV",
+        title: "Commercial Building CCTV",
         description: "Shared lobbies, busy car parks and many tenants make commercial buildings hard to cover evenly. We design one system for the whole building, monitored from your security room.",
         points: [
           "Lobbies, reception and lift cars",
@@ -114,7 +114,7 @@ const data = {
       },
       {
         id: "offices",
-        tab: "Corporate offices",
+        tab: "Corporate Offices",
         label: "Single floors to multi-site headquarters",
         title: "Office CCTV",
         description: "Offices need protection at the edges: who comes in, who reaches the server room, what leaves the building. We cover those points and keep cameras focused on entrances and shared areas.",
@@ -139,9 +139,9 @@ const data = {
       },
       {
         id: "retail",
-        tab: "Retail stores",
+        tab: "Retail Stores",
         label: "Single stores to multi-branch chains",
-        title: "Retail store CCTV",
+        title: "Retail Store CCTV",
         description: "Shrinkage happens at the till, the high-value shelf and the back door. Cameras monitor those points in enough detail to help settle disputes, and head office can view every branch.",
         points: [
           "Tills and POS, with clear views of transactions",
@@ -190,9 +190,9 @@ const data = {
       },
       {
         id: "residential",
-        tab: "Residential buildings",
+        tab: "Residential Buildings",
         label: "Apartment buildings and gated communities",
-        title: "Residential building CCTV",
+        title: "Residential Building CCTV",
         description: "Residents expect safety without being watched. Coverage focuses on entrances, parking and shared amenities, and keeps cameras away from private spaces.",
         points: [
           "Building entrances and lobbies",
@@ -215,7 +215,7 @@ const data = {
       },
       {
         id: "healthcare",
-        tab: "Hospitals & clinics",
+        tab: "Hospitals & Clinics",
         label: "Hospitals, clinics and pharmacies",
         title: "Hospital CCTV",
         description: "Healthcare sites must protect patients, staff and medicines without recording where privacy matters most. The design prioritizes entrances, pharmacies and restricted zones, and keeps cameras out of treatment areas.",
@@ -241,9 +241,9 @@ const data = {
       },
       {
         id: "education",
-        tab: "Educational institutions",
+        tab: "Educational Institutions",
         label: "Schools, colleges and universities",
-        title: "School & campus CCTV",
+        title: "School & Campus CCTV",
         description: "Campuses need to know who comes through the gate and keep students safe, without watching classrooms. Key coverage areas include entry points, corridors and outdoor grounds.",
         points: [
           "Gates, entrances and visitor reception",
@@ -267,7 +267,7 @@ const data = {
       },
       {
         id: "hospitality",
-        tab: "Hotels & restaurants",
+        tab: "Hotels & Restaurants",
         label: "Hotels, restaurants, resorts and serviced apartments",
         title: "Hotel CCTV",
         description: "Front desks, guest entrances and service areas all need clear monitoring without intruding on guests. Our hotel CCTV designs protect guest privacy and, for properties in Dubai, meet SIRA approval requirements.",
@@ -293,7 +293,7 @@ const data = {
       },
       {
         id: "outdoor",
-        tab: "Outdoor & perimeter",
+        tab: "Outdoor & Perimeter",
         label: "Perimeters, gates and open ground",
         title: "Outdoor CCTV",
         description: "Outdoor cameras face heat, dust, glare and darkness. We choose housings, mounts and camera types for those conditions, so coverage holds at night and in summer.",
@@ -319,9 +319,9 @@ const data = {
       },
       {
         id: "temporary",
-        tab: "Temporary sites",
+        tab: "Temporary Sites",
         label: "Construction sites, exhibitions and events",
-        title: "Temporary site CCTV",
+        title: "Temporary Site CCTV",
         description: "Construction projects and events need coverage at short notice, often on sites that keep changing. We plan systems that install quickly, adapt to layout changes and are simple to remove.",
         points: [
           "Site gates and vehicle entry",
@@ -344,7 +344,7 @@ const data = {
       },
       {
         id: "homes",
-        tab: "Villas & homes",
+        tab: "Villas & Homes",
         label: "Villas and private residences",
         title: "Home CCTV",
         description: "At home you want to see who is at the gate and know the property is secure when you travel. We install a discreet system you can check from your phone.",
@@ -418,7 +418,7 @@ const data = {
         width: 120,
       },
       {
-        title: "Fisheye & multi-sensor",
+        title: "Fisheye & Multi-Sensor",
         description: "Retail floors, halls, junctions",
         image: "/assets/images/cctv-solutions/fisheye.webp",
         alt: "Ceiling-mounted fisheye surveillance camera",
@@ -426,7 +426,7 @@ const data = {
       },
     ],
     detail: {
-      title: "The right level of detail for each view",
+      title: "The Right Level of Detail for Each View",
       description: "Resolution alone does not show how much detail a camera captures at a distance. We design views to detail levels from the international standard IEC 62676-4:2025, measured in pixels per meter at the target.",
       levels: [
         {
@@ -460,37 +460,37 @@ const data = {
     features: [
       {
         icon: "SquarePlay",
-        title: "Central video management",
+        title: "Central Video Management",
         description: "One VMS for every camera, building and branch, with role-based access for security, facilities and management.",
         outcome: "Every site, one screen.",
       },
       {
         icon: "Database",
-        title: "Resilient recording",
+        title: "Resilient Recording",
         description: "Redundant storage and backup power help critical recorders keep recording through disk faults and short outages.",
         outcome: "Footage available for review.",
       },
       {
         icon: "ChartNoAxesCombined",
-        title: "Video analytics",
+        title: "Video Analytics",
         description: "Line crossing, intrusion zones, people counting and heat mapping, configured to the alerts your team will act on.",
         outcome: "Faster attention to important events.",
       },
       {
         icon: "CarFront",
-        title: "Vehicle recognition",
+        title: "Vehicle Recognition",
         description: "ANPR at gates and car parks, logged and searchable, and linkable to barriers and visitor lists.",
         outcome: "Searchable records of detected vehicles.",
       },
       {
         icon: "HouseWifi",
-        title: "Secure remote viewing",
+        title: "Secure Remote Viewing",
         description: "Live and recorded video on desktop and mobile, set up with named users and controlled permissions.",
         outcome: "Check any site from anywhere.",
       },
       {
         icon: "ShieldCheck",
-        title: "Integrated security",
+        title: "Integrated Security",
         description: "CCTV linked to {{access control}}, intercom and alarm events, so a door alarm opens the right camera.",
         link: "/elv-company-in-dubai",
         outcome: "Events and video in one place.",
@@ -500,26 +500,26 @@ const data = {
       title: "AI add-ons",
       items: [
         {
-          title: "Person & vehicle detection",
+          title: "Person & Vehicle Detection",
           description: "Helps reduce false alerts caused by shadows, animals and moving trees.",
         },
         {
-          title: "Smart video search",
+          title: "Smart Video Search",
           description: "Find clips by person, vehicle or event.",
         },
         {
-          title: "Queue monitoring",
+          title: "Queue Monitoring",
           description: "Flags queues longer than a set length.",
         },
         {
-          title: "Loitering detection",
+          title: "Loitering Detection",
           description: "Flags people who stay too long in an area.",
         },
       ],
       note: "Availability depends on the cameras and video management software chosen for your site.",
     },
     partners: {
-      title: "Technology partners",
+      title: "Technology Partners",
       items: [
         {
           name: "Dahua",
@@ -556,18 +556,18 @@ const data = {
       ],
     },
     platform: {
-      title: "How we choose your platform",
+      title: "How We Choose Your Platform",
       items: [
         {
-          title: "Regulatory compliance",
+          title: "Regulatory Compliance",
           description: "For regulated sites in Dubai, we shortlist only models on SIRA's approved list.",
         },
         {
-          title: "System scale",
+          title: "System Scale",
           description: "A single site may need only a recorder. Several buildings or branches need a central VMS.",
         },
         {
-          title: "Product lifespan",
+          title: "Product Lifespan",
           description: "We compare firmware support, security record, spare-part availability and price.",
         },
       ],
@@ -676,7 +676,7 @@ const data = {
         description: "Cabling, mounts and cameras that still meet the brief stay in place.",
       },
       {
-        title: "Replace in stages",
+        title: "Replace in Stages",
         description: "Weak views and old recorders are upgraded first. Analog systems can move to IP step by step, with recording kept running.",
       },
     ],
@@ -760,27 +760,27 @@ const data = {
     subhead: "Camera count is only one part of the cost. Our site survey records the technical and regulatory factors that influence your proposal.",
     items: [
       {
-        title: "Number \nof views",
+        title: "Number \nof Views",
         description: "Determined by the areas and entry points you need to monitor.",
       },
       {
-        title: "Detail \nlevel",
+        title: "Detail \nLevel",
         description: "Identifying faces at a door needs more resolution or a tighter lens than watching a car park.",
       },
       {
-        title: "Retention \nperiod",
+        title: "Retention \nPeriod",
         description: "Keeping 90 days of footage needs about three times the storage of 30 days.",
       },
       {
-        title: "Cabling \n& distances",
+        title: "Cabling \n& Distances",
         description: "Long runs, ceiling access and outdoor routes add materials and labor.",
       },
       {
-        title: "Software \n& analytics",
+        title: "Software \n& Analytics",
         description: "VMS licenses, ANPR and analytics are priced per camera or per feature.",
       },
       {
-        title: "Regulatory \nrequirements",
+        title: "Regulatory \nRequirements",
         description: "SIRA approval, equipment and inspections affect regulated Dubai sites.",
       },
     ],
@@ -793,11 +793,11 @@ const data = {
     subhead: "You review and approve a clear output at each stage, which keeps the design, installation and final system aligned.",
     items: [
       {
-        title: "Site survey",
+        title: "Site Survey",
         description: "We walk the site, map risk zones and note lighting, distances and cable routes.",
       },
       {
-        title: "Design & proposal",
+        title: "Design & Proposal",
         description: "Camera layout, coverage plan and storage sizing, shared as drawings for your approval.",
       },
       {
@@ -805,15 +805,15 @@ const data = {
         description: "Cameras, recorders, VMS licenses and network hardware from our technology partners.",
       },
       {
-        title: "Cabling & installation",
+        title: "Cabling & Installation",
         description: "We lay and Fluke test cabling to ANSI/TIA standards, and mount and align the cameras.",
       },
       {
-        title: "Configuration & integration",
+        title: "Configuration & Integration",
         description: "We set up recording, analytics, access and remote viewing, and link related systems.",
       },
       {
-        title: "Testing & handover",
+        title: "Testing & Handover",
         description: "Our engineers check views against the design, hand over documents and train your team.",
       },
     ],
@@ -822,19 +822,19 @@ const data = {
       title: "Project timeline factors",
       items: [
         {
-          title: "Building size",
+          title: "Building Size",
           description: "Floors, area and the number of zones to cover.",
         },
         {
-          title: "Building type",
+          title: "Building Type",
           description: "An occupied office, a live warehouse and a new fit-out each need different access and sequencing.",
         },
         {
-          title: "Camera quantity",
+          title: "Camera Quantity",
           description: "Set by coverage needs and SIRA's facility rules for regulated sites in Dubai.",
         },
         {
-          title: "Regulatory review",
+          title: "Regulatory Review",
           description: "SIRA approval and inspection add time to regulated projects in Dubai.",
         },
       ],
@@ -847,7 +847,7 @@ const data = {
     highlightLast: 3,
     subhead: "The system belongs to your team at handover, and the documentation gives them and any future engineer a clear record of it.",
     tested: {
-      title: "Tested with you before sign-off",
+      title: "Tested with You Before Sign-Off",
       items: [
         "Live view of every camera reviewed together",
         "A recording found and a clip exported by your team",
@@ -899,7 +899,7 @@ const data = {
     items: [
       {
         category: "Warehouse & logistics",
-        title: "A logistics company",
+        title: "A Logistics Company",
         scope: "48 cameras · ANPR at gate · thermal perimeter · 31 days retention",
         result: "Stock disputes traced to the loading bay in minutes, with gate movements and perimeter events centrally searchable.",
         image: "/assets/images/cctv-solutions/warehouse-logistics.jpg",
@@ -907,7 +907,7 @@ const data = {
       },
       {
         category: "Hotel · SIRA approved",
-        title: "A hospitality group",
+        title: "A Hospitality Group",
         scope: "64 cameras · SPC to NOC · VideoGuard · central VMS",
         result: "Security plan certified and SIRA inspection passed first time, with VideoGuard connectivity and central VMS handover.",
         image: "/assets/images/cctv-solutions/sira-approved.jpg",
@@ -915,7 +915,7 @@ const data = {
       },
       {
         category: "Retail chain",
-        title: "A retail chain",
+        title: "A Retail Chain",
         scope: "12 stores · 180 cameras · one VMS for head office",
         result: "Head office can view footage from all 12 stores, manage access by role and review incidents centrally through one VMS.",
         image: "/assets/images/cctv-solutions/retail-chain.jpg",
@@ -931,32 +931,32 @@ const data = {
     features: [
       {
         icon: "ShieldCheck",
-        title: "SIRA approved",
+        title: "SIRA Approved",
         description: "Certified technicians deliver SIRA-compliant CCTV for regulated Dubai sites.",
       },
       {
         icon: "Handshake",
-        title: "One partner, every layer",
+        title: "One Partner, Every Layer",
         description: "CCTV, network, access control and IT specialists behind one point of contact.",
       },
       {
         icon: "GraduationCap",
-        title: "{years}+ years in the UAE",
+        title: "{years}+ Years in the UAE",
         description: "IT and security services delivered to {clients_formatted}+ UAE businesses since 2013.",
       },
       {
         icon: "Cable",
-        title: "Tested cabling",
+        title: "Tested Cabling",
         description: "Installed to ANSI/TIA standards and Fluke tested before handover.",
       },
       {
         icon: "SquareArrowDownLeft",
-        title: "Designed to scale",
+        title: "Designed to Scale",
         description: "Add cameras, users and locations as your business grows.",
       },
       {
         icon: "ShieldUser",
-        title: "98% client retention",
+        title: "98% Client Retention",
         description: "Clients stay with GS IT for responsive support across every service.",
       },
     ],
@@ -1037,15 +1037,15 @@ const data = {
     backgroundImage: "/assets/images/cctv-solutions/cta-banner.jpg",
     steps: [
       {
-        title: "Share your site",
+        title: "Share Your Site",
         description: "Location, size and what you need to protect.",
       },
       {
-        title: "Survey & coverage plan",
+        title: "Survey & Coverage Plan",
         description: "Our engineers visit and map every camera view.",
       },
       {
-        title: "Proposal you can compare",
+        title: "Proposal You Can Compare",
         description: "Itemized design, equipment and timeline.",
       },
     ],

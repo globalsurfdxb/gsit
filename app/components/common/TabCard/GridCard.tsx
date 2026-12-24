@@ -44,6 +44,7 @@ interface UsecaseSectionProps {
   subtitleClass?: string;
   border?: boolean;
   gridcount?: "2" | "3" | "4" | "5" | "6";
+  id?: string; // optional section anchor for same-page links, e.g. #iptv-solutions (default none)
 }
 
 export default function GridCard({
@@ -52,9 +53,10 @@ export default function GridCard({
   subtitleClass,
   variant,
   gridcount = "3",
+  id,
 }: UsecaseSectionProps) {
   return (
-    <section className="bg-white rounded-2xl py-82">
+    <section id={id} className={`bg-white rounded-2xl py-82${id ? " scroll-mt-8" : ""}`}>
       <div className="container">
         <SectionHeader data={data} variant={variant} subtitleClass={subtitleClass} />
         <div className="mt-52">

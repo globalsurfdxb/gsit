@@ -1,17 +1,22 @@
 import EnquiryTabs from "@/app/components/common/Sections/EnquiryTabs";
 import type { EnquiryTabsData } from "@/app/components/common/Sections/enquiry";
 import { DARK } from "@/app/components/common/Sections/Solution/ui";
-import type { CyberSolutionPage } from "../types";
+import type { CyberSolutionContent, CyberSolutionPage } from "../types";
 
-// Page name from the structured-data breadcrumb, e.g. "Endpoint Security"
-const pageName = (page: CyberSolutionPage) => {
-  const crumbs = page.jsonLd.find((b) => b["@type"] === "BreadcrumbList") as { itemListElement: { name: string }[] } | undefined;
+// A page's data, with its JSON-LD (CyberSolutionPage) or without it (CyberSolutionContent, SEO in the page's own seo.ts)
+type EnquiryPage = CyberSolutionContent & { jsonLd?: CyberSolutionPage["jsonLd"] };
+
+// Page name for the form's product_page: the page's pageName when set, else the structured-data breadcrumb,
+// e.g. "Endpoint Security", else the slug
+const pageName = (page: EnquiryPage) => {
+  if (page.pageName) return page.pageName;
+  const crumbs = page.jsonLd?.find((b) => b["@type"] === "BreadcrumbList") as { itemListElement: { name: string }[] } | undefined;
   return crumbs?.itemListElement.at(-1)?.name ?? page.slug;
 };
 
 // Closing enquiry: the page's contact copy on the dark layout, one form type (no tab picker),
 // and the page's own select (devices / mail platform) above the contact fields
-export const enquiry = (page: CyberSolutionPage): EnquiryTabsData => {
+export const enquiry = (page: EnquiryPage): EnquiryTabsData => {
   const c = page.contact;
   const sel = c.select;
   const selectField = sel && {
@@ -103,6 +108,6 @@ export const enquiry = (page: CyberSolutionPage): EnquiryTabsData => {
 };
 
 // The enquiry form that closes every page
-export default function Enquiry({ page }: { page: CyberSolutionPage }) {
+export default function Enquiry({ page }: { page: EnquiryPage }) {
   return <EnquiryTabs data={enquiry(page)} id={page.contact.formId} />;
 }

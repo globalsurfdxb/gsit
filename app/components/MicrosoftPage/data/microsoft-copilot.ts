@@ -110,7 +110,8 @@ export const page: MicrosoftPageData = {
     }
   ],
   heroPhoto: true, // full-width photo banner (was a framed illustration)
-  heroNoFade: true, // no white fade over the banner photo
+  heroOverlay: true, // white fade on the left, behind the copy
+  heroOverlayHideFrom: 1715, // no fade from 3xl (1715px) up, where the photo leaves room for the copy
   hero: {
     tag: "Microsoft Copilot AI · Dubai & UAE",
     heading: "Microsoft 365 Copilot in Dubai,\nSet Up for Secure Daily Use",
