@@ -1,68 +1,18 @@
-import { portfolioData, portfolioFormatted, contactData } from "@/app/components/common/data";
+import { portfolioData, portfolioFormatted } from "@/app/components/common/data";
 // Generated from the Microsoft pages handoff (a131-gsit-microsoft-pages), word for word.
-import type { MicrosoftPageData } from "../types";
+// Page content only: meta, OG/Twitter and schema are in ../seo/microsoft-partner-dubai.ts.
+import type { MicrosoftPageContent } from "../types";
 
-export const page: MicrosoftPageData = {
+export const page: MicrosoftPageContent = {
   slug: "microsoft-partner-dubai",
-  seo: {
-    title: "Microsoft Partner in Dubai | Microsoft 365 and Azure | GS IT",
-    description: `GS IT is a Microsoft Solutions Partner in Dubai for Microsoft 365, security and Azure. Licensing, migration and support, trusted by ${portfolioFormatted.clients}+ UAE clients.`,
-    ogTitle: "Microsoft Partner in Dubai | GS IT",
-    ogDescription: `GS IT is a Microsoft Solutions Partner in Dubai for Microsoft 365, security and Azure. Licensing, migration and support, trusted by ${portfolioFormatted.clients}+ UAE clients.`,
-    // Share image: the page's mobile banner
-    image: "/assets/images/microsoft/microsoft-partner-dubai-mob-banner.jpeg",
-    imageWidth: 797,
-    imageHeight: 664,
-    imageType: "image/jpeg",
-    imageAlt: "Professional working on a laptop in a bright Dubai office"
-  },
-  jsonLd: [
-    {
-      "@context": "https://schema.org",
-      "@type": "Organization",
-      name: "GS IT",
-      legalName: "Global Surf IT Infrastructure",
-      url: "https://www.gs-it.ae/",
-      telephone: contactData.phone,
-      email: "hello@gs-it.ae",
-      address: {
-        "@type": "PostalAddress",
-        streetAddress: "SIT Tower, Dubai Silicon Oasis",
-        postOfficeBoxNumber: "13653",
-        addressLocality: "Dubai",
-        addressCountry: "AE"
-      }
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "FAQPage"
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "BreadcrumbList",
-      itemListElement: [
-        {
-          "@type": "ListItem",
-          position: 1,
-          name: "Home",
-          item: "https://www.gs-it.ae/"
-        },
-        {
-          "@type": "ListItem",
-          position: 2,
-          name: "Microsoft",
-          item: "https://www.gs-it.ae/microsoft-partner-dubai"
-        }
-      ]
-    }
-  ],
   heroPhoto: true, // full-width photo banner (was a framed product shot)
   heroOverlay: true, // white fade on the left, behind the copy
+  heroTabletOverlay: true, // tablets: white fade behind the copy, as on the other Microsoft pages (never the mobile banner on tablet)
   hero: {
     tag: "Microsoft Solutions Partner",
     heading: "Microsoft partner in Dubai\nfor Microsoft 365, security and Azure",
     highlightLast: 6,
-    description: "GS IT is a Microsoft Solutions Partner supplying Microsoft 365, Microsoft security and Azure to businesses across the UAE. We license it, move your data across, secure it and support it after go-live. One partner from licence to support.",
+    description: "GS IT is a Microsoft Solutions Partner supplying Microsoft 365, Microsoft security and Azure to businesses across the UAE. We license it, move your data across, secure it and support it after go-live. One partner from license to support.",
     backgroundImage: "/assets/images/microsoft/microsoft-partner-dubai-banner.jpeg",
     backgroundImageAlt: "Professional working on a laptop in a bright Dubai office",
     mobbanner: "/assets/images/microsoft/microsoft-partner-dubai-mob-banner.jpeg",
@@ -72,14 +22,16 @@ export const page: MicrosoftPageData = {
         icon: "ArrowDown",
         bgButton: "bg-primary",
         dark: true,
-        href: "#range"
+        href: "#range",
+        hideUrl: true
       },
       {
         text: "Get a quote",
         icon: "",
         bgButton: "bg-white",
         dark: false,
-        href: "#enq=quote&src=Hero%3A+Get+a+quote"
+        href: "#enq=quote&src=Hero%3A+Get+a+quote",
+        hideUrl: true
       }
     ],
     points: [
@@ -115,14 +67,16 @@ export const page: MicrosoftPageData = {
             big: "One sign-in",
             title: "Every app, one account",
             dim: "Microsoft Entra ID",
+            dimAsText: true,
             text: [
               "Mail, Teams, files, devices and Azure all use the same Entra ID sign-in, so one access policy covers every app your team opens."
             ]
           },
           {
             variant: "light",
-            title: "Security inside the licence",
+            title: "Security inside the license",
             dim: "Business Premium, E3, E5 and E7",
+            dimAsText: true,
             text: [
               "Defender, Intune and Purview come with the higher Microsoft 365 plans. If you are on Business Premium or E3, you may already own protection that is not switched on."
             ]
@@ -131,9 +85,10 @@ export const page: MicrosoftPageData = {
             variant: "dark",
             title: "Cloud regions in the UAE",
             dim: "Azure UAE North and UAE Central",
+            dimAsText: true,
             text: [
-              "Azure runs from data centre regions in Dubai and Abu Dhabi, so servers and backups can stay in the country.",
-              "Disaster recovery can fail over between the two regions without data leaving the UAE."
+              "Azure runs from data center regions in Dubai and Abu Dhabi, so servers and backups can stay in the country.",
+              "Disaster recovery can fail over from UAE North to UAE Central, which Microsoft opens to customers on request, without data leaving the UAE."
             ]
           }
         ]
@@ -146,14 +101,15 @@ export const page: MicrosoftPageData = {
         tag: "Microsoft products we supply",
         heading: "Microsoft products we supply,\ngrouped by what they do",
         highlightLast: 5,
-        subhead: "Productivity, security, cloud and AI. We can set up and support every licence we supply.",
+        subhead: "Productivity, security, cloud and AI. We can set up and support every license we supply.",
         navLabel: "Microsoft product families",
+        hideJumpUrls: true, // jump links without an address on hover
         data: [
           {
             id: "m365",
             jumpLabel: "Microsoft 365",
             image: "/assets/images/microsoft/microsoft-365-copilot-excel.jpeg",
-            alt: "Microsoft 365 Copilot analysing data in Excel",
+            alt: "Microsoft 365 Copilot analyzing data in Excel",
             tag: "Productivity",
             title: "Microsoft 365",
             lead: "Office apps, business email, Teams and file storage, with security and Copilot options on every plan.",
@@ -170,11 +126,11 @@ export const page: MicrosoftPageData = {
               },
               {
                 title: "Business with Copilot",
-                text: "Business Standard or Premium with Copilot as one licence, or Copilot Business as an add-on."
+                text: "Business Standard or Premium with Copilot as one license, or Copilot Business as an add-on."
               },
               {
                 title: "Enterprise plans",
-                text: "Microsoft 365 E3, E5 and E7 for larger or regulated organisations, with or without Teams."
+                text: "Microsoft 365 E3, E5 and E7 for larger or regulated organizations, with or without Teams."
               },
               {
                 title: "Frontline plans",
@@ -201,7 +157,8 @@ export const page: MicrosoftPageData = {
             },
             enquire: {
               text: "Ask about it",
-              href: "#enq=quote&model=Microsoft+365&src=Range%3A+Ask+about+Microsoft+365"
+              href: "#enq=quote&model=Microsoft+365&src=Range%3A+Ask+about+Microsoft+365",
+              hideUrl: true
             }
           },
           {
@@ -264,7 +221,8 @@ export const page: MicrosoftPageData = {
             },
             enquire: {
               text: "Ask about it",
-              href: "#enq=quote&model=Microsoft+security&src=Range%3A+Ask+about+Microsoft+security"
+              href: "#enq=quote&model=Microsoft+security&src=Range%3A+Ask+about+Microsoft+security",
+              hideUrl: true
             }
           },
           {
@@ -292,7 +250,7 @@ export const page: MicrosoftPageData = {
               },
               {
                 title: "Backup and disaster recovery",
-                text: "Azure Backup and Site Recovery, with failover between Dubai and Abu Dhabi."
+                text: "Azure Backup and Site Recovery, with failover from Dubai to UAE Central in Abu Dhabi, available on request."
               },
               {
                 title: "Hybrid",
@@ -305,7 +263,8 @@ export const page: MicrosoftPageData = {
             },
             enquire: {
               text: "Ask about it",
-              href: "#enq=quote&model=Microsoft+Azure&src=Range%3A+Ask+about+Microsoft+Azure"
+              href: "#enq=quote&model=Microsoft+Azure&src=Range%3A+Ask+about+Microsoft+Azure",
+              hideUrl: true
             }
           },
           {
@@ -323,7 +282,7 @@ export const page: MicrosoftPageData = {
               },
               {
                 title: "Copilot Chat",
-                text: "Secure AI chat for work, available to Microsoft 365 users at no extra licence cost."
+                text: "Secure AI chat for work, available to Microsoft 365 users at no extra license cost."
               },
               {
                 title: "Agents",
@@ -336,7 +295,8 @@ export const page: MicrosoftPageData = {
             },
             enquire: {
               text: "Ask about it",
-              href: "#enq=quote&model=Microsoft+365+Copilot&src=Range%3A+Ask+about+Copilot+and+AI"
+              href: "#enq=quote&model=Microsoft+365+Copilot&src=Range%3A+Ask+about+Copilot+and+AI",
+              hideUrl: true
             }
           },
           {
@@ -367,7 +327,8 @@ export const page: MicrosoftPageData = {
             ],
             link: {
               text: "Plan an upgrade",
-              href: "#enq=migrate&src=Upgrades%3A+Plan+an+upgrade"
+              href: "#enq=migrate&src=Upgrades%3A+Plan+an+upgrade",
+              hideUrl: true
             }
           }
         ],
@@ -389,9 +350,9 @@ export const page: MicrosoftPageData = {
       columns: 3,
       data: {
         tag: "Licensing and renewals",
-        heading: "The right licence for each user,\nreviewed before every renewal",
+        heading: "The right license for each user,\nreviewed before every renewal",
         highlightLast: 4,
-        subhead: "Licence mixes drift: premium seats stay on users who no longer need them, and new starters miss protection they should have. We match each person to a plan and review the mix before you renew.",
+        subhead: "License mixes drift: premium seats stay on users who no longer need them, and new starters miss protection they should have. We match each person to a plan and review the mix before you renew.",
         data: [
           {
             icon: "<rect x=\"4\" y=\"5\" width=\"16\" height=\"15\" rx=\"2\"></rect><path d=\"M4 10h16M9 3v4M15 3v4\"></path>",
@@ -400,8 +361,8 @@ export const page: MicrosoftPageData = {
           },
           {
             icon: "<path d=\"M12 4v16M5 8h14M7 8l-3 7h6zM17 8l-3 7h6z\"></path>",
-            title: "Licence right-sizing",
-            description: "We compare assigned licences with real sign-ins and usage, then remove or downgrade unused seats at renewal."
+            title: "License right-sizing",
+            description: "We compare assigned licenses with real sign-ins and usage, then remove or downgrade unused seats at renewal."
           },
           {
             icon: "<circle cx=\"9\" cy=\"8\" r=\"3.2\"></circle><circle cx=\"17\" cy=\"9.5\" r=\"2.5\"></circle><path d=\"M3 20c.6-3.3 2.9-5 6-5s5.4 1.7 6 5M15 15.3c2.6-.3 4.6 1.2 5.2 4.7\"></path>",
@@ -411,14 +372,16 @@ export const page: MicrosoftPageData = {
         ],
         buttons: [
           {
-            text: "Get a licence quote",
+            text: "Get a license quote",
             href: "#enq=quote&src=Licensing%3A+Get+a+licence+quote",
-            dark: true
+            dark: true,
+            hideUrl: true
           },
           {
-            text: "Review my licences",
+            text: "Review my licenses",
             href: "#enq=renewal&src=Licensing%3A+Review+my+licences",
-            dark: false
+            dark: false,
+            hideUrl: true
           }
         ]
       }
@@ -428,13 +391,13 @@ export const page: MicrosoftPageData = {
       columns: 4,
       data: {
         tag: "What GS IT delivers",
-        heading: "From licence plan\nto support after go-live",
+        heading: "From license plan\nto support after go-live",
         highlightLast: 4,
-        subhead: "A licence alone does not protect anything. The value comes from how the tenant is set up and maintained, and we handle both.",
+        subhead: "A license alone does not protect anything. The value comes from how the tenant is set up and maintained, and we handle both.",
         data: [
           {
             icon: "<circle cx=\"11\" cy=\"11\" r=\"7\"></circle><path d=\"M20 20l-4-4\"></path>",
-            title: "Assessment and licence plan",
+            title: "Assessment and license plan",
             description: "We review your users, devices, apps and current subscriptions, then recommend the plan mix and the order to roll it out."
           },
           {
@@ -456,7 +419,7 @@ export const page: MicrosoftPageData = {
           {
             icon: "<path d=\"M4 13a8 8 0 0 1 16 0\"></path><rect x=\"2\" y=\"13\" width=\"5\" height=\"7\" rx=\"1.5\"></rect><rect x=\"17\" y=\"13\" width=\"5\" height=\"7\" rx=\"1.5\"></rect>",
             title: "Support after go-live",
-            description: "User support, admin changes and licence management. Clients on a GS IT AMC contract get a 10-minute remote response on critical issues."
+            description: "User support, admin changes and license management. Clients on a GS IT AMC contract get a 10-minute remote response on critical issues."
           }
         ]
       }
@@ -471,11 +434,11 @@ export const page: MicrosoftPageData = {
         data: [
           {
             title: "Assess",
-            text: "Users, devices, mailboxes, files, current licences and security gaps."
+            text: "Users, devices, mailboxes, files, current licenses and security gaps."
           },
           {
             title: "Plan",
-            text: "Licence mix, migration approach, security baseline and timeline in one proposal."
+            text: "License mix, migration approach, security baseline and timeline in one proposal."
           },
           {
             title: "License",
@@ -526,31 +489,52 @@ export const page: MicrosoftPageData = {
     faqData: [
       {
         question: "Is GS IT a Microsoft partner in Dubai?",
-        answer: "Yes. GS IT is a Microsoft Solutions Partner in Dubai. We supply Microsoft 365, Microsoft security and Azure subscriptions to UAE businesses, and we plan, migrate, configure and support the environments we deliver."
+        answer: "Yes. GS IT is a Microsoft Solutions Partner in Dubai. We supply Microsoft 365, Microsoft security and Azure subscriptions to UAE businesses, and we plan, migrate, configure and support the environments we deliver.",
+        links: [
+          { text: "Microsoft 365", href: "/microsoft-365" },
+          { text: "Microsoft security", href: "/microsoft-365-security" }
+        ]
       },
       {
         question: "Is GS IT a Microsoft Gold Partner?",
-        answer: "Microsoft retired its Gold and Silver partner levels in 2022 and replaced them with Solutions Partner designations. GS IT is a Microsoft Solutions Partner, which is how Microsoft recognises partners today."
+        answer: "Microsoft retired its Gold and Silver partner levels in 2022 and replaced them with Solutions Partner designations. GS IT is a Microsoft Solutions Partner, which is how Microsoft recognizes partners today."
       },
       {
         question: "Which Microsoft products does GS IT supply?",
-        answer: "Microsoft 365 Business, Enterprise and Frontline plans, Microsoft 365 Copilot, Teams, Microsoft Defender, Entra, Intune, Purview and Sentinel, Security Copilot, and Microsoft Azure, including virtual machines, Azure Virtual Desktop, Windows 365, Azure Backup and Site Recovery."
+        answer: "Microsoft 365 Business, Enterprise and Frontline plans, Microsoft 365 Copilot, Teams, Microsoft Defender, Entra, Intune, Purview and Sentinel, Security Copilot, and Microsoft Azure, including virtual machines, Azure Virtual Desktop, Windows 365, Azure Backup and Site Recovery.",
+        links: [
+          { text: "Microsoft 365 Copilot", href: "/microsoft-copilot" },
+          { text: "Microsoft Defender", href: "/microsoft-defender" },
+          { text: "Entra", href: "/microsoft-entra" },
+          { text: "Intune", href: "/microsoft-intune" },
+          { text: "Purview", href: "/microsoft-purview" },
+          { text: "Sentinel", href: "/microsoft-sentinel" },
+          { text: "Security Copilot", href: "/microsoft-copilot-for-security" },
+          { text: "Microsoft Azure", href: "/azure-cloud-solutions" },
+          { text: "Windows 365", href: "/microsoft-windows-365-cloud-pc" }
+        ]
       },
       {
         question: "Which Microsoft 365 plan does our business need?",
-        answer: "Under 300 users, the choice is usually Business Standard or Business Premium. Premium adds Defender for Business, Intune and Entra ID P1, so we recommend it when staff work on laptops and phones outside the office. Above 300 users, Microsoft 365 E3, E5 or E7 apply."
+        answer: "Up to 300 users, the choice is usually Business Standard or Business Premium. Premium adds Defender for Business, Intune and Entra ID P1, so we recommend it when staff work on laptops and phones outside the office. Above 300 users, Microsoft 365 E3, E5 or E7 apply.",
+        links: [{ text: "Business Standard or Business Premium", href: "/microsoft-365-pricing-plans" }]
       },
       {
-        question: "Can you take over Microsoft licences we bought elsewhere?",
+        question: "Can you take over Microsoft licenses we bought elsewhere?",
         answer: "Yes. We take over the billing and support of existing Microsoft subscriptions, usually at your next renewal date. Users, mailboxes and files stay where they are, so the switch does not affect your team."
       },
       {
         question: "Can you migrate us from Google Workspace or an old Exchange server?",
-        answer: "Yes. We migrate mail, calendars, contacts and files from Google Workspace, on-premises Exchange, IMAP mail and other Microsoft 365 tenants. Cutover is planned outside working hours, so your team keeps working."
+        answer: "Yes. We migrate mail, calendars, contacts and files from Google Workspace, on-premises Exchange, IMAP mail and other Microsoft 365 tenants. Cutover is planned outside working hours, so your team keeps working.",
+        links: [
+          { text: "Google Workspace", href: "/gsuite-microsoft365-migration" },
+          { text: "on-premises Exchange", href: "/migrate-to-exchange" },
+          { text: "other Microsoft 365 tenants", href: "/tenant-to-tenant-migration-services" }
+        ]
       },
       {
         question: "Can our Microsoft data stay in the UAE?",
-        answer: "Azure lets you place workloads in UAE North in Dubai or UAE Central in Abu Dhabi. For Microsoft 365, where your data is stored depends on your tenant and Microsoft data residency terms. We confirm the options for your organisation during planning."
+        answer: "Azure lets you place workloads in UAE North in Dubai, or in UAE Central in Abu Dhabi on request. For Microsoft 365, where your data is stored depends on your tenant and Microsoft data residency terms. We confirm the options for your organization during planning."
       },
       {
         question: "Do you support Microsoft tenants you did not set up?",
@@ -564,8 +548,8 @@ export const page: MicrosoftPageData = {
     highlightLast: 4,
     steps: [
       "Tell us your users, current setup and what you need.",
-      "We review it and recommend the licence mix and the plan.",
-      "You get a proposal with licences, scope, timeline and quote."
+      "We review it and recommend the license mix and the plan.",
+      "You get a proposal with licenses, scope, timeline and quote."
     ],
     glance: {
       strong: "Microsoft Solutions Partner in Dubai",
@@ -575,10 +559,10 @@ export const page: MicrosoftPageData = {
     tabs: [
       {
         value: "quote",
-        label: "New licences",
+        label: "New licenses",
         title: "Request a Microsoft quote",
-        pickName: "New licences",
-        doneName: "new licences",
+        pickName: "New licenses",
+        doneName: "new licenses",
         modelField: "product_area"
       },
       {
@@ -591,7 +575,7 @@ export const page: MicrosoftPageData = {
       {
         value: "renewal",
         label: "Renewal or add users",
-        title: "Renew or change licences",
+        title: "Renew or change licenses",
         pickName: "Renewal or add users",
         doneName: "renewal or add users",
         modelField: "product_area"
