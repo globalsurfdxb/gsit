@@ -1,4 +1,3 @@
-import { contactData } from "@/app/components/common/data";
 import type { EnvPageData } from "../types";
 
 // Generated from the CCTV handoff page retail-store-cctv-solutions-dubai.html
@@ -99,6 +98,7 @@ export const data: EnvPageData = {
     "Seara",
     "Bayara"
   ],
+  "headVariant": "default",
   "sections": [
     {
       "type": "caps",

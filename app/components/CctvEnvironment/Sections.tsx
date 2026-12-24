@@ -69,16 +69,18 @@ const BentoTitle = ({ title, dark }: { title: [string, string]; dark?: boolean }
   </h3>
 );
 
-const Btn = ({ text, href, outline = false, onDark = false }: { text: string; href: string; outline?: boolean; onDark?: boolean }) =>
+// shortText (optional): CustomButton swaps to it only when text would wrap
+// hideUrl (optional): a same-page target renders as a button, so no address shows on hover
+const Btn = ({ text, shortText, href, hideUrl, outline = false, onDark = false }: { text: string; shortText?: string; href: string; hideUrl?: boolean; outline?: boolean; onDark?: boolean }) =>
   outline ? (
-    <CustomButton text={text} href={href} icon="ArrowRight" bgButton="bg-white" dark={false} hoverBg="bg-[#fafafa]" className={onDark ? "!border-white" : ""} />
+    <CustomButton text={text} shortText={shortText} href={href} hideUrl={hideUrl} icon="ArrowRight" bgButton="bg-white" dark={false} hoverBg="bg-[#fafafa]" className={onDark ? "!border-white" : ""} />
   ) : (
-    <CustomButton text={text} href={href} icon="ArrowRight" bgButton="bg-primary" dark />
+    <CustomButton text={text} shortText={shortText} href={href} hideUrl={hideUrl} icon="ArrowRight" bgButton="bg-primary" dark />
   );
 
 const RowView = ({ row }: { row: Row }) => (
   <div className="mt-52 flex flex-col items-start gap-4 md:flex-row md:items-center md:gap-6">
-    {row.button && <Btn text={row.button.text} href={row.button.href} />}
+    {row.button && <Btn text={row.button.text} href={row.button.href} hideUrl={row.button.hideUrl} />}
     <p className="text-[16px] leading-[1.5] text-paragraph 3xl:text-[18px]">
       <Linked value={row.text} />
     </p>
@@ -249,7 +251,7 @@ function Sira({ data }: { data: SiraSection }) {
               <Linked value={c.text} className={c.dark ? "text-white underline underline-offset-[3px]" : undefined} />
             </p>
             <div className="mt-auto">
-              <Btn text={c.button.text} href={c.button.href} outline={c.dark} onDark={c.dark} />
+              <Btn text={c.button.text} shortText={c.button.shortText} href={c.button.href} outline={c.dark} onDark={c.dark} />
             </div>
           </article>
         ))}
@@ -257,6 +259,11 @@ function Sira({ data }: { data: SiraSection }) {
     </Section>
   );
 }
+
+// Consultation panel title: h3 by default, h2 when the page opts in (panel.titleTag); same look either way
+const PanelTitle = ({ tag: Tag = "h3", children }: { tag?: "h2" | "h3"; children: React.ReactNode }) => (
+  <Tag className="text-[24px] leading-[1.5] font-medium tracking-[-0.03em] text-primary">{children}</Tag>
+);
 
 /* ---------- Installation process: numbered steps, photo + consultation panel ---------- */
 function Process({ data }: { data: ProcessSection }) {
@@ -297,12 +304,12 @@ function Process({ data }: { data: ProcessSection }) {
             <div className="flex flex-col gap-8 rounded-2xl border border-[#e9e9e9] bg-linear-to-r from-[#f4f4f433] to-[#f0f0f033] p-6">
               <div className="flex max-w-[557px] flex-col gap-8">
                 <div>
-                  <h3 className="text-[24px] leading-[1.5] font-medium tracking-[-0.03em] text-primary">{data.panel.title}</h3>
+                  <PanelTitle tag={data.panel.titleTag}>{data.panel.title}</PanelTitle>
                   <p className="mt-4 text-[18px] leading-[1.445] text-paragraph">{data.panel.text}</p>
                 </div>
                 <div className="flex flex-wrap gap-4">
                   {data.panel.buttons.map((b, i) => (
-                    <Btn key={b.href} text={b.text} href={b.href} outline={i > 0} />
+                    <Btn key={b.href} text={b.text} href={b.href} hideUrl={b.hideUrl} outline={i > 0} />
                   ))}
                 </div>
               </div>

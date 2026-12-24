@@ -1,4 +1,3 @@
-import { contactData } from "@/app/components/common/data";
 import type { EnvPageData } from "../types";
 
 // Generated from the CCTV handoff page warehouse-cctv-surveillance-system.html
@@ -101,6 +100,7 @@ export const data: EnvPageData = {
     "Seara",
     "Bayara"
   ],
+  "headVariant": "default",
   "sections": [
     {
       "type": "service-grid",

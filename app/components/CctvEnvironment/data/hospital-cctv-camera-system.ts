@@ -1,4 +1,3 @@
-import { contactData } from "@/app/components/common/data";
 import type { EnvPageData } from "../types";
 
 // Generated from the CCTV handoff page hospital-cctv-camera-system.html
@@ -107,6 +106,7 @@ export const data: EnvPageData = {
     ]
   },
   "clients": true,
+  "headVariant": "default",
   "sections": [
     {
       "type": "caps",
