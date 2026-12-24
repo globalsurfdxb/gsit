@@ -98,7 +98,7 @@ export interface ProcessSection {
   columns?: 3 | 5; // steps per row on desktop
   steps: { title: string; text: TextWithLinks }[];
   image?: { src: string; alt: string; caption?: string; position?: string };
-  panel?: { title: string; text: string; buttons: Btn[]; checklist: string[] };
+  panel?: { title: string; titleTag?: "h2" | "h3"; text: string; buttons: Btn[]; checklist: string[] }; // titleTag: opt-in heading level of the title (default h3, same look)
 }
 
 export interface WhySection {
