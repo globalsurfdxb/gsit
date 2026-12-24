@@ -166,6 +166,7 @@ export const page: MicrosoftPageData = {
     },
   ],
   heroPhoto: true, // full-width photo banner
+  heroDark: true, // dark hero from 768px up; phones keep the light hero
   heroOverlay: true, // white fade on the left, behind the copy
   hero: {
     tag: "Microsoft Teams Migration",

@@ -49,6 +49,7 @@ export interface MicrosoftPageData {
   // end: clear from here; from: screen width in px it applies from. E.g. [{ solid: 35, end: 90 }, { from: 1024, solid: 30, end: 80 }]
   heroOverlayFade?: OverlayFadeStep[];
   heroNoFade?: boolean; // opt-in: no fade at all over the photo banner (the photo carries its own)
+  heroDark?: boolean; // opt-in, photo banner: dark hero (navy fade, white text) from 768px up; phones keep the light hero
   heroTabletOverlay?: boolean; // opt-in: extra white fade from the left on tablets only (768–1279px), so the copy stays readable over the photo
   sections: Section[];
   // showAllOnMobile: opt-in, phones show every question with no "See All" button

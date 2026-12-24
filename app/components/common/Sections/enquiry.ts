@@ -22,10 +22,16 @@ export interface EnquiryField {
   options?: (string | EnquiryOption)[];
   groups?: { label: string; options: (string | EnquiryOption)[] }[]; // select: options in labelled groups (after any plain options)
   placeholder?: string;
-  // Optional, date fields: picked from the site's calendar pop-up (common/forms/CalendarField) instead of the browser's
-  // date box. Past dates can't be picked; with `required`, the form asks for a date before sending.
-  // Month fields: a month grid by year (sent as YYYY-MM); months before the current one can't be picked.
+  // Every month and date field uses the site's calendar pop-up (common/forms/CalendarField): month fields a month grid
+  // by year (sent as YYYY-MM), date fields a day calendar (YYYY-MM-DD).
+  // Which dates can be picked follows what the field asks for (see `when`); calendar: true is kept for older data.
   calendar?: boolean;
+  // Optional, month and date fields: which dates can be picked. Left out, it follows the label:
+  // "Purchase date" (purchase, bought, installed) → "past": up to this month / today;
+  // expiry dates (licence or support expiry) → "any": a licence that already ran out can still be renewed;
+  // everything else (target, renewal, contract end, preferred date) → "future": from this month / today.
+  // "any": no limit. Dates outside the range can't be picked, and the form won't send one.
+  when?: "future" | "past" | "any";
   required?: boolean; // calendar fields only: a date must be picked (red * on the label)
   // On these tabs, show the field only while another field is empty or has one of these values
   onlyWhen?: { field: string; values: string[]; tabs: string[] };

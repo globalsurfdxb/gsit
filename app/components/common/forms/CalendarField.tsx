@@ -5,7 +5,7 @@ import { CalendarDays, ChevronLeft, ChevronRight } from "lucide-react";
 
 // Date field with the site's calendar pop-up (same look as the Barco demo form's "Preferred date").
 // The picked date is sent in a hidden input as YYYY-MM-DD and shown as dd-mm-yyyy.
-// Dates before `min` can't be picked.
+// Dates before `min` or after `max` can't be picked.
 // Opt-in mode="month": a month grid by year instead; the month is sent as YYYY-MM and shown as "December 2026".
 
 export const isoDate = (d: Date) =>
@@ -33,6 +33,7 @@ export default function CalendarField({
   value,
   onChange,
   min,
+  max,
   invalid,
   describedBy,
   dialogLabel = "Choose a date",
@@ -45,6 +46,7 @@ export default function CalendarField({
   value: string; // YYYY-MM-DD (month mode: YYYY-MM) or ""
   onChange: (value: string) => void;
   min?: string; // earliest date that can be picked, YYYY-MM-DD (month mode: earliest month, YYYY-MM)
+  max?: string; // latest date that can be picked, same format as min
   invalid?: boolean;
   describedBy?: string;
   dialogLabel?: string;
@@ -112,6 +114,7 @@ export default function CalendarField({
   });
   // Month mode pages by year, the date calendar by month
   const canGoBack = !min || (monthMode ? visibleMonth.getFullYear() > parse(min).getFullYear() : monthIndex(visibleMonth) > monthIndex(parse(min)));
+  const canGoForward = !max || (monthMode ? visibleMonth.getFullYear() < parse(max).getFullYear() : monthIndex(visibleMonth) < monthIndex(parse(max)));
   const step = (by: number) =>
     setVisibleMonth(monthMode ? new Date(visibleMonth.getFullYear() + by, 0, 1) : new Date(visibleMonth.getFullYear(), visibleMonth.getMonth() + by, 1));
   const pick = (next: string) => {
@@ -122,7 +125,7 @@ export default function CalendarField({
 
   const toggle = () => {
     if (!open) {
-      const seed = value ? parse(value) : min ? parse(min) : new Date();
+      const seed = value ? parse(value) : min ? parse(min) : max ? parse(max) : new Date();
       setVisibleMonth(new Date(seed.getFullYear(), seed.getMonth(), 1));
     }
     setOpen((o) => !o);
@@ -171,8 +174,9 @@ export default function CalendarField({
             <button
               type="button"
               aria-label={monthMode ? "Next year" : "Next month"}
+              disabled={!canGoForward}
               onClick={() => step(1)}
-              className="grid size-8 place-items-center rounded-lg text-[#374151] hover:bg-[#f1f5f9]"
+              className="grid size-8 place-items-center rounded-lg text-[#374151] hover:bg-[#f1f5f9] disabled:cursor-not-allowed disabled:text-[#c5cbd5]"
             >
               <ChevronRight aria-hidden="true" className="size-4" />
             </button>
@@ -182,7 +186,7 @@ export default function CalendarField({
               {MONTHS.map((label, m) => {
                 const iso = isoMonth(new Date(visibleMonth.getFullYear(), m, 1));
                 const selected = iso === value;
-                const disabled = !!min && iso < min;
+                const disabled = (!!min && iso < min) || (!!max && iso > max);
                 const current = iso === isoMonth(new Date());
                 return (
                   <button
@@ -219,7 +223,7 @@ export default function CalendarField({
               if (!day) return <span key={`empty-${index}`} aria-hidden="true" />;
               const iso = isoDate(day);
               const selected = iso === value;
-              const disabled = !!min && iso < min;
+              const disabled = (!!min && iso < min) || (!!max && iso > max);
               return (
                 <button
                   key={iso}
