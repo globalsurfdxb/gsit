@@ -24,8 +24,8 @@ const Index = () => {
       <BannerMain bannerData={bannerData} classpointdes="lg:w-[160px] 2xl:w-[188.25px]"  descstyle="max-w-[60ch]" padding={'pt-[332px]   pb-4 md:py-[82px]  lg:py-[80px] 2xl:py-[128px]  3xl:py-[146px]'} />
       <TrustedBy TrustedbyData={TrustedbyData} />
       <Overview data={techData} gridcount={3} variant={'subtitleBorder'} subtitleClass="lg:max-w-full" />
-      <DigitalSignage data={digitalsignageData} gridcount="3" subtitleClass='max-w-[160ch]' variant={'subtitleBorder'} />
-      <GSITDifference competitorData={diffData} variant={'defaultBorder'} subtitleClass="max-w-[40ch]" theme="dark" />
+      <DigitalSignage id="smart-digital-signage" data={digitalsignageData} gridcount="3" subtitleClass='max-w-[160ch]' variant={'subtitleBorder'} />
+      <GSITDifference competitorData={diffData} variant={'defaultBorder'} subtitleClass="max-w-[40ch]" theme="dark" headerAs="p" />
       <BusinessImpact data={longtermValueData} variant={'default'} subtitleClass='max-w-[40ch]' />
       <Fetures data={featuresData} gridcount={4} variant={'subtitle'} subtitleClass="lg:max-w-full" />
       <Usecase data={usecaseData} variant={'subtitle'} subtitleClass="max-w-[134ch]" />

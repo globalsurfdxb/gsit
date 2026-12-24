@@ -1,12 +1,13 @@
 import Index from "@/app/components/CctvEnvironment/Index";
-import { envMetadata, ldScript } from "@/app/components/CctvEnvironment/seo";
+import { homeCctvMetadata, homeCctvJsonLd } from "@/app/components/CctvEnvironment/seo/home-cctv-camera.seo";
 import { data } from "@/app/components/CctvEnvironment/data/home-cctv-camera";
 
-export const metadata = envMetadata(data);
+// Async: the share image is read from the banner file (bannerShareImage)
+export const generateMetadata = homeCctvMetadata;
 
 const page = () => (
   <>
-    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: ldScript(data) }} />
+    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: homeCctvJsonLd() }} />
     <Index data={data} />
   </>
 );

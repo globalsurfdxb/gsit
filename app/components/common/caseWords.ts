@@ -29,7 +29,7 @@ export const CASE_WORDS: string[] = [
   "DisplayLink", "AirPlay", "LED", "LCD", "TFT", "HD", "UHD", "HDR", "CMOS", "RGB", "TV", "PC", "VESA", "KVM",
   "HFOV", "DFOV", "VFOV", "FoV", "DFoV", "HFoV", "WDR", "LiDAR", "tVOC", "EDLA", "MAXHUB", "ClickShare", "IR", "CEC",
   "RCA", "OPS", "AVC", "MP", "AR", "BSS", "HAC", "DLED", "NTSC", "VGA", "DP", "SPDIF", "TVOC", "SD", "COB", "RSS", "MPEG", "WMV", "MKV", "FLV", "TS", "MP3", "JPG", "JPEG",
-  "HDCP", "RS-232", "AVB", "BGM", "VuWall",
+  "HDCP", "RS-232", "AVB", "BGM", "PA", "VuWall",
   "BMP", "PNG", "GIF", "GOB", "SMD",
 
   // Networking and connectivity
