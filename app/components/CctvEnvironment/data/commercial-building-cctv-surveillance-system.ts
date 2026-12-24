@@ -1,21 +1,97 @@
 import type { EnvPageData } from "../types";
+import { CANONICAL_SITE } from "@/app/components/common/site";
+import { businessRef } from "@/app/components/common/businessSchema";
+
+// Schema IDs and URLs on the live domain
+const URL = `${CANONICAL_SITE}/commercial-building-cctv-surveillance-system`;
+const TITLE = "Commercial Building CCTV Installation in Dubai | GS IT";
+const DESCRIPTION =
+  "Commercial building CCTV installation in Dubai for office towers, malls and mixed-use properties, with central monitoring, 4K cameras and support.";
+const SERVICE_NAME = "Commercial Building CCTV Installation in Dubai";
+const SERVICE_TYPE = "Commercial building CCTV installation";
+const SERVICE_DESCRIPTION =
+  "Building survey and camera layout, supply and installation, central monitoring, recording and storage, alarm and access control integration, and maintenance for office towers, malls and mixed-use buildings in Dubai.";
+const OFFERS = [
+  "Building Survey & Camera Layout",
+  "Supply & Installation",
+  "Central Monitoring & Alerts",
+  "Recording & Storage",
+  "Alarm & Access Control Integration",
+  "Maintenance & 24/7 Support",
+];
 
 // Generated from the CCTV handoff page commercial-building-cctv-surveillance-system.html
 export const data: EnvPageData = {
   "slug": "/commercial-building-cctv-surveillance-system",
   "seo": {
-    "title": "Commercial Building CCTV Installation in Dubai | Towers & Malls | GS IT",
-    "description": "Commercial building CCTV in Dubai for office towers, malls and mixed-use buildings: SIRA-certified installation, 4K and HDR cameras, central monitoring and 24/7 support.",
+    "title": TITLE,
+    "description": DESCRIPTION,
+    "ogTitle": "CCTV for Commercial Buildings in Dubai: Towers, Malls & Mixed-Use | GS IT",
+    "ogDescription": "Survey, install and monitor CCTV across lobbies, lifts, car parks and loading docks, with SIRA-approved engineers and 24/7 support for your building.",
+    // Share image: app/(user)/commercial-building-cctv-surveillance-system/page.tsx takes it from the banner (mobile banner, real size and type, banner alt)
     "image": "/assets/images/cctv-commercial-building/commercial-building-cctv-dubai-hero.jpg",
     "imageWidth": 920,
     "imageHeight": 765,
     "imageAlt": "Wall-mounted display on a media unit in a furnished room",
     "crumb": "Commercial Building CCTV"
   },
+  // Schema from the SEO handoff, each block printed as its own script by the page.
+  // The ProfessionalService block is printed site-wide by the shared layout (common/BusinessJsonLd.tsx); these point at it with businessRef.
+  // The Service image and primaryImageOfPage are set from the banner, and the FAQPage questions from the visible FAQ (envPageJsonLd in ../seo.ts).
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "@id": `${URL}#webpage`,
+      url: URL,
+      name: TITLE,
+      description: DESCRIPTION,
+      inLanguage: "en-US",
+      isPartOf: { "@id": `${CANONICAL_SITE}/#website` },
+      publisher: businessRef,
+      about: { "@id": `${URL}#service` },
+      mainEntity: { "@id": `${URL}#service` },
+      breadcrumb: { "@id": `${URL}#breadcrumb` },
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "@id": `${URL}#service`,
+      name: SERVICE_NAME,
+      serviceType: SERVICE_TYPE,
+      url: URL,
+      description: SERVICE_DESCRIPTION,
+      mainEntityOfPage: { "@id": `${URL}#webpage` },
+      provider: businessRef,
+      areaServed: [
+        { "@type": "City", name: "Dubai" },
+        { "@type": "Country", name: "United Arab Emirates" },
+      ],
+      audience: { "@type": "BusinessAudience", name: "Building owners, landlords and facility managers in Dubai" },
+      isRelatedTo: [
+        { "@type": "Service", name: "CCTV Solutions and Installation in Dubai", url: `${CANONICAL_SITE}/cctv-solutions` },
+        { "@type": "Service", name: "CCTV AMC services", url: `${CANONICAL_SITE}/cctv-amc-services-dubai` },
+        { "@type": "Service", name: "Access control systems", url: `${CANONICAL_SITE}/access-control-systems` },
+      ],
+      hasOfferCatalog: {
+        "@type": "OfferCatalog",
+        name: "Commercial Building CCTV services",
+        itemListElement: OFFERS.map((name) => ({ "@type": "Offer", itemOffered: { "@type": "Service", name } })),
+      },
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "@id": `${URL}#faq`,
+      url: URL,
+      isPartOf: { "@id": `${URL}#webpage` },
+    },
+  ],
+  bannerOverlayHideFrom:1550,
   "service": {
-    "name": "Commercial Building CCTV Installation in Dubai",
-    "serviceType": "Commercial building CCTV installation",
-    "description": "Building survey and camera layout, supply and installation, central monitoring, recording and storage, alarm and access control integration, and maintenance for office towers, malls and mixed-use buildings in Dubai.",
+    "name": SERVICE_NAME,
+    "serviceType": SERVICE_TYPE,
+    "description": SERVICE_DESCRIPTION,
     "audience": {
       "type": "BusinessAudience",
       "name": "Building owners, landlords and facility managers in Dubai"
@@ -31,17 +107,10 @@ export const data: EnvPageData = {
       },
       {
         "name": "Access control systems",
-        "url": "/elv-company-in-dubai"
+        "url": "/access-control-systems"
       }
     ],
-    "offers": [
-      "Building Survey & Camera Layout",
-      "Supply & Installation",
-      "Central Monitoring & Alerts",
-      "Recording & Storage",
-      "Alarm & Access Control Integration",
-      "Maintenance & 24/7 Support"
-    ]
+    "offers": OFFERS
   },
   "banner": {
     "crumbs": [
@@ -76,7 +145,8 @@ export const data: EnvPageData = {
         "icon": "ArrowRight",
         "bgButton": "bg-primary",
         "dark": true,
-        "href": "#cb-quote"
+        "href": "#cb-quote",
+        "hideUrl": true
       },
       {
         "text": "Call {phone}",
@@ -92,7 +162,7 @@ export const data: EnvPageData = {
         "desc": "5,000+ projects in the UAE"
       },
       {
-        "value": "SIRA certified",
+        "value": "SIRA approved",
         "desc": "Buildings, malls & ATMs"
       },
       {
@@ -141,7 +211,7 @@ export const data: EnvPageData = {
             "links": [
               {
                 "text": "cabling",
-                "href": "/structured-cabling-company"
+                "href": "/cctv-cabling"
               }
             ]
           }
@@ -177,7 +247,7 @@ export const data: EnvPageData = {
             "links": [
               {
                 "text": "access control",
-                "href": "/elv-company-in-dubai"
+                "href": "/access-control-systems"
               }
             ]
           }
@@ -405,7 +475,8 @@ export const data: EnvPageData = {
       "row": {
         "button": {
           "text": "Get a Free Consultation",
-          "href": "#cb-quote"
+          "href": "#cb-quote",
+          "hideUrl": true
         },
         "text": {
           "text": "Tenant looking for your own system? See office CCTV or retail CCTV.",
@@ -457,7 +528,8 @@ export const data: EnvPageData = {
           },
           "button": {
             "text": "Explore  <uppercase>SIRA CCTV</uppercase> Services",
-            "href": "/cctv-solutions"
+            "shortText": "<uppercase>SIRA CCTV</uppercase> Services",
+            "href": "/sira-approved-cctv-company-dubai"
           }
         },
         {
@@ -476,6 +548,7 @@ export const data: EnvPageData = {
           },
           "button": {
             "text": "Explore <uppercase>CCTV</uppercase> Maintenance",
+            "shortText": "<uppercase>CCTV</uppercase> Maintenance",
             "href": "/cctv-amc-services-dubai"
           },
           "dark": true
@@ -533,11 +606,13 @@ export const data: EnvPageData = {
       },
       "panel": {
         "title": "Get a free building CCTV consultation",
-        "text": "Tell us about your building, floors and car parks. Our certified technicians will suggest the right system.",
+        "titleTag": "h2",
+        "text": "Tell us about your building, floors and car parks. Our SIRA-approved engineers will suggest the right system.",
         "buttons": [
           {
             "text": "Get a Consultation",
-            "href": "#cb-quote"
+            "href": "#cb-quote",
+            "hideUrl": true
           },
           {
             "text": "Call {phone}",
@@ -572,7 +647,7 @@ export const data: EnvPageData = {
           },
           "title": "SIRA-approved installation",
           "text": {
-            "text": "As a SIRA-certified provider in Dubai, every installation for commercial buildings meets strict security standards."
+            "text": "As a SIRA-approved provider in Dubai, every installation for commercial buildings follows SIRA’s CCTV requirements."
           }
         },
         {
@@ -711,7 +786,7 @@ export const data: EnvPageData = {
     "tag": "Free consultation",
     "heading": "Seeking Smarter CCTV for\n Commercial Buildings?",
     "highlightLast": 2,
-    "text": "Our certified technicians can assist. We’ll review your building and recommend a system for every floor and car park.",
+    "text": "Our SIRA-approved engineers can assist. We’ll review your building and recommend a system for every floor and car park.",
     "image": "/assets/images/cctv-commercial-building/commercial-building-cctv-dubai-hero.webp",
     "steps": [
       {
