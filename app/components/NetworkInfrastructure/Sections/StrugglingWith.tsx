@@ -9,7 +9,8 @@ interface itemstype {
 title: string;
     highlightLast: number;
     cta: string;
-    href: string; 
+    href: string;
+    hideUrl?: boolean; // optional, same-page href ("#…"): a button instead of a link, so no address shows on hover
     items: itemstype[];
 
 }
@@ -35,6 +36,7 @@ export default function StrugglingWith({ data }: SliderKnowledgeInsightsProps) {
               /> 
               <CustomButton text={data.cta}
                           href={data.href}
+                          hideUrl={data.hideUrl}
                           bgButton="bg-primary   py-3 md:py-[16px] lg:py-[13.5px] 3xl:py-4"
                           dark={true}
                           />

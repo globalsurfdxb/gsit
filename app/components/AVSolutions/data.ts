@@ -188,6 +188,16 @@ export const solutionstitleData = {
         url: "/av-control-room-automation",
         highlighted: false,
       },
+      {
+        id: "room-acoustics",
+        titleLine1: "Room Acoustics & Sound Masking",
+        titleLine2: "",
+        description: "Less echo and better speech privacy for offices and meeting rooms.",
+        image: "/assets/images/avsolution/displays-audio-control8.jpeg",
+        alt: "Room Acoustics & Sound Masking",
+        url: "/room-acoustics-sound-masking-solutions",
+        highlighted: false,
+      },
     ],
   },
   {

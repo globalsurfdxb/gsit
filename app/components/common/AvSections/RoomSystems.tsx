@@ -45,6 +45,7 @@ const SPEC_KEYS = ["wall", "vc", "ctl", "int"] as const;
 export default function RoomSystems({ data, variant, subtitleClass, id = "rooms", label = "Crisis room types" }: Props) {
   const [cur, setCur] = useState(0);
   const room = data.rooms[cur];
+  const tabs = data.rooms.length > 1; // one room (e.g. the network solutions overview): its photo and panel alone, no tab row
 
   // Left/right arrows cycle through room types
   const onKey = (e: KeyboardEvent<HTMLButtonElement>, i: number) => {
@@ -60,6 +61,7 @@ export default function RoomSystems({ data, variant, subtitleClass, id = "rooms"
       <div className="container">
         <SectionHeader data={data} variant={variant} subtitleClass={subtitleClass} />
 
+        {tabs && (
         <div role="tablist" aria-label={label} className="mt-52 grid grid-cols-2 gap-2 sm:flex sm:flex-wrap sm:gap-4">
           {data.rooms.map((r, i) => (
             <button
@@ -79,8 +81,12 @@ export default function RoomSystems({ data, variant, subtitleClass, id = "rooms"
             </button>
           ))}
         </div>
+        )}
 
-        <div role="tabpanel" aria-live="polite" className="mt-8 grid items-stretch gap-[30px] lg:grid-cols-[1.1fr_1fr]">
+        <div
+          {...(tabs ? { role: "tabpanel", "aria-live": "polite" as const } : {})}
+          className={`${tabs ? "mt-8" : "mt-52"} grid items-stretch gap-[30px] lg:grid-cols-[1.1fr_1fr]`}
+        >
           <div
             role="img"
             aria-label={room.alt ?? room.title}

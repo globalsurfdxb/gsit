@@ -20,15 +20,15 @@ const Index = () => {
       <Banner data={bannerData} />
       <CounterHome data={statsData} />
        <TechPartner headerData={ClienteleData} variant={'default'} subtitleClass="lg:max-w-[32ch] xl:max-w-[45ch] " logo={logosData} />
-       <div id="whatwedo"> <WhatWeDo data={whatGsitData} variant={'defaultBorder'} subtitleClass="lg:max-w-[29ch]" /></div>
+       <WhyOnePartnerSection data={whyOnePartnerData} variant="subtitleBorder" />
+      <div id="whatwedo"> <WhatWeDo data={whatGsitData} variant={'defaultBorder'} subtitleClass="lg:max-w-[29ch]" /></div>
        <ApproachSection data={gsitApproachData } variant="subtitleBorder" /> 
-      <WhyOnePartnerSection data={whyOnePartnerData} variant="subtitleBorder" />
       <IndustriesWeServe data={IndustriesHeaderData} variant={'subtitle'} subtitleClass="max-w-[74ch]" />
       <Outcome data={ImpactStatsData} variant={'default'} subtitleClass="lg:max-w-[36ch]" />
        <Testimonials data={testimonialsData.review} header={testimonialsData.Header} />
            {/* <NumberedGrid data={quoteFactors as NumberedGridData} gridClass="grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4"  variant="subtitle"/> */}
     
-      <FaqSection faqHeaderData={faqHeaderData} faqData={faqHeaderData.faqData} variant={"default"} />
+      <FaqSection faqHeaderData={faqHeaderData} faqData={faqHeaderData.faqData} variant={"default"} numberOfListLeft={8} />
       <Cta data={ctaData} />
       {/* <div className="overflow-hidden"><KnowledgeInsights data={KnowledgeData} variant={'subtitle'} /></div> */}
     </>

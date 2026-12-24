@@ -1,463 +1,483 @@
-import { portfolioFormatted } from "@/app/components/common/data";
-import { portfolioData } from "../common/data";
-export const bannerData = {
-    backgroundImage: "/assets/images/network-infrastructure/banner.jpeg", 
-  mobbanner: "/assets/images/network-infrastructure/bannermob1.jpeg", 
-  tag: "Network Infrastructure Solutions Dubai, UAE · Since 2013",
-  heading: "Build the Reliable Network \n Your Business Demands",
-  highlightLast: 3,
-  description: "From the cable in the wall to the SD-WAN connecting your branches, we design every infrastructure layer of UAE businesses to work as one connected ecosystem.",
-  keypoints: [`${portfolioData.years}+ Years in UAE IT & Security`, "UAE TDRA-Aligned Deployment", "Multi-Vendor Certified Expertise", "SLA-Driven Support Services"],
+import type { FeatureItem as BannerData } from "@/app/components/common/Banner/BannerMain";
+import type { RoomSystemsData } from "@/app/components/common/AvSections/RoomSystems";
+import type { Choice, Head, PartnerTile } from "@/app/components/common/Sections/Solution/types";
+import type { CtaBandData } from "@/app/components/common/Sections/CtaBand";
+import type { CompareGridProps } from "@/app/components/common/Sections/Solution/HighlightCompare";
+import type { ProcedureDataType } from "@/app/components/common/Sections/ProcedureSteps";
+import type { ServicesDataType } from "@/app/components/common/Sections/ServicesGrid";
+import { enquiryHref, type EnquiryTabsData } from "@/app/components/common/Sections/enquiry";
+import { fillPortfolio } from "@/app/components/common/fillPortfolio";
+import type { ServiceMatchData } from "./Sections/ServiceMatch";
+
+// Visible content of /network-solutions, from the approved page design (network-solutions.html).
+// Head tags and JSON-LD are in ./seo.ts. {years}, {clients_formatted} and the other tokens are filled by fillPortfolio.
+// The site's shared Trusted By and client reviews stand in for the design's own versions of them.
+
+const IMG = "/assets/images/network-solutions";
+
+// Every "#enquiry" button opens the enquiry form at the end of the page (no address shows on hover)
+const FORM = enquiryHref("consultation");
+
+const bannerData: BannerData = {
+  tag: "Network solutions · Dubai & UAE · Since 2013",
+  heading: "Business & Enterprise \n Network Solutions in Dubai",
+  highlightLast: 4,
+  description:
+    "GS IT is a network solutions provider in Dubai. We design, install and support business and enterprise networks across the UAE. Switching, routing, Wi-Fi, SD-WAN and VPN are planned together, so your offices, branches and remote staff stay connected.",
+  backgroundImage: `${IMG}/network-solutions-dubai-hero.jpeg`,
+  // One alt for every screen size (the mobile banner is a crop of the same photo); also the share image alt
+  backgroundImageAlt: "Engineer in a hard hat checking an equipment cabinet",
+  mobbanner: `${IMG}/network-solutions-dubai-hero-mobile.jpeg`,
   buttons: [
     {
-      text: "Book Your Network Audit",
-      icon: "/assets/images/icons/fullarrow.svg",
+      text: "See our network solutions",
+      icon: "ArrowRight",
+      hoverScroll: true,
       bgButton: "bg-primary",
       dark: true,
-      href: "/contact-it-services-dubai",
-    } 
+      href: "#solutions",
+      hideUrl: true,
+    },
+    {
+      text: "Book a network assessment",
+      icon: "ArrowRight",
+      bgButton: "bg-white",
+      dark: false,
+      href: FORM,
+      hideUrl: true,
+    },
+  ],
+  points: [
+    { value: "{years}+", desc: "Years in the UAE" },
+    { value: "{clients_formatted}+", desc: "UAE businesses served" },
+    { value: "Multi-vendor", desc: "Platform chosen by fit" },
+    { value: "End-to-end", desc: "Design to support" },
   ],
 };
 
- 
-export const issuesData = {
-title:'Struggling with these issues?',
-highlightLast:2,
-cta:"Let's Fix Your Network",
-href:'/contact-it-services-dubai',
-items:[
-  { id: "outages", text: "Network outages your users discover before the IT team does" },
-  { id: "legacy-cabling", text: "Legacy cabling limiting the performance of modern systems" },
-  { id: "cloud-apps", text: "Cloud apps running slowly due to unoptimized WAN architecture" },
-  { id: "infrastructure", text: "Infrastructure designed years ago but never properly reassessed" },
-  { id: "servers", text: "Servers struggling under workloads they were never sized for" },
-  { id: "vendors", text: "Juggling multiple vendors while core issues remain unresolved" },
-]
-};
-export const whatWeDoData = {
-    backgroundImage: "/assets/images/network-infrastructure/main.jpeg", 
-  mobbanner: "/assets/images/network-infrastructure/mob-main.jpg", 
-  tag: "What We Do",
-  heading: "Setting the Network Foundation of Your Business ",
-  highlightLast: 4,
-  description: ["Most network failures aren't caused by faulty hardware, they're caused by network solutions that were never designed for the load it's carrying. GS IT approaches every project with a full-site audit before any cable is pulled or switch is racked.",
-   "We design, supply, install, and support complete network and infrastructure environments for Dubai businesses from the physical layer (cabling, racks, fiber) all the way to the logical layer (routing policies, SD-WAN, synchronized storage). Every element is tested, documented, and handed over with a clear support path."]
- 
-};   
-export const SectionHeaderData = {
-  tag: "Why It Matters ",
-  heading: "Resilient Network Infrastructures: \n A Business-Critical Priority in Dubai",
-  highlightLast: 5,
-  subhead: "In a market where uptime, compliance, and connectivity directly affect revenue, your network infrastructure is no longer a back-office concern. It's a competitive differentiator.",
-  servicesData : [
-  {
-    icon: "TrendingDown",
-    title: "Revenue Loss from Downtime",
-    description: "Proactive monitoring and redundant designs prevent network failures from impacting your business revenue. ",
-    href: "#",
-    featured: true,
-  },
-  {
-    icon: "CloudAlert",
-    title: "Cloud Performance Gaps",
-    description: "Local cloud performance depends on the quality of WAN design rather than just the software subscription.",
-    href: "#",
-    featured: false,
-  },  
-  {
-    icon: "ShieldCogCorner",
-    title: "Smart Dubai Demands Smart Systems",
-    description: "Modern UAE premises must use segmented network zones to integrate smart metering and IoT connectivity.",
-    href: "#",
-    featured: false,
-  },  
-  {
-    icon: "/assets/images/icons/loctions.svg",
-    title: "Multi-Site Management Complexity",
-    description: "Unified architecture across various branches in UAE enables consistent security and lowers management costs.",
-    href: "#",
-    featured: false,
-  },  
-  {
-    icon: "/assets/images/icons/ecg.svg",
-    title: "Unpredictable Infrastructure Costs",
-    description: "Managed infrastructure maintenance under an SLA is more cost-effective than reactive emergency fixes.",
-    href: "#",
-    featured: false,
-  },  
-  {
-    icon: "FileSearchCorner",
-    title: "Compliance & Audit Exposure",
-    description: "Properly documented network records satisfy auditable standards set by UAE data and telecom authorities.",
-    href: "#",
-    featured: false,
-  },  
-]
-};
-export const networkData = {
-  tag: "WHAT YOUR NETWORK NEEDS",
-  heading: "The Gaps Most Dubai Networks \n Have & What Addresses Them",
-  highlightLast: 5, 
-  subhead: "Network infrastructure gaps quietly affect performance long before businesses notice operational delays or connectivity instability.",
-  headers : {
-    scenario: "Area",
-    without: "What Most Networks Are Missing",
-    with: "How GS IT Fixes the Gap ",
-  },
-   table: [ 
-  {
-    scenario: "Visibility",
-    without: "Faults become visible only after users report outages or slow performance issues ",
-    with: "Unified dashboard configuration that allows monitoring along with real-time alerts  "
-  },  
-  {
-    scenario: "Physical Layer ",
-    without: "Aging or uncertified cabling limits bandwidth stability across connected systems ",
-    with: "Certified Cat6A and fiber infrastructure with complete testing and handover documentation "
-  },  
-  {
-    scenario: "WAN Performance ",
-    without: "Cloud applications run across unmanaged links without traffic prioritization or failover ",
-    with: "SD-WAN architecture that prioritizes business-critical traffic through the best available path "
-  },  
-  {
-    scenario: "Segmentation ",
-    without: "Flat networks allow guest devices and core systems to share the same environment ",
-    with: "VLAN segmentation isolates departments, IoT devices, guest access, and critical infrastructure "
-  },  
-  {
-    scenario: "Documentation ",
-    without: "Missing topology records make troubleshooting and future expansion unnecessarily difficult ",
-    with: "Complete infrastructure documentation including diagrams, cable schedules, and configuration records "
-  },  
-  {
-    scenario: "Accountability ",
-    without: "Multiple vendors create confusion when issues affect different infrastructure layers together ",
-    with: "One infrastructure partner with a defined SLA and centralized escalation management process "
-  },  
-  {
-    scenario: "Wireless Coverage ",
-    without: "Inconsistent Wi-Fi coverage creates dead zones across workspaces and meeting areas ",
-    with: "Managed Wi-Fi infrastructure designed for stable coverage and seamless user connectivity "
-  },  
-  {
-    scenario: "Scalability ",
-    without: "Legacy infrastructure struggles to support future growth and additional workloads ",
-    with: "Scalable network architecture prepared for expansion without major infrastructure redesign "
-  },  
-  {
-    scenario: "Security ",
-    without: "Limited visibility into network activity increases operational and cybersecurity exposure ",
-    with: "Secure infrastructure environments with monitoring, access control, and protected connectivity "
-  },  
-  {
-    scenario: "Storage & Access ",
-    without: "Fragmented storage systems slow file access and complicate backup management daily ",
-    with: "Centralized storage infrastructure with synchronized access and simplified data availability "
-  },  
-  
-],
-cta:{
-  title: "Not sure which gaps apply to your network environment?  ",
-  description:"We assess it at no cost before any commitment ",
-  button:'Get a Free Consultation',
-  background:"bg-[#F5F9FC]", 
-  href:"/contact-it-services-dubai"
-}
-};
-export const CoreFeaturesData = {
-  tag: "Core Features ",
-  heading: "Built Around \n Stability, Visibility & Long-Term Scalability  ",
-  highlightLast: 5, 
-  subhead: "The performance of network infrastructure solutions determines how efficiently every component communicates across the business environment. ",
-  table: [
-   {
-    icon: "Waypoints",
-    title: "Centralized Network Visibility",
-    description: "Single-pane dashboards provide live traffic metrics across your entire infrastructure to eliminate internal blind spots.",
-    href: "",
-  },
-  {
-    icon: "/assets/images/icons/env.svg",
-    title: "Secure Remote Accessibility",
-    description: "Encrypted VPN pathways and zero-trust access controls protect remote staff connections without exposing core internal assets. ",
-    href: "",
-  }, 
-  {
-    icon: "UsersRound",
-    title: "Multi-Vendor Compatibility",
-    description: "Integrating new hardware directly into existing legacy ecosystems happens without causing operational downtime or conflicts.  ",
-    href: "",
-  }, 
-  {
-    icon: "ArrowUp10",
-    title: "Intelligent Traffic Prioritization",
-    description: "Configuring dynamic QoS rules prioritizes critical voice and video calls above less urgent web downloads during congestion. ",
-    href: "",
-  }, 
-  {
-    icon: "/assets/images/icons/design.svg",
-    title: "Redundant Infrastructure Design",
-    description: "Installing automated failover links and dual-controller systems keeps operations online if your primary connection drops. ",
-    href: "",
-  }, 
-  {
-    icon: "Scaling",
-    title: "Scalable Deployment Models",
-    description: "We architect modular network blocks, allowing you to expand ports or storage step-by-step as company headcounts increase. ",
-    href: "",
-  }, 
-],
- 
-};
-export const partnersHeaderData = {
-  tag: " Technology Partners",
-  heading: "Trusted Technology Alliances ",
-  highlightLast: 1 
-  }; 
- export const TechnologyAlliancesData = [
-  { src: `/assets/images/structured-cabling/cl1.svg`, alt: "CommScope" },
-  { src: `/assets/images/structured-cabling/cl2.svg`, alt: "R&M" },
-  { src: `/assets/images/structured-cabling/cl3.svg`, alt: "Legrand" },
-  { src: `/assets/images/structured-cabling/cl4.svg`, alt: "Panduit" },
-  { src: `/assets/images/structured-cabling/cl5.svg`, alt: "Schneider Electric" },
-];
- export const whygsData = {
-  tag: "Why Choose GS IT",
-  heading: "What Sets Us Apart as a \n Network Solutions Provider ",
-  highlightLast: 3,  
-  subhead: `GS IT takes end-to-end accountability for every network infrastructure solution under one written SLA, delivered by our own certified engineers. Here's why over ${portfolioFormatted.clients} UAE businesses have chosen GS IT as their network solutions company and why they stay.`,
-  whygs:[
-  {
-    "title": "Enterprise Deployment Experience",
-    "description": `${portfolioData.years} years of deploying complex network systems across fast-moving corporate environments within the UAE.`
-  }, 
-  {
-    "title": "UAE Standards-Aligned Deployment",
-    "description": "Every structural layout complies with specific TDRA regulations alongside local telecom authority mandates."
-  }, 
-  {
-    "title": "SLA-Driven Technical SupportR",
-    "description": "We design unified ELV systems integrating all subsystems like CCTV, access control, fire alarms, and telephony into a connected infrastructure."
-  }, 
-  {
-    "title": "Multi-Vendor Technology Expertise",
-    "description": "Our engineers maintain active certifications to deploy advanced technologies from multiple industry leaders."
-  }, 
-  {
-    "title": "Full Documentation at Handover",
-    "description": "Topology diagrams, cable schedules, config baselines, and test certificates delivered at project close."
-  }, 
-  {
-    "title": "Ongoing Maintenance & Support",
-    "description": "Scheduled hardware updates and proactive system patches maintain peak infrastructure performance day or night."
-  }, 
-]
-}; 
-export const recomData = {
-    backgroundImage: "/assets/images/network-infrastructure/cta.jpeg", 
-  mobbanner: "/assets/images/network-infrastructure/cta-mob.jpeg", 
-  tag: "Get expert recommendations",
-  heading: "Planning to upgrade \n your network infrastructure? ",
-  highlightLast: 3,
-  description:"We assess what you have, tell you what it needs, and scope a solution that fits your business and your budget.",
-  cta: "Book Your Free Site Survey",
-  ctaHref: "/contact-it-services-dubai",
-  points:['Structured Network Architecture ','Secure Infrastructure Deployment','Hybrid Connectivity Solutions','SLA-Backed Service Contracts '  ]
-}; 
-export const faqHeaderData = {
-  tag: "QUESTIONS WE GET ASKED",
-  heading: "Common Questions on Network \n Infrastructure Solutions",
-  highlightLast:7,
- faqData : [
-  {
-    question: "How long does a typical network infrastructure project take?",
-    answer: 'Timeline varies by scope. Structured cabling for a single office floor typically completes in 3 to 5 days. Multi-floor or multi-site enterprise networking solutions are delivered in phases to minimize disruption. As a trusted network company in Dubai, GS IT provides a full project schedule before any work begins, with milestones, delivery dates, and testing checkpoints defined and agreed upfront.',
-  },  
-  {
-    question: "Do you handle both cabling and active network equipment, or just one?",
-    answer: "Both. GS IT designs and installs the full stack of business network solutions as a single scoped project covering structured cabling, switching, routing, and wireless. You won't need a separate vendor for each layer at all." 
-  },  
-  {
-    question: "Can you upgrade our existing network without taking us offline? ",
-    answer: 'Yes. As an experienced network service provider, we plan deployments considering your business hours. Critical cutover work happens in approved maintenance windows, and we pre-stage all hardware before touching the live environment. No surprise downtime.',
-  },  
-  {
-    question: "What’s the difference between Cat6, Cat6A, and fiber optic cabling?",
-    answer: 'Cat6 supports 10Gbps up to 55 meters; Cat6A extends that to 100 meters and handles higher-density environments. Fiber optic delivers lossless transmission over much longer distances with far higher bandwidth which is preferred for data center backbones, interfloor runs, and any application where latency and signal loss are critical.',
-  },  
-  {
-    question: "How do you size a switching infrastructure for a growing team?",
-    answer: 'We baseline current device count then apply a 30 to 40 percent headroom rule. Port capacity matters less than uplink bandwidth and PoE budget. Those are where under-spec decisions cause pain first.',
-  },  
-  {
-    question: "Is SD-WAN viable for businesses with a single Dubai office? ",
-    answer: "It depends on whether you have remote users or branch-to-cloud traffic volumes. SD-WAN earns its cost in multi-site or hybrid-work environments. We won't recommend it where a simpler solution does the job.",
-  },  
-  {
-    question: "What does fiber optic cabling actually cost compared to copper for an office? ",
-    answer: 'Fiber backbone between floors typically runs 20 to 35 percent higher upfront than copper. That gap closes within two switch refresh cycles because fiber never needs replacing when speeds increase on your network.',
-  },  
-  {
-    question: "What's covered under your AMC for network & infrastructure solutions?",
-    answer: "Scheduled health checks, firmware management, fault response within four hours on-site, and config backup maintenance are all included in our AMC for network infrastructure solutions. Hardware replacement is scoped separately so you're not paying for coverage your environment doesn't need.",
-  },  
-  {
-    question: "How do you reduce disruption during infrastructure deployment projects?",
-    answer: 'Deployment of our advanced network solutions are phased carefully around operational schedules to minimize workflow interruption. Existing infrastructure remains active until testing confirms that the upgraded environment is fully stable and ready for complete operational transition.',
-  },  
-  {
-    question: "Can your infrastructure solutions support hybrid work environments?",
-    answer: 'Yes. GS IT designs industrial networking solutions that support secure remote access and centralized resource availability. Businesses can maintain stable communication between office, users, and remote teams without creating unnecessary operational complexity internally.',
-  },  
-]
+const issuesData = {
+  title: "Does Your Network \n Do This?",
+  highlightLast: 2,
+  cta: "Let's fix your network",
+  href: FORM,
+  hideUrl: true,
+  items: [
+    { id: "video-calls", text: "Video calls freeze when the office gets busy" },
+    { id: "wifi-drops", text: "Wi-Fi drops as people move between rooms and floors" },
+    { id: "single-line", text: "One failed internet line takes a whole branch offline" },
+    { id: "shared-network", text: "Guests, staff and cameras share the same network" },
+    { id: "slow-vpn", text: "Remote staff wait on a slow or unreliable VPN" },
+    { id: "no-diagram", text: "Nobody has an up-to-date diagram of the network" },
+  ],
 };
 
-
-
-export const solutionstitleData = {
-  tag: "Our Solutions",
-  heading: "Architecting the Network \n Foundation of Dubai Businesses",
+// "What we do": photo beside one panel, the same pattern as Room Systems on /crisis-room-av-solutions (one room, no tabs).
+// The panel's four cells use the room spec keys: wall = Core, vc = Wireless, ctl = Site links, int = Monitoring.
+const overviewData: RoomSystemsData = {
+  tag: "What we do",
+  heading: "We Turn Patchwork \n Into a Planned Network",
   highlightLast: 4,
   subhead:
-    "Your network infrastructure decides the performance of every system that runs your business. We design, install, certify, and manage end-to-end network & infrastructure solutions, from the cable in the wall to the monitoring dashboard that watches it.",
-  cardData: [
+    "A switch is added for a new team. An access point goes up after a complaint. A branch opens on whatever line is available. Each fix works on its own, but together they leave you with a network that is slow and hard to secure.",
+  specLabels: { wall: "Core", vc: "Wireless", ctl: "Site links", int: "Monitoring" },
+  button: { text: "Discuss your network", href: FORM, enquiry: "consultation" },
+  rooms: [
     {
-      id: "networking",
-      label: "Networking & Connectivity",
-      cards: [ 
-        {
-          id: "managed-wifi-solutions",
-          titleLine1: "Managed Wi-Fi",
-          titleLine2: "Solutions",
-          description:
-            "Wi-Fi 6/6E with RF surveys, guest isolation, and central management ensures total coverage.",
-          image: "/assets/images/network-infrastructure/networking2.jpg",
-        },
-        {
-          id: "switching-routing",
-          titleLine1: "Switching &",
-          titleLine2: "Routing",
-          description:
-            "We configure Layer 2/3 hardware to route traffic on the fastest paths, cutting lag and data loss.",
-          image: "/assets/images/network-infrastructure/networking3.jpg",
-        },
-        {
-          id: "network-optimization",
-          titleLine1: "Network",
-          titleLine2: "Optimization",
-          description:
-            "Deploys automated QoS controls, real-time monitoring alerts, and proactive network threat defense.",
-          image: "/assets/images/network-infrastructure/networking4.jpg",
-        },
-        {
-          id: "vpn-sd-wan",
-          titleLine1: "VPN &",
-          titleLine2: "SD-WAN",
-          description:
-            "Intelligent traffic steering, secure remote access, and ZTNA policies without expensive MPLS dependency.",
-          image: "/assets/images/network-infrastructure/networking5.jpg",
-        },
-      ],
+      tab: "One network design",
+      image: `${IMG}/network-switch-cabling.jpeg`,
+      alt: "Engineer connecting a blue network cable to a switch port in a rack",
+      who: "One network design",
+      title: "Every Part Working Together",
+      lead: "GS IT assesses what you have, keeps what still does its job and replaces what does not.",
+      wall: "Switches and routers that move traffic",
+      vc: "Wi-Fi your people and guests connect to",
+      ctl: "Connections between offices, branches and remote staff",
+      int: "Alerts that show when something is wrong",
+    },
+  ],
+  note: {
+    text: "Planning servers, storage or telephony as well? See our",
+    link: { text: "IT infrastructure services", href: "/it-infrastructure" },
+  },
+};
+
+const solutionsHead: Head = {
+  tag: "Our network solutions",
+  heading: "Designed Together. \n One Connected Network.",
+  highlightLast: 3,
+  subhead:
+    "Our networking services suit one office or many sites. Take the full design or only the part you need. Either way, we check how it affects the rest of your network before anything changes.",
+};
+
+const solutions: Choice[] = [
+  {
+    image: { src: `${IMG}/switching-and-routing.jpeg`, alt: "Network engineer working on a switch rack with patch cables", width: 426, height: 284 },
+    title: "Switching & Routing",
+    text: {
+      text: "Managed switches and routers sized for your users, devices and floors, with separate VLANs for departments, guests and connected equipment.",
+    },
+    link: { text: "Switching and routing solutions", href: "/switching-and-routing-solutions" },
+  },
+  {
+    image: { src: `${IMG}/business-wifi.jpeg`, alt: "Man using a phone and laptop on office Wi-Fi", width: 426, height: 284 },
+    title: "Business Wi-Fi",
+    text: {
+      text: "Access points placed from a site survey and managed from one dashboard, so coverage holds across rooms, floors and outdoor areas.",
+    },
+    link: { text: "Wi-Fi solutions", href: "/wifi-solutions" },
+    chips: [
+      { text: "Managed Wi-Fi", href: "/managed-wifi-solutions-dubai" },
+      { text: "Enterprise & campus", href: "/enterprise-wifi-solutions" },
+      { text: "Hospitality", href: "/hospitality-wifi-solutions" },
+    ],
+  },
+  {
+    image: {
+      src: `${IMG}/sd-wan-branch-connectivity.jpeg`,
+      alt: "Network engineer monitoring UAE branch sites on an SD-WAN console",
+      width: 951,
+      height: 489,
+    },
+    title: "SD-WAN & Branch Connectivity",
+    text: {
+      text: "Two or more links per site, managed as one. Critical applications take the best path, and traffic moves to a second link when one fails.",
+    },
+    link: { text: "SD-WAN and branch connectivity", href: "/sd-wan-branch-connectivity-dubai" },
+  },
+  {
+    image: { src: `${IMG}/vpn-remote-access.jpeg`, alt: "Employee working remotely on a laptop", width: 810, height: 553 },
+    title: "VPN & Remote Access",
+    text: {
+      text: "Encrypted access for remote staff and site-to-site links between offices, with permissions set by user, device and application.",
+    },
+    link: { text: "Secure remote access", href: "/secure-remote-access-dubai" },
+  },
+  {
+    image: {
+      src: `${IMG}/network-security-firewalls.jpeg`,
+      alt: "Stack of Fortinet, Palo Alto Networks, Sophos and Cisco firewall appliances",
+      width: 653,
+      height: 435,
+    },
+    title: "Network Security",
+    text: {
+      text: "Firewalls at the edge and segmentation inside, so a problem on one device or guest connection has less room to spread.",
+    },
+    link: { text: "Next-generation firewalls", href: "/next-generation-firewall" },
+  },
+  {
+    image: { src: `${IMG}/network-monitoring.jpeg`, alt: "Engineer checking network equipment with a laptop", width: 426, height: 284 },
+    title: "Monitoring & Optimization",
+    text: {
+      text: "Alerts on links, switches and access points, with traffic priorities tuned so voice, video and business applications come first.",
+    },
+    link: { text: "24/7 IT monitoring and NOC", href: "/24-7-it-monitoring-noc-dubai" },
+  },
+];
+
+// Band under the solution cards
+const cablingBand: CtaBandData = {
+  title: "Is the cabling part of the problem?",
+  text: "Old or untested cabling limits even new switches and access points. We check it during the assessment and can handle it as its own scope.",
+  buttons: [{ text: "Structured cabling", href: "/structured-cabling-company", outline: true }],
+};
+
+const matchData: ServiceMatchData = {
+  tag: "Where to start",
+  heading: "Match the Problem \n to the Right Service",
+  highlightLast: 4,
+  rows: [
+    {
+      problem: "The office is slow, but the internet line tests fine",
+      link: { text: "Switching and routing", href: "/switching-and-routing-solutions" },
+      note: "The bottleneck is often an overloaded switch, uplink or flat network.",
     },
     {
-      id: "cabling",
-      label: "Cabling Architecture",
-      cards: [
-        {
-          id: "structured-cabling",
-          titleLine1: "Structured",
-          titleLine2: "Cabling",
-          description:
-            "Cat6/6A installations per ISO/IEC 11801 standards build a sturdy foundation for heavy data traffic.",
-          image: "/assets/images/network-infrastructure/cabling1.jpg",
-          highlighted: true,
-        },
-        {
-          id: "fiber-optic-cabling",
-          titleLine1: "Fiber Optic",
-          titleLine2: "Cabling",
-          description:
-            "Single-mode and multimode fiber installation, splicing, and termination for lossless long-distance runs.",
-          image: "/assets/images/network-infrastructure/cabling2.jpg",
-          highlighted: false,
-        },
-        {
-          id: "racks-enclosures",
-          titleLine1: "Racks &",
-          titleLine2: "Enclosures",
-          description:
-            "Server room and cabinet design with structured cable management, airflow planning, and full labeling.",
-          image: "/assets/images/network-infrastructure/cabling3.jpg",
-          highlighted: false,
-        },
-      ],
+      problem: "Coverage is patchy in meeting rooms, corners or outdoor areas",
+      link: { text: "Wi-Fi solutions", href: "/wifi-solutions" },
+      note: "Start with a survey. Adding access points without one can increase interference.",
     },
     {
-      id: "server-storage",
-      label: "Server & Storage",
-      cards: [
-        {
-          id: "nas-storage",
-          titleLine1: "NAS",
-          titleLine2: "Storage",
-          description:
-            "Dedicated NAS appliances give teams shared, RAID-protected file access over the local network.",
-          image: "/assets/images/network-infrastructure/server1.jpg",
-          highlighted: true,
-        },
-        {
-          id: "server-solutions",
-          titleLine1: "Server",
-          titleLine2: "Solutions",
-          description:
-            "Physical and virtual servers deployed with documented baselines, monitoring, and 24/7 support.",
-          image: "/assets/images/network-infrastructure/server2.jpg",
-          highlighted: false,
-        },
-        {
-          id: "server-storage-solutions",
-          titleLine1: "Server & Storage",
-          titleLine2: "Solutions",
-          description:
-            "Servers and storage sized to your workload, installed on-site, and backed by ongoing support.",
-          image: "/assets/images/network-infrastructure/server3.jpg",
-          highlighted: false,
-        },
-        {
-          id: "synchronized-data-storage",
-          titleLine1: "Synchronized",
-          titleLine2: "Data Storage",
-          description:
-            "Cross-office multi-site sync allows real-time file sharing and bi-directional change updates.",
-          image: "/assets/images/network-infrastructure/server4.jpg",
-          highlighted: false,
-        },
-      ],
+      problem: "You run several branches, stores or warehouses",
+      link: { text: "SD-WAN and branch connectivity", href: "/sd-wan-branch-connectivity-dubai" },
+      note: "One policy for every site, with a second link ready when the first fails.",
     },
     {
-      id: "data-center",
-      label: "Data Center & Workspace",
-      cards: [
-        {
-          id: "data-center-connectivity",
-          titleLine1: "Data Center",
-          titleLine2: "Connectivity",
-          description:
-            "Top-of-rack switching and fiber backbone design for current density with documented expansion paths.",
-          image: "/assets/images/network-infrastructure/dc1.jpg",
-          highlighted: true,
-        },
-        {
-          id: "iot-smart-building-connectivity",
-          titleLine1: "IoT & Smart Building",
-          titleLine2: "Connectivity",
-          description:
-            "Smart building tools run on isolated segments, so cameras and sensors never slow down critical systems.",
-          image: "/assets/images/network-infrastructure/dc2.jpg",
-          highlighted: false,
-        },
-      ],
+      problem: "You have one office and a growing remote team",
+      link: { text: "VPN and remote access", href: "/secure-remote-access-dubai" },
+      note: "A well-configured VPN is often enough. SD-WAN may be more than you need.",
+    },
+    {
+      problem: "Your servers, storage or phone system need work too",
+      link: { text: "IT infrastructure services", href: "/it-infrastructure" },
+      note: "Plan them with the network, so everything is sized for the same users and sites.",
     },
   ],
 };
+
+// Gaps table: the "How GS IT fixes it" column sits on the raised navy panel (highlight: 1)
+const gapsData: Omit<CompareGridProps, "className"> & { head: Head } = {
+  head: {
+    tag: "What your network needs",
+    heading: "Common Network Gaps \n and How We Close Them",
+    highlightLast: 5,
+    subhead: "",
+  },
+  caption: "Area",
+  label: "Common network gaps and how we close them",
+  columns: [{ label: "What we often find" }, { label: "How GS IT fixes it" }],
+  highlight: 1,
+  rows: [
+    {
+      label: "Visibility",
+      values: [{ text: "IT learns about a fault when users call" }, { text: "One dashboard with alerts for links, switches and access points" }],
+    },
+    {
+      label: "Segmentation",
+      values: [{ text: "Guests, staff and cameras on one flat network" }, { text: "Separate VLANs, with access rules between them" }],
+    },
+    {
+      label: "Resilience",
+      values: [{ text: "One internet line and one core switch" }, { text: "A second path where downtime costs the most, tested before handover" }],
+    },
+    {
+      label: "Wi-Fi coverage",
+      values: [{ text: "Access points added after complaints" }, { text: "Placement planned from a survey and coverage heatmap" }],
+    },
+    {
+      label: "Traffic priority",
+      values: [
+        { text: "Calls compete with downloads and backups" },
+        { text: "Quality of service rules that put voice, video and key applications first" },
+      ],
+    },
+    {
+      label: "Capacity",
+      values: [{ text: "Ports and PoE power already used up" }, { text: "Switches sized for today's devices, with room for planned growth" }],
+    },
+    {
+      label: "Documentation",
+      values: [{ text: "Settings known only to a former supplier" }, { text: "Network diagram, IP plan and configuration backups handed to you" }],
+    },
+  ],
+};
+
+const processData: ProcedureDataType = {
+  tag: "How we work",
+  heading: "From First Survey \n to Daily Support",
+  highlightLast: 3,
+  subhead: "",
+  data: [
+    { title: "Assess", text: "We map your sites, equipment, links and problem areas, and list what can stay." },
+    { title: "Design", text: "You get a topology, equipment list and written scope to approve." },
+    { title: "Prepare", text: "We supply the hardware, then configure and test it before it reaches your live network." },
+    { title: "Switch over", text: "Critical changes happen in agreed maintenance windows, with a rollback plan." },
+    { title: "Support", text: "We hand over the documents and stay on under an AMC or managed service, if you want one." },
+  ],
+};
+
+const brandsHead: Head = {
+  tag: "Technology partners",
+  heading: "Network Brands \n We Work With",
+  highlightLast: 3,
+  subhead: "We recommend a platform after the assessment, based on your sites, your existing equipment and who will manage it.",
+};
+
+// Logo files from the design; Cisco and Fortinet are trimmed to their drawing. displayWidth gives each logo the
+// width it has in the design (the drawing only), so the eight read at a similar weight.
+const brands: PartnerTile[] = [
+  { src: `${IMG}/brands/logo-cisco.jpeg`, alt: "Cisco", width: 246, height: 128, displayWidth: 72, href: "/cisco-partner-dubai" },
+  { src: `${IMG}/brands/logo-fortinet.jpeg`, alt: "Fortinet", width: 656, height: 76, displayWidth: 111, href: "/fortinet-partner-in-dubai" },
+  { src: `${IMG}/brands/logo-hpe-aruba-networking.jpeg`, alt: "HPE Aruba Networking", width: 290, height: 83, displayWidth: 81 },
+  { src: `${IMG}/brands/logo-huawei.jpeg`, alt: "Huawei", width: 290, height: 65, displayWidth: 102, href: "/huawei-partner-dubai" },
+  { src: `${IMG}/brands/logo-omada-tp-link.jpeg`, alt: "Omada by TP-Link", width: 284, height: 110, displayWidth: 80 },
+  {
+    src: `${IMG}/brands/logo-palo-alto-networks.jpeg`,
+    alt: "Palo Alto Networks",
+    width: 464,
+    height: 92,
+    displayWidth: 114,
+    href: "/palo-alto-networks-partner-dubai",
+  },
+  { src: `${IMG}/brands/logo-sophos.jpeg`, alt: "Sophos", width: 740, height: 80, displayWidth: 114, href: "/sophos-partner-dubai" },
+  { src: `${IMG}/brands/logo-ubiquiti-unifi.jpeg`, alt: "Ubiquiti UniFi", width: 290, height: 103, displayWidth: 87, href: "/ubiquiti-partner-dubai" },
+];
+
+const whyData: ServicesDataType = {
+  tag: "Why GS IT",
+  heading: "A Network Solutions Provider, \n Accountable Throughout",
+  highlightLast: 2,
+  subhead: "",
+  data: [
+    {
+      title: "One team for every network layer",
+      description: "Switching, Wi-Fi, WAN and firewall are planned together, so faults are not passed between suppliers.",
+    },
+    {
+      title: "The right platform for the job",
+      description: "We work across several vendors and explain the trade-offs. You decide with the facts in front of you.",
+    },
+    {
+      title: "A network you can take over",
+      description: "Diagrams, configurations and test results are yours at handover, whoever supports the network next.",
+    },
+    {
+      title: "Fast help after go-live",
+      description: "On an IT AMC, remote support responds within 10 minutes under a written SLA.",
+      links: [{ text: "IT AMC", href: "/it-amc-dubai" }],
+    },
+  ],
+};
+
+const reviewsHeader = {
+  tag: "Client reviews",
+  heading: "Trusted by \n {clients_formatted}+ UAE Businesses",
+  highlightLast: 3,
+};
+
+const faqHeader = {
+  tag: "Questions we get asked",
+  heading: "Network Solutions \n Questions",
+  highlightLast: 1,
+};
+
+// Also the FAQPage schema (seo.ts builds it from this list)
+const faqData = [
+  {
+    question: "What do network solutions include?",
+    answer:
+      "Network solutions cover the equipment and services that connect your people, devices and sites: switching, routing, Wi-Fi, SD-WAN, VPN, network security and monitoring. GS IT can deliver all of them or only the part you need.",
+  },
+  {
+    question: "Do you handle enterprise networking?",
+    answer:
+      "Yes. For larger organizations, enterprise networking covers several floors, campuses or branches, with core and access switching, segmentation, backup links and central management. We assess first, then design, as we do for a single office.",
+  },
+  {
+    question: "How is this different from IT infrastructure services?",
+    answer:
+      "Network solutions deal with connectivity. IT infrastructure is wider and also includes cabling, servers, storage and business telephony. If you are also replacing servers, storage or phones, start with our IT infrastructure services.",
+    links: [{ text: "IT infrastructure services", href: "/it-infrastructure" }],
+  },
+  {
+    question: "Can you upgrade our network without taking us offline?",
+    answer:
+      "In most cases, disruption can be kept to agreed maintenance windows. We configure and test new equipment first, then switch over outside your busy hours. If a short outage is unavoidable, you will know when and for how long before we start.",
+  },
+  {
+    question: "How long does a network project take?",
+    answer:
+      "It depends on the number of sites, the equipment lead time and whether cabling is needed. You receive a schedule with milestones and testing dates before work begins.",
+  },
+  {
+    question: "What affects the cost of a business network?",
+    answer:
+      "The main factors are the number of users, floors and sites, the level of backup you need, the platform and its licenses, and how much existing equipment can stay. We quote against a written scope after the assessment.",
+  },
+  {
+    question: "Does a single Dubai office need SD-WAN?",
+    answer:
+      "Often not. SD-WAN earns its cost when you have several sites or depend heavily on cloud applications over more than one link. For a single office with remote staff, a good firewall and VPN may be enough, and we will tell you so.",
+  },
+  {
+    question: "How do you size switches for a growing team?",
+    answer:
+      "We count current devices, then plan for the growth you expect. Port numbers are only part of it. Uplink speed and PoE power for phones, cameras and access points usually run out first.",
+  },
+  {
+    question: "Can you work with our existing network equipment?",
+    answer:
+      "Yes, where it is still supported by the manufacturer and suits the new design. The assessment shows what can stay, what needs reconfiguring and what should be replaced.",
+  },
+  {
+    question: "Do you support the network after installation?",
+    answer:
+      "Yes. You can add an IT AMC for scheduled checks and fault response, or a managed service if you want GS IT to run the network day to day. Response times are set out in the SLA.",
+  },
+  {
+    question: "How do I choose a network solution provider in Dubai?",
+    answer:
+      "Ask who will do the work, which vendors they support, what response times the SLA sets and which documents you keep at handover. A good provider assesses your current network before quoting for new hardware.",
+  },
+];
+
+// Closing enquiry: same layout, fields and handler as the form on /switching-and-routing-solutions (photo layout,
+// one form type). Without contact buttons the shared "Prefer to talk first? Call … or email …" line shows, as in the design.
+const ctaData: EnquiryTabsData = {
+  tag: "Get started",
+  heading: "Find Out What \n Your Network Needs",
+  highlightLast: 3,
+  intro:
+    "Tell us about your sites and what is slowing you down. We will assess the network and recommend what to keep, fix or replace.",
+  steps: [
+    { title: "We Review Your Network", text: "An engineer looks at your sites, equipment and links." },
+    { title: "We Set the Priorities", text: "You see what can stay, what to fix first and what to replace." },
+    { title: "You Get a Written Scope", text: "The work and the quote are clear before anything starts." },
+  ],
+  note: "",
+  image: `${IMG}/network-assessment-background.jpeg`,
+  legend: "",
+  tabs: [
+    {
+      value: "consultation",
+      label: "Request a Network Assessment",
+      title: "Request a Network Assessment",
+      pickName: "Request a Network Assessment",
+      doneName: "consultation",
+    },
+  ],
+  fields: [
+    {
+      name: "service",
+      label: "What do you need?",
+      type: "select",
+      show: ["consultation"],
+      full: true,
+      empty: "Select an option",
+      options: [
+        "Full network design",
+        "Switching or routing",
+        "Business Wi-Fi",
+        "SD-WAN or branch links",
+        "VPN or remote access",
+        "Network security",
+        "Monitoring or support",
+        "Not sure yet",
+      ],
+    },
+  ],
+  formSub: "Fields marked * are required.",
+  detailsTitle: "Your details",
+  messageLabel: "Tell us about your network",
+  messagePlaceholder: "One office and two warehouses, about 80 users. Wi-Fi drops in the warehouses.",
+  page: "network-solutions",
+  formKey: "cyber_service_enquiry",
+  hidden: { product_page: "Network Solutions" },
+  endpoint: "/api/lets-talk",
+  submitText: "Request an assessment",
+  sendingText: "Sending…",
+  smallText: "A GS IT network engineer will review your request and reply with next steps.",
+  errorText: "Sorry, your request did not send. Please try again, or call us.",
+  doneTitle: "Thanks for your request.",
+  engineer: "network engineer",
+  againText: "Send another request",
+};
+
+export const data = fillPortfolio({
+  bannerData,
+  issuesData,
+  overviewData,
+  solutionsHead,
+  solutions,
+  cablingBand,
+  matchData,
+  gapsData,
+  processData,
+  brandsHead,
+  brands,
+  whyData,
+  reviewsHeader,
+  faqHeader,
+  faqData,
+  ctaData,
+});

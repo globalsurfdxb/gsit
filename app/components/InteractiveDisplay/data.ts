@@ -54,7 +54,7 @@ export const usecaseData = {
       image: "/assets/images/intractivedisplay/usecase1.jpeg",
       alt: "Teacher using an interactive display to teach a class of students",
       highlighted: true,
-      url: "",
+      url: "/interactive-display-for-education",
     },
     {
       id: "cctv-installation-maintenance",
