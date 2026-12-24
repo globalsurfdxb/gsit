@@ -76,6 +76,8 @@ interface ctaProps {
   extra?: React.ReactNode;
   /** Show `extra` after the points instead of under the description */
   extraAfterPoints?: boolean;
+  /** Optional short note after the points (separate from `extra`) */
+  note?: string;
   /** White section, no photo: copy and a two-column checklist on the left, a bordered form card on the right */
   plain?: boolean;
   /** Error messages float below the field instead of reserving a line under every field */
@@ -141,6 +143,7 @@ export default function FooterCtaWithForm({
   onSubmit,
   extra,
   extraAfterPoints = false,
+  note,
   plain = false,
   floatingErrors = false,
   mobileImageFade = false,
@@ -370,6 +373,7 @@ export default function FooterCtaWithForm({
               </ul>
             )}
             {extra && extraAfterPoints && <div className={`text-18 text-paragraph ${descclass ?? ""} mt-7`}>{extra}</div>}
+            {note && <p className={`text-16 text-paragraph ${descclass ?? ""} mt-7`}>{note}</p>}
             {/* {data.cta && (
               <div className="mt-8 flex flex-col gap-4 md:flex-row md:items-center">
                 <CustomButton
@@ -482,9 +486,7 @@ export default function FooterCtaWithForm({
                     {data.description}
                   </p>
                 )}
-                {extra && !extraAfterPoints && (
-                  <div className={`text-18 text-paragraph ${descclass ?? ""} mt-4`}>{extra}</div>
-                )}
+              
               </div>
 
               {data.points && data.points.length > 0 && (
@@ -517,6 +519,7 @@ export default function FooterCtaWithForm({
               {extra && extraAfterPoints && (
                 <div className={`text-18 text-paragraph ${descclass ?? ""}`}>{extra}</div>
               )}
+              {note && <p className={`text-16 text-paragraph ${descclass ?? ""}`}>{note}</p>}
             </div>
 
             {data.cta && (
@@ -541,6 +544,9 @@ export default function FooterCtaWithForm({
               )}
             </div>
             )}
+              {extra && !extraAfterPoints && (
+                  <div className={`text-18 text-paragraph ${descclass ?? ""} mt-4`}>{extra}</div>
+                )}
           </div>
 
           {/* ───────── Right glass form card ───────── */}

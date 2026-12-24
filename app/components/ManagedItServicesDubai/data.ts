@@ -110,9 +110,10 @@ export const managedItServicesDubai: ManagedItPage = {
     robots: ROBOTS,
     ogTitle: TITLE,
     ogDescription: DESCRIPTION,
-    image: `${IMG}/managed-it-services-dubai-og.jpg`,
-    imageWidth: 1200,
-    imageHeight: 630,
+    image: `${IMG}/managed-it-services-dubai-mob-banner.jpg`, // share image = mobile banner
+    imageWidth: 944,
+    imageHeight: 765,
+    imageType: "image/jpeg",
     imageAlt: HERO_ALT,
     twitterTitle: TITLE,
     twitterDescription: DESCRIPTION,
@@ -129,7 +130,7 @@ export const managedItServicesDubai: ManagedItPage = {
         href: "#whats-included",
         outline: false,
       },
-      { text: "Get a managed <uppercase>IT</uppercase> quote", href: "#get-started", outline: true } 
+      { text: "Get a managed <uppercase>IT</uppercase> quote", href: "#get-started", outline: true, transparent: true } 
      
     ],
     points: [
@@ -139,18 +140,19 @@ export const managedItServicesDubai: ManagedItPage = {
       { value: "One", desc: "Fixed monthly fee" },
     ],
     image: {
-      src: `${IMG}/managed-it-services-dubai-hero-wide.webp`,
+      src: `${IMG}/managed-it-services-dubai-banner.jpg`,
       alt: HERO_ALT,
-      width: 1900,
-      height: 765,
+      width: 3712,
+      height: 1530,
     },
     mobileImage: {
-      src: `${IMG}/managed-it-services-dubai-hero.webp`,
+      src: `${IMG}/managed-it-services-dubai-mob-banner.jpg`,
       alt: HERO_ALT,
       width: 944,
       height: 765,
     },
-    tabletImage: `${IMG}/managed-it-services-dubai-hero-tablet.webp`,
+    noFade: true, // no overlay on desktop
+    tabletOverlay: true, // tablets keep the desktop photo with a white fade
   },
   trustedBySmall: true,
   trustedBy: [
@@ -332,7 +334,8 @@ export const managedItServicesDubai: ManagedItPage = {
         text: "If it involves your technology, we can scope it into the same contract.",
         button: {
           text: "Ask an IT expert",
-          href: "/contact-it-services-dubai",
+           href: "#get-started", // the callback form on this page
+        hideUrl: true,
         },
       },
     },
@@ -478,40 +481,40 @@ export const managedItServicesDubai: ManagedItPage = {
       id: "plans",
       data: {
         header: {
-          tag: "Managed IT plans",
-          heading: "Three Plans\nScoped to Your Business",
+          tag: "PRICING & TIERS",
+          heading: "Managed IT Service Plans \nBuilt Around Your Team",
           highlightLast: 4,
           subhead:
-            "Every plan includes 24/7 monitoring, a written SLA and monthly reporting. Your fixed monthly fee is set after a free IT assessment.",
+            "Every plan includes 24/7 monitoring, a written SLA and monthly reporting.<br />Your fixed monthly fee is set after a free IT assessment.", // subhead is rendered as HTML: <br /> breaks the line
         },
         labels: { metric: "", approach: "" },
         alignBottom: true, // "Fixed monthly fee" on one line across the three cards
+        labelPill: true, // plan labels as a gold pill on the card's top edge
         priorityLevels: [
           {
-            id: "essentials",
-            priorityLabel: "Managed IT",
+            id: "essentials", 
+            priorityLabel: "Core Operations",
             title: "Essentials",
             description: "Small teams, up to 20 users",
             features: [
               { label: "24/7 remote monitoring", value: "Included" },
-              { label: "Helpdesk support", value: "8/5" },
+              { label: "Helpdesk support", value: "8/5 (Business hours)" },
               { label: "Patch management", value: "Monthly" },
               { label: "Backup monitoring", value: "Included" },
               { label: "On-site visits", value: "1 / month" },
               { label: "Monthly IT report", value: "Included" },
             ],
             onsiteSupportTime: "",
-            resolutionApproachTitle: "Fixed monthly fee",
-            resolutionApproachDesc: "Scoped after a free IT assessment",
+             
           },
           {
-            id: "professional",
+            id: "professional", 
             priorityLabel: "Managed IT",
             title: "Professional",
             description: "Growing teams, 21 to 60 users",
             features: [
               { label: "24/7 remote monitoring", value: "Included" },
-              { label: "Helpdesk support", value: "24/5" },
+              { label: "Helpdesk support", value: "24/5 (Mon-Fri)" },
               { label: "Patch management", value: "Weekly" },
               { label: "Dedicated IT engineer", value: "Included" },
               { label: "On-site visits", value: "2 / month" },
@@ -519,9 +522,7 @@ export const managedItServicesDubai: ManagedItPage = {
               { label: "IT asset inventory", value: "Included" },
               { label: "vCIO review", value: "Quarterly" },
             ],
-            onsiteSupportTime: "",
-            resolutionApproachTitle: "Fixed monthly fee",
-            resolutionApproachDesc: "Scoped after a free IT assessment",
+            onsiteSupportTime: "", 
           },
           {
             id: "enterprise",
@@ -538,16 +539,14 @@ export const managedItServicesDubai: ManagedItPage = {
               { label: "vCIO review + roadmap", value: "Monthly" },
               { label: "DR portal + tested recovery", value: "Included" },
             ],
-            onsiteSupportTime: "",
-            resolutionApproachTitle: "Fixed monthly fee",
-            resolutionApproachDesc: "Scoped after a free IT assessment",
+            onsiteSupportTime: "", 
           },
         ],
         disclaimer: "",
       },
       box: {
         title: "What shapes your monthly fee",
-        text: "We quote against your real environment, using your plan as a starting point. The assessment is free and comes with a documented scope.",
+        text: "We quote against your real environment, using your plan as a starting point. \nThe assessment is free and comes with a documented scope.",
         checks: [
           "Number of users and devices",
           "On-site vs remote support ratio",
@@ -678,8 +677,9 @@ export const managedItServicesDubai: ManagedItPage = {
         title: "Find out what your IT is missing",
         text: "Talk to our specialists. We review your environment and show you what full management would change, before you commit to anything.",
         button: {
-          text: "Book your IT assessment",
-          href: "/contact-it-services-dubai",
+          text: "Book your IT assessment",  
+           href: "#get-started", // the callback form on this page
+        hideUrl: true,
         },
       },
     },
@@ -735,7 +735,8 @@ export const managedItServicesDubai: ManagedItPage = {
       last: {
         title: "Your Industry",
         text: "1,500+ UAE clients across many sectors. Let's talk.",
-        href: "/contact-it-services-dubai",
+        href: "#get-started", // the callback form on this page
+        hideUrl: true,
       },
     },
     {
@@ -777,7 +778,8 @@ export const managedItServicesDubai: ManagedItPage = {
       ],
       box: {
         title: "Already on a GS IT AMC?",
-        text: "Upgrading is simple. Your engineers, documentation and SLA history carry over, and we add the managed layers on top. Coming from another provider? We plan the switch around your current contract's end date.",
+        text: "Upgrading is simple. Your engineers, documentation and SLA history carry over, and we add the managed layers on top.\nComing from another provider? We plan the switch around your current contract's end date.",
+        links: [{ text: "switch around your current contract", href: "/switching-it-amc-provider-dubai" }],
         checks: [
           "Free assessment before you commit",
           "Same point of contact for AMC clients",

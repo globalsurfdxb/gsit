@@ -7,10 +7,10 @@ export const data: EnvPageData = {
   "seo": {
     "title": "Outdoor CCTV Installation in Dubai | Perimeter & Weatherproof Cameras | GS IT",
     "description": "Outdoor CCTV installation in Dubai for gates, fences, car parks and yards. IP66/IP67 weatherproof cameras, night vision, AI alerts and 24/7 remote support from GS IT.",
-    "image": "/assets/images/cctv-outdoor/outdoor-cctv-installation-dubai-hero.jpg",
-    "imageWidth": 1672,
-    "imageHeight": 941,
-    "imageAlt": "Dome CCTV camera at a modern building entrance in Dubai",
+    "image": "/assets/images/cctv-outdoor/outdoor-cctv-camera-setup-dubai-mob-banner.jpg",
+    "imageWidth": 900,
+    "imageHeight": 865,
+    "imageAlt": "Two outdoor bullet CCTV cameras mounted on a pole against a blue sky",
     "crumb": "Outdoor CCTV"
   },
   "service": {
@@ -44,25 +44,24 @@ export const data: EnvPageData = {
       "Maintenance & 24/7 Support"
     ]
   },
+   
+  "bannerDark": false,
+  "bannerAccentPrimary": true,
   "banner": {
     
     "tag": "CCTV Solutions · Outdoor & Perimeter",
     "heading": "Outdoor CCTV\n Installation in Dubai",
     "highlightLast": 3,
-    "description": "GS IT delivers outdoor camera systems across Dubai for facilities that need stable perimeter monitoring, weather-resistant surveillance and clear visibility around exposed external areas. Part of our CCTV solutions in Dubai.",
+    "description": "GS IT delivers outdoor camera systems across Dubai for facilities that need stable perimeter monitoring, weather-resistant surveillance and clear visibility around exposed external areas.",
     "descriptionLinks": [
       {
         "text": "CCTV solutions in Dubai",
         "href": "/cctv-solutions"
       }
     ],
-    "keypoints": [
-      "IP66/IP67 weatherproof, vandal-resistant cameras",
-      "Day & night coverage with IR, WDR & 4K options",
-      "SIRA-certified engineers where compliance applies"
-    ],
-    "backgroundImage": "/assets/images/cctv-outdoor/outdoor-cctv-installation-dubai-hero.webp",
-    "mobbanner": "/assets/images/cctv-outdoor/outdoor-cctv-installation-dubai-hero.webp",
+    
+    "backgroundImage": "/assets/images/cctv-outdoor/outdoor-cctv-camera-setup-dubai-banner.jpg",
+    "mobbanner": "/assets/images/cctv-outdoor/outdoor-cctv-camera-setup-dubai-mob-banner.jpg",
     "buttons": [
       {
         "text": "Book a Free Site Audit",
@@ -74,8 +73,9 @@ export const data: EnvPageData = {
       {
         "text": "Call {phone}",
         "icon": "",
-        "bgButton": "bg-white",
-        "dark": false,
+        "bgButton": "bg-transparent !border-white",
+        "hoverBg": "bg-white/10",
+        "dark": true,
         "href": "{phone_href}"
       }
     ],

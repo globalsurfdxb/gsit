@@ -1293,50 +1293,50 @@ export const teamAccreditationData = {
       id: "it-engineers",
       title: "IT Engineers",
       description: "Infrastructure, servers, networks and endpoints.",
-      icon:"/assets/images/itamc/engineers/it-engineer.svg"
+      icon:"MonitorSmartphone"
     },
     {
       id: "network-engineers",
       title: "Network Engineers",
       description: "Switching, routing, Wi-Fi and connectivity.",
-      icon:"/assets/images/itamc/engineers/network-engineer.svg"
+      icon:"Network"
     },
     {
       id: "av-engineers",
       title: "AV Engineers",
       description: "Meeting rooms, displays and conferencing.",
-      icon:"/assets/images/itamc/engineers/av-engineer.svg"
+      icon:"TvMinimal"
     },
     {
       id: "av-programmers",
       title: "AV Programmers",
       description: "Control systems and AV automation.",
-      icon:"/assets/images/itamc/engineers/av-programmer.svg"
+      icon:"MonitorCog"
     },
     {
       id: "cybersecurity-experts",
       title: "Cybersecurity Experts",
       description:
         "Firewalls, endpoint security, email security, threat monitoring and vulnerability management.",
-      icon:"/assets/images/itamc/engineers/cybersecurity-expert.svg"
+      icon:"ShieldCheck"
     },
     {
       id: "sira-engineers",
       title: "ELV Engineers",
       description: "ELV systems, with SIRA-approved engineers for CCTV in Dubai.",
-      icon:"/assets/images/itamc/engineers/sira-engineer.svg"
+      icon:"Cctv"
     },
     {
       id: "ai-engineers",
       title: "AI Engineers",
       description: "Automation and intelligent workflows.",
-      icon:"/assets/images/itamc/engineers/ai-engineer.svg"
+      icon:"BrainCircuit"
     },
     {
       id: "remote-support",
       title: "Remote Support Team",
       description: "24/7 help desk & proactive monitoring.",
-      icon:"/assets/images/itamc/engineers/remote-support.svg"
+      icon:"Headset"
     },
   ],
   accreditationSection: {
@@ -1605,7 +1605,7 @@ export const slaEscalationData = {
 
 export const pricingPlansData = {
   tag: "Our IT AMC Plans",
-  heading: "How Much Does IT AMC \nCost in Dubai? (2026)",
+  heading: "How Much Does IT AMC \nCost in Dubai? 2026",
   highlightLast: 2,
   subhead:
     "IT AMC pricing depends on your team size, device count, SLA tier, and compliance needs. Here's what to expect.",

@@ -76,6 +76,8 @@ interface BannerProps {
   // Opt-in, with darkMode: dark only from 768px up (tablet and desktop, the photo-behind-text layout).
   // Phones keep the light hero: white fade under the photo, white content box, normal text colours. Off by default.
   darkModeDesktopOnly?: boolean;
+  // With darkMode: heading highlight and point values in the primary colour from 768px up (phones keep the light blue on navy)
+  darkAccentPrimary?: boolean;
   // With darkMode: a hex colour (e.g. "#22242c") for the fades and the phone background, in place of the default navy.
   // For photos that are already dark (AV control & room automation page).
   darkTone?: string;
@@ -237,6 +239,7 @@ export default function BannerMain({
   contentMaxWidth,
   darkMode = false,
   darkModeDesktopOnly = false,
+  darkAccentPrimary = false,
   darkTone,
   desktopOverlay = false,
   hideOverlayFrom,
@@ -551,7 +554,7 @@ export default function BannerMain({
                   <HeadingTag
                     as="h1"
                     highlightLast={bannerData.highlightLast}
-                    className={`${onDark("", "headingstyle", "headingstyle-md")} text-heading  lg:!whitespace-pre-normal md:!whitespace-pre-line  `}
+                    className={`${onDark("", "headingstyle", "headingstyle-md")}${darkMode && darkAccentPrimary ? " accentprimary" : ""} text-heading  lg:!whitespace-pre-normal md:!whitespace-pre-line  `}
                     text={bannerData.heading}
                   />
                   {bannerData.subheading && (
@@ -628,7 +631,7 @@ export default function BannerMain({
                         {bannerData.points?.map((point, i) => (
                           <div key={i} className={`${classpointdes}`}>
                             <p
-                              className={`${onDark("text-primary", "!text-[#BFD9FF]", "md:!text-[#BFD9FF]")} text-24 variant font-medium !leading-[1.6] lg:!leading-[1.3334] tracking-[-3%] `}
+                              className={`${darkMode && darkAccentPrimary ? (darkPhone ? "!text-[#BFD9FF] md:!text-primary" : "text-primary") : onDark("text-primary", "!text-[#BFD9FF]", "md:!text-[#BFD9FF]")} text-24 variant font-medium !leading-[1.6] lg:!leading-[1.3334] tracking-[-3%] `}
                             >
                               {point.value}
                             </p>

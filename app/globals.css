@@ -629,6 +629,13 @@ body {
 .headingstyle span {
   color: #8ab9fe !important;
 }
+/* BannerMain darkAccentPrimary: primary highlight from 768px up */
+@media (min-width: 768px) {
+  .headingstyle.accentprimary span.text-primary,
+  .headingstyle-md.accentprimary span.text-primary {
+    color: var(--primary) !important;
+  }
+}
 .darkstle .darkbg {
   background: #fff !important;
 }
