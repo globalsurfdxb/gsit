@@ -1,16 +1,13 @@
-import type { Metadata } from "next";
-import Index from "../../components/CrisisRoomAv/Index";
-import { canonicalUrl } from "@/app/components/common/site";
+import Index from "@/app/components/CrisisRoomAvSolutions/Index";
+import { crisisRoomAvMetadata, crisisRoomAvJsonLd } from "@/app/components/CrisisRoomAvSolutions/seo";
 
-export const metadata: Metadata = {
-    alternates: { canonical: canonicalUrl("/crisis-room-av-solutions") },
-    title: "Crisis Room AV Solutions in Dubai & UAE | GS IT",
-    description:
-        "Crisis room AV solutions in Dubai and the UAE from GS IT. We design and install video walls and conferencing with centralized control for faster crisis response.",
-};
+export const generateMetadata = crisisRoomAvMetadata;
 
-const page = async () => {
-    return <Index />;
-};
+const page = () => (
+  <>
+    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: crisisRoomAvJsonLd() }} />
+    <Index />
+  </>
+);
 
 export default page;

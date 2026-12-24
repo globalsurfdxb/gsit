@@ -1,8 +1,10 @@
 import type { FeatureItem as BannerData } from "@/app/components/common/Banner/BannerMain";
 
 // Page data for the cybersecurity service pages (/soc-as-a-service, /xdr-solutions-dubai,
-// /vulnerability-management, /vapt-testing-services) and the Identity & Access pages (/identity-and-access-management-solutions).
-// One JSON file per page in ./data.
+// /vulnerability-management, /vapt-testing-services) and the Identity & Access pages (/identity-and-access-management-solutions,
+// /privileged-access-management-dubai, /secure-remote-access-dubai).
+// Each page has its own folder (e.g. app/components/SocAsAService): data.ts (content), seo.ts (head tags and JSON-LD)
+// and an Index that lays out its sections.
 
 export interface Head {
   tag: string;
@@ -70,7 +72,8 @@ export type Section =
       cards: { logo: Img; vendor: string; title: string; sub?: string; blocks: { label?: string; text: string }[]; links?: { href: string; text: string }[] }[];
     })
   | (Base & { type: "related"; items: { href: string; image: string; title: string; text: string }[] })
-  | (Base & { type: "faq"; items: { question: string; answer: string; links?: Links }[] })
+  // head.contact: the shared "Can't find your question? Call … or email …" line as the subhead (FaqSection)
+  | (Base & { type: "faq"; head: Head & { contact?: boolean }; items: { question: string; answer: string; links?: Links }[] })
   // Red numbered risk cards (ThreatCards; IAM problem)
   | (Base & { type: "threats"; items: { title: string; text: string }[] })
   // Three factor cards (one dark) with a two-tone title, then a line beside a blue rule (FactorCards)
@@ -99,25 +102,29 @@ export type Section =
     })
   | (Base & { type: "text"; paragraphs: string[]; buttons: Btn[] });
 
+// One kind of section, e.g. SectionOf<"cards">
+export type SectionOf<T extends Section["type"]> = Extract<Section, { type: T }>;
+
+// Head tags of one page; kept in the page's seo.ts with its JSON-LD
+export interface CyberSeo {
+  title: string;
+  description: string;
+  ogTitle: string;
+  ogDescription: string;
+  image: string;
+  imageWidth: number;
+  imageHeight: number;
+  imageAlt: string;
+  twitterTitle: string;
+  twitterDescription: string;
+}
+
+// Visible content of one page; kept in the page's data.ts
 export interface CyberPageData {
   slug: string;
-  seo: {
-    title: string;
-    description: string;
-    ogTitle: string;
-    ogDescription: string;
-    image: string;
-    imageWidth: number;
-    imageHeight: number;
-    imageAlt: string;
-    twitterTitle: string;
-    twitterDescription: string;
-  };
-  jsonLd: Record<string, unknown>[];
   hero: BannerData;
   sections: Section[];
-  // closing call to action: copy and steps on the background photo, form on a frosted card
-  ctaBefore?: string; // id of the section the closing form goes before (IAM: before the FAQ); default: last
+  // closing call to action: copy and steps on the background photo, form on a frosted card; each page's Index places it
   cta: {
     id: string; // anchor the page's "Discuss your requirements" buttons point at
     image: string;

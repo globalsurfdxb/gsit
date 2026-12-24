@@ -248,7 +248,7 @@ export const partnersData = {
  {  src: "/assets/images/home/partners/client01.svg", alt: "Sophos MSP Partner", width: 88, height: 80 }, 
   { src: "/assets/images/home/partners/client2.svg", alt: "Mimecast",width: 88, height: 80  },
   {
-    src: "/assets/images/home/partners/client03.svg",alt: "Gold Microsoft Partner",width: 88, height: 80 },  
+    src: "/assets/images/home/partners/microsoft-partner.png",alt: "Gold Microsoft Partner",width: 88, height: 80 },  
   {
     src: "/assets/images/home/partners/client04.svg",alt: "Dell Technologies Partner",width: 88, height: 80
   },
