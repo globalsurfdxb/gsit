@@ -10,15 +10,31 @@ const TILE = "flex min-h-[110px] items-center justify-center rounded-xl border b
 // two to a row on phones, four from 768px (six tiles: three from 768px, six from 1280px).
 // A tile can link to the partner page and show the brand name in text when there is no logo.
 // links: tinted cards to partner pages under the tiles, two to a row from 768px
-export default function PartnerTiles({ logos, links }: { logos: PartnerTile[]; links?: { title: string; text: string; href: string }[] }) {
-  const cols = logos.length > 4 ? "md:grid-cols-3 xl:grid-cols-6" : "md:grid-cols-4";
+// oneRow (opt-in, eight brands on /network-solutions): two to a row on phones, four from 768px, all in one row from 1440px
+export default function PartnerTiles({
+  logos,
+  links,
+  oneRow = false,
+}: {
+  logos: PartnerTile[];
+  links?: { title: string; text: string; href: string }[];
+  oneRow?: boolean;
+}) {
+  const cols = oneRow ? "md:grid-cols-4 2xl:grid-cols-8" : logos.length > 4 ? "md:grid-cols-3 xl:grid-cols-6" : "md:grid-cols-4";
   return (
     <>
-      <div className={`mt-52 grid grid-cols-2 gap-4 xl:gap-6 ${cols}`}>
+      <div className={`mt-52 grid grid-cols-2 gap-4 ${oneRow ? "" : "xl:gap-6"} ${cols}`}>
         {logos.map((l) => {
           const inner =
             "src" in l ? (
-              <Image src={l.src} alt={l.alt} width={l.width} height={l.height} className="h-auto max-h-10 w-auto max-w-full object-contain" />
+              <Image
+                src={l.src}
+                alt={l.alt}
+                width={l.width}
+                height={l.height}
+                style={l.displayWidth ? { width: l.displayWidth } : undefined}
+                className="h-auto max-h-10 w-auto max-w-full object-contain"
+              />
             ) : (
               <span className="text-20 font-semibold text-[#2e2e2e]">{l.text}</span>
             );

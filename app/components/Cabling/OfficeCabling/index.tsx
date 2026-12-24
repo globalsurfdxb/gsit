@@ -26,9 +26,9 @@ export default function OfficeCabling() {
         subtitleClassName="!font-medium"
         descriptionClassName="!font-normal !text-[18px] !leading-[1.444]"
         bannerData={data.hero}
-        contentWidthLg="50"
-        contentWidth3xl="55"
-        contentClass="md:!max-w-[55.25%]"
+        contentWidthLg="60"
+        contentWidth3xl="60"
+        contentClass="md:w-[65%]"
         desktopOverlay
       />
       <TrustedBy TrustedbyData={TrustedbyData} />

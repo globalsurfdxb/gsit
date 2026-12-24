@@ -234,18 +234,18 @@ export default function CablingExplainer({
           className="object-cover object-right"
         />
 
-        {/* lg → below 2xl: stronger, longer white overlay so text stays readable */}
+        {/* lg → below 3xl (including 2xl screens): stronger, longer white overlay so text stays readable */}
         <div
-          className="absolute inset-0 2xl:hidden"
+          className="absolute inset-0 3xl:hidden"
           style={{
             background:
               "linear-gradient(90deg, #fff 0%, rgba(255,255,255,.96) 50%, rgba(255,255,255,.8) 65%, rgba(255,255,255,.35) 80%, rgba(255,255,255,0) 100%)",
           }}
         />
 
-        {/* 2xl and up: original Figma fade */}
+        {/* 3xl and up: original Figma fade */}
         <div
-          className="absolute inset-0 hidden 2xl:block"
+          className="absolute inset-0 hidden 3xl:block"
           style={{
             background:
               "linear-gradient(90deg, #fff 0%, rgba(255,255,255,.92) 25%, rgba(255,255,255,.6) 45%, rgba(255,255,255,0) 65%)",

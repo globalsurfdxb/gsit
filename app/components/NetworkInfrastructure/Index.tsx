@@ -1,37 +1,46 @@
- 
 import BannerMain from "@/app/components/common/Banner/BannerMain";
-import ExpertRecommendations from "../common/Banner/FooterCta"; 
- import TrustedBy from "../common/TrustedBy";
- import StrugglingWith from "./Sections/StrugglingWith"; 
- import WhyItMatters from "../common/IconCardGrid"; 
-import WhatNetworkNeeds from '@/app/components/common/Comparison';
- import CoreFeatures  from "../common/IconbgCardGrid"; 
- import TechPartner from "@/app/components/common/PartnersSlider";
- import WhyGsit from '@/app/components/common/GridThree/gridspace';
-import WhatWeDo from "@/app/components/common/BannerDesc"; 
- import Testimonials  from "../common/Testimonials";
-import FaqSection from  '@/app/components/common/Faq/FaqSection';
-import SolutionsSection from '../common/TabCard/TabCards';
-import{testimonialsData, TrustedbyData}  from "@/app/components/common/data";
-import { bannerData ,SectionHeaderData,issuesData,faqHeaderData,networkData,CoreFeaturesData,whygsData,whatWeDoData,recomData,solutionstitleData,partnersHeaderData ,TechnologyAlliancesData} from "./data";
-const Index = () => {
-  return (
-    <>
-        <BannerMain bannerData={bannerData} descstyle="max-w-[53ch]" />
-        <TrustedBy TrustedbyData={TrustedbyData}/>
-        <StrugglingWith data={issuesData} />
-        <SolutionsSection data={solutionstitleData} variant={'subtitle'}  subtitleClass='max-w-[160ch]'    /> 
-        <WhatWeDo data={whatWeDoData} spacey ="pt-[393px] pb-4 md:py-82 2xl:py-[152px]"/> 
-        <WhyItMatters  data={SectionHeaderData} variant={'subtitleBorder'} subtitleClass="max-w-[120ch]"     redtheme={true}/>
-        <WhatNetworkNeeds  competitorData={networkData} variant={'subtitleBorder'} />
-        <CoreFeatures sectionData={CoreFeaturesData}    variant={'subtitleBorder'}subtitleClass='max-w-[128ch]' classheight="min-h-[196px] lg:min-h-[251px]"/>
-        <TechPartner headerData={partnersHeaderData} variant={'subtitle'} logo={TechnologyAlliancesData} />
-        <WhyGsit data={whygsData} variant={'subtitle'} subtitleClass="max-w[200ch]"/>
-        <ExpertRecommendations data={recomData} descclass="max-w-[48ch]" sectionspace ="pt-[393px] pb-4 md:!py-82 2xl:!py-[100px]  3xl:!py-[136.5px]"/>
-        <Testimonials data={testimonialsData.review} header={testimonialsData.Header} />
-        <FaqSection faqHeaderData={faqHeaderData}  faqData={faqHeaderData.faqData} variant={'default'} />
-    </>
-  );
-};
+import TrustedBy from "@/app/components/common/TrustedBy";
+import RoomSystems from "@/app/components/common/AvSections/RoomSystems";
+import { Shell } from "@/app/components/common/Sections/Solution/ui";
+import ChoiceCards from "@/app/components/common/Sections/Solution/ChoiceCards";
+import CtaBand from "@/app/components/common/Sections/CtaBand";
+import HighlightCompare from "@/app/components/common/Sections/Solution/HighlightCompare";
+import ProcedureSteps from "@/app/components/common/Sections/ProcedureSteps";
+import PartnerTiles from "@/app/components/common/Sections/Solution/PartnerTiles";
+import ServicesGrid from "@/app/components/common/Sections/ServicesGrid";
+import Testimonials from "@/app/components/common/Testimonials";
+import FaqSection from "@/app/components/common/Faq/FaqSection";
+import EnquiryTabs from "@/app/components/common/Sections/EnquiryTabs";
+import { TrustedbyData, testimonialsData } from "@/app/components/common/data";
+// Page's own sections: the issues checklist, and "Where to start", which no shared section has the layout for
+import StrugglingWith from "./Sections/StrugglingWith";
+import ServiceMatch from "./Sections/ServiceMatch";
+import { data } from "./data";
+
+// /network-solutions, built from the approved page design. Head tags and JSON-LD: ./seo.ts (printed by the route).
+const Index = () => (
+  <>
+    {/* 49ch: the design's line breaks for the description (its 640px measure at its looser letter-spacing),
+        so "Wi-Fi" and "SD-WAN" never break at the hyphen from 1024px up */}
+    <BannerMain bannerData={data.bannerData} descstyle="max-w-[49ch]" tabletOverlay />
+    <TrustedBy TrustedbyData={TrustedbyData} />
+    <StrugglingWith data={data.issuesData} />
+    <RoomSystems data={data.overviewData} variant="defaultBorder" id="what-we-do" />
+    <Shell id="solutions" head={data.solutionsHead}>
+      <ChoiceCards items={data.solutions} columns={3} className="mt-52" />
+      <CtaBand data={data.cablingBand} className="mt-10" />
+    </Shell>
+    <ServiceMatch data={data.matchData} />
+    <HighlightCompare {...data.gapsData} />
+    <ProcedureSteps data={data.processData} variant="defaultBorder" />
+    <Shell head={data.brandsHead}>
+      <PartnerTiles logos={data.brands} oneRow />
+    </Shell>
+    <ServicesGrid data={data.whyData} variant="defaultBorder" columns={4} />
+    <Testimonials data={testimonialsData.review} header={data.reviewsHeader} />
+    <FaqSection faqHeaderData={data.faqHeader} faqData={data.faqData} variant="defaultBorder" numberOfListLeft={6} />
+    <EnquiryTabs id="enquiry" data={data.ctaData} />
+  </>
+);
 
 export default Index;

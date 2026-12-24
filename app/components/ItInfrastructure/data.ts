@@ -194,6 +194,17 @@ export const infrastructureData = {
       label: "Network & Connectivity",
       cards: [
         {
+          id: "business-enterprise",
+          titleLine1: "Business & Enterprise Network Solutions",
+          titleLine2: "",
+          description:
+            "Switching, Wi-Fi, SD-WAN, VPN and security planned as one network, for a single office or multiple branches.",
+          image: "/assets/images/it-infrastructure/business-enterprise-network-solutions.jpeg",
+          alt: "Business & Enterprise Network Solutions",
+          highlighted: true,
+          url: "/network-solutions",
+        },
+        {
           id: "structured-cabling",
           titleLine1: "Structured Cabling",
           titleLine2: "",

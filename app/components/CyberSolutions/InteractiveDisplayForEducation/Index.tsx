@@ -17,7 +17,7 @@ import { interactiveDisplayForEducation as page } from "./data";
 const Index = () => (
   <>
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: solutionJsonLd(page) }} />
-    <Hero page={page} desktopOverlay={false} />
+    <Hero page={page} desktopOverlay />
     <LogosSection s={section(page, 0, "logos")} />
     <WhatSection s={section(page, 1, "what")} /> {/* #overview */}
     <SideCardsSection s={section(page, 2, "sideCards")} /> {/* #use-cases */}

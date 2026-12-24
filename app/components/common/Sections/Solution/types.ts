@@ -86,6 +86,7 @@ export interface Choice {
   // label / value lines under a rule; checks: ticked lines; blue: highlighted value (e.g. "Often a fit when")
   rows?: { label: string; text?: string; checks?: string[]; blue?: boolean }[];
   link?: { text: string; href: string; hideUrl?: boolean }; // text link with an arrow at the bottom; hideUrl: same-page "#…" target as a button, no address on hover
+  chips?: LinkItem[]; // optional small outline link pills under the link (e.g. the Wi-Fi sub-pages on /network-solutions)
   button?: { text: string; href: string }; // outline pill button at the bottom
   dark?: boolean; // navy card
   checks?: Rich[]; // ticked lines under a rule (e.g. sector cards on the SD-WAN page)
@@ -188,7 +189,8 @@ export interface RiskItem {
 }
 
 // Partner tile: a logo, or a brand name in text when there is no logo; href links the tile to the partner page
-export type PartnerTile = (Img | { text: string }) & { href?: string };
+// displayWidth (optional): the logo's width in px, to balance logos of different shapes (capped by the tile)
+export type PartnerTile = ((Img & { displayWidth?: number }) | { text: string }) & { href?: string };
 
 // One service on the "services" section
 export interface ServiceRow {

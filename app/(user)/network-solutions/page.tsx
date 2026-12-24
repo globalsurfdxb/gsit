@@ -1,13 +1,13 @@
-import type { Metadata } from "next";
-import Index from "../../components/NetworkInfrastructure/Index";
-import { canonicalUrl } from "@/app/components/common/site";
+import Index from "@/app/components/NetworkInfrastructure/Index";
+import { networkSolutionsMetadata, networkSolutionsJsonLd } from "@/app/components/NetworkInfrastructure/seo";
 
-export const metadata: Metadata = {
-  alternates: { canonical: canonicalUrl("/network-solutions") },
-};
+export const generateMetadata = networkSolutionsMetadata;
 
-const page = async () => {
-    return <Index />;
-};
+const page = () => (
+  <>
+    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: networkSolutionsJsonLd() }} />
+    <Index />
+  </>
+);
 
 export default page;

@@ -5,7 +5,7 @@ export const bannerData = {
   highlightLast: 5,
   description:
     "From enterprise AV and SIRA-approved ELV to cybersecurity and managed IT, our specialist companies work together to deliver complex, multi-system projects at scale.",
-  backgroundImage: "/assets/images/home/banner.jpeg",
+  backgroundImage: "/assets/images/home/banner1.jpeg",
   backgroundImageAlt:
     "IT professional working on technology solutions for a business",
   mobbanner: "/assets/images/home/home-mobile-banner.jpg",
@@ -105,10 +105,10 @@ export const whatGsitData = {
     },
     {
       icon: "Globe",
-      title: "Network & IT Infrastructure",
-      link: "/network-solutions",
+      title: "IT Infrastructure",
+      link: "/it-infrastructure",
       description:
-        "The connectivity your business runs on, designed right from day one and built to carry you as you grow.",
+        "The network, servers and communications your business runs on, designed, installed and supported as one.",
     },
   ],
 };
@@ -276,7 +276,7 @@ export const gsitApproachData = {
     {  src: "/assets/images/home/partners/client01.svg", alt: "Sophos MSP Partner", width: 88, height: 80 }, 
   { src: "/assets/images/home/partners/client2.svg", alt: "Mimecast",width: 88, height: 80  },
   {
-    src: "/assets/images/home/partners/client03.svg",alt: "Gold Microsoft Partner",width: 88, height: 80 },  
+    src: "/assets/images/home/partners/microsoft-partner.png",alt: "Gold Microsoft Partner",width: 88, height: 80 },  
   {
     src: "/assets/images/home/partners/client04.svg",alt: "Dell Technologies Partner",width: 88, height: 80
   },
@@ -376,36 +376,101 @@ export const faqHeaderData = {
   tag: "FAQ",
   heading: "Questions about working with GS IT",
   highlightLast: 4,
+  // Grouped: each question carries its category, shown as a subheading above the first question of the group
   faqData: [
+    // Expertise and capabilities
     {
-      question: "Can one company really cover IT, AV and physical security?",
+      category: "Expertise and capabilities",
+      question: "Can one company really specialise in IT, AV and physical security?",
       answer:
-        "Yes, through separate specialist teams. AVIXA-certified engineers (CTS, ANP) design AV systems, CCTV installation is SIRA-approved, and network, security and cloud work each have their own team. GS IT manages the whole scope, so you deal with one company from assessment to support.",
+        "Yes. Each service has its own department, staffed by experienced, certified engineers. Our AV team holds AVIXA certifications, including CTS and ANP, and our CCTV installation is SIRA-approved. Cybersecurity, network infrastructure, cloud and managed IT services each have dedicated engineering teams. GS IT manages the overall scope, giving you one point of contact from assessment to ongoing support.",
     },
     {
-      question: "How is pricing structured?",
+      category: "Expertise and capabilities",
+      question: "How can we assess your technical expertise before engaging you?",
       answer:
-        "We don't publish prices, because scope differs from site to site. Projects are quoted after an assessment, in a proposal that sets out the design, bill of materials, timeline and quote. Ongoing support is priced as an annual maintenance contract (AMC) or a managed service plan, based on the systems and response times it covers.",
+        "You can request details of our engineers’ qualifications, relevant certifications, technology partnerships and experience with similar projects. For projects with specific technical or regulatory requirements, we can provide the relevant credentials as part of your evaluation process.",
     },
     {
-      question: "What do your contracts and warranties cover?",
+      category: "Expertise and capabilities",
+      question: "Can we engage GS IT for a single service?",
       answer:
-        "Your agreement lists the scope of work, the response times that apply and the warranty terms. Equipment we supply carries the manufacturer's warranty, and any warranty on GS IT's own workmanship is written into the same agreement.",
+        "Yes. Each department delivers projects independently. You can engage us for a firewall upgrade, meeting room installation, structured cabling or Microsoft 365 migration without changing your existing IT provider or support arrangements.",
     },
     {
-      question: "How do you handle security and compliance requirements?",
+      category: "Expertise and capabilities",
+      question: "How do you manage projects involving multiple technologies?",
       answer:
-        "We configure systems to the security and regulatory requirements you give us, and document what we install. GS IT is a Microsoft Solutions Partner for Security, a Fortinet Authorized Partner and a Sophos Gold Partner, and our CCTV installation is SIRA-approved. Responsibility for compliance stays with your organisation.",
+        "Each department takes responsibility for its area of expertise. For a new office, for example, our network engineers plan connectivity, our AV engineers design the meeting rooms, and our physical security team handles CCTV and access control. GS IT coordinates the design, installation, testing and handover across all systems.",
     },
     {
-      question: "What happens if a critical system fails outside office hours?",
+      category: "Expertise and capabilities",
+      question: "Which technology brands do you work with?",
       answer:
-        "Remote support is available 24/7, so you can report a fault at any time. Clients on a GS IT AMC get a 10-minute remote response on critical issues, and managed service plans include 24/7 security monitoring. Whether an engineer comes on site, and when, depends on the terms in your agreement.",
+        "We work with technology providers including Microsoft, Cisco, Fortinet, Sophos, Dell and Huawei. Our recommendations take into account your existing infrastructure, technical requirements, budget and long-term support needs. Where several options are suitable, we explain the differences in performance, cost and maintenance.",
     },
     {
+      category: "Expertise and capabilities",
       question: "Which cloud platforms do you work with?",
       answer:
-        "Microsoft only. We license, migrate, secure and manage Microsoft 365 and Azure, and roll out Microsoft Copilot. We don't deliver AWS, Google Cloud or Oracle Cloud projects.",
+        "Our cloud department specialises exclusively in Microsoft technologies. We license, migrate, secure and manage Microsoft 365 and Azure environments, and help businesses deploy Microsoft Copilot. We don’t undertake AWS, Google Cloud or Oracle Cloud projects.",
+    },
+    // Support and accountability
+    {
+      category: "Support and accountability",
+      question: "Who is responsible if a problem involves more than one system?",
+      answer:
+        "You report the issue to GS IT once. If a CCTV camera goes offline, for example, our physical security and network engineers investigate the camera, cabling, power supply and network connection. We coordinate the investigation across the systems we manage, so you don’t have to determine which team to call.",
+    },
+    {
+      category: "Support and accountability",
+      question: "What happens if a critical system fails outside office hours?",
+      answer:
+        "Remote support is available 24/7, so you can report a fault at any time. Clients on a GS IT AMC receive an initial remote response within 10 minutes for critical issues. Managed service plans include 24/7 security monitoring. On-site attendance and response commitments depend on the terms of your service level agreement (SLA).",
+    },
+    // Working with your existing IT environment
+    {
+      category: "Working with your existing IT environment",
+      question: "Can you work alongside our internal IT team or existing service providers?",
+      answer:
+        "Yes. We can provide specialist expertise for a particular project, manage selected systems or take responsibility for day-to-day IT operations. We agree on responsibilities, access permissions and escalation procedures with your team before work begins.",
+    },
+    {
+      category: "Working with your existing IT environment",
+      question: "Will we need to replace our existing infrastructure?",
+      answer:
+        "Only where necessary. We assess your existing equipment, software and licences to determine what can be retained, upgraded or replaced. If we recommend a replacement, we explain why, what it will cost and whether the investment can be phased over time.",
+    },
+    {
+      category: "Working with your existing IT environment",
+      question: "How do you minimise disruption during installation or migration?",
+      answer:
+        "We identify the systems, users and business operations that could be affected and agree on a schedule with your team. Depending on the project, this may include phased implementation, backups, testing, rollback plans and work outside business hours. We discuss any expected downtime with you in advance.",
+    },
+    {
+      category: "Working with your existing IT environment",
+      question: "How do you manage the transition from an existing IT provider?",
+      answer:
+        "We review your infrastructure, documentation, licences, administrative access and current support agreements. We then agree on a transition schedule, coordinate the handover with your outgoing provider and verify critical systems. Any gaps in access, documentation or support coverage are brought to your attention before we take over.",
+    },
+    // Pricing, contracts and compliance
+    {
+      category: "Pricing, contracts and compliance",
+      question: "How is pricing structured?",
+      answer:
+        "Project pricing depends on the scope of work and site requirements. Following an assessment, we provide a proposal covering the solution design, bill of materials, implementation timeline and costs. Ongoing support is priced through an annual maintenance contract (AMC) or a managed service plan, based on the systems covered and the agreed service levels.",
+    },
+    {
+      category: "Pricing, contracts and compliance",
+      question: "What do your contracts and warranties cover?",
+      answer:
+        "Your agreement specifies the scope of work, applicable response times, exclusions and warranty terms. Equipment we supply carries the manufacturer’s warranty. Any warranty covering GS IT’s own installation or workmanship is documented in the same agreement.",
+    },
+    {
+      category: "Pricing, contracts and compliance",
+      question: "How do you handle security and compliance requirements?",
+      answer:
+        "We configure systems according to your organisation’s security policies and the regulatory requirements identified for your project. We document the work carried out to support your internal reviews and audits.\nGS IT is a Microsoft Solutions Partner for Security, a Fortinet Authorized Partner and a Sophos Gold Partner. Our CCTV installation is SIRA-approved. Overall responsibility for regulatory compliance remains with your organisation.",
     },
   ],
 };
