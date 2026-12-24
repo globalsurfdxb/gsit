@@ -22,10 +22,12 @@ const Index = ({ data: raw }: { data: EnvPageContent }) => {
         tabletOverlay={data.bannerNoFade && !data.bannerDark}
         darkMode={data.bannerDark}
         darkAccentPrimary={data.bannerAccentPrimary}
+        hideOverlayFrom={data.bannerOverlayHideFrom}
       />
       {data.clients && <TrustedBy TrustedbyData={logos} label="Our clients" fit />}
       {data.sections.map((s) => (
-        <EnvSectionView key={s.id} section={s} />
+        // heading look: the section's own head.variant, else the page's headVariant
+        <EnvSectionView key={s.id} section={{ ...s, head: { ...s.head, variant: s.head.variant ?? data.headVariant } }} />
       ))}
       <FaqSection
         faqHeaderData={data.faq}

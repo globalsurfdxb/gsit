@@ -5,7 +5,7 @@ import Link from "next/link";
 import { ArrowRight, CornerRightDown } from "lucide-react";  
 import { useLenis, type LenisContextType } from "@/app/components/common/Layout/LenisProvider";
 import LucideIcon from "@/app/components/common/LucideIcon";
-import { keepCaseWords } from "@/app/components/common/KeepCase";
+import { keepCaseWords, startsWithKeptCase } from "@/app/components/common/KeepCase";
 
 interface ButtonProps {
   text?: string;
@@ -124,8 +124,14 @@ export default function CustomButton({
   const [isPressed, setIsPressed] = useState(false);
   const { linkRef, labelRef, measureRef, useShort, measured } = useFitsOneLine(!!shortText);
   // type only (size, weight, leading): shared by the label and its invisible measuring copy
-  const labelType = `${keepCase ? "" : "lowercase first-letter:uppercase"} btntext text-18 !leading-[1] lg:!leading-[1.445] font-[500] lg:font-light`;
+  // A label that opens with an email/web address or a word like macOS keeps its first letter as written
+  const caseFor = (t: string) =>
+    keepCase ? "" : startsWithKeptCase(t, { names: true }) ? "lowercase" : "lowercase first-letter:uppercase";
+  const typeOnly = "btntext text-18 !leading-[1] lg:!leading-[1.445] font-[500] lg:font-light";
+  const labelType = `${caseFor(text)} ${typeOnly}`;
   const labelText = `${labelType} relative z-10 transition-colors duration-300`;
+  const shownText = shortText && useShort ? shortText : text;
+  const shownLabelText = `${caseFor(shownText)} ${typeOnly} relative z-10 transition-colors duration-300`;
   const { scrollTo }: LenisContextType = useLenis();
   const IncomingIcon = hoverScroll ? CornerRightDown : ArrowRight;
 
@@ -192,7 +198,7 @@ export default function CustomButton({
               Short label shown: screen readers still get the full text. */}
           <span
             ref={labelRef}
-            className={`${labelText} min-w-0 ${measured ? "" : "overflow-hidden text-ellipsis whitespace-nowrap"}`}
+            className={`${shownLabelText} min-w-0 ${measured ? "" : "overflow-hidden text-ellipsis whitespace-nowrap"}`}
           >
             {useShort ? (
               <>
@@ -205,9 +211,9 @@ export default function CustomButton({
           </span>
         </>
       ) : mobileText ? (
-        <span className={labelText}>
-          <span aria-hidden="true" className="md:hidden">{parseUppercaseTags(mobileText)}</span>
-          <span className="max-md:sr-only">{parseUppercaseTags(text)}</span>
+        <span className={`${typeOnly} relative z-10 transition-colors duration-300`}>
+          <span aria-hidden="true" className={`md:hidden block ${caseFor(mobileText)}`}>{parseUppercaseTags(mobileText)}</span>
+          <span className={`max-md:sr-only md:block ${caseFor(text)}`}>{parseUppercaseTags(text)}</span>
         </span>
       ) : (
         <span className={labelText}>

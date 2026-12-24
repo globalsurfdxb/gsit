@@ -4,7 +4,7 @@ import { forwardRef, useState, Fragment } from "react";
 import Link from "next/link";
 import { ArrowRight, CornerRightDown, Loader2 } from "lucide-react";
 import { useLenis, type LenisContextType } from "@/app/components/common/Layout/LenisProvider";
-import { keepCaseWords } from "@/app/components/common/KeepCase";
+import { keepCaseWords, startsWithKeptCase } from "@/app/components/common/KeepCase";
 
 interface ButtonProps extends Omit<React.ButtonHTMLAttributes<HTMLButtonElement>, "type" | "onClick"> {
     text?: string;
@@ -107,7 +107,7 @@ const AdminCustomButton = forwardRef<HTMLButtonElement, ButtonProps>(function Ad
                 </span>
             ) : (
               <>
-            <span className="lowercase first-letter:uppercase relative z-10 transition-colors duration-300 btntext text-[18px] !leading-[1] lg:!leading-[1.445] font-[500] lg:font-light">
+            <span className={`${startsWithKeptCase(text, { names: true }) ? "lowercase" : "lowercase first-letter:uppercase"} relative z-10 transition-colors duration-300 btntext text-[18px] !leading-[1] lg:!leading-[1.445] font-[500] lg:font-light`}>
                 {parseUppercaseTags(text)}
             </span>
 

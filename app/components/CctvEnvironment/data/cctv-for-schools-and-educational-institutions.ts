@@ -1,4 +1,3 @@
-import { contactData } from "@/app/components/common/data";
 import type { EnvPageData } from "../types";
 
 // Generated from the CCTV handoff page cctv-for-schools-and-educational-institutions.html
@@ -96,6 +95,7 @@ export const data: EnvPageData = {
     ]
   },
   "clients": true,
+  "headVariant": "default",
   "sections": [
     {
       "type": "caps",

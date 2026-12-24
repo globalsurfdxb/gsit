@@ -1,25 +1,102 @@
-import { contactData } from "@/app/components/common/data";
 import type { EnvPageData } from "../types";
+import { CANONICAL_SITE } from "@/app/components/common/site";
+import { businessRef } from "@/app/components/common/businessSchema";
+
+// Schema IDs and URLs on the live domain
+const URL = `${CANONICAL_SITE}/temporary-site-surveillance-cctv`;
+const TITLE = "Temporary CCTV in Dubai | Construction & Events | GS IT";
+const DESCRIPTION =
+  "Temporary CCTV installation in Dubai for construction sites, events and exhibitions, with solar or battery-powered cameras and remote monitoring.";
+const SERVICE_NAME = "Temporary Site CCTV Solutions in Dubai";
+const SERVICE_TYPE = "Temporary CCTV deployment";
+const SERVICE_DESCRIPTION =
+  "Site survey, temporary CCTV design, fast deployment and relocation, solar and battery-powered cameras, wireless and cellular connectivity, remote viewing, tamper alerts and SIRA-compliant event CCTV for construction sites, events, exhibitions and remote worksites in Dubai.";
+const AUDIENCE = "Contractors, event organizers and exhibitors in Dubai";
+const OFFERS = [
+  "Site Survey & Temporary CCTV Design",
+  "Fast Deployment & Relocation",
+  "Solar & Battery-Powered Cameras",
+  "Wireless & Hybrid Connectivity",
+  "Remote Viewing, Alerts & Cloud Storage",
+  "SIRA-Compliant Event & Exhibition CCTV",
+];
+const BANNER_ALT = "Construction site with a tower crane and apartment blocks under construction";
 
 // Generated from the CCTV handoff page temporary-site-surveillance-cctv.html
 export const data: EnvPageData = {
   "slug": "/temporary-site-surveillance-cctv",
   "seo": {
-    "title": "Temporary Site CCTV in Dubai | Construction & Event Surveillance | GS IT",
-    "description": "Temporary CCTV for construction sites, events and exhibitions in Dubai: solar and battery power, wireless and cellular connectivity, remote viewing, tamper alerts and SIRA-compliant setups.",
+    "title": TITLE,
+    "description": DESCRIPTION,
+    "ogTitle": "Temporary CCTV for Construction Sites & Events in Dubai | GS IT",
+    "ogDescription": "Solar and battery-powered CCTV with wireless links and remote viewing, deployed, moved and removed as your construction site or event changes.",
+    // Share image: app/(user)/temporary-site-surveillance-cctv/page.tsx takes it from the banner (mobile banner, real size and type, banner alt)
     "image": "/assets/images/cctv-temporary-site/temporary-site-cctv-dubai-hero.jpg",
     "imageWidth": 920,
     "imageHeight": 765,
-    "imageAlt": "Construction site with a tower crane and buildings under construction",
+    "imageAlt": BANNER_ALT,
     "crumb": "Temporary Site CCTV"
   },
+  // Schema from the SEO handoff, each block printed as its own script by the page.
+  // The ProfessionalService block is printed site-wide by the shared layout (common/BusinessJsonLd.tsx); these point at it with businessRef.
+  // The Service image and primaryImageOfPage are set from the banner, and the FAQPage questions from the visible FAQ (envPageJsonLd in ../seo.ts).
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "@id": `${URL}#webpage`,
+      url: URL,
+      name: TITLE,
+      description: DESCRIPTION,
+      inLanguage: "en",
+      isPartOf: { "@type": "WebSite", name: "GS IT", url: `${CANONICAL_SITE}/` },
+      publisher: businessRef,
+      about: { "@id": `${URL}#service` },
+      mainEntity: { "@id": `${URL}#service` },
+      breadcrumb: { "@id": `${URL}#breadcrumb` },
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "@id": `${URL}#service`,
+      name: SERVICE_NAME,
+      serviceType: SERVICE_TYPE,
+      description: SERVICE_DESCRIPTION,
+      url: URL,
+      mainEntityOfPage: { "@id": `${URL}#webpage` },
+      provider: businessRef,
+      areaServed: {
+        "@type": "City",
+        name: "Dubai",
+        containedInPlace: { "@type": "Country", name: "United Arab Emirates" },
+      },
+      audience: { "@type": "BusinessAudience", name: AUDIENCE },
+      isRelatedTo: [
+        { "@type": "Service", name: "CCTV Solutions and Installation in Dubai", url: `${CANONICAL_SITE}/cctv-solutions` },
+        { "@type": "Service", name: "CCTV AMC services", url: `${CANONICAL_SITE}/cctv-amc-services-dubai` },
+        { "@type": "Service", name: "Outdoor and perimeter CCTV", url: `${CANONICAL_SITE}/outdoor-cctv-camera-setup-dubai` },
+      ],
+      hasOfferCatalog: {
+        "@type": "OfferCatalog",
+        name: "Temporary Site CCTV services",
+        itemListElement: OFFERS.map((name) => ({ "@type": "Offer", itemOffered: { "@type": "Service", name } })),
+      },
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "@id": `${URL}#faq`,
+      url: URL,
+      isPartOf: { "@id": `${URL}#webpage` },
+    },
+  ],
   "service": {
-    "name": "Temporary Site CCTV Solutions in Dubai",
-    "serviceType": "Temporary CCTV deployment",
-    "description": "Site survey, temporary CCTV design, fast deployment and relocation, solar and battery-powered cameras, wireless and cellular connectivity, remote viewing, tamper alerts and SIRA-compliant event CCTV for construction sites, events, exhibitions and remote worksites in Dubai.",
+    "name": SERVICE_NAME,
+    "serviceType": SERVICE_TYPE,
+    "description": SERVICE_DESCRIPTION,
     "audience": {
       "type": "BusinessAudience",
-      "name": "Contractors, event organizers and exhibitors in Dubai"
+      "name": AUDIENCE
     },
     "related": [
       {
@@ -35,36 +112,25 @@ export const data: EnvPageData = {
         "url": "/outdoor-cctv-camera-setup-dubai"
       }
     ],
-    "offers": [
-      "Site Survey & Temporary CCTV Design",
-      "Fast Deployment & Relocation",
-      "Solar & Battery-Powered Cameras",
-      "Wireless & Hybrid Connectivity",
-      "Remote Viewing, Alerts & Cloud Storage",
-      "SIRA-Compliant Event & Exhibition CCTV"
-    ]
+    "offers": OFFERS
   },
   "banner": { 
     "tag": "CCTV Solutions · Construction & Events",
     "heading": "Temporary Site CCTV\n Solutions in Dubai",
     "highlightLast": 3,
     "description": "Short-term projects face theft, safety risks and blind spots from day one. GS IT deploys temporary CCTV for construction sites, events, exhibitions and remote worksites, with flexible power and remote viewing. ",
-    "descriptionLinks": [
-      {
-        "text": "CCTV solutions in Dubai",
-        "href": "/cctv-solutions"
-      }
-    ],
      
     "backgroundImage": "/assets/images/cctv-temporary-site/temporary-site-cctv-dubai-hero.webp",
     "mobbanner": "/assets/images/cctv-temporary-site/temporary-site-cctv-dubai-mob-banner.jpeg",
+    "backgroundImageAlt": BANNER_ALT,
     "buttons": [
       {
         "text": "Get a Free Consultation",
         "icon": "ArrowRight",
         "bgButton": "bg-primary",
         "dark": true,
-        "href": "#ts-quote"
+        "href": "#ts-quote",
+        "hideUrl": true
       },
       {
         "text": "Call {phone}",
@@ -80,7 +146,7 @@ export const data: EnvPageData = {
         "desc": "Surveillance projects in the UAE"
       },
       {
-        "value": "SIRA certified",
+        "value": "SIRA approved",
         "desc": "Compliant event & exhibition setups"
       },
       {
@@ -94,6 +160,7 @@ export const data: EnvPageData = {
     ]
   },
   "clients": true,
+  "headVariant": "default",
   "sections": [
     {
       "type": "caps",
@@ -168,7 +235,7 @@ export const data: EnvPageData = {
             "links": [
               {
                 "text": "SIRA-compliant",
-                "href": "/cctv-solutions"
+                "href": "/sira-approved-cctv-company-dubai"
               }
             ]
           }
@@ -273,7 +340,7 @@ export const data: EnvPageData = {
           "title": "Temporary Storage & Remote Worksites",
           "need": "Equipment left unattended for long periods, far from the nearest office.",
           "do": {
-            "text": "Solar or battery cameras with remote viewing, so the team can check in without travelling."
+            "text": "Solar or battery cameras with remote viewing, so the team can check in without traveling."
           }
         }
       ]
@@ -323,12 +390,47 @@ export const data: EnvPageData = {
       "row": {
         "button": {
           "text": "Get a Free Consultation",
-          "href": "#ts-quote"
+          "href": "#ts-quote",
+          "hideUrl": true
         },
         "text": {
           "text": "Tell us the dates and the site, and we’ll plan the right setup."
         }
       }
+    },
+    {
+      "type": "checklist",
+      "id": "ts-benefits",
+      "head": {
+        "tag": "Benefits",
+        "heading": "Benefits of\n Temporary Site CCTV",
+        "highlightLast": 3,
+        "intro": {
+          "text": "Temporary cameras protect a short-term site from the first day to the last."
+        }
+      },
+      "items": [
+        {
+          "title": "Theft deterrence",
+          "text": "Cameras and instant tamper alerts help reduce theft of tools, materials and equipment."
+        },
+        {
+          "title": "Continuous oversight",
+          "text": "Watch the site day and night without a full-time guard on every shift."
+        },
+        {
+          "title": "Clear evidence",
+          "text": "Recorded video gives objective footage when an incident or dispute needs resolving."
+        },
+        {
+          "title": "Remote awareness",
+          "text": "See what is happening on site from anywhere, on phone or desktop."
+        },
+        {
+          "title": "Progress record",
+          "text": "Footage also documents how the building progresses, for future reference."
+        }
+      ]
     },
     {
       "type": "needs",
@@ -459,7 +561,8 @@ export const data: EnvPageData = {
           },
           "button": {
             "text": "Explore  <uppercase>SIRA CCTV</uppercase> Services",
-            "href": "/cctv-solutions"
+            "shortText": "<uppercase>SIRA CCTV</uppercase> Services",
+            "href": "/sira-approved-cctv-company-dubai"
           }
         },
         {
@@ -478,6 +581,7 @@ export const data: EnvPageData = {
           },
           "button": {
             "text": "Explore <uppercase>CCTV</uppercase> Maintenance",
+            "shortText": "<uppercase>CCTV</uppercase> Maintenance",
             "href": "/cctv-amc-services-dubai"
           },
           "dark": true
@@ -512,7 +616,7 @@ export const data: EnvPageData = {
         {
           "title": "Deployment",
           "text": {
-            "text": "Our SIRA-certified team installs pre-configured cameras, power and links."
+            "text": "Our SIRA-approved team installs pre-configured cameras, power and links."
           }
         },
         {
@@ -541,11 +645,13 @@ export const data: EnvPageData = {
       },
       "panel": {
         "title": "Get a free temporary CCTV consultation",
+        "titleTag": "h2",
         "text": "Tell us about your site, its dates and its power supply. We’ll plan cameras, power and connectivity around it.",
         "buttons": [
           {
             "text": "Get a Consultation",
-            "href": "#ts-quote"
+            "href": "#ts-quote",
+            "hideUrl": true
           },
           {
             "text": "Call {phone}",
@@ -589,7 +695,7 @@ export const data: EnvPageData = {
             "width": 107,
             "height": 68
           },
-          "title": "SIRA-certified team",
+          "title": "SIRA-approved team",
           "text": {
             "text": "Compliant setups for exhibitions and other regulated temporary sites."
           }
@@ -682,7 +788,8 @@ export const data: EnvPageData = {
       },
       {
         "question": "Which cameras are best for construction sites?",
-        "answer": "Weather-resistant, IP66-rated cameras with wide-angle views, IR or thermal night vision and tamper alerts. A PTZ camera mounted high gives an overview of the whole site, and ANPR at the gate records every vehicle."
+        "answer": "Weather-resistant, IP66-rated cameras with wide-angle views, IR or thermal night vision and tamper alerts. A PTZ camera mounted high gives an overview of the whole site, and ANPR at the gate records every vehicle.",
+        "links": [{ "text": "ANPR", "href": "/ai-video-analytics-anpr" }]
       },
       {
         "question": "Can construction site CCTV work without electricity?",
@@ -706,7 +813,8 @@ export const data: EnvPageData = {
       },
       {
         "question": "Can temporary cameras work with our existing security systems?",
-        "answer": "Yes. Temporary cameras can connect with access control or alarm systems, so a site can be managed alongside your other security. We confirm integration requirements during the site survey."
+        "answer": "Yes. Temporary cameras can connect with access control or alarm systems, so a site can be managed alongside your other security. We confirm integration requirements during the site survey.",
+        "links": [{ "text": "access control", "href": "/access-control-systems" }]
       },
       {
         "question": "How long can I rent temporary CCTV for a construction site?",
@@ -715,6 +823,18 @@ export const data: EnvPageData = {
       {
         "question": "Which temporary projects need SIRA-compliant CCTV?",
         "answer": "Temporary exhibitions that display jewelry, precious metals, gemstones or other high-value goods must use SIRA-compliant CCTV for the whole event period, and so must auction halls. Other temporary sites may need approval depending on the risk. GS IT provides SIRA-approved CCTV for these projects."
+      },
+      {
+        "question": "How does a temporary CCTV system work?",
+        "answer": "A temporary CCTV system combines weather-resistant cameras with flexible power, such as solar panels, batteries or a generator, and a wireless or cellular link instead of fixed cabling. Video is recorded to the cloud or a local recorder and streamed to phones and desktops, so you can watch live, review footage and receive tamper alerts without being on site."
+      },
+      {
+        "question": "How does cloud storage work for temporary site CCTV footage?",
+        "answer": "Recordings are saved to secure cloud storage over the wireless or cellular link and can be viewed from approved devices, with no server needed on site. You can also choose a local recorder, depending on the site and its connection."
+      },
+      {
+        "question": "What affects the cost of temporary CCTV for a construction site or event?",
+        "answer": "Cost depends on how long the cameras are needed, the number and type of cameras, the power source, the connectivity, whether cameras must be moved as the site changes, and the level of remote support. After the site survey, GS IT provides an itemized quote."
       }
     ]
   },
