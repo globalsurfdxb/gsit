@@ -1,6 +1,7 @@
 import type { ReactNode } from "react";
 import SectionTag from "@/app/components/common/Heading/SectionTag";
 import HeadingTag from "@/app/components/common/Heading/HeadingTag";
+import SectionHeader from "@/app/components/common/Heading/SectionHeader";
 import SvgIcon from "@/app/components/common/Sections/SvgIcon";
 
 // Small building blocks shared by the CCTV AMC page sections (handoff "GS IT Service Pages" styles)
@@ -13,10 +14,24 @@ export interface HeadData {
   heading: string; // "\n" splits the grey line from the blue line
   highlightLast: number;
   intro?: TextWithLinks;
+  // "default": the site's default SectionHeader look (intro under the heading, no rule).
+  // "split" (or left out): heading on the left, intro on the right, rule underneath. Keep both; pick per section as needed.
+  variant?: HeadVariant;
 }
 
-// Section heading: eyebrow, split heading on the left, intro on the right, rule underneath
+export type HeadVariant = "default" | "split";
+
+// Section heading in the chosen variant (see HeadData.variant)
 export function AmcHead({ data }: { data: HeadData }) {
+  if (data.variant === "default")
+    return (
+      <SectionHeader
+        data={{ tag: data.tag, heading: data.heading, highlightLast: data.highlightLast }}
+        variant="default"
+        subheadNode={data.intro ? <Linked value={data.intro} /> : undefined}
+      />
+    );
+  // "split" variant
   return (
     <div className="border-b border-[#d3d3d3] pb-4 lg:pb-6">
       <SectionTag text={data.tag} />
