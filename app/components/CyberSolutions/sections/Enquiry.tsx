@@ -47,7 +47,7 @@ export const enquiry = (page: CyberSolutionPage): EnquiryTabsData => {
     againText: "Send another request",
   };
   // Photo layout: copy and numbered steps on a white fade over the photo, call / email links under them
-  if (c.image) {
+  if (c.image || c.noImage) {
     return {
       ...shared,
       tag: c.tag,
@@ -59,6 +59,7 @@ export const enquiry = (page: CyberSolutionPage): EnquiryTabsData => {
       image: c.image,
       ...(c.imageAlt ? { imageAlt: c.imageAlt } : {}),
       ...(c.narrowForm ? { narrowForm: true, paragraphLabels: true } : {}),
+      ...(c.noImage ? { noImage: true } : {}),
       contacts: c.contacts.map((x) => ({ text: x.text, href: x.href })),
       detailsTitle: "Your details",
       messageLabel: c.messageLabel ?? "Anything else we should know?",

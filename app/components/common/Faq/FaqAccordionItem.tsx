@@ -38,7 +38,7 @@ export default function FaqAccordionItem({ number, question, answer, links, isOp
   );
 
   return (
-    <div className="border-b border-[#D3D3D3] ptfst">
+    <div className="border-b border-[#D3D3D3] ptfst pt-4">
       {heading ? <h3>{button}</h3> : button}
 
       <div

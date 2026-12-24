@@ -61,18 +61,14 @@ export const data: EnvPageData = {
     "tag": "CCTV Solutions · Hospitals & Clinics",
     "heading": "Hospital CCTV\n Solutions in Dubai",
     "highlightLast": 3,
-    "description": "Healthcare facilities can’t tolerate safety failures or privacy breaches. GS IT delivers hospital and clinic CCTV built for compliance, operational control and patient comfort. Part of our CCTV solutions in Dubai.",
+    "description": "Healthcare facilities can’t tolerate safety failures or privacy breaches. GS IT delivers hospital and clinic CCTV built for compliance, operational control and patient comfort.",
     "descriptionLinks": [
       {
         "text": "CCTV solutions in Dubai",
         "href": "/cctv-solutions"
       }
     ],
-    "keypoints": [
-      "SIRA-compliant design for healthcare facilities",
-      "Patient privacy built into every layout",
-      "Installed without disrupting medical activity"
-    ],
+    
     "backgroundImage": "/assets/images/cctv-hospital/hospital-cctv-system-dubai-hero.webp",
     "mobbanner": "/assets/images/cctv-hospital/hospital-cctv-system-dubai-mob-banner.jpeg",
     "buttons": [

@@ -17,6 +17,10 @@ const Index = ({ data: raw }: { data: EnvPageData }) => {
         bannerData={data.banner}
         descstyle="max-w-[65ch]"
         desktopOverlay
+        customFade={data.bannerNoFade ? "none" : undefined}
+        tabletOverlay={data.bannerNoFade && !data.bannerDark}
+        darkMode={data.bannerDark}
+        darkAccentPrimary={data.bannerAccentPrimary}
       />
       {data.clients && <TrustedBy TrustedbyData={logos} label="Our clients" fit />}
       {data.sections.map((s) => (

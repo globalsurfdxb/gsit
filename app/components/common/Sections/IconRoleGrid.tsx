@@ -17,11 +17,13 @@ export default function IconRoleGrid({
   columns = 4,
   fallbackIcons,
   className = "pt-52",
+  strokeWidth = 1.4,
 }: {
   items: IconRoleItem[];
   columns?: 3 | 4;
   fallbackIcons?: Record<string, LucideIcon>;
   className?: string;
+  strokeWidth?: number; // icon line weight
 }) {
   if (!items.length) return null;
   return (
@@ -32,11 +34,11 @@ export default function IconRoleGrid({
           <li key={role.id ?? role.title} className="py-1 sm:p-4 lg:p-6">
             <div className="mb-4 lg:mb-6 flex h-[40px] w-[40px] lg:h-[58px] lg:w-[58px] items-center justify-center rounded-[8px] bg-[#F4F6FB] text-primary shadow-[0_2px_8px_rgba(17,74,159,0.06)] md:mb-[55px]">
               {role.icon && !role.icon.startsWith("/") ? (
-                <LucideIconByName name={role.icon} strokeWidth={1.4} className="h-8 w-8" />
+                <LucideIconByName name={role.icon} strokeWidth={strokeWidth} className="h-8 w-8" />
               ) : role.icon ? (
                 <Image src={role.icon} alt="" aria-hidden="true" width={32} height={32} className="h-8 w-8" />
               ) : (
-                Icon && <Icon aria-hidden="true" strokeWidth={1.4} className="h-8 w-8" />
+                Icon && <Icon aria-hidden="true" strokeWidth={strokeWidth} className="h-8 w-8" />
               )}
             </div>
 

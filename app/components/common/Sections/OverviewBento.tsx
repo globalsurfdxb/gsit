@@ -16,6 +16,7 @@ export interface BentoTile {
   title: string;
   dim: string;
   dimAsText?: boolean; // opt-in: the dim line sits under the <h3> as plain text, not inside the heading (same look)
+  dimSpaced?: boolean; // opt-in: a space between the title and the dim line, so the <h3> text reads as one sentence (same look)
   text: string[];
   chips?: string[]; // small tags under the text
   note?: string; // footnote at the bottom of the tile, above a rule
@@ -107,7 +108,7 @@ export default function OverviewBento({ data, variant, subtitleClass, children }
                 className={`min-w-0 rounded-2xl ${tile.href ? "relative" : ""} ${span} ${
                   isPhoto
                     ? "overflow-hidden border border-[#efefef] bg-white"
-                    : `flex flex-col justify-between gap-5 p-6 ${isDark ? DARK : risk ? "border border-[#f0f0f5] bg-[#fafafd]" : LIGHT}`
+                    : `flex flex-col justify-between gap-5 p-4 md:p-6 ${isDark ? DARK : risk ? "border border-[#f0f0f5] bg-[#fafafd]" : LIGHT}`
                 }`}
               >
                 {isPhoto && tile.image && (
@@ -188,6 +189,7 @@ export default function OverviewBento({ data, variant, subtitleClass, children }
                   ) : (
                     <h3 className={titleCls}>
                       {titleContent}
+                      {tile.dimSpaced && " "}
                       {dim}
                     </h3>
                   );

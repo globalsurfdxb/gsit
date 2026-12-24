@@ -1,5 +1,6 @@
 import type { FeatureItem } from "@/app/components/common/Banner/BannerMain";
 import type { BentoData } from "@/app/components/common/Sections/OverviewBento";
+import type { OverlayFadeStep } from "@/app/components/common/Banner/BannerMain";
 import type { FamilyGroupsData } from "@/app/components/common/Sections/FamilyGroups";
 import type { ServicesDataType } from "@/app/components/common/Sections/ServicesGrid";
 import type { ProcedureDataType } from "@/app/components/common/Sections/ProcedureSteps";
@@ -43,7 +44,13 @@ export interface MicrosoftPageData {
   hero: FeatureItem;
   heroPhoto?: boolean; // hero image is a full background photo (default: a framed product shot on the right)
   heroOverlay?: boolean; // white gradient over the left of the photo banner, behind the copy
+  heroOverlayHideFrom?: number; // opt-in: hide the photo banner's overlay from this screen width up, in px (e.g. 1280 or 1340); smaller screens keep it
+  // Opt-in, with heroOverlay: a soft white fade set per screen width, in % of the banner width. solid: white up to here;
+  // end: clear from here; from: screen width in px it applies from. E.g. [{ solid: 35, end: 90 }, { from: 1024, solid: 30, end: 80 }]
+  heroOverlayFade?: OverlayFadeStep[];
   heroNoFade?: boolean; // opt-in: no fade at all over the photo banner (the photo carries its own)
+  heroDark?: boolean; // opt-in, photo banner: dark hero (navy fade, white text) from 768px up; phones keep the light hero
+  heroTabletOverlay?: boolean; // opt-in: extra white fade from the left on tablets only (768–1279px), so the copy stays readable over the photo
   sections: Section[];
   // showAllOnMobile: opt-in, phones show every question with no "See All" button
   faq: { tag: string; heading: string; highlightLast: number; faqData: { question: string; answer: string; links?: { text: string; href?: string }[] }[]; showAllOnMobile?: boolean };

@@ -11,14 +11,15 @@ type SlaEscalationSectionProps = {
     topBanner?: { icon?: string; time: string; description: string }; // icon: Lucide name or SVG markup (default headset)
     labels?: { metric: string; approach: string }; // default "On-site support" / "Target Resolution approach"
     alignBottom?: boolean; // pin the last block of each card to the bottom, so it lines up across cards of different length
+    labelPill?: boolean; // opt-in: each priorityLabel as a pill on the card's top edge, gold on the last card and primary on the others (default: white tag inside the card)
     priorityLevels: {
       id: string; // high-priority | medium-priority | low-priority sets the card colour
-      priorityLabel: string;
+      priorityLabel?: string; // optional: empty or missing shows no label
       title: string;
       description: string;
       onsiteSupportTime: string;
-      resolutionApproachTitle: string;
-      resolutionApproachDesc: string;
+      resolutionApproachTitle?: string; // optional: with no title and no desc the bottom block is left out
+      resolutionApproachDesc?: string;
       features?: { label: string; value: string }[]; // optional label/value rows under the description
       titleLinks?: TextWithLinks["links"]; // optional: phrases in the title that link to another page, styled as plain heading text (SEO links)
     }[];
@@ -110,30 +111,43 @@ export const SlaEscalationSection: React.FC<SlaEscalationSectionProps> = ({
           )}
 
           {/* Priority cards */}
-          <div className={`grid grid-cols-1 gap-[24px] lg:gap-[30px] ${priorityLevels.length === 4 ? "lg:grid-cols-2" : "lg:grid-cols-3"}`}>
-            {priorityLevels.map((item) => {
+          <div className={`grid grid-cols-1 gap-[24px] lg:gap-[30px] ${priorityLevels.length === 4 ? "lg:grid-cols-2" : "lg:grid-cols-3"} ${data.labelPill ? "pt-[18px] max-lg:gap-y-[42px]" : ""}`}>
+            {priorityLevels.map((item, idx) => {
               const style =
                 PRIORITY_STYLES[item.id] ?? PRIORITY_STYLES["low-priority"];
               return (
                 <article
                   key={item.id}
-                  className={`rounded-[16px] p-4 flex flex-col gap-4 lg:gap-6  md:p-6 lg:p-[42px]  ${style.card}`}
+                  className={`relative rounded-[16px] p-4 flex flex-col gap-4 lg:gap-6  md:p-6 lg:pt-10  ${style.card}`}
                 >
+                  {data.labelPill && item.priorityLabel && (
+                    <span
+                      className={`absolute z-10 -top-[18px] left-4 md:left-6 lg:left-6 rounded-full px-4 py-1 text-18-medium ${
+                        idx === priorityLevels.length - 1
+                          ? "bg-[linear-gradient(180deg,_#FEE5B4_0%,_#CEB600_95.19%)] shadow-[0px_8px_16px_0px_#F9D47733] text-[#6B5834]"
+                          : "bg-primary text-white"
+                      }`}
+                    >
+                      {item.priorityLabel}
+                    </span>
+                  )}
                   <div>
+                    {!data.labelPill && item.priorityLabel && (
                     <span
                       className={`mb-3 py-1 lg:py-2 px-3 inline-block rounded-[8px] bg-white  text-16 lg:font-medium  ${style.badge}`}
                     >
                       {item.priorityLabel}
                     </span>
+                    )}
 
-                    <h3 className="mb-2 text-[22px] font-medium leading-[1.59] text-primary">
+                    <h3 className="  text-[22px] font-medium leading-[1.2] lg:leading-[1.59] text-primary">
                       {item.titleLinks ? <Linked value={{ text: item.title, links: item.titleLinks }} className="" /> : item.title}
                     </h3>
-                    <p className="text-[16px] leading-[1.4] lg:leading-[1.625] text-paragraph">
+                    <p className="text-18  text-paragraph">
                       {item.description}
                     </p>
                     {item.features && (
-                      <dl className="mt-4 flex flex-col gap-2">
+                      <dl className="mt-4 lg:mt-6 flex flex-col gap-2">
                         {item.features.map((f) => (
                           <div key={f.label} className="flex justify-between gap-4 border-b border-white pb-2 text-[16px] leading-[1.5]">
                             <dt className="text-paragraph">{f.label}</dt>
@@ -148,25 +162,31 @@ export const SlaEscalationSection: React.FC<SlaEscalationSectionProps> = ({
                     <div className="mb-4 text-18  font-semibold leading-[1.777] text-paragraph">
                       {labels.metric}
                     </div>
-                    <div className="text-[48px] font-extrabold !leading-[1] text-primary md:text-[48px]">
+                    <div className="text-[48px] wrap-break-word font-extrabold !leading-[1] text-primary md:text-[48px]">
                       {item.onsiteSupportTime}
                     </div>
                   </div>
                   )}
 
+                  {(item.resolutionApproachTitle || item.resolutionApproachDesc) && (
                   <div className={data.alignBottom ? "mt-auto" : undefined}>
                     {labels.approach && (
                       <div className="mb-2 text-[14px] leading-[1.2] text-paragraph">
                         {labels.approach}
                       </div>
                     )}
+                    {item.resolutionApproachTitle && (
                     <h4 className="mb-2 text-18-medium text-primary">
                       {item.resolutionApproachTitle}
                     </h4>
+                    )}
+                    {item.resolutionApproachDesc && (
                     <p className="m-0 text-[16px] leading-[1.625] text-paragraph">
                       {item.resolutionApproachDesc}
                     </p>
+                    )}
                   </div>
+                  )}
                 </article>
               );
             })}

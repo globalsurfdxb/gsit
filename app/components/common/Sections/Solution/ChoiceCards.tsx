@@ -2,6 +2,7 @@
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { Linked } from "@/app/components/common/TextLinks";
+import HashButton from "@/app/components/common/HashButton";
 import type { Choice } from "./types";
 import { Chip, DARK, Tick } from "./ui";
 
@@ -9,12 +10,12 @@ const COLS = {
   2: "md:grid-cols-2",
   3: "md:grid-cols-2 xl:grid-cols-3",
   4: "md:grid-cols-2 xl:grid-cols-4",
-  5: "md:grid-cols-2 lg:grid-cols-6 2xl:grid-cols-5", // see SPAN5
+  5: "md:grid-cols-2 lg:grid-cols-6 3xl:grid-cols-5", // see SPAN5
 };
 
-// Five cards: two to a row (the last full width), then three over two from 1024px, then one row from 1440px
+// Five cards: two to a row (the last full width), then three over two from 1024px, then one row on 3xl
 const SPAN5 = (i: number, n: number) =>
-  `${i === n - 1 ? "md:col-span-2" : ""} ${i < 3 ? "lg:col-span-2" : "lg:col-span-3"} 2xl:col-span-1`;
+  `${i === n - 1 ? "md:col-span-2" : ""} ${i < 3 ? "lg:col-span-2" : "lg:col-span-3"} 3xl:col-span-1`;
 
 // One option, brand or comparison card: icon or logo, pills, title, text, label / value rows and a link or button
 function ChoiceCard({ c, className = "" }: { c: Choice; className?: string }) {
@@ -99,15 +100,26 @@ function ChoiceCard({ c, className = "" }: { c: Choice; className?: string }) {
           ))}
         </ul>
       )}
-      {c.link && (
-        <Link
-          href={c.link.href}
-          className={`group/more mt-auto inline-flex items-center gap-1.5 self-start pt-2 text-16 font-medium hover:underline ${d ? "text-white" : "text-primary"}`}
-        >
-          {c.link.text}
-          <ArrowRight aria-hidden="true" strokeWidth={1.5} className="size-4 transition-transform duration-300 group-hover/more:translate-x-1" />
-        </Link>
-      )}
+      {c.link &&
+        (() => {
+          const cls = `group/more mt-auto inline-flex items-center gap-1.5 self-start pt-2 text-16 font-medium hover:underline ${d ? "text-white" : "text-primary"}`;
+          const inner = (
+            <>
+              {c.link.text}
+              <ArrowRight aria-hidden="true" strokeWidth={1.5} className="size-4 transition-transform duration-300 group-hover/more:translate-x-1" />
+            </>
+          );
+          // hideUrl on a same-page "#…" target: a button, so no address shows on hover
+          return c.link.hideUrl && c.link.href.startsWith("#") && c.link.href.length > 1 ? (
+            <HashButton href={c.link.href} className={cls}>
+              {inner}
+            </HashButton>
+          ) : (
+            <Link href={c.link.href} className={cls}>
+              {inner}
+            </Link>
+          );
+        })()}
       {c.button && (
         <Link
           href={c.button.href}

@@ -65,7 +65,7 @@
 // }
 
 import Link from "next/link";
-import { ArrowRight, Building2, Headset } from "lucide-react";
+import { ArrowRight, Users, Headset } from "lucide-react";
 import CustomButton from "@/app/components/common/CustomButton";
 
 export interface PlanFeature {
@@ -119,7 +119,7 @@ export default function PricingCard({ plan }: { plan: PricingPlan }) {
       <p
         className={`m-0 flex items-center gap-2 text-18-medium ${popular ? "text-primary" : "text-paragraph"}`}
       >
-        <Building2
+        <Users
           aria-hidden="true"
           strokeWidth={1.4}
           className="h-6 w-6 shrink-0"
@@ -206,6 +206,7 @@ export default function PricingCard({ plan }: { plan: PricingPlan }) {
         text={plan.buttonText}
         bgButton={`${popular?"bg-primary":"bg-white"}`}
         className=" !w-full !mt-4"
+        hideUrl
       />
       {/* <Link
         href={plan.buttonHref}

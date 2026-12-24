@@ -48,18 +48,13 @@ export const data: EnvPageData = {
     "tag": "CCTV Solutions · Residential Buildings",
     "heading": "Smart Residential Building CCTV\n Systems in Dubai",
     "highlightLast": 3,
-    "description": "GS IT designs, installs and maintains SIRA-compliant CCTV for apartment towers, villa compounds and gated communities. We work with building management and owners’ associations to cover every shared area while protecting residents’ privacy. Part of our CCTV solutions in Dubai.",
+    "description": "GS IT designs, installs and maintains SIRA-compliant CCTV for apartment towers, villa compounds and gated communities. We work with building management and owners’ associations to cover every shared area while protecting residents’ privacy.",
     "descriptionLinks": [
       {
         "text": "CCTV solutions in Dubai",
         "href": "/cctv-solutions"
       }
-    ],
-    "keypoints": [
-      "SIRA-compliant design & installation",
-      "Shared areas only, never inside homes",
-      "Linked with intercoms & access control"
-    ],
+    ], 
     "backgroundImage": "/assets/images/cctv-residential-building/residential-building-cctv-dubai-hero.webp",
     "backgroundImageAlt": "Dome security camera on a pillar in a residential building basement car park",
     "mobbanner": "/assets/images/cctv-residential-building/residential-building-cctv-dubai-mob-banner.jpeg",

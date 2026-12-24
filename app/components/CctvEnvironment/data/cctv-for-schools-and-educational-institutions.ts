@@ -49,18 +49,14 @@ export const data: EnvPageData = {
     "tag": "CCTV Solutions · Schools & Campuses",
     "heading": "CCTV for Educational Institutions\n in Dubai",
     "highlightLast": 2,
-    "description": "Schools, nurseries, colleges and universities must protect students, staff and assets while meeting SIRA rules. GS IT designs and installs campus CCTV that covers entries, corridors, grounds and gates, and keeps privacy areas camera-free. Part of our CCTV solutions in Dubai.",
+    "description": "Schools, nurseries, colleges and universities must protect students, staff and assets while meeting SIRA rules. GS IT designs and installs campus CCTV that covers entries, corridors, grounds and gates, and keeps privacy areas camera-free.",
     "descriptionLinks": [
       {
         "text": "CCTV solutions in Dubai",
         "href": "/cctv-solutions"
       }
     ],
-    "keypoints": [
-      "SIRA-compliant design for schools & campuses",
-      "Washrooms & changing rooms never covered",
-      "Installed with minimal disruption to classes"
-    ],
+     
     "backgroundImage": "/assets/images/cctv-schools/school-cctv-system-dubai-hero.webp",
     "mobbanner": "/assets/images/cctv-schools/school-cctv-system-dubai-hero.webp",
     "backgroundImageAlt": "School campus buildings and courtyard surrounded by trees",

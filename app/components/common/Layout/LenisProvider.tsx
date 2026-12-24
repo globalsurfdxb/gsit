@@ -146,6 +146,30 @@ export default function LenisProvider({
     [],
   );
 
+  // Same-page links ("#section" or "/this-page#section") always scroll to their section, every click.
+  // Next.js Link skips a hash that is already in the address, so a second click on the same "#…" link did nothing.
+  // Runs in the capture phase, before Link, and calls preventDefault so Link leaves it alone.
+  // Enquiry tab and popup links ("#enq=…", "#popup-…", "#enquire") are left to their own handlers.
+  useEffect(() => {
+    const onClick = (e: MouseEvent) => {
+      if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+      const a = (e.target as Element | null)?.closest?.("a[href]") as HTMLAnchorElement | null;
+      if (!a || (a.target && a.target !== "_self") || a.hasAttribute("download")) return;
+      const raw = a.getAttribute("href") ?? "";
+      if (!raw.includes("#")) return;
+      const url = new URL(raw, window.location.href);
+      if (url.origin !== window.location.origin || url.pathname !== window.location.pathname || url.search !== window.location.search) return;
+      const id = decodeURIComponent(url.hash.slice(1));
+      if (!id || id === "enquire" || id.startsWith("enq=") || id.startsWith("popup-")) return;
+      const el = document.getElementById(id);
+      if (!el) return;
+      e.preventDefault();
+      scrollTo(el);
+    };
+    document.addEventListener("click", onClick, true);
+    return () => document.removeEventListener("click", onClick, true);
+  }, [scrollTo]);
+
   const lock = useCallback(() => {
     lockedRef.current = true;
     lenisRef.current?.stop();

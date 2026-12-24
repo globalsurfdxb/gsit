@@ -17,7 +17,8 @@ export interface ProductCard {
   points: string[];
   licence: { label: string; text: string }; // e.g. "Licensing" ...
   link?: { text: string; href: string }; // product page; omit for a card with only the enquiry button
-  enquire: { text: string; href: string; hideUrl?: boolean }; // opens the quote form; hideUrl: a button instead of a link, so no address shows on hover
+  enquire?: { text: string; href: string; hideUrl?: boolean }; // opens the quote form; hideUrl: a button instead of a link, so no address shows on hover; omit for a card with no buttons
+  wide?: boolean; // optional: the card spans both columns on large screens (e.g. the last of an odd number of cards)
 }
 
 export interface ProductCardsData {
@@ -28,7 +29,7 @@ export interface ProductCardsData {
   data: ProductCard[];
   note?: string; // small print under the buttons
   noteLinks?: { text: string; href: string }[]; // phrases in the note that link to another page
-  buttons?: { text: string; icon: string; bgButton: string; dark: boolean; href: string }[]; // under the cards
+  buttons?: { text: string; icon: string; bgButton: string; dark: boolean; href: string; hideUrl?: boolean }[]; // under the cards; hideUrl: same-page href ("#…") as a button, no address on hover
 }
 
 interface Props {
@@ -70,7 +71,7 @@ export default function ProductCards({ data, variant, subtitleClass, id }: Props
             <article
               key={p.id}
               id={p.id}
-              className="group flex min-w-0 scroll-mt-6 flex-col gap-3.5 rounded-2xl border border-[#efefef] bg-white p-5 transition-colors duration-300 hover:border-[#c7d9fb] lg:p-7"
+              className={`group flex min-w-0 scroll-mt-6 flex-col gap-3.5 rounded-2xl border border-[#efefef] bg-white p-5 transition-colors duration-300 hover:border-[#c7d9fb] lg:p-7 ${p.wide ? "lg:col-span-2" : ""}`}
             >
               {p.image && p.link && (
                 // Bleeds to the card edges; the card's padding is cancelled with negative margins
@@ -124,10 +125,12 @@ export default function ProductCards({ data, variant, subtitleClass, id }: Props
                 {p.licence.text}
               </p>
 
-              <div className="mt-auto flex flex-wrap gap-3 pt-1">
-                {p.link && <CustomButton text={p.link.text} icon="ArrowRight" bgButton="bg-primary" dark href={p.link.href} />}
-                <CustomButton text={p.enquire.text} icon="" bgButton="bg-white" dark={false} href={p.enquire.href} hideUrl={p.enquire.hideUrl} />
-              </div>
+              {(p.link || p.enquire) && (
+                <div className="mt-auto flex flex-wrap gap-3 pt-1">
+                  {p.link && <CustomButton text={p.link.text} icon="ArrowRight" bgButton="bg-primary" dark href={p.link.href} />}
+                  {p.enquire && <CustomButton text={p.enquire.text} icon="" bgButton="bg-white" dark={false} href={p.enquire.href} hideUrl={p.enquire.hideUrl} />}
+                </div>
+              )}
             </article>
           ))}
         </div>
@@ -135,7 +138,7 @@ export default function ProductCards({ data, variant, subtitleClass, id }: Props
         {data.buttons && (
           <div className="mt-5 flex flex-wrap gap-4">
             {data.buttons.map((b) => (
-              <CustomButton key={b.text} text={b.text} icon={b.icon} bgButton={b.bgButton} dark={b.dark} href={b.href} />
+              <CustomButton key={b.text} text={b.text} icon={b.icon} bgButton={b.bgButton} dark={b.dark} href={b.href} hideUrl={b.hideUrl} />
             ))}
           </div>
         )}

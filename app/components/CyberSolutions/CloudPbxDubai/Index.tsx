@@ -21,7 +21,7 @@ import { cloudPbxDubai as page } from "./data";
 const Index = () => (
   <>
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: solutionJsonLd(page) }} />
-    <Hero page={page} />
+    <Hero page={page} noFade />
     <LogosSection s={section(page, 0, "logos")} />
     <GridSection s={section(page, 1, "grid")} /> {/* #cloud-pbx-services */}
     <WhatSection s={section(page, 2, "what")} split="55-45" /> {/* #what-is-cloud-pbx */}

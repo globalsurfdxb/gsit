@@ -1,8 +1,12 @@
+import type { Metadata } from "next";
 import ElvService from "@/app/components/ElvServices/Index";
 import { elvJsonLd, elvMetadata } from "@/app/components/ElvServices/seo";
 import { queueManagementSystem } from "@/app/components/ElvServices/data/queue-management-system";
 
-export const metadata = elvMetadata(queueManagementSystem);
+const base = elvMetadata(queueManagementSystem);
+
+// og:locale from the handoff (en_AE)
+export const metadata: Metadata = { ...base, openGraph: { ...base.openGraph, locale: "en_AE" } };
 
 const page = () => (
   <>

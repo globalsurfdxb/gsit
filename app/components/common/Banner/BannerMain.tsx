@@ -73,14 +73,30 @@ interface BannerProps {
   contentWidth3xl?: string;
   contentMaxWidth?: number;
   darkMode?: boolean;
+  // Opt-in, with darkMode: dark only from 768px up (tablet and desktop, the photo-behind-text layout).
+  // Phones keep the light hero: white fade under the photo, white content box, normal text colours. Off by default.
+  darkModeDesktopOnly?: boolean;
+  // With darkMode: heading highlight and point values in the primary colour from 768px up (phones keep the light blue on navy)
+  darkAccentPrimary?: boolean;
   // With darkMode: a hex colour (e.g. "#22242c") for the fades and the phone background, in place of the default navy.
   // For photos that are already dark (AV control & room automation page).
   darkTone?: string;
   // Full-width overlay on every desktop size (md and up, including 3xl),
   // replacing the default overlay that is hidden from 3xl.
   desktopOverlay?: boolean;
+  // Opt-in: hide every overlay over the photo (white or tone fade, tablet fade, black layer) from this screen width up,
+  // in px, e.g. 1280 (xl) or 1340. Smaller screens keep it. Off by default.
+  hideOverlayFrom?: number;
+  // Opt-in, with desktopOverlay (white): a soft fade in place of the default one, set per screen width in % of the banner.
+  // solid: white up to here; end: fully clear from here; between them the white thins out smoothly.
+  // from: screen width in px it applies from (leave out on the first entry), e.g.
+  // [{ solid: 35, end: 90 }, { from: 1024, solid: 30, end: 80 }]
+  overlayFade?: OverlayFadeStep[];
   // Opt-in, without desktopOverlay: keep the side fade behind the copy on wide screens (1715px+), where it is otherwise hidden
   sideFadeWide?: boolean;
+  // Opt-in, without desktopOverlay: white side fade only from 768px to 1299px, none from 1300px up,
+  // for photos with their own fade baked in (default off)
+  hideSideFade1300?: boolean;
   // Tablet and desktop: a semi-transparent black layer over the image, under the text.
   blackOverlay?: boolean;
   // Custom fade over the image on tablet and desktop (all sizes, incl. 3xl), in place of the default one (Yeastar page).
@@ -108,6 +124,10 @@ interface BannerProps {
   // Inline illustration (e.g. an animated SVG) in place of the photos: on top on phones, in the right half from 768px.
   // The element fills its box; give it its own background. backgroundImage / mobbanner are not shown when it is set.
   art?: ReactNode;
+  // Phones, opt-in: crop the mobile photo to this width/height (e.g. "4/3") so it takes less height;
+  // mobileImagePosition picks the part kept (CSS object-position, e.g. "center 25%"). Left off: the photo at its own shape.
+  mobileImageRatio?: string;
+  mobileImagePosition?: string;
 }
 // Partner badge: label above a logo on a white card
 function HeroBadge({
@@ -181,6 +201,34 @@ function HeroBadge({
   );
 }
 
+export type OverlayFadeStep = { from?: number; solid: number; end: number };
+
+// The soft fade: white to --fade-solid, then thinning out on an ease curve until --fade-end (both set per width in CSS)
+const SOFT_FADE_STEPS = [0, 0.15, 0.3, 0.45, 0.6, 0.75, 0.9, 1];
+const SOFT_FADE = `linear-gradient(90deg, #fff 0%, ${SOFT_FADE_STEPS.map((t) => {
+  const alpha = +(1 - t * t * (3 - 2 * t)).toFixed(3);
+  return `rgb(255 255 255 / ${alpha}) calc(var(--fade-solid) + (var(--fade-end) - var(--fade-solid)) * ${t})`;
+}).join(", ")})`;
+
+// One class per fade setting, and its CSS: the stops for each screen width, smallest first
+const overlayFadeCss = (steps: OverlayFadeStep[]) => {
+  const clean = steps
+    .map((s) => {
+      const solid = Math.min(100, Math.max(0, s.solid));
+      return { from: s.from && s.from > 0 ? Math.round(s.from) : 0, solid, end: Math.min(100, Math.max(solid, s.end)) };
+    })
+    .sort((a, b) => a.from - b.from);
+  const key = clean.map((s) => `${s.from}-${s.solid}-${s.end}`).join("_").replace(/\./g, "p");
+  const cls = `banner-fade-${key}`;
+  const css = clean
+    .map((s) => {
+      const rule = `.${cls} { --fade-solid: ${s.solid}%; --fade-end: ${s.end}%; }`;
+      return s.from ? `@media (min-width: ${s.from}px) { ${rule} }` : rule;
+    })
+    .join(" ");
+  return { cls, css };
+};
+
 export default function BannerMain({
   bannerData,
   padding,
@@ -190,9 +238,14 @@ export default function BannerMain({
   contentWidth3xl = "57",
   contentMaxWidth,
   darkMode = false,
+  darkModeDesktopOnly = false,
+  darkAccentPrimary = false,
   darkTone,
   desktopOverlay = false,
+  hideOverlayFrom,
+  overlayFade,
   sideFadeWide = false,
+  hideSideFade1300 = false,
   blackOverlay = false,
   customFade,
   tabletOverlay = false,
@@ -209,8 +262,15 @@ export default function BannerMain({
   subtitleClassName = "",
   contentClass = "",
   art,
+  mobileImageRatio,
+  mobileImagePosition = "center",
 }: BannerProps) {
   const descW = parseMaxW(descstyle);
+  // Dark on phones too, unless darkModeDesktopOnly keeps phones light
+  const darkPhone = darkMode && !darkModeDesktopOnly;
+  // Class for the current mode: light, dark everywhere, or light on phones + dark from 768px (the md: form, written out for Tailwind)
+  const onDark = (light: string, dark: string, darkFromMd: string) =>
+    !darkMode ? light : darkPhone ? dark : `${light} ${darkFromMd}`;
   const keypoints = (bannerData.keypoints ?? []).filter((p) => p.trim() !== "");
   const keypointList =
     keypoints.length > 0 ? (
@@ -256,7 +316,7 @@ export default function BannerMain({
               </span>
             )}
             <span
-              className={`${darkMode ? "!text-white" : "text-primary"} text-18 ${keypointTextClassName}`}
+              className={`${onDark("text-primary", "!text-white", "md:!text-white")} text-18 ${keypointTextClassName}`}
             >
               {point}
             </span>
@@ -268,7 +328,16 @@ export default function BannerMain({
   const sourceRef = useRef<HTMLDivElement>(null);
   // darkTone fades: phone image into the copy, then the desktop photo from the copy side
   const tone = darkMode ? darkTone : undefined;
+  // Phones only: the photo fade and content box behind the copy
+  const phoneTone = darkPhone ? darkTone : undefined;
   const toneFade = tone && `linear-gradient(90deg, ${tone} 0%, ${tone}f0 28%, ${tone}8c 44%, ${tone}00 60%)`;
+
+  // hideOverlayFrom: one class per width, hidden by a media query printed once (see the <style> below)
+  const hidePx = hideOverlayFrom && hideOverlayFrom > 0 ? Math.round(hideOverlayFrom) : 0;
+  const hideCls = hidePx ? `banner-overlay-hide-${hidePx}` : "";
+  const withHide = (cls: string) => (hideCls ? `${cls} ${hideCls}` : cls);
+  // overlayFade: the soft white fade, its stops set per screen width (white desktopOverlay only)
+  const fade = overlayFade?.length && desktopOverlay && !toneFade && !darkMode ? overlayFadeCss(overlayFade) : null;
 
   return (
     <section className={`rounded-2xl ${productShot ? "bg-white" : art ? "bg-white lg:bg-transparent" : ""}`}>
@@ -292,16 +361,17 @@ export default function BannerMain({
             sizes="(max-width: 767px) 100vw, 1px"
             quality={75}
             alt={(useMobbannerAlt ? bannerData.mobbannerAlt : undefined) ?? bannerData.backgroundImageAlt ?? ""}
-            className="w-full rounded-t-2xl min-h-[340px] object-cover"
+            className={`w-full rounded-t-2xl object-cover ${mobileImageRatio ? "" : "min-h-[340px]"}`}
+            style={mobileImageRatio ? { aspectRatio: mobileImageRatio, objectPosition: mobileImagePosition } : undefined}
           />
 
           <div
             aria-hidden="true"
             className="pointer-events-none absolute inset-0 bottom-[-1px]"
             style={{
-              backgroundImage: tone
-                ? `linear-gradient(0deg, ${tone} 0%, ${tone}99 14%, ${tone}00 38%)`
-                : darkMode
+              backgroundImage: phoneTone
+                ? `linear-gradient(0deg, ${phoneTone} 0%, ${phoneTone}99 14%, ${phoneTone}00 38%)`
+                : darkPhone
                 ? "linear-gradient(0deg, #0f4aa0 0%, #0f4aa0a6 25%, #0f4aa000 60%)"
                 : "linear-gradient(0deg, rgb(255, 255, 255) 0%, rgb(255 255 255 / 78%) 16%, rgb(255 255 255 / 0%) 44%)",
             }}
@@ -364,21 +434,23 @@ export default function BannerMain({
             style={{ backgroundImage: `url('${bannerData.backgroundImage}')` }}
           />
         ) : art ? null : customFade ? (
-          <div aria-hidden="true" className="hidden md:block absolute inset-0 rounded-2xl" style={{ backgroundImage: customFade }} />
+          <div aria-hidden="true" className={withHide("hidden md:block absolute inset-0 rounded-2xl")} style={{ backgroundImage: customFade }} />
         ) : desktopOverlay ? (
           <div
-            className={`hidden absolute inset-0 rounded-2xl ${bannerData.tabletImage ? "xl:block" : "md:block"}`}
+            className={withHide(`hidden absolute inset-0 rounded-2xl ${bannerData.tabletImage ? "xl:block" : "md:block"}${fade ? ` ${fade.cls}` : ""}`)}
             style={{
               backgroundImage: toneFade
                 ? toneFade
                 : darkMode
                 ? "linear-gradient(90deg, #0d418ea1 0%, #0d418ea1 46%, #082c646b 62%, #1253b400 82%)"
+                : fade
+                ? SOFT_FADE
                 : "linear-gradient(90deg, #fff 0%, #fff 46%, rgb(255 255 255 / 70%) 62%, rgb(255 255 255 / 0) 82%)",
             }}
           />
         ) : (
           <div
-            className={`hidden rounded-2xl md:block ${sideFadeWide ? "" : "3xl:hidden"} -left-13 md:left-0 absolute inset-0 md:max-w-[100%] 2xl:max-w-[90%]`}
+            className={withHide(`hidden rounded-2xl md:block ${hideSideFade1300 ? "min-[1300px]:hidden" : sideFadeWide ? "" : "3xl:hidden"} -left-13 md:left-0 absolute inset-0 md:max-w-[100%] 2xl:max-w-[90%]`)}
             style={{
               backgroundImage: toneFade
                 ? toneFade
@@ -391,11 +463,20 @@ export default function BannerMain({
         {tabletOverlay && !art && !productShot && (
           <div
             aria-hidden="true"
-            className="absolute inset-0 hidden rounded-2xl md:block xl:hidden"
+            className={withHide("absolute inset-0 hidden rounded-2xl md:block xl:hidden")}
             style={{ backgroundImage: "linear-gradient(90deg, #fff 0%, #fff 50%, rgb(255 255 255 / 75%) 66%, rgb(255 255 255 / 0) 88%)" }}
           />
         )}
-        {blackOverlay && <div aria-hidden="true" className="hidden md:block absolute inset-0 rounded-2xl bg-black/55" />}
+        {blackOverlay && <div aria-hidden="true" className={withHide("hidden md:block absolute inset-0 rounded-2xl bg-black/55")} />}
+        {hideCls && (
+          // React puts this in <head> once per width, however many banners use it
+          <style href={hideCls} precedence="default">{`@media (min-width: ${hidePx}px) { .${hideCls} { display: none !important; } }`}</style>
+        )}
+        {fade && (
+          <style href={fade.cls} precedence="default">
+            {fade.css}
+          </style>
+        )}
 
         {/* Desktop badge sits in the banner's bottom-right corner (inside the photo frame for productShot) */}
         {bannerData.badge && (
@@ -410,12 +491,12 @@ export default function BannerMain({
         )}
 
         <div
-          className={`container relative z-[1] rounded-b-2xl lg:rounded-b-2xl md:!bg-none md:!bg-transparent ${productShot ? "" : darkMode ? "bg-[#0f4aa0]" : "bg-white"}`}
+          className={`container relative z-[1] rounded-b-2xl lg:rounded-b-2xl md:!bg-none md:!bg-transparent ${productShot ? "" : darkPhone ? "bg-[#0f4aa0]" : "bg-white"}`}
           style={{
-            ...(tone && !productShot ? { backgroundColor: tone } : {}),
-            backgroundImage: productShot || tone
+            ...(phoneTone && !productShot ? { backgroundColor: phoneTone } : {}),
+            backgroundImage: productShot || phoneTone
               ? "none"
-              : darkMode
+              : darkPhone
                 ? "linear-gradient(0deg, #0f4aa0 0%, #0f4aa029 45.14%, rgb(26 43 147 / 64%) 76.96%)"
                 : "linear-gradient(0deg,#FFFFFF 0%, #FFFFFF 45.14%, rgba(255, 255, 255, 0) 76.96%)",
           }}
@@ -466,19 +547,19 @@ export default function BannerMain({
                     ))}
                   </nav>
                 )} */}
-                <div className={`${darkMode ? "darkstle" : ""} `}>
+                <div className={`${onDark("", "darkstle", "darkstle-md")} `}>
                   <SectionTag text={bannerData.tag} />
                 </div>
                 <div className="my-4   md:mt-[26px]">
                   <HeadingTag
                     as="h1"
                     highlightLast={bannerData.highlightLast}
-                    className={`${darkMode ? "headingstyle" : ""} text-heading  lg:!whitespace-pre-normal md:!whitespace-pre-line  `}
+                    className={`${onDark("", "headingstyle", "headingstyle-md")}${darkMode && darkAccentPrimary ? " accentprimary" : ""} text-heading  lg:!whitespace-pre-normal md:!whitespace-pre-line  `}
                     text={bannerData.heading}
                   />
                   {bannerData.subheading && (
                     <p
-                      className={`${darkMode ? "!text-white" : "text-primary"} mt-2 text-[20px] leading-[1.4] tracking-[-0.02em] lg:text-24 ${subtitleClassName}`}
+                      className={`${onDark("text-primary", "!text-white", "md:!text-white")} mt-2 text-[20px] leading-[1.4] tracking-[-0.02em] lg:text-24 ${subtitleClassName}`}
                     >
                       {bannerData.subheading}
                     </p>
@@ -494,7 +575,7 @@ export default function BannerMain({
                   </div>
                 )}
                 <p
-                  className={`${descW.rest} ${descW.hasMaxW ? "cms-maxw" : ""} ${darkMode ? "!text-white" : "text-paragraph"} lg:text-paragraph text-[16px]  lg:text-[18px] 3xl:text-[24px] leading-[1.625] lg:leading-[1.778] 3xl:leading-[1.334] tracking-[-3%] ${descriptionClassName}`}
+                  className={`${descW.rest} ${descW.hasMaxW ? "cms-maxw" : ""} ${onDark("text-paragraph", "!text-white", "md:!text-white")} lg:text-paragraph text-[16px]  lg:text-[18px] 3xl:text-[24px] leading-[1.625] lg:leading-[1.778] 3xl:leading-[1.334] tracking-[-3%] ${descriptionClassName}`}
                   style={descW.style as React.CSSProperties}
                 >
                   <Linked value={{ text: bannerData.description, links: bannerData.descriptionLinks }} />
@@ -536,7 +617,7 @@ export default function BannerMain({
                       {bannerData.bullets.map((b, i) => (
                         <li
                           key={i}
-                          className={`text-18 ${darkMode ? "!text-white" : "text-primary"}`}
+                          className={`text-18 ${onDark("text-primary", "!text-white", "md:!text-white")}`}
                         >
                           {b}
                         </li>
@@ -546,16 +627,16 @@ export default function BannerMain({
 
                   {bannerData.points && bannerData.points.length > 1 && (
                     <div className="mt-52">
-                      <div className="w-full grid grid-cols-2  xl:flex gap-4  xl:gap-7  3xl:gap-10.5">
+                      <div className="w-full md:max-w-[70%] grid grid-cols-2  xl:flex gap-4  xl:gap-7  3xl:gap-10.5">
                         {bannerData.points?.map((point, i) => (
                           <div key={i} className={`${classpointdes}`}>
                             <p
-                              className={`${darkMode ? "!text-[#BFD9FF]" : "text-primary"} text-24 variant font-medium !leading-[1.6] lg:!leading-[1.3334] tracking-[-3%] `}
+                              className={`${darkMode && darkAccentPrimary ? (darkPhone ? "!text-[#BFD9FF] md:!text-primary" : "text-primary") : onDark("text-primary", "!text-[#BFD9FF]", "md:!text-[#BFD9FF]")} text-24 variant font-medium !leading-[1.6] lg:!leading-[1.3334] tracking-[-3%] `}
                             >
                               {point.value}
                             </p>
                             <p
-                              className={`mt-2 ${darkMode ? "!text-white" : "text-paragraph"} text-16 font-medium lg:font-normal xl:!whitespace-pre-line`}
+                              className={`mt-2 ${onDark("text-paragraph", "!text-white", "md:!text-white")} text-16 font-medium lg:font-normal xl:!whitespace-pre-line`}
                             >
                               {point.desc}
                             </p>

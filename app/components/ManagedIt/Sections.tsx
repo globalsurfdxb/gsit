@@ -70,7 +70,7 @@ function TickItem({ children }: { children: React.ReactNode }) {
 
 export function CtaBarView({ c }: { c: CtaBar }) {
   return (
-    <div className="mt-6 flex flex-col gap-5 rounded-2xl bg-primary p-5 text-white md:flex-row md:items-center md:justify-between md:gap-8 md:p-6 lg:mt-8 lg:px-8">
+    <div className=" flex flex-col gap-5 rounded-2xl bg-primary p-5 text-white md:flex-row md:items-center md:justify-between md:gap-8 md:p-6   lg:px-8">
       <div>
         {c.kicker && <p className="mb-1 text-[16px] text-white/85">{c.kicker}</p>}
         <h3 className="text-20 font-medium leading-[1.4] lg:text-24">{c.title}</h3>
@@ -105,10 +105,19 @@ export function CtaBarView({ c }: { c: CtaBar }) {
 
 export function InfoBoxView({ b }: { b: InfoBox }) {
   return (
-    <div className="mt-6 grid gap-5 rounded-2xl border border-[#e3e3e3] bg-white p-5 shadow-[0_8px_24px_-18px_rgba(17,74,159,.35)] md:p-6 lg:mt-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.15fr)] lg:gap-10">
+    <div className="mt-6 grid gap-5 lg:py-10 items-baseline rounded-2xl border border-[#e3e3e3] bg-white p-5 shadow-[0_8px_24px_-18px_rgba(17,74,159,.35)] md:p-6 lg:mt-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.15fr)] lg:gap-10">
       <div className="flex flex-col items-start gap-3">
         <h3 className="text-20 font-medium leading-[1.4] text-primary lg:text-24">{b.title}</h3>
-        <p className="text-[16px] leading-[1.6] text-paragraph md:text-18">{b.text}</p>
+        {/* Each "\n" line is its own paragraph; links use Next Link (client-side, no page refresh) */}
+        <div>
+          {b.text.split("\n").map((line, i) => (
+            <RichText
+              key={i}
+              r={{ text: line, links: b.links }}
+              className={`${i > 0 ? "mt-2" : ""} text-[16px] max-w-[52ch] leading-[1.6] text-paragraph md:text-18`}
+            />
+          ))}
+        </div>
         {b.button && (
           <div className="mt-2">
             <CustomButton text={b.button.text} href={b.button.href} icon={ARROW} bgButton="bg-primary" dark />

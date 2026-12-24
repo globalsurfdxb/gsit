@@ -5,9 +5,9 @@ import type { SectionOf } from "./pick";
 export default function CtaBarSection({ s }: { s: SectionOf<"ctaBar"> }) {
   return (
     <section id={s.id} className="scroll-mt-8">
-      <div className="container">
+       
         <CtaBarView c={s.cta} />
-      </div>
+     
     </section>
   );
 }

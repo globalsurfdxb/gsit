@@ -629,8 +629,28 @@ body {
 .headingstyle span {
   color: #8ab9fe !important;
 }
+/* BannerMain darkAccentPrimary: primary highlight from 768px up */
+@media (min-width: 768px) {
+  .headingstyle.accentprimary span.text-primary,
+  .headingstyle-md.accentprimary span.text-primary {
+    color: var(--primary) !important;
+  }
+}
 .darkstle .darkbg {
   background: #fff !important;
+}
+/* The same, from 768px up only: BannerMain darkModeDesktopOnly (phones keep the light hero) */
+@media (min-width: 768px) {
+  .headingstyle-md .text-paragraph,
+  .darkstle-md span {
+    color: #fff !important;
+  }
+  .headingstyle-md span {
+    color: #8ab9fe !important;
+  }
+  .darkstle-md .darkbg {
+    background: #fff !important;
+  }
 }
 .customsize .text-heading {
   @apply text-[28px] lg:text-[32px] leading-[1.3] tracking-[-3%];

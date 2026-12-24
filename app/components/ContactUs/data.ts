@@ -31,13 +31,15 @@ export const formCopy = {
   ],
 };
 
-const MAP_QUERY = "Global Surf Digital, SIT Tower, Dubai Silicon Oasis, Dubai";
+// Place from https://maps.app.goo.gl/m5ho5BUsLpRtA3r48
+const MAP_QUERY = "GS IT (Global Surf IT Infrastructure)";
+const MAP_LATLNG = "25.1177885,55.3906747";
 
 export const office = {
   heading: "Visit our",
   highlight: "Dubai office",
    
-  mapEmbed: `https://www.google.com/maps?q=${encodeURIComponent(MAP_QUERY)}&z=18&output=embed`,
+  mapEmbed: `https://www.google.com/maps?q=${encodeURIComponent(MAP_QUERY)}&ll=${MAP_LATLNG}&z=18&output=embed`,
   address: ["901, SIT Tower, Dubai Silicon Oasis", "P.O. Box 13653, Dubai, UAE. Visiting? Call ahead so the right specialist is free to meet you."],
   stats: [
     { value: `${portfolioData.google_score}/5`, label: "Google rating", google: true },

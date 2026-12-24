@@ -112,10 +112,10 @@ export const page: MicrosoftPageData = {
   heroPhoto: true, // full-width photo banner (was a framed illustration)
   heroNoFade: true, // no white fade over the banner photo
   hero: {
-    tag: "Microsoft Copilot AI",
-    heading: "Microsoft 365 Copilot in Dubai\nset up safely, used every day",
+    tag: "Microsoft Copilot AI · Dubai & UAE",
+    heading: "Microsoft 365 Copilot in Dubai,\nSet Up for Secure Daily Use",
     highlightLast: 6,
-    description: "Microsoft 365 Copilot works inside Word, Excel, PowerPoint, Outlook and Teams, using your mail, files and meetings to draft, summarize and analyze. GS IT helps businesses in Dubai and across the UAE choose the right Copilot license, fix file permissions before Copilot can see them, and train teams so the licenses get used.",
+    description: "Microsoft 365 Copilot works inside Word, Excel, PowerPoint, Outlook and Teams, using your mail, files and meetings to draft, summarize and analyze. GS IT helps businesses across the UAE choose the right Copilot license, secure sensitive files before rollout, and train teams to use Copilot effectively.",
     backgroundImage: "/assets/images/microsoft/microsoft-copilot-banner.jpeg",
     backgroundImageAlt: "Professional drafting a document with an AI side panel on a laptop",
     mobbanner: "/assets/images/microsoft/microsoft-copilot-mob-banner.jpeg",
@@ -139,16 +139,16 @@ export const page: MicrosoftPageData = {
     ],
     points: [
       {
-        value: "Included",
-        desc: "Copilot Chat on eligible plans"
+        value: `${portfolioData.years}+ years`,
+        desc: "Serving UAE businesses"
       },
       {
-        value: "Your data",
-        desc: "used within existing permissions"
+        value: `${portfolioFormatted.clients}+`,
+        desc: "UAE clients"
       },
       {
-        value: "Checked",
-        desc: "permissions before rollout"
+        value: "Copilot Chat",
+        desc: "Included in eligible Microsoft 365 plans"
       }
     ]
   },
@@ -159,29 +159,29 @@ export const page: MicrosoftPageData = {
         tag: "What Copilot does",
         heading: "Less time on drafts,\nmore on decisions",
         highlightLast: 3,
-        subhead: "Copilot does the first pass of routine work: the draft, the summary, the first look at the numbers. Your team checks it, edits it and decides.",
+        subhead: "Copilot prepares first drafts, summaries and initial data analysis, giving your team more time to review and decide.",
         data: [
           {
             variant: "light",
-            big: "In the apps",
-            title: "Where your team already works",
-            dim: "Word, Excel, PowerPoint, Outlook, Teams",
+            big: "In the Apps",
+            title: "You Already Use",
+            dim: "Word, Excel, PowerPoint, Outlook & Teams",
             text: [
               "Draft a proposal from last month's notes, summarize a long email thread, or get the action points from a Teams meeting you missed."
             ]
           },
           {
             variant: "light",
-            title: "Grounded in your work",
-            dim: "Mail, files, meetings and chats",
+            title: "Grounded in Your Work",
+            dim: "Mail, Files, Meetings & Chats",
             text: [
-              "With a Copilot license, answers draw on the content each user already has access to, and nothing beyond it."
+              "With a Copilot license, answers draw on the company content each user already has permission to open."
             ]
           },
           {
             variant: "dark",
-            title: "Agents for deeper work",
-            dim: "Researcher and Analyst",
+            title: "Agents for Deeper Work",
+            dim: "Including Researcher & Analyst",
             text: [
               "Researcher works through multi-step questions across your files and the web. Analyst turns raw data into charts and findings.",
               "Both come with the Copilot license."
@@ -195,9 +195,9 @@ export const page: MicrosoftPageData = {
       id: "options",
       data: {
         tag: "Copilot options",
-        heading: "Pick the Copilot\nthat fits each role",
-        highlightLast: 4,
-        subhead: "Not everyone needs the full license. Many teams start with Copilot Chat for everyone, then license the roles that write, analyze or meet the most.",
+        heading: "Licensing Choices\nfor Different Roles",
+        highlightLast: 3,
+        subhead: "Combining Copilot Chat with full Copilot licenses gives departments a suitable level of AI support and helps control subscription costs.",
         data: [
           {
             id: "copilot-chat",
@@ -207,7 +207,7 @@ export const page: MicrosoftPageData = {
             lead: "Secure AI chat for every user with an eligible Microsoft 365 plan, at no extra cost.",
             points: [
               "Web-grounded answers with enterprise data protection",
-              "Works on the file or email a user has open",
+              "Works in Outlook, with Word, Excel and PowerPoint access depending on tenant size",
               "Available in the Microsoft 365 Copilot app, Outlook and Edge",
               "Custom agents on pay-as-you-go billing through Azure"
             ],
@@ -224,12 +224,12 @@ export const page: MicrosoftPageData = {
           {
             id: "copilot-business",
             icon: "<circle cx=\"9\" cy=\"8\" r=\"3.2\"></circle><circle cx=\"17\" cy=\"9.5\" r=\"2.5\"></circle><path d=\"M3 20c.6-3.3 2.9-5 6-5s5.4 1.7 6 5M15 15.3c2.6-.3 4.6 1.2 5.2 4.7\"></path>",
-            kicker: "Under 300 users",
-            title: "Copilot for business plans",
+            kicker: "Up to 300 users",
+            title: "Copilot for Business Plans",
             lead: "Full Copilot for companies on Microsoft 365 Business plans.",
             points: [
               "Copilot Business as an add-on to Basic, Standard or Premium",
-              "Or Business Standard with Copilot and Business Premium with Copilot as one license",
+              "Also available as Business Standard or Business Premium with Copilot",
               "Copilot in Word, Excel, PowerPoint, Outlook and Teams",
               "Up to 300 Copilot seats per tenant"
             ],
@@ -239,7 +239,7 @@ export const page: MicrosoftPageData = {
             },
             enquire: {
               text: "Ask about it",
-              href: "#enq=quote&model=Copilot+for+business+plans&src=Product%3A+Copilot+for+business+plans",
+              href: "#enq=quote&model=Copilot+for+Business+Plans&src=Product%3A+Copilot+for+Business+Plans",
               hideUrl: true
             }
           },
@@ -248,9 +248,9 @@ export const page: MicrosoftPageData = {
             icon: "<rect x=\"4\" y=\"4\" width=\"7\" height=\"7\" rx=\"1.5\"></rect><rect x=\"13\" y=\"4\" width=\"7\" height=\"7\" rx=\"1.5\"></rect><rect x=\"4\" y=\"13\" width=\"7\" height=\"7\" rx=\"1.5\"></rect><rect x=\"13\" y=\"13\" width=\"7\" height=\"7\" rx=\"1.5\"></rect>",
             kicker: "Enterprise",
             title: "Microsoft 365 Copilot",
-            lead: "The full Copilot license for organizations on Microsoft 365 E3 or E5.",
+            lead: "The full Copilot license for eligible Microsoft 365 plans, including E3 and E5.",
             points: [
-              "Copilot in every Microsoft 365 app and in Teams meetings",
+              "Copilot in Word, Excel, PowerPoint, Outlook and Teams, including meetings",
               "Grounded in mail, files, meetings and chats",
               "Researcher and Analyst agents",
               "SharePoint Advanced Management included, to find and fix oversharing"
@@ -275,7 +275,7 @@ export const page: MicrosoftPageData = {
               "Everything in Microsoft 365 E5",
               "Microsoft 365 Copilot for every licensed user",
               "Agent 365 to manage and secure AI agents",
-              "Security Copilot included"
+              "Security Copilot included, with a monthly capacity allowance"
             ],
             licence: {
               label: "Licensing",
@@ -296,7 +296,7 @@ export const page: MicrosoftPageData = {
         tag: "Chat or full Copilot",
         heading: "What the Copilot license\nadds to Copilot Chat",
         highlightLast: 4,
-        subhead: "Copilot Chat is a good start. The license matters when people need Copilot to work from your company's own content.",
+        subhead: "Copilot Chat relies mostly on web information, while the full license also uses your company's emails, files and meetings to give more relevant answers.",
         data: [],
         table: {
           columns: [
@@ -329,7 +329,7 @@ export const page: MicrosoftPageData = {
             {
               cells: [
                 "Answers from your mail, files and meetings",
-                "Only content the user opens or uploads",
+                "Limited to Outlook mail and calendar, plus files the user uploads or opens where supported",
                 "Included, within each user's permissions"
               ]
             },
@@ -366,7 +366,7 @@ export const page: MicrosoftPageData = {
         },
         buttons: [
           {
-            text: "Check what we need",
+            text: "Book a readiness check",
             icon: "ArrowRight",
             bgButton: "bg-primary",
             dark: true,
@@ -388,29 +388,29 @@ export const page: MicrosoftPageData = {
       type: "steps",
       data: {
         tag: "How we deliver",
-        heading: "Permissions first,\nthen a pilot, then everyone",
-        highlightLast: 5,
-        subhead: "Copilot shows people what they can already open. If a salary sheet is shared with the whole company, Copilot can surface it. So the rollout starts with permissions, not licenses.",
+        heading: "A Secure Rollout,\nStarting with Permissions",
+        highlightLast: 3,
+        subhead: "Copilot follows the file access your employees already have, which makes permissions the first priority. Correcting them early helps keep confidential documents, such as salary records, limited to authorized staff.",
         data: [
           {
-            title: "Readiness check",
-            text: "Licenses, Microsoft 365 apps, and SharePoint and OneDrive sharing reviewed."
+            title: "Readiness Check",
+            text: "We review licenses, apps, SharePoint and OneDrive sharing."
           },
           {
-            title: "Fix oversharing",
-            text: "Overshared sites locked down, sensitivity labels applied where needed."
+            title: "Fix Oversharing",
+            text: "Our team corrects site permissions and closes public links."
           },
           {
             title: "Pilot",
-            text: "A group of heavy users licensed, trained and measured for a few weeks."
+            text: "Frequent users test Copilot for a few weeks with training."
           },
           {
-            title: "Roll out",
-            text: "Licenses extended to the roles that used Copilot most in the pilot."
+            title: "Roll Out",
+            text: "Pilot results show which roles need additional licenses."
           },
           {
             title: "Adopt",
-            text: "Role-based training, prompt guides and monthly usage reports."
+            text: "Role-based training and monthly reports support daily use."
           }
         ]
       }
@@ -419,30 +419,30 @@ export const page: MicrosoftPageData = {
       type: "services",
       columns: 4,
       data: {
-        tag: "Data readiness",
+        tag: "Business Readiness",
         heading: "What we check\nbefore Copilot goes live",
         highlightLast: 4,
-        subhead: "These checks decide whether Copilot is safe to switch on. We report what we find in plain terms and fix it with you.",
+        subhead: "Early preparation lowers business risk and gives employees a more reliable Copilot experience.",
         data: [
           {
             icon: "<circle cx=\"11\" cy=\"11\" r=\"7\"></circle><path d=\"M20 20l-4-4\"></path>",
-            title: "Oversharing",
-            description: "Sites and files shared with everyone, or with links anyone can open."
+            title: "External Access",
+            description: "Removing unused guest accounts limits outside access to company files."
           },
           {
             icon: "<path d=\"M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z\"></path><path d=\"M9 12l2 2 4-4\"></path>",
-            title: "Sensitive content",
-            description: "Contracts, HR and finance files labeled and protected with Purview."
+            title: "Sensitive Content",
+            description: "Purview labels protect contracts, HR records and confidential finance files."
           },
           {
             icon: "<path d=\"M3 6.5A1.5 1.5 0 0 1 4.5 5H9l2 2h8.5A1.5 1.5 0 0 1 21 8.5v9A1.5 1.5 0 0 1 19.5 19h-15A1.5 1.5 0 0 1 3 17.5z\"></path>",
-            title: "Stale content",
-            description: "Old sites and duplicates archived, so answers come from current files."
+            title: "Stale Content",
+            description: "Archiving old sites and duplicates keeps answers based on current files."
           },
           {
             icon: "<path d=\"M4 20V4M4 20h16\"></path><path d=\"M8 16v-5M12 16V8M16 16v-3\"></path>",
-            title: "Usage",
-            description: "Copilot usage reports reviewed, so licenses go to the people who use them."
+            title: "License Fit",
+            description: "Matching licenses to job roles avoids paying for seats that go unused."
           }
         ]
       }
@@ -452,13 +452,13 @@ export const page: MicrosoftPageData = {
       columns: 4,
       data: {
         tag: "Works with",
-        heading: "Copilot works best\non well-run Microsoft 365",
+        heading: "Services That Strengthen\nYour Microsoft 365 Setup",
         highlightLast: 4,
-        subhead: "Copilot is only as good as the files and permissions behind it. These services get them in order.",
+        subhead: "Copilot depends on organized files, clear permissions and the right licenses. These Microsoft services help prepare and protect that environment.",
         data: [
           {
             icon: "<path d=\"M3 6.5A1.5 1.5 0 0 1 4.5 5H9l2 2h8.5A1.5 1.5 0 0 1 21 8.5v9A1.5 1.5 0 0 1 19.5 19h-15A1.5 1.5 0 0 1 3 17.5z\"></path>",
-            title: "SharePoint consulting",
+            title: "SharePoint Consulting",
             description: "Organize sites and permissions so Copilot finds the right files.",
             link: {
               text: "Learn more",
@@ -476,7 +476,7 @@ export const page: MicrosoftPageData = {
           },
           {
             icon: "<rect x=\"4\" y=\"4\" width=\"7\" height=\"7\" rx=\"1.5\"></rect><rect x=\"13\" y=\"4\" width=\"7\" height=\"7\" rx=\"1.5\"></rect><rect x=\"4\" y=\"13\" width=\"7\" height=\"7\" rx=\"1.5\"></rect><rect x=\"13\" y=\"13\" width=\"7\" height=\"7\" rx=\"1.5\"></rect>",
-            title: "Microsoft 365 plans and pricing",
+            title: "Microsoft 365 Plans & Pricing",
             description: "See which plans include Copilot or qualify for it.",
             link: {
               text: "Learn more",
@@ -503,7 +503,7 @@ export const page: MicrosoftPageData = {
     faqData: [
       {
         question: "What is the difference between Copilot Chat and Microsoft 365 Copilot?",
-        answer: "Copilot Chat is included at no extra cost with eligible Microsoft 365 plans and answers from the web and from the file a user has open. The Microsoft 365 Copilot license adds answers grounded in your mail, files, meetings and chats, Copilot in Teams meetings, and the Researcher and Analyst agents."
+        answer: "Copilot Chat is included with eligible Microsoft 365 plans and answers mainly from the web, with in-app access depending on tenant size. The Microsoft 365 Copilot license adds answers grounded in your mail, files, meetings and chats, Copilot in Teams meetings, and the Researcher and Analyst agents."
       },
       {
         question: "Which Microsoft 365 plans can use Copilot?",
@@ -515,15 +515,15 @@ export const page: MicrosoftPageData = {
       },
       {
         question: "Is our data used to train Microsoft's AI models?",
-        answer: "No. Copilot Chat and Microsoft 365 Copilot run under enterprise data protection. Prompts and responses stay within the Microsoft 365 service boundary and are not used to train the foundation models."
+        answer: "No. Copilot Chat and Microsoft 365 Copilot run under enterprise data protection. Prompts and responses stay within the Microsoft 365 service boundary and are not used to train the foundation models. Web searches are handled separately through Bing."
       },
       {
         question: "Can Copilot data be processed inside the UAE?",
-        answer: "Microsoft has committed to processing Microsoft 365 Copilot interactions in its Dubai and Abu Dhabi data centers for qualified UAE organizations. We check whether your organization qualifies and what is available for your tenant during the readiness check."
+        answer: "Microsoft has announced UAE processing for qualified organizations, hosted in its Dubai and Abu Dhabi data centers. GS IT confirms eligibility and current availability for your tenant before deployment."
       },
       {
         question: "Is Microsoft 365 Copilot the same as Security Copilot?",
-        answer: "No. Microsoft 365 Copilot helps everyone with documents, email and meetings. Security Copilot helps security teams investigate threats in Defender, Entra, Intune and Purview, and is included with Microsoft 365 E5 and E7.",
+        answer: "No. Microsoft 365 Copilot helps everyone with documents, email and meetings. Security Copilot helps security teams investigate threats in Defender, Entra, Intune and Purview, and is included with Microsoft 365 E5 and E7 with a monthly capacity allowance.",
         links: [
           { text: "Defender", href: "/microsoft-defender" },
           { text: "Entra", href: "/microsoft-entra" },
@@ -532,11 +532,11 @@ export const page: MicrosoftPageData = {
       },
       {
         question: "Is Microsoft 365 Copilot suitable for small businesses?",
-        answer: "Yes. Businesses with fewer than 300 users can start with Copilot Chat at no extra cost, then add Copilot Business to Business Basic, Standard or Premium for the roles that write, analyze or meet the most. GS IT checks your plan and permissions first, so a small rollout is safe from day one."
+        answer: "Yes. Businesses with up to 300 users can start with the included Copilot Chat, then add Copilot Business to Business Basic, Standard or Premium for the roles that will use it most. GS IT reviews your plan and permissions before a small rollout begins."
       },
       {
         question: "Can Copilot work with our third-party business apps?",
-        answer: "Yes, through Copilot connectors and agents, which bring content from other business systems into Copilot within the permissions you set. We confirm which connectors suit your tenant during the readiness check."
+        answer: "Yes, through Copilot connectors and agents, which bring content from other business systems into Copilot within the permissions you set. GS IT confirms which connectors suit your systems before setup."
       }
     ]
   },
@@ -549,7 +549,6 @@ export const page: MicrosoftPageData = {
       "We check what you own and what needs fixing first.",
       "You get a plan with licenses, scope and quote."
     ],
-    note: "Clicked Ask about it on an option? The form is already filled in with what you picked.",
     glance: {
       strong: "Microsoft partner in Dubai",
       text: `· ${portfolioFormatted.clients}+ UAE clients · ${portfolioData.years}+ years. See every plan on our Microsoft 365 page.`,
@@ -601,7 +600,7 @@ export const page: MicrosoftPageData = {
         empty: "Select",
         options: [
           "Microsoft 365 Copilot Chat",
-          "Copilot for business plans",
+          "Copilot for Business Plans",
           "Microsoft 365 Copilot",
           "Microsoft 365 E7",
           "Not sure"

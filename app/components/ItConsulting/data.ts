@@ -143,7 +143,8 @@ export const itConsulting: ManagedItPage = {
     ],
     image: { src: `${IMG}/it-consulting-banner.webp`, alt: BANNER_ALT, width: 3712, height: 1530 },
     mobileImage: { src: `${IMG}/it-consulting-banner-mobile.webp`, alt: BANNER_ALT, width: 900, height: 795 },
-    tabletImage: `${IMG}/it-consulting-banner-tablet.webp`,
+    noFade: true,
+    tabletOverlay: true, // tablets keep the desktop photo, as on IT infrastructure
   },
   trustedBy: [
     { src: "/assets/images/clients/tiger-group-logo.svg", alt: "Tiger Group logo" },
@@ -501,12 +502,11 @@ export const itConsulting: ManagedItPage = {
     {
       type: "callback",
       id: "get-a-quote",
-      // Same call-back photo as IT Outsourcing (the handoff copies it into both folders)
-      image: "/assets/images/it-outsourcing-dubai/it-team-cta-background.webp",
-      imageRatio: 0.46,
-      mobileImage: `/assets/images/it-outsourcing-dubai/it-team-cta-background-mobile.webp`,
-      mobileImageRatio: 1.02,
-      imageAlt: "IT team working on laptops in a bright open-plan office as a colleague points to a screen",
+      image: `${IMG}/it-consulting-cta.jpg`, // 3712×1530
+      imageRatio: 0.41,
+      mobileImage: `${IMG}/it-consulting-cta-mobile.jpg`, // 900×752, cropped to the two people
+      mobileImageRatio: 0.84,
+      imageAlt: "IT consultant reviewing a plan on a tablet with a colleague in an office with code on the monitors",
       tag: "Get Started",
       heading: "Make Your Next IT Decision\nWith a Clear Plan.",
       highlightLast: 4,

@@ -35,6 +35,7 @@ export const BannerFormItem = {
       dark: true,
       href: "#amc-scope",
       hoverScroll: true,
+      hideUrl: true,
     },
     {
       // text: "30 Minutes IT consultation",
@@ -43,6 +44,7 @@ export const BannerFormItem = {
       bgButton: "bg-transparent",
       dark: false,
       href: "#get-a-quote",
+      hideUrl: true,
     },
   ],
   points: [
@@ -1291,50 +1293,50 @@ export const teamAccreditationData = {
       id: "it-engineers",
       title: "IT Engineers",
       description: "Infrastructure, servers, networks and endpoints.",
-      icon:"/assets/images/itamc/engineers/it-engineer.svg"
+      icon:"MonitorSmartphone"
     },
     {
       id: "network-engineers",
       title: "Network Engineers",
       description: "Switching, routing, Wi-Fi and connectivity.",
-      icon:"/assets/images/itamc/engineers/network-engineer.svg"
+      icon:"Network"
     },
     {
       id: "av-engineers",
       title: "AV Engineers",
       description: "Meeting rooms, displays and conferencing.",
-      icon:"/assets/images/itamc/engineers/av-engineer.svg"
+      icon:"TvMinimal"
     },
     {
       id: "av-programmers",
       title: "AV Programmers",
       description: "Control systems and AV automation.",
-      icon:"/assets/images/itamc/engineers/av-programmer.svg"
+      icon:"MonitorCog"
     },
     {
       id: "cybersecurity-experts",
       title: "Cybersecurity Experts",
       description:
         "Firewalls, endpoint security, email security, threat monitoring and vulnerability management.",
-      icon:"/assets/images/itamc/engineers/cybersecurity-expert.svg"
+      icon:"ShieldCheck"
     },
     {
       id: "sira-engineers",
       title: "ELV Engineers",
       description: "ELV systems, with SIRA-approved engineers for CCTV in Dubai.",
-      icon:"/assets/images/itamc/engineers/sira-engineer.svg"
+      icon:"Cctv"
     },
     {
       id: "ai-engineers",
       title: "AI Engineers",
       description: "Automation and intelligent workflows.",
-      icon:"/assets/images/itamc/engineers/ai-engineer.svg"
+      icon:"BrainCircuit"
     },
     {
       id: "remote-support",
       title: "Remote Support Team",
       description: "24/7 help desk & proactive monitoring.",
-      icon:"/assets/images/itamc/engineers/remote-support.svg"
+      icon:"Headset"
     },
   ],
   accreditationSection: {
@@ -1344,8 +1346,8 @@ export const teamAccreditationData = {
     partners: [
       {
         id: "p-1",
-        name: "Microsoft Certified Professional accreditation",
-        imageSrc: "/assets/images/itamc/certificates/Frame 7.svg",
+        name: "Microsoft 365 Certified: Endpoint Administrator Associate certification",
+        imageSrc: "/assets/images/itamc/certificates/microsoft-365-endpoint-administrator.svg",
       },
       {
         id: "p-2",
@@ -1603,7 +1605,7 @@ export const slaEscalationData = {
 
 export const pricingPlansData = {
   tag: "Our IT AMC Plans",
-  heading: "How Much Does IT AMC \nCost in Dubai? (2026)",
+  heading: "How Much Does IT AMC \nCost in Dubai? 2026",
   highlightLast: 2,
   subhead:
     "IT AMC pricing depends on your team size, device count, SLA tier, and compliance needs. Here's what to expect.",
@@ -1743,6 +1745,7 @@ export const gettingStartedData = {
     description:
       "Changing providers shouldn't put your daily operations at risk. Our team plans the handover with you and runs it alongside your current support, so your users stay covered during the move.",
     buttonText: "Switching <uppercase> IT AMC</uppercase> provider",
+    shortText: "Switching provider",
     buttonHref: "/switching-it-amc-provider-dubai",
     benefits: [
       "The audit is free, before you commit to anything.",
