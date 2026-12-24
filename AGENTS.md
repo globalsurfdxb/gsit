@@ -58,6 +58,25 @@ Whenever the user gives an SEO task for a page, bring that page's schema in line
    - If the handoff's FAQ schema is worded differently from the visible FAQ, the visible FAQ wins. Say so in the report.
 3. **Check and report.** Open the page and confirm it has one ProfessionalService block, and one FAQPage block with the same questions and answers as the visible FAQ. List both in the status report.
 
+# SEO updates: images, links, spelling and schema details
+
+Follow these on every page's SEO update, on any branch, together with the other sections of this file.
+
+1. **Share image:** take it from the banner with `bannerShareImage(banner)` from `app/components/common/bannerShareImage.ts` (real width, height, type and the banner alt). Never type its address, size or alt by hand. The WebPage `primaryImageOfPage` and the Service `image` follow the same banner image.
+2. **Share image exceptions:** `/24-7-it-monitoring-noc-dubai`, `/it-outsourcing-dubai` and `/desktop-as-a-service` keep their own `-og.jpg`. On another page that has a dedicated OG file, ask first.
+3. **The mobile banner stays JPEG**, because it is also the share image and some platforms don't show WebP previews.
+4. **Banner alt:** one alt for every screen, in `backgroundImageAlt`, even when the handoff names only the mobile or the desktop file. The same alt goes on the share image.
+5. **Check every image by eye.** It must show what its section is about, and its alt must describe what it shows. If the banner or another image was replaced and the handoff alt describes the old picture, write the alt from the new picture and the page's topic, and say so in the report.
+6. **Images over 1 MB become WebP**, at full pixel size and with no visible quality loss (the mobile banner stays JPEG, see 3).
+7. **Tablet banners with text over the photo** use the tablet fade overlay, like the other pages. Never show the mobile banner on tablet.
+8. **Internal links:** use the path the user gives, even if no route in this repo matches it. When the user gives a full address on our own site (www.gs-it.ae or gsit-pink.vercel.app), write only the path.
+9. **FAQ answer links** keep the FAQ's default underline; no custom class.
+10. **US spelling on the whole page**, whenever the page is updated, without asking. Code keys such as `licence:` stay as they are. WiFi and Wi-Fi are both intentional.
+11. **Breadcrumb schema** is switched off site-wide (`SHOW_BREADCRUMB_SCHEMA` in `app/components/common/schemaFilter.ts`). Still write the handoff's breadcrumb into the page data, but don't report it as missing and don't switch it on.
+12. **Robots:** the whole site is noindex until go-live. Any new robots setting uses `siteRobots()` from `app/components/common/site`.
+13. **Each page has its own SEO file.** Keep a page's meta title and description, OG/Twitter fields and schema (`jsonLd`, Service details) in a separate SEO file for that page, and have the page import it; the page content stays in its data file. For a component shared by several pages, use one file per page, for example `app/components/CctvEnvironment/seo/<page-slug>.ts` next to `data/<page-slug>.ts`. A component that serves only one page keeps its own `seo.ts`. Apply this from the next page you update; don't move existing pages unless asked.
+14. **Flag what you notice.** If something else on the page looks wrong (a link, schema, alt or content fit), report it as a short point. Don't fix it unless asked.
+
 # Banner layout: bullets, stat grid and CTAs
 
 Whenever you work on a page, look at its hero banner data (for example `banner` in the page's data file). Bullets are the points between the description and the buttons (`keypoints`, or the same list under another name). The stat grid is the row of stats under the buttons (`points`, for example "14+ years / Deployments across the UAE"). Follow this on any branch.
@@ -77,7 +96,10 @@ When the user gives a page path (for example `/microsoft-365-migration-service`)
 
 1. **Update only that page.** Find the route under `app/(user)/<path>/page.tsx` and the data/SEO files it imports, and apply the given details there. Don't change other pages.
 2. **Never guess.** Use only the text, values, images and sizes the user gave or that can be read from the repo or the files themselves (for example image width and height). If something is missing or unclear, ask, or mark that item "Not completed" with the reason. Don't invent content, URLs, numbers or alt text.
-3. **LocalBusiness / ProfessionalService schema: don't implement it on the page.** The business block is printed site-wide by the shared layout (`app/components/common/BusinessJsonLd.tsx`). If the handoff includes a `LocalBusiness` or `ProfessionalService` block, leave it out of the page's `jsonLd` and point to it from the common component instead: import from `app/components/common/businessSchema` (`businessRef` for `provider`/`publisher`/`about`, or `BUSINESS_ID`; `businessSchema()` only where a standalone item is truly needed). Never copy the business details into the page.
+3. **Business schema: ProfessionalService only, never on the page itself.** GS IT is described once, as a `ProfessionalService` (a more specific kind of `LocalBusiness`, so it covers both), and the shared layout prints it on every page (`app/components/common/BusinessJsonLd.tsx`).
+   - If the handoff includes a `LocalBusiness` or `ProfessionalService` block, don't add it to the page. Never add a `LocalBusiness` block to a new page.
+   - Where the page's schema mentions the business (`provider`, `publisher`, `about`), point to the shared block with `businessRef` from `app/components/common/businessSchema`. Never copy the name, address or phone into the page.
+   - If an existing page still has a `LocalBusiness` block of its own, ask before removing it.
 4. **Never commit or push.** Leave every change uncommitted; the user commits and pushes.
 5. **Verify before reporting.** Run the checks that apply (at least `npx tsc --noEmit` on the project, and lint on the changed files) and re-read each changed value against the given details.
 6. **End with a status report**, one row per requested item:

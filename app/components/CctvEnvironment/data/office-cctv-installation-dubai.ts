@@ -116,12 +116,6 @@ export const data: EnvPageData = {
     "heading": "Office CCTV\n Installation in Dubai",
     "highlightLast": 3,
     "description": "GS IT delivers customized office CCTV designed around the security needs of each workplace, to protect sensitive data, prevent unauthorized access and keep your team safe. Part of our CCTV solutions in Dubai.",
-    "descriptionLinks": [
-      {
-        "text": "CCTV solutions in Dubai",
-        "href": "/cctv-solutions"
-      }
-    ],
     "keypoints": [],
     "backgroundImage": "/assets/images/cctv-office/office-cctv-installation-dubai-hero.webp",
     "mobbanner": "/assets/images/cctv-office/office-cctv-installation-dubai-hero.jpg",

@@ -119,12 +119,6 @@ export const data: EnvPageData = {
     "heading": "Temporary Site CCTV\n Solutions in Dubai",
     "highlightLast": 3,
     "description": "Short-term projects face theft, safety risks and blind spots from day one. GS IT deploys temporary CCTV for construction sites, events, exhibitions and remote worksites, with flexible power and remote viewing. ",
-    "descriptionLinks": [
-      {
-        "text": "CCTV solutions in Dubai",
-        "href": "/cctv-solutions"
-      }
-    ],
      
     "backgroundImage": "/assets/images/cctv-temporary-site/temporary-site-cctv-dubai-hero.webp",
     "mobbanner": "/assets/images/cctv-temporary-site/temporary-site-cctv-dubai-mob-banner.jpeg",
