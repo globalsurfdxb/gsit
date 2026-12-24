@@ -5,8 +5,8 @@ import type { EnvPageData } from "../types";
 export const data: EnvPageData = {
   "slug": "/warehouse-cctv-surveillance-system",
   "seo": {
-    "title": "Warehouse CCTV Systems in Dubai | Survey, Install & SIRA | GS IT",
-    "description": "Warehouse CCTV in Dubai planned for your gate, yard, loading bays and racking aisles. Video surveillance planned, installed and supported by GS IT, with SIRA-approved systems.",
+    "title": "Warehouse CCTV Systems & Installation in Dubai | GS IT",
+    "description": "Warehouse CCTV installation in Dubai for gates, yards, loading bays and racking aisles, with site surveys, SIRA-compliant design and maintenance support.",
     "image": "/assets/images/cctv-warehouse/warehouse-cctv-systems-dubai-hero.jpg",
     "imageWidth": 920,
     "imageHeight": 765,
@@ -32,7 +32,7 @@ export const data: EnvPageData = {
       },
       {
         "name": "Warehouse cabling",
-        "url": "/structured-cabling-company"
+        "url": "/warehouse-cabling"
       }
     ],
     "offers": [
@@ -49,7 +49,7 @@ export const data: EnvPageData = {
     "tag": "CCTV Solutions · Warehouses",
     "heading": "Warehouse CCTV Systems\n in Dubai",
     "highlightLast": 2,
-    "description": "We survey, design, install and hand over CCTV for warehouses, from the gate and yard to loading bays and racking aisles. Part of our CCTV solutions in Dubai.",
+    "description": "We survey, design, install and hand over CCTV surveillance for warehouses, from the gate and yard to loading bays and racking aisles. Part of our CCTV solutions in Dubai.",
     "descriptionLinks": [
       {
         "text": "CCTV solutions in Dubai",
@@ -59,9 +59,10 @@ export const data: EnvPageData = {
     "keypoints": [
       "Camera plan drawn for your racking & bays",
       "Plates read at the gate, goods seen at the dock",
-      "SIRA-certified CCTV partner for regulated warehouses"
+      "SIRA-approved CCTV partner for regulated warehouses"
     ],
     "backgroundImage": "/assets/images/cctv-warehouse/warehouse-cctv-systems-dubai-hero.webp",
+    "backgroundImageAlt": "Warehouse racking aisles stacked with boxed stock, with a forklift at the far end under a high steel roof",
     "mobbanner": "/assets/images/cctv-warehouse/warehouse-cctv-systems-dubai-mob-banner.jpeg",
     "buttons": [
       {
@@ -81,7 +82,7 @@ export const data: EnvPageData = {
     ],
     "points": [
       {
-        "value": "SIRA certified",
+        "value": "SIRA approved",
         "desc": "CCTV partner for regulated sites"
       },
       {
@@ -139,7 +140,7 @@ export const data: EnvPageData = {
             "links": [
               {
                 "text": "warehouse cabling",
-                "href": "/structured-cabling-company"
+                "href": "/warehouse-cabling"
               }
             ]
           }
@@ -168,14 +169,14 @@ export const data: EnvPageData = {
           "icon": "<path d=\"M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z\"/><path d=\"M8.5 12l2.5 2.5 4.5-5\"/>",
           "title": "SIRA-Approved Systems",
           "text": {
-            "text": "As a SIRA-certified CCTV partner, we design, install and document systems for regulated warehouses to SIRA requirements, including the VideoGuard connection."
+            "text": "As a SIRA-approved CCTV partner, we design, install and document systems for regulated warehouses to SIRA requirements, including the VideoGuard connection."
           },
           "outcome": {
             "text": "You get: SIRA CCTV support in the same project.",
             "links": [
               {
                 "text": "SIRA CCTV support",
-                "href": "/cctv-solutions"
+                "href": "/sira-approved-cctv-company-dubai"
               }
             ]
           }
@@ -207,7 +208,7 @@ export const data: EnvPageData = {
             },
             {
               "text": "access control",
-              "href": "/elv-company-in-dubai"
+              "href": "/access-control-systems"
             }
           ]
         }
@@ -323,7 +324,7 @@ export const data: EnvPageData = {
           "links": [
             {
               "text": "warehouse cabling",
-              "href": "/structured-cabling-company"
+              "href": "/warehouse-cabling"
             }
           ]
         }
@@ -407,7 +408,7 @@ export const data: EnvPageData = {
           },
           "button": {
             "text": "Explore  <uppercase>SIRA CCTV</uppercase> Services",
-            "href": "/cctv-solutions"
+            "href": "/sira-approved-cctv-company-dubai"
           }
         },
         {
@@ -602,11 +603,11 @@ export const data: EnvPageData = {
             "links": [
               {
                 "text": "warehouse cabling",
-                "href": "/structured-cabling-company"
+                "href": "/warehouse-cabling"
               },
               {
                 "text": "access control",
-                "href": "/elv-company-in-dubai"
+                "href": "/access-control-systems"
               }
             ]
           }
@@ -649,7 +650,7 @@ export const data: EnvPageData = {
           "alt": "Network cabinet with blue patch cables",
           "title": "Warehouse cabling",
           "text": "Long cable runs, zone cabinets and fiber links.",
-          "href": "/structured-cabling-company"
+          "href": "/warehouse-cabling"
         },
         {
           "image": "/assets/images/cctv-env/cctv-install-new-page-ss20.jpg",
@@ -681,7 +682,13 @@ export const data: EnvPageData = {
       },
       {
         "question": "Which cameras work best in a warehouse?",
-        "answer": "Most warehouses combine several types: bullet or corridor-view cameras down racking aisles, WDR dome cameras at dock doors and packing benches, a plate-reading camera at the gate, and IR or PTZ cameras across the yard. The right mix depends on ceiling height, lighting and what each camera must show."
+        "answer": "Most warehouses combine several types: bullet or corridor-view cameras down racking aisles, WDR dome cameras at dock doors and packing benches, a plate-reading camera at the gate, and IR or PTZ cameras across the yard. The right mix depends on ceiling height, lighting and what each camera must show.",
+        "links": [
+          {
+            "text": "plate-reading camera",
+            "href": "/ai-video-analytics-anpr"
+          }
+        ]
       },
       {
         "question": "Can the cameras see in dark aisles & at night?",
