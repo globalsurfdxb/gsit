@@ -613,35 +613,6 @@ export const virtualization: CyberSolutionPage = {
   jsonLd: [
     {
       "@context": "https://schema.org",
-      "@type": "Organization",
-      "@id": `${SITE}/#organization`,
-      name: "GS IT",
-      legalName: "Global Surf IT Infrastructure",
-      url: `${SITE}/`,
-      telephone: contactData.phoneTel,
-      email: contactData.email,
-      address: {
-        "@type": "PostalAddress",
-        streetAddress: "SIT Tower, Dubai Silicon Oasis",
-        postOfficeBoxNumber: "13653",
-        addressLocality: "Dubai",
-        addressCountry: "AE",
-      },
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "Service",
-      "@id": `${SITE}/${SLUG}#service`,
-      name: "Virtualization Services",
-      serviceType: "Server, storage, network and desktop virtualization",
-      description:
-        "Virtualization services planned, built and supported by GS IT for businesses across the UAE.",
-      url: `${SITE}/${SLUG}`,
-      areaServed: { "@type": "Country", name: "United Arab Emirates" },
-      provider: { "@id": `${SITE}/#organization` },
-    },
-    {
-      "@context": "https://schema.org",
       "@type": "BreadcrumbList",
       itemListElement: [
         { "@type": "ListItem", position: 1, name: "Home", item: `${SITE}/` },

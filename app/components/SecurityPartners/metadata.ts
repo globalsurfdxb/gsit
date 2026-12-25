@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import { contactData } from "@/app/components/common/data";
 import { SITE, canonicalUrl, siteRobots } from "@/app/components/common/site";
 import type { SecurityPartnerData } from "./types";
 
@@ -26,42 +25,11 @@ export const securityMetadata = (data: SecurityPartnerData): Metadata => {
   };
 };
 
-// Organization, FAQPage and BreadcrumbList (plus Service when given, e.g. Safetica DLP)
-export const securityJsonLd = (data: SecurityPartnerData, service?: { name: string; serviceType: string }) => {
+// FAQPage and BreadcrumbList
+export const securityJsonLd = (data: SecurityPartnerData) => {
   const url = `${SITE}/${data.slug}`;
-  const orgId = `${SITE}/#organization`;
   const crumbs = data.bannerData.crumbs ?? [];
   return [
-    {
-      "@context": "https://schema.org",
-      "@type": "Organization",
-      "@id": orgId,
-      name: "GS IT",
-      legalName: "Global Surf IT Infrastructure",
-      url: SITE,
-      telephone: contactData.phone,
-      email: contactData.email,
-      address: {
-        "@type": "PostalAddress",
-        streetAddress: "SIT Tower, Dubai Silicon Oasis",
-        postOfficeBoxNumber: "13653",
-        addressLocality: "Dubai",
-        addressCountry: "AE",
-      },
-    },
-    ...(service
-      ? [
-          {
-            "@context": "https://schema.org",
-            "@type": "Service",
-            name: service.name,
-            serviceType: service.serviceType,
-            provider: { "@id": orgId },
-            areaServed: { "@type": "Country", name: "United Arab Emirates" },
-            url,
-          },
-        ]
-      : []),
     {
       "@context": "https://schema.org",
       "@type": "FAQPage",

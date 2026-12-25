@@ -323,9 +323,6 @@ export const catalogueData: FilterCatalogueData = {
   products: TVS.map(toCard),
 };
 
-// Used by the page's ItemList structured data
-export const itemList = TVS.map((t) => ({ name: modelName(t), anchor: `#${t.id}`, image: t.image }));
-
 export const compareData: TechMediumTableData = {
   tag: "Compare brands",
   heading: "Commercial TV Brands Compared:\n Pick the Platform First.",

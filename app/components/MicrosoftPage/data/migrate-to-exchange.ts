@@ -2,7 +2,6 @@ import { portfolioData, portfolioFormatted } from "@/app/components/common/data"
 // Generated from the Microsoft pages handoff (a131-gsit-microsoft-pages), word for word.
 import type { MicrosoftPageData } from "../types";
 import { CANONICAL_SITE } from "@/app/components/common/site";
-import { businessRef } from "@/app/components/common/businessSchema";
 
 // Schema IDs and URLs on the live domain
 const URL = `${CANONICAL_SITE}/migrate-to-exchange`;
@@ -24,91 +23,7 @@ export const page: MicrosoftPageData = {
     imageAlt: "Laptop on a desk showing the Microsoft Exchange logo on screen",
   },
   // Schema from the SEO handoff, each block printed as its own script by app/(user)/migrate-to-exchange/page.tsx.
-  // The ProfessionalService block is printed site-wide by the shared layout (common/BusinessJsonLd.tsx); these point at it with businessRef.
-  // primaryImageOfPage and the Service image are set from the banner in page.tsx.
   jsonLd: [
-    {
-      "@context": "https://schema.org",
-      "@type": "WebPage",
-      "@id": `${URL}#webpage`,
-      url: URL,
-      name: "Exchange to Exchange Online Migration in Dubai | GS IT",
-      description:
-        "Exchange Server to Exchange Online migration in Dubai, using cutover or hybrid methods. Mailboxes, calendars, contacts and archives moved by GS IT.",
-      inLanguage: "en-US",
-      isPartOf: {
-        "@type": "WebSite",
-        "@id": `${CANONICAL_SITE}/#website`,
-        url: `${CANONICAL_SITE}/`,
-        name: "GS IT",
-        publisher: businessRef,
-      },
-      about: { "@id": `${URL}#service` },
-      breadcrumb: { "@id": `${URL}#breadcrumb` },
-      publisher: businessRef,
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "Service",
-      "@id": `${URL}#service`,
-      name: "On-premises Exchange to Exchange Online Migration in Dubai",
-      serviceType: "Exchange Online migration",
-      url: URL,
-      description:
-        "GS IT moves on-premises Exchange Server mailboxes, calendars, contacts and archives to Exchange Online in Microsoft 365 using cutover or hybrid migration, switches mail outside working hours and retires the old server safely.",
-      provider: businessRef,
-      areaServed: [
-        { "@type": "City", name: "Dubai" },
-        { "@type": "Country", name: "United Arab Emirates" },
-      ],
-      audience: {
-        "@type": "BusinessAudience",
-        audienceType:
-          "Businesses moving from on-premises Exchange Server to Exchange Online",
-      },
-      hasOfferCatalog: {
-        "@type": "OfferCatalog",
-        name: "Exchange migration methods",
-        itemListElement: [
-          {
-            "@type": "Offer",
-            itemOffered: {
-              "@type": "Service",
-              name: "Cutover migration",
-              description:
-                "All mailboxes move in one batch, then mail switches over.",
-            },
-          },
-          {
-            "@type": "Offer",
-            itemOffered: {
-              "@type": "Service",
-              name: "Hybrid migration",
-              description:
-                "Exchange Server and Exchange Online run together while mailboxes move in batches.",
-            },
-          },
-          {
-            "@type": "Offer",
-            itemOffered: {
-              "@type": "Service",
-              name: "Staged migration",
-              description:
-                "Batches of mailboxes move over time from Exchange 2003 and 2007.",
-            },
-          },
-          {
-            "@type": "Offer",
-            itemOffered: {
-              "@type": "Service",
-              name: "IMAP and PST migration",
-              description:
-                "Email from hosted mail systems and archived PST files moved to Exchange Online.",
-            },
-          },
-        ],
-      },
-    },
     {
       "@context": "https://schema.org",
       "@type": "FAQPage",

@@ -4,8 +4,6 @@ import type { CyberSolutionPage } from "../types";
 import { SITE } from "@/app/components/common/site";
 import { contactData, portfolioData } from "@/app/components/common/data";
 import { enquiryHref } from "@/app/components/common/Sections/enquiry";
-
-import { BUSINESS_ID } from "@/app/components/common/businessSchema";
 const SLUG = "business-continuity-disaster-recovery-dubai";
 const IMG = `/assets/images/${SLUG}`;
 const URL = `${SITE}/${SLUG}`;
@@ -779,34 +777,6 @@ export const businessContinuityDisasterRecovery: CyberSolutionPage = {
   jsonLd: [
     {
       "@context": "https://schema.org",
-      "@type": "WebPage",
-      "@id": `${URL}#webpage`,
-      url: URL,
-      name: TITLE,
-      description: DESCRIPTION,
-      inLanguage: "en",
-      isPartOf: {
-        "@type": "WebSite",
-        "@id": `${SITE}/#website`,
-        url: `${SITE}/`,
-        name: "GS IT",
-        publisher: { "@id": BUSINESS_ID },
-      },
-      publisher: { "@id": BUSINESS_ID },
-      about: { "@id": `${URL}#service` },
-      breadcrumb: { "@id": `${URL}#breadcrumb` },
-      mainEntity: { "@id": `${URL}#service` },
-      primaryImageOfPage: {
-        "@type": "ImageObject",
-        "@id": `${URL}#primaryimage`,
-        url: `${SITE}${OG_IMAGE}`,
-        width: 1200,
-        height: 630,
-        caption: HERO_ALT,
-      },
-    },
-    {
-      "@context": "https://schema.org",
       "@type": "BreadcrumbList",
       "@id": `${URL}#breadcrumb`,
       itemListElement: [
@@ -821,62 +791,10 @@ export const businessContinuityDisasterRecovery: CyberSolutionPage = {
       ],
     },
     {
-      "@context": "https://schema.org",
-      "@type": "Service",
-      "@id": `${URL}#service`,
-      name: "Business Continuity & Disaster Recovery Solutions in Dubai",
-      serviceType: "Business continuity and disaster recovery",
-      description:
-        "Business continuity planning, business impact analysis, risk assessment, IT disaster recovery across on-premises, cloud and hybrid environments, Disaster Recovery as a Service (DRaaS), RTO and RPO definition and recovery testing for businesses in Dubai and the UAE.",
-      url: URL,
-      image: `${SITE}${OG_IMAGE}`,
-      mainEntityOfPage: { "@id": `${URL}#webpage` },
-      provider: { "@id": BUSINESS_ID },
-      areaServed: {
-        "@type": "City",
-        name: "Dubai",
-        containedInPlace: { "@type": "Country", name: "United Arab Emirates" },
-      },
-      audience: {
-        "@type": "BusinessAudience",
-        name: "Businesses in Dubai and the UAE",
-      },
-      isRelatedTo: [
-        {
-          "@type": "Service",
-          name: "Backup as a Service",
-          url: `${SITE}/backup-as-a-service`,
-        },
-        {
-          "@type": "Service",
-          name: "Data loss prevention (DLP)",
-          url: `${SITE}/dlp-solutions`,
-        },
-        {
-          "@type": "Service",
-          name: "Device and data encryption",
-          url: `${SITE}/device-encryption`,
-        },
-      ],
-      hasOfferCatalog: {
-        "@type": "OfferCatalog",
-        name: "Business continuity and disaster recovery services",
-        itemListElement: [
-          "Business Continuity Planning (BCP) Services",
-          "Disaster Recovery Solutions",
-          "Disaster Recovery as a Service (DRaaS)",
-        ].map((name) => ({
-          "@type": "Offer",
-          itemOffered: { "@type": "Service", name },
-        })),
-      },
-    },
-    {
       // mainEntity is rebuilt from the visible FAQ by solutionJsonLd, so the two always match
       "@context": "https://schema.org",
       "@type": "FAQPage",
       "@id": `${URL}#faq`,
-      isPartOf: { "@id": `${URL}#webpage` },
       mainEntity: [],
     },
   ],

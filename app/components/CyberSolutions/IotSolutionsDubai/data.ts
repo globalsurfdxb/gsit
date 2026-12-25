@@ -4,8 +4,6 @@ import type { CyberSolutionPage } from "../types";
 import { CANONICAL_SITE as LIVE } from "@/app/components/common/site";
 import { contactData, portfolioData } from "@/app/components/common/data";
 import { CONTACTS, ROBOTS } from "../shared/it-infrastructure-shared";
-
-import { BUSINESS_ID } from "@/app/components/common/businessSchema";
 const START = "#enquiry";
 const IMG = "/assets/images/iot-solutions-dubai";
 const SLUG = "iot-services";
@@ -264,66 +262,6 @@ export const iotSolutionsDubai: CyberSolutionPage = {
   jsonLd: [
     {
       "@context": "https://schema.org",
-      "@type": "WebPage",
-      "@id": `${PAGE_URL}#webpage`,
-      url: PAGE_URL,
-      name: TITLE,
-      description: DESCRIPTION,
-      inLanguage: "en",
-      isPartOf: {
-        "@type": "WebSite",
-        "@id": `${LIVE}/#website`,
-        url: `${LIVE}/`,
-        name: "GS IT",
-        publisher: { "@id": BUSINESS_ID },
-      },
-      publisher: { "@id": BUSINESS_ID },
-      about: { "@id": `${PAGE_URL}#service` },
-      mainEntity: { "@id": `${PAGE_URL}#service` },
-      breadcrumb: { "@id": `${PAGE_URL}#breadcrumb` },
-      // primaryImageOfPage: added by Index.tsx from the mobile banner (url, real size, banner alt as caption)
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "Service",
-      "@id": `${PAGE_URL}#service`,
-      name: "IoT Smart Building Solutions in Dubai",
-      serviceType: [
-        "IoT smart building integration",
-        "Building management system integration",
-        "HVAC and energy optimization",
-        "Lighting automation",
-        "Fire and safety monitoring",
-        "Space utilization analytics",
-      ],
-      description: DESCRIPTION,
-      url: PAGE_URL,
-      image: { "@id": `${PAGE_URL}#primaryimage` },
-      mainEntityOfPage: { "@id": `${PAGE_URL}#webpage` },
-      provider: { "@id": BUSINESS_ID },
-      areaServed: [
-        { "@type": "City", name: "Dubai" },
-        { "@type": "Country", name: "United Arab Emirates" },
-      ],
-      audience: {
-        "@type": "BusinessAudience",
-        audienceType: "Facility owners and operators of offices, hotels, hospitals, schools and industrial sites in Dubai and the UAE",
-      },
-      hasOfferCatalog: {
-        "@type": "OfferCatalog",
-        name: "IoT Smart Building Services",
-        // The six services shown in #services
-        itemListElement: SERVICES.map((x) => ({ "@type": "Offer", itemOffered: { "@type": "Service", name: x.title, description: x.text } })),
-      },
-      isRelatedTo: [
-        { "@type": "Service", name: "Structured Cabling", url: `${LIVE}/structured-cabling-company` },
-        { "@type": "Service", name: "Switching & Routing", url: `${LIVE}/switching-and-routing-solutions` },
-        { "@type": "Service", name: "Managed Wi-Fi Solutions", url: `${LIVE}/managed-wifi-solutions-dubai` },
-        { "@type": "Service", name: "Access Control Systems", url: `${LIVE}/access-control-systems` },
-      ],
-    },
-    {
-      "@context": "https://schema.org",
       "@type": "BreadcrumbList",
       "@id": `${PAGE_URL}#breadcrumb`,
       itemListElement: [
@@ -335,7 +273,6 @@ export const iotSolutionsDubai: CyberSolutionPage = {
       "@context": "https://schema.org",
       "@type": "FAQPage",
       "@id": `${PAGE_URL}#faq`,
-      isPartOf: { "@id": `${PAGE_URL}#webpage` },
       mainEntity: [], // filled from the visible FAQ (solutionJsonLd)
     },
   ],

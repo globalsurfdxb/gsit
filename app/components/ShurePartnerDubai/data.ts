@@ -15,7 +15,6 @@ export const seo: BrandPartnerSeo = {
     "GS IT is a Shure partner in Dubai. We supply, install and support Shure ceiling arrays, room kits and wireless mics across the UAE. Talk to an AV engineer.",
   image: `${IMG}/shure-meeting-room-hero.webp`,
   imageAlt: "Large meeting room with a Shure MXA920 ceiling array microphone and video conferencing displays",
-  brand: "Shure",
   breadcrumb: "Shure Partner Dubai",
 };
 

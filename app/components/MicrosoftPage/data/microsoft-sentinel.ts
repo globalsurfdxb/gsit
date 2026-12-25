@@ -1,12 +1,6 @@
 import { portfolioData, portfolioFormatted } from "@/app/components/common/data";
 // Generated from the Microsoft pages handoff (a131-gsit-microsoft-pages), word for word.
 import type { MicrosoftPageData } from "../types";
-import { SITE, CANONICAL_SITE } from "@/app/components/common/site";
-import { businessRef } from "@/app/components/common/businessSchema";
-
-// og:url and schema IDs on the live domain; images stay on SITE, where the files are served
-const URL = `${CANONICAL_SITE}/microsoft-sentinel`;
-const IMAGE = `${SITE}/assets/images/microsoft/microsoft-sentinel-mob-banner.jpeg`;
 
 export const page: MicrosoftPageData = {
   slug: "microsoft-sentinel",
@@ -23,47 +17,6 @@ export const page: MicrosoftPageData = {
     imageAlt: "Analyst in front of a wall of security maps and charts"
   },
   jsonLd: [
-    // From the SEO handoff. Its Organization item is the site-wide business entity (printed by the shared layout),
-    // so it is left out here and referenced with businessRef.
-    {
-      "@context": "https://schema.org",
-      "@graph": [
-        {
-          "@type": "WebPage",
-          "@id": `${URL}#webpage`,
-          url: URL,
-          name: "Microsoft Sentinel in Dubai | Cloud SIEM Setup | GS IT",
-          image: IMAGE,
-          mainEntity: { "@id": `${URL}#service` }
-        },
-        {
-          "@type": "Product",
-          "@id": `${URL}#product`,
-          name: "Microsoft Sentinel",
-          brand: { "@type": "Brand", name: "Microsoft" },
-          category: "Cloud SIEM and Security Software",
-          url: URL,
-          image: IMAGE,
-          description: "Microsoft Sentinel provides cloud-based security information and event management, threat detection, investigation and automated response."
-        },
-        {
-          "@type": "Service",
-          "@id": `${URL}#service`,
-          name: "Microsoft Sentinel Services in Dubai",
-          serviceType: "Microsoft Sentinel Implementation and Managed SIEM Services",
-          url: URL,
-          description: "GS IT provides Microsoft Sentinel deployment, security log integration, detection rule configuration, automated response, monitoring and cost optimization services.",
-          image: IMAGE,
-          provider: businessRef,
-          mainEntityOfPage: { "@id": `${URL}#webpage` },
-          isRelatedTo: { "@id": `${URL}#product` },
-          areaServed: [
-            { "@type": "City", name: "Dubai" },
-            { "@type": "Country", name: "United Arab Emirates" }
-          ]
-        }
-      ]
-    },
     {
       "@context": "https://schema.org",
       "@type": "FAQPage"
@@ -91,7 +44,7 @@ export const page: MicrosoftPageData = {
           item: "https://www.gs-it.ae/microsoft-sentinel"
         }
       ]
-    }
+    },
   ],
   heroPhoto: true, // full-width photo banner (was a framed product shot)
   heroOverlay: true, // white fade on the left, behind the copy

@@ -1,15 +1,9 @@
 import { portfolioData, portfolioFormatted } from "@/app/components/common/data";
 // Generated from the Microsoft pages handoff (a131-gsit-microsoft-pages), word for word.
 import type { MicrosoftPageData } from "../types";
-import { businessRef } from "@/app/components/common/businessSchema";
 
-// Schema from the SEO handoff. The ProfessionalService block is printed by the shared layout (common/BusinessJsonLd.tsx). The
-// CollectionPage / Service image is the share image (mobile banner), added in app/(user)/microsoft-365-security/page.tsx
+// Schema: FAQPage (questions follow the visible FAQ) and the hidden BreadcrumbList. ProfessionalService comes from the shared layout.
 const URL = "https://www.gs-it.ae/microsoft-365-security";
-const offer = (name: string, description: string, url: string) => ({
-  "@type": "Offer",
-  itemOffered: { "@type": "Service", name, description, url }
-});
 
 export const page: MicrosoftPageData = {
   slug: "microsoft-365-security",
@@ -25,123 +19,6 @@ export const page: MicrosoftPageData = {
       "/assets/images/microsoft/https://gsit-pink.vercel.app/microsoft-copilot",
   },
   jsonLd: [
-    {
-      "@context": "https://schema.org",
-      "@type": "CollectionPage",
-      "@id": `${URL}#webpage`,
-      url: URL,
-      name: "Microsoft 365 Security in Dubai | Defender & Entra | GS IT",
-      description:
-        "Microsoft 365 security in Dubai: GS IT sets up and supports Defender, Entra, Intune, Purview and Sentinel, tuned to your license and risk.",
-      inLanguage: "en-US",
-      isPartOf: {
-        "@type": "WebSite",
-        "@id": "https://www.gs-it.ae/#website",
-        url: "https://www.gs-it.ae/",
-        name: "GS IT",
-        publisher: businessRef,
-      },
-      about: { "@id": `${URL}#service` },
-      breadcrumb: { "@id": `${URL}#breadcrumb` },
-      publisher: businessRef,
-      mainEntity: {
-        "@type": "ItemList",
-        itemListElement: [
-          {
-            "@type": "ListItem",
-            position: 1,
-            name: "Microsoft Defender",
-            url: "https://www.gs-it.ae/microsoft-defender",
-          },
-          {
-            "@type": "ListItem",
-            position: 2,
-            name: "Microsoft Entra",
-            url: "https://www.gs-it.ae/microsoft-entra",
-          },
-          {
-            "@type": "ListItem",
-            position: 3,
-            name: "Microsoft Intune",
-            url: "https://www.gs-it.ae/microsoft-intune",
-          },
-          {
-            "@type": "ListItem",
-            position: 4,
-            name: "Microsoft Purview",
-            url: "https://www.gs-it.ae/microsoft-purview",
-          },
-          {
-            "@type": "ListItem",
-            position: 5,
-            name: "Microsoft Sentinel",
-            url: "https://www.gs-it.ae/microsoft-sentinel",
-          },
-          {
-            "@type": "ListItem",
-            position: 6,
-            name: "Microsoft Security Copilot",
-            url: "https://www.gs-it.ae/microsoft-copilot-for-security",
-          },
-        ],
-      },
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "Service",
-      "@id": `${URL}#service`,
-      name: "Microsoft 365 Security Solutions in Dubai",
-      serviceType: "Microsoft 365 security implementation and support",
-      category: "Cybersecurity",
-      url: URL,
-      description:
-        "Defender, Entra, Intune, Purview and Sentinel, set up as one system. If you are on Business Premium or Microsoft 365 E3 or E5, you already own part of this. GS IT switches it on, tunes it to your risk and keeps it current.",
-      provider: businessRef,
-      areaServed: [
-        { "@type": "City", name: "Dubai" },
-        { "@type": "Country", name: "United Arab Emirates" },
-      ],
-      audience: {
-        "@type": "BusinessAudience",
-        audienceType: "Businesses using Microsoft 365",
-      },
-      hasOfferCatalog: {
-        "@type": "OfferCatalog",
-        name: "Six Product Families, One Security Platform",
-        itemListElement: [
-          offer(
-            "Microsoft Defender",
-            "Protection and detection across laptops, servers, email, identities and cloud apps, run from one portal.",
-            "https://www.gs-it.ae/microsoft-defender",
-          ),
-          offer(
-            "Microsoft Entra",
-            "Secure sign-in for every user, app and device, with access granted only when the conditions are right.",
-            "https://www.gs-it.ae/microsoft-entra",
-          ),
-          offer(
-            "Microsoft Intune",
-            "Enroll, configure, update and wipe company and personal devices from the cloud, with no on-site server.",
-            "https://www.gs-it.ae/microsoft-intune",
-          ),
-          offer(
-            "Microsoft Purview",
-            "Find, label and protect sensitive data in mail, files, Teams and Copilot, and keep the records auditors ask for.",
-            "https://www.gs-it.ae/microsoft-purview",
-          ),
-          offer(
-            "Microsoft Sentinel",
-            "Cloud SIEM that collects logs from Microsoft and third-party systems and correlates them into incidents.",
-            "https://www.gs-it.ae/microsoft-sentinel",
-          ),
-          offer(
-            "Microsoft Security Copilot",
-            "AI assistance for investigating incidents, writing queries and summarizing alerts, inside the tools your team already uses.",
-            "https://www.gs-it.ae/microsoft-copilot-for-security",
-          ),
-        ],
-      },
-    },
     {
       "@context": "https://schema.org",
       "@type": "FAQPage",

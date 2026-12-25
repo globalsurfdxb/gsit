@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
-import { SITE, canonicalUrl } from "@/app/components/common/site";
+import { canonicalUrl } from "@/app/components/common/site";
 import { bannerShareImage } from "@/app/components/common/bannerShareImage";
-import { businessRef } from "@/app/components/common/businessSchema";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
 import { withVisibleFaq } from "@/app/components/common/faqSchema";
 import { bannerData, faqHeaderData } from "./data";
@@ -18,11 +17,8 @@ const DESCRIPTION =
 const OG_TITLE = "Smart Commercial Displays & Digital Signage Systems | GS IT";
 const OG_DESCRIPTION =
   "Manage digital displays, interactive kiosks and multi-site content with GS IT’s signage design, installation, CMS integration and support in Dubai.";
-const NAME = "Digital Signage Solutions in Dubai"; // WebPage and Service name from the handoff's schema
 // Share image alt: the handoff's tag alt, which describes the mobile banner photo; it is also the banner's alt (backgroundImageAlt)
 const SHARE_ALT = bannerData.backgroundImageAlt;
-// Schema image: the page's mobile banner (1024 × 1536, read from the file), in place of the handoff's banner.jpg
-const IMAGE = `${SITE}${bannerData.mobbanner}`;
 
 // Share image: follows the banner by itself (mobile banner, its real size and type, via bannerShareImage).
 // Async because bannerShareImage reads the file; the page uses this as its generateMetadata.
@@ -52,54 +48,15 @@ export async function digitalSignageSolutionsMetadata(): Promise<Metadata> {
   };
 }
 
-// The ProfessionalService block is printed site-wide by the shared layout (common/BusinessJsonLd.tsx); these point at it
-// with businessRef. Every @id referenced below is on this page (#webpage, #service, #faq) or in the layout (#organization).
-// The handoff has no WebSite or BreadcrumbList block and refers to neither, so none is added.
-// The FAQPage questions follow the visible FAQ.
+// Page schema: FAQPage only, its questions follow the visible FAQ. The ProfessionalService block is printed
+// site-wide by the shared layout (common/BusinessJsonLd.tsx).
 const blocks = withVisibleFaq(
   [
-    {
-      "@context": "https://schema.org",
-      "@type": "WebPage",
-      "@id": `${URL}#webpage`,
-      url: URL,
-      name: NAME,
-      description: DESCRIPTION,
-      inLanguage: "en-AE",
-      primaryImageOfPage: { "@type": "ImageObject", url: IMAGE, caption: SHARE_ALT, width: 1024, height: 1536 },
-      publisher: businessRef,
-      mainEntity: { "@id": `${URL}#service` },
-      hasPart: { "@id": `${URL}#faq` },
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "Service",
-      "@id": `${URL}#service`,
-      name: NAME,
-      alternateName: [
-        "Digital Signage Solutions Dubai",
-        "Digital Signage Company Dubai",
-        "Digital Display Systems Dubai",
-        "Digital Signage Installation Dubai",
-      ],
-      serviceType:
-        "Commercial digital signage design, supply, installation, content management integration and maintenance",
-      url: URL,
-      description: DESCRIPTION,
-      provider: businessRef,
-      areaServed: [
-        { "@type": "City", name: "Dubai" },
-        { "@type": "Country", name: "United Arab Emirates" },
-      ],
-      image: IMAGE,
-      mainEntityOfPage: { "@id": `${URL}#webpage` },
-    },
     {
       "@context": "https://schema.org",
       "@type": "FAQPage",
       "@id": `${URL}#faq`,
       url: URL,
-      isPartOf: { "@id": `${URL}#webpage` },
       inLanguage: "en-AE",
     },
   ],

@@ -21,27 +21,9 @@ export async function generateMetadata(): Promise<Metadata> {
   };
 }
 
-// The page's own schema from the handoff (IDs on the live domain), with the share image as the WebPage's
-// primaryImageOfPage (the Service points at it by @id); the FAQPage questions follow the visible FAQ
-export default async function Page() {
-  const img = await bannerShareImage(data.hero);
-  const blocks = data.jsonLd.map((b) =>
-    b["@type"] === "WebPage" && img
-      ? {
-          ...b,
-          primaryImageOfPage: {
-            "@type": "ImageObject",
-            "@id": `${b.url}#primaryimage`,
-            url: img.url,
-            contentUrl: img.url,
-            width: img.width,
-            height: img.height,
-            caption: img.alt,
-          },
-        }
-      : b,
-  );
-  const jsonLd = withVisibleFaq(blocks, data.faq.faqData);
+// Schema: the FAQPage, with its questions from the visible FAQ; schemaFilter leaves out the hidden BreadcrumbList
+export default function Page() {
+  const jsonLd = withVisibleFaq(data.jsonLd, data.faq.faqData);
   return (
     <>
       <script

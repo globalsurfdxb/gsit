@@ -5,7 +5,7 @@ import { schemaFilter } from "@/app/components/common/schemaFilter";
 
 export const metadata = securityMetadata(data);
 
-const jsonLd = securityJsonLd(data, { name: "Safetica DLP in Dubai", serviceType: "Data loss prevention software supply, deployment and managed support" });
+const jsonLd = securityJsonLd(data);
 
 const page = () => (
     <>

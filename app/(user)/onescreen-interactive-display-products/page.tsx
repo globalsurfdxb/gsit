@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Index from "@/app/components/OneScreenCategory/Index";
-import { seo, rangeData, faqHeaderData } from "@/app/components/OneScreenCategory/data";
+import { seo, faqHeaderData } from "@/app/components/OneScreenCategory/data";
 import { SITE, canonicalUrl, siteRobots } from "@/app/components/common/site";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
 
@@ -23,22 +23,8 @@ export const metadata: Metadata = {
     twitter: { card: "summary_large_image", title: seo.title, description: seo.description, images: [ogImage] },
 };
 
-// CollectionPage (every display in the range), FAQ and breadcrumb structured data
-const products = rangeData.tiers.flatMap((t) => t.products);
+// FAQ and breadcrumb structured data
 const jsonLd = [
-    {
-        "@context": "https://schema.org",
-        "@type": "CollectionPage",
-        name: "OneScreen Touchscreens & LED Video Walls in Dubai",
-        url: URL,
-        description: seo.description,
-        isPartOf: { "@type": "WebSite", name: "GS IT", url: `${SITE}/` },
-        mainEntity: {
-            "@type": "ItemList",
-            numberOfItems: products.length,
-            itemListElement: products.map((p, i) => ({ "@type": "ListItem", position: i + 1, url: `${SITE}${p.href}`, name: `OneScreen ${p.name}` })),
-        },
-    },
     {
         "@context": "https://schema.org",
         "@type": "FAQPage",

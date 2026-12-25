@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
-import { SITE, canonicalUrl } from "@/app/components/common/site";
+import { canonicalUrl } from "@/app/components/common/site";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
-import { businessRef } from "@/app/components/common/businessSchema";
 import { faqQuestions } from "@/app/components/common/faqSchema";
 import { bannerShareImage } from "@/app/components/common/bannerShareImage";
 import { portfolioData } from "@/app/components/common/data";
@@ -46,86 +45,14 @@ export async function itServicesMetadata(): Promise<Metadata> {
   };
 }
 
-// WebPage, Service and FAQPage, as in the SEO handoff: ids and page URLs on the live domain, images on SITE.
-// The GS IT business block (ProfessionalService) is printed site-wide by the shared layout (common/BusinessJsonLd.tsx);
-// publisher and provider point to it with businessRef. The FAQPage questions come from the visible FAQ.
-const SERVICE = { "@id": `${URL}#service` };
-
-const offer = (name: string, description: string, path: string) => ({
-  "@type": "Offer",
-  itemOffered: { "@type": "Service", name, description, url: canonicalUrl(path) },
-});
-
+// FAQPage, its questions from the visible FAQ. The GS IT business block (ProfessionalService) is printed site-wide
+// by the shared layout (common/BusinessJsonLd.tsx).
 const blocks = [
-  {
-    "@context": "https://schema.org",
-    "@type": "WebPage",
-    "@id": `${URL}#webpage`,
-    url: URL,
-    name: "IT Services in Dubai | IT Support, AMC & Managed IT | GS IT",
-    description:
-      "GS IT delivers IT services in Dubai: managed IT, IT AMC, on-call and 24/7 support, NOC monitoring, outsourcing and on-site engineers. Book a free consultation.",
-    inLanguage: "en-US",
-    about: SERVICE,
-    mainEntity: SERVICE,
-    // Left out when printed while breadcrumb schema is off (schemaFilter)
-    breadcrumb: { "@id": `${URL}#breadcrumb` },
-    // Desktop banner, real file size
-    primaryImageOfPage: { "@type": "ImageObject", url: `${SITE}${bannerData.backgroundImage}`, width: 3712, height: 1462 },
-    publisher: businessRef,
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Service",
-    "@id": SERVICE["@id"],
-    name: "IT Services in Dubai",
-    serviceType: "IT services",
-    // Same text as the banner (years and engineer count from the shared counter)
-    description: bannerData.description,
-    url: URL,
-    provider: businessRef,
-    areaServed: [
-      { "@type": "City", name: "Dubai" },
-      { "@type": "Country", name: "United Arab Emirates" },
-    ],
-    audience: {
-      "@type": "BusinessAudience",
-      audienceType: "SMEs, growing businesses, regional branches and multi-location organizations in the UAE",
-    },
-    hasOfferCatalog: {
-      "@type": "OfferCatalog",
-      name: "IT Services in Dubai",
-      itemListElement: [
-        {
-          "@type": "OfferCatalog",
-          name: "Support & Maintenance",
-          itemListElement: [
-            offer("Managed IT Services", "Complete management of your IT infrastructure by certified experts.", "/managed-it-services-dubai"),
-            offer("IT AMC", "Predictable IT support with fixed monthly costs and guaranteed response times.", "/it-amc-dubai"),
-            offer("IT Support - On-Call", "Get help with urgent IT issues through on-call support.", "/oncall-it-support-dubai"),
-            offer("24/7 IT Monitoring (NOC)", "Monitor networks and servers around the clock and flag issues early.", "/24-7-it-monitoring-noc-dubai"),
-            offer("IT Outsourcing", "Let our specialists manage your IT while you focus on growing your business.", "/it-outsourcing-dubai"),
-            offer("Resident & On-Site Engineers", "Get a dedicated engineer at your site or arrange on-site support when you need it.", "/resident-it-engineer-amc"),
-          ],
-        },
-        {
-          "@type": "OfferCatalog",
-          name: "Projects & Advisory",
-          itemListElement: [
-            offer("New Office IT Setup", "Launch your new office with a fully ready and reliable IT environment.", "/new-office-it-setup-dubai"),
-            offer("IT Relocation", "Move your IT infrastructure safely with minimal disruption to business operations.", "/it-relocation"),
-            offer("IT Consulting", "Strategic guidance to align technology with your business goals.", "/it-consulting"),
-          ],
-        },
-      ],
-    },
-  },
   {
     "@context": "https://schema.org",
     "@type": "FAQPage",
     "@id": `${URL}#faq`,
     url: URL,
-    isPartOf: { "@id": `${URL}#webpage` },
     mainEntity: faqQuestions(faqHeaderData.faqData),
   },
 ];

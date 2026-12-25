@@ -15,11 +15,8 @@ import {
   SITE_NAME,
   partnerLogo,
 } from "../shared/it-infrastructure-shared";
-
-import { BUSINESS_ID } from "@/app/components/common/businessSchema";
 const QUOTE = "#switching-quote";
 const PAGE = `${SITE}${ROUTES.switching}`;
-const OG = "/assets/images/network-solutions/switching-routing-dubai-og.jpg";
 // Share image (og:image / twitter:image): the page's mobile banner
 const SHARE = "/assets/images/switching-routing/16.jpg";
 const SHARE_TITLE = "Enterprise Switching & Routing for Dubai Businesses | GS IT";
@@ -995,32 +992,6 @@ export const switchingAndRoutingSolutions: CyberSolutionPage = {
   jsonLd: [
     {
       "@context": "https://schema.org",
-      "@type": "WebPage",
-      "@id": `${PAGE}#webpage`,
-      url: PAGE,
-      name: "Switching and Routing Solutions in Dubai | GS IT",
-      description:
-        "Switching and routing solutions in Dubai: managed Layer 2/Layer 3 switches, enterprise routers, VLANs, PoE and QoS, designed, deployed and supported by GS IT.",
-      inLanguage: "en",
-      isPartOf: {
-        "@type": "WebSite",
-        "@id": `${SITE}/#website`,
-        url: `${SITE}/`,
-        name: "GS IT",
-        publisher: { "@id": BUSINESS_ID },
-      },
-      publisher: { "@id": BUSINESS_ID },
-      primaryImageOfPage: {
-        "@type": "ImageObject",
-        url: `${SITE}${OG}`,
-        width: 1200,
-        height: 630,
-      },
-      breadcrumb: { "@id": `${PAGE}#breadcrumb` },
-      mainEntity: { "@id": `${PAGE}#service` },
-    },
-    {
-      "@context": "https://schema.org",
       "@type": "BreadcrumbList",
       "@id": `${PAGE}#breadcrumb`,
       itemListElement: [
@@ -1041,33 +1012,8 @@ export const switchingAndRoutingSolutions: CyberSolutionPage = {
     },
     {
       "@context": "https://schema.org",
-      "@type": "Service",
-      "@id": `${PAGE}#service`,
-      name: "Switching and Routing Solutions in Dubai",
-      serviceType: "Enterprise Network Switching and Routing",
-      description:
-        "GS IT provides enterprise switching and routing solutions for offices, campuses, data centers and distributed businesses in Dubai and the UAE. Services include network design, hardware supply, managed Layer 2 and Layer 3 switching, enterprise routing, VLAN segmentation, PoE, QoS, migration, installation and post-deployment support.",
-      url: PAGE,
-      image: `${SITE}/assets/images/network-solutions/switching-routing-cta.webp`,
-      provider: { "@id": BUSINESS_ID },
-      areaServed: [
-        { "@type": "City", name: "Dubai" },
-        { "@type": "Country", name: "United Arab Emirates" },
-      ],
-      brand: [
-        { "@type": "Brand", name: "Cisco" },
-        { "@type": "Brand", name: "Fortinet" },
-        { "@type": "Brand", name: "Sophos" },
-        { "@type": "Brand", name: "Huawei" },
-        { "@type": "Brand", name: "Ubiquiti UniFi" },
-      ],
-      mainEntityOfPage: { "@id": `${PAGE}#webpage` },
-    },
-    {
-      "@context": "https://schema.org",
       "@type": "FAQPage",
       "@id": `${PAGE}#faq`,
-      isPartOf: { "@id": `${PAGE}#webpage` },
       mainEntity: [],
     },
   ],

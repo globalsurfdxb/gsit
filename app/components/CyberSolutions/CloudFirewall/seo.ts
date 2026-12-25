@@ -1,6 +1,5 @@
 import type { CyberSolutionPage } from "../types";
 import { CANONICAL_SITE } from "@/app/components/common/site";
-import { businessRef } from "@/app/components/common/businessSchema";
 import { ROBOTS, SITE_NAME } from "../shared/network-security-shared";
 
 // SEO for /cloud-firewall: meta, OG/Twitter and schema. The page content stays in ./data.ts;
@@ -14,14 +13,6 @@ const DESCRIPTION =
 const OG_TITLE = "Cloud Firewall Solutions in Dubai for Public, Private & Hybrid Cloud | GS IT";
 const OG_DESCRIPTION =
   "Protect cloud networks, servers and workloads with a cloud firewall. GS IT assesses, deploys and manages cloud firewall protection for UAE businesses.";
-const OFFERS = [
-  "Assessment & Rule Review",
-  "Architecture & Sizing",
-  "Deployment & Configuration",
-  "Migration & Testing",
-  "Logging & Integration",
-  "Ongoing Management",
-];
 
 export const pageSeo: Pick<CyberSolutionPage, "seo" | "jsonLd"> = {
   seo: {
@@ -47,59 +38,6 @@ export const pageSeo: Pick<CyberSolutionPage, "seo" | "jsonLd"> = {
   jsonLd: [
     {
       "@context": "https://schema.org",
-      "@type": "WebSite",
-      "@id": `${CANONICAL_SITE}/#website`,
-      url: `${CANONICAL_SITE}/`,
-      name: "GS IT",
-      inLanguage: "en",
-      publisher: businessRef,
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "WebPage",
-      "@id": `${URL}#webpage`,
-      url: URL,
-      name: TITLE,
-      description: DESCRIPTION,
-      inLanguage: "en",
-      isPartOf: { "@id": `${CANONICAL_SITE}/#website` },
-      publisher: businessRef,
-      about: { "@id": `${URL}#service` },
-      mainEntity: { "@id": `${URL}#service` },
-      breadcrumb: { "@id": `${URL}#breadcrumb` },
-      // primaryImageOfPage: added by page.tsx from the banner
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "Service",
-      "@id": `${URL}#service`,
-      name: "Cloud Firewall Solutions and Deployment in Dubai",
-      serviceType: "Cloud firewall design, deployment and management",
-      description:
-        "Assessment, design, deployment and management of virtual and cloud-native firewalls for public, private, hybrid and multi-cloud networks of businesses in Dubai and the UAE.",
-      url: URL,
-      image: { "@id": `${URL}#primaryimage` },
-      mainEntityOfPage: { "@id": `${URL}#webpage` },
-      provider: businessRef,
-      areaServed: [
-        { "@type": "City", name: "Dubai" },
-        { "@type": "Country", name: "United Arab Emirates" },
-      ],
-      audience: { "@type": "BusinessAudience", name: "SMEs and enterprises using public, private or hybrid cloud in the UAE" },
-      isRelatedTo: [
-        { "@type": "Service", name: "Next-generation firewall", url: `${CANONICAL_SITE}/next-generation-firewall` },
-        { "@type": "Service", name: "Web application firewall", url: `${CANONICAL_SITE}/web-application-firewall-dubai` },
-        { "@type": "Service", name: "Azure cloud solutions", url: `${CANONICAL_SITE}/azure-cloud-solutions` },
-        { "@type": "Service", name: "Cloud migration", url: `${CANONICAL_SITE}/cloud-migration` },
-      ],
-      hasOfferCatalog: {
-        "@type": "OfferCatalog",
-        name: "Cloud firewall services",
-        itemListElement: OFFERS.map((name) => ({ "@type": "Offer", itemOffered: { "@type": "Service", name } })),
-      },
-    },
-    {
-      "@context": "https://schema.org",
       "@type": "BreadcrumbList",
       "@id": `${URL}#breadcrumb`,
       itemListElement: [
@@ -112,7 +50,6 @@ export const pageSeo: Pick<CyberSolutionPage, "seo" | "jsonLd"> = {
       "@context": "https://schema.org",
       "@type": "FAQPage",
       "@id": `${URL}#faq`,
-      isPartOf: { "@id": `${URL}#webpage` },
       mainEntity: [], // rebuilt from the visible FAQ by solutionJsonLd
     },
   ],

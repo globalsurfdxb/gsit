@@ -45,7 +45,7 @@ const page = async ({ params }: PageProps) => {
 
     return (
         <>
-            <ProductJsonLd data={data} brand="Fortinet" />
+            <ProductJsonLd data={data} />
             <Index data={data} />
         </>
     );

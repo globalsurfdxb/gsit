@@ -92,11 +92,7 @@ const blocks: Record<string, unknown>[] = [
     url: SCHEMA_URL,
     description:
       "GS IT provides managed IT services in Dubai and across the UAE, taking ownership of running your IT with 24/7 monitoring, managed security, Microsoft cloud, tested recovery and a dedicated vCIO, under one SLA and one fixed monthly fee.",
-    provider: {
-      "@type": "Organization",
-      name: "GS IT",
-      url: "https://www.gs-it.ae/",
-    },
+    provider: businessRef,
     areaServed: [
       { "@type": "City", name: "Dubai" },
       { "@type": "Country", name: "United Arab Emirates" },

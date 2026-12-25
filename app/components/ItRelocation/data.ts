@@ -1,8 +1,7 @@
 // Generated word for word from the design handoff (ai-41-ganesh-gsit-managed-it-handoff/pages/it-relocation.html).
 import type { ManagedItPage } from "@/app/components/ManagedIt/types";
-import { SITE, CANONICAL_SITE } from "@/app/components/common/site";
+import { CANONICAL_SITE } from "@/app/components/common/site";
 import { portfolioData, portfolioFormatted } from "@/app/components/common/data";
-import { businessRef } from "@/app/components/common/businessSchema";
 
 const IMG = "/assets/images/it-relocation";
 const ENG = "/assets/images/itamc/engineers";
@@ -14,12 +13,12 @@ const DESCRIPTION =
 const SHARE_TITLE = "Office IT Relocation in Dubai, Planned and Tested | GS IT";
 const SHARE_DESCRIPTION =
   "One GS IT engineering team surveys both sites, moves your servers, network and workstations after hours, and tests every system before your staff log in.";
-// One alt for the hero on every screen, the share image and the schema image
+// One alt for the hero on every screen and the share image
 const HERO_ALT = "Mover in a hi-vis vest pulling a shrink-wrapped server rack on a pallet jack through an office";
 const HERO = { src: `${IMG}/it-relocation-server-rack-move-hero.webp`, width: 1920, height: 792 };
 // Phones: right side of the hero, without the white fade on the left
 const HERO_MOBILE = { src: `${IMG}/it-relocation-server-rack-move-hero-mobile.webp`, width: 900, height: 1003 };
-// Share image and schema image: the mobile banner
+// Share image: the mobile banner
 const OG_IMAGE = HERO_MOBILE.src;
 const ROBOTS = "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1";
 
@@ -878,39 +877,6 @@ export const itRelocation: ManagedItPage = {
     },
   ],
   jsonLd: [
-    {
-      "@context": "https://schema.org",
-      "@type": "WebSite",
-      "@id": `${CANONICAL_SITE}/#website`,
-      url: `${CANONICAL_SITE}/`,
-      name: "GS IT",
-      inLanguage: "en-US",
-      publisher: businessRef,
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "WebPage",
-      "@id": `${PAGE_URL}#webpage`,
-      url: PAGE_URL,
-      name: "Office IT Relocation Services in Dubai | GS IT",
-      description:
-        "Office IT relocation services in Dubai. GS IT plans, moves, reconnects and tests your servers, network and workstations, with after-hours cutovers.",
-      inLanguage: "en-US",
-      isPartOf: { "@id": `${CANONICAL_SITE}/#website` },
-      publisher: businessRef,
-      about: { "@id": `${PAGE_URL}#service` },
-      mainEntity: { "@id": `${PAGE_URL}#service` },
-      breadcrumb: { "@id": `${PAGE_URL}#breadcrumb` },
-      primaryImageOfPage: {
-        "@type": "ImageObject",
-        "@id": `${PAGE_URL}#primaryimage`,
-        url: `${SITE}${OG_IMAGE}`,
-        contentUrl: `${SITE}${OG_IMAGE}`,
-        width: HERO_MOBILE.width,
-        height: HERO_MOBILE.height,
-        caption: HERO_ALT,
-      },
-    },
     // Hidden for now with every page's breadcrumb schema (schemaFilter)
     {
       "@context": "https://schema.org",
@@ -939,54 +905,8 @@ export const itRelocation: ManagedItPage = {
     },
     {
       "@context": "https://schema.org",
-      "@type": "Service",
-      "@id": `${PAGE_URL}#service`,
-      name: "Office IT Relocation Services in Dubai",
-      serviceType: [
-        "Office IT relocation",
-        "Server room relocation",
-        "Data center relocation",
-        "IT equipment transportation",
-        "IT decommissioning and secure disposal",
-      ],
-      description:
-        "GS IT plans, moves, reconnects and tests office servers, networks, workstations and phones across Dubai and the UAE, with after-hours cutovers and full documentation.",
-      url: PAGE_URL,
-      image: `${SITE}${OG_IMAGE}`,
-      mainEntityOfPage: { "@id": `${PAGE_URL}#webpage` },
-      provider: businessRef,
-      areaServed: [
-        { "@type": "City", name: "Dubai" },
-        { "@type": "Country", name: "United Arab Emirates" },
-      ],
-      isRelatedTo: [
-        {
-          "@type": "Service",
-          name: "IT AMC Services",
-          url: `${CANONICAL_SITE}/it-amc-dubai`,
-        },
-        {
-          "@type": "Service",
-          name: "Structured Cabling",
-          url: `${CANONICAL_SITE}/structured-cabling-company`,
-        },
-        {
-          "@type": "Service",
-          name: "On-Call IT Support",
-          url: `${CANONICAL_SITE}/oncall-it-support-dubai`,
-        },
-        {
-          "@type": "Service",
-          name: "Resident & On-Site Engineers",
-          url: `${CANONICAL_SITE}/resident-it-engineer-amc`,
-        },
-      ],
-    },
-    {
-      "@context": "https://schema.org",
       "@type": "FAQPage",
       "@id": `${PAGE_URL}#faq`,
-      isPartOf: { "@id": `${PAGE_URL}#webpage` },
       mainEntity: [], // filled from the visible FAQ
     },
   ],

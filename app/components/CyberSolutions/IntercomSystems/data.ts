@@ -2,7 +2,6 @@
 import type { CyberSolutionPage } from "../types";
 import { SITE, CANONICAL_SITE as LIVE } from "@/app/components/common/site";
 import { portfolioData, portfolioFormatted } from "@/app/components/common/data";
-import { BUSINESS_ID } from "@/app/components/common/businessSchema";
 import { CONTACTS, ROBOTS } from "../shared/it-infrastructure-shared";
 
 const FORM = "#intercom-enquiry";
@@ -728,39 +727,6 @@ export const intercomSystems: CyberSolutionPage = {
   // The WebPage and Service images are added by Index.tsx from the share image (the mobile banner), so they follow the banner.
   // The FAQPage questions are filled from the visible FAQ (solutionJsonLd).
   jsonLd: [
-    {
-      "@context": "https://schema.org",
-      "@type": "WebPage",
-      "@id": `${PAGE_URL}#webpage`,
-      url: PAGE_URL,
-      name: TITLE,
-      description: DESCRIPTION,
-      publisher: { "@id": BUSINESS_ID },
-      mainEntity: { "@id": `${PAGE_URL}#service` },
-      inLanguage: "en",
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "Service",
-      "@id": `${PAGE_URL}#service`,
-      name: "Intercom Systems in Dubai",
-      serviceType:
-        "Intercom System Design, Supply, Installation and Maintenance",
-      description:
-        "GS IT designs, supplies, installs and maintains audio and video intercom systems for offices, towers, villas and gates, with integration into existing building security systems.",
-      url: PAGE_URL,
-      provider: { "@id": BUSINESS_ID },
-      mainEntityOfPage: { "@id": `${PAGE_URL}#webpage` },
-      areaServed: [
-        { "@type": "City", name: "Dubai" },
-        { "@type": "Country", name: "United Arab Emirates" },
-      ],
-      alternateName: [
-        "Video Intercom Dubai",
-        "Office Intercom System Dubai",
-        "Intercom Installation Dubai",
-      ],
-    },
     {
       "@context": "https://schema.org",
       "@type": "BreadcrumbList",

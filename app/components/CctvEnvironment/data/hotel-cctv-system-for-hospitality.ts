@@ -1,23 +1,11 @@
 import type { EnvPageData } from "../types";
 import { CANONICAL_SITE } from "@/app/components/common/site";
-import { businessRef } from "@/app/components/common/businessSchema";
 
 // Schema IDs and URLs on the live domain
 const URL = `${CANONICAL_SITE}/hotel-cctv-system-for-hospitality`;
 const TITLE = "Hotel CCTV System in Dubai | Hospitality Security Cameras | GS IT";
 const DESCRIPTION =
   "Hotel CCTV installation in Dubai for lobbies, entrances, parking and shared areas, with SIRA-compliant design, AI analytics and 24/7 support.";
-const SERVICE_NAME = "Hotel and Hospitality CCTV Solutions in Dubai";
-const SERVICE_DESCRIPTION =
-  "Property survey and zone planning, hotel security camera supply and installation, AI analytics, control room and mobile monitoring, SIRA compliance and maintenance for hotels and resorts in Dubai.";
-const OFFERS = [
-  "Property Survey & Zone Plan",
-  "Total Coverage Systems",
-  "Dim-Light & Discreet Cameras",
-  "AI Analytics & Smart Search",
-  "Control Room & Mobile Monitoring",
-  "Maintenance & 24/7 Support",
-];
 
 // Generated from the CCTV handoff page hotel-cctv-system-for-hospitality.html
 export const data: EnvPageData = {
@@ -37,82 +25,15 @@ export const data: EnvPageData = {
     crumb: "Hotel CCTV",
   },
   // Schema from the SEO handoff, each block printed as its own script by the page.
-  // The ProfessionalService block is printed site-wide by the shared layout (common/BusinessJsonLd.tsx); these point at it with businessRef.
-  // The Service image and primaryImageOfPage are set from the banner, and the FAQPage questions from the visible FAQ (envPageJsonLd in ../seo.ts).
+  // The FAQPage questions follow the visible FAQ (envPageJsonLd in ../seo.ts).
   jsonLd: [
-    {
-      "@context": "https://schema.org",
-      "@type": "WebPage",
-      "@id": `${URL}#webpage`,
-      url: URL,
-      name: TITLE,
-      description: DESCRIPTION,
-      inLanguage: "en",
-      isPartOf: { "@type": "WebSite", name: "GS IT", url: `${CANONICAL_SITE}/` },
-      publisher: businessRef,
-      about: { "@id": `${URL}#service` },
-      mainEntity: { "@id": `${URL}#service` },
-      breadcrumb: { "@id": `${URL}#breadcrumb` },
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "Service",
-      "@id": `${URL}#service`,
-      name: SERVICE_NAME,
-      serviceType: "Hotel CCTV installation",
-      description: SERVICE_DESCRIPTION,
-      url: URL,
-      mainEntityOfPage: { "@id": `${URL}#webpage` },
-      provider: businessRef,
-      areaServed: [
-        { "@type": "City", name: "Dubai" },
-        { "@type": "Country", name: "United Arab Emirates" },
-      ],
-      audience: { "@type": "BusinessAudience", name: "Hotels and resorts in Dubai" },
-      isRelatedTo: [
-        { "@type": "Service", name: "CCTV Solutions and Installation in Dubai", url: `${CANONICAL_SITE}/cctv-solutions` },
-        { "@type": "Service", name: "CCTV AMC services", url: `${CANONICAL_SITE}/cctv-amc-services-dubai` },
-        { "@type": "Service", name: "Access control systems", url: `${CANONICAL_SITE}/access-control-systems` },
-      ],
-      hasOfferCatalog: {
-        "@type": "OfferCatalog",
-        name: "Hotel CCTV services",
-        itemListElement: OFFERS.map((name) => ({ "@type": "Offer", itemOffered: { "@type": "Service", name } })),
-      },
-    },
     {
       "@context": "https://schema.org",
       "@type": "FAQPage",
       "@id": `${URL}#faq`,
       url: URL,
-      isPartOf: { "@id": `${URL}#webpage` },
     },
   ],
-
-  service: {
-    name: SERVICE_NAME,
-    serviceType: "Hotel CCTV installation",
-    description: SERVICE_DESCRIPTION,
-    audience: {
-      type: "BusinessAudience",
-      name: "Hotels and resorts in Dubai",
-    },
-    related: [
-      {
-        name: "CCTV Solutions and Installation in Dubai",
-        url: "/cctv-solutions",
-      },
-      {
-        name: "CCTV AMC services",
-        url: "/cctv-amc-services-dubai",
-      },
-      {
-        name: "Access control systems",
-        url: "/access-control-systems",
-      },
-    ],
-    offers: OFFERS,
-  },
   bannerOverlayHideFrom: 1450, // no fade over the banner photo from 1400px up
   banner: {
     crumbs: [

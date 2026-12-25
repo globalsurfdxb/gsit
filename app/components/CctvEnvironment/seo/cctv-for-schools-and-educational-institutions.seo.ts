@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import { SITE, CANONICAL_SITE, canonicalUrl, siteRobots } from "@/app/components/common/site";
-import { businessRef } from "@/app/components/common/businessSchema";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
 import { withVisibleFaq } from "@/app/components/common/faqSchema";
 import { data } from "../data/cctv-for-schools-and-educational-institutions";
@@ -50,26 +49,9 @@ export const schoolsCctvMetadata: Metadata = {
   },
 };
 
-// The ProfessionalService block is printed site-wide by the shared layout (common/BusinessJsonLd.tsx); these point at it
-// with businessRef. The handoff's WebPage names its WebSite inline (no #website @id), so this page has no WebSite block.
 // The FAQPage questions follow the visible FAQ. BreadcrumbList is kept and hidden site-wide by schemaFilter.
-// The Service's "Access control systems" item keeps the sheet's /elv-company-in-dubai, as on the residential page.
 const blocks = withVisibleFaq(
   [
-    {
-      "@context": "https://schema.org",
-      "@type": "WebPage",
-      "@id": `${URL}#webpage`,
-      url: URL,
-      name: TITLE,
-      description: DESCRIPTION,
-      inLanguage: "en",
-      isPartOf: { "@type": "WebSite", name: "GS IT", url: `${CANONICAL_SITE}/` },
-      publisher: businessRef,
-      about: { "@id": `${URL}#service` },
-      breadcrumb: { "@id": `${URL}#breadcrumb` },
-      primaryImageOfPage: { "@type": "ImageObject", url: IMAGE.url, width: IMAGE.width, height: IMAGE.height },
-    },
     {
       "@context": "https://schema.org",
       "@type": "BreadcrumbList",
@@ -79,37 +61,6 @@ const blocks = withVisibleFaq(
         { "@type": "ListItem", position: 2, name: "CCTV Solutions", item: `${CANONICAL_SITE}/cctv-solutions` },
         { "@type": "ListItem", position: 3, name: CRUMB, item: URL },
       ],
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "Service",
-      "@id": `${URL}#service`,
-      name: "CCTV for Educational Institutions in Dubai",
-      serviceType: "School and campus CCTV installation",
-      description:
-        "Campus survey, SIRA-compliant design and installation, classroom, corridor, gate and boundary cameras, AI alerts, encrypted storage, access control and PA integration, and maintenance for nurseries, schools, colleges, universities and training centers in Dubai.",
-      url: URL,
-      image: IMAGE.url,
-      provider: businessRef,
-      areaServed: { "@type": "City", name: "Dubai", containedInPlace: { "@type": "Country", name: "United Arab Emirates" } },
-      audience: { "@type": "EducationalAudience", name: "Schools, nurseries, colleges and universities in Dubai" },
-      isRelatedTo: [
-        { "@type": "Service", name: "CCTV Solutions and Installation in Dubai", url: canonicalUrl("/cctv-solutions") },
-        { "@type": "Service", name: "CCTV AMC services", url: canonicalUrl("/cctv-amc-services-dubai") },
-        { "@type": "Service", name: "Access control systems", url: canonicalUrl("/elv-company-in-dubai") },
-      ],
-      hasOfferCatalog: {
-        "@type": "OfferCatalog",
-        name: `${CRUMB} services`,
-        itemListElement: [
-          "Campus Survey & SIRA-Compliant Design",
-          "Classroom, Corridor & Hall Cameras",
-          "Gate, Grounds & Boundary Security",
-          "AI Alerts & Multi-Camera Dashboard",
-          "Secure Storage & Encrypted Access",
-          "Access Control & PA Integration",
-        ].map((name) => ({ "@type": "Offer", itemOffered: { "@type": "Service", name } })),
-      },
     },
     { "@context": "https://schema.org", "@type": "FAQPage", "@id": `${URL}#faq` },
   ],

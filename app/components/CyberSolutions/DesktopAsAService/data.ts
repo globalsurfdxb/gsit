@@ -1,7 +1,6 @@
 // Generated word for word from the design handoff (gsit-desktop-as-a-service/desktop-as-a-service.html).
 import type { CyberSolutionPage } from "../types";
-import { SITE, CANONICAL_SITE } from "@/app/components/common/site";
-import { businessRef } from "@/app/components/common/businessSchema";
+import { CANONICAL_SITE } from "@/app/components/common/site";
 import { contactData, portfolioData } from "@/app/components/common/data";
 import { CONTACTS, ROBOTS } from "../shared/it-infrastructure-shared";
 
@@ -14,9 +13,6 @@ const OG_TITLE = "Desktop as a Service in Dubai | GS IT";
 const DESCRIPTION =
   "Desktop as a service in Dubai and across the UAE. GS IT plans, deploys and manages secure cloud desktops your staff can open from any device.";
 const OG_DESCRIPTION = "Secure cloud desktops your staff can open from any device, planned and managed by GS IT across the UAE.";
-// Share image: the page's own daas-og.jpg, as in the handoff (user's choice over the mobile banner, 2026-12-22)
-const OG_IMAGE = `${SITE}${IMG}/daas-og.jpg`;
-const OG_CAPTION = "A laptop, monitor and tablet on an office desk, each showing the same cloud desktop";
 
 export const desktopAsAService: CyberSolutionPage = {
   slug: SLUG,
@@ -385,54 +381,6 @@ export const desktopAsAService: CyberSolutionPage = {
   jsonLd: [
     {
       "@context": "https://schema.org",
-      "@type": "WebPage",
-      "@id": `${PAGE}#webpage`,
-      url: PAGE,
-      name: TITLE,
-      description: DESCRIPTION,
-      inLanguage: "en-US",
-      isPartOf: { "@id": `${CANONICAL_SITE}/#website` },
-      publisher: businessRef,
-      about: { "@id": `${PAGE}#service` },
-      mainEntity: { "@id": `${PAGE}#service` },
-      breadcrumb: { "@id": `${PAGE}#breadcrumb` },
-      primaryImageOfPage: {
-        "@type": "ImageObject",
-        "@id": `${PAGE}#primaryimage`,
-        url: OG_IMAGE,
-        contentUrl: OG_IMAGE,
-        width: 1200,
-        height: 630,
-        caption: OG_CAPTION,
-      },
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "Service",
-      "@id": `${PAGE}#service`,
-      name: "Desktop as a Service in Dubai",
-      serviceType: ["Desktop as a Service (DaaS)", "Managed virtual desktops", "Cloud desktops"],
-      description: "GS IT plans, deploys and manages secure cloud desktops that businesses across Dubai and the UAE can open from any device.",
-      url: PAGE,
-      image: { "@id": `${PAGE}#primaryimage` },
-      mainEntityOfPage: { "@id": `${PAGE}#webpage` },
-      provider: businessRef,
-      areaServed: [
-        { "@type": "City", name: "Dubai" },
-        { "@type": "Country", name: "United Arab Emirates" },
-      ],
-      hasOfferCatalog: {
-        "@type": "OfferCatalog",
-        name: "Desktop as a Service Delivery Models",
-        itemListElement: [
-          ["Shared Desktops", "Several users work on one cloud server, and each person's settings load at sign-in. Servers can switch off after hours to save cost."],
-          ["Dedicated Cloud PCs", "Each person keeps a personal cloud PC with their own apps and settings. A fixed monthly price per user keeps budgets predictable."],
-          ["Published Apps", "Users open one business application from their device without a full desktop. This suits older software that must run from one central place."],
-        ].map(([name, description]) => ({ "@type": "Offer", itemOffered: { "@type": "Service", name, description } })),
-      },
-    },
-    {
-      "@context": "https://schema.org",
       "@type": "BreadcrumbList",
       "@id": `${PAGE}#breadcrumb`,
       itemListElement: [
@@ -447,7 +395,6 @@ export const desktopAsAService: CyberSolutionPage = {
       "@id": `${PAGE}#faq`,
       url: PAGE,
       inLanguage: "en-US",
-      mainEntityOfPage: { "@id": `${PAGE}#webpage` },
       mainEntity: [], // rebuilt from the visible FAQ by solutionJsonLd
     },
   ],

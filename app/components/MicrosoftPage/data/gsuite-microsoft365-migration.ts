@@ -1,16 +1,6 @@
 import { portfolioData, portfolioFormatted } from "@/app/components/common/data";
 // Generated from the Microsoft pages handoff (a131-gsit-microsoft-pages), word for word.
 import type { MicrosoftPageData } from "../types";
-import { SITE, CANONICAL_SITE } from "@/app/components/common/site";
-import { businessRef } from "@/app/components/common/businessSchema";
-
-const URL = `${CANONICAL_SITE}/gsuite-microsoft365-migration`;
-// Schema image: the page's mobile banner (980 × 817, read from the file)
-const IMAGE = `${SITE}/assets/images/microsoft/microsoft-migration-mob-banner.jpeg`;
-const offer = (name: string, description: string) => ({
-  "@type": "Offer",
-  itemOffered: { "@type": "Service", name, description }
-});
 
 export const page: MicrosoftPageData = {
   slug: "gsuite-microsoft365-migration",
@@ -27,68 +17,7 @@ export const page: MicrosoftPageData = {
     imageAlt: "IT engineer moving files and folders between two monitors during a migration"
   },
   // Schema from the SEO handoff (IDs on the live domain); the FAQPage questions follow the visible FAQ.
-  // The ProfessionalService block is printed site-wide by the shared layout (common/BusinessJsonLd.tsx); these point at it with businessRef.
-  // The handoff has no WebSite block; its WebPage refers to #website, so the WebSite block from /onedrive-sharepoint-file-migration is added.
   jsonLd: [
-    {
-      "@context": "https://schema.org",
-      "@type": "WebSite",
-      "@id": `${CANONICAL_SITE}/#website`,
-      url: `${CANONICAL_SITE}/`,
-      name: "GS IT",
-      inLanguage: "en-US",
-      publisher: businessRef
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "WebPage",
-      "@id": `${URL}#webpage`,
-      url: URL,
-      name: "Google Workspace to Microsoft 365 Migration Dubai | GS IT",
-      description: "Google Workspace (G Suite) to Microsoft 365 migration in Dubai: Gmail, calendars, contacts and Google Drive, moved by GS IT outside working hours.",
-      inLanguage: "en-US",
-      isPartOf: { "@id": `${CANONICAL_SITE}/#website` },
-      publisher: businessRef,
-      about: { "@id": `${URL}#service` },
-      mainEntity: { "@id": `${URL}#service` },
-      breadcrumb: { "@id": `${URL}#breadcrumb` },
-      // The page's mobile banner, at its real size
-      primaryImageOfPage: {
-        "@type": "ImageObject",
-        "@id": `${URL}#primaryimage`,
-        url: IMAGE,
-        contentUrl: IMAGE,
-        width: 980,
-        height: 817,
-        caption: "IT engineer moving files and folders between two monitors during a migration"
-      }
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "Service",
-      "@id": `${URL}#service`,
-      name: "Google Workspace to Microsoft 365 Migration in Dubai",
-      serviceType: "Google Workspace to Microsoft 365 migration",
-      url: URL,
-      description: "Google Workspace (G Suite) to Microsoft 365 migration in Dubai: Gmail, calendars, contacts and Google Drive, moved by GS IT outside working hours.",
-      image: IMAGE,
-      mainEntityOfPage: { "@id": `${URL}#webpage` },
-      provider: businessRef,
-      areaServed: [
-        { "@type": "City", name: "Dubai" },
-        { "@type": "Country", name: "United Arab Emirates" }
-      ],
-      hasOfferCatalog: {
-        "@type": "OfferCatalog",
-        name: "What moves from Google Workspace to Microsoft 365",
-        itemListElement: [
-          offer("Gmail to Outlook", "Email, labels and attachments move to Exchange Online mailboxes."),
-          offer("Google Drive to OneDrive", "Each user's Drive moves to their OneDrive."),
-          offer("Shared drives to SharePoint", "Shared drives become SharePoint sites or Teams, so teams keep one place for their files."),
-          offer("What we rebuild instead", "Google Groups, shared and resource calendars and out-of-office settings are set up as their Microsoft 365 equivalents.")
-        ]
-      }
-    },
     {
       "@context": "https://schema.org",
       "@type": "FAQPage"
@@ -122,7 +51,7 @@ export const page: MicrosoftPageData = {
           item: "https://www.gs-it.ae/gsuite-microsoft365-migration"
         }
       ]
-    }
+    },
   ],
   heroPhoto: true, // full-width photo banner (was a framed illustration)
   heroOverlay: true, // white fade on the left, behind the copy

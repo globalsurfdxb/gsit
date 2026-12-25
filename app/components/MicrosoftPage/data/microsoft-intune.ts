@@ -1,12 +1,6 @@
 import { portfolioData, portfolioFormatted } from "@/app/components/common/data";
 // Generated from the Microsoft pages handoff (a131-gsit-microsoft-pages), word for word.
 import type { MicrosoftPageData } from "../types";
-import { SITE, CANONICAL_SITE } from "@/app/components/common/site";
-import { businessRef } from "@/app/components/common/businessSchema";
-
-// og:url and schema IDs on the live domain; images stay on SITE, where the files are served
-const URL = `${CANONICAL_SITE}/microsoft-intune`;
-const IMAGE = `${SITE}/assets/images/microsoft/microsoft-intune-mob-banner.jpeg`;
 
 export const page: MicrosoftPageData = {
   slug: "microsoft-intune",
@@ -23,45 +17,6 @@ export const page: MicrosoftPageData = {
     imageAlt: "IT admin setting up a laptop, tablet and phone at a desk"
   },
   jsonLd: [
-    // From the SEO handoff. Its Organization item is the site-wide business entity (printed by the shared layout),
-    // so it is left out here and referenced with businessRef.
-    {
-      "@context": "https://schema.org",
-      "@graph": [
-        {
-          "@type": "WebPage",
-          "@id": `${URL}#webpage`,
-          name: "Microsoft Intune in Dubai",
-          url: URL,
-          description: "Microsoft Intune device management, licensing, implementation and support in Dubai.",
-          image: IMAGE,
-          publisher: businessRef,
-          mainEntity: { "@id": `${URL}#service` }
-        },
-        {
-          "@type": "Service",
-          "@id": `${URL}#service`,
-          name: "Microsoft Intune Solutions",
-          serviceType: "Microsoft Intune Implementation and Device Management",
-          description: "Microsoft Intune licensing, implementation and support for endpoint management, device enrollment, application management and security policies.",
-          url: URL,
-          image: IMAGE,
-          provider: businessRef,
-          areaServed: { "@type": "Country", name: "United Arab Emirates" },
-          mainEntityOfPage: { "@id": `${URL}#webpage` }
-        },
-        {
-          "@type": "Product",
-          "@id": `${URL}#product`,
-          name: "Microsoft Intune",
-          brand: { "@type": "Brand", name: "Microsoft" },
-          category: "Endpoint Management Software",
-          description: "Cloud-based device and application management for businesses.",
-          url: URL,
-          image: IMAGE
-        }
-      ]
-    },
     {
       "@context": "https://schema.org",
       "@type": "FAQPage"
@@ -89,7 +44,7 @@ export const page: MicrosoftPageData = {
           item: "https://www.gs-it.ae/microsoft-intune"
         }
       ]
-    }
+    },
   ],
   heroPhoto: true, // full-width photo banner (was a framed product shot)
   heroOverlay: true, // white fade on the left, behind the copy

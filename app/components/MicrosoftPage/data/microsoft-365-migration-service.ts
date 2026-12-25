@@ -1,14 +1,9 @@
 import { portfolioData, portfolioFormatted } from "@/app/components/common/data";
 // Generated from the Microsoft pages handoff (a131-gsit-microsoft-pages), word for word.
 import type { MicrosoftPageData } from "../types";
-import { SITE, CANONICAL_SITE } from "@/app/components/common/site";
-import { businessRef } from "@/app/components/common/businessSchema";
+import { CANONICAL_SITE } from "@/app/components/common/site";
 
 const URL = `${CANONICAL_SITE}/microsoft-365-migration-service`;
-const offer = (name: string, description: string, path: string) => ({
-  "@type": "Offer",
-  itemOffered: { "@type": "Service", name, description, url: `${CANONICAL_SITE}${path}` }
-});
 
 export const page: MicrosoftPageData = {
   slug: "microsoft-365-migration-service",
@@ -28,91 +23,7 @@ export const page: MicrosoftPageData = {
       "IT engineer moving files and folders between two monitors during a migration",
   },
   // Schema from the SEO handoff, printed by app/(user)/microsoft-365-migration-service/page.tsx (IDs on the live domain).
-  // The ProfessionalService block is printed site-wide by the shared layout (common/BusinessJsonLd.tsx); these point at it with businessRef.
   jsonLd: [
-    {
-      "@context": "https://schema.org",
-      "@type": "WebPage",
-      "@id": `${URL}#webpage`,
-      url: URL,
-      name: "Microsoft 365 Migration Services in Dubai, UAE | GS IT",
-      description:
-        "Microsoft 365 migration in Dubai from Google Workspace, Exchange, file servers or another tenant. Planned, tested, switched and supported by GS IT.",
-      inLanguage: "en-US",
-      isPartOf: {
-        "@type": "WebSite",
-        "@id": `${CANONICAL_SITE}/#website`,
-        url: `${CANONICAL_SITE}/`,
-        name: "GS IT",
-        publisher: businessRef,
-      },
-      about: { "@id": `${URL}#service` },
-      breadcrumb: { "@id": `${URL}#breadcrumb` },
-      publisher: businessRef,
-      primaryImageOfPage: {
-        "@type": "ImageObject",
-        url: `${SITE}/assets/images/microsoft/microsoft-365-migration-service-hero.svg`,
-        caption:
-          "Your current system to Microsoft 365: Email, Calendars, Contacts, Files, Permissions, Teams",
-      },
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "Service",
-      "@id": `${URL}#service`,
-      name: "Microsoft 365 Migration Services in Dubai",
-      serviceType: "Microsoft 365 migration",
-      url: URL,
-      description:
-        "GS IT moves businesses onto Microsoft 365 from Google Workspace, on-premises Exchange, file servers and other Microsoft 365 tenants. We copy your data in the background, switch over outside working hours, and stay on to support your users after the move.",
-      provider: businessRef,
-      areaServed: [
-        { "@type": "City", name: "Dubai" },
-        { "@type": "Country", name: "United Arab Emirates" },
-      ],
-      audience: {
-        "@type": "BusinessAudience",
-        audienceType:
-          "Businesses moving email, files and tenants to Microsoft 365",
-      },
-      image: `${SITE}/assets/images/microsoft/microsoft-365-migration-service-hero.svg`,
-      hasOfferCatalog: {
-        "@type": "OfferCatalog",
-        name: "Choose Your Migration by Where You Are Moving From",
-        itemListElement: [
-          offer(
-            "Google Workspace migration",
-            "Gmail, calendars, contacts and Google Drive to Microsoft 365.",
-            "/gsuite-microsoft365-migration",
-          ),
-          offer(
-            "Exchange Online migration",
-            "On-premises Exchange Server mailboxes to Exchange Online.",
-            "/migrate-to-exchange",
-          ),
-          offer(
-            "Public folder migration",
-            "Exchange public folders to Exchange Online or Microsoft 365 Groups.",
-            "/office-365-public-folder-migration",
-          ),
-          offer(
-            "File server to SharePoint and OneDrive",
-            "File shares, Box, Dropbox and Google Drive to SharePoint and OneDrive.",
-            "/onedrive-sharepoint-file-migration",
-          ),
-          offer(
-            "Tenant-to-tenant migration",
-            "Mailboxes, OneDrive, Teams and domains between Microsoft 365 tenants.",
-            "/tenant-to-tenant-migration-services",
-          ),
-          offer(
-            "Servers to Azure",
-            "Servers and applications moved to Microsoft Azure.",
-            "/cloud-migration",
-          ),
-        ],
-      },
-    },
     {
       "@context": "https://schema.org",
       "@type": "BreadcrumbList",

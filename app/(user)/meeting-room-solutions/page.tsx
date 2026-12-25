@@ -26,24 +26,7 @@ export async function generateMetadata(): Promise<Metadata> {
 }
 
 const page = async () => {
-    const img = await bannerShareImage(bannerData);
     const jsonLd = [
-        seo.structuredData.webSite,
-        {
-            ...seo.structuredData.webPage,
-            ...(img && {
-                primaryImageOfPage: {
-                    "@type": "ImageObject",
-                    "@id": `${seo.url}#primaryimage`,
-                    url: img.url,
-                    contentUrl: img.url,
-                    width: img.width,
-                    height: img.height,
-                    caption: img.alt,
-                },
-            }),
-        },
-        seo.structuredData.service,
         seo.structuredData.breadcrumb,
         {
             // Questions and answers come from the visible FAQ, so the two always match

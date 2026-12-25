@@ -10,30 +10,16 @@ import ReviewsSection from "../sections/ReviewsSection";
 import BlocksSection from "../sections/BlocksSection";
 import FaqBlock from "../sections/FaqBlock";
 import Enquiry from "../sections/Enquiry";
-import { bannerShareImage } from "@/app/components/common/bannerShareImage";
 import { aiApplicationSecurity as page } from "./data";
 
-// The banner images and alt, for the share image (og:image, twitter:image) and the schema images
+// The banner images and alt, for the share image (og:image, twitter:image)
 export const heroBanner = { mobbanner: page.hero.mobbanner, backgroundImage: page.hero.image.src, backgroundImageAlt: page.hero.image.alt };
 
-// The handoff schema with the share image as the WebPage and Service image, so it follows the banner
-const pageWithShareImage = async () => {
-  const img = await bannerShareImage(heroBanner);
-  if (!img) return page;
-  return {
-    ...page,
-    jsonLd: page.jsonLd.map((b) => {
-      if (b["@type"] === "WebPage") return { ...b, primaryImageOfPage: { "@type": "ImageObject", url: img.url, width: img.width, height: img.height } };
-      if (b["@type"] === "Service") return { ...b, image: img.url };
-      return b;
-    }),
-  };
-};
 
 // Sections in the order of data.ts: section(page, i, type) reads entry i and checks its type
 const Index = async () => (
   <>
-    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: solutionJsonLd(await pageWithShareImage()) }} />
+    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: solutionJsonLd(page) }} />
     <Hero page={page} />
     <LogosSection s={section(page, 0, "logos")} />
     <ChoicesSection s={section(page, 1, "choices")} /> {/* #ai-what */}

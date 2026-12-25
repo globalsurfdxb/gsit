@@ -303,34 +303,6 @@ export const microsoftTeamsDirectRouting: CyberSolutionPage = {
   jsonLd: [
     {
       "@context": "https://schema.org",
-      "@type": "Organization",
-      "@id": `${SITE}/#organization`,
-      name: "GS IT",
-      legalName: "Global Surf IT Infrastructure",
-      url: `${SITE}/`,
-      telephone: contactData.phoneTel,
-      email: contactData.email,
-      address: {
-        "@type": "PostalAddress",
-        streetAddress: "SIT Tower, Dubai Silicon Oasis, P.O. Box 13653",
-        addressLocality: "Dubai",
-        addressCountry: "AE",
-      },
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "Service",
-      "@id": `${SITE}/${SLUG}#service`,
-      name: "Microsoft Teams Direct Routing in Dubai",
-      serviceType: "Microsoft Teams Direct Routing and SBC deployment",
-      alternateName: ["Teams Direct Routing UAE", "Microsoft Teams SBC Integration Dubai", "Teams Phone System Dubai"],
-      url: `${SITE}/${SLUG}`,
-      description: "Microsoft Teams Direct Routing over e& and du SIP trunks through Microsoft-certified SBCs (AudioCodes, Ribbon, Oracle), including PBX integration, number porting, migration planning and ongoing support.",
-      areaServed: { "@type": "Country", name: "United Arab Emirates" },
-      provider: { "@id": `${SITE}/#organization` },
-    },
-    {
-      "@context": "https://schema.org",
       "@type": "BreadcrumbList",
       itemListElement: [
         { "@type": "ListItem", position: 1, name: "Home", item: `${SITE}/` },

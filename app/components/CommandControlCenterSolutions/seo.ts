@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import { canonicalUrl, siteRobots } from "@/app/components/common/site";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
-import { businessRef } from "@/app/components/common/businessSchema";
 import { faqQuestions } from "@/app/components/common/faqSchema";
 import { bannerShareImage } from "@/app/components/common/bannerShareImage";
 import { data, faqItems } from "./data";
@@ -45,26 +44,10 @@ export async function commandControlCenterMetadata(): Promise<Metadata> {
   };
 }
 
-// The design's Service and FAQPage blocks. The design's inline provider (name, address, phone) is replaced by a
-// reference to the ProfessionalService block the shared layout prints on every page (common/BusinessJsonLd.tsx).
-// The FAQPage questions and answers come from the visible FAQ.
+// FAQPage, its questions and answers from the visible FAQ. The ProfessionalService block is printed on every
+// page by the shared layout (common/BusinessJsonLd.tsx).
 export async function commandControlCenterJsonLd() {
-  const image = await bannerShareImage(data.bannerData);
   const blocks = [
-    {
-      "@context": "https://schema.org",
-      "@type": "Service",
-      "@id": `${URL}#service`,
-      name: "Command and Control Center Solutions",
-      serviceType: "Command and control center design, installation and support",
-      url: URL,
-      image: image?.url,
-      provider: businessRef,
-      areaServed: [
-        { "@type": "City", name: "Dubai" },
-        { "@type": "Country", name: "United Arab Emirates" },
-      ],
-    },
     {
       "@context": "https://schema.org",
       "@type": "FAQPage",

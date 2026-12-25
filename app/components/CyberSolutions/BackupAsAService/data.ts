@@ -3,8 +3,6 @@
 import type { CyberSolutionPage } from "../types";
 import { SITE } from "@/app/components/common/site";
 import { contactData, portfolioData } from "@/app/components/common/data";
-
-import { BUSINESS_ID } from "@/app/components/common/businessSchema";
 const IMG = "/assets/images/backup-as-a-service";
 const URL = `${SITE}/backup-as-a-service`;
 const TITLE = "Backup as a Service in Dubai | Managed BaaS Provider | GS IT";
@@ -487,28 +485,6 @@ export const backupAsAService: CyberSolutionPage = {
   jsonLd: [
     {
       "@context": "https://schema.org",
-      "@type": "WebPage",
-      "@id": `${URL}#webpage`,
-      url: URL,
-      name: TITLE,
-      description: DESCRIPTION,
-      inLanguage: "en",
-      isPartOf: { "@type": "WebSite", "@id": `${SITE}/#website`, url: `${SITE}/`, name: "GS IT", publisher: { "@id": BUSINESS_ID } },
-      publisher: { "@id": BUSINESS_ID },
-      about: { "@id": `${URL}#service` },
-      breadcrumb: { "@id": `${URL}#breadcrumb` },
-      mainEntity: { "@id": `${URL}#service` },
-      primaryImageOfPage: {
-        "@type": "ImageObject",
-        "@id": `${URL}#primaryimage`,
-        url: `${SITE}${IMG}/backup-as-a-service-og.jpg`,
-        width: 1200,
-        height: 630,
-        caption: HERO_ALT,
-      },
-    },
-    {
-      "@context": "https://schema.org",
       "@type": "BreadcrumbList",
       "@id": `${URL}#breadcrumb`,
       itemListElement: [
@@ -518,43 +494,10 @@ export const backupAsAService: CyberSolutionPage = {
       ],
     },
     {
-      "@context": "https://schema.org",
-      "@type": "Service",
-      "@id": `${URL}#service`,
-      name: "Managed Backup as a Service (BaaS) in Dubai",
-      serviceType: "Backup as a Service",
-      description:
-        "Managed backup operations, monitoring and reporting, retention management, file and application restore with agreed RTO and RPO targets, immutable ransomware-resistant storage and backup across cloud and on-premises environments for businesses in Dubai and the UAE.",
-      url: URL,
-      image: `${SITE}${IMG}/backup-as-a-service-og.jpg`,
-      mainEntityOfPage: { "@id": `${URL}#webpage` },
-      provider: { "@id": BUSINESS_ID },
-      areaServed: { "@type": "City", name: "Dubai", containedInPlace: { "@type": "Country", name: "United Arab Emirates" } },
-      audience: { "@type": "BusinessAudience", name: "Businesses in Dubai and the UAE" },
-      isRelatedTo: [
-        { "@type": "Service", name: "Business continuity and disaster recovery", url: `${SITE}/business-continuity-disaster-recovery-dubai` },
-        { "@type": "Service", name: "Data loss prevention (DLP)", url: `${SITE}/dlp-solutions` },
-        { "@type": "Service", name: "Device and data encryption", url: `${SITE}/device-encryption` },
-      ],
-      hasOfferCatalog: {
-        "@type": "OfferCatalog",
-        name: "Managed Backup as a Service",
-        itemListElement: [
-          "Managed Backup Operations",
-          "Backup Monitoring & Reporting",
-          "Backup Policy & Retention Management",
-          "Data Restore & Recovery Services",
-          "Ransomware-Protected Backup",
-          "Multi-Environment Backup",
-        ].map((name) => ({ "@type": "Offer", itemOffered: { "@type": "Service", name } })),
-      },
-    },
-    {
       // mainEntity is rebuilt from the visible FAQ by solutionJsonLd, so the two always match
       "@context": "https://schema.org",
       "@type": "FAQPage",
       "@id": `${URL}#faq`,
-      isPartOf: { "@id": `${URL}#webpage` },
       mainEntity: [],
     },
   ],

@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import { contactData } from "@/app/components/common/data";
 import { SITE, canonicalUrl, siteRobots } from "@/app/components/common/site";
 import type { AvPartnerData } from "./types";
 
@@ -31,40 +30,10 @@ export const avPartnerMetadata = (data: AvPartnerData): Metadata => {
   };
 };
 
-// Organization, WebPage, FAQPage and BreadcrumbList (Home / <Brand> Partner Dubai)
+// FAQPage and BreadcrumbList (Home / <Brand> Partner Dubai); brand is no longer used
 export const avPartnerJsonLd = (data: AvPartnerData, brand: string, crumb: string) => {
   const url = `${SITE}/${data.slug}`;
-  const orgId = `${SITE}/#organization`;
   return [
-    {
-      "@context": "https://schema.org",
-      "@type": "Organization",
-      "@id": orgId,
-      name: "GS IT",
-      legalName: "Global Surf IT Infrastructure",
-      url: SITE,
-      telephone: contactData.phone,
-      email: contactData.email,
-      address: {
-        "@type": "PostalAddress",
-        streetAddress: "SIT Tower, Dubai Silicon Oasis",
-        postOfficeBoxNumber: "13653",
-        addressLocality: "Dubai",
-        addressCountry: "AE",
-      },
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "WebPage",
-      "@id": `${url}#webpage`,
-      url,
-      name: data.seo.title,
-      description: data.seo.description,
-      inLanguage: "en-AE",
-      about: { "@type": "Brand", name: brand },
-      publisher: { "@id": orgId },
-      primaryImageOfPage: `${SITE}${data.seo.image}`,
-    },
     {
       "@context": "https://schema.org",
       "@type": "FAQPage",

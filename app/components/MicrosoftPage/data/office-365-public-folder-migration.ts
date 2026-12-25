@@ -2,7 +2,6 @@ import { portfolioData, portfolioFormatted } from "@/app/components/common/data"
 // Generated from the Microsoft pages handoff (a131-gsit-microsoft-pages), word for word.
 import type { MicrosoftPageData } from "../types";
 import { CANONICAL_SITE } from "@/app/components/common/site";
-import { businessRef } from "@/app/components/common/businessSchema";
 
 // Schema IDs and URLs on the live domain
 const URL = `${CANONICAL_SITE}/office-365-public-folder-migration`;
@@ -25,88 +24,7 @@ export const page: MicrosoftPageData = {
       "Microsoft 365 app icons for Outlook, Teams, OneDrive, Word, Excel and PowerPoint around the Microsoft 365 logo",
   },
   // Schema from the SEO handoff, each block printed as its own script by app/(user)/office-365-public-folder-migration/page.tsx.
-  // The ProfessionalService block is printed site-wide by the shared layout (common/BusinessJsonLd.tsx); these point at it with businessRef.
-  // The Service image and primaryImageOfPage are set from the banner in page.tsx.
   jsonLd: [
-    {
-      "@context": "https://schema.org",
-      "@type": "Service",
-      "@id": `${URL}#service`,
-      name: "Public Folder Migration to Microsoft 365 in Dubai",
-      serviceType: "Public folder migration to Microsoft 365",
-      category: "Microsoft 365 migration",
-      url: URL,
-      description:
-        "Exchange public folder migration in Dubai to Exchange Online public folders or Microsoft 365 Groups. GS IT cleans up the folder tree first, keeps permissions and plans the final switch outside working hours.",
-      provider: businessRef,
-      areaServed: [
-        { "@type": "City", name: "Dubai" },
-        { "@type": "Country", name: "United Arab Emirates" },
-      ],
-      audience: {
-        "@type": "BusinessAudience",
-        audienceType: "UAE businesses moving public folders from on-premises Exchange to Microsoft 365",
-      },
-      hasOfferCatalog: {
-        "@type": "OfferCatalog",
-        name: "Public Folder Migration Options",
-        itemListElement: [
-          {
-            "@type": "Offer",
-            itemOffered: {
-              "@type": "Service",
-              name: "Exchange Online public folders",
-              description:
-                "The folder tree, content and permissions move as they are, from Exchange 2013, 2016, 2019 or legacy Exchange 2010.",
-            },
-          },
-          {
-            "@type": "Offer",
-            itemOffered: {
-              "@type": "Service",
-              name: "Microsoft 365 Groups",
-              description: "Team folders become groups with a shared inbox, calendar and file library.",
-            },
-          },
-          {
-            "@type": "Offer",
-            itemOffered: {
-              "@type": "Service",
-              name: "Archive and retire",
-              description: "Folders nobody uses are exported and kept for reference, not migrated.",
-            },
-          },
-        ],
-      },
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "WebPage",
-      "@id": `${URL}#webpage`,
-      url: URL,
-      name: TITLE,
-      description: DESCRIPTION,
-      inLanguage: "en-US",
-      isPartOf: {
-        "@type": "WebSite",
-        "@id": `${CANONICAL_SITE}/#website`,
-        url: `${CANONICAL_SITE}/`,
-        name: "GS IT",
-        publisher: businessRef,
-      },
-      about: { "@id": `${URL}#service` },
-      breadcrumb: { "@id": `${URL}#breadcrumb` },
-      publisher: businessRef,
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "WebSite",
-      "@id": `${CANONICAL_SITE}/#website`,
-      url: `${CANONICAL_SITE}/`,
-      name: "GS IT",
-      inLanguage: "en-US",
-      publisher: businessRef,
-    },
     {
       "@context": "https://schema.org",
       "@type": "FAQPage",

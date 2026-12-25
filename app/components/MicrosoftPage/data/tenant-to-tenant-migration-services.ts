@@ -2,7 +2,6 @@ import { portfolioData, portfolioFormatted } from "@/app/components/common/data"
 // Generated from the Microsoft pages handoff (a131-gsit-microsoft-pages), word for word.
 import type { MicrosoftPageData } from "../types";
 import { CANONICAL_SITE } from "@/app/components/common/site";
-import { businessRef } from "@/app/components/common/businessSchema";
 
 // Schema IDs and URLs on the live domain
 const URL = `${CANONICAL_SITE}/tenant-to-tenant-migration-services`;
@@ -25,98 +24,7 @@ export const page: MicrosoftPageData = {
       "Monitor showing Microsoft 365 data moving between two tenants, with Teams, OneDrive, SharePoint and Outlook icons",
   },
   // Schema from the SEO handoff, each block printed as its own script by app/(user)/tenant-to-tenant-migration-services/page.tsx.
-  // The ProfessionalService block is printed site-wide by the shared layout (common/BusinessJsonLd.tsx); these point at it with businessRef.
-  // primaryImageOfPage and the Service image are set from the banner in page.tsx.
   jsonLd: [
-    {
-      "@context": "https://schema.org",
-      "@type": "WebPage",
-      "@id": `${URL}#webpage`,
-      url: URL,
-      name: "Microsoft 365 Tenant-to-Tenant Migration in Dubai | GS IT",
-      description:
-        "Microsoft 365 (Office 365) tenant-to-tenant migration in Dubai for mergers, acquisitions and divestitures: mailboxes, OneDrive, domains and devices, by GS IT.",
-      inLanguage: "en-US",
-      isPartOf: {
-        "@type": "WebSite",
-        "@id": `${CANONICAL_SITE}/#website`,
-        url: `${CANONICAL_SITE}/`,
-        name: "GS IT",
-        publisher: businessRef,
-      },
-      about: { "@id": `${URL}#service` },
-      breadcrumb: { "@id": `${URL}#breadcrumb` },
-      publisher: businessRef,
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "Service",
-      "@id": `${URL}#service`,
-      name: "Microsoft 365 Tenant-to-Tenant Migration in Dubai",
-      serviceType: "Microsoft 365 tenant-to-tenant migration",
-      url: URL,
-      description:
-        "GS IT plans and runs Microsoft 365 tenant-to-tenant migrations in Dubai for mergers, acquisitions and divestitures: mailboxes, OneDrive, Teams, SharePoint sites, domains and devices. Data is pre-staged in the background and the domain is switched in one planned window outside working hours.",
-      provider: businessRef,
-      areaServed: [
-        { "@type": "City", name: "Dubai" },
-        { "@type": "Country", name: "United Arab Emirates" },
-      ],
-      audience: {
-        "@type": "BusinessAudience",
-        audienceType: "Companies merging, splitting or rebranding Microsoft 365 tenants",
-      },
-      hasOfferCatalog: {
-        "@type": "OfferCatalog",
-        name: "Every Workload, with the Right Tool",
-        itemListElement: [
-          {
-            "@type": "Offer",
-            itemOffered: {
-              "@type": "Service",
-              name: "Mailboxes",
-              description:
-                "Email, calendars, contacts and tasks moved between tenants, pre-staged in the background before the switch.",
-            },
-          },
-          {
-            "@type": "Offer",
-            itemOffered: {
-              "@type": "Service",
-              name: "OneDrive",
-              description: "Each user's OneDrive moved to their new account.",
-            },
-          },
-          {
-            "@type": "Offer",
-            itemOffered: {
-              "@type": "Service",
-              name: "Teams and SharePoint sites",
-              description:
-                "Team sites, channels and shared libraries moved with specialist third-party migration tools.",
-            },
-          },
-          {
-            "@type": "Offer",
-            itemOffered: {
-              "@type": "Service",
-              name: "Domains and identities",
-              description:
-                "Email domains and user accounts moved to the target tenant, with user, group and permission mapping.",
-            },
-          },
-          {
-            "@type": "Offer",
-            itemOffered: {
-              "@type": "Service",
-              name: "Devices and apps",
-              description:
-                "Laptops and phones re-enrolled in the target tenant, with Outlook, OneDrive and Teams reconnected.",
-            },
-          },
-        ],
-      },
-    },
     {
       "@context": "https://schema.org",
       "@type": "FAQPage",

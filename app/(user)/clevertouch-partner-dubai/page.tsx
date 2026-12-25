@@ -30,15 +30,8 @@ export const metadata: Metadata = {
     twitter: { card: "summary_large_image" },
 };
 
-// WebPage and FAQ structured data
+// FAQ structured data
 const jsonLd = [
-    {
-        "@context": "https://schema.org",
-        "@type": "WebPage",
-        name: seo.title,
-        url: URL,
-        description: seo.description,
-    },
     {
         "@context": "https://schema.org",
         "@type": "FAQPage",
