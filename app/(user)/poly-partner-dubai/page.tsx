@@ -23,16 +23,8 @@ export const metadata: Metadata = {
     twitter: { card: "summary_large_image", title: seo.title, description: seo.description, images: [IMAGE] },
 };
 
-// Organization, breadcrumb and FAQ structured data
+// Breadcrumb and FAQ structured data
 const jsonLd = [
-    {
-        "@context": "https://schema.org",
-        "@type": "Organization",
-        name: "GS IT",
-        url: `${SITE}/`,
-        logo: `${SITE}/assets/images/gs-it.svg`,
-        address: { "@type": "PostalAddress", streetAddress: "901, SIT Tower, Dubai Silicon Oasis", addressLocality: "Dubai", addressCountry: "AE" },
-    },
     {
         "@context": "https://schema.org",
         "@type": "BreadcrumbList",

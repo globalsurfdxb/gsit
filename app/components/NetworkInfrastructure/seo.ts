@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import { canonicalUrl, siteRobots } from "@/app/components/common/site";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
-import { businessRef } from "@/app/components/common/businessSchema";
 import { faqQuestions } from "@/app/components/common/faqSchema";
 import { bannerShareImage } from "@/app/components/common/bannerShareImage";
 import { data } from "./data";
@@ -44,23 +43,10 @@ export async function networkSolutionsMetadata(): Promise<Metadata> {
   };
 }
 
-// The design's Service and BreadcrumbList blocks, plus a FAQPage built from the visible FAQ (the design has none).
-// The ProfessionalService block is printed site-wide by the shared layout (common/BusinessJsonLd.tsx); the Service
-// points to it with businessRef. BreadcrumbList is left out when printed while breadcrumb schema is off (schemaFilter).
+// The design's BreadcrumbList block, plus a FAQPage built from the visible FAQ. The ProfessionalService block is printed
+// site-wide by the shared layout (common/BusinessJsonLd.tsx). BreadcrumbList is left out when printed while breadcrumb
+// schema is off (schemaFilter).
 const blocks = [
-  {
-    "@context": "https://schema.org",
-    "@type": "Service",
-    "@id": `${URL}#service`,
-    name: "Network Solutions in Dubai",
-    serviceType: "Business network design, installation and support",
-    url: URL,
-    provider: businessRef,
-    areaServed: [
-      { "@type": "City", name: "Dubai" },
-      { "@type": "Country", name: "United Arab Emirates" },
-    ],
-  },
   {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",

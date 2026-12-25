@@ -34,8 +34,8 @@ export async function generateMetadata(): Promise<Metadata> {
 }
 
 const page = async () => {
-    // The page's own schema from the handoff; the FAQPage questions follow the visible FAQ
-    const jsonLd = withVisibleFaq(seo.jsonLd(await bannerShareImage(bannerData)), faqHeaderData.faqData);
+    // The page's own schema; the FAQPage questions follow the visible FAQ
+    const jsonLd = withVisibleFaq(seo.jsonLd, faqHeaderData.faqData);
     return (
         <>
             <script

@@ -1,8 +1,7 @@
 import type { Metadata } from "next";
 import Index from "../../components/WirelessPresentation/Index";
-import { faqHeaderData, overviewData } from "../../components/WirelessPresentation/data";
+import { faqHeaderData } from "../../components/WirelessPresentation/data";
 import { SITE, canonicalUrl } from "@/app/components/common/site";
-import { businessRef } from "@/app/components/common/businessSchema";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
 
 const URL = `${SITE}/wireless-presentation`;
@@ -41,26 +40,9 @@ export const metadata: Metadata = {
   },
 };
 
-// Service and FAQPage, as in the SEO handoff (ProfessionalService comes from the shared layout).
+// FAQPage (ProfessionalService comes from the shared layout).
 // The FAQ comes from the visible FAQ, so the two cannot drift.
 const jsonLd = [
-  {
-    "@context": "https://schema.org",
-    "@type": "Service",
-    "@id": `${URL}#service`,
-    name: "Wireless Presentation Systems",
-    serviceType: "Wireless Presentation System Design, Installation and Support",
-    url: URL,
-    description:
-      "GS IT designs, supplies, installs and supports wireless presentation systems for meeting rooms, boardrooms and training rooms across Dubai and the UAE.",
-    provider: businessRef,
-    areaServed: [
-      { "@type": "City", name: "Dubai" },
-      { "@type": "Country", name: "United Arab Emirates" },
-    ],
-    image: `${SITE}${overviewData.backgroundImage}`,
-    mainEntityOfPage: { "@type": "WebPage", "@id": URL },
-  },
   {
     "@context": "https://schema.org",
     "@type": "FAQPage",

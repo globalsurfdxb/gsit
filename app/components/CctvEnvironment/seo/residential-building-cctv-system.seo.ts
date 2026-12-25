@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
-import { SITE, CANONICAL_SITE, canonicalUrl, siteRobots } from "@/app/components/common/site";
+import { CANONICAL_SITE, canonicalUrl, siteRobots } from "@/app/components/common/site";
 import { bannerShareImage } from "@/app/components/common/bannerShareImage";
-import { businessRef } from "@/app/components/common/businessSchema";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
 import { withVisibleFaq } from "@/app/components/common/faqSchema";
 import { data } from "../data/residential-building-cctv-system";
@@ -19,8 +18,6 @@ const OG_DESCRIPTION = "GS IT plans, installs and maintains SIRA-compliant CCTV 
 const CRUMB = "Residential Building CCTV"; // breadcrumb label of this page
 // Share image alt: the handoff's share alt (set here, not taken from the banner's backgroundImageAlt)
 const SHARE_ALT = "Dome security camera on a pillar in a residential building basement car park";
-// Schema image: the page's mobile banner (920 × 765, read from the file)
-const IMAGE = `${SITE}/assets/images/cctv-residential-building/residential-building-cctv-dubai-mob-banner.jpeg`;
 
 // Share image: follows the banner by itself (mobile banner, its real size and type, via bannerShareImage), with the
 // share alt above. Async because bannerShareImage reads the file; the page uses this as its generateMetadata.
@@ -51,26 +48,9 @@ export async function residentialBuildingCctvMetadata(): Promise<Metadata> {
   };
 }
 
-// The ProfessionalService block is printed site-wide by the shared layout (common/BusinessJsonLd.tsx); these point at it
-// with businessRef. The handoff's WebPage names its WebSite inline (no #website @id), so this page has no WebSite block.
 // The FAQPage questions follow the visible FAQ. BreadcrumbList is kept and hidden site-wide by schemaFilter.
-// The Service's "Access control systems" item keeps the sheet's /elv-company-in-dubai, as decided for this page.
 const blocks = withVisibleFaq(
   [
-    {
-      "@context": "https://schema.org",
-      "@type": "WebPage",
-      "@id": `${URL}#webpage`,
-      url: URL,
-      name: TITLE,
-      description: DESCRIPTION,
-      inLanguage: "en",
-      publisher: businessRef,
-      primaryImageOfPage: { "@type": "ImageObject", url: IMAGE, width: 920, height: 765 },
-      isPartOf: { "@type": "WebSite", name: "GS IT", url: `${CANONICAL_SITE}/` },
-      about: { "@id": `${URL}#service` },
-      breadcrumb: { "@id": `${URL}#breadcrumb` },
-    },
     {
       "@context": "https://schema.org",
       "@type": "BreadcrumbList",
@@ -80,38 +60,6 @@ const blocks = withVisibleFaq(
         { "@type": "ListItem", position: 2, name: "CCTV Solutions", item: `${CANONICAL_SITE}/cctv-solutions` },
         { "@type": "ListItem", position: 3, name: CRUMB, item: URL },
       ],
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "Service",
-      "@id": `${URL}#service`,
-      name: "Residential Building CCTV Systems in Dubai",
-      serviceType: "Residential building CCTV installation",
-      description:
-        "Site survey, SIRA-compliant design and installation, cameras for shared areas, 31-day recording, smart alerts, intercom, access control and alarm integration, and AMC for apartment towers, villa compounds, gated communities and mixed-use buildings in Dubai.",
-      url: URL,
-      image: IMAGE,
-      provider: businessRef,
-      areaServed: { "@type": "City", name: "Dubai", containedInPlace: { "@type": "Country", name: "United Arab Emirates" } },
-      audience: { "@type": "BusinessAudience", name: "Building owners, owners' associations and property managers in Dubai" },
-      isRelatedTo: [
-        { "@type": "Service", name: "CCTV Solutions and Installation in Dubai", url: canonicalUrl("/cctv-solutions") },
-        { "@type": "Service", name: "CCTV AMC services", url: canonicalUrl("/cctv-amc-services-dubai") },
-        { "@type": "Service", name: "Access control systems", url: canonicalUrl("/elv-company-in-dubai") },
-      ],
-      hasOfferCatalog: {
-        "@type": "OfferCatalog",
-        name: `${CRUMB} services`,
-        itemListElement: [
-          "Site Survey & SIRA-Compliant Design",
-          "Cameras for Every Shared Area",
-          "Recording & Storage",
-          "Smart Alerts & Mobile Viewing",
-          "Intercom, Access Control & Alarm Integration",
-          "Maintenance & AMC",
-        ].map((name) => ({ "@type": "Offer", itemOffered: { "@type": "Service", name } })),
-      },
-      mainEntityOfPage: { "@id": `${URL}#webpage` },
     },
     { "@context": "https://schema.org", "@type": "FAQPage", "@id": `${URL}#faq` },
   ],

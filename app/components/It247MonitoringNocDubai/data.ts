@@ -3,7 +3,6 @@ import type { ManagedItPage } from "@/app/components/ManagedIt/types";
 import { SITE } from "@/app/components/common/site";
 import { portfolioData, portfolioFormatted } from "@/app/components/common/data";
 
-import { BUSINESS_ID } from "@/app/components/common/businessSchema";
 const IMG = "/assets/images/24-7-it-monitoring-noc-dubai";
 const PATH = "/24-7-it-monitoring-noc-dubai";
 const TITLE = "24/7 IT Monitoring & NOC Services in Dubai | GS IT";
@@ -563,38 +562,6 @@ export const it247MonitoringNocDubai: ManagedItPage = {
   jsonLd: [
     {
       "@context": "https://schema.org",
-      "@type": "WebSite",
-      "@id": `${SITE}/#website`,
-      url: `${SITE}/`,
-      name: "GS IT",
-      inLanguage: "en-US",
-      publisher: { "@id": BUSINESS_ID },
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "WebPage",
-      "@id": `${SITE}${PATH}#webpage`,
-      url: `${SITE}${PATH}`,
-      name: TITLE,
-      description: DESCRIPTION,
-      inLanguage: "en-US",
-      isPartOf: { "@id": `${SITE}/#website` },
-      publisher: { "@id": BUSINESS_ID },
-      about: { "@id": `${SITE}${PATH}#service` },
-      mainEntity: { "@id": `${SITE}${PATH}#service` },
-      breadcrumb: { "@id": `${SITE}${PATH}#breadcrumb` },
-      primaryImageOfPage: {
-        "@type": "ImageObject",
-        "@id": `${SITE}${PATH}#primaryimage`,
-        url: `${SITE}${IMG}/24-7-it-monitoring-noc-dubai-og.jpg`,
-        contentUrl: `${SITE}${IMG}/24-7-it-monitoring-noc-dubai-og.jpg`,
-        width: 1200,
-        height: 630,
-        caption: HERO_ALT,
-      },
-    },
-    {
-      "@context": "https://schema.org",
       "@type": "BreadcrumbList",
       "@id": `${SITE}${PATH}#breadcrumb`,
       itemListElement: [
@@ -605,53 +572,8 @@ export const it247MonitoringNocDubai: ManagedItPage = {
     },
     {
       "@context": "https://schema.org",
-      "@type": "Service",
-      "@id": `${SITE}${PATH}#service`,
-      name: "24/7 IT Monitoring and NOC Services in Dubai",
-      serviceType: ["24/7 IT monitoring", "Managed NOC services", "Network monitoring", "Server monitoring", "IT infrastructure monitoring"],
-      description:
-        "GS IT's own engineer-staffed network operations center monitors networks, internet links, servers, storage, backups, Microsoft 365 and Azure, printers, websites and business applications 24/7 under the client's contract terms. Most issues are fixed remotely, engineers are dispatched on site when required, and clients get a live dashboard.",
-      url: `${SITE}${PATH}`,
-      image: `${SITE}${IMG}/24-7-it-monitoring-noc-dubai-og.jpg`,
-      mainEntityOfPage: { "@id": `${SITE}${PATH}#webpage` },
-      provider: { "@id": BUSINESS_ID },
-      areaServed: [
-        { "@type": "City", name: "Dubai" },
-        { "@type": "Country", name: "United Arab Emirates" },
-      ],
-      // The "Complete Your Support Model" cards
-      isRelatedTo: [
-        { "@type": "Service", name: "IT AMC Services", url: `${SITE}/it-amc-dubai` },
-        { "@type": "Service", name: "On-Call and 24/7 IT Support", url: `${SITE}/oncall-it-support-dubai` },
-        { "@type": "Service", name: "Resident and On-Site Engineers", url: `${SITE}/resident-it-engineer-amc` },
-        { "@type": "Service", name: "IT Outsourcing", url: `${SITE}/it-outsourcing-dubai` },
-        { "@type": "Service", name: "IT Consulting", url: `${SITE}/it-consulting` },
-        { "@type": "Service", name: "IT Relocation", url: `${SITE}/it-relocation` },
-        { "@type": "Service", name: "Cybersecurity Solutions", url: `${SITE}/cyber-security-solutions-dubai` },
-        { "@type": "Service", name: "Cloud Solutions", url: `${SITE}/cloud-and-ai-solutions` },
-      ],
-      // The nine cards of the monitoring services section
-      hasOfferCatalog: {
-        "@type": "OfferCatalog",
-        name: "NOC monitoring coverage",
-        itemListElement: [
-          { "@type": "Offer", itemOffered: { "@type": "Service", name: "Firewalls, switches and Wi-Fi monitoring" } },
-          { "@type": "Offer", itemOffered: { "@type": "Service", name: "Internet links and VPN monitoring" } },
-          { "@type": "Offer", itemOffered: { "@type": "Service", name: "Servers and virtual machines monitoring" } },
-          { "@type": "Offer", itemOffered: { "@type": "Service", name: "Storage, NAS and backup job monitoring" } },
-          { "@type": "Offer", itemOffered: { "@type": "Service", name: "Microsoft 365 and Azure monitoring" } },
-          { "@type": "Offer", itemOffered: { "@type": "Service", name: "Websites and business apps monitoring" } },
-          { "@type": "Offer", itemOffered: { "@type": "Service", name: "Printers and office devices monitoring" } },
-          { "@type": "Offer", itemOffered: { "@type": "Service", name: "CCTV, access control and AV monitoring" } },
-          { "@type": "Offer", itemOffered: { "@type": "Service", name: "Security alert escalation" } },
-        ],
-      },
-    },
-    {
-      "@context": "https://schema.org",
       "@type": "FAQPage",
       "@id": `${SITE}${PATH}#faq`,
-      isPartOf: { "@id": `${SITE}${PATH}#webpage` },
       mainEntity: FAQS.map((f) => ({
         "@type": "Question",
         name: f.question,

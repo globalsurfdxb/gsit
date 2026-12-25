@@ -1,9 +1,8 @@
 // Generated word for word from the design handoff (ai-46 ganesh gsit-managed-it-handoff/pages/it-consulting.html).
 import type { ManagedItPage } from "@/app/components/ManagedIt/types";
-import { SITE, CANONICAL_SITE } from "@/app/components/common/site";
+import { CANONICAL_SITE } from "@/app/components/common/site";
 import { portfolioData, portfolioFormatted } from "@/app/components/common/data";
 
-import { businessRef } from "@/app/components/common/businessSchema";
 const IMG = "/assets/images/it-consulting";
 const PATH = "/it-consulting";
 const PAGE = `${CANONICAL_SITE}${PATH}`; // page IDs and URLs on the live domain; images stay on SITE
@@ -532,77 +531,8 @@ export const itConsulting: ManagedItPage = {
       },
     },
   ],
-  // The ProfessionalService block is printed site-wide by the shared layout (BusinessJsonLd); these blocks point at it with businessRef
+  // The ProfessionalService block is printed site-wide by the shared layout (BusinessJsonLd)
   jsonLd: [
-    {
-      "@context": "https://schema.org",
-      "@type": "WebPage",
-      "@id": `${PAGE}#webpage`,
-      url: PAGE,
-      name: TITLE,
-      description: DESCRIPTION,
-      inLanguage: "en",
-      isPartOf: {
-        "@type": "WebSite",
-        "@id": `${CANONICAL_SITE}/#website`,
-        url: `${CANONICAL_SITE}/`,
-        name: "GS IT",
-        publisher: businessRef,
-      },
-      about: { "@id": `${PAGE}#service` },
-      mainEntity: { "@id": `${PAGE}#service` },
-      primaryImageOfPage: {
-        "@type": "ImageObject",
-        "@id": `${PAGE}#primaryimage`,
-        url: `${SITE}${IMG}/it-consulting-og.jpg`,
-        width: 1200,
-        height: 630,
-        caption: HERO_ALT,
-      },
-      breadcrumb: { "@id": `${PAGE}#breadcrumb` },
-      publisher: businessRef,
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "Service",
-      "@id": `${PAGE}#service`,
-      name: "IT Consulting Services in Dubai",
-      alternateName: "IT Consultancy in Dubai",
-      serviceType: "IT consulting",
-      category: "IT strategy and advisory",
-      description:
-        "GS IT advises UAE businesses on IT strategy and roadmaps, infrastructure audits, cybersecurity risk reviews, compliance readiness against UAE PDPL, the UAE IA Standard and ISO 27001, cloud and Microsoft 365 strategy, disaster recovery planning, business software advisory and IT procurement reviews.",
-      url: PAGE,
-      image: `${SITE}${IMG}/it-consulting-og.jpg`,
-      mainEntityOfPage: { "@id": `${PAGE}#webpage` },
-      provider: businessRef,
-      areaServed: [
-        { "@type": "City", name: "Dubai" },
-        { "@type": "Country", name: "United Arab Emirates" },
-      ],
-      audience: { "@type": "BusinessAudience", audienceType: "Small and mid-sized businesses and IT managers in the UAE" },
-      isRelatedTo: [
-        { "@type": "Service", name: "IT Outsourcing", url: `${CANONICAL_SITE}/it-outsourcing-dubai` },
-        { "@type": "Service", name: "IT AMC Services", url: `${CANONICAL_SITE}/it-amc-dubai` },
-        { "@type": "Service", name: "24/7 IT Monitoring (NOC)", url: `${CANONICAL_SITE}/24-7-it-monitoring-noc-dubai` },
-        { "@type": "Service", name: "Cybersecurity Solutions", url: `${CANONICAL_SITE}/cyber-security-solutions-dubai` },
-      ],
-      hasOfferCatalog: {
-        "@type": "OfferCatalog",
-        name: "IT consulting services",
-        itemListElement: [
-          ["IT Strategy and Roadmap", "A three-year plan that links IT projects and budget to your business goals."],
-          ["IT Audit and Infrastructure Review", "Network, servers, devices, backups and licenses reviewed and risk-scored."],
-          ["Cybersecurity Risk Review", "Gaps in protection, access and backups found and ranked by risk."],
-          ["Compliance Readiness", "Gap assessments against UAE PDPL, the UAE IA Standard and ISO 27001."],
-          ["Cloud and Microsoft 365 Strategy", "What to move, what to keep on premises and how to migrate safely."],
-          ["Backup and Disaster Recovery Planning", "Recovery targets, backup design and a continuity plan you can test."],
-          ["Business Software Advisory", "Requirements and shortlists for ERP, CRM and line-of-business systems."],
-          ["IT Procurement and Contract Review", "Quotes, licenses and provider contracts checked before you sign."],
-          ["Advisory and Virtual CIO", "Planning sessions, budget input, project oversight and a second opinion on proposals as decisions come up."],
-        ].map(([name, description]) => ({ "@type": "Offer", itemOffered: { "@type": "Service", name, description } })),
-      },
-    },
     {
       "@context": "https://schema.org",
       "@type": "BreadcrumbList",
@@ -617,7 +547,6 @@ export const itConsulting: ManagedItPage = {
       "@type": "FAQPage",
       "@id": `${PAGE}#faq`,
       url: PAGE,
-      isPartOf: { "@id": `${PAGE}#webpage` },
       mainEntity: FAQS.map((f) => ({
         "@type": "Question",
         name: f.question,

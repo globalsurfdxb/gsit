@@ -18,7 +18,7 @@ export const elvMetadata = (page: ElvPage): Metadata => {
   };
 };
 
-// The handoff's five JSON-LD blocks; the FAQPage answers are rebuilt from the visible FAQ so the two always match
+// The handoff's JSON-LD blocks; the FAQPage answers are rebuilt from the visible FAQ so the two always match
 export const elvJsonLd = (page: ElvPage) => {
   const faq = page.sections.find((s) => s.type === "faq");
   const blocks = page.jsonLd.map((b) =>

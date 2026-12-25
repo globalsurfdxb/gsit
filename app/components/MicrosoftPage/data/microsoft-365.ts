@@ -2,14 +2,9 @@ import { portfolioData, portfolioFormatted } from "@/app/components/common/data"
 // Generated from the Microsoft pages handoff (a131-gsit-microsoft-pages), word for word.
 import type { MicrosoftPageData } from "../types";
 import { CANONICAL_SITE } from "@/app/components/common/site";
-import { businessRef } from "@/app/components/common/businessSchema";
 
 // Schema IDs and URLs on the live domain
 const URL = `${CANONICAL_SITE}/microsoft-365`;
-const offer = (name: string, description: string, id: string) => ({
-  "@type": "Offer",
-  itemOffered: { "@type": "Service", name, description, url: `${URL}#${id}` }
-});
 
 export const page: MicrosoftPageData = {
   slug: "microsoft-365",
@@ -26,118 +21,13 @@ export const page: MicrosoftPageData = {
     imageAlt: "Three colleagues working together on Microsoft 365 at a laptop and monitor"
   },
   // Schema from the SEO handoff, each block printed as its own script by app/(user)/microsoft-365/page.tsx.
-  // The ProfessionalService block is printed site-wide by the shared layout (common/BusinessJsonLd.tsx); these point at it with businessRef.
-  // primaryImageOfPage and the Service image are set from the banner in page.tsx.
   jsonLd: [
-    {
-      "@context": "https://schema.org",
-      "@type": "CollectionPage",
-      "@id": `${URL}#webpage`,
-      url: URL,
-      name: "Microsoft 365 in Dubai | Licensing, Setup & Support | GS IT",
-      description: "Microsoft 365 (formerly Office 365) licensing in Dubai: the right plan for each user, tenant setup and ongoing support from GS IT. Get a quote.",
-      inLanguage: "en-US",
-      isPartOf: {
-        "@type": "WebSite",
-        "@id": `${CANONICAL_SITE}/#website`,
-        url: `${CANONICAL_SITE}/`,
-        name: "GS IT",
-        publisher: businessRef
-      },
-      about: { "@id": `${URL}#service` },
-      breadcrumb: { "@id": `${URL}#breadcrumb` },
-      publisher: businessRef,
-      mainEntity: {
-        "@type": "ItemList",
-        itemListElement: [
-          {
-            "@type": "ListItem",
-            position: 1,
-            name: "Microsoft 365 Business Basic",
-            url: "https://www.gs-it.ae/microsoft-365#business-basic"
-          },
-          {
-            "@type": "ListItem",
-            position: 2,
-            name: "Microsoft 365 Business Standard",
-            url: "https://www.gs-it.ae/microsoft-365#business-standard"
-          },
-          {
-            "@type": "ListItem",
-            position: 3,
-            name: "Microsoft 365 Business Premium",
-            url: "https://www.gs-it.ae/microsoft-365#business-premium"
-          },
-          {
-            "@type": "ListItem",
-            position: 4,
-            name: "Microsoft 365 Copilot for business plans",
-            url: "https://www.gs-it.ae/microsoft-365#copilot-business"
-          },
-          {
-            "@type": "ListItem",
-            position: 5,
-            name: "Microsoft 365 E3 and E5",
-            url: "https://www.gs-it.ae/microsoft-365#e3-e5"
-          },
-          {
-            "@type": "ListItem",
-            position: 6,
-            name: "Microsoft 365 E7",
-            url: "https://www.gs-it.ae/microsoft-365#e7"
-          },
-          {
-            "@type": "ListItem",
-            position: 7,
-            name: "Microsoft 365 F1 and F3",
-            url: "https://www.gs-it.ae/microsoft-365#frontline"
-          },
-          {
-            "@type": "ListItem",
-            position: 8,
-            name: "Standalone apps and add-ons",
-            url: "https://www.gs-it.ae/microsoft-365#add-ons"
-          }
-        ]
-      }
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "Service",
-      "@id": `${URL}#service`,
-      name: "Microsoft 365 Licensing and Support in Dubai",
-      serviceType: "Microsoft 365 licensing, setup and support",
-      category: "Microsoft 365 licensing",
-      url: URL,
-      description: "Business, enterprise and frontline Microsoft 365 plans for UAE teams, matched to how each person works. GS IT licenses them, moves your mail and files across, and supports your users after go-live.",
-      provider: businessRef,
-      areaServed: [
-        { "@type": "City", name: "Dubai" },
-        { "@type": "Country", name: "United Arab Emirates" }
-      ],
-      audience: { "@type": "BusinessAudience", audienceType: "UAE businesses adopting or renewing Microsoft 365" },
-      hasOfferCatalog: {
-        "@type": "OfferCatalog",
-        name: "Every Current Plan, from One Partner",
-        itemListElement: [
-          offer("Microsoft 365 Business Basic", "Business email, Teams and cloud storage with web and mobile Office apps, for staff who work mainly in the browser.", "business-basic"),
-          offer("Microsoft 365 Business Standard", "Everything in Business Basic, plus the full desktop Office apps on every device your team uses.", "business-standard"),
-          offer("Microsoft 365 Business Premium", "Everything in Business Standard, plus the security and device management a business needs once staff work outside the office.", "business-premium"),
-          offer("Microsoft 365 Copilot for business plans", "Copilot inside the apps your team already uses, at a price built for companies under 300 users.", "copilot-business"),
-          offer("Microsoft 365 E3 and E5", "Enterprise plans for organizations over 300 users, or smaller teams with heavier compliance needs.", "e3-e5"),
-          offer("Microsoft 365 E7", "Microsoft's top suite for companies rolling out AI across the business.", "e7"),
-          offer("Microsoft 365 F1 and F3", "Lower-cost plans for shift, retail, site and field staff who share devices or work from a phone.", "frontline"),
-          offer("Standalone apps and add-ons", "Single products for users who need one tool, not a full suite.", "add-ons")
-        ]
-      }
-    },
     {
       // Questions and answers follow the visible FAQ (withVisibleFaq)
       "@context": "https://schema.org",
       "@type": "FAQPage",
       "@id": `${URL}#faq`,
       url: URL,
-      isPartOf: { "@id": `${URL}#webpage` }
     },
     {
       "@context": "https://schema.org",
@@ -157,7 +47,7 @@ export const page: MicrosoftPageData = {
           item: "https://www.gs-it.ae/microsoft-365"
         }
       ]
-    }
+    },
   ],
   heroPhoto: true, // full-width photo banner (was a framed product shot)
   heroOverlay: true, // white fade on the left, behind the copy

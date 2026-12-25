@@ -22,32 +22,13 @@ export async function generateMetadata(): Promise<Metadata> {
   };
 }
 
-type ShareImage = Awaited<ReturnType<typeof bannerShareImage>>;
+// Schema: the FAQPage, with its questions from the visible FAQ; schemaFilter leaves out the hidden BreadcrumbList.
+const jsonLd: Record<string, unknown>[] = JSON.parse(JSON.stringify(withVisibleFaq(data.jsonLd, data.faq.faqData), schemaFilter));
 
-// The page's own schema blocks with the banner as their image; the FAQPage questions follow the visible FAQ.
-// schemaFilter leaves out the BreadcrumbList while breadcrumb schema is switched off site-wide.
-const buildJsonLd = (shareImage: ShareImage): Record<string, unknown>[] =>
-  JSON.parse(
-    JSON.stringify(
-      withVisibleFaq(data.jsonLd, data.faq.faqData).map((item) => {
-        if (!shareImage) return item;
-        if (item["@type"] === "WebPage")
-          return {
-            ...item,
-            primaryImageOfPage: { "@type": "ImageObject", url: shareImage.url, width: shareImage.width, height: shareImage.height, caption: shareImage.alt },
-          };
-        if (item["@type"] === "Service") return { ...item, image: shareImage.url };
-        return item;
-      }),
-      schemaFilter,
-    ),
-  );
-
-export default async function Page() {
-  const jsonLd = buildJsonLd(await bannerShareImage(data.hero));
+export default function Page() {
   return (
     <>
-      {/* One script per block: WebSite, WebPage, Service, FAQPage */}
+      {/* One script per block: FAQPage (the BreadcrumbList is hidden site-wide) */}
       {jsonLd.map((item) => (
         <script
           key={String(item["@type"])}

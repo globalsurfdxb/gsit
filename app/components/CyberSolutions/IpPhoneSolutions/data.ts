@@ -3,8 +3,6 @@ import type { CyberSolutionPage } from "../types";
 import { SITE } from "@/app/components/common/site";
 import { contactData, portfolioData } from "@/app/components/common/data";
 import { CLIENT_LOGOS, CONTACTS, ROBOTS, ROUTES, SITE_NAME, partnerLogo } from "../shared/it-infrastructure-shared";
-
-import { BUSINESS_ID } from "@/app/components/common/businessSchema";
 const QUOTE = "#ip-phone-quote";
 const CALL = { text: contactData.phone, href: contactData.phoneHref, outline: true, icon: "Phone" };
 
@@ -850,31 +848,6 @@ export const ipPhoneSolutions: CyberSolutionPage = {
   jsonLd: [
     {
       "@context": "https://schema.org",
-      "@type": "WebPage",
-      "@id": `${SITE}/ip-phone-solutions#webpage`,
-      url: `${SITE}/ip-phone-solutions`,
-      name: "IP Phone Solutions Dubai | IP PBX & Office Phones | GS IT",
-      description: "IP phone solutions in Dubai from GS IT. On-premises IP PBX, IP desk, cordless and conference phones, PoE cabling, number porting and support.",
-      inLanguage: "en",
-      isPartOf: {
-        "@type": "WebSite",
-        "@id": `${SITE}/#website`,
-        url: `${SITE}/`,
-        name: "GS IT",
-        publisher: { "@id": BUSINESS_ID },
-      },
-      publisher: { "@id": BUSINESS_ID },
-      primaryImageOfPage: {
-        "@type": "ImageObject",
-        url: `${SITE}/assets/images/unified-communications/ip-phone-solutions-og.jpg`,
-        width: 920,
-        height: 765,
-      },
-      breadcrumb: { "@id": `${SITE}/ip-phone-solutions#breadcrumb` },
-      mainEntity: { "@id": `${SITE}/ip-phone-solutions#service` },
-    },
-    {
-      "@context": "https://schema.org",
       "@type": "BreadcrumbList",
       "@id": `${SITE}/ip-phone-solutions#breadcrumb`,
       itemListElement: [
@@ -884,58 +857,8 @@ export const ipPhoneSolutions: CyberSolutionPage = {
     },
     {
       "@context": "https://schema.org",
-      "@type": "Service",
-      "@id": `${SITE}/ip-phone-solutions#service`,
-      name: "IP Phone Solutions in Dubai",
-      alternateName: ["IP phone system", "IP telephony solutions", "IP PBX installation"],
-      serviceType: "IP phone system and on-premises IP PBX design, supply, installation, number porting and support",
-      category: "Unified Communications",
-      description:
-        "Site assessment, IP PBX and IP phone supply, structured cabling and PoE switching, call flow configuration, number porting with a licensed UAE telecom operator, training and ongoing support for businesses in Dubai and the UAE.",
-      url: `${SITE}/ip-phone-solutions`,
-      image: `${SITE}/assets/images/unified-communications/ip-phone-solutions-og.jpg`,
-      provider: { "@id": BUSINESS_ID },
-      brand: [
-        { "@type": "Brand", name: "Yeastar" },
-        { "@type": "Brand", name: "Avaya" },
-        { "@type": "Brand", name: "3CX" },
-        { "@type": "Brand", name: "Yealink" },
-        { "@type": "Brand", name: "Cisco" },
-      ],
-      areaServed: [
-        {
-          "@type": "City",
-          name: "Dubai",
-          containedInPlace: { "@type": "Country", name: "United Arab Emirates" },
-        },
-        { "@type": "Country", name: "United Arab Emirates" },
-      ],
-      audience: {
-        "@type": "BusinessAudience",
-        name: "SMEs, enterprises and multi-branch businesses in the UAE",
-      },
-      isRelatedTo: [
-        { "@type": "Service", name: "Cloud PBX", url: `${SITE}${ROUTES.cloudPbx}` },
-        { "@type": "Service", name: "Call Centre Solutions", url: `${SITE}${ROUTES.callCenter}` },
-      ],
-      hasOfferCatalog: {
-        "@type": "OfferCatalog",
-        name: "IP phone services",
-        itemListElement: [
-          { "@type": "Offer", itemOffered: { "@type": "Service", name: "IP phone requirements review and system design" } },
-          { "@type": "Offer", itemOffered: { "@type": "Service", name: "IP PBX and IP phone supply" } },
-          { "@type": "Offer", itemOffered: { "@type": "Service", name: "Structured cabling and PoE switching" } },
-          { "@type": "Offer", itemOffered: { "@type": "Service", name: "IP PBX installation and call flow configuration" } },
-          { "@type": "Offer", itemOffered: { "@type": "Service", name: "Number porting" } },
-          { "@type": "Offer", itemOffered: { "@type": "Service", name: "IP phone system training and support" } },
-        ],
-      },
-    },
-    {
-      "@context": "https://schema.org",
       "@type": "FAQPage",
       "@id": `${SITE}/ip-phone-solutions#faq`,
-      isPartOf: { "@id": `${SITE}/ip-phone-solutions#webpage` },
       mainEntity: [],
     },
   ],

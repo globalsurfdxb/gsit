@@ -1,7 +1,7 @@
 // Generated word for word from the design handoff (interactive-display-for-education.html, 22 Dec 2026), on the shared solution-page sections.
 import type { CyberSolutionPage } from "../types";
 import { SITE } from "@/app/components/common/site";
-import { contactData, portfolioData, portfolioFormatted } from "@/app/components/common/data";
+import { portfolioData, portfolioFormatted } from "@/app/components/common/data";
 import { CONTACTS, ROBOTS, SITE_NAME } from "../shared/it-infrastructure-shared";
 
 const SLUG = "interactive-display-for-education";
@@ -334,30 +334,6 @@ export const interactiveDisplayForEducation: CyberSolutionPage = {
     submit: "Request survey",
   },
   jsonLd: [
-    {
-      "@context": "https://schema.org",
-      "@type": "Service",
-      name: "Interactive Display for Education",
-      serviceType: "Interactive flat panel displays for schools, colleges and universities: survey, supply, installation, training and support",
-      url: `${SITE}/${SLUG}`,
-      areaServed: { "@type": "Country", name: "United Arab Emirates" },
-      audience: { "@type": "EducationalAudience", educationalRole: "school" },
-      provider: {
-        "@type": "Organization",
-        name: "GS IT",
-        legalName: "Global Surf IT Infrastructure",
-        url: `${SITE}/`,
-        telephone: contactData.phoneTel,
-        email: contactData.email,
-        address: {
-          "@type": "PostalAddress",
-          streetAddress: "901, SIT Tower, Dubai Silicon Oasis",
-          postOfficeBoxNumber: "13653",
-          addressLocality: "Dubai",
-          addressCountry: "AE",
-        },
-      },
-    },
     {
       "@context": "https://schema.org",
       "@type": "BreadcrumbList",

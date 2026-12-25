@@ -1,9 +1,8 @@
 import type { Metadata } from "next";
 import CableRearrangement from "@/app/components/Cabling/CableRearrangement";
-import { heroData, faqs, services } from "@/app/components/Cabling/CableRearrangement/data";
+import { heroData, faqs } from "@/app/components/Cabling/CableRearrangement/data";
 import { CANONICAL_SITE as LIVE, canonicalUrl } from "@/app/components/common/site";
 import { bannerShareImage } from "@/app/components/common/bannerShareImage";
-import { BUSINESS_ID } from "@/app/components/common/businessSchema";
 import { withVisibleFaq } from "@/app/components/common/faqSchema";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
 
@@ -42,76 +41,10 @@ export async function generateMetadata(): Promise<Metadata> {
   };
 }
 
-// Schema from the SEO handoff. The GS IT ProfessionalService block is printed once by the shared layout (BUSINESS_ID),
-// the page and Service image is the share image (mobile banner), and the FAQPage answers come from the visible FAQ.
-type ShareImage = Awaited<ReturnType<typeof bannerShareImage>>;
-const buildJsonLd = (img: ShareImage) =>
+// Schema from the SEO handoff: FAQPage (answers from the visible FAQ) and BreadcrumbList (hidden site-wide).
+const jsonLd =
   withVisibleFaq(
     [
-      {
-        "@context": "https://schema.org",
-        "@type": "WebSite",
-        "@id": `${LIVE}/#website`,
-        url: `${LIVE}/`,
-        name: "GS IT",
-        inLanguage: "en-US",
-        publisher: { "@id": BUSINESS_ID },
-      },
-      {
-        "@context": "https://schema.org",
-        "@type": "WebPage",
-        "@id": `${PAGE_URL}#webpage`,
-        url: PAGE_URL,
-        name: TITLE,
-        description:
-          "Cable rearrangement, repair and maintenance in Dubai. GS IT traces, tests, relabels and fixes copper and fiber cabling, whoever installed it.",
-        inLanguage: "en-US",
-        isPartOf: { "@id": `${LIVE}/#website` },
-        publisher: { "@id": BUSINESS_ID },
-        about: { "@id": `${PAGE_URL}#service` },
-        mainEntity: { "@id": `${PAGE_URL}#service` },
-        breadcrumb: { "@id": `${PAGE_URL}#breadcrumb` },
-        ...(img && {
-          primaryImageOfPage: {
-            "@type": "ImageObject",
-            "@id": `${PAGE_URL}#primaryimage`,
-            url: img.url,
-            contentUrl: img.url,
-            width: img.width,
-            height: img.height,
-            caption: img.alt,
-          },
-        }),
-      },
-      {
-        "@context": "https://schema.org",
-        "@type": "Service",
-        "@id": `${PAGE_URL}#service`,
-        name: "Cable Rearrangement, Repair and Maintenance in Dubai",
-        serviceType: ["Cable rearrangement", "Cabling repair", "Fiber optic cable repair", "Cabling maintenance", "Cable labeling and port mapping"],
-        description:
-          "GS IT traces, tests, relabels and repairs existing copper and fiber cabling in racks and comms rooms across Dubai and the UAE, whoever installed it, with planned work windows and updated port records.",
-        url: PAGE_URL,
-        ...(img && { image: img.url }),
-        mainEntityOfPage: { "@id": `${PAGE_URL}#webpage` },
-        provider: { "@id": BUSINESS_ID },
-        areaServed: [
-          { "@type": "City", name: "Dubai" },
-          { "@type": "Country", name: "United Arab Emirates" },
-        ],
-        hasOfferCatalog: {
-          "@type": "OfferCatalog",
-          name: "Cable rearrangement, repair and maintenance services",
-          // The three service cards shown on the page
-          itemListElement: services.map((x) => ({ "@type": "Offer", itemOffered: { "@type": "Service", name: x.title, description: x.description } })),
-        },
-        isRelatedTo: [
-          { "@type": "Service", name: "Structured Cabling", url: `${LIVE}/structured-cabling-company` },
-          { "@type": "Service", name: "Office Cabling", url: `${LIVE}/office-cabling` },
-          { "@type": "Service", name: "Wi-Fi Cabling", url: `${LIVE}/wifi-cabling` },
-          { "@type": "Service", name: "Optic Fiber Splicing", url: `${LIVE}/optic-fiber-splicing` },
-        ],
-      },
       {
         "@context": "https://schema.org",
         "@type": "FAQPage",
@@ -133,8 +66,7 @@ const buildJsonLd = (img: ShareImage) =>
     faqs,
   );
 
-export default async function Page() {
-  const jsonLd = buildJsonLd(await bannerShareImage(heroData));
+export default function Page() {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd, schemaFilter).replace(/</g, "\\u003c") }} />

@@ -22,24 +22,10 @@ export async function generateMetadata(): Promise<Metadata> {
   };
 }
 
-type ShareImage = Awaited<ReturnType<typeof bannerShareImage>>;
+// Schema: the FAQPage, with its questions from the visible FAQ.
+const jsonLd = withVisibleFaq(data.jsonLd, data.faq.faqData);
 
-// The page's own schema with the share image as its image; the FAQPage questions follow the visible FAQ
-const buildJsonLd = (shareImage: ShareImage) => [
-  ...withVisibleFaq(data.jsonLd, data.faq.faqData).map((item) => {
-    if (!shareImage) return item;
-    if (item["@type"] === "WebPage")
-      return {
-        ...item,
-        primaryImageOfPage: { "@type": "ImageObject", url: shareImage.url, width: shareImage.width, height: shareImage.height, caption: shareImage.alt },
-      };
-    if (item["@type"] === "Service") return { ...item, image: shareImage.url };
-    return item;
-  }),
-];
-
-export default async function Page() {
-  const jsonLd = buildJsonLd(await bannerShareImage(data.hero));
+export default function Page() {
   return (
     <>
       <script

@@ -1,12 +1,6 @@
 import { portfolioData, portfolioFormatted } from "@/app/components/common/data";
 // Generated from the Microsoft pages handoff (a131-gsit-microsoft-pages), word for word.
 import type { MicrosoftPageData } from "../types";
-import { SITE, CANONICAL_SITE } from "@/app/components/common/site";
-import { businessRef } from "@/app/components/common/businessSchema";
-
-const URL = `${CANONICAL_SITE}/onedrive-sharepoint-file-migration`;
-// Schema image: the page's mobile banner (980 × 817, read from the file)
-const IMAGE = `${SITE}/assets/images/microsoft/microsoft-migration-mob-banner.jpeg`;
 
 export const page: MicrosoftPageData = {
   slug: "onedrive-sharepoint-file-migration",
@@ -23,54 +17,7 @@ export const page: MicrosoftPageData = {
     imageAlt: "IT engineer moving files and folders between two monitors during a migration"
   },
   // Schema from the SEO handoff (IDs on the live domain); the FAQPage questions follow the visible FAQ.
-  // The ProfessionalService block is printed site-wide by the shared layout (common/BusinessJsonLd.tsx); these point at it with businessRef.
   jsonLd: [
-    {
-      "@context": "https://schema.org",
-      "@type": "WebSite",
-      "@id": `${CANONICAL_SITE}/#website`,
-      url: `${CANONICAL_SITE}/`,
-      name: "GS IT",
-      inLanguage: "en-US",
-      publisher: businessRef
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "WebPage",
-      "@id": `${URL}#webpage`,
-      url: URL,
-      name: "File Server Migration to SharePoint & OneDrive in Dubai | GS IT",
-      description: "File server migration in Dubai to SharePoint and OneDrive, from file shares, NAS, Box, Dropbox or Google Drive, with permissions mapped by GS IT.",
-      inLanguage: "en-US",
-      isPartOf: { "@id": `${CANONICAL_SITE}/#website` },
-      about: { "@id": `${URL}#service` },
-      breadcrumb: { "@id": `${URL}#breadcrumb` },
-      publisher: businessRef,
-      // The page's mobile banner, at its real size
-      primaryImageOfPage: {
-        "@type": "ImageObject",
-        url: IMAGE,
-        width: 980,
-        height: 817,
-        caption: "IT engineer moving files and folders between two monitors during a migration"
-      }
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "Service",
-      "@id": `${URL}#service`,
-      name: "File Server Migration to SharePoint and OneDrive in Dubai",
-      serviceType: "File server migration to SharePoint and OneDrive",
-      url: URL,
-      description: "GS IT moves company files from file servers, NAS devices, Box, Dropbox, Google Drive, Egnyte and SharePoint Server into SharePoint, OneDrive and Teams. We scan and design the structure, map permissions, and move content in waves with delta syncs so your team keeps working.",
-      provider: businessRef,
-      areaServed: [
-        { "@type": "City", name: "Dubai" },
-        { "@type": "Country", name: "United Arab Emirates" }
-      ],
-      audience: { "@type": "BusinessAudience", audienceType: "Businesses moving file servers and cloud storage to SharePoint and OneDrive" },
-      image: IMAGE
-    },
     {
       "@context": "https://schema.org",
       "@type": "FAQPage"
@@ -104,7 +51,7 @@ export const page: MicrosoftPageData = {
           item: "https://www.gs-it.ae/onedrive-sharepoint-file-migration"
         }
       ]
-    }
+    },
   ],
   heroPhoto: true, // full-width photo banner (was a framed illustration)
   heroOverlay: true, // white fade on the left, behind the copy

@@ -15,7 +15,6 @@ export const seo: BrandPartnerSeo = {
     "GS IT is a Sennheiser partner in Dubai. We supply, install and support TeamConnect ceiling mics, video bars and wireless mics across the UAE. Talk to us.",
   image: `${IMG}/sennheiser-teamconnect-ceiling-hero.webp`,
   imageAlt: "Team meeting in a room equipped with Sennheiser TeamConnect conferencing",
-  brand: "Sennheiser",
   breadcrumb: "Sennheiser Partner Dubai",
 };
 

@@ -1,6 +1,5 @@
 import type { CyberSolutionPage } from "../types";
 import { CANONICAL_SITE } from "@/app/components/common/site";
-import { businessRef } from "@/app/components/common/businessSchema";
 
 // SEO for /endpoint-security: meta, OG/Twitter and schema. The page content stays in ./data.ts;
 // app/(user)/endpoint-security/page.tsx joins the two.
@@ -13,14 +12,6 @@ const DESCRIPTION =
 const OG_TITLE = "Protect Your Business Devices with EPP & EDR | GS IT";
 const OG_DESCRIPTION =
   "Prevent, detect and respond to endpoint threats with centrally managed protection for business devices, configured by GS IT engineers in Dubai.";
-const OFFERS = [
-  "Endpoint Protection Platform (EPP)",
-  "Endpoint Detection & Response (EDR)",
-  "Vulnerability & Patch Management",
-  "Device Control & USB Policies",
-  "Endpoint Data Loss Prevention (DLP)",
-  "Endpoint Privilege Management",
-];
 
 export const pageSeo: Pick<CyberSolutionPage, "seo" | "jsonLd"> = {
   seo: {
@@ -45,26 +36,6 @@ export const pageSeo: Pick<CyberSolutionPage, "seo" | "jsonLd"> = {
   jsonLd: [
     {
       "@context": "https://schema.org",
-      "@type": "WebPage",
-      "@id": `${URL}#webpage`,
-      url: URL,
-      name: TITLE,
-      description: DESCRIPTION,
-      inLanguage: "en",
-      isPartOf: {
-        "@type": "WebSite",
-        "@id": `${CANONICAL_SITE}/#website`,
-        url: `${CANONICAL_SITE}/`,
-        name: "GS IT",
-        publisher: businessRef,
-      },
-      breadcrumb: { "@id": `${URL}#breadcrumb` },
-      about: { "@id": `${URL}#service` },
-      mainEntity: { "@id": `${URL}#service` },
-      publisher: businessRef,
-    },
-    {
-      "@context": "https://schema.org",
       "@type": "BreadcrumbList",
       "@id": `${URL}#breadcrumb`,
       itemListElement: [
@@ -75,36 +46,9 @@ export const pageSeo: Pick<CyberSolutionPage, "seo" | "jsonLd"> = {
     },
     {
       "@context": "https://schema.org",
-      "@type": "Service",
-      "@id": `${URL}#service`,
-      name: "Endpoint Security Solutions in Dubai",
-      serviceType: "Endpoint Protection and Endpoint Detection and Response Services",
-      url: URL,
-      description:
-        "Endpoint protection platform (EPP), endpoint detection and response (EDR), vulnerability and patch management, device control, endpoint DLP and endpoint privilege management for laptops, desktops, servers and POS systems.",
-      provider: businessRef,
-      areaServed: [
-        { "@type": "City", name: "Dubai" },
-        { "@type": "Country", name: "United Arab Emirates" },
-      ],
-      audience: { "@type": "BusinessAudience", name: "Businesses in Dubai and the UAE" },
-      mainEntityOfPage: { "@id": `${URL}#webpage` },
-      hasOfferCatalog: {
-        "@type": "OfferCatalog",
-        name: "Endpoint Security Solutions in Dubai",
-        itemListElement: OFFERS.map((name) => ({ "@type": "Offer", itemOffered: { "@type": "Service", name } })),
-      },
-      isRelatedTo: [
-        { "@type": "Service", name: "Email Security Solutions in Dubai", url: `${CANONICAL_SITE}/email-security` },
-        { "@type": "Service", name: "Mobile Device Management Services in Dubai", url: `${CANONICAL_SITE}/device-management-solutions` },
-      ],
-    },
-    {
-      "@context": "https://schema.org",
       "@type": "FAQPage",
       "@id": `${URL}#faq`,
       url: URL,
-      isPartOf: { "@id": `${URL}#webpage` },
     },
   ],
 };

@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
-import { SITE, CANONICAL_SITE, canonicalUrl, siteRobots } from "@/app/components/common/site";
+import { CANONICAL_SITE, canonicalUrl, siteRobots } from "@/app/components/common/site";
 import { bannerShareImage } from "@/app/components/common/bannerShareImage";
-import { businessRef } from "@/app/components/common/businessSchema";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
 import { withVisibleFaq } from "@/app/components/common/faqSchema";
 import { ROBOTS, ROUTES } from "../shared/it-infrastructure-shared";
@@ -56,8 +55,6 @@ export async function largeHomeWifiSolutionsMetadata(): Promise<Metadata> {
 }
 
 const faq = page.sections.find((s) => s.type === "faq");
-// Schema image: the same banner as the share image, on the site where the files are served
-const IMAGE = `${SITE}${BANNER.mobbanner ?? BANNER.backgroundImage}`;
 
 // The ProfessionalService block is printed site-wide by the shared layout (common/BusinessJsonLd.tsx); these point at it
 // with businessRef. The handoff's WebPage names its WebSite inline (no #website @id), so this page has no WebSite block.
@@ -65,61 +62,6 @@ const IMAGE = `${SITE}${BANNER.mobbanner ?? BANNER.backgroundImage}`;
 // The FAQPage questions follow the visible FAQ.
 const blocks = withVisibleFaq(
   [
-    {
-      "@context": "https://schema.org",
-      "@type": "WebPage",
-      "@id": `${URL}#webpage`,
-      url: URL,
-      name: TITLE,
-      description: DESCRIPTION,
-      inLanguage: "en",
-      isPartOf: { "@type": "WebSite", name: "GS IT", url: `${CANONICAL_SITE}/` },
-      publisher: businessRef,
-      about: { "@id": `${URL}#service` },
-      mainEntity: { "@id": `${URL}#service` },
-      breadcrumb: { "@id": `${URL}#breadcrumb` },
-      primaryImageOfPage: {
-        "@type": "ImageObject",
-        url: IMAGE,
-        width: page.hero.image.width,
-        height: page.hero.image.height,
-        caption: BANNER.backgroundImageAlt,
-      },
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "Service",
-      "@id": `${URL}#service`,
-      name: "Large Home & Villa Wi-Fi Solutions",
-      serviceType: "Wi-Fi design and installation for large homes, villas and estates",
-      description:
-        "Survey-led Wi-Fi design, Cat6A cabling, access point installation and outdoor coverage for multi-floor homes and estates in the UAE.",
-      url: URL,
-      image: IMAGE,
-      mainEntityOfPage: { "@id": `${URL}#webpage` },
-      provider: businessRef,
-      areaServed: [
-        { "@type": "City", name: "Dubai" },
-        { "@type": "Country", name: "United Arab Emirates" },
-      ],
-      audience: { "@type": "Audience", audienceType: "Owners of villas and large homes in the UAE" },
-      isRelatedTo: [
-        { "@type": "Service", name: "Villa cabling", url: canonicalUrl("/villa-cabling") },
-        { "@type": "Service", name: "Managed Wi-Fi", url: canonicalUrl(ROUTES.managedWifi) },
-      ],
-      hasOfferCatalog: {
-        "@type": "OfferCatalog",
-        name: "Large home Wi-Fi services",
-        itemListElement: [
-          "Wired backhaul and cabling",
-          "Multi-floor and solid wall coverage",
-          "Wi-Fi 6E and Wi-Fi 7 hardware",
-          "Smart home and IoT network isolation",
-          "Outdoor and estate grounds coverage",
-          "Network security controls and guest isolation",
-        ].map((name) => ({ "@type": "Offer", itemOffered: { "@type": "Service", name } })),
-      },
-    },
     {
       "@context": "https://schema.org",
       "@type": "BreadcrumbList",
@@ -134,7 +76,6 @@ const blocks = withVisibleFaq(
       "@type": "FAQPage",
       "@id": `${URL}#faq`,
       url: URL,
-      isPartOf: { "@id": `${URL}#webpage` },
     },
   ],
   faq?.type === "faq" ? faq.items : [],

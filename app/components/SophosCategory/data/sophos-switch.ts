@@ -1,4 +1,3 @@
-import { contactData } from "@/app/components/common/data";
 import { sophosEnquiry } from "@/app/components/SophosProduct/products/sophos-shared";
 import type { SophosCategoryData } from "../Index";
 
@@ -11,95 +10,6 @@ const data: Omit<SophosCategoryData, "enquiry"> = {
     "image": "/assets/images/sophos/sophos-switch-hero.webp"
   },
   "jsonLd": [
-    {
-      "@context": "https://schema.org",
-      "@type": "Organization",
-      "name": "GS IT",
-      "url": "https://www.gs-it.ae",
-      "telephone": contactData.phone,
-      "address": {
-        "@type": "PostalAddress",
-        "addressLocality": "Dubai",
-        "addressCountry": "AE"
-      }
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "CollectionPage",
-      "name": "Sophos Network Switches in Dubai & UAE",
-      "url": "https://www.gs-it.ae/sophos-switch",
-      "mainEntity": {
-        "@type": "ItemList",
-        "itemListElement": [
-          {
-            "@type": "ListItem",
-            "position": 1,
-            "name": "Sophos CS101-8",
-            "url": "https://www.gs-it.ae/store/network-switches/sophos/cs101-8"
-          },
-          {
-            "@type": "ListItem",
-            "position": 2,
-            "name": "Sophos CS101-8FP",
-            "url": "https://www.gs-it.ae/store/network-switches/sophos/cs101-8fp"
-          },
-          {
-            "@type": "ListItem",
-            "position": 3,
-            "name": "Sophos CS210-8FP",
-            "url": "https://www.gs-it.ae/store/network-switches/sophos/cs210-8fp"
-          },
-          {
-            "@type": "ListItem",
-            "position": 4,
-            "name": "Sophos CS1010-8FP",
-            "url": "https://www.gs-it.ae/store/network-switches/sophos/cs1010-8fp"
-          },
-          {
-            "@type": "ListItem",
-            "position": 5,
-            "name": "Sophos CS110-24",
-            "url": "https://www.gs-it.ae/store/network-switches/sophos/cs110-24"
-          },
-          {
-            "@type": "ListItem",
-            "position": 6,
-            "name": "Sophos CS110-24FP",
-            "url": "https://www.gs-it.ae/store/network-switches/sophos/cs110-24fp"
-          },
-          {
-            "@type": "ListItem",
-            "position": 7,
-            "name": "Sophos CS210-24FP",
-            "url": "https://www.gs-it.ae/store/network-switches/sophos/cs210-24fp"
-          },
-          {
-            "@type": "ListItem",
-            "position": 8,
-            "name": "Sophos CS110-48",
-            "url": "https://www.gs-it.ae/store/network-switches/sophos/cs110-48"
-          },
-          {
-            "@type": "ListItem",
-            "position": 9,
-            "name": "Sophos CS110-48P",
-            "url": "https://www.gs-it.ae/store/network-switches/sophos/cs110-48p"
-          },
-          {
-            "@type": "ListItem",
-            "position": 10,
-            "name": "Sophos CS110-48FP",
-            "url": "https://www.gs-it.ae/store/network-switches/sophos/cs110-48fp"
-          },
-          {
-            "@type": "ListItem",
-            "position": 11,
-            "name": "Sophos CS210-48FP",
-            "url": "https://www.gs-it.ae/store/network-switches/sophos/cs210-48fp"
-          }
-        ]
-      }
-    },
     {
       "@context": "https://schema.org",
       "@type": "FAQPage"

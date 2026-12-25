@@ -10,7 +10,7 @@ import { bannerShareImage } from "@/app/components/common/bannerShareImage";
 // Page content (data.ts) and this page's own SEO file (seo.ts): meta, OG/Twitter and schema
 const page: CyberSolutionPage = { ...content, ...pageSeo };
 
-// The banner images and alt, for the share image (og:image, twitter:image) and the schema images.
+// The banner images and alt, for the share image (og:image, twitter:image).
 // The mobile banner is the share image.
 const heroBanner = { mobbanner: page.hero.mobileImage ?? page.hero.mobbanner, backgroundImage: page.hero.image.src, backgroundImageAlt: page.hero.image.alt };
 
@@ -29,29 +29,6 @@ export async function generateMetadata(): Promise<Metadata> {
   };
 }
 
-export default async function Page() {
-  const img = await bannerShareImage(heroBanner);
-  // The handoff schema with the banner as the WebPage primary image; the Service image points at it by @id
-  const withImage: CyberSolutionPage = img
-    ? {
-        ...page,
-        jsonLd: page.jsonLd.map((b) =>
-          b["@type"] === "WebPage"
-            ? {
-                ...b,
-                primaryImageOfPage: {
-                  "@type": "ImageObject",
-                  "@id": `${canonicalUrl(`/${page.slug}`)}#primaryimage`,
-                  url: img.url,
-                  contentUrl: img.url,
-                  width: img.width,
-                  height: img.height,
-                  caption: img.alt,
-                },
-              }
-            : b,
-        ),
-      }
-    : page;
-  return <Index page={withImage} />;
+export default function Page() {
+  return <Index page={page} />;
 }

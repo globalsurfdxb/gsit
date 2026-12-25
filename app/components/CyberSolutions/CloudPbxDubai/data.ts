@@ -5,8 +5,6 @@ import { contactData, portfolioData } from "@/app/components/common/data";
 import { CONTACTS, ROBOTS, ROUTES, SITE_NAME, partnerLogo } from "../shared/it-infrastructure-shared";
 // TEMP: reuse the IT AMC page's client logos until cloud PBX has its own
 import { TrustedbyData as CLIENT_LOGOS } from "@/app/components/ItAmcDubai/data";
-
-import { BUSINESS_ID } from "@/app/components/common/businessSchema";
 const QUOTE = "#cloud-pbx-quote";
 const CALL = { text: contactData.phone, href: contactData.phoneHref, outline: true, icon: "Phone" };
 const IMG = "/assets/images/unified-communications";
@@ -827,31 +825,6 @@ export const cloudPbxDubai: CyberSolutionPage = {
   jsonLd: [
     {
       "@context": "https://schema.org",
-      "@type": "WebPage",
-      "@id": `${SITE}/cloud-pbx-dubai#webpage`,
-      url: `${SITE}/cloud-pbx-dubai`,
-      name: "Cloud PBX Dubai | Cloud Phone System for Business | GS IT",
-      description: "Cloud PBX in Dubai from GS IT. A hosted business phone system with UAE numbers, IVR, mobile and desktop apps, and calling across every office.",
-      inLanguage: "en",
-      isPartOf: {
-        "@type": "WebSite",
-        "@id": `${SITE}/#website`,
-        url: `${SITE}/`,
-        name: "GS IT",
-        publisher: { "@id": BUSINESS_ID },
-      },
-      publisher: { "@id": BUSINESS_ID },
-      primaryImageOfPage: {
-        "@type": "ImageObject",
-        url: `${SITE}${IMG}/cloud-pbx-dubai-og.jpg`,
-        width: 1200,
-        height: 630,
-      },
-      breadcrumb: { "@id": `${SITE}/cloud-pbx-dubai#breadcrumb` },
-      mainEntity: { "@id": `${SITE}/cloud-pbx-dubai#service` },
-    },
-    {
-      "@context": "https://schema.org",
       "@type": "BreadcrumbList",
       "@id": `${SITE}/cloud-pbx-dubai#breadcrumb`,
       itemListElement: [
@@ -861,56 +834,8 @@ export const cloudPbxDubai: CyberSolutionPage = {
     },
     {
       "@context": "https://schema.org",
-      "@type": "Service",
-      "@id": `${SITE}/cloud-pbx-dubai#service`,
-      name: "Cloud PBX Solutions in Dubai",
-      alternateName: ["Cloud phone system", "Hosted PBX", "Cloud business phone system"],
-      serviceType: "Cloud PBX and cloud business phone system setup, number migration and support",
-      category: "Unified Communications",
-      description:
-        "Requirements review, platform selection, SIP trunk and number migration with a licensed UAE telecom operator, auto-attendant and call flow design, IP phone and app setup, and ongoing support for cloud-hosted business phone systems in Dubai and the UAE.",
-      url: `${SITE}/cloud-pbx-dubai`,
-      image: `${SITE}${IMG}/cloud-pbx-dubai-og.jpg`,
-      provider: { "@id": BUSINESS_ID },
-      brand: [
-        { "@type": "Brand", name: "3CX" },
-        { "@type": "Brand", name: "Yeastar" },
-        { "@type": "Brand", name: "Microsoft" },
-      ],
-      areaServed: [
-        {
-          "@type": "City",
-          name: "Dubai",
-          containedInPlace: { "@type": "Country", name: "United Arab Emirates" },
-        },
-        { "@type": "Country", name: "United Arab Emirates" },
-      ],
-      audience: {
-        "@type": "BusinessAudience",
-        name: "SMEs, enterprises and multi-branch businesses in the UAE",
-      },
-      isRelatedTo: [
-        { "@type": "Service", name: "IP Phone Solutions", url: `${SITE}${ROUTES.ipPhone}` },
-        { "@type": "Service", name: "Call Centre Solutions", url: `${SITE}${ROUTES.callCenter}` },
-      ],
-      hasOfferCatalog: {
-        "@type": "OfferCatalog",
-        name: "Cloud PBX services",
-        itemListElement: [
-          { "@type": "Offer", itemOffered: { "@type": "Service", name: "Cloud PBX requirements review and platform recommendation" } },
-          { "@type": "Offer", itemOffered: { "@type": "Service", name: "SIP trunk setup and number migration" } },
-          { "@type": "Offer", itemOffered: { "@type": "Service", name: "Auto-attendant, IVR and call flow design" } },
-          { "@type": "Offer", itemOffered: { "@type": "Service", name: "IP phone, desktop and mobile app setup" } },
-          { "@type": "Offer", itemOffered: { "@type": "Service", name: "Collaboration-app calling with Direct Routing" } },
-          { "@type": "Offer", itemOffered: { "@type": "Service", name: "Cloud PBX training and ongoing support" } },
-        ],
-      },
-    },
-    {
-      "@context": "https://schema.org",
       "@type": "FAQPage",
       "@id": `${SITE}/cloud-pbx-dubai#faq`,
-      isPartOf: { "@id": `${SITE}/cloud-pbx-dubai#webpage` },
       mainEntity: [],
     },
   ],

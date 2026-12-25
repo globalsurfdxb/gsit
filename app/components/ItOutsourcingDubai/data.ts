@@ -3,7 +3,6 @@ import type { ManagedItPage } from "@/app/components/ManagedIt/types";
 import { SITE } from "@/app/components/common/site";
 import { portfolioData, portfolioFormatted } from "@/app/components/common/data";
 
-import { BUSINESS_ID } from "@/app/components/common/businessSchema";
 const IMG = "/assets/images/it-outsourcing-dubai";
 const PATH = "/it-outsourcing-dubai";
 const TITLE = "IT Outsourcing Services in Dubai | GS IT";
@@ -881,39 +880,6 @@ export const itOutsourcingDubai: ManagedItPage = {
   jsonLd: [
     {
       "@context": "https://schema.org",
-      "@type": "WebSite",
-      "@id": `${SITE}/#website`,
-      url: `${SITE}/`,
-      name: "GS IT",
-      inLanguage: "en-US",
-      publisher: { "@id": BUSINESS_ID },
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "WebPage",
-      "@id": `${SITE}${PATH}#webpage`,
-      url: `${SITE}${PATH}`,
-      name: META_TITLE,
-      description: DESCRIPTION,
-      inLanguage: "en-US",
-      isPartOf: { "@id": `${SITE}/#website` },
-      publisher: { "@id": BUSINESS_ID },
-      about: { "@id": `${SITE}${PATH}#service` },
-      mainEntity: { "@id": `${SITE}${PATH}#service` },
-      breadcrumb: { "@id": `${SITE}${PATH}#breadcrumb` },
-      primaryImageOfPage: {
-        "@type": "ImageObject",
-        "@id": `${SITE}${PATH}#primaryimage`,
-        url: `${SITE}${IMG}/it-outsourcing-dubai-og.jpg`,
-        contentUrl: `${SITE}${IMG}/it-outsourcing-dubai-og.jpg`,
-        width: 920,
-        height: 765,
-
-        caption: HERO_ALT,
-      },
-    },
-    {
-      "@context": "https://schema.org",
       "@type": "BreadcrumbList",
       "@id": `${SITE}${PATH}#breadcrumb`,
       itemListElement: [
@@ -934,79 +900,8 @@ export const itOutsourcingDubai: ManagedItPage = {
     },
     {
       "@context": "https://schema.org",
-      "@type": "Service",
-      "@id": `${SITE}${PATH}#service`,
-      name: "IT Outsourcing Services in Dubai",
-      serviceType: [
-        "IT outsourcing",
-        "Co-managed IT",
-        "Outsourced IT department",
-        "Project-based IT outsourcing",
-      ],
-      description:
-        "GS IT runs IT end to end or alongside in-house teams for UAE businesses: helpdesk and user support, 24/7 NOC monitoring under the client contract terms, on-site engineers, patching and maintenance, cybersecurity management, Microsoft 365 and cloud administration, procurement and third-party provider management.",
-      url: `${SITE}${PATH}`,
-      image: { "@id": `${SITE}${PATH}#primaryimage` },
-      mainEntityOfPage: { "@id": `${SITE}${PATH}#webpage` },
-      provider: { "@id": BUSINESS_ID },
-      areaServed: [
-        { "@type": "City", name: "Dubai" },
-        { "@type": "Country", name: "United Arab Emirates" },
-      ],
-      isRelatedTo: [
-        {
-          "@type": "Service",
-          name: "Managed IT Services",
-          url: `${SITE}/managed-it-services-dubai`,
-        },
-        {
-          "@type": "Service",
-          name: "IT AMC Services",
-          url: `${SITE}/it-amc-dubai`,
-        },
-        {
-          "@type": "Service",
-          name: "24/7 IT Monitoring (NOC)",
-          url: `${SITE}/24-7-it-monitoring-noc-dubai`,
-        },
-        {
-          "@type": "Service",
-          name: "On-Call and 24/7 IT Support",
-          url: `${SITE}/oncall-it-support-dubai`,
-        },
-        {
-          "@type": "Service",
-          name: "IT Consulting",
-          url: `${SITE}/it-consulting`,
-        },
-      ],
-      hasOfferCatalog: {
-        "@type": "OfferCatalog",
-        name: "IT outsourcing models",
-        itemListElement: [
-          {
-            "@type": "Offer",
-            itemOffered: { "@type": "Service", name: "Fully Managed IT" },
-          },
-          {
-            "@type": "Offer",
-            itemOffered: { "@type": "Service", name: "Co-Managed IT" },
-          },
-          {
-            "@type": "Offer",
-            itemOffered: {
-              "@type": "Service",
-              name: "Project-Based Outsourcing",
-            },
-          },
-        ],
-      },
-    },
-    {
-      "@context": "https://schema.org",
       "@type": "FAQPage",
       "@id": `${SITE}${PATH}#faq`,
-      isPartOf: { "@id": `${SITE}${PATH}#webpage` },
       mainEntity: FAQS.map((f) => ({
         "@type": "Question",
         name: f.question,

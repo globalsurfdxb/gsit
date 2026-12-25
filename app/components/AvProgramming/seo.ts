@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import { SITE, canonicalUrl } from "@/app/components/common/site";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
-import { businessRef } from "@/app/components/common/businessSchema";
 import data from "./data.json";
 
 // Head tags and JSON-LD for /av-programming, from the SEO handoff
@@ -30,35 +29,7 @@ export const avProgrammingMetadata: Metadata = {
   twitter: { card: "summary_large_image", title: OG_TITLE, description: OG_DESCRIPTION, images: [{ url: IMAGE.url, alt: IMAGE.alt }] },
 };
 
-const areaServed = [
-  { "@type": "City", name: "Dubai" },
-  { "@type": "Country", name: "United Arab Emirates" },
-];
-
 const blocks = [
-  {
-    "@context": "https://schema.org",
-    "@type": "Service",
-    "@id": `${URL}#service`,
-    name: "AV Programming Services in Dubai",
-    serviceType: "Audio Visual Programming",
-    url: URL,
-    description:
-      "Professional AV programming services covering control system programming, DSP configuration, custom touch panel interfaces, audio and video signal routing, meeting platform integration and existing AV system reprogramming.",
-    provider: businessRef,
-    areaServed,
-    hasOfferCatalog: {
-      "@type": "OfferCatalog",
-      name: "AV Programming Services",
-      itemListElement: [
-        "Control System Programming",
-        "Audio and DSP Programming",
-        "Video and Signal Routing",
-        "Platform and Building Integration",
-        "Existing AV System Reprogramming",
-      ].map((name) => ({ "@type": "Offer", itemOffered: { "@type": "Service", name } })),
-    },
-  },
   // Questions come from the visible FAQ so the two always match
   {
     "@context": "https://schema.org",

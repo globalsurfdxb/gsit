@@ -49,7 +49,7 @@ const page = async ({ params }: PageProps) => {
 
     return (
         <>
-            <ProductJsonLd data={data} brand="OneScreen" />
+            <ProductJsonLd data={data} />
             <Index data={data} />
         </>
     );

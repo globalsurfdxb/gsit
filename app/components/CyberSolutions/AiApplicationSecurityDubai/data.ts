@@ -3,8 +3,6 @@ import type { CyberSolutionPage } from "../types";
 import { CANONICAL_SITE as LIVE } from "@/app/components/common/site";
 import { contactData, portfolioData } from "@/app/components/common/data";
 import { CLIENT_LOGOS, CONTACTS, CRUMBS, ROBOTS, partnerLogo } from "../shared/network-security-shared";
-
-import { BUSINESS_ID } from "@/app/components/common/businessSchema";
 const HERO = "/assets/images/cyber-security/cyber-ai-app-security-hero.webp";
 const QUOTE = "#ai-quote";
 const PAGE_URL = `${LIVE}/ai-application-security-dubai`; // schema addresses on the live domain, as in the SEO handoff
@@ -556,60 +554,8 @@ export const aiApplicationSecurity: CyberSolutionPage = {
   jsonLd: [
     {
       "@context": "https://schema.org",
-      "@type": "WebSite",
-      "@id": `${LIVE}/#website`,
-      url: `${LIVE}/`,
-      name: "GS IT",
-      inLanguage: "en",
-      publisher: { "@id": BUSINESS_ID },
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "WebPage",
-      "@id": `${PAGE_URL}#webpage`,
-      url: PAGE_URL,
-      name: "AI Application Security Dubai | AI Firewall | GS IT",
-      description: "AI application security in Dubai for chatbots, LLM apps and AI agents. GS IT assesses AI risk, then deploys and tunes guardrails. Get a consultation.",
-      inLanguage: "en",
-      isPartOf: { "@id": `${LIVE}/#website` },
-      publisher: { "@id": BUSINESS_ID },
-      breadcrumb: { "@id": `${PAGE_URL}#breadcrumb` },
-      mainEntity: { "@id": `${PAGE_URL}#service` },
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "Service",
-      "@id": `${PAGE_URL}#service`,
-      name: "AI Application Security in Dubai",
-      serviceType: "AI application security and AI runtime protection",
-      description: "AI security assessment and AI security implementation for chatbots, enterprise AI assistants, generative AI applications and AI agents in Dubai.",
-      url: PAGE_URL,
-      provider: { "@id": BUSINESS_ID },
-      areaServed: [
-        { "@type": "City", name: "Dubai", containedInPlace: { "@type": "Country", name: "United Arab Emirates" } },
-        { "@type": "Country", name: "United Arab Emirates" },
-      ],
-      audience: { "@type": "BusinessAudience", name: "Businesses in Dubai using AI applications" },
-      isRelatedTo: [
-        { "@type": "Service", name: "Next-generation firewalls", url: `${LIVE}/next-generation-firewall` },
-        { "@type": "Service", name: "Cloud firewalls", url: `${LIVE}/cloud-firewall` },
-        { "@type": "Service", name: "Web application firewalls", url: `${LIVE}/web-application-firewall-dubai` },
-        { "@type": "Service", name: "Cybersecurity services", url: `${LIVE}/cyber-security-solutions-dubai` },
-      ],
-      hasOfferCatalog: {
-        "@type": "OfferCatalog",
-        name: "AI application security services",
-        itemListElement: [
-          { "@type": "Offer", itemOffered: { "@type": "Service", name: "AI Security Assessment" } },
-          { "@type": "Offer", itemOffered: { "@type": "Service", name: "AI Security Implementation" } },
-        ],
-      },
-    },
-    {
-      "@context": "https://schema.org",
       "@type": "FAQPage",
       "@id": `${PAGE_URL}#faq`,
-      isPartOf: { "@id": `${PAGE_URL}#webpage` },
       mainEntity: [],
     },
     {
