@@ -1490,8 +1490,8 @@ export const coverageModelsData = {
     },
     {
       id: "structured-handover",
-      tag: "SWITCHING PROVIDER?",
-      title: "Structured Handover",
+      tag: "STRUCTURED HANDOVER",
+      title: "Switching Provider?",
       cue: "Learn more",
       description:
         "Already under AMC elsewhere? Switch to GS IT through a planned 3-day handover.",
