@@ -50,7 +50,7 @@ const FAQS = [
   {
     question: "How much do managed IT services cost in Dubai?",
     answer:
-      "You pay one fixed monthly fee, set after a free IT assessment. The fee depends on your users and devices, number of locations, SLA coverage, compliance needs and Microsoft cloud scope. We send a documented proposal, so you know exactly what is covered before you commit.",
+      "The price depends on your users and devices, number of locations, SLA coverage, compliance needs and Microsoft cloud scope. After a free IT assessment, we send a documented proposal, so you know exactly what is covered before you commit.",
   },
 ];
 
@@ -130,13 +130,13 @@ export const managedItServicesDubai: ManagedItPage = {
         href: "#whats-included",
         outline: false,
       },
-      { text: "Get a managed <uppercase>IT</uppercase> quote", href: "#get-started", outline: true, transparent: true } 
+      { text: "Book your IT assessment", href: "#get-started", outline: true, transparent: true } 
      
     ],
     points: [
       { value: "24/7", desc: "Proactive monitoring" },
       { value: "10 Min", desc: "Remote response on critical issues" },
-      { value: "vCIO", desc: "IT strategy included" },
+      { value: "Virtual CIO", desc: "for IT strategy" },
       { value: "One", desc: "Fixed monthly fee" },
     ],
     image: {
@@ -263,7 +263,7 @@ export const managedItServicesDubai: ManagedItPage = {
           [
             "security",
             "Cybersecurity",
-            "Security devices supported and maintained",
+            "Firewall, endpoint and email security supported within scope",
             "Firewall, endpoint and email run as one defense layer, with scope set by plan and SOC on Enterprise",
           ],
           [
@@ -281,7 +281,7 @@ export const managedItServicesDubai: ManagedItPage = {
           [
             "identity",
             "Identity & access",
-            "Account support on request",
+            "User access supported within scope",
             "Joiner, mover and leaver access handled to policy",
           ],
           [
@@ -534,7 +534,7 @@ export const managedItServicesDubai: ManagedItPage = {
               { label: "Helpdesk support", value: "24/7" },
               { label: "Patch management", value: "Automated" },
               { label: "Dedicated engineer + team lead", value: "Included" },
-              { label: "On-site visits", value: "Unlimited" },
+              { label: "On-site visits", value: "As required" },
               { label: "Full cybersecurity stack", value: "Included" },
               { label: "vCIO review + roadmap", value: "Monthly" },
               { label: "DR portal + tested recovery", value: "Included" },
@@ -545,7 +545,7 @@ export const managedItServicesDubai: ManagedItPage = {
         disclaimer: "",
       },
       box: {
-        title: "What shapes your monthly fee",
+        title: "What shapes your quote",
         text: "We quote against your real environment, using your plan as a starting point. \nThe assessment is free and comes with a documented scope.",
         checks: [
           "Number of users and devices",
@@ -555,7 +555,7 @@ export const managedItServicesDubai: ManagedItPage = {
           "Industry compliance needs",
           "Microsoft 365 and Azure scope",
         ],
-        button: { text: "Get your quote", href: "#get-started" },
+        button: { text: "Book your IT assessment", href: "#get-started" },
       },
     },
     {
@@ -844,14 +844,14 @@ export const managedItServicesDubai: ManagedItPage = {
       points: [
         "Free assessment, no commitment",
         "Documented scope and SLA",
-        "One fixed monthly fee",
+        "Clear price before you commit",
         "Reply within one business day",
       ],
       contactButtons: true,
       form: {
-        title: "Request a managed IT quote",
+        title: "Tell Us About Your IT",
         subtitle: "We reply within one business day.",
-        submitText: "Request my quote",
+        submitText: "Book my assessment",
         fields: [
           {
             name: "name",

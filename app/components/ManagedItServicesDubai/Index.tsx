@@ -24,14 +24,14 @@ const Index = () => (
     <Hero page={page} />
     {/* Hidden: <IntroSection s={section(page, 0, "intro")} /> #understanding */}
     <StrugglingIssuesSection data={section(page, 0, "issues").data} />
-    <ComparisonSection s={section(page, 1, "comparison")} /> {/* #amc-vs-managed */}
     <TagCardsSection s={section(page, 2, "tagCards")} /> {/* #whats-included */}
-    <TeamSection s={section(page, 3, "team")} /> {/* #team */}
+    <ComparisonSection s={section(page, 1, "comparison")} /> {/* #amc-vs-managed */}
     <ChecklistsSection s={section(page, 4, "checklists")} /> {/* #right-fit */}
     <TiersSection s={section(page, 5, "tiers")} /> {/* #plans */}
     <TiersSection s={section(page, 6, "tiers")} /> {/* #sla */} 
-    <CtaBarSection s={section(page, 8, "ctaBar")} /> {/* #discovery-call */}
      <ReviewsSection s={section(page, 7, "reviews")} /> {/* #reviews */}
+    <TeamSection s={section(page, 3, "team")} /> {/* #team */}
+    <CtaBarSection s={section(page, 8, "ctaBar")} /> {/* #discovery-call */}
     <IconGridSection s={section(page, 9, "iconGrid")} /> {/* #industries */}
     <StepsSection s={section(page, 10, "steps")} /> {/* #getting-started */}
     <RelatedSection s={section(page, 11, "related")} /> {/* #related */}

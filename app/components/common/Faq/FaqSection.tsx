@@ -8,7 +8,7 @@ import FaqContact from "./FaqContact";
 interface FaqItem {
   question: string;
   answer: string;
-  links?: { text: string; href?: string }[]; // phrases in the answer that link to another page
+  links?: { text: string; href?: string; occurrence?: number }[]; // phrases in the answer that link to another page (see common/TextLinks)
   // opt-in: the question's group; a subheading with it shows above the first question of each group
   category?: string;
 }

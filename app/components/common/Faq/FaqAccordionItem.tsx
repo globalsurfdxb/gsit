@@ -7,7 +7,7 @@ interface FaqAccordionItemProps {
   number: string;
   question: string;
   answer: string;
-  links?: { text: string; href?: string }[]; // phrases in the answer that link to another page
+  links?: { text: string; href?: string; occurrence?: number }[]; // phrases in the answer that link to another page (see common/TextLinks)
   isOpen: boolean;
   onToggle: () => void;
   heading?: boolean; // opt-in: wrap the question button in an <h3>
