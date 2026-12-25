@@ -6,7 +6,7 @@ const ARROW = "/assets/images/icons/fullarrow.svg";
 
 // Page banner: tag, heading, buttons and key figures over the hero photo (its own crop on phones)
 // art: optional inline illustration in place of the hero photo (e.g. the IoT page's animated building SVG)
-// darkTone: white copy on a fade in this hex colour, for dark navy banner photos (e.g. the IoT page); leave off for the usual white fade
+// darkTone: white copy on a fade in this hex colour, for dark navy banner photos (e.g. the IoT page), from 768px up; phones keep the light banner. Leave off for the usual white fade
 // desktopOverlay: the full-width fade over the desktop photo (default on); false uses the banner's standard side fade instead
 // sideFadeWide: with desktopOverlay false, keep that side fade on wide screens (1715px+) too
 // sideFadeVariant: with desktopOverlay false, look of that side fade: "default" (current), "medium" or "light" (lighter, spread wider)
@@ -62,7 +62,7 @@ export default function Hero({
       sideFadeVariant={sideFadeVariant}
       customFade={noFade ? "none" : undefined}
       tabletOverlay={noFade}
-      darkMode={!!darkTone}
+      darkMode={!!darkTone} darkModeDesktopOnly
       darkTone={darkTone}
       contentWidthLg="60"
       art={art}

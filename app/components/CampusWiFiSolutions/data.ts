@@ -7,9 +7,11 @@ export const bannerData = {
   highlightLast: 3,
   description: "GS IT plans and installs enterprise and campus Wi-Fi solutions for organizations running large multi-building sites across the UAE.",
   backgroundImage: "/assets/images/campuswi-fi/enterprise-wifi-banner.jpg",
-  mobbanner: "/assets/images/campuswi-fi/enterprise-wifi-mob-banner.jpg", // also the share image (page.tsx)
+  mobbanner: "/assets/images/campuswi-fi/enterprise-wifi-mob-banner.jpg", // also the share image (seo.ts)
+  // One alt for every screen and the share image, from the SEO handoff
+  backgroundImageAlt: "People working on laptops at an outdoor table on a sunny campus",
   points: [
-    { value: `${portfolioData.years}+`, desc: "Delivering Wi-Fi solutions across the UAE" },
+    { value: `${portfolioData.years}+`, desc: "Years delivering Wi-Fi solutions across the UAE" },
     { value: "Wi-Fi 6 / 6E / 7", desc: "Current standards specified & installed" },
     { value: 'Survey-Led', desc: "Coverage measured before any quotation" },
     { value: "One Contract", desc: "Cabling & wireless under one agreement" }
@@ -20,8 +22,16 @@ export const bannerData = {
       icon: "/assets/images/icons/fullarrow.svg",
       bgButton: "bg-primary",
       dark: true,
-      href: "/",
-    } 
+      href: "#services", // the "Advanced Wi-Fi Connectivity" section (id set in Index.tsx)
+      hideUrl: true,
+    },
+    {
+      text: "Get a quote",
+      icon: "/assets/images/icons/fullarrow.svg",
+      bgButton: "bg-white",
+      dark: false,
+      href: "/contact-it-services-dubai", // same page as the other contact CTAs on this page
+    },
   ],
 };
  
@@ -35,28 +45,24 @@ servicesData: [
     icon: "Wifi",
     title: "New Site or Fit-Out",
     description: "Synchronized wireless design and cabling execution prior to ceiling closure.",
-    href: "#",
     featured: true,
   },
   {
     icon: "Binoculars",
     title: "Existing Network Rebuild",
     description: "We survey what is already installed, then rebuild the parts that fail under load.",
-    href: "#",
     featured: true,
   },
   {
     icon: "Expand",
     title: "Expansion to New Blocks",
     description: "New buildings join your existing controller without replacing what already works.",
-    href: "#",
     featured: true,
   },
   {
     icon: "HeartHandshake",
     title: "Handover From Another Provider",
     description: "We take over networks installed by others after a full audit of the current setup.",
-    href: "#",
     featured: true,
   },
 ],
@@ -69,11 +75,11 @@ export const partnersHeaderData = {
   highlightLast: 1,
 }
 export const partnerslogoData = [
-  { src: "/assets/images/campuswi-fi/partner1.svg", alt: "" },
-  { src: "/assets/images/campuswi-fi/partner2.svg", alt: "" },
-  { src: "/assets/images/campuswi-fi/partner3.svg", alt: "" },
-  { src: "/assets/images/campuswi-fi/partner4.svg", alt: "" },
-  { src: "/assets/images/campuswi-fi/partner5.svg", alt: "" }, 
+  { src: "/assets/images/campuswi-fi/partner1.svg", alt: "D-Link" },
+  { src: "/assets/images/campuswi-fi/partner2.svg", alt: "TP-Link" },
+  { src: "/assets/images/campuswi-fi/partner3.svg", alt: "Cisco" },
+  { src: "/assets/images/campuswi-fi/partner4.svg", alt: "Aruba" },
+  { src: "/assets/images/campuswi-fi/partner5.svg", alt: "EnGenius" },
 ];
 
 
@@ -89,14 +95,15 @@ export const recomData = {
   description: "Speak with our network specialists to map out unified campus Wi-Fi solutions for your property.",
 points:['Complimentary Site Walkthrough','Survey-Led Coverage Design','Indicative Budget Range Provided','Response Within One Working Day'],
   cta: "Talk to <uppercase>W</uppercase>i-<uppercase>F</uppercase>i experts ",
+  ctaHref: "/contact-it-services-dubai",
 };
 
 
 
 export const industriesData = {
   tag: "INDUSTRIES WE SERVE ",
-  heading: "Managed Wireless Networks \n Architecture for Diverse Sectors ",
-  highlightLast: 4,
+  heading: "Enterprise Wi-Fi Networks \n for Diverse Sectors",
+  highlightLast: 3,
   subhead:
     "High-demand environments across the UAE trust GS IT for wireless networks that hold up under challenging operational conditions and growing device loads.",
 data: [
@@ -146,8 +153,8 @@ data: [
 
 industryCTA: {
   title: "Your Environment",
-  description: `${portfolioFormatted.clients}+ clients across diverse sectors, we've got you covered.`,
-  href: "/",
+  description: `Trusted by ${portfolioFormatted.clients}+ clients across diverse sectors. Whatever your environment, we've got you covered.`,
+  href: "/contact-it-services-dubai",
 },
 };
   export const serverChoicesData = {
@@ -155,7 +162,7 @@ industryCTA: {
   heading: "Building Reliable Campus \n Wi-Fi Networks Across the UAE ",
   highlightLast: 5 ,
   subhead:
-    "GS IT delivers enterprise and campus Wi-Fi solutions across office towers, healthcare facilities, hospitality environments, education campuses, and industrial sites in the Emirates.",
+    "GS IT delivers enterprise and campus Wi-Fi solutions across office towers, healthcare facilities, hospitality environments, education campuses, and industrial sites in the Emirates. Enterprise Wi-Fi differs from standard business Wi-Fi in that many access points are managed together from one controller, with central policies, fast roaming and separate guest and staff networks, so it holds up across large sites and many users.",
  items: [
   {
     type: "card",
@@ -167,16 +174,18 @@ industryCTA: {
     type: "card",
     icon: "Box",
     title: "High-Density Planning",
-    description: "Lecture theatres, wards and warehouse aisles each receive a capacity model matched to their real user load.",
+    description: "Lecture theaters, wards and warehouse aisles each receive a capacity model matched to their real user load.",
   },
   {
     type: "image",
     image: "/assets/images/campuswi-fi/overview1.jpeg",
+    alt: "Student sitting on campus steps working on a laptop",
     title: "",
   },
   {
     type: "image",
     image: "/assets/images/campuswi-fi/overview2.jpeg",
+    alt: "Four students studying together at an outdoor campus table",
     title: "",
   },
   {
@@ -189,7 +198,7 @@ industryCTA: {
     type: "card",
     icon: "BookCheck",
     title: "Documented Delivery",
-    description: "Drawings, configuration exports and validation readings are passed on to your team to avoid future confusions.",
+    description: "Drawings, configuration exports and validation readings are passed on to your team to avoid future confusion.",
   },
 ],
 };
@@ -213,10 +222,12 @@ export const faqHeaderData = {
   {
     question: "Do existing switches and cabling need replacing?",
     answer: "Usually, only part of it does. Access points on current standards draw more power and need more uplink capacity than older cabling can carry. We check switch capacity and cable grade during the survey, then list only the sections that genuinely need upgrading.",
+    links: [{ text: "cabling", href: "/structured-cabling-company" }],
   },
   {
     question: "How is outdoor coverage powered and connected?",
     answer: "Outdoor access points are powered over Ethernet from the nearest indoor switch room. Copper runs are limited to 100 meters, so anything further needs a fiber link and a weatherproof enclosure holding a local switch. Large area Wi-Fi coverage across open ground normally uses both methods together.",
+    links: [{ text: "fiber link", href: "/structured-cabling-company" }],
   },
   {
     question: "Will devices stay connected when users move between buildings?",
@@ -233,6 +244,10 @@ export const faqHeaderData = {
   {
     question: "Who manages the network after handover?",
     answer: "GS IT manages it under a managed Wi-Fi agreement or an AMC. Both options cover monitoring, firmware updates, and fault resolution for the wireless network. Support requests raised without one of these agreements in place are handled as separate chargeable visits.",
+    links: [
+      { text: "managed Wi-Fi agreement", href: "/managed-wifi-solutions-dubai" },
+      { text: "AMC", href: "/it-amc-dubai" },
+    ],
   },
   {
     question: "What does GS IT need before a design can be produced?",
@@ -321,7 +336,7 @@ export const WifiServicesData = {
       image: "/assets/images/campuswi-fi/ser6.jpeg",
       title: "Managed Wi-Fi Solutions",
       description: "Our technical team manages daily network monitoring, fixes, and updates for you.",
-      href: "#",
+      href: "/managed-wifi-solutions-dubai",
     },
   ],
 };
@@ -330,7 +345,7 @@ export const ITArchitectureData = {
   heading: "Engineering Certainty for \n Large Campus Wi-Fi Deployments",
   highlightLast: 4,
   subhead:
-    "Dedicated project oversight guarantees enterprise wireless solutions in Dubai integrate without operational downtime.",
+    "Dedicated project oversight keeps enterprise wireless installations in Dubai on schedule and limits disruption to live operations.",
   items: [
   {
     type: "card",
@@ -340,12 +355,12 @@ export const ITArchitectureData = {
   {
     type: "card",
     title: "Single-Partner Simplicity",
-    description: "Access point counts in your proposal reflect physical data captured during the site survey.",
+    description: "Cabling and wireless are delivered by one GS IT team under a single contract, so you deal with one accountable partner.",
   },
   {
     type: "card",
     title: "Compliance-Driven \n Design",
-    description: "Network architectures strictly align with TDRA standards and specific security regulations.",
+    description: "Network designs follow applicable TDRA requirements and your site's security policies.",
   },
   {
     type: "card",

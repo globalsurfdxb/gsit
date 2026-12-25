@@ -11,7 +11,7 @@ import { bannerData, overviewData, rangeData, servicesData, traitsData, whyData,
 // Yamaha audio partner page: the Yamaha pro audio range, our services, FAQs and a dark closing CTA
 const Index = () => (
   <>
-    <BannerMain bannerData={bannerData} darkMode blackOverlay descstyle="max-w-[62ch]" />
+    <BannerMain bannerData={bannerData} darkMode darkModeDesktopOnly blackOverlay descstyle="max-w-[62ch]" />
     <OverviewBento data={overviewData} variant={"defaultBorder"} subtitleClass="max-w-[52ch]" />
     <CategoryGroups data={rangeData} variant={"defaultBorder"} subtitleClass="max-w-[52ch]" />
     <ServicesGrid data={servicesData} variant={"defaultBorder"} subtitleClass="max-w-[52ch]" />

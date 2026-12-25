@@ -19,7 +19,7 @@ import { bannerData, recomData, WifiServicesData, throwDistanceData, IndustriesH
 const Index = () => {
   return (
     <>
-      <BannerMain bannerData={bannerData} darkMode={true} classpointdes="lg:w-[170px]  2xl:w-[198.75px]" descstyle="max-w-[59ch]" padding={'pt-[332px] pb-4 md:py-[82px]  lg:py-[80px] 2xl:py-[128px]  3xl:py-[136px]'} />
+      <BannerMain bannerData={bannerData} darkMode={true} darkModeDesktopOnly classpointdes="lg:w-[170px]  2xl:w-[198.75px]" descstyle="max-w-[59ch]" padding={'pt-[332px] pb-4 md:py-[82px]  lg:py-[80px] 2xl:py-[128px]  3xl:py-[136px]'} />
       <TrustedBy TrustedbyData={TrustedbyData} />
       <Overview data={overviewData} variant={'defaultBorder'} subtitleClass="lg:max-w-[32ch] xl:max-w-[50ch]" />
       <OurSolutions data={WifiServicesData} variant={'subtitle'} />

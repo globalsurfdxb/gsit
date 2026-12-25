@@ -87,6 +87,9 @@ interface BannerProps {
   // Opt-in: hide every overlay over the photo (white or tone fade, tablet fade, black layer) from this screen width up,
   // in px, e.g. 1280 (xl) or 1340. Smaller screens keep it. Off by default.
   hideOverlayFrom?: number;
+  // Opt-in: image quality of the banner photos (mobile and desktop <Image>), e.g. 90. Must be listed in
+  // images.qualities in next.config.ts. Off by default: 75, as before.
+  imageQuality?: number;
   // Opt-in, with desktopOverlay (white): a soft fade in place of the default one, set per screen width in % of the banner.
   // solid: white up to here; end: fully clear from here; between them the white thins out smoothly.
   // from: screen width in px it applies from (leave out on the first entry), e.g.
@@ -255,6 +258,7 @@ export default function BannerMain({
   darkTone,
   desktopOverlay = false,
   hideOverlayFrom,
+  imageQuality = 75,
   overlayFade,
   sideFadeWide = false,
   sideFadeVariant = "default",
@@ -372,7 +376,7 @@ export default function BannerMain({
             width={900}
             height={900}
             sizes="(max-width: 767px) 100vw, 1px"
-            quality={75}
+            quality={imageQuality}
             alt={(useMobbannerAlt ? bannerData.mobbannerAlt : undefined) ?? bannerData.backgroundImageAlt ?? ""}
             className={`w-full rounded-t-2xl object-cover ${mobileImageRatio ? "" : "min-h-[340px]"}`}
             style={mobileImageRatio ? { aspectRatio: mobileImageRatio, objectPosition: mobileImagePosition } : undefined}
@@ -416,6 +420,7 @@ export default function BannerMain({
             alt={bannerData.backgroundImageAlt}
             fill
             sizes="100vw"
+            quality={imageQuality}
             className={`hidden rounded-2xl object-cover object-right ${bannerData.tabletImage ? "xl:block" : "md:block"}`}
           />
         )}

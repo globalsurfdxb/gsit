@@ -1,13 +1,17 @@
-import type { Metadata } from "next";
 import Index from "../../components/WiFiSolutions/Index";
-import { canonicalUrl } from "@/app/components/common/site";
+import { wifiSolutionsMetadata, wifiSolutionsJsonLd } from "@/app/components/WiFiSolutions/seo";
 
-export const metadata: Metadata = {
-  alternates: { canonical: canonicalUrl("/wifi-solutions") },
-};
+// Async: the share image is read from the banner file (bannerShareImage)
+export const generateMetadata = wifiSolutionsMetadata;
 
-const page = async () => {
-    return <Index />;
-};
+const page = () => (
+  <>
+    <script
+      type="application/ld+json"
+      dangerouslySetInnerHTML={{ __html: wifiSolutionsJsonLd() }}
+    />
+    <Index />
+  </>
+);
 
 export default page;
