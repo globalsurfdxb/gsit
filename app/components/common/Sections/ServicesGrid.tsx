@@ -4,6 +4,7 @@ import { ArrowRight } from "lucide-react";
 import SectionHeader from "@/app/components/common/Heading/SectionHeader";
 import LucideIcon from "@/app/components/common/LucideIcon";
 import CustomButton from "@/app/components/common/CustomButton";
+import HashButton from "@/app/components/common/HashButton";
 
 export interface ServiceItem {
   icon?: string; // lucide icon name; text-only card without it
@@ -11,7 +12,7 @@ export interface ServiceItem {
   description: string;
   highlight?: boolean; // tinted card, e.g. the lead trait
   links?: TextLink[]; // phrases in the description that link to another page (first match of each)
-  link?: TextLink; // the card's own page: links the title and adds e.g. "Learn more" at the bottom
+  link?: TextLink & { hideUrl?: boolean }; // the card's own page: links the title and adds e.g. "Learn more" at the bottom; hideUrl: optional, same-page "#…" target as a button, no address on hover (default off)
   moreLinks?: TextLink[]; // small arrow links at the bottom of the card, e.g. related pages
   cost?: { label: string; text: string }; // line under a rule at the bottom, e.g. "What it means day to day: ..."
   badge?: { text: string; tone?: "neutral" | "blue" | "green" }; // small status pill at the bottom, e.g. "Usually included"
@@ -89,7 +90,11 @@ export function ServiceCard({ item, tint }: { item: ServiceItem; tint?: boolean 
         </span>
       )}
       <Title className={`text-[20px] font-medium leading-[1.35] tracking-[-0.03em] ${item.dark ? "text-white" : "text-[#111]"}`}>
-        {item.link ? (
+        {item.link?.hideUrl && item.link.href.startsWith("#") && item.link.href.length > 1 ? (
+          <HashButton href={item.link.href} className="transition-colors hover:text-primary">
+            {item.title}
+          </HashButton>
+        ) : item.link ? (
           <Link href={item.link.href} className="transition-colors hover:text-primary">
             {item.title}
           </Link>
@@ -109,15 +114,26 @@ export function ServiceCard({ item, tint }: { item: ServiceItem; tint?: boolean 
           <b className="font-medium text-[#111]">{item.cost.label}</b> {item.cost.text}
         </p>
       )}
-      {item.link && (
-        <Link
-          href={item.link.href}
-          className={`group/more mt-auto inline-flex items-center gap-1.5 self-start pt-1 text-18 font-medium hover:underline ${item.dark ? "text-white" : "text-primary"}`}
-        >
-          {item.link.text}
-          <ArrowRight aria-hidden="true" strokeWidth={1} className="size-4 transition-transform duration-300 group-hover/more:translate-x-1" />
-        </Link>
-      )}
+      {item.link &&
+        (() => {
+          const cls = `group/more mt-auto inline-flex items-center gap-1.5 self-start pt-1 text-18 font-medium hover:underline ${item.dark ? "text-white" : "text-primary"}`;
+          const inner = (
+            <>
+              {item.link.text}
+              <ArrowRight aria-hidden="true" strokeWidth={1} className="size-4 transition-transform duration-300 group-hover/more:translate-x-1" />
+            </>
+          );
+          // hideUrl on a same-page "#…" target: a button, so no address shows on hover
+          return item.link.hideUrl && item.link.href.startsWith("#") && item.link.href.length > 1 ? (
+            <HashButton href={item.link.href} className={cls}>
+              {inner}
+            </HashButton>
+          ) : (
+            <Link href={item.link.href} className={cls}>
+              {inner}
+            </Link>
+          );
+        })()}
       {item.moreLinks && (
         <span className="mt-auto grid gap-1.5">
           {item.moreLinks.map((l) => (

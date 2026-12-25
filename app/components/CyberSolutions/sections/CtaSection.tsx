@@ -9,6 +9,7 @@ export default function CtaSection({ s, w = "max-w-[52ch]" }: { s: SectionOf<"ct
         data={{
           backgroundImage: s.image || "/assets/images/cybersecurity/cta.jpeg",
           mobbanner: s.mobImage || s.image || "/assets/images/cybersecurity/mobcta.jpg",
+          ...(s.imageAlt && { backgroundImageAlt: s.imageAlt }), // optional; pages without it keep the CSS background and alt=""
           tag: s.tag,
           heading: s.heading,
           highlightLast: s.highlightLast,

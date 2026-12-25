@@ -13,7 +13,6 @@ const data = fillPortfolio<CyberPageData>({
     backgroundImage: "/assets/images/identity-and-access-management-solutions/iam-banner.jpg",
     backgroundImageAlt: "Employee approving a sign-in request on a smartphone with the matching number shown on a laptop",
     mobbanner: "/assets/images/identity-and-access-management-solutions/iam-mob-banner.jpg",
-    mobbannerAlt: "Employee approving a sign-in request on a smartphone with the matching number shown on a laptop",
     buttons: [
       {
         text: "Book an Access Review",
@@ -21,6 +20,7 @@ const data = fillPortfolio<CyberPageData>({
         bgButton: "bg-primary",
         dark: true,
         href: "#ia-quote",
+        hideUrl: true,
       },
       {
         text: "View IAM & MFA Solutions",
@@ -28,6 +28,7 @@ const data = fillPortfolio<CyberPageData>({
         bgButton: "bg-white",
         dark: false,
         href: "#ia-solutions",
+        hideUrl: true,
       },
     ],
     points: [
@@ -535,6 +536,7 @@ const data = fillPortfolio<CyberPageData>({
             shortText: "Book a Review",
             href: "#ia-quote",
             outline: false,
+            hideUrl: true,
           },
         ],
       },
@@ -590,10 +592,18 @@ const data = fillPortfolio<CyberPageData>({
         {
           question: "SSO or MFA: which does a business need first?",
           answer: "Most businesses need both SSO and MFA, because SSO reduces how many passwords people use while MFA makes each sign-in harder to fake. If IT spends hours each week on password resets across many SaaS apps, SSO usually brings the quickest relief. If email or VPN accounts face the internet with passwords only, MFA should come first. SSO without MFA carries real risk, since one stolen password then opens every connected app. We usually switch on MFA for Microsoft 365 and remote access in the first phase, then add SSO apps in waves.",
+          links: [
+            { text: "Microsoft 365", href: "/microsoft-365" },
+            { text: "remote access", href: "/secure-remote-access-dubai" },
+          ],
         },
         {
           question: "How much does an identity & access management system cost for a UAE business?",
           answer: "Most of the cost of an identity and access management system comes from the number of users, the licensing platform and the number of applications to connect. A small business connecting a handful of cloud applications pays far less than an enterprise managing hundreds of internal systems. Licensing matters early: Conditional Access in Microsoft Entra ID needs P1 licenses, which Microsoft 365 Business Premium already includes. Hardware security keys or tokens add a one-time cost per user when the design calls for them. GS IT gives a fixed project scope only after the initial access review, because that review shows what you already own.",
+          links: [
+            { text: "Microsoft Entra ID", href: "/microsoft-entra" },
+            { text: "Microsoft 365 Business Premium", href: "/microsoft-365-pricing-plans" },
+          ],
         },
         {
           question: "How long does an IAM & MFA rollout take?",
@@ -614,19 +624,31 @@ const data = fillPortfolio<CyberPageData>({
         {
           question: "Can we keep our existing Active Directory, tokens & firewalls?",
           answer: "Yes, most existing Active Directory domains stay in place and become the source of identity for the new platform. We sync Active Directory to Microsoft Entra ID or connect it to FortiAuthenticator over LDAP, so users keep their current usernames. Existing hardware tokens can carry over if they support the OATH TOTP or HOTP standard and the new platform accepts them. FortiGate firewalls already in place can send VPN and admin logins for MFA over RADIUS or SAML. We check directory health, firmware versions and current license terms first, because outdated firmware sometimes blocks the integration.",
+          links: [
+            { text: "FortiGate firewalls", href: "/fortinet-partner-in-dubai" },
+          ],
         },
         {
           question: "Does MFA work with VPN, RDP & older applications?",
           answer: "It can, if the VPN gateway, server or application supports RADIUS, SAML or an MFA agent. Most current firewall VPNs, including FortiGate, accept MFA through RADIUS or SAML without replacing the firewall. RDP and Windows logons get MFA through an agent such as Cisco Duo for Windows Logon, while the Microsoft Entra NPS extension adds it to RADIUS-based VPNs and RD Gateway. Older applications that only accept a plain username and password may need an application proxy or an upgrade before MFA can apply.",
+          links: [
+            { text: "VPN gateway", href: "/secure-remote-access-dubai" },
+            { text: "Cisco Duo", href: "/cisco-partner-dubai" },
+          ],
         },
         {
           question: "Does an IAM system replace a firewall or antivirus software?",
           answer: "No, an IAM system works alongside a firewall and antivirus software rather than replacing them. A firewall and antivirus software defend the network and devices against outside threats before they get in. Identity and access management instead controls what happens when someone signs in with valid credentials, including stolen ones. MFA on Microsoft 365 and the VPN means a phished password isn’t enough on its own, even when the firewall sees nothing unusual. Since many breaches now involve stolen or misused accounts rather than external attacks alone, these layers work best together.",
+          links: [
+            { text: "firewall", href: "/next-generation-firewall" },
+            { text: "antivirus software", href: "/endpoint-security" },
+          ],
         },
         {
           question: "Does GS IT manage the IAM system after deployment is complete?",
           answer: "Yes, GS IT manages the IAM system after deployment, but only for clients under a managed services or AMC contract. A standard deployment project ends with a tested handover and full documentation, including Conditional Access policies, role maps and break-glass account procedures. Businesses without an ongoing contract manage day-to-day policy changes internally using this documentation. Clients who want continued support can add one of our AMC support plans at any stage.",
           links: [
+            { text: "managed services", href: "/managed-it-services-dubai" },
             {
               text: "AMC support plans",
               href: "/it-amc-dubai",

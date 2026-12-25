@@ -1,21 +1,12 @@
 // Generated word for word from the design handoff (html/gsit-cybersecurity-handoff/pages/device-encryption.html).
+// Page content only: meta, OG/Twitter and schema are in ./seo.ts, joined by app/(user)/device-encryption/page.tsx.
 // Images: public/assets/images/device-encryption. Icons: lucide names where lucide has the same icon, otherwise the design's SVG.
-import type { CyberSolutionPage } from "../types";
-import { SITE } from "@/app/components/common/site";
+import type { CyberSolutionContent } from "../types";
 import { contactData, portfolioData } from "@/app/components/common/data";
 
-import { BUSINESS_ID } from "@/app/components/common/businessSchema";
 const SLUG = "device-encryption";
 const IMG = `/assets/images/${SLUG}`;
-const URL = `${SITE}/${SLUG}`;
-const NAME = "Device & Data Encryption";
-const TITLE = "Device Encryption Solutions in Dubai | Full Disk & Data Encryption | GS IT";
-const DESCRIPTION =
-  "Device encryption solutions in Dubai: full-disk, file and folder, mobile and USB encryption with central management, compliance reporting and technical support for UAE businesses.";
-const SHARE_TITLE = "Device Encryption Solutions in Dubai | GS IT";
-const SHARE_DESCRIPTION = "Full-disk, file, mobile and USB encryption for UAE businesses, with central management, compliance reporting and technical support.";
 const HERO_ALT = "Business manager reviewing encrypted files on a tablet in a Dubai office";
-const OG_IMAGE = `${IMG}/${SLUG}-og.jpg`;
 const FORM = "#get-in-touch";
 
 // No matching lucide icon: gear with spokes, file with a warning mark, USB drive
@@ -26,24 +17,8 @@ const USB_ICON = '<path d="M9 2h6v6H9z"/><rect x="7" y="8" width="10" height="14
 
 const stop = (text: string) => ({ label: "How we stop it:", text });
 
-export const deviceEncryption: CyberSolutionPage = {
+export const deviceEncryption: CyberSolutionContent = {
   slug: SLUG,
-  seo: {
-    title: TITLE,
-    description: DESCRIPTION,
-    robots:
-      "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
-    ogSiteName: "GS IT",
-    ogLocale: "en_US",
-    ogTitle: SHARE_TITLE,
-    ogDescription: SHARE_DESCRIPTION,
-    image: OG_IMAGE,
-    imageWidth: 1200,
-    imageHeight: 630,
-    imageAlt: HERO_ALT,
-    twitterTitle: SHARE_TITLE,
-    twitterDescription: SHARE_DESCRIPTION,
-  },
   hero: {
     tag: "Device encryption solutions · Dubai, UAE",
     heading: "Lost Laptop, Locked Data:\nDevice Encryption Solutions in Dubai",
@@ -51,8 +26,8 @@ export const deviceEncryption: CyberSolutionPage = {
     description:
       "Data on business devices is at constant risk, especially when laptops, phones or drives are lost or stolen. GS IT encrypts that data so it stays unreadable to anyone without the right credentials, and lets you see every device’s status from one console.",
     buttons: [
-      { text: "Request a consultation", href: FORM, outline: false },
-      { text: "See encryption types", href: "#types", outline: true },
+      { text: "Request a consultation", href: FORM, outline: false, hideUrl: true },
+      { text: "See encryption types", href: "#types", outline: true, hideUrl: true },
     ],
     points: [
       { value: `${portfolioData.years}+ Years`, desc: "IT & Security Services in the UAE" },
@@ -66,8 +41,8 @@ export const deviceEncryption: CyberSolutionPage = {
       width: 1672,
       height: 941,
     },
-    // Phone banner (below 768px): replace with the mobile image in public/assets/images/device-encryption/
-    mobbanner: `${IMG}/encryption.jpg`,
+    // Phone banner (below 768px): real JPEG of encryption.jpg (a 1.8 MB PNG under a .jpg name), same size
+    mobbanner: `${IMG}/device-encryption-banner-mobile.jpeg`,
   },
   sections: [
     {
@@ -85,7 +60,7 @@ export const deviceEncryption: CyberSolutionPage = {
         title: "Data that stays unreadable,",
         muted: "even off the premises",
         text: "Device encryption converts the data stored on a device into an encoded format that can only be read with the right authentication credentials or encryption key. Even if a laptop, phone or drive falls into the wrong hands, its data stays protected, while access stays simple for authorized users.",
-        link: { text: "Request a consultation", href: FORM },
+        link: { text: "Request a consultation", href: FORM, hideUrl: true },
       },
       caption: "How we deliver",
       steps: [
@@ -187,7 +162,7 @@ export const deviceEncryption: CyberSolutionPage = {
           dark: true,
           icon: "Laptop",
           title: "Full Disk Encryption",
-          text: "Encrypts the entire drive, including the operating system, applications and user files. Used for laptops & desktops.",
+          text: "Encrypts the entire drive, including the operating system, applications and user files. Used for laptops & desktops, with built-in options such as BitLocker on Windows and FileVault on macOS.",
         },
         {
           icon: "Folder",
@@ -197,7 +172,7 @@ export const deviceEncryption: CyberSolutionPage = {
         {
           icon: "Smartphone",
           title: "Mobile Device Encryption",
-          text: "Protects information on supported smartphones and tablets for remote and traveling staff.",
+          text: "Protects information on supported iOS and Android smartphones and tablets for remote and traveling staff.",
         },
         {
           icon: USB_ICON,
@@ -367,9 +342,10 @@ export const deviceEncryption: CyberSolutionPage = {
       tag: "Get started",
       heading: "Are your laptops, phones &\ndrives protected?",
       highlightLast: 2,
-      image: `${IMG}/Smiling-Professional.png`,
+      image: `${IMG}/Smiling-Professional.webp`, // WebP of the 1.8 MB PNG, same size
+      imageAlt: "Smiling professional working on a laptop at an office desk",
       text: "GS IT helps businesses in Dubai encrypt stored information and see the encryption status of every endpoint.",
-      button: { text: "Request a consultation", href: FORM },
+      button: { text: "Request a consultation", href: FORM, hideUrl: true },
       checks: [
         "Full-disk & endpoint encryption",
         "Laptop & mobile device protection",
@@ -439,6 +415,7 @@ export const deviceEncryption: CyberSolutionPage = {
           question: "What types of devices should be encrypted?",
           answer:
             "Businesses should consider encrypting laptops, desktops, smartphones, tablets and removable storage devices that store or access confidential information. The right coverage depends on the type of data handled, how devices are used and the organization’s security requirements.",
+          links: [{ text: "removable storage devices", href: "/dlp-solutions" }],
         },
         {
           question:
@@ -461,6 +438,7 @@ export const deviceEncryption: CyberSolutionPage = {
           question: "Can encrypted devices be managed centrally?",
           answer:
             "Yes. Supported encryption platforms provide central management that lets IT administrators monitor encryption status, manage policies and oversee encryption keys or recovery procedures.",
+          links: [{ text: "central management", href: "/device-management-solutions" }],
         },
         {
           question: "How can businesses implement device encryption?",
@@ -515,109 +493,4 @@ export const deviceEncryption: CyberSolutionPage = {
       },
     ],
   },
-  jsonLd: [
-    {
-      "@context": "https://schema.org",
-      "@type": "WebPage",
-      "@id": `${URL}#webpage`,
-      url: URL,
-      name: TITLE,
-      description: DESCRIPTION,
-      inLanguage: "en",
-      isPartOf: {
-        "@type": "WebSite",
-        "@id": `${SITE}/#website`,
-        url: `${SITE}/`,
-        name: "GS IT",
-        publisher: { "@id": BUSINESS_ID },
-      },
-      publisher: { "@id": BUSINESS_ID },
-      about: { "@id": `${URL}#service` },
-      breadcrumb: { "@id": `${URL}#breadcrumb` },
-      mainEntity: { "@id": `${URL}#service` },
-      primaryImageOfPage: {
-        "@type": "ImageObject",
-        "@id": `${URL}#primaryimage`,
-        url: `${SITE}${OG_IMAGE}`,
-        width: 1200,
-        height: 630,
-        caption: HERO_ALT,
-      },
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "BreadcrumbList",
-      "@id": `${URL}#breadcrumb`,
-      itemListElement: [
-        { "@type": "ListItem", position: 1, name: "Home", item: `${SITE}/` },
-        {
-          "@type": "ListItem",
-          position: 2,
-          name: "Cybersecurity",
-          item: `${SITE}/cyber-security-solutions-dubai`,
-        },
-        { "@type": "ListItem", position: 3, name: NAME, item: URL },
-      ],
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "Service",
-      "@id": `${URL}#service`,
-      name: "Device Encryption Solutions in Dubai",
-      serviceType: "Device and data encryption",
-      description:
-        "Assessment, solution selection, policy configuration, deployment, testing and ongoing management of full-disk, file and folder, mobile device and USB encryption, with centralized management and compliance reporting, for businesses in Dubai and the UAE.",
-      url: URL,
-      image: `${SITE}${OG_IMAGE}`,
-      mainEntityOfPage: { "@id": `${URL}#webpage` },
-      provider: { "@id": BUSINESS_ID },
-      areaServed: {
-        "@type": "City",
-        name: "Dubai",
-        containedInPlace: { "@type": "Country", name: "United Arab Emirates" },
-      },
-      audience: {
-        "@type": "BusinessAudience",
-        name: "Businesses in Dubai and the UAE",
-      },
-      isRelatedTo: [
-        {
-          "@type": "Service",
-          name: "Data loss prevention (DLP)",
-          url: `${SITE}/dlp-solutions`,
-        },
-        {
-          "@type": "Service",
-          name: "Backup as a Service",
-          url: `${SITE}/backup-as-a-service`,
-        },
-        {
-          "@type": "Service",
-          name: "Device management",
-          url: `${SITE}/device-management-solutions`,
-        },
-      ],
-      hasOfferCatalog: {
-        "@type": "OfferCatalog",
-        name: "Device encryption solutions",
-        itemListElement: [
-          "Full Disk Encryption",
-          "File & Folder Encryption",
-          "Mobile Device Encryption",
-          "USB & Removable Storage Encryption",
-        ].map((name) => ({
-          "@type": "Offer",
-          itemOffered: { "@type": "Service", name },
-        })),
-      },
-    },
-    {
-      // mainEntity is rebuilt from the visible FAQ by solutionJsonLd, so the two always match
-      "@context": "https://schema.org",
-      "@type": "FAQPage",
-      "@id": `${URL}#faq`,
-      isPartOf: { "@id": `${URL}#webpage` },
-      mainEntity: [],
-    },
-  ],
 };

@@ -120,17 +120,28 @@ function ChoiceCard({ c, className = "" }: { c: Choice; className?: string }) {
             </Link>
           );
         })()}
-      {c.button && (
-        <Link
-          href={c.button.href}
-          className={`group/more mt-auto inline-flex items-center gap-2 self-start rounded-full border px-5 py-2.5 text-16 font-medium transition-colors duration-300 ${
+      {c.button &&
+        (() => {
+          const cls = `group/more mt-auto inline-flex items-center gap-2 self-start rounded-full border px-5 py-2.5 text-16 font-medium transition-colors duration-300 ${
             d ? "border-white bg-white text-primary hover:bg-white/90" : "border-primary bg-white text-primary hover:bg-primary hover:text-white"
-          }`}
-        >
-          {c.button.text}
-          <ArrowRight aria-hidden="true" strokeWidth={1.5} className="size-4 transition-transform duration-300 group-hover/more:translate-x-1" />
-        </Link>
-      )}
+          }`;
+          const inner = (
+            <>
+              {c.button.text}
+              <ArrowRight aria-hidden="true" strokeWidth={1.5} className="size-4 transition-transform duration-300 group-hover/more:translate-x-1" />
+            </>
+          );
+          // hideUrl on a same-page "#…" target: a button, so no address shows on hover
+          return c.button.hideUrl && c.button.href.startsWith("#") && c.button.href.length > 1 ? (
+            <HashButton href={c.button.href} className={cls}>
+              {inner}
+            </HashButton>
+          ) : (
+            <Link href={c.button.href} className={cls}>
+              {inner}
+            </Link>
+          );
+        })()}
       {c.buttons && (
         <div className="mt-auto grid gap-3 pt-2">
           {c.buttons.map((b) => (

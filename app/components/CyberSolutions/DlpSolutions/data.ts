@@ -1,21 +1,12 @@
 // Generated word for word from the design handoff (html/gsit-cybersecurity-handoff/pages/dlp-solutions.html).
+// Page content only: meta, OG/Twitter and schema are in ./seo.ts, joined by app/(user)/dlp-solutions/page.tsx.
 // Images: public/assets/images/dlp-solutions. Icons: lucide names where lucide has the same icon, otherwise the design's SVG.
-import type { CyberSolutionPage } from "../types";
-import { SITE } from "@/app/components/common/site";
+import type { CyberSolutionContent } from "../types";
 import { contactData, portfolioData } from "@/app/components/common/data";
 
-import { BUSINESS_ID } from "@/app/components/common/businessSchema";
 const SLUG = "dlp-solutions";
 const IMG = `/assets/images/${SLUG}`;
-const URL = `${SITE}/${SLUG}`;
-const NAME = "Data Loss Prevention (DLP)";
-const TITLE = "DLP Solutions in Dubai | Data Loss Prevention Services | GS IT";
-const DESCRIPTION =
-  "Data loss prevention (DLP) solutions in Dubai: endpoint, email, cloud and network DLP, data discovery, policy tuning and audit-ready reporting from GS IT, protecting UAE businesses since 2013.";
-const SHARE_TITLE = "DLP Solutions in Dubai | GS IT";
-const SHARE_DESCRIPTION = "Endpoint, email, cloud and network data loss prevention for UAE businesses, with data discovery, policy tuning and audit-ready reporting.";
 const HERO_ALT = "Laptop protected by a security shield with email, file, USB and cloud icons in a Dubai office";
-const OG_IMAGE = `${IMG}/${SLUG}-og.jpg`;
 const FORM = "#get-in-touch";
 
 // No matching lucide icon: USB drive, three linked nodes, target with a sweep line, shield with two lines
@@ -27,24 +18,8 @@ const POLICY_ICON = '<path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6l-
 
 const addressed = (text: string) => ({ label: "Addressed by:", text });
 
-export const dlpSolutions: CyberSolutionPage = {
+export const dlpSolutions: CyberSolutionContent = {
   slug: SLUG,
-  seo: {
-    title: TITLE,
-    description: DESCRIPTION,
-    robots:
-      "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
-    ogSiteName: "GS IT",
-    ogLocale: "en_US",
-    ogTitle: SHARE_TITLE,
-    ogDescription: SHARE_DESCRIPTION,
-    image: OG_IMAGE,
-    imageWidth: 1200,
-    imageHeight: 630,
-    imageAlt: HERO_ALT,
-    twitterTitle: SHARE_TITLE,
-    twitterDescription: SHARE_DESCRIPTION,
-  },
   hero: {
     tag: "Data loss prevention services · Dubai, UAE · Since 2013",
     heading: "Know Where Your Data Goes:\nDLP Solutions in Dubai",
@@ -52,8 +27,8 @@ export const dlpSolutions: CyberSolutionPage = {
     description:
       "Sensitive data moves through emails, laptops and cloud apps every working hour. GS IT keeps that movement visible and controlled under one consistent policy across your business, tuned after go-live to cut false alerts.",
     buttons: [
-      { text: "Book your data risk audit", href: FORM, outline: false },
-      { text: "Explore DLP channels", href: "#offer", outline: true },
+      { text: "Book your data risk audit", href: FORM, outline: false, hideUrl: true },
+      { text: "Explore DLP channels", href: "#offer", outline: true, hideUrl: true },
     ],
     points: [
       {
@@ -89,7 +64,7 @@ export const dlpSolutions: CyberSolutionPage = {
         title: "One policy that finds,",
         muted: "watches & controls data",
         text: "Data loss prevention is a set of tools and policies that finds sensitive information, watches where it moves and blocks, restricts or flags transfers that break your rules, across endpoints, email, cloud apps and the network. Rules are adjusted after go-live as your business and its data change.",
-        link: { text: "Book your data risk audit", href: FORM },
+        link: { text: "Book your data risk audit", href: FORM, hideUrl: true },
       },
       caption: "What DLP protects",
       // no "Step N" line on these items in the handoff
@@ -225,6 +200,7 @@ export const dlpSolutions: CyberSolutionPage = {
         text: "Book your data risk audit",
         shortText: "Book a risk audit",
         href: FORM,
+        hideUrl: true,
       },
       checks: [
         "Protects client records, financial details, IDs & confidential files",
@@ -296,7 +272,7 @@ export const dlpSolutions: CyberSolutionPage = {
         heading: "Our DLP Deployment\nProcedures",
         highlightLast: 1,
         subhead:
-          "Eight steps in four phases, following established DLP best practice from discovery to ongoing reporting.",
+          "Eight steps from discovery to ongoing reporting, following established DLP best practice.",
       },
       items: [
         {
@@ -468,7 +444,14 @@ export const dlpSolutions: CyberSolutionPage = {
           height: 80,
           href: "/acronis-dlp",
         },
-        { text: "Safetica", href: "/safetica-dlp-solutions" },
+        {
+          // from cybersecurity/partner-safetica.svg, trimmed to the same 80px height as the other logos
+          src: `${IMG}/dlp-logo-safetica.webp`,
+          alt: "Safetica logo",
+          width: 344,
+          height: 80,
+          href: "/safetica-dlp-solutions",
+        },
         {
           src: `${IMG}/dlp-logo-sophos.webp`,
           alt: "Sophos logo",
@@ -491,7 +474,7 @@ export const dlpSolutions: CyberSolutionPage = {
       links: [
         {
           title: "Acronis DLP",
-          text: "Data loss prevention built into Acronis Cyber Protect.",
+          text: "Advanced DLP add-on for Acronis Cyber Protect Cloud.",
           href: "/acronis-dlp",
         },
         {
@@ -550,10 +533,11 @@ export const dlpSolutions: CyberSolutionPage = {
       id: "contact",
       tag: "Get started",
       heading: "Is your sensitive data\nactually under control?",
-      image: `${IMG}/Lively-team.png`,
+      image: `${IMG}/lively-team.webp`, // WebP of "Lively Team Collaboration Meeting (1).png" (2.2 MB), same size
+      imageAlt: "Team members smiling and talking around a table during a meeting",
       highlightLast: 3,
       text: "Schedule a brief consultation to evaluate your current data paths. We’ll then build a deployment plan that fits your environment.",
-      button: { text: "Request a data risk review", href: FORM },
+      button: { text: "Request a data risk review", href: FORM, hideUrl: true },
       checks: [
         "Full data discovery assessment",
         "Policies mapped to your channels",
@@ -614,6 +598,10 @@ export const dlpSolutions: CyberSolutionPage = {
             "How is data loss prevention different from a firewall or antivirus?",
           answer:
             "Data loss prevention focuses on the content being shared or transferred, rather than only on threats trying to enter your network. A firewall controls network traffic, and antivirus software identifies malicious files and programs. DLP inspects sensitive information shared through email, uploads and file transfers to help prevent unauthorized sharing.",
+          links: [
+            { text: "firewall", href: "/next-generation-firewall" },
+            { text: "antivirus software", href: "/endpoint-security" },
+          ],
         },
         {
           question: "What types of data can DLP tools detect?",
@@ -657,6 +645,25 @@ export const dlpSolutions: CyberSolutionPage = {
             "Does GS IT provide ongoing support after the DLP system goes live?",
           answer:
             "Yes. GS IT provides technical support and policy review services after deployment. Ongoing monitoring, policy tuning and incident response support depend on the selected solution and the agreed AMC or managed services scope.",
+          links: [
+            { text: "AMC", href: "/it-amc-dubai" },
+            { text: "managed services", href: "/managed-it-services-dubai" },
+          ],
+        },
+        {
+          question: "What affects the cost of a DLP solution?",
+          answer:
+            "Cost depends on the number of users and devices, the channels covered (endpoint, email, cloud and network), the DLP platform and license tier, and how much discovery, policy design and tuning your data needs. GS IT itemizes platform, scope, timeline and support in the deployment plan and quote.",
+        },
+        {
+          question: "Do we still need DLP if we already use Microsoft 365?",
+          answer:
+            "Microsoft 365 includes DLP policies through Microsoft Purview, and what they cover depends on your license. A dedicated platform such as Acronis DLP or Safetica can cover channels that your Microsoft 365 license does not. GS IT reviews your licenses and data channels during discovery and recommends the combination that fits.",
+          links: [
+            { text: "Microsoft Purview", href: "/microsoft-purview" },
+            { text: "Acronis DLP", href: "/acronis-dlp" },
+            { text: "Safetica", href: "/safetica-dlp-solutions" },
+          ],
         },
       ],
     },
@@ -700,109 +707,4 @@ export const dlpSolutions: CyberSolutionPage = {
       },
     ],
   },
-  jsonLd: [
-    {
-      "@context": "https://schema.org",
-      "@type": "WebPage",
-      "@id": `${URL}#webpage`,
-      url: URL,
-      name: TITLE,
-      description: DESCRIPTION,
-      inLanguage: "en",
-      isPartOf: {
-        "@type": "WebSite",
-        "@id": `${SITE}/#website`,
-        url: `${SITE}/`,
-        name: "GS IT",
-        publisher: { "@id": BUSINESS_ID },
-      },
-      publisher: { "@id": BUSINESS_ID },
-      about: { "@id": `${URL}#service` },
-      breadcrumb: { "@id": `${URL}#breadcrumb` },
-      mainEntity: { "@id": `${URL}#service` },
-      primaryImageOfPage: {
-        "@type": "ImageObject",
-        "@id": `${URL}#primaryimage`,
-        url: `${SITE}${OG_IMAGE}`,
-        width: 1200,
-        height: 630,
-        caption: HERO_ALT,
-      },
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "BreadcrumbList",
-      "@id": `${URL}#breadcrumb`,
-      itemListElement: [
-        { "@type": "ListItem", position: 1, name: "Home", item: `${SITE}/` },
-        {
-          "@type": "ListItem",
-          position: 2,
-          name: "Cybersecurity",
-          item: `${SITE}/cyber-security-solutions-dubai`,
-        },
-        { "@type": "ListItem", position: 3, name: NAME, item: URL },
-      ],
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "Service",
-      "@id": `${URL}#service`,
-      name: "Data Loss Prevention (DLP) Solutions in Dubai",
-      serviceType: "Data loss prevention (DLP)",
-      description:
-        "Data discovery and classification, DLP policy design, deployment across endpoints, email, cloud and SaaS apps and network traffic, user awareness, policy tuning, monitoring and audit-ready reporting for businesses in Dubai and the UAE.",
-      url: URL,
-      image: `${SITE}${OG_IMAGE}`,
-      mainEntityOfPage: { "@id": `${URL}#webpage` },
-      provider: { "@id": BUSINESS_ID },
-      areaServed: {
-        "@type": "City",
-        name: "Dubai",
-        containedInPlace: { "@type": "Country", name: "United Arab Emirates" },
-      },
-      audience: {
-        "@type": "BusinessAudience",
-        name: "Businesses in Dubai and the UAE",
-      },
-      isRelatedTo: [
-        {
-          "@type": "Service",
-          name: "Device and data encryption",
-          url: `${SITE}/device-encryption`,
-        },
-        {
-          "@type": "Service",
-          name: "Backup as a Service",
-          url: `${SITE}/backup-as-a-service`,
-        },
-        {
-          "@type": "Service",
-          name: "Business continuity and disaster recovery",
-          url: `${SITE}/business-continuity-disaster-recovery-dubai`,
-        },
-      ],
-      hasOfferCatalog: {
-        "@type": "OfferCatalog",
-        name: "Data loss prevention services",
-        itemListElement: [
-          "Endpoint DLP",
-          "Email DLP",
-          "Cloud & SaaS DLP",
-          "Network DLP",
-        ].map((name) => ({
-          "@type": "Offer",
-          itemOffered: { "@type": "Service", name },
-        })),
-      },
-    },
-    {
-      // mainEntity is rebuilt from the visible FAQ by solutionJsonLd, so the two always match
-      "@context": "https://schema.org",
-      "@type": "FAQPage",
-      "@id": `${URL}#faq`,
-      isPartOf: { "@id": `${URL}#webpage` },
-      mainEntity: [],
-    },
-  ],
 };

@@ -43,6 +43,7 @@ export default function ProcPanel({ data, flush }: { data: ProcData; flush?: boo
                 bgButton={b.outline ? "bg-white" : "bg-primary"}
                 dark={!b.outline}
                 href={b.href}
+                hideUrl={b.hideUrl}
               />
             ))}
           </div>

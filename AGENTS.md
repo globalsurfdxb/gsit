@@ -63,7 +63,7 @@ Whenever the user gives an SEO task for a page, bring that page's schema in line
 Follow these on every page's SEO update, on any branch, together with the other sections of this file.
 
 1. **Share image:** take it from the banner with `bannerShareImage(banner)` from `app/components/common/bannerShareImage.ts` (real width, height, type and the banner alt). Never type its address, size or alt by hand. The WebPage `primaryImageOfPage` and the Service `image` follow the same banner image.
-2. **Share image exceptions:** `/24-7-it-monitoring-noc-dubai`, `/it-outsourcing-dubai` and `/desktop-as-a-service` keep their own `-og.jpg`. On another page that has a dedicated OG file, ask first.
+2. **Share image exceptions:** `/24-7-it-monitoring-noc-dubai`, `/it-outsourcing-dubai`, `/desktop-as-a-service`, `/device-encryption`, `/dlp-solutions` and `/web-application-firewall-dubai` keep their own `-og.jpg`. On another page that has a dedicated OG file, ask first.
 3. **The mobile banner stays JPEG**, because it is also the share image and some platforms don't show WebP previews.
 4. **Banner alt:** one alt for every screen, in `backgroundImageAlt`, even when the handoff names only the mobile or the desktop file. The same alt goes on the share image.
 5. **Check every image by eye.** It must show what its section is about, and its alt must describe what it shows. If the banner or another image was replaced and the handoff alt describes the old picture, write the alt from the new picture and the page's topic, and say so in the report.
