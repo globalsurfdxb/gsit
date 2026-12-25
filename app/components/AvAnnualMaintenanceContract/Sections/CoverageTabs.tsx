@@ -74,7 +74,7 @@ export default function CoverageTabs({ data, variant, subtitleClass }: Props) {
                   tabIndex={on ? 0 : -1}
                   onClick={() => setActive(i)}
                   onKeyDown={(e) => onKeyDown(e, i)}
-                  className={`group flex items-start gap-6 border-b py-6 text-left transition-colors first:pt-0 ${on ? "border-primary" : "border-[#d3d3d3] hover:border-[#9aa5b8]"}`}
+                  className={`cursor-pointer group flex items-start gap-6 border-b py-6 text-left transition-colors first:pt-0 ${on ? "border-primary" : "border-[#d3d3d3] hover:border-[#9aa5b8]"}`}
                 >
                   <span
                     className={`grid size-[46px] flex-none place-items-center rounded-lg transition-colors ${on ? "bg-primary text-white" : "bg-[#f3f6fb] text-paragraph/60 group-hover:text-primary"}`}

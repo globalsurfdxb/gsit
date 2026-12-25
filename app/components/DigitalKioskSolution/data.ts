@@ -213,10 +213,12 @@ export const partnersHeaderData = {
   heading: "Brands We Integrate ",
   highlightLast: 1,
 }
+// The Bose and Shure files have wide empty margins around the artwork, so they get a 1.5x box to look the same size as the others
+const paddedLogoBox = "h-[48px] w-[165px] max-w-full lg:h-[66px] lg:w-[225px] 2xl:h-[78px] 2xl:w-[255px] object-contain mx-auto";
 export const partnerslogoData = [
-  { src: "/assets/images/partners/bose.svg", alt: "Bose logo" },
+  { src: "/assets/images/partners/bose.svg", alt: "Bose logo", className: paddedLogoBox },
   { src: "/assets/images/partners/jbl-by-harman.webp", alt: "JBL by Harman logo" },
-  { src: "/assets/images/partners/shure.svg", alt: "Shure logo" },
+  { src: "/assets/images/partners/shure.svg", alt: "Shure logo", className: paddedLogoBox },
   { src: "/assets/images/partners/sony.webp", alt: "Sony logo" },
 ];
 

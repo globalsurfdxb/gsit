@@ -2,6 +2,8 @@
 
 import SectionHeader from "@/app/components/common/Heading/SectionHeader"; 
 import LogoSlider from "@/app/components/common/LogoSlider"
+import CertificationsStrip from "@/app/components/common/CertificationsStrip";
+import type { LogoItem } from "@/app/components/common/logos";
 
 
 
@@ -24,9 +26,10 @@ interface BlogCardProps {
   imgheight?:string;
   parnerpoints?:blogkey[];
   centerLogos?: string[]; // alt texts of logos that only appear in the middle slot (see LogoSlider)
+  certifications?: { title: string; logos: LogoItem[] }; // opt-in: "Certifications Held by Our Engineers" strip under the partners
 }
 
-export default function TechPartners({ logo, headerData,subtitleClass, variant,border,parnerpoints,imgheight='h-[38px] lg:h-[50px] 2xl:h-[73px]', centerLogos }: BlogCardProps) {
+export default function TechPartners({ logo, headerData,subtitleClass, variant,border,parnerpoints,imgheight='h-[38px] lg:h-[50px] 2xl:h-[73px]', centerLogos, certifications }: BlogCardProps) {
 
   return (
     <section className="bg-white py-82 rounded-2xl">
@@ -50,6 +53,7 @@ export default function TechPartners({ logo, headerData,subtitleClass, variant,b
           ))}
         </div>
          )}
+        {certifications && <CertificationsStrip title={certifications.title} certifications={certifications.logos} />}
       </div>
     </section>
   );

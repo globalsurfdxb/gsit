@@ -29,7 +29,7 @@ export const drivesData = {
   heading: "What Drives Us",
   highlightLast: 2,
   subhead:
-    "{{We Are Not Here To Upsell Technology.}} We Are Here To Tell You What You Actually Need Across Every System, Domain, And Challenge",
+    "We Are Not Here To Upsell Technology.  We Are Here To Tell You What You Actually Need Across Every System, Domain, And Challenge",
   items: [
     { icon: "Lock", title: "Secure by Design", description: "Security is our first priority; built into every single technology layer we deploy." },
     { icon: "Zap", title: "Responsive & Reliable", description: "Fast support with strict SLAs, clear escalation, and defined response times." },
@@ -69,6 +69,7 @@ export const teamData = {
   subhead:
     "Engineers, programmers and support staff across IT, security, cloud and AV.\nEach discipline has its own specialists, certified on the systems they install.",
   slides: [
+    { src: "/assets/images/about/team-christmas.webp", alt: "GS IT team Christmas group photo with Santa hats" },
     { src: "/assets/images/about/team-1.jpeg", alt: "GS IT team at Dubai Marina at night" },
     { src: "/assets/images/about/team-2.jpeg", alt: "Team in traditional dress outside the office" },
     { src: "/assets/images/about/team-3.jpeg", alt: "Team group photo on the lawn" },

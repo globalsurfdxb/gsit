@@ -326,7 +326,7 @@ export const onCallItSupport: ManagedItContent = {
         checks: [
           "Past requests help define the right AMC scope",
           "Upgrading is optional, at any time",
-          "The same engineers already know your setup",
+          "Our team already knows your setup",
           "One partner for IT, AV, ELV and security",
         ],
       },
@@ -495,13 +495,13 @@ export const onCallItSupport: ManagedItContent = {
           icon: '<path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>',
           title: "After-Hours Businesses",
           description:
-            "Hotels and late-opening outlets covered for after-hours faults.",
+            "After-hours help for hotels and late-opening outlets, on request and subject to engineer availability.",
           gradient: G.green,
         },
       ],
       cta: {
-        kicker: "Not Sure?",
-        title: "Calling us every week?",
+        kicker: "",
+        title: "IT faults most months?",
         text: "Frequent faults usually cost less under an IT AMC. Tell us how often IT affects your business and we will recommend the model that fits your workload and budget.",
         button: {
           text: "Book a consultation",
@@ -576,7 +576,7 @@ export const onCallItSupport: ManagedItContent = {
         heading: "Reliable Support,\nEvery Time You Call",
         highlightLast: 4,
         subhead:
-          "On-call support is delivered by 100+ certified engineers who also design, install and manage IT, AV, ELV and security systems for UAE businesses.",
+          "On-call support is backed by 100+ certified engineers, with specialist teams for IT, AV, ELV and security.",
         variant: "stack",
       },
       teams: [
