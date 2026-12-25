@@ -1,6 +1,8 @@
 import { contactData, portfolioData } from "@/app/components/common/data";
+import { CAREERS_EMAIL } from "@/app/components/Careers/data";
 
-// Contact page (/contact-it-services-dubai). Phone and the main email come from the shared contactData.
+// Contact page (/contact-it-services-dubai). Phone and the main email come from the shared contactData,
+// the careers email from the careers pages.
 
 export const PAGE_PATH = "/contact-it-services-dubai";
 
@@ -13,22 +15,26 @@ export const seo = {
 export const intro = {
   heading: "Contact Us",
   text: "New office, a network that keeps dropping, or a system we already run for you: one message reaches the right GS IT team in Dubai, and a specialist calls you back.",
-  phone: { number: contactData.phone, href: contactData.phoneHref, hours: "Mon to Fri, 8:30 AM to 5:30 PM" },
+  phone: { label: "Phone", number: contactData.phone, href: contactData.phoneHref },
   emails: [
     { label: "New enquiries", email: contactData.email },
     { label: "Existing clients", email: "support@gs-it.ae" },
-    { label: "Careers", email: "careers@globalsurf.ae" },
+    { label: "Careers", email: CAREERS_EMAIL },
   ],
+  hours: {
+    title: "Working Hours",
+    items: [
+      { label: "Mon - Fri", value: "8:30am to 5:30pm" },
+      { label: "Remote Support", value: "Available 24/7" },
+    ],
+  },
 };
 
 export const formCopy = {
   messagePlaceholder: "Tell us what you need: sites, users, systems or products",
   submit: "Send Enquiry",
-  steps: [
-    "We pass your enquiry to the right team.",
-    "A specialist calls to understand scope and timelines.",
-    "You get clear next steps, and a proposal if the work needs one.",
-  ],
+  nextTitle: "What happens next",
+  steps: ["We route your message.", "A specialist calls you.", "Together, we confirm next steps."],
 };
 
 // Place from https://maps.app.goo.gl/m5ho5BUsLpRtA3r48
@@ -38,15 +44,17 @@ const MAP_LATLNG = "25.1177885,55.3906747";
 export const office = {
   heading: "Visit our",
   highlight: "Dubai office",
-   
   mapEmbed: `https://www.google.com/maps?q=${encodeURIComponent(MAP_QUERY)}&ll=${MAP_LATLNG}&z=18&output=embed`,
-  address: ["901, SIT Tower, Dubai Silicon Oasis", "P.O. Box 13653, Dubai, UAE. Visiting? Call ahead so the right specialist is free to meet you."],
+  label: "Office",
+  address: ["901, SIT Tower,", "Dubai Silicon Oasis", "P.O. Box 13653, Dubai, UAE."],
+  note: "Visiting? Call ahead so the right specialist is free to meet you.",
   stats: [
     { value: `${portfolioData.google_score}/5`, label: "Google rating", google: true },
     { value: "98%", label: "Client Retention" },
   ],
 };
 
+// Social profiles. The page's schema lists them (sameAs); the page itself no longer has a Social section.
 // Brand marks as inner SVG markup (24×24), in each brand's colour
 export const socials = [
   {

@@ -275,7 +275,7 @@ function EnvironmentPanel({ item }: { item: EnvironmentItem }) {
         </div>
       </div>
 
-      <div className="relative order-1 aspect-[1.3] w-full overflow-hidden rounded-2xl lg:order-2">
+      <div className="relative order-1 aspect-[1.3]  lg:aspect-[2]  xl:aspect-[1.3] w-full overflow-hidden rounded-2xl lg:order-2">
         <Image src={item.image} alt={item.imageAlt} fill sizes="(min-width: 1024px) 45vw, 100vw" className="object-cover" />
       </div>
     </div>
