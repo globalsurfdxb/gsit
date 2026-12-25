@@ -288,7 +288,7 @@ export const partnersHeaderData = {
   };
 // Header of the technology brands logo row (techlogoData)
 export const techBrandsHeaderData = {
-  tag: " clientele",
+  tag: "Technology Partners",
   heading: "Technology Brands We Work With",
   highlightLast: 3,
   };
