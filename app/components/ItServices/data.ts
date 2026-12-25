@@ -407,7 +407,7 @@ export const diffData = {
   {
     "number": "03",
     "title": "Go Live",
-    "description": "SigSign the contract and we onboard your team, set up portal access, and give you a single point of contact for support.",
+    "description": "Sign the contract and we onboard your team, set up portal access, and give you a single point of contact for support.",
     "tag": "ACTIVE WITHIN DAYS"
   }
 ]

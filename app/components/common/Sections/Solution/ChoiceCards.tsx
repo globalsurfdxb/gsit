@@ -50,9 +50,9 @@ function ChoiceCard({ c, className = "" }: { c: Choice; className?: string }) {
           )}
         </div>
       ) : null}
-      {c.partner && (
+      {/* {c.partner && (
         <span className={`self-start rounded-full px-3 py-0.5 text-[12px] ${d ? "bg-white/14 text-white" : "bg-[#eaf1fd] text-primary"}`}>{c.partner}</span>
-      )}
+      )} */}
       <Title
         className={`flex items-center gap-3 text-20 font-medium leading-[1.35] tracking-[-0.03em] lg:text-[22px] ${d ? "text-white" : "text-primary"} ${
           c.iconInline ? "border-b pb-4 " + (d ? "border-white/16" : "border-[#e3e8f0]") : ""

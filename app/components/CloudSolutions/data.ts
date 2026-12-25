@@ -39,7 +39,7 @@ export const SectionHeaderData = {
   tag: "THE PROBLEM",
   heading: "What Businesses Face\nWithout a Clear Cloud & AI Strategy",
   highlightLast: 6,
-  subhead: "Many Dubai businesses still run on traditional IT setups and manual processes, with scattered data and no disaster recovery plan. Here is how it affects them:",
+  subhead: "Traditional IT setups and manual processes can leave Dubai businesses with scattered data, slower operations and limited protection against disruption.",
   servicesData : [
   {
     icon: "CircleDollarSign",
@@ -148,7 +148,7 @@ export const OurSolutionsData = {
   {
     "icon": "MonitorSmartphone",
     "title": "Desktop as a Service (DaaS)",
-    "description": "Your staff opens secure cloud desktops from any device, hosted in UAE regions and managed by our team.",
+    "description": "Your staff opens secure cloud desktops managed by our team, with hosting available in UAE regions.",
     "href": "/desktop-as-a-service",
     "category": "Infrastructure & Hosting"
   },
@@ -180,8 +180,8 @@ export const networkData = {
   },  
   {
     scenario: "Remote Access",
-    without: "Limited to office VPN; remote access is complex and often slow",
-    with: "Secure access from any device, any location globally"
+    without: "Often depends on an office VPN, which can be slow and complex to manage",
+    with: "Secure access from approved devices in any location with an internet connection"
   },  
   {
     scenario: "Scalability",
@@ -190,8 +190,8 @@ export const networkData = {
   },  
   {
     scenario: "Disaster Recovery",
-    without: "Recovery depends on physical backup tapes or a secondary site, which makes recovery slow",
-    with: "Automated failover; defined RTO/RPO with cloud-based replication"
+    without: "Restoring systems often depends on local backups or a secondary site, which can take longer",
+    with: "Cloud-based replication and failover, with RTO/RPO targets defined for your workloads"
   },  
   {
     scenario: "Security Updates",
@@ -200,18 +200,18 @@ export const networkData = {
   },  
   {
     scenario: "Data Backup",
-    without: "Manual or scheduled tape backups are often inconsistent and untested",
-    with: "Automated daily backups with encrypted off-site cloud storage"
+    without: "Manual or locally scheduled backups are often inconsistent and untested",
+    with: "Automated backups on an agreed schedule, with encrypted off-site cloud storage"
   },  
   {
     scenario: "Collaboration",
     without: "Collaboration requires separate tools; file sharing is slow and version-dependent",
-    with: "Real-time document sharing, video, and messaging from one platform"
+    with: "Real-time document sharing, video and messaging from one platform"
   },  
   {
     scenario: "AI Readiness",
     without: "Data on local servers is harder to connect to AI assistants and automation tools",
-    with: "Microsoft 365 data is ready for Copilot and AI workflows, with user permissions kept in place"
+    with: "Microsoft 365 data can support Copilot and AI workflows once user permissions have been reviewed"
   },
   {
     scenario: "Ongoing Maintenance",
@@ -227,7 +227,7 @@ export const approachData = {
   tag: "OUR APPROACH",
   heading: "How We Deploy Your\nCloud & AI Environment",
   highlightLast: 4,
-  subhead: "As a cloud solution provider, GS IT follows an approach focused on clarity, controlled execution and long-term performance across business environments in Dubai.",
+  subhead: "As a cloud solution provider, GS IT plans each deployment in Dubai with clear responsibilities, controlled changes and support after launch.",
  data: [
   {
     "number": "01",
@@ -237,7 +237,7 @@ export const approachData = {
    {
     "number": "02",
     "title": "Design & Procurement",
-    "description": "Secure cloud environments, licenses and permissions are set up before data moves."
+    "description": "Our team designs the setup and arranges licenses and permissions before data moves."
   }, 
    {
     "number": "03",
@@ -247,7 +247,7 @@ export const approachData = {
    {
     "number": "04",
     "title": "Monitoring & Support",
-    "description": "Monitoring, updates and support continue after launch under a managed contract."
+    "description": "Under a managed contract, we monitor performance, apply updates and resolve issues."
   }, 
 ], 
 };
@@ -255,11 +255,11 @@ export const CoreFeaturesData = {
   tag: "BUSINESS IMPACT",
   heading: "Real Business Benefits of\nCloud Adoption",
   highlightLast: 2, 
-  subhead: "Adopting cloud solutions in Dubai improves flexibility, reduces operational strain, and supports consistent growth without heavy infrastructure investment.",
+  subhead: "Adopting cloud solutions in Dubai improves flexibility, reduces operational strain and supports consistent growth without heavy infrastructure investment.",
   table: [
    {
     icon: "ShieldCheck",
-    title: "Eliminate Hardware Overheads",
+    title: "Reduce Hardware Overhead",
     description: "Shift spending from CapEx to OpEx by replacing on-site servers with cloud resources, and pay only for what your business uses.",
     href: "",
   },
@@ -271,20 +271,20 @@ export const CoreFeaturesData = {
   }, 
   {
     icon: "Handshake",
-    title: "Always-On Business Continuity",
-    description: "Automated backups, failovers, and disaster recovery keep disruption low during unexpected hardware failures.",
+    title: "Stronger Business Continuity",
+    description: "Automated backups, failovers and disaster recovery keep disruption low during unexpected hardware failures.",
     href: "",
   }, 
   {
     icon: "Columns3Cog",
     title: "Enterprise-Grade Security",
-    description: "Advanced encryption, multi-factor authentication, and threat detection protect vital business data across your cloud access points.",
+    description: "Advanced encryption, multi-factor authentication and threat detection protect vital business data across your cloud access points.",
     href: "",
   }, 
   {
     icon: "Scaling",
-    title: "Scale Instantly with Your Business",
-    description: "Add users, storage, or compute power in minutes. Cloud infrastructure easily grows alongside your expanding teams or branches.",
+    title: "Scale with Your Business",
+    description: "Add users, storage or compute power as your teams and branches expand, without waiting for new hardware to be purchased or installed.",
     href: "",
   }, 
   {
@@ -298,7 +298,7 @@ export const CoreFeaturesData = {
 };
 export const IndustriesHeaderData = {
   tag: "WHO WE SERVE",
-  heading: "Cloud Solutions for\nEvery UAE Industry",
+  heading: "Cloud Solutions for\nUAE Industries",
   highlightLast: 3,
   subhead: "We deploy cloud solutions for UAE organizations of every size, customizing each setup to the operational and compliance needs of its sector.",
  data : [
@@ -355,33 +355,33 @@ export const whyGsitData = {
   tag: "WHY CHOOSE GS IT",
   heading: "Microsoft Certified.\nUAE Cloud & AI Experts.",
   highlightLast: 5,
-  subhead: "Our cloud solutions in Dubai are built on deep Microsoft platform knowledge, regional expertise, and a delivery process that prioritizes your business continuity throughout the transition. As an IT and AI solution company, we also guide teams through safe, practical AI adoption.",
+  subhead: "Our cloud solutions in Dubai combine Microsoft platform knowledge, regional expertise and a delivery process that prioritizes business continuity during the transition. As an IT and AI solution company, we also guide teams through safe, practical AI adoption.",
   servicesData : [
   {
     icon: "ShieldCheck",
-    title: "Certified Microsoft Partner",
-    description: "Our cloud architects hold active Azure, Microsoft 365 and security certifications and follow licensing standards on each deployment.",
+    title: "Microsoft Partner & Certified Engineers",
+    description: "GS IT is a Microsoft partner with engineers certified in Azure, Microsoft 365 and security, and each project follows licensing standards.",
     href: "#",
     featured: true,
   },
   {
     icon: "BriefcaseBusiness",
-    title: `${portfolioData.years}+ Years UAE IT Experience`,
-    description: "More than 14 years of delivering IT and cloud solutions to UAE offices has given us a strong understanding of local business needs, compliance and telecom systems.",
+    title: `${portfolioData.years}+ Years of UAE IT Experience`,
+    description: "Delivering IT and cloud solutions to UAE offices since 2013 has given us a strong understanding of local business and compliance needs.",
     href: "#",
     featured: false,
   },  
   {
     icon: "Binoculars",
-    title: "24/7 Monitoring & Support",
-    description: "Around-the-clock monitoring lets our remote and on-site teams spot issues early and respond within the SLA times agreed in your contract.",
+    title: "Proactive Monitoring & Support",
+    description: "Our remote and on-site teams spot issues early and respond within the SLA times agreed in your contract, with 24/7 coverage available by plan.",
     href: "#",
     featured: false,
   },  
   {
     icon: "Cloud",
     title: "Customized Cloud Architecture",
-    description: "Each environment is designed around your workloads, team size, security needs and growth plans, never as a one-size-fits-all package.",
+    description: "Each environment reflects your workloads, team size, security needs and growth plans, with room to adjust as the business changes.",
     href: "#",
     featured: false,
   },  
@@ -395,7 +395,7 @@ export const whyGsitData = {
   {
     icon: "ArrowDownAZ",
     title: "End-to-End Project Delivery",
-    description: "As trusted cloud service providers in Dubai, we manage the full cloud lifecycle from planning to support with one accountable team.",
+    description: "As trusted cloud service providers in Dubai, we manage the full cloud lifecycle from planning to support through one point of contact.",
     href: "#",
     featured: false,
   },  
@@ -444,46 +444,46 @@ export const faqHeaderData = {
  faqData : [
   {
     question: "How do cloud and AI solutions enhance business productivity?",
-    answer: "Cloud AI solutions improve productivity by reducing manual work and giving teams real-time access to data and applications. AI assistants like Microsoft Copilot also help staff draft documents and summarize meetings faster. Our IT cloud services in Dubai include collaboration platforms and monitoring that keep operations running smoothly.",
+    answer: "Cloud AI solutions improve productivity by reducing manual work and giving teams real-time access to data and applications. AI assistants like Microsoft Copilot also help staff draft documents and summarize meetings faster. Our IT cloud services in Dubai bring these tools into one collaboration platform that staff can use across offices.",
     links: [{ text: "Microsoft Copilot", href: "/microsoft-copilot" }],
   },
   {
     question: "Are cloud and AI solutions secure for business data?",
-    answer: "Yes, cloud and AI solutions offer strong protection when built with proper controls. We apply encryption, access control and monitoring, and AI tools like Copilot follow the same user permissions. As reliable cloud service providers in Dubai, we design systems that align with compliance needs while keeping data protected and accessible across environments.",
+    answer: "Yes, cloud and AI solutions can be secure for business data when the right controls are in place. We apply encryption, access control and monitoring, and AI tools like Copilot follow each user's existing permissions. As reliable cloud service providers in Dubai, we also design systems to align with your compliance needs.",
   },
   {
     question: "What are the cost benefits of using cloud services?",
-    answer: "Cloud services reduce IT costs by removing the need for hardware and regular maintenance. Businesses pay only for what they use, making scaling easier. With managed cloud services and usage monitoring, costs become easier to forecast. This model supports growth without heavy upfront investment or infrastructure expenses.",
+    answer: "Cloud services lower upfront IT costs by replacing hardware purchases with usage-based or subscription pricing. With managed cloud services and usage monitoring, monthly spending becomes easier to forecast, and capacity can be adjusted as the business grows.",
   },
   {
     question: "How do cloud solutions support business continuity?",
-    answer: "Cloud solutions in Dubai support business continuity through backup systems, failover setups, and recovery tools. Our cloud backup services keep data available during outages. Remote access allows teams to continue work without interruption, helping maintain operations during system failures or unexpected disruptions.",
+    answer: "Cloud solutions in Dubai support business continuity through off-site backups, failover setups and recovery tools. Our cloud backup services keep recoverable copies of your data, and remote access lets teams continue when an office system is unavailable.",
     links: [{ text: "cloud backup services", href: "/backup-as-a-service" }],
   },
   {
-    question: "What is the typical time taken for a cloud solution installation?",
-    answer: "Timelines vary based on system size and complexity. Smaller setups like email migration are completed quickly, while larger business cloud solutions take more time. We plan each stage carefully and share clear timelines with the goal of reducing disruption during the transition.",
+    question: "How long does it take to implement a cloud solution?",
+    answer: "The timeline for a cloud solution installation depends on the number of users, the volume of data and the applications involved. A small office email migration often takes a few days, while larger business cloud solutions move in stages. We agree on a schedule before the project begins to limit disruption.",
     links: [{ text: "email migration", href: "/microsoft-365-migration-service" }],
   },
   {
     question: "What support does GS IT offer after cloud implementation?",
-    answer: "Our cloud IT services in Dubai include ongoing support covering monitoring, maintenance, and updates. Our team identifies and resolves issues in advance to avoid future disruptions. Regular optimization keeps systems efficient and secure. As one of the reliable cloud companies in Dubai, we help maintain long-term performance, security, and stability.",
+    answer: "Ongoing support includes monitoring, maintenance and updates as part of our cloud IT services in Dubai. Regular reviews help us find issues early and keep systems efficient and secure. As one of the reliable cloud companies in Dubai, we also adjust your environment as your requirements change.",
   },
   {
     question: "Can GS IT integrate our existing applications with cloud and AI solutions?",
-    answer: "Yes, we connect existing systems with cloud-based infrastructure using proven integration methods. AI agents can also link to supported business applications such as CRM, ERP and helpdesk tools. This approach lets businesses keep their current tools while adopting cloud and AI solutions.",
+    answer: "Yes, we connect existing applications to cloud-based infrastructure through APIs, connectors or hybrid setups, depending on the software. AI agents can also link to supported business applications such as CRM, ERP and helpdesk tools. This approach lets businesses keep their current tools while adopting cloud and AI solutions.",
   },
   {
     question: "Does GS IT provide cloud and AI training for staff?",
-    answer: "Yes, we provide structured training to help teams use cloud technology and AI solutions for business effectively. Sessions focus on practical use and daily workflows. Staff can adapt quickly with guided learning and support, allowing them to work confidently with new systems and tools.",
+    answer: "Yes, we provide structured training to help teams use cloud technology and AI solutions for business effectively. Sessions focus on daily workflows and help staff work confidently with new systems and tools.",
   },
   {
     question: "Is it possible to migrate existing systems to the cloud without disruptions?",
-    answer: "Disruption can be kept to a minimum by migrating in phases. As experienced cloud service providers in UAE markets, we test systems before moving them and plan each step carefully. Backup and rollback options are included, allowing businesses to shift to the cloud with minimal interruption.",
+    answer: "Systems can move to the cloud with little disruption when the migration is completed in phases. As experienced cloud service providers in the UAE, we test systems before moving them and keep backup and rollback options available.",
   },
   {
     question: "Can small businesses benefit from cloud and AI services?",
-    answer: "Small businesses benefit from cloud solutions by reducing upfront costs and avoiding heavy infrastructure investments. Starting with Copilot for a few users or one automated workflow lets them adopt AI at their own pace. We also offer cloud backup solutions for small businesses, with automated backups, secure storage, and quick recovery options to keep critical data protected and accessible.",
+    answer: "Small businesses benefit from cloud solutions by reducing upfront costs and avoiding heavy infrastructure investments. Starting with Copilot for a few users or one automated workflow lets them adopt AI at their own pace. We also offer cloud backup solutions for small businesses, with automated backups, secure storage and quick recovery options to keep critical data protected and accessible.",
   },
   {
     question: "Can GS IT help us adopt AI tools like Microsoft Copilot?",
@@ -504,11 +504,11 @@ export const cloudSolutionsData ={
     tag: "DATA BACKUP & PROTECTION",
   heading: "Protect Your Business\nData at Every Layer",
   highlightLast: 4,
-  subhead: "Data loss, ransomware, and unplanned outages are operational realities. Our security services protect the cloud Dubai businesses rely on at every layer, from real-time DLP monitoring to full disaster recovery planning.",
+  subhead: "Data loss, ransomware and unplanned outages can interrupt operations and expose sensitive information. Our security services protect the cloud Dubai businesses rely on at every layer, from real-time DLP monitoring to full disaster recovery planning.",
  
  data:[ {
     title: "DLP Solution",
-    description: "Sensitive data stays protected as we track and block unauthorized leaks across your cloud apps.",
+    description: "Policy-based controls monitor sensitive data across your cloud apps and restrict unauthorized transfers.",
     icon: "/assets/images/cloud-solutions/sec1.svg",
     href: "/dlp-solutions",
     featured: true
@@ -522,7 +522,7 @@ export const cloudSolutionsData ={
   },
   {
     title: "Disaster Recovery Solutions",
-    description: "Automated cloud failover lets us restore your systems and data quickly after a disruption.",
+    description: "Tested recovery procedures help restore your systems and data within agreed targets after a disruption.",
     icon: "/assets/images/cloud-solutions/sec3.svg",
     href: "/business-continuity-disaster-recovery-dubai",
     featured: false
