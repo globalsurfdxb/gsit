@@ -7,7 +7,9 @@ export const generateMetadata = itAmcMetadata;
 const page = async () => {
     return (
         <>
-            <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: itAmcJsonLd() }} />
+            {itAmcJsonLd().map((json, i) => (
+                <script key={i} type="application/ld+json" dangerouslySetInnerHTML={{ __html: json }} />
+            ))}
             <Index />
         </>
     );
