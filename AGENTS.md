@@ -48,10 +48,10 @@ When a CTA's label is too long to fit on one line in its button, give it a short
 
 Whenever the user gives an SEO task for a page, bring that page's schema in line with these rules too, even if the task doesn't mention schema. Change only the page in the task; never roll this out to other pages unless the user asks.
 
-1. **ProfessionalService: every page has it, except the careers and blog pages.** It comes from `professionalServiceSchema` in `app/components/common/businessSchema.ts`, and the shared layout already prints it (`common/BusinessJsonLd.tsx`). So check that the page shows it exactly once:
+1. **ProfessionalService: every page has it, except blogs, careers, Contact Us and the store pages.** It comes from `professionalServiceSchema` in `app/components/common/businessSchema.ts`, and the shared layout already prints it (`common/BusinessJsonLd.tsx`). So check that the page shows it exactly once:
    - Don't paste the business block from the handoff. Use `businessRef` for `provider`, `publisher` or `about`.
-   - If the page has a business block of its own, remove it and point its references at `businessRef`. If that block has a rating or reviews, ask first.
-   - If the page is under a path in `BUSINESS_SCHEMA_EXCLUDED` (such as `/store`) and isn't a careers or blog page, add `professionalServiceSchema` to that page's own JSON-LD. Leave the shared list as it is.
+   - If the page has a business block of its own, remove it and point its references at `businessRef`. Don't add a rating or reviews (`aggregateRating`, `review`) for the business, even if the handoff has them.
+   - Pages under a path in `BUSINESS_SCHEMA_EXCLUDED` (`/blogs`, `/careers`, `/contact-it-services-dubai`, `/store`) never get the ProfessionalService schema: not from the layout, and not in their own JSON-LD. Keep that list as it is.
 2. **FAQ: the FAQPage schema always comes from the visible FAQ**, through `app/components/common/faqSchema.ts`: `withVisibleFaq(blocks, faqData)`, or `mainEntity: faqQuestions(faqData)`. When FAQs are added, edited or removed, change the page's FAQ data and the schema follows.
    - Never type or paste questions into the schema. If the page has a typed copy, replace it with the helper.
    - If the page shows an FAQ but has no `FAQPage` block, add one with the helper.
@@ -115,10 +115,10 @@ When the user gives a page path (for example `/microsoft-365-migration-service`)
 
 1. **Update only that page.** Find the route under `app/(user)/<path>/page.tsx` and the data/SEO files it imports, and apply the given details there. Don't change other pages.
 2. **Never guess.** Use only the text, values, images and sizes the user gave or that can be read from the repo or the files themselves (for example image width and height). If something is missing or unclear, ask, or mark that item "Not completed" with the reason. Don't invent content, URLs, numbers or alt text.
-3. **Business schema: ProfessionalService only, never on the page itself.** GS IT is described once, as a `ProfessionalService` (a more specific kind of `LocalBusiness`, so it covers both), and the shared layout prints it on every page (`app/components/common/BusinessJsonLd.tsx`).
-   - If the handoff includes a `LocalBusiness` or `ProfessionalService` block, don't add it to the page. Never add a `LocalBusiness` block to a new page.
+3. **Business schema: ProfessionalService only, never on the page itself.** GS IT is described once, as a `ProfessionalService` (a more specific kind of `LocalBusiness`, so it covers both), and the shared layout prints it on every page except the excluded ones in rule 1 above (`app/components/common/BusinessJsonLd.tsx`).
+   - If the handoff includes a `LocalBusiness` or `ProfessionalService` block, don't add it to the page. No page has a `LocalBusiness` block, the home page included; never add one.
    - Where the page's schema mentions the business (`provider`, `publisher`, `about`), point to the shared block with `businessRef` from `app/components/common/businessSchema`. Never copy the name, address or phone into the page.
-   - If an existing page still has a `LocalBusiness` block of its own, ask before removing it.
+   - If a page still has a `LocalBusiness` block of its own (for example from another branch), remove it.
 4. **Never commit or push.** Leave every change uncommitted; the user commits and pushes.
 5. **Verify before reporting.** Run the checks that apply (at least `npx tsc --noEmit` on the project, and lint on the changed files) and re-read each changed value against the given details.
 6. **End with a status report**, one row per requested item:

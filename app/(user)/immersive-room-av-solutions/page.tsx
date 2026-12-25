@@ -1,4 +1,3 @@
-import { contactData, portfolioData } from "@/app/components/common/data";
 import type { Metadata } from "next";
 import Index from "@/app/components/ImmersiveRoomSolutions/Index";
 import immersiveRoomData from "@/app/components/ImmersiveRoomSolutions/data.json";
@@ -48,75 +47,6 @@ const jsonLd = [
             name: faq.question,
             acceptedAnswer: { "@type": "Answer", text: faq.answer },
         })),
-    },
-    {
-        "@context": "https://schema.org",
-        "@type": "LocalBusiness",
-        name: "GS IT",
-        legalName: "Global Surf IT Infrastructure",
-        slogan: "One Partner. Every Layer of Your IT.",
-        description:
-            "We are a leading professional IT solutions company in Dubai, offering a wide range of IT services and solutions.",
-        image: `${SITE}/images/logo.png`,
-        url: `${SITE}/`,
-        telephone: contactData.phone,
-        email: "hello@gs-it.ae",
-        address: {
-            "@type": "PostalAddress",
-            streetAddress: "SIT Tower, Dubai Silicon Oasis",
-            addressLocality: "Dubai",
-            postalCode: "13653",
-            addressCountry: "UAE",
-        },
-        areaServed: {
-            "@type": "Place",
-            hasMap: "https://www.google.com/maps/place/GS+IT/@25.117789,55.390675,15z/data=!4m6!3m5!1s0x3e5f5cde90620b7d:0xa24385ca7c1fab07!8m2!3d25.1177885!4d55.3906747",
-            geo: {
-                "@type": "GeoCoordinates",
-                latitude: 25.117789,
-                longitude: 55.390675,
-            },
-        },
-        openingHoursSpecification: {
-            "@type": "OpeningHoursSpecification",
-            dayOfWeek: [
-                "Monday",
-                "Tuesday",
-                "Wednesday",
-                "Thursday",
-                "Friday",
-            ],
-            opens: "08:30",
-            closes: "17:30",
-        },
-        sameAs: [
-            "https://twitter.com/gsituae",
-            "https://www.facebook.com/gsituae/",
-            "https://www.linkedin.com/company/gsituae/",
-            "https://www.instagram.com/gsituae/",
-        ],
-        aggregateRating: {
-            "@type": "AggregateRating",
-            ratingValue: Number(portfolioData.google_score),
-            ratingCount: 82,
-            reviewCount: 82,
-        },
-        review: [
-            {
-                "@type": "Review",
-                author: {
-                    "@type": "Person",
-                    name: "Mark Jestony Catolos",
-                    jobTitle: "AV & Theatre Technical Team",
-                    worksFor: {
-                        "@type": "Organization",
-                        name: "Raha International School",
-                    },
-                },
-                reviewBody:
-                    "From the initial site visit to final commissioning, GS IT delivered a flawless audiovisual setup on schedule. Our IB Diploma Drama & Theatre facility at Raha International School is now fully equipped with state-of-the-art lighting and sound infrastructure.",
-            },
-        ],
     },
 ];
 

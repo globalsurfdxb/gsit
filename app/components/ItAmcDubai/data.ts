@@ -27,6 +27,8 @@ export const BannerFormItem = {
     "GS IT delivers a 360° IT AMC across the UAE that brings IT infrastructure, cybersecurity, cloud, AV and ELV under one accountable support framework. We help businesses get secure and reliable technology with fixed monthly pricing and SLA-backed support, including SIRA compliance for CCTV in Dubai.",
   backgroundImage: "/assets/images/itamc/banner.jpeg",
   mobbanner: "/assets/images/itamc/banner-mob1.jpeg",
+  backgroundImageAlt:
+    "Employee working at a desktop computer in a bright office, supported by GS IT's IT AMC services in Dubai",
   buttons: [
     {
       text: "Explore 360° <uppercase>IT AMC</uppercase>",
@@ -666,7 +668,7 @@ export const sectionFiveData = {
         {
           icon: "MonitorSmartphone",
           title: "MDM & Mobile Management",
-          description: "Device enrolment, policy enforcement, remote wipe",
+          description: "Device enrollment, policy enforcement, remote wipe",
         },
       ],
     },
@@ -759,7 +761,7 @@ export const pricingData = [
   },
   {
     plan: "Enterprise 360 AMC",
-    subtitle: "For large or multi-site organisations",
+    subtitle: "For large or multi-site organizations",
     tags: ["100+ users"],
     dark: false,
     features: [
@@ -841,7 +843,7 @@ export const sectionSevenData = {
       value: "24/7",
       title: "Helpdesk Availability",
       description:
-        "Our support centre is open 365 days including UAE public holidays and weekends.",
+        "Our support center is open 365 days including UAE public holidays and weekends.",
     },
     {
       value: "1 Day",
