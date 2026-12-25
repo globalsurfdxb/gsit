@@ -1,6 +1,6 @@
 import { FOUNDED_YEAR, portfolioData } from "@/app/components/common/data";
 // Mobile banner, imported so its size is known at build time: it is also the page's og:image / twitter:image (see page.tsx)
-import bannerMobImage from "@/public/assets/images/cybersecurity/bannermob3.jpeg";
+import bannerMobImage from "@/public/assets/images/cybersecurity/cybersecurity-banner.jpeg";
 export { bannerMobImage };
 
 export const bannerData = {
@@ -8,10 +8,10 @@ export const bannerData = {
   heading: "Cybersecurity Services in \n Dubai for Growing Businesses",
   highlightLast: 4,
   description: "Stay ahead of threats with GS IT. As a trusted cybersecurity solutions provider, we secure your UAE business with reliable services customized to your specific risk profiles.",
-  backgroundImage: "/assets/images/cybersecurity/banner.jpeg",
-  backgroundImageAlt: "Hands typing on a laptop below a glowing shield and padlock icon",
+  backgroundImage: bannerMobImage.src,
+  backgroundImageAlt: "Engineer in glasses studying a monitor with a hand on the chin, with colleagues working at computers in an office behind",
   mobbanner: bannerMobImage.src,
-  mobbannerAlt: "Hands typing on a laptop below a glowing shield and padlock icon",
+  mobbannerAlt: "Engineer in glasses studying a monitor with a hand on the chin, with colleagues working at computers in an office behind",
   points:[
    { value:`${portfolioData.years}+`, desc:"Years securing UAE businesses"},
    { value:"15+", desc:"Certified security engineers"},
@@ -253,8 +253,8 @@ export const partnersHeaderData = {
   };
    export const ctabannermData = {
     // Own files: cta.jpeg / mobcta.jpg are also the fallback CTA for the other cyber security pages
-    backgroundImage: "/assets/images/cybersecurity/cyber-security-solutions-cta-banner.webp",
-  mobbanner: "/assets/images/cybersecurity/cyber-security-solutions-cta-mob.jpeg",
+    backgroundImage: "/assets/images/cybersecurity/cybersecurity-cta-banner.webp",
+  mobbanner: "/assets/images/cybersecurity/cybersecurity-cta-mob.jpeg",
   tag: "Get expert recommendations",
   heading: "Secure Your Business with GS IT. \n Talk to a Cybersecurity Expert Today. ",
   highlightLast: 13,

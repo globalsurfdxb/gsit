@@ -31,21 +31,23 @@ interface ctaProps {
   sectionspace?:string; // spacing of the text block; its top padding applies from 768px (phones show the photo above the text)
   mobileImageRatio?: string; // phones: shape of the photo block above the text, cropped to fit (default "4/3")
   mobileImagePosition?: string; // phones: which part of the photo the crop keeps (default "center"), e.g. "top"
+  mobileImageHeight?: number; // phones, opt-in: a fixed height in px for the photo block (e.g. 340), in place of mobileImageRatio
   smoothMobileFade?: boolean; // phones, opt-in: a taller, gradual fade from the photo into the white text area (default: short fade)
   hideOverlay?: boolean; // from 768px: leave out the white gradient over the photo (default off)
+  hideOverlay3xl?: boolean; // opt-in: keep the white gradient below 3xl (1715px) and leave it out from 3xl up
   // No longer used: phones now show the photo as its own block above the text. Kept so existing pages still compile.
   mobileBgSize?: string;
   mobileFadeRatio?: string;
 }
 
-export default function FooterCta({ data, descclass, sectionspace = "", mobileImageRatio = "4/3", mobileImagePosition = "center", smoothMobileFade = false, hideOverlay = false }: ctaProps) {
+export default function FooterCta({ data, descclass, sectionspace = "", mobileImageRatio = "4/3", mobileImagePosition = "center", mobileImageHeight, smoothMobileFade = false, hideOverlay = false, hideOverlay3xl = false }: ctaProps) {
   return (
     <section
       className="relative flex w-full flex-col overflow-hidden rounded-2xl bg-white md:min-h-[60dvh] md:flex-row md:items-center md:bg-cover md:bg-right md:bg-no-repeat md:bg-[image:var(--cta-bg)] xl:min-h-[81.913dvh]"
       style={data.backgroundImageAlt ? undefined : ({ "--cta-bg": `url('${data.backgroundImage}')` } as CSSProperties)}
     >
       {/* Phones: the mobile photo as its own block at the top, cropped to fit, fading into the white text area below */}
-      <div className="relative w-full overflow-hidden rounded-t-2xl md:hidden" style={{ aspectRatio: mobileImageRatio }}>
+      <div className="relative w-full overflow-hidden rounded-t-2xl md:hidden" style={mobileImageHeight ? { height: `${mobileImageHeight}px` } : { aspectRatio: mobileImageRatio }}>
         <Image
           src={data.mobbanner}
           alt={data.backgroundImageAlt ?? ""}
@@ -72,7 +74,7 @@ export default function FooterCta({ data, descclass, sectionspace = "", mobileIm
       )}
       {/* White behind the text, fading to transparent on the right (desktop) */}
       {!hideOverlay && (
-        <div className="hidden md:block absolute inset-0 bg-linear-to-r from-white from-40% via-white/80 via-60% to-transparent" />
+        <div className={`hidden md:block ${hideOverlay3xl ? "3xl:hidden " : ""}absolute inset-0 bg-linear-to-r from-white from-40% via-white/80 via-60% to-transparent`} />
       )}
       <div className="container relative z-[1] rounded-2xl">
         <div className="" >

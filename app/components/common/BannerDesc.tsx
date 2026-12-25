@@ -33,9 +33,13 @@ interface WhatWeOfferProps {
   headingAs?: "h1" | "h2"; // tag of the heading (default h1)
   mobileFadeRatio?: string; // phones, opt-in: width/height of the mobile photo (e.g. "1535/1024"); fades its bottom edge into the white below
   strongOverlay?: boolean; // desktop, opt-in: a wider, more opaque white overlay behind the text (also on 3xl screens); default off
+  // phones, opt-in (with backgroundImageAlt): the mobile photo as a block of this height in px at the top (e.g. 340),
+  // cropped to fill the width and fading into white; set spacey's top padding to match. Off: the photo fills the section, as before.
+  mobileImageHeight?: number;
+  mobileImagePosition?: string; // with mobileImageHeight: the part of the photo kept (CSS object-position, default "center")
 }
 
-export default function BannerDesc({ data, spacey="py-82 2xl:py-[152px]",maxw="max-w-[61ch]", mobileFit = false, headingAs = "h1", mobileFadeRatio, strongOverlay = false }: WhatWeOfferProps) {
+export default function BannerDesc({ data, spacey="py-82 2xl:py-[152px]",maxw="max-w-[61ch]", mobileFit = false, headingAs = "h1", mobileFadeRatio, strongOverlay = false, mobileImageHeight, mobileImagePosition = "center" }: WhatWeOfferProps) {
  
  
 
@@ -55,7 +59,7 @@ export default function BannerDesc({ data, spacey="py-82 2xl:py-[152px]",maxw="m
 
   return (
     <section
-      className={`w-full bg-cover  rounded-2xl relative  overflow-hidden ${isMobile ? (mobileFit ? "bg-top bg-white bg-no-repeat" : "bg-top") : "bg-right"} ${imageAlt ? "isolate" : ""}`}
+      className={`w-full bg-cover  rounded-2xl relative  overflow-hidden ${mobileImageHeight && imageAlt ? "max-md:bg-white" : ""} ${isMobile ? (mobileFit ? "bg-top bg-white bg-no-repeat" : "bg-top") : "bg-right"} ${imageAlt ? "isolate" : ""}`}
     style={imageAlt ? undefined : {
         backgroundImage: `url('${isMobile ? data.mobbanner : data.backgroundImage}')`,
         ...(isMobile && mobileFit ? { backgroundSize: "100% auto" } : {}),
@@ -65,7 +69,14 @@ export default function BannerDesc({ data, spacey="py-82 2xl:py-[152px]",maxw="m
       {imageAlt && (
         <>
           <Image src={data.backgroundImage} alt={imageAlt} fill sizes="100vw" className="-z-10 hidden md:block object-cover object-right" />
-          <Image src={data.mobbanner} alt={data.mobbannerAlt ?? imageAlt} fill sizes="100vw" className={`-z-10 md:hidden object-top ${mobileFit ? "object-contain" : "object-cover"}`} />
+          {mobileImageHeight ? (
+            <div className="-z-10 md:hidden absolute inset-x-0 top-0 overflow-hidden rounded-t-2xl" style={{ height: `${mobileImageHeight}px` }}>
+              <Image src={data.mobbanner} alt={data.mobbannerAlt ?? imageAlt} fill sizes="100vw" className="object-cover" style={{ objectPosition: mobileImagePosition }} />
+              <div aria-hidden="true" className="absolute inset-x-0 bottom-0 h-1/4 bg-linear-to-b from-transparent to-white" />
+            </div>
+          ) : (
+            <Image src={data.mobbanner} alt={data.mobbannerAlt ?? imageAlt} fill sizes="100vw" className={`-z-10 md:hidden object-top ${mobileFit ? "object-contain" : "object-cover"}`} />
+          )}
         </>
       )}
 

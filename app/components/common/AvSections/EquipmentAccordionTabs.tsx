@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState, type KeyboardEvent } from "react";
-import { ChevronDown } from "lucide-react";
+import { ArrowLeft, ArrowRight, ChevronDown } from "lucide-react";
 import SectionHeader from "@/app/components/common/Heading/SectionHeader";
 import LucideIcon from "@/app/components/common/LucideIcon";
 import Card from "@/app/components/common/TabCard/Card";
@@ -38,6 +38,7 @@ export default function EquipmentAccordionTabs({ data, variant, subtitleClass, g
   const [toggled, setToggled] = useState<Record<string, boolean>>({});
   const active = data.tabs.find((t) => t.id === activeId) ?? data.tabs[0]!;
   const count = data.tabs.length;
+  const activeIndex = Math.max(0, data.tabs.findIndex((t) => t.id === active.id));
 
   // Small screens: the tab row scrolls sideways. When a tab is chosen, slide the row (smoothly) so the whole tab
   // is in view. Only the row scrolls, never the page; nothing moves on first load.
@@ -62,6 +63,22 @@ export default function EquipmentAccordionTabs({ data, variant, subtitleClass, g
     list.scrollBy({ left: delta, behavior: reduce ? "auto" : "smooth" });
   }, [activeId]);
 
+  // Phones and tablets: show the prev / next arrows only when the tab row is wider than the screen
+  const [overflows, setOverflows] = useState(false);
+  useEffect(() => {
+    const list = tabListRef.current;
+    if (!list) return;
+    const check = () => setOverflows(list.scrollWidth > list.clientWidth + 1);
+    check();
+    const ro = new ResizeObserver(check);
+    ro.observe(list);
+    return () => ro.disconnect();
+  }, []);
+  const stepTab = (dir: "prev" | "next") => {
+    const next = activeIndex + (dir === "prev" ? -1 : 1);
+    if (next >= 0 && next < count) setActiveId(data.tabs[next]!.id);
+  };
+
   const isOpen = (tabId: string, i: number) => toggled[`${tabId}:${i}`] ?? i === 0;
   const toggle = (tabId: string, i: number) => setToggled((s) => ({ ...s, [`${tabId}:${i}`]: !isOpen(tabId, i) }));
 
@@ -78,7 +95,30 @@ export default function EquipmentAccordionTabs({ data, variant, subtitleClass, g
       <div className="container">
         <SectionHeader data={data} variant={variant} subtitleClass={subtitleClass} />
 
-        <div ref={tabListRef} role="tablist" aria-label="Systems" className="mt-52 flex flex-nowrap gap-3 overflow-x-auto scrollbar-hide 2xl:gap-7.5">
+        {/* Phones and tablets: prev / next arrows in a row above the tabs (top right), so they never cover a tab;
+            each click opens the previous / next tab (same design as TabCards) */}
+        {overflows && (
+          <div className="lg:hidden mt-52 flex items-center justify-end gap-2">
+            {(["prev", "next"] as const).map((dir) => {
+              const enabled = dir === "prev" ? activeIndex > 0 : activeIndex < count - 1;
+              const Arrow = dir === "prev" ? ArrowLeft : ArrowRight;
+              return (
+                <button
+                  key={dir}
+                  type="button"
+                  onClick={() => stepTab(dir)}
+                  disabled={!enabled}
+                  aria-label={dir === "prev" ? "Previous tab" : "Next tab"}
+                  className="cursor-pointer w-10 h-10 rounded-full bg-white flex items-center justify-center shadow-[0px_0px_7px_1px_#dcd9d9] transition-opacity disabled:opacity-40 disabled:cursor-default"
+                >
+                  <Arrow className="w-7 h-7 text-primary" strokeWidth={1} />
+                </button>
+              );
+            })}
+          </div>
+        )}
+
+        <div ref={tabListRef} role="tablist" aria-label="Systems" className={`${overflows ? "mt-3 lg:mt-52" : "mt-52"} flex flex-nowrap gap-3 overflow-x-auto scrollbar-hide 2xl:gap-7.5`}>
           {data.tabs.map((tab, i) => {
             const selected = tab.id === active.id;
             return (

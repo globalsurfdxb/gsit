@@ -11,7 +11,7 @@ export const bannerData = {
   mobbanner: "/assets/images/iptvsolutions/mob-banner.jpeg",
   points: [
     { value: `${portfolioData.years}+ Years`, desc: "delivering technology across the UAE" },
-    { value: "4K-capable live TV", desc: "and on-demand video" },
+    { value: "4K-Ready", desc: "live TV and on-demand video" },
     { value: 'H.265', desc: "compression for more channels per link" },
     { value: "Licensed", desc: "feeds sourced via authorized distributors" }
   ],
@@ -34,15 +34,17 @@ export const bannerData = {
 };
  
 export const servicesData = {
-  tag: "BUSINESS OUTCOMES",
+  tag: "Platform Features",
   heading: "Turn Every Room \n Screen into a Guest Service Hub",
   highlightLast: 6,
-  subhead: "Deliver clear video streams and responsive on-screen services across every display in your property.<br /><br />Depending on the selected platform, IPTV can also support interactive program guides, time-shifted viewing, multi-device playback and audience reporting. Public-area screens can display wayfinding, announcements and promotions alongside in-room entertainment.",
+  subhead: "A well-planned IPTV system makes each stay more convenient for guests and patients, while giving your team a simpler way to serve them across the property.",
+  // New note box under the cards (handoff "Add this box")
+  footerdata: "Depending on the selected platform, IPTV can also support interactive program guides, time-shifted viewing, multi-device playback and audience reporting. Public-area screens can display wayfinding, announcements and promotions alongside in-room entertainment.",
 servicesData: [
   {
     icon: "ShieldCheck",
     title: "Licensed Channel Delivery",
-    description: "Distribute approved regional and international television channels to selected screens, according to the agreed content package.",
+    description: "Regional and international channels, matched to your content package.",
     href: "#",
     featured: true,
   },
@@ -56,20 +58,20 @@ servicesData: [
   {
     icon: "FileCog",
     title: "In-Room Information",
-    description: "Display customized welcome messages, venue guides, and local facility highlights.",
+    description: "Display customized welcome messages, venue guides and local facility highlights.",
     href: "#",
     featured: true,
   },
   {
     icon: "/assets/images/icons/target.svg",
     title: "Targeted Promotions",
-    description: "Run promotional offers by floor, by wing, or property-wide from a central dashboard.",
+    description: "Run promotional offers by floor, by wing or property-wide from a central dashboard.",
     href: "#",
     featured: true,
   },
   {
     icon: "TicketCheck",
-    title: "On-Screen Service Request",
+    title: "On-Screen Service Requests",
     description: "With compatible integrations, food and beverage, housekeeping and maintenance requests can be routed to staff with timestamps.",
     href: "#",
     featured: true,
@@ -77,7 +79,7 @@ servicesData: [
   {
     icon: "TabletSmartphone",
     title: "Personal Device Casting",
-    description: "With compatible casting technology, guests can stream supported content from personal devices to their assigned room screen.",
+    description: "Guests cast supported content from their own devices to compatible room TVs.",
     href: "#",
     featured: true,
   },
@@ -93,22 +95,22 @@ export const licensingComplianceData = {
   tag: "LICENSING & COMPLIANCE",
   heading: "How Content Reaches \n {{Your Screens Legally in the UAE}}",
   highlightLast: 6,
-  subhead: "Running IPTV in UAE properties means the paperwork behind each channel matters as much as the hardware.",
+  subhead: "Running IPTV in UAE properties involves content rights and approvals, which we review as part of the technical design.",
   points: [
     {
       icon: "Shield",
       title: "Regulatory Alignment",
-      description: "System setups follow official broadcast rules set by UAE media authorities.",
+      description: "System design follows the UAE media rules that apply to your property.",
     },
     {
       icon: "/assets/images/icons/dbtick.svg",
       title: "Guest Data Handling",
-      description: "Keep viewing activity and user logs secure under local data privacy laws.",
+      description: "We handle viewing activity and user logs under applicable UAE privacy laws.",
     },
     {
       icon: "FileCheck",
       title: "Content Standards",
-      description: "Channel packages are reviewed first to align fully with local cultural norms.",
+      description: "A package review checks each channel against UAE media content standards.",
     },
     {
       icon: "ShieldCheck",
@@ -128,10 +130,10 @@ export const recomData = {
   backgroundImage: "/assets/images/iptvsolutions/ctabanner.jpeg",
   mobbanner: "/assets/images/iptvsolutions/mob-ctabanner.jpeg",
   tag: "",
-  heading: "Planning an IPTV rollout across your \n property or fleet in the UAE? ",
+  heading: "Planning an IPTV Rollout in the UAE \n for Your Property or Fleet?",
   highlightLast: 13,
   description: "Talk to us about your property layout to schedule a site survey and scope for your IPTV installation in Dubai.",
-points:['One Accountable Scope','Engineer-Led Initial Survey','Cutover Around Occupancy','Growth Without a Full Rebuild'],
+points:['One accountable scope','Engineer-led initial survey','Cutover around occupancy','Growth without a full rebuild'],
   cta: "Get your <uppercase>IPTV</uppercase> consultation ",
   ctaHref: "/contact-it-services-dubai",
 };
@@ -178,7 +180,7 @@ export const learningEnvironmentsData = {
   heading: "How Enterprise \n {{IPTV Systems Work}}",
   highlightLast: 3,
   subhead:
-    "Enterprise IPTV distributes television and on-demand video over a managed IP network rather than separate coaxial feeds to each screen. These six components work together to deliver and manage content across the property.",
+    "Enterprise IPTV carries television and on-demand video over a managed IP network, replacing separate coaxial feeds to each screen. Its components work together to deliver and manage content across the property.",
   data: [
     {
       icon: "SatelliteDish",
@@ -210,7 +212,7 @@ export const learningEnvironmentsData = {
     {
       icon: "Columns2",
       title: "Management Console",
-      description: "A single dashboard controls channel line-ups and screen groups across properties.",
+      description: "A single dashboard controls channel lineups and screen groups across properties.",
     },
   ],
 } 
@@ -221,7 +223,7 @@ export const learningEnvironmentsData = {
   heading: "IPTV Solutions & Network \n Integration Across Your Property",
   highlightLast: 4 ,
   subhead:
-    "Standardize and improve your guest experience with GS IT’s reliable, enterprise-grade IPTV in Dubai.",
+    "GS IT’s enterprise IPTV in Dubai gives hotels, hospitals and marine properties one managed system for television and on-screen services.",
  items: [
   {
     type: "card",
@@ -251,50 +253,50 @@ export const learningEnvironmentsData = {
     type: "card",
     icon: "/assets/images/icons/dbtick.svg",
     title: "Integrated with Systems You Run",
-    description: "With compatible integrations, data from your property management, point-of-sale or hospital information system can be displayed on selected screens.",
+    description: "Data from compatible property management, point-of-sale or hospital information systems appears on the screens you select.",
   },
   {
     type: "card",
     icon: "LandPlot",
     title: "New Sites on the Same Platform",
-    description: "A second site can be registered against the existing platform, inheriting the interface profile already set.",
+    description: "A new site joins the same platform and interface while keeping its own channels and branding.",
   },
 ],
 };
 export const faqHeaderData = {
   tag: "FAQs",
-  heading: "Common Questions on IPTV \n Solutions",
-  highlightLast: 6,
+  heading: "Common Questions \n on IPTV Solutions",
+  highlightLast: 3,
   faqData: [
   {
     question: "Can we keep our existing televisions when moving to IPTV?",
-    answer: "In many cases, yes. Screens with a network port and hospitality mode usually run the client software directly. Older sets without that support work through a set-top box placed behind the screen. As an IPTV provider in Dubai, we list which units carry over and which need replacing before any budget is signed off.",
+    answer: "In many cases, yes. Hospitality smart TVs that support the chosen IPTV platform can run its software directly, while other sets usually need a set-top box. As an IPTV provider in Dubai, we list which units carry over and which need replacing before you approve the budget.",
   },
   {
     question: "Is an enterprise IPTV system the same as an IPTV subscription in Dubai?",
-    answer: "A consumer IPTV subscription typically delivers television to an individual household over an internet connection. An enterprise IPTV system serves multiple rooms or sites through a managed platform and network, with centralized administration, custom branding and interactive guest services.",
+    answer: "No. A consumer IPTV subscription typically delivers television to an individual household over an internet connection. An enterprise IPTV system serves multiple rooms or sites through a managed platform and network, with centralized administration, custom branding and interactive guest services.",
   },
   {
     question: "How long does IPTV installation in Dubai take for a mid-sized property?",
-    answer: "For a mid-sized property, deployment generally spans a few weeks. Headend setup and platform branding occur off-site while physical cabling checks take place on-site. Room transitions proceed floor by floor for a smooth launch. Timelines for IPTV in Dubai stretch primarily when underlying network cabling requires full replacement.",
+    answer: "IPTV installation in Dubai usually takes a few weeks for a mid-sized property, depending on the number of rooms and their availability. After the survey and network preparation, much of the headend setup and branding is completed off-site, which limits the time spent in your rooms. If the network cabling requires full replacement, the schedule will be longer, and we confirm this after the site survey.",
     links: [{ text: "network cabling", href: "/structured-cabling-company" }],
   },
   {
     question: "Can we start with one wing and expand the system later?",
-    answer: "Yes. We size the central headend for your whole facility upfront while activating initial phases by floor. Additional rooms connect easily down the line without changing software or guest menus. Licensing simply scales per display as new sections launch.",
+    answer: "Yes, you can start with one wing and expand in phases. During the design stage, we size the headend for your whole property, which allows new wings to be added without replacing the original system. The added wings use the same guest menus, and licenses are extended to cover the extra screens.",
   },
   {
     question: "What happens to the system if the internet connection drops?",
-    answer: "Locally sourced live TV and locally stored on-demand media can remain available if the property’s IPTV headend and network stay online. Internet-dependent channels, cloud services and external apps may be interrupted. The resilience of hospitality IPTV solutions depends on the content sources and system design.",
+    answer: "Locally sourced live TV and locally stored on-demand media can remain available if the property’s IPTV headend and network stay online. Internet-dependent channels, cloud services and external apps may be interrupted. When planning hospitality IPTV solutions, we can identify which services rely on the internet and discuss suitable backup options for your property.",
     links: [{ text: "hospitality IPTV solutions", href: "/hospitality-iptv" }],
   },
   {
     question: "Can one platform manage several properties from a single console?",
-    answer: "Yes. Centralized software lets operators push global updates while preserving individual channel lineups and local property branding. Groups running IPTV systems across multiple sites use this structure to streamline administration and standardize licensing control.",
+    answer: "Yes. From one console, your team can update content across all properties or make changes to a single site, while each property keeps its own channels and branding. You also have one place to track licensing, which makes IPTV systems across multiple sites easier to run consistently.",
   },
   {
     question: "What happens to our existing satellite dishes and coaxial cabling?",
-    answer: "The satellite intake usually stays and only the distribution layer changes. Dishes and amplifiers keep feeding the new encoders, so the source side needs little rework. Most IPTV systems we install reuse that intake and retire the coaxial runs floor by floor as the IP path goes live. Our survey confirms which parts of the existing plant hold value before any replacement is quoted.",
+    answer: "Your existing satellite dishes can usually be reused to receive channels for the new IPTV system. The coaxial cabling is no longer needed for television once your rooms receive channels over the IP network, but it stays in use until each area has moved to the new system. During the site survey, we check the condition of your current equipment and confirm what can be reused before preparing your quote.",
   },
   {
     question: "What should a business compare when shortlisting IPTV providers?",
@@ -302,12 +304,12 @@ export const faqHeaderData = {
   },
   {
     question: "Who updates the content after the system is handed over?",
-    answer: "Your team manages daily updates through a simple browser dashboard. We provide complete training at handover, so marketing staff can adjust menus easily. If you prefer offloading routine maintenance, our IPTV services team handles updates through a managed agreement.",
+    answer: "Your team manages daily updates through a browser dashboard, and we provide training at handover. If you prefer to hand over routine maintenance and content changes, our IPTV services team can include them in a managed agreement.",
     links: [{ text: "routine maintenance", href: "/av-annual-maintenance-contract" }],
   },
   {
     question: "Can guest rooms and public area screens run from the same platform?",
-    answer: "Yes. One platform drives in-room television and lobby signage from a single content library. Displays are grouped by location: hallway screens play scheduled playlists, and guest room TVs display the interactive menu. Facilities operating IPTV in Dubai can also manage these mixed screens from one central screen.",
+    answer: "Yes. One platform drives in-room television and lobby signage from a single content library. Guest room TVs can show the interactive menu while hallway screens play scheduled playlists. Properties using IPTV in Dubai can manage both from one dashboard.",
     links: [{ text: "lobby signage", href: "/digital-signage-solutions" }],
   },
 ],
@@ -320,12 +322,12 @@ export const postdevelopmentData = {
   heading: "Structured IPTV Integration: \n From Survey to Complete Handover",
   highlightLast: 5,
   subhead:
-    "Our enterprise IPTV installation in Dubai protects operational continuity throughout every deployment phase.",
+    "Our enterprise IPTV installation in Dubai is scheduled to limit disruption for guests, patients and staff.",
 data: [
   {
     number: "01",
     title: "Site Survey",
-    description: "Technicians audit existing cabling, screen locations, and required channel lineups.",
+    description: "Technicians audit existing cabling, screen locations and required channel lineups.",
   },
   {
     number: "02",
@@ -340,7 +342,7 @@ data: [
   {
     number: "04",
     title: "Staging & Build",
-    description: "Server racks are assembled, and custom branding is applied offsite before rollout.",
+    description: "Rack assembly and custom branding take place off-site before rollout.",
   },
   {
     number: "05",
@@ -370,7 +372,7 @@ export const whyChooseUsData = {
   points: [
     {
       title: "Single-Source Accountability",
-      description: "Our in-house engineers manage everything from headend setup to switching and cabling.",
+      description: "Coordination between AV and network specialists helps avoid gaps and project delays.",
     },
     {
       title: "Vendor-Neutral Solutions",
@@ -378,7 +380,7 @@ export const whyChooseUsData = {
     },
     {
       title: "Customized Interface Design",
-      description: "System layouts and screen menus are customized around your site's operational needs.",
+      description: "Menus, layouts and branding reflect how your property presents itself to guests.",
     },
     {
       title: "Transparent Project Quotes",
@@ -386,11 +388,11 @@ export const whyChooseUsData = {
     },
     {
       title: "Flexible Project Scheduling",
-      description: "We adjust our fit-out schedules around your operations to keep site disruption minimal.",
+      description: "Installation follows your occupancy and working hours to limit disruption.",
     },
     {
       title: "Continuous Support Through AMC",
-      description: "Post-handover maintenance and responses are covered under our SLA-backed AMC.",
+      description: "An optional AMC adds scheduled maintenance and SLA-backed fault response.",
     },
   ],
 }  

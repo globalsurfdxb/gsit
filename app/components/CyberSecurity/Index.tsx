@@ -16,7 +16,7 @@ import { faqHeaderData, bannerData, whyGsitData, approachData, businessData, cta
 const Index = () => {
   return (
     <>
-      <BannerMain bannerData={bannerData} desktopOverlay = {true} useMobbannerAlt classpointdes="lg:max-w-[150px] 2xl:max-w-[170px]" descstyle="max-w-[60ch]" padding={'pt-[277px]   pb-4 md:py-[82px]  lg:py-[80px] 2xl:py-[128px]  3xl:py-[136.5px]'} />
+      <BannerMain bannerData={bannerData} desktopOverlay = {true} hideOverlayFrom={1715} overlayFade={[{ solid: 45, end: 90 }, { from: 1024, solid: 40, end: 80 }]} useMobbannerAlt mobileImageHeight={340} mobileImagePosition="88% center" classpointdes="lg:max-w-[150px] 2xl:max-w-[170px]" descstyle="max-w-[60ch]" padding={'pt-[277px]   pb-4 md:py-[82px]  lg:py-[80px] 2xl:py-[128px]  3xl:py-[136.5px]'} />
       <TrustedBy TrustedbyData={TrustedbyData} />
       <UnderstandingCybersecurity data={UnderstandingData} variant={'defaultBorder'} subtitleClass='lg:max-w-[30ch] xl:max-w-[45ch] 2xl:max-w-[66ch]' />
       <ServiceTabs id="services" data={servicesData} variant={'defaultBorder'} subtitleClass="max-w-[58ch]" />
@@ -27,7 +27,7 @@ const Index = () => {
       <Testimonials data={testimonialsData.review} header={testimonialsData.Header} />
       {/* "Book a security assessment" in the services section links here */}
       <div id="contact" className="scroll-mt-4">
-        <FooterCta data={ctabannermData} descclass="max-w-[57ch]" sectionspace="pt-[393px] pb-4 md:py-82 2xl:py-[100px]  3xl:py-[186.5px]" />
+        <FooterCta data={ctabannermData} mobileImageHeight={340} descclass="max-w-[57ch]" sectionspace="pt-[393px] pb-4 md:py-82 2xl:py-[100px]  3xl:py-[186.5px]" />
       </div>
       <FaqSection faqHeaderData={faqHeaderData} faqData={faqHeaderData.faqData} variant={'default'} questionHeading />
 

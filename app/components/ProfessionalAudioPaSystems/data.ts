@@ -38,27 +38,29 @@ export const bannerData: BannerData = {
   mobbannerAlt: BANNER_ALT,
   buttons: [
     {
-      text: "Plan your audio system",
-      icon: "ArrowRight",
-      bgButton: "bg-primary",
-      dark: true,
-      href: enquiryHref("new", { src: "Hero: Plan an audio system" }),
-    },
-    // outline button on the dark photo
-    {
       text: "See what we deliver",
       icon: "ArrowRight",
       hoverScroll: true,
+      bgButton: "bg-primary",
+      dark: true,
+      href: "#included",
+      hideUrl: true,
+    },
+    // outline button on the dark photo
+    {
+      text: "Plan your audio system",
+      icon: "ArrowRight",
       bgButton: "bg-primary md:bg-transparent md:!border-white/55", // phones: light banner, so a solid blue button
       hoverBg: "bg-white/10",
       dark: true,
-      href: "#included",
+      href: enquiryHref("new", { src: "Hero: Plan an audio system" }),
+      hideUrl: true,
     },
   ],
   points: [
-    { value: `${years}+ years`, desc: "delivering AV in the UAE" },
-    { value: `${clients}+`, desc: "clients served" },
-    { value: `${portfolioData.employees}+`, desc: "in-house specialists" },
+    { value: `${years}+ years`, desc: "delivering across the UAE" },
+    { value: "500+", desc: "AV projects" },
+    { value: "15+", desc: "certified AV engineers" },
     { value: "AVIXA", desc: "CTS and ANP certified AV engineers" },
   ],
 };
@@ -75,7 +77,7 @@ export const compareData: ContrastTableData = {
       label: "Announcements",
       values: [
         "Pages echo through open areas and only part of the message comes across.",
-        "Speakers are positioned and tuned for speech, with pages sent to one zone, a group or the whole site.",
+        "We position and tune speakers for speech, with pages sent to one zone, a group or the whole site.",
       ],
     },
     {
@@ -89,7 +91,7 @@ export const compareData: ContrastTableData = {
       label: "Speech in Halls",
       values: [
         "Microphones feed back, the front rows feel loud and people at the back struggle to hear.",
-        "Coverage is mapped across the seating and the room is tuned for stable microphone levels.",
+        "We map coverage across the seating and tune the room for stable microphone levels.",
       ],
     },
     {
@@ -139,7 +141,7 @@ export const includedData: FactorGroupsData = {
       items: [
         { title: "Stage Monitors", text: "Keeps performers in time and in tune" },
         { title: "Microphones", text: "Wireless, lectern and gooseneck mics" },
-        { title: "Mixing Consoles", text: "Digital desks for events and worship" },
+        { title: "Mixing Consoles", text: "Digital mixing for events and worship" },
         { title: "Portable & Event PA", text: "Powered speakers for flexible spaces" },
       ],
     },
@@ -154,8 +156,8 @@ export const includedData: FactorGroupsData = {
     },
   ],
   logos: {
-    strong: "Audio Brands We Design & Install With.",
-    text: "We choose PA equipment from the range that suits each space and works with anything already installed.",
+    strong: "Audio Brands We Work With:",
+    text: "We choose PA equipment from the range that suits each space and is compatible with your existing system.",
     brands: [
       { name: "JBL", logo: "/assets/images/partners/jbl-by-harman.webp", href: "/jbl-partner-dubai" },
       { name: "Bose Professional", logo: "/assets/images/partners/bose.svg", href: "/bose-professional-partner-dubai" },
@@ -168,7 +170,7 @@ export const includedData: FactorGroupsData = {
   },
   note: {
     title: "Are announcements unclear or controls difficult to use?",
-    text: "We measure the installed system in the room and retune or upgrade only the parts that need it. Speakers and cabling in good condition are usually kept.",
+    text: "A measured review of the installed system identifies what needs retuning or upgrading. Speakers or cabling still in good condition are usually reused.",
     button: { text: "Ask about an audio review", href: enquiryHref("upgrade", { src: "Included: upgrade existing audio" }) },
   },
   related: {
@@ -207,10 +209,9 @@ export const flowData: ControlFlowData = {
       "Subwoofers for Music",
       "Weather-Rated Outdoor Speakers",
     ],
-    text: "Speaker selection may include surface-mounted, pendant, point-source, powered or weather-rated landscape speakers, chosen to suit the acoustics, coverage and intended use of each space.",
   },
   band: {
-    strong: "Control & network layer.",
+    strong: "Control & Network Layer:",
     text: "Staff adjust volume and music sources from wall panels or a tablet. On networked systems, audio travels over Dante on the building network, and clients under an AMC can have our engineers check and adjust settings remotely.",
   },
   note: "Conceptual diagram. Sources, zones and equipment are confirmed for your building during design, and networked audio follows the policies set by your IT team.",
@@ -247,7 +248,7 @@ export const spacesData: SpaceCardsData = {
     ),
     space(
       "Schools & Universities",
-      "Campus paging, class bells and lecture hall sound, all managed from one central point.",
+      "Campus paging, class bells and lecture hall sound, managed together from a central point.",
       "Schools and universities",
     ),
     space(
@@ -268,7 +269,7 @@ export const processData: ProcessOutputsData = {
   steps: [
     {
       title: "Site Survey",
-      text: "Our engineers visit each space to check its size, ceilings, surfaces, noise levels and cable routes, and confirm what the audio must do in each area.",
+      text: "Our engineers visit every room to check its size, ceilings, surfaces, noise levels and cable routes, and confirm the coverage and controls each area requires.",
       output: "Agreed zones and requirements",
     },
     {
@@ -283,7 +284,7 @@ export const processData: ProcessOutputsData = {
     },
     {
       title: "Programming & Tuning",
-      text: "Engineers program the processor with your zones and schedules, then measure each space in person and tune its levels and EQ to the room.",
+      text: "Engineers program the processor with your zones and schedules, then measure the finished rooms in person and tune their levels and EQ.",
       output: "Zones tuned and working",
     },
     {
@@ -293,7 +294,7 @@ export const processData: ProcessOutputsData = {
     },
     {
       title: "Training & Handover",
-      text: "Staff learn the everyday controls and receive the drawings and settings for the system. Ongoing support is available to clients under an AV AMC.",
+      text: "Staff learn the everyday controls during hands-on sessions at the site, and your facilities team receives the drawings and settings for the system.",
       output: "Documented system ready for use",
     },
   ],
@@ -309,7 +310,7 @@ export const whyData: WhyCertifiedData = {
   heading: "Audio Expertise Backed by IT",
   highlightLast: 3,
   subhead:
-    "Modern audio depends on the network, meeting platforms and cabling around it. Our AV and IT engineers plan all of these together on each project.",
+    "Modern audio depends on the network, meeting platforms and cabling around it. GS IT brings its AV and network specialists together on each project, giving you one point of contact.",
   points: [
     {
       title: "Certified",
@@ -318,7 +319,7 @@ export const whyData: WhyCertifiedData = {
     },
     {
       title: "AV + IT",
-      kicker: "Networked Audio Done Right",
+      kicker: "Network-Ready Audio",
       text: "Dante audio is set up to match your IT team's network and security policies.",
     },
     {
@@ -334,18 +335,18 @@ export const whyData: WhyCertifiedData = {
     {
       title: "Tuned",
       kicker: "Set Up in the Real Room",
-      text: "Levels and EQ are set by measuring the finished space with furnishings in place.",
+      text: "Engineers set levels and EQ by measuring the finished space with furnishings in place.",
     },
     {
       title: "Documented",
       kicker: "Records for Future Changes",
-      text: "Drawings, zone lists and processor settings are handed over for later updates.",
+      text: "Drawings, zone lists and processor settings come with your handover pack.",
     },
   ],
   // Same badges as the AV control and AV programming pages
   certs: {
     title: "Certifications & Partnerships",
-    text: "Partner status and credentials held across our AV design, programming and audio teams.",
+    text: "GS IT holds partner status with established AV manufacturers, and our engineers carry the credentials to design and program their systems.",
     logos: [
       { src: "/assets/images/av-consulting-design/partner6.svg", alt: "Crestron Certified Integrated Partner" },
       { src: "/assets/images/av-consulting-design/partner1.svg", alt: "Certified Crestron Programmer" },
@@ -365,7 +366,7 @@ export const faqData = {
     {
       question: "What is the best PA system for a commercial building?",
       answer:
-        "The best PA system for a commercial building is the one matched to its layout, background noise and the way each area is used, which is why we survey the site before recommending any product. A lobby with stone floors calls for different speakers than a carpeted office floor. Our engineers then select options from our partner brands that fit both the space and your budget.",
+        "The best PA system for a commercial building is the one that fits its layout, background noise and the way each area is used, which is why we survey the site before recommending any product. A lobby with stone floors calls for different speakers than a carpeted office floor. Our engineers select options from our partner brands that fit both the space and your budget.",
     },
     {
       question: "How many zones does a building need?",
@@ -402,7 +403,7 @@ export const faqData = {
     {
       question: "How long does professional sound system installation take?",
       answer:
-        "Timelines for professional sound system installation depend on building size, the number of zones and how far the fit-out has progressed. A single hall is the quickest to complete. Multi-floor buildings take longer because cabling, rack work and tuning happen zone by zone, and you receive a project timeline once the scope is confirmed.",
+        "Timelines for professional sound system installation are set by building size, the number of zones and how far the fit-out has progressed. A single hall can usually be completed sooner. Multi-floor buildings take longer because cabling, rack work and tuning happen across each floor, and you receive a project timeline once the scope is confirmed.",
     },
     {
       question: "Do you handle public address system installation across the UAE?",
@@ -441,7 +442,7 @@ export const ctaData: EnquiryTabsData = {
   ticksAfterSteps: true,
   glance: {
     strong: "Professional audio and PA systems in Dubai",
-    text: `· ${clients}+ UAE clients · ${years}+ years. Design, supply, installation and support from one accountable partner.`,
+    text: `· ${clients}+ UAE clients · ${years}+ years. Design, supply, installation and AMC-based support from one accountable partner.`,
   },
   legend: "What do you need?",
   tabs: [
@@ -502,7 +503,7 @@ export const ctaData: EnquiryTabsData = {
   page: "professional-audio-pa-systems",
   formKey: "service_tabbed_enquiry",
   endpoint: "/api/lets-talk",
-  submitText: "Get consultation",
+  submitText: "Submit request",
   sendingText: "Sending…",
   smallText: "A GS IT AV specialist will review your request and reply with next steps.",
   errorText: `Sorry, your request did not send. Please try again, or call ${contactData.phone}.`,

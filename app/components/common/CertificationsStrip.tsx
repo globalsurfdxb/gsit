@@ -16,7 +16,7 @@ export default function CertificationsStrip({ title, certifications }: Certifica
         <LogoSlider
           partnersData={certifications.map((cert) => ({ src: cert.logo, alt: cert.alt }))}
           slidecount={5}
-          imgheight="h-[48px] w-[104px] lg:h-[60px] lg:w-[130px] 3xl:h-[68px] 3xl:w-[148px] object-contain mx-auto"
+          imgheight="h-[36px] w-[80px] md:h-[44px] md:w-[96px] lg:h-[60px] lg:w-[130px] 3xl:h-[68px] 3xl:w-[148px] object-contain mx-auto"
         />
       </div>
     </div>

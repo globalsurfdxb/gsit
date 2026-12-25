@@ -542,8 +542,8 @@ export const offersData = {
 
     },
     {
-      image: "/assets/images/meetingroom/mr6.jpeg",
-      alt: "Conference hall with a stage, projection screen and audience",
+      image: "/assets/images/meetingroom/mr6-acoustic-panels.jpeg",
+      alt: "Open-plan space with round acoustic panels and speakers on the ceiling, and potted palms in the foreground",
       titleLine1: "Room Acoustics & ",
       titleLine2: "Sound Masking Solutions",
       description: "Acoustic treatment and speech-privacy masking tuned for clearer calls and confidential meetings.",
@@ -730,8 +730,7 @@ export const whyChooseUsData = {
       { icon: "ShieldCheck", title: "Tested System", description: "Racks and rooms tested before use and ready for your first meeting." },
       { icon: "FileText", title: "User Manuals", description: "Clear reference guides that help staff and IT teams manage daily room use." },
       { icon: "User", title: "Staff & Admin Training", description: "Practical sessions that prepare office staff and IT teams to manage the rooms." },
-      { icon: "Headset", title: "Optional AV AMC", description: "Get up to 24/7 <a href='/remote-it-support-dubai' class='font-medium no-underline text-primary transition-colors duration-200 hover:text-[#4578FF]'>remote help desk</a> access and SLA-backed on-site support with AMC." },
-    ],
+       ],
   },
 };
 export const supportAfterGoLiveData = {
@@ -745,7 +744,7 @@ export const supportAfterGoLiveData = {
     {
       icon: "Headset",
       title: "Remote Support",
-      description: "Remote diagnostics and fixes, available up to 24/7 depending on your plan.",
+      description: "Helpdesk support and remote fixes during your agreed support hours.",
     },
     {
       icon: "MapPinCheckInside",
@@ -754,8 +753,8 @@ export const supportAfterGoLiveData = {
     },
     {
       icon: "CalendarCheck",
-      title: "AV AMC",
-      description: "An AV maintenance contract with scheduled preventive visits.",
+      title: "Preventive Health Checks",
+      description: "Scheduled system checks that help detect equipment faults early.",
     },
     {
       icon: "UserRoundCheck",

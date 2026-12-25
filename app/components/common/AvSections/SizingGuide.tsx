@@ -95,7 +95,6 @@ export default function SizingGuide({
                     : "border-transparent text-paragraph hover:text-primary"
                 }`}
               >
-                <Image src="/assets/images/icons/userroundgroup.svg" width={25} height={25} alt="" className="shrink-0" />
                 {t.sub ? (
                   <span className="flex flex-col gap-1">
                     <span>{t.label}</span>
