@@ -23,8 +23,8 @@ const Index = () => (
     <BannerMain
       bannerData={data.bannerData}
       contentWidthLg="60"
-      customFade="none"
-      tabletOverlay
+      desktopOverlay
+      hideOverlayFrom={1715}
       contentClass="md:!max-w-[75%]"
     />
     <TrustedBy TrustedbyData={TrustedbyData} />
@@ -92,7 +92,7 @@ const Index = () => (
       <ContactCta
         data={data.ctaData}
         descclass="max-w-[65ch]"
-        hideOverlay
+        hideOverlay3xl
         sectionspace="pt-[393px] pb-4 md:py-82 2xl:py-[100px]  3xl:py-[135.5px]"
       />
     </div>

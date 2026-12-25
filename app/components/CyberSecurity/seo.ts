@@ -35,7 +35,7 @@ const blocks = [
     url: URL,
     description:
       "GS IT delivers layered cybersecurity services in Dubai, covering network and application security, endpoint and email security, identity and access management, managed threat detection and response, data protection and recovery.",
-    image: `${SITE}/assets/images/cybersecurity/banner.jpeg`,
+    image: `${SITE}/assets/images/cybersecurity/cybersecurity-banner.jpeg`,
     provider: { "@id": BUSINESS_ID },
     mainEntityOfPage: { "@id": `${URL}#webpage` },
     areaServed,
