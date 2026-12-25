@@ -14,7 +14,7 @@
 //   AdminCustomButton, SectionTag, EnquiryTabs, DarkCta and the Sophos heroes.
 export const CASE_WORDS: string[] = [
   // Company and region
-  "GS IT", "UAE", "SIRA", "TDRA", "DIFC", "ADGM", "CBUAE", "NESA", "PDPL",
+  "GS IT", "GS AV", "UAE", "SIRA", "TDRA", "DIFC", "ADGM", "CBUAE", "NESA", "PDPL",
 
   // Services and business
   "IT", "AV", "MEP", "AMC", "ELV", "SLA", "AI", "GenAI", "ML", "LLM", "NLP", "SOC", "NOC", "MSP", "ISP", "SME", "SMB",
@@ -27,7 +27,7 @@ export const CASE_WORDS: string[] = [
   "CCTV", "IPTV", "VMS", "NVR", "PTZ", "ANPR", "ANP", "CTS", "AVIXA", "LPR", "DSP", "AEC", "AGC", "ANC", "EQ", "SPL", "MEMS", "XLR",
   "HDMI", "HDBaseT", "SDVoE", "AVoIP", "AV-over-IP", "NDI", "Q-SYS", "QSC", "AMX", "JBL", "DisplayPort",
   "DisplayLink", "AirPlay", "LED", "LCD", "TFT", "HD", "UHD", "HDR", "CMOS", "RGB", "TV", "PC", "VESA", "KVM",
-  "HFOV", "DFOV", "VFOV", "FoV", "DFoV", "HFoV", "WDR", "LiDAR", "tVOC", "EDLA", "MAXHUB", "ClickShare", "IR", "CEC",
+  "HFOV", "DFOV", "VFOV", "FoV", "DFoV", "HFoV", "WDR", "LiDAR", "tVOC", "EDLA", "MAXHUB", "SMART", "ClickShare", "IR", "CEC",
   "RCA", "OPS", "AVC", "MP", "AR", "BSS", "HAC", "DLED", "NTSC", "VGA", "DP", "SPDIF", "TVOC", "SD", "COB", "RSS", "MPEG", "WMV", "MKV", "FLV", "TS", "MP3", "JPG", "JPEG",
   "HDCP", "RS-232", "AVB", "BGM", "PA", "VuWall",
   "BMP", "PNG", "GIF", "GOB", "SMD",

@@ -19,6 +19,8 @@ export interface GetStartedData {
   highlightLast: number;
   description: string;
   backgroundImage: string;
+  // optional: a crop of the photo for phones, shown on its own above the text with no fade
+  mobileImage?: string;
   steps: { title: string; description: string }[];
   // icon: lucide icon shown before the text (e.g. "Mail", "Phone"); buttons with an icon have no arrow
   buttons: { text: string; href: string; dark?: boolean; icon?: string }[];
@@ -93,17 +95,26 @@ export default function GetStarted({ data, id }: { data: GetStartedData; id?: st
   ];
 
   const image = data.backgroundImage;
+  const mobileImage = image ? data.mobileImage : undefined;
 
   return (
     <section id={id} className="relative w-full scroll-mt-8 overflow-hidden rounded-2xl bg-white">
       {image && (
         <>
-          {/* Mobile & tablet: the photo is a banner on top of the section, fading into white.
-              The fade runs 8px past the photo so no seam shows at its bottom edge. */}
-          <div className="relative h-[220px] sm:h-[280px] lg:hidden">
-            <Image src={image} alt="" aria-hidden="true" fill sizes="100vw" className="object-cover object-right" />
-            <div className="absolute inset-x-0 top-0 -bottom-2 bg-[linear-gradient(180deg,rgba(255,255,255,0)_35%,rgba(255,255,255,0.5)_62%,rgba(255,255,255,0.88)_82%,#fff_94%)]" />
-          </div>
+          {mobileImage ? (
+            // Phones only: the cropped photo on its own, no fade. It keeps its shape as the screen widens
+            // (16:10, then 2:1); the position keeps the camera in view at both. Tablets (768–1023px) show no photo.
+            <div className="relative aspect-[16/10] sm:aspect-[2/1] md:hidden">
+              <Image src={mobileImage} alt="" aria-hidden="true" fill sizes="100vw" className="object-cover object-[50%_68%]" />
+            </div>
+          ) : (
+            // Mobile & tablet: the photo is a banner on top of the section, fading into white.
+            // The fade runs 8px past the photo so no seam shows at its bottom edge.
+            <div className="relative h-[220px] sm:h-[280px] lg:hidden">
+              <Image src={image} alt="" aria-hidden="true" fill sizes="100vw" className="object-cover object-right" />
+              <div className="absolute inset-x-0 top-0 -bottom-2 bg-[linear-gradient(180deg,rgba(255,255,255,0)_35%,rgba(255,255,255,0.5)_62%,rgba(255,255,255,0.88)_82%,#fff_94%)]" />
+            </div>
+          )}
           {/* Desktop: the photo is the section background, white behind the text fading out to the right */}
           <div className="absolute inset-0 hidden lg:block">
             <Image src={image} alt="" aria-hidden="true" fill sizes="100vw" className="object-cover object-right" />
@@ -115,7 +126,7 @@ export default function GetStarted({ data, id }: { data: GetStartedData; id?: st
       {/* grid-cols-1 + min-w-0: the 304px reCAPTCHA must not stretch the column past the screen.
           From lg the form column keeps at least 420px so its two field columns stay wide
           enough for one-line error messages; the copy column gives up the width instead. */}
-      <div className={`container relative grid grid-cols-1 items-center gap-10 lg:grid-cols-[minmax(0,1.4fr)_minmax(420px,1fr)] lg:gap-12 2xl:py-[100px] ${image ? "pt-2 pb-82 lg:pt-82" : "py-82"}`}>
+      <div className={`container relative grid grid-cols-1 items-center gap-10 lg:grid-cols-[minmax(0,1.4fr)_minmax(420px,1fr)] lg:gap-12 2xl:py-[100px] ${image && !mobileImage ? "pt-2 pb-82 lg:pt-82" : "py-82"}`}>
         <div className="min-w-0">
           <SectionTag text={data.tag} />
           <div className="mt-4 md:mt-6.5">

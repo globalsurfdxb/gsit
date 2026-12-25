@@ -53,7 +53,7 @@ export const SectionHeaderData = {
     group: "Support & Maintenance",
     icon: "Cpu",
     title: "IT AMC",
-    description: "Predictable IT support with fixed monthly costs and guaranteed response times.",
+    description: "Predictable IT support under an annual contract, with guaranteed response times.",
     href: "/it-amc-dubai",
     featured: false,
   },
@@ -62,7 +62,7 @@ export const SectionHeaderData = {
     group: "Support & Maintenance",
     icon: "Headset",
     title: "On-Call IT Support",
-    description: "Our engineers resolve urgent IT issues through on-call support or 24/7 coverage.",
+    description: "Help with urgent IT issues when you need it, billed per approved request.",
     href: "/oncall-it-support-dubai",
     featured: false,
   }, 
@@ -328,7 +328,7 @@ export const faqHeaderData = {
     },
     {
       question: "What is the difference between Managed IT Services and an IT AMC?",
-      answer: "A Managed IT Service is a fully outsourced partnership where GS IT proactively monitors, manages, and operates your entire IT environment. An IT AMC (Annual Maintenance Contract) is a structured fixed-fee support agreement focused on maintenance, troubleshooting, and SLA-backed response for a defined set of devices. Both come with predictable monthly pricing, and higher plans add a dedicated engineer.",
+      answer: "A Managed IT Service is a fully outsourced partnership where GS IT proactively monitors, manages, and operates your entire IT environment. An IT AMC (Annual Maintenance Contract) is a structured fixed-fee support agreement focused on maintenance, troubleshooting, and SLA-backed response for a defined set of devices. Both run on an annual contract with the cost agreed upfront, and higher plans add a dedicated engineer.",
       links: [
         { text: "Managed IT Service", href: "/managed-it-services-dubai" },
         { text: "IT AMC", href: "/it-amc-dubai" },
@@ -353,11 +353,11 @@ export const faqHeaderData = {
     },
     {
       question: "How much do IT services cost in Dubai?",
-      answer: "The cost of IT services in Dubai depends on the service you choose, along with your number of users and locations. Ongoing support such as managed IT, an IT AMC, or on-call coverage is billed at a fixed monthly fee, while projects like a new office setup or IT relocation are quoted once. Pay-per-incident support is also available for occasional needs. We confirm the exact cost after a free review of your setup.",
+      answer: "The cost of IT services in Dubai depends on the service you choose, along with your number of users and locations. Ongoing support such as managed IT, an IT AMC, or on-call coverage runs on an annual contract, while projects like a new office setup or IT relocation are quoted once.",
     },
     {
       question: "How long does onboarding take?",
-      answer: "Onboarding usually takes a few days for support contracts and two to three weeks for full managed IT. A free 30-minute consultation leads to a scoped proposal within 24 hours, and onboarding starts as soon as the contract is signed.",
+      answer: "Onboarding usually takes a few days for support contracts and two to three weeks for full managed IT. We hold a free 30-minute consultation within one business day of your enquiry and send a scoped proposal within 24 hours of that call. Onboarding starts as soon as the contract is signed.",
     },
     {
       question: "What are IT services used for?",
@@ -369,7 +369,7 @@ export const faqHeaderData = {
     },
     {
       question: "Do you offer IT services for small businesses and SMEs?",
-      answer: "Yes, we support SMEs with 5 to 200 users that need reliable IT support without the cost of a full in-house IT department. Our IT services for small businesses include remote support and network management, along with cybersecurity and cloud solutions. Fixed monthly pricing keeps costs predictable as the business grows. CCTV and AV support can be added to the same contract when needed.",
+      answer: "Yes, we support SMEs with 5 to 200 users that need reliable IT support without the cost of a full in-house IT department. Our IT services for small businesses include remote support and network management, along with cybersecurity and cloud solutions. An agreed annual cost keeps spending predictable as the business grows. CCTV and AV support can be added to the same contract when needed.",
       links: [
         { text: "remote support", href: "/remote-it-support-dubai" },
         { text: "cybersecurity", href: "/cyber-security-solutions-dubai" },
@@ -395,20 +395,20 @@ export const diffData = {
   {
     "number": "01",
     "title": "Free Consultation",
-    "description": "Tell us about your setup, team size, and goals in a short call or connect with us through the contact form.",
-    "tag": "DAY 1 · 30 MINUTES"
+    "description": "Tell us about your setup, team size, and goals by phone or contact form, and we will arrange a 30-minute consultation.",
+    "tag": "WITHIN 1 BUSINESS DAY"
   },
   {
     "number": "02",
     "title": "Custom Proposal",
-    "description": "We send a scoped proposal with a device list, service plan recommendation, and a fixed monthly cost within 24 hours.",
-    "tag": "WITHIN 24 HOURS"
+    "description": "You receive a clear scope of work, a recommended service plan, and the full cost of your annual contract or one-time project.",
+    "tag": "WITHIN 24 HOURS OF CONSULTATION"
   },
   {
     "number": "03",
     "title": "Go Live",
-    "description": "Sign the contract and we onboard your team, with a dedicated engineer and portal access ready at go-live.",
-    "tag": "Active Within Days"
+    "description": "SigSign the contract and we onboard your team, set up portal access, and give you a single point of contact for support.",
+    "tag": "ACTIVE WITHIN DAYS"
   }
 ]
 };

@@ -140,7 +140,7 @@ export const SlaEscalationSection: React.FC<SlaEscalationSectionProps> = ({
                     </span>
                     )}
 
-                    <h3 className="  text-[22px] font-medium leading-[1.2] lg:leading-[1.59] text-primary">
+                    <h3 className=" pt-3 lg:pt-0 text-[22px] font-medium leading-[1.2] lg:leading-[1.59] text-primary">
                       {item.titleLinks ? <Linked value={{ text: item.title, links: item.titleLinks }} className="" /> : item.title}
                     </h3>
                     <p className="text-18  text-paragraph">

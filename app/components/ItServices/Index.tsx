@@ -32,15 +32,15 @@ const Index = () => {
         ]}
       />
       <TheDifference competitorData={differenceData} variant={'subtitleBorder'} subtitleClass='' scenarioColClass="w-[132px] sm:w-[200px]" />
-      <GsitDifference data={diffData} variant={'subtitleBorder'} />
       <WhyGSIT sectionData={whygsData} titlebrake={'hidden'} variant={'default'} subtitleClass='lg:max-w-[30ch] xl:max-w-[57ch]' myclass="3xl:mt-8 3xl:mb-4.5" classheight="min-h-[196px] lg:min-h-[269px]" />
        
       <Testimonials data={testimonialsData.review} header={testimonialsHeader} />
       <IndustriesWeServe data={industriesData} variant={'subtitle'} />
       <TechPartners headerData={partnersData} logo={logoData} variant={'sidesubmenu'} border={true} />
-      <CtaBanner data={ctabannermData} descclass="max-w-[58ch]" mobileImagePosition="top" mobileImageRatio="716/600" smoothMobileFade sectionspace="pt-[391px] pb-4 md:py-82 2xl:py-[100px]  3xl:pt-[231px] 3xl:pb-[164px]" />
-      <FaqSection faqHeaderData={faqHeaderData} faqData={faqHeaderData.faqData} variant={'default'} />
-    </>
+       <GsitDifference data={diffData} variant={'subtitleBorder'} />
+     <FaqSection faqHeaderData={faqHeaderData} faqData={faqHeaderData.faqData} variant={'default'} />
+    <CtaBanner data={ctabannermData} descclass="max-w-[58ch]" mobileImagePosition="top" mobileImageRatio="716/600" smoothMobileFade sectionspace="pt-[391px] pb-4 md:py-82 2xl:py-[100px]  3xl:pt-[231px] 3xl:pb-[164px]" />
+      </>
   );
 };
 
