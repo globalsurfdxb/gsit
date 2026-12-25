@@ -25,7 +25,7 @@ export type Rich = { text: string; links?: Link[] };
 export type CtaBar = { kicker?: string; title: string; text: string; button: Link };
 
 // Bordered box: copy on the left, ticked lines on the right, optional button under the copy
-export type InfoBox = { title: string; text: string; links?: Link[]; checks: string[]; button?: Link }; // links: phrases in the text that link; "\n" in the text starts a new line
+export type InfoBox = { title: string; text: string; links?: Link[]; checks: string[]; button?: Link & { shortText?: string } }; // links: phrases in the text that link; "\n" in the text starts a new line; button.shortText: optional, shown when the full label would wrap
 
 type Sec<T extends string, P> = { type: T; id?: string } & P;
 

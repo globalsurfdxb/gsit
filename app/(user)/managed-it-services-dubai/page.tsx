@@ -1,9 +1,14 @@
 import Index from "@/app/components/ManagedItServicesDubai/Index";
-import { managedItMetadata } from "@/app/components/ManagedIt/seo";
-import { managedItServicesDubai as page } from "@/app/components/ManagedItServicesDubai/data";
+import { managedItServicesDubaiMetadata, managedItServicesDubaiJsonLd } from "@/app/components/ManagedItServicesDubai/seo";
 
-export const metadata = managedItMetadata(page);
+// Async: the share image is read from the banner file (bannerShareImage)
+export const generateMetadata = managedItServicesDubaiMetadata;
 
-const page_ = () => <Index />;
+const page = () => (
+  <>
+    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: managedItServicesDubaiJsonLd() }} />
+    <Index />
+  </>
+);
 
-export default page_; 
+export default page;

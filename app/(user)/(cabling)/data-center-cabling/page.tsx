@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import Index from "@/app/components/Cabling/DataCenterCabling/index";
 import { SITE, canonicalUrl } from "@/app/components/common/site";
-import { dataCenterAssets } from "@/app/components/Cabling/DataCenterCabling/data";
+import { dataCenterAssets, dataCenterCablingData } from "@/app/components/Cabling/DataCenterCabling/data";
+import { faqPageJsonLd } from "@/app/components/common/faqSchema";
 
 // Share image: the mobile banner
 const shareImage = {
@@ -19,5 +20,11 @@ export const metadata: Metadata = {
 };
 
 export default function Page() {
-  return <Index />;
+  return (
+    <>
+      {/* FAQPage schema built from the visible FAQ, so editing the FAQ updates the schema too */}
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: faqPageJsonLd("/data-center-cabling", dataCenterCablingData.faq.faqData) }} />
+      <Index />
+    </>
+  );
 }

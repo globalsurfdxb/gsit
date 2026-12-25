@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import Index from "../../components/YealinkWirelessPresentation/Index";
 import { canonicalUrl } from "@/app/components/common/site";
+import { faqPageJsonLd } from "@/app/components/common/faqSchema";
+import { faqHeaderData } from "@/app/components/YealinkWirelessPresentation/data";
 
 export const metadata: Metadata = {
     alternates: { canonical: canonicalUrl("/yealink-wireless-presentation-system") },
@@ -10,7 +12,13 @@ export const metadata: Metadata = {
 };
 
 const page = async () => {
-    return <Index />;
+    return (
+        <>
+            {/* FAQPage schema built from the visible FAQ, so editing the FAQ updates the schema too */}
+            <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: faqPageJsonLd("/yealink-wireless-presentation-system", faqHeaderData.faqData) }} />
+            <Index />
+        </>
+    );
 };
 
 export default page;

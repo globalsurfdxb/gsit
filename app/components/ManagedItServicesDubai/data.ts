@@ -1,15 +1,9 @@
 // Generated word for word from the design handoff (ai-48gsit-managed-it-pages-handoff/pages/managed-it-services-dubai.html).
-import type { ManagedItPage } from "@/app/components/ManagedIt/types";
-import { SITE } from "@/app/components/common/site";
+// Visible page content only; head tags and JSON-LD are in ./seo.ts.
+import type { ManagedItContent } from "@/app/components/ManagedIt/types";
 
-import { BUSINESS_ID } from "@/app/components/common/businessSchema";
 const IMG = "/assets/images/managed-it-services-dubai";
-const PATH = "/managed-it-services-dubai";
-const TITLE = "Managed IT Services in Dubai | Fully Managed IT | GS IT";
-const DESCRIPTION =
-  "Managed IT services in Dubai from GS IT: 24/7 monitoring, managed security, cloud and a vCIO under one SLA. 14+ years in the UAE. Book a free assessment.";
 const HERO_ALT = "Managed IT services team in Dubai reviewing an office IT and network plan";
-const ROBOTS = "";
 
 const FAQS = [
   {
@@ -102,22 +96,8 @@ const DOMAINS: { tag: string; items: [string, string][] }[] = [
   },
 ];
 
-export const managedItServicesDubai: ManagedItPage = {
+export const managedItServicesDubai: ManagedItContent = {
   slug: "managed-it-services-dubai",
-  seo: {
-    title: TITLE,
-    description: DESCRIPTION,
-    robots: ROBOTS,
-    ogTitle: TITLE,
-    ogDescription: DESCRIPTION,
-    image: `${IMG}/managed-it-services-dubai-mob-banner.jpg`, // share image = mobile banner
-    imageWidth: 944,
-    imageHeight: 765,
-    imageType: "image/jpeg",
-    imageAlt: HERO_ALT,
-    twitterTitle: TITLE,
-    twitterDescription: DESCRIPTION,
-  },
   hero: {
     tag: "Fully managed IT · Since 2013",
     heading: "Managed IT\nServices in Dubai",
@@ -126,11 +106,12 @@ export const managedItServicesDubai: ManagedItPage = {
       "Managed IT services in Dubai from GS IT go beyond support and maintenance. We take ownership of running your IT: 24/7 monitoring, managed security, Microsoft cloud, tested recovery and a dedicated vCIO, under one SLA and one fixed monthly fee.",
     buttons: [
        {
-        text: "See what we cover", 
+        text: "See what we cover",
         href: "#whats-included",
+        hideUrl: true,
         outline: false,
       },
-      { text: "Book your IT assessment", href: "#get-started", outline: true, transparent: true } 
+      { text: "Book your IT assessment", href: "#get-started", hideUrl: true, outline: true, transparent: true }
      
     ],
     points: [
@@ -198,6 +179,7 @@ export const managedItServicesDubai: ManagedItPage = {
         highlightLast: 1,
         ctaText: "Solve them with managed <uppercase>IT</uppercase>",
         ctaHref: "#get-started",
+        ctaHideUrl: true,
         issues: [
           {
             icon: "CalendarClock",
@@ -555,7 +537,7 @@ export const managedItServicesDubai: ManagedItPage = {
           "Industry compliance needs",
           "Microsoft 365 and Azure scope",
         ],
-        button: { text: "Book your IT assessment", href: "#get-started" },
+        button: { text: "Book your IT assessment", shortText: "Book assessment", href: "#get-started", hideUrl: true },
       },
     },
     {
@@ -915,53 +897,6 @@ export const managedItServicesDubai: ManagedItPage = {
           },
         ],
       },
-    },
-  ],
-  jsonLd: [
-    {
-      "@context": "https://schema.org",
-      "@type": "BreadcrumbList",
-      "@id": `${SITE}${PATH}#breadcrumb`,
-      itemListElement: [
-        { "@type": "ListItem", position: 1, name: "Home", item: `${SITE}/` },
-        {
-          "@type": "ListItem",
-          position: 2,
-          name: "IT Services",
-          item: `${SITE}/it-services-dubai`,
-        },
-        {
-          "@type": "ListItem",
-          position: 3,
-          name: "Managed IT Services",
-          item: `${SITE}${PATH}`,
-        },
-      ],
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "Service",
-      "@id": `${SITE}${PATH}#service`,
-      name: "Managed IT Services in Dubai",
-      serviceType: "Managed IT services",
-      description: DESCRIPTION,
-      url: `${SITE}${PATH}`,
-      image: `${SITE}${IMG}/managed-it-services-dubai-og.jpg`,
-      provider: { "@id": BUSINESS_ID },
-      areaServed: [
-        { "@type": "City", name: "Dubai" },
-        { "@type": "Country", name: "United Arab Emirates" },
-      ],
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "FAQPage",
-      "@id": `${SITE}${PATH}#faq`,
-      mainEntity: FAQS.map((f) => ({
-        "@type": "Question",
-        name: f.question,
-        acceptedAnswer: { "@type": "Answer", text: f.answer },
-      })),
     },
   ],
 };

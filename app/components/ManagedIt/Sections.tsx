@@ -120,7 +120,8 @@ export function InfoBoxView({ b }: { b: InfoBox }) {
         </div>
         {b.button && (
           <div className="mt-2">
-            <CustomButton text={b.button.text} href={b.button.href} icon={ARROW} bgButton="bg-primary" dark />
+            {/* hideUrl (opt-in): same-page target as a button, so no address shows on hover; shortText (opt-in): label used when the full one would wrap */}
+            <CustomButton text={b.button.text} shortText={b.button.shortText} href={b.button.href} hideUrl={b.button.hideUrl} icon={ARROW} bgButton="bg-primary" dark />
           </div>
         )}
       </div>

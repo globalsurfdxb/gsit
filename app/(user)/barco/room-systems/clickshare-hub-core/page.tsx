@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Index from "../../../../components/BarcoProduct/Index";
 import { hubCoreData } from "../../../../components/BarcoProduct/products/hubCore";
 import { canonicalUrl, SITE } from "@/app/components/common/site";
+import { faqPageJsonLd } from "@/app/components/common/faqSchema";
 
 const TITLE = "Barco ClickShare Hub Core | Teams Room System - GS IT";
 const DESCRIPTION =
@@ -32,7 +33,13 @@ export const metadata: Metadata = {
 };
 
 const page = async () => {
-    return <Index data={hubCoreData} />;
+    return (
+        <>
+            {/* FAQPage schema built from the visible FAQ, so editing the FAQ updates the schema too */}
+            <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: faqPageJsonLd("/barco/room-systems/clickshare-hub-core", hubCoreData.faqHeaderData.faqData) }} />
+            <Index data={hubCoreData} />
+        </>
+    );
 };
 
 export default page;
