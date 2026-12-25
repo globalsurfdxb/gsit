@@ -94,6 +94,9 @@ interface BannerProps {
   overlayFade?: OverlayFadeStep[];
   // Opt-in, without desktopOverlay: keep the side fade behind the copy on wide screens (1715px+), where it is otherwise hidden
   sideFadeWide?: boolean;
+  // Opt-in, without desktopOverlay (white): look of the side fade behind the copy.
+  // "default": the current fade; "medium": between the two; "light": lighter, spread over the whole width so more of the photo shows
+  sideFadeVariant?: SideFadeVariant;
   // Opt-in, without desktopOverlay: white side fade only from 768px to 1299px, none from 1300px up,
   // for photos with their own fade baked in (default off)
   hideSideFade1300?: boolean;
@@ -201,6 +204,15 @@ function HeroBadge({
   );
 }
 
+export type SideFadeVariant = "default" | "medium" | "light";
+
+// White side fade (image on the right -> copy on the left), one per variant
+const SIDE_FADES: Record<SideFadeVariant, string> = {
+  default: "linear-gradient(270.05deg, #e3e2e400 .04%, #ffffffad 28.62%, #fff 55.84% 93.96%)",
+  medium: "linear-gradient(270.05deg, #ffffff00 0%, #ffffff73 25%, #ffffffcc 50%, #fffffff2 75%, #fff 90%)",
+  light: "linear-gradient(270.05deg, #ffffff00 0%, #ffffff33 25%, #ffffff99 55%, #ffffffe6 85%, #fff 100%)",
+};
+
 export type OverlayFadeStep = { from?: number; solid: number; end: number };
 
 // The soft fade: white to --fade-solid, then thinning out on an ease curve until --fade-end (both set per width in CSS)
@@ -245,6 +257,7 @@ export default function BannerMain({
   hideOverlayFrom,
   overlayFade,
   sideFadeWide = false,
+  sideFadeVariant = "default",
   hideSideFade1300 = false,
   blackOverlay = false,
   customFade,
@@ -456,7 +469,7 @@ export default function BannerMain({
                 ? toneFade
                 : darkMode
                 ? "linear-gradient(270.05deg, #1253b400 .04%, #082c646b 28.62%, #0d418ea1 55.84% 93.96%)"
-                : "linear-gradient(270.05deg, #e3e2e400 .04%, #ffffffad 28.62%, #fff 55.84% 93.96%)",
+                : SIDE_FADES[sideFadeVariant],
             }}
           />
         )}

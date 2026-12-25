@@ -1,5 +1,5 @@
 import type { ReactNode } from "react";
-import BannerMain from "@/app/components/common/Banner/BannerMain";
+import BannerMain, { type SideFadeVariant } from "@/app/components/common/Banner/BannerMain";
 import type { CyberSolutionContent } from "../types";
 
 const ARROW = "/assets/images/icons/fullarrow.svg";
@@ -9,6 +9,7 @@ const ARROW = "/assets/images/icons/fullarrow.svg";
 // darkTone: white copy on a fade in this hex colour, for dark navy banner photos (e.g. the IoT page); leave off for the usual white fade
 // desktopOverlay: the full-width fade over the desktop photo (default on); false uses the banner's standard side fade instead
 // sideFadeWide: with desktopOverlay false, keep that side fade on wide screens (1715px+) too
+// sideFadeVariant: with desktopOverlay false, look of that side fade: "default" (current), "medium" or "light" (lighter, spread wider)
 // noFade: no fade over the desktop photo (1280px+); tablets keep a white fade from the left so the copy stays readable
 // page.hideOverlayFrom: optional, the fade over the photo is hidden from this screen width up (px); smaller screens keep it
 export default function Hero({
@@ -17,6 +18,7 @@ export default function Hero({
   darkTone,
   desktopOverlay = true,
   sideFadeWide = false,
+  sideFadeVariant = "default",
   noFade = false,
 }: {
   page: CyberSolutionContent; // a full CyberSolutionPage fits too
@@ -24,6 +26,7 @@ export default function Hero({
   darkTone?: string;
   desktopOverlay?: boolean;
   sideFadeWide?: boolean;
+  sideFadeVariant?: SideFadeVariant;
   noFade?: boolean;
 }) {
   const h = page.hero;
@@ -56,11 +59,12 @@ export default function Hero({
       desktopOverlay={desktopOverlay}
       hideOverlayFrom={page.hideOverlayFrom}
       sideFadeWide={sideFadeWide}
+      sideFadeVariant={sideFadeVariant}
       customFade={noFade ? "none" : undefined}
       tabletOverlay={noFade}
       darkMode={!!darkTone}
       darkTone={darkTone}
-      contentWidthLg="57"
+      contentWidthLg="60"
       art={art}
     />
   );
