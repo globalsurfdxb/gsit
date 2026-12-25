@@ -1,22 +1,26 @@
 // import Link from "next/link"; // only used by the hidden breadcrumb
-import { ArrowUpRight, Mail, MapPin, Phone } from "lucide-react";
-import SvgIcon from "@/app/components/common/Sections/SvgIcon";
+import { MapPinCheckInside } from "lucide-react";
 import ContactForm from "./ContactForm";
-import { intro, office, socials } from "./data";
+import { formCopy, intro, office } from "./data";
 import { toTitleCaseParts } from "@/app/components/common/titleCase";
 
 // "Visit our" + "Dubai office" are one heading in two styled parts: cased together
 const [officeLead, officeHighlight] = toTitleCaseParts([office.heading, office.highlight]);
 
-// Blue heading gradient used on this page ("Contact Us", "Social")
-const gradient = "bg-linear-to-r from-[#114a9f] to-[#6d9be3] bg-clip-text pe-[1px] text-transparent";
-const heading = "text-[34px] font-normal leading-[1.15] tracking-[-0.03em] lg:text-[46px] 3xl:text-[56px] ";
-const iconBox = "grid size-8 shrink-0 place-items-center rounded-md bg-[#eef5ff] text-primary";
-const textLink = "text-primary underline underline-offset-4 hover:no-underline";
+// Blue heading gradient used on this page ("Contact Us", "Visit Our Dubai Office")
+const gradient = "w-fit bg-linear-to-r from-[#114a9f] to-[#6d9be3] bg-clip-text pe-[1px] text-transparent";
+const heading = "text-[34px] font-normal leading-[1.07] tracking-[-0.01em] lg:text-[46px] 3xl:text-[56px]";
+// Two columns from lg, split like the design (668px : 850px at full width)
+const columns = "grid gap-10 lg:grid-cols-[minmax(0,668fr)_minmax(0,850fr)] lg:gap-12 xl:gap-16 2xl:gap-[102px]";
+const label = "text-16 text-paragraph";
+const valueLink = "text-22-medium text text-primary underline-offset-4 hover:underline";
+// Line between the two working-hours items, shown once they sit side by side
+const hoursDivider =
+  "@min-[600px]:before:mx-6 @min-[600px]:before:inline-block @min-[600px]:before:h-8 @min-[600px]:before:w-px @min-[600px]:before:bg-paragraph @min-[600px]:before:align-middle";
 
 // Google "G" mark for the rating
 const GoogleMark = () => (
-  <svg viewBox="0 0 48 48" className="size-12 shrink-0 lg:size-14" aria-hidden="true">
+  <svg viewBox="0 0 48 48" className="size-12 shrink-0 lg:size-14 3xl:size-[58px]" aria-hidden="true">
     <path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.4-.4-3.5z" />
     <path fill="#FF3D00" d="m6.3 14.7 6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z" />
     <path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2A11.9 11.9 0 0 1 24 36c-5.2 0-9.6-3.3-11.3-7.9l-6.5 5C9.5 39.6 16.2 44 24 44z" />
@@ -24,9 +28,10 @@ const GoogleMark = () => (
   </svg>
 );
 
-// Contact page (/contact-it-services-dubai): contact details and enquiry form, office and map, social links
+// Contact page (/contact-it-services-dubai): contact details and enquiry form, then the office and map.
+// The left column is a container: emails and working hours spread out only when it is wide enough.
 const Index = () => (
-  <section className="rounded-2xl bg-white pb-82 pt-8 lg:pt-10">
+  <section className="rounded-2xl bg-white py-82">
     <div className="container">
       {/* Breadcrumb hidden for now; uncomment to show it again
 <nav aria-label="Breadcrumb" className="flex items-center gap-2 text-16">
@@ -42,88 +47,89 @@ const Index = () => (
       </nav> */}
 
       {/* Contact details and form */}
-      <div className="mt-10 grid gap-12 lg:mt-14 lg:grid-cols-2 lg:gap-16 lg:gap-16 2xl:gap-[102px]">
-        <div className="min-w-0">
-          <h1 className={`${heading} w-fit ${gradient}`}>{intro.heading}</h1>
-          <p className="mt-4 max-w-[60ch] text-18 text-paragraph ">{intro.text}</p>
+      <div className={`${columns} items-start`}>
+        <div className="@container min-w-0">
+          <h1 className={`${heading} ${gradient}`}>{intro.heading}</h1>
+          <p className="mt-4 text-18 text-paragraph">{intro.text}</p>
 
-          <div className="mt-52 border-b border-[#d3d3d3] pb-4">
-            <h2 className="flex items-center gap-4 text-24 font-normal text-primary">
-              <span className={iconBox}>
-                <Phone strokeWidth={1.25} className="size-4" aria-hidden />
-              </span>
-              Phone
-            </h2>
-            <a href={intro.phone.href} className={`mt-4 inline-block text-18-medium ${textLink}`}>
+          <div className="mt-8 border-t border-[#ebebeb] pt-8">
+            <p className={label}>{intro.phone.label}</p>
+            <a href={intro.phone.href} className={`mt-2 inline-block ${valueLink}`}>
               {intro.phone.number}
             </a>
-            <p className="mt-1 2xl:mt-0 text-16 text-paragraph 2xl:!leading-[1.625]">{intro.phone.hours}</p>
           </div>
 
-          <div className="mt-4 lg:mt-10">
-            <h2 className="flex items-center gap-4 text-24 font-normal text-primary">
-              <span className={iconBox}>
-                <Mail strokeWidth={1.25} className="size-4" aria-hidden />
-              </span>
-              Email
-            </h2>
-            <dl className="mt-4 items-center grid grid-cols-[minmax(0,140px)_minmax(0,1fr)] gap-x-6 gap-y-6 2xl:gap-y-[29px] sm:grid-cols-[230px_minmax(0,1fr)]">
-              {intro.emails.map((e) => (
-                <div key={e.label} className="contents">
-                  <dt className="text-18 text-paragraph">{e.label}</dt>
-                  <dd className="m-0 min-w-0 break-words">
-                    <a href={`mailto:${e.email}`} className={`text-18-medium ${textLink}`}>
-                      {e.email}
-                    </a>
-                  </dd>
+          {/* One per row on phones, then two or three across; each column fits its address */}
+          <dl className="mt-6 grid gap-x-[30px] gap-y-5 @min-[480px]:grid-cols-[auto_auto] @min-[660px]:grid-cols-[auto_auto_auto]">
+            {intro.emails.map((e) => (
+              <div key={e.label} className="min-w-0">
+                <dt className={label}>{e.label}</dt>
+                <dd className="m-0 mt-2">
+                  <a href={`mailto:${e.email}`} className={`wrap-anywhere ${valueLink}`}>
+                    {e.email}
+                  </a>
+                </dd>
+              </div>
+            ))}
+          </dl>
+
+          <div className="mt-10.5 rounded-2xl bg-[#eef0fc] p-4 ">
+            <h2 className="text-18 text-primary">{intro.hours.title}</h2>
+            <dl className="mt-2.5 grid gap-1 text-18 text-paragraph @min-[600px]:flex @min-[600px]:items-center">
+              {intro.hours.items.map((h, i) => (
+                <div key={h.label} className={i > 0 ? hoursDivider : undefined}>
+                  <dt className="inline font-medium">{h.label}</dt> <dd className="m-0 inline">: {h.value}</dd>
                 </div>
               ))}
             </dl>
           </div>
         </div>
 
-        <div className="min-w-0">
-          <ContactForm />
+        {/* lg: less padding, so the narrow form column still fits two fields per row */}
+        <div className="min-w-0 rounded-2xl bg-[#f7f8fd] p-5 sm:p-8 lg:p-6 xl:p-8 2xl:px-[42px] 2xl:pb-11 2xl:pt-10">
+          <ContactForm copy={formCopy} />
         </div>
       </div>
 
       {/* Office and map */}
-      <div className="mt-6 grid gap-10 border-t border-[#d3d3d3] pt-6 lg:pt-10.5 lg:mt-20 lg:grid-cols-2 lg:gap-12">
+      <div className={`${columns} mt-16 md:mt-20 lg:mt-28 2xl:mt-36 3xl:mt-[196px]`}>
         <div className="min-w-0">
           <h2 className={heading}>
-            <span className="bg-linear-to-r from-[#114a9f] to-[#6d9be3] bg-clip-text text-transparent">{officeLead} </span><br></br>
-            <span className="bg-linear-to-r from-[#114a9f] to-[#6d9be3] bg-clip-text text-transparent">{officeHighlight}</span>
-          </h2> 
-          
+            <span className={`block ${gradient}`}>{officeLead}</span>
+            <span className={`block ${gradient}`}>{officeHighlight}</span>
+          </h2>
 
-          <div className="mt-52 flex gap-4">
-            <span className={iconBox}>
-              <MapPin strokeWidth={1.25} className="size-4" aria-hidden />
+          <div className="mt-10 flex gap-4 lg:mt-[60px]">
+            <span className="grid size-8 shrink-0 place-items-center rounded-md bg-[#eef5ff] text-primary">
+              <MapPinCheckInside strokeWidth={1.25} className="size-4" aria-hidden />
             </span>
-            <address className="not-italic">
-              <span className="block text-16 text-paragraph">Office</span>
-              {office.address.map((line) => (
-                <span key={line} className="  block max-w-[52ch] text-18-medium leading-[1.7] text-primary lg:text-18">
-                  {line}
-                </span>
-              ))}
-            </address>
+            <div className="min-w-0">
+              <address className="not-italic">
+                <span className={`mb-1 block ${label}`}>{office.label}</span>
+                {office.address.map((line) => (
+                  <span key={line} className="block text-18 !leading-[1.78] text-primary">
+                    {line}
+                  </span>
+                ))}
+              </address>
+              <p className="mt-6 text-pretty text-16 font-semibold text-paragraph lg:mt-8">{office.note}</p>
+            </div>
           </div>
 
-          <div className="mt-52 flex flex-wrap items-center gap-x-16 gap-y-6">
+          <div className="mt-10 flex flex-wrap items-center gap-x-10 gap-y-6 lg:mt-13 3xl:gap-x-20">
             {office.stats.map((s) => (
               <div key={s.label} className="flex items-center gap-4">
                 {s.google && <GoogleMark />}
-                <p className="  text-paragraph  ">
-                  <span className="block text-18-medium">{s.value}</span>
-                  <span className="block text-18">{s.label}</span>
+                <p className="text-18 !leading-[1.65] text-paragraph">
+                  <span className="block">{s.value}</span>
+                  <span className="block">{s.label}</span>
                 </p>
               </div>
             ))}
           </div>
         </div>
 
-        <div className="relative min-h-[320px] overflow-hidden rounded-2xl bg-[#eef1f5] lg:min-h-[480px]">
+        <div className="relative min-h-[320px] overflow-hidden rounded-2xl bg-[#eef1f5] md:min-h-[420px] lg:min-h-[480px] 3xl:min-h-[532px]">
           <iframe
             title="GS IT office at SIT Tower, Dubai Silicon Oasis, on Google Maps"
             src={office.mapEmbed}
@@ -132,32 +138,6 @@ const Index = () => (
             className="absolute inset-0 size-full border-0"
           />
         </div>
-      </div>
-
-      {/* Social */}
-      <div className="mt-6 grid gap-1 border-t border-[#d3d3d3] pt-4 lg:pt-10 lg:mt-20 lg:grid-cols-2 lg:gap-12">
-        <h2 className={`${heading} w-fit self-start ${gradient}`}>Social</h2>
-        <ul className="grid">
-          {socials.map((s) => (
-            <li key={s.name} className="border-b border-[#d3d3d3] last:border-0">
-              <a
-                href={s.href}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="group flex items-center gap-4  py-5 lg:py-6 lg:pt-6 lg:pb-2"
-              >
-                <span className="grid size-9 shrink-0 place-items-center rounded-md border border-[#e3e8f0] bg-white" style={{ color: s.color }}>
-                  <SvgIcon markup={s.icon} className="size-4 fill-current stroke-none" />
-                </span>
-                <span className="flex-1 text-24-medium text-primary lg:text-24">{s.name}</span>
-                <span className="grid size-10 shrink-0 place-items-center rounded-md bg-linear-to-br from-[#1a2e6e] to-[#1a3fa0] text-white transition-transform duration-300 group-hover:scale-105">
-                  <ArrowUpRight strokeWidth={1.25} className="size-5 transition-transform duration-300 group-hover:rotate-45" aria-hidden />
-                </span>
-                <span className="sr-only">(opens in a new tab)</span>
-              </a>
-            </li>
-          ))}
-        </ul>
       </div>
     </div>
   </section>

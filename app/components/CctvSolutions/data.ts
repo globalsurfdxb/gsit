@@ -1035,6 +1035,7 @@ const data = {
     highlightLast: 3,
     description: "Tell us about your site. We will survey it, design the coverage and show you the plan before you commit to anything.",
     backgroundImage: "/assets/images/cctv-solutions/cta-banner.jpg",
+    mobileImage: "/assets/images/cctv-solutions/cta-banner-mobile.jpg",
     steps: [
       {
         title: "Share Your Site",
