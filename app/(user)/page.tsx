@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Index from "../components/home/Index";
-import { whatGsitData, faqHeaderData } from "../components/home/data";
+import { faqHeaderData } from "../components/home/data";
 import { SITE, canonicalUrl } from "../components/common/site";
 
 const title = "IT Solutions Company in Dubai | Complete IT Services | GS IT";
@@ -37,20 +37,6 @@ export const metadata: Metadata = {
 const jsonLd = {
     "@context": "https://schema.org",
     "@graph": [
-        {
-            "@type": "OfferCatalog",
-            "@id": `${SITE}/#services`,
-            name: "GS IT Services & Solutions",
-            url: `${SITE}/`,
-            itemListElement: whatGsitData.items.map((service) => ({
-                "@type": "Offer",
-                itemOffered: {
-                    "@type": "Service",
-                    name: service.title,
-                    description: service.description,
-                },
-            })),
-        },
         {
             "@type": "FAQPage",
             "@id": `${SITE}/#faq`,

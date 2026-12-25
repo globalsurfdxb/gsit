@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Index from "@/app/components/UbiquitiCategory/Index";
-import { seo, faqHeaderData, itemList, PAGE_PATH, HERO } from "@/app/components/UbiquitiCategory/data";
+import { seo, faqHeaderData, PAGE_PATH, HERO } from "@/app/components/UbiquitiCategory/data";
 import { SITE, canonicalUrl } from "@/app/components/common/site";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
 
@@ -23,22 +23,8 @@ export const metadata: Metadata = {
     twitter: { card: "summary_large_image", title: seo.title, description: seo.description, images: [IMAGE] },
 };
 
-// Collection (every access point), breadcrumb and FAQ structured data
+// Breadcrumb and FAQ structured data
 const jsonLd = [
-    {
-        "@context": "https://schema.org",
-        "@type": "CollectionPage",
-        name: "Ubiquiti Access Points in Dubai",
-        url: URL,
-        description: seo.description,
-        about: { "@type": "Brand", name: "Ubiquiti" },
-        primaryImageOfPage: IMAGE,
-        mainEntity: {
-            "@type": "ItemList",
-            numberOfItems: itemList.length,
-            itemListElement: itemList.map((it, i) => ({ "@type": "ListItem", position: i + 1, name: it.name, url: `${SITE}${it.path}` })),
-        },
-    },
     {
         "@context": "https://schema.org",
         "@type": "BreadcrumbList",

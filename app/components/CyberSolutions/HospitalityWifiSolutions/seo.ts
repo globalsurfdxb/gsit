@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
-import { SITE, CANONICAL_SITE, canonicalUrl, siteRobots } from "@/app/components/common/site";
+import { CANONICAL_SITE, canonicalUrl, siteRobots } from "@/app/components/common/site";
 import { bannerShareImage } from "@/app/components/common/bannerShareImage";
-import { businessRef } from "@/app/components/common/businessSchema";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
 import { withVisibleFaq } from "@/app/components/common/faqSchema";
 import { ROUTES } from "../shared/it-infrastructure-shared";
@@ -27,8 +26,6 @@ const BANNER = {
   // ceiling at the top right); it is also the hero's own alt
   backgroundImageAlt: page.hero.image.alt,
 };
-// Schema image: the page's mobile banner (960 × 425, read from the file), in place of the handoff's hotel-wifi-og.jpg
-const IMAGE = `${SITE}${BANNER.mobbanner ?? BANNER.backgroundImage}`;
 
 // Share image: follows the banner by itself (mobile banner, its real size and type, via bannerShareImage).
 // Async because bannerShareImage reads the file; the page uses this as its generateMetadata.
@@ -66,51 +63,6 @@ const faq = page.sections.find((s) => s.type === "faq");
 // The FAQPage questions follow the visible FAQ.
 const blocks = withVisibleFaq(
   [
-    {
-      "@context": "https://schema.org",
-      "@type": "WebPage",
-      "@id": `${URL}#webpage`,
-      url: URL,
-      name: TITLE,
-      description: DESCRIPTION,
-      inLanguage: "en",
-      isPartOf: { "@type": "WebSite", name: "GS IT", url: `${CANONICAL_SITE}/` },
-      publisher: businessRef,
-      about: { "@id": `${URL}#service` },
-      mainEntity: { "@id": `${URL}#service` },
-      breadcrumb: { "@id": `${URL}#breadcrumb` },
-      primaryImageOfPage: { "@type": "ImageObject", url: IMAGE, width: 960, height: 425 },
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "Service",
-      "@id": `${URL}#service`,
-      name: "Hospitality Wi-Fi Solutions",
-      serviceType: "Hotel Wi-Fi design, installation and support",
-      description: DESCRIPTION,
-      url: URL,
-      image: IMAGE,
-      mainEntityOfPage: { "@id": `${URL}#webpage` },
-      provider: businessRef,
-      areaServed: [
-        { "@type": "City", name: "Dubai" },
-        { "@type": "Country", name: "United Arab Emirates" },
-      ],
-      audience: { "@type": "BusinessAudience", name: "Hotels, resorts and serviced apartments in the UAE" },
-      isRelatedTo: [{ "@type": "Service", name: "Managed Wi-Fi", url: canonicalUrl(ROUTES.managedWifi) }],
-      hasOfferCatalog: {
-        "@type": "OfferCatalog",
-        name: "Hospitality Wi-Fi services",
-        itemListElement: [
-          "Guest login and PMS link",
-          "Bandwidth control",
-          "Event and conference Wi-Fi",
-          "Content filtering",
-          "Cabling and switching",
-          "Monitoring and reports",
-        ].map((name) => ({ "@type": "Offer", itemOffered: { "@type": "Service", name } })),
-      },
-    },
     {
       "@context": "https://schema.org",
       "@type": "BreadcrumbList",

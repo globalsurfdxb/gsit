@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     },
 };
 
-// Breadcrumb, service and FAQ structured data
+// Breadcrumb and FAQ structured data
 const jsonLd = [
     {
         "@context": "https://schema.org",
@@ -35,18 +35,6 @@ const jsonLd = [
         itemListElement: [
             { "@type": "ListItem", position: 1, name: "Home", item: `${SITE}/` },
             { "@type": "ListItem", position: 2, name: "QNAP Partner in Dubai", item: URL },
-        ],
-    },
-    {
-        "@context": "https://schema.org",
-        "@type": "Service",
-        name: "QNAP NAS and cloud storage supply, installation and support",
-        url: URL,
-        brand: { "@type": "Brand", name: "QNAP" },
-        provider: { "@type": "Organization", "@id": `${SITE}/#organization`, name: "GS IT", url: `${SITE}/` },
-        areaServed: [
-            { "@type": "City", name: "Dubai" },
-            { "@type": "Country", name: "United Arab Emirates" },
         ],
     },
     {

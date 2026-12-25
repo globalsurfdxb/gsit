@@ -4,8 +4,6 @@ import type { CyberSolutionPage } from "../types";
 import { SITE } from "@/app/components/common/site";
 import { contactData, portfolioData } from "@/app/components/common/data";
 import { CLIENT_LOGOS, CONTACTS, ROBOTS, ROUTES, SITE_NAME, partnerLogo } from "../shared/it-infrastructure-shared";
-
-import { BUSINESS_ID } from "@/app/components/common/businessSchema";
 import type { FeatureItem as BannerData } from "@/app/components/common/Banner/BannerMain";
 const QUOTE = "#call-center-quote";
 const CALL = { text: contactData.phone, href: contactData.phoneHref, outline: true, icon: "Phone" };
@@ -795,39 +793,6 @@ export const callCenterSolutions: CyberSolutionPage = {
   jsonLd: [
     {
       "@context": "https://schema.org",
-      "@type": "WebPage",
-      "@id": `${SITE}/integrated-call-center-solutions#webpage`,
-      url: `${SITE}/integrated-call-center-solutions`,
-      name: "Call Center Solutions Dubai | Contact Centre Systems | GS IT",
-      description: "Call center solutions in Dubai from GS IT. Agent queues, omnichannel messaging, CRM integration, call recording and AI features, set up and supported.",
-      inLanguage: "en",
-      isPartOf: {
-        "@type": "WebSite",
-        "@id": `${SITE}/#website`,
-        url: `${SITE}/`,
-        name: "GS IT",
-        publisher: {
-          "@id": BUSINESS_ID,
-        },
-      },
-      publisher: {
-        "@id": BUSINESS_ID,
-      },
-      primaryImageOfPage: {
-        "@type": "ImageObject",
-        url: `${SITE}/assets/images/unified-communications/call-center-solutions-og.jpg`,
-        width: 1200,
-        height: 630,
-      },
-      breadcrumb: {
-        "@id": `${SITE}/integrated-call-center-solutions#breadcrumb`,
-      },
-      mainEntity: {
-        "@id": `${SITE}/integrated-call-center-solutions#service`,
-      },
-    },
-    {
-      "@context": "https://schema.org",
       "@type": "BreadcrumbList",
       "@id": `${SITE}/integrated-call-center-solutions#breadcrumb`,
       itemListElement: [
@@ -847,77 +812,8 @@ export const callCenterSolutions: CyberSolutionPage = {
     },
     {
       "@context": "https://schema.org",
-      "@type": "Service",
-      "@id": `${SITE}/integrated-call-center-solutions#service`,
-      name: "Call Center Solutions in Dubai",
-      alternateName: ["Call centre solutions", "Contact centre solutions", "Contact centre systems"],
-      serviceType: "Call and contact centre platform design, supply, installation, integration and support",
-      category: "Unified Communications",
-      description:
-        "Requirements review, platform and licence supply, queue and routing design, CRM and helpdesk integration, SIP trunk and number coordination with a licensed UAE telecom operator, agent headsets, training and ongoing support for call and contact centres in Dubai and the UAE.",
-      url: `${SITE}/integrated-call-center-solutions`,
-      image: `${SITE}/assets/images/unified-communications/call-center-solutions-og.jpg`,
-      provider: {
-        "@id": BUSINESS_ID,
-      },
-      brand: [
-        { "@type": "Brand", name: "Yeastar" },
-        { "@type": "Brand", name: "Avaya" },
-        { "@type": "Brand", name: "3CX" },
-        { "@type": "Brand", name: "Cisco" },
-        { "@type": "Brand", name: "Yealink" },
-      ],
-      areaServed: [
-        {
-          "@type": "City",
-          name: "Dubai",
-          containedInPlace: {
-            "@type": "Country",
-            name: "United Arab Emirates",
-          },
-        },
-        {
-          "@type": "Country",
-          name: "United Arab Emirates",
-        },
-      ],
-      audience: {
-        "@type": "BusinessAudience",
-        name: "Customer service, sales and support teams in UAE SMEs and enterprises",
-      },
-      isRelatedTo: [
-        {
-          "@type": "Service",
-          name: "Cloud PBX",
-          url: `${SITE}${ROUTES.cloudPbx}`,
-        },
-        {
-          "@type": "Service",
-          name: "IP Phone Solutions",
-          url: `${SITE}${ROUTES.ipPhone}`,
-        },
-      ],
-      hasOfferCatalog: {
-        "@type": "OfferCatalog",
-        name: "Call centre services",
-        itemListElement: [
-          { "@type": "Offer", itemOffered: { "@type": "Service", name: "Contact centre requirements review and platform recommendation" } },
-          { "@type": "Offer", itemOffered: { "@type": "Service", name: "Platform licensing and supply" } },
-          { "@type": "Offer", itemOffered: { "@type": "Service", name: "Queue, routing and self-service design" } },
-          { "@type": "Offer", itemOffered: { "@type": "Service", name: "CRM, ERP and helpdesk integration" } },
-          { "@type": "Offer", itemOffered: { "@type": "Service", name: "SIP trunk and number coordination" } },
-          { "@type": "Offer", itemOffered: { "@type": "Service", name: "Agent headsets and devices" } },
-          { "@type": "Offer", itemOffered: { "@type": "Service", name: "Training and ongoing support" } },
-        ],
-      },
-    },
-    {
-      "@context": "https://schema.org",
       "@type": "FAQPage",
       "@id": `${SITE}/integrated-call-center-solutions#faq`,
-      isPartOf: {
-        "@id": `${SITE}/integrated-call-center-solutions#webpage`,
-      },
       mainEntity: [],
     },
   ],

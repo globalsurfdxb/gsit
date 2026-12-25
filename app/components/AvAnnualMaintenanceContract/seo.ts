@@ -30,34 +30,7 @@ export const avAmcMetadata: Metadata = {
   twitter: { card: "summary_large_image", title: OG_TITLE, description: OG_DESCRIPTION, images: [{ url: IMAGE.url, alt: IMAGE.alt }] },
 };
 
-const plan = (tier: string, description: string) => ({
-  "@type": "Offer",
-  name: `${tier} AV AMC`,
-  itemOffered: { "@type": "Service", name: `${tier} AV Annual Maintenance Contract`, description },
-});
-
 const blocks = [
-  {
-    "@context": "https://schema.org",
-    "@type": "OfferCatalog",
-    "@id": `${URL}#plans`,
-    name: "AV Annual Maintenance Contract Plans",
-    url: `${URL}#plans`,
-    itemListElement: [
-      plan(
-        "Basic",
-        "Quarterly preventive maintenance visits, monthly remote health checks, up to two onsite issue-fix visits per month and business-hours helpdesk support.",
-      ),
-      plan(
-        "Standard",
-        "Preventive maintenance visits every two months, twice-monthly remote health checks, up to four onsite issue-fix visits per month and business-hours helpdesk support.",
-      ),
-      plan(
-        "Premium",
-        "Monthly preventive maintenance visits, weekly remote health checks, unlimited onsite issue-fix visits when remote resolution is not possible and extended helpdesk support.",
-      ),
-    ],
-  },
   // Questions come from the visible FAQ so the two always match
   {
     "@context": "https://schema.org",

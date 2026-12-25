@@ -37,15 +37,8 @@ export async function generateMetadata(): Promise<Metadata> {
 }
 
 export default async function Page() {
-  const shareImage = await bannerShareImage(bannerData);
-  // FAQPage questions from the visible FAQ; WebPage and Service images from the banner
-  const blocks = withVisibleFaq(jsonLd, faqHeaderData.faqData).map((b) => {
-    if (!shareImage) return b;
-    if (b["@type"] === "WebPage")
-      return { ...b, primaryImageOfPage: { "@type": "ImageObject", url: shareImage.url, width: shareImage.width, height: shareImage.height } };
-    if (b["@type"] === "Service") return { ...b, image: shareImage.url };
-    return b;
-  });
+  // FAQPage questions from the visible FAQ
+  const blocks = withVisibleFaq(jsonLd, faqHeaderData.faqData);
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(blocks, schemaFilter).replace(/</g, "\\u003c") }} />

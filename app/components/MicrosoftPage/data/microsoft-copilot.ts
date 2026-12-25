@@ -1,19 +1,9 @@
 import { portfolioData, portfolioFormatted } from "@/app/components/common/data";
 // Generated from the Microsoft pages handoff (a131-gsit-microsoft-pages), word for word.
 import type { MicrosoftPageData } from "../types";
-import { businessRef } from "@/app/components/common/businessSchema";
 
-// Schema from the SEO handoff. The ProfessionalService block is printed by the shared layout (common/BusinessJsonLd.tsx). The
-// WebPage / Service image is the share image (mobile banner), added in app/(user)/microsoft-copilot/page.tsx
+// Schema: FAQPage (questions follow the visible FAQ) and the hidden BreadcrumbList. ProfessionalService comes from the shared layout.
 const URL = "https://www.gs-it.ae/microsoft-copilot";
-const areaServed = [
-  { "@type": "City", name: "Dubai" },
-  { "@type": "Country", name: "United Arab Emirates" }
-];
-const offer = (name: string, description: string) => ({
-  "@type": "Offer",
-  itemOffered: { "@type": "Service", name, description, brand: { "@type": "Brand", name: "Microsoft" } }
-});
 
 export const page: MicrosoftPageData = {
   slug: "microsoft-copilot",
@@ -28,60 +18,9 @@ export const page: MicrosoftPageData = {
   jsonLd: [
     {
       "@context": "https://schema.org",
-      "@type": "WebPage",
-      "@id": `${URL}#webpage`,
-      url: URL,
-      name: "Microsoft 365 Copilot in Dubai | Setup and Rollout | GS IT",
-      description: `Microsoft 365 Copilot in Dubai: licenses, data readiness and rollout for your team. GS IT checks permissions first, then trains users. ${portfolioFormatted.clients}+ UAE clients.`,
-      inLanguage: "en",
-      isPartOf: {
-        "@type": "WebSite",
-        "@id": "https://www.gs-it.ae/#website",
-        url: "https://www.gs-it.ae/",
-        name: "GS IT",
-        publisher: businessRef
-      },
-      about: { "@id": `${URL}#service` },
-      breadcrumb: { "@id": `${URL}#breadcrumb` },
-      publisher: businessRef
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "Service",
-      "@id": `${URL}#service`,
-      name: "Microsoft 365 Copilot Setup and Rollout in Dubai",
-      serviceType: "Microsoft 365 Copilot licensing, data readiness and adoption",
-      category: "Microsoft 365 services",
-      url: URL,
-      description: "GS IT helps businesses in Dubai and across the UAE choose the right Copilot license, fix file permissions before Copilot can see them, and train teams so the licenses get used.",
-      provider: businessRef,
-      areaServed,
-      audience: {
-        "@type": "BusinessAudience",
-        audienceType: "Businesses using Microsoft 365"
-      },
-      hasOfferCatalog: {
-        "@type": "OfferCatalog",
-        name: "Copilot options",
-        itemListElement: [
-          offer("Microsoft 365 Copilot Chat", "Secure AI chat for every user with an eligible Microsoft 365 plan, at no extra cost."),
-          offer("Copilot for business plans", "Full Copilot for companies on Microsoft 365 Business plans."),
-          offer("Microsoft 365 Copilot", "The full Copilot license for organizations on Microsoft 365 E3 or E5."),
-          offer("Microsoft 365 E7", "Microsoft 365 E5 with Copilot, Entra Suite and Agent 365 in one license.")
-        ]
-      },
-      isRelatedTo: [
-        { "@type": "Service", name: "SharePoint consulting", url: "https://www.gs-it.ae/microsoft-sharepoint-consultancy" },
-        { "@type": "Service", name: "Microsoft Purview", url: "https://www.gs-it.ae/microsoft-purview" },
-        { "@type": "Service", name: "Microsoft Security Copilot", url: "https://www.gs-it.ae/microsoft-copilot-for-security" }
-      ]
-    },
-    {
-      "@context": "https://schema.org",
       "@type": "FAQPage",
       "@id": `${URL}#faq`,
       url: URL,
-      isPartOf: { "@id": `${URL}#webpage` }
     },
     {
       "@context": "https://schema.org",
@@ -107,7 +46,7 @@ export const page: MicrosoftPageData = {
           item: "https://www.gs-it.ae/microsoft-copilot"
         }
       ]
-    }
+    },
   ],
   heroPhoto: true, // full-width photo banner (was a framed illustration)
   heroOverlay: true, // white fade on the left, behind the copy

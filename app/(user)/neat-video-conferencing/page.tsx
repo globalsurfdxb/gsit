@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Index from "@/app/components/NeatVideoConferencing/Index";
-import { seo, catalogueData, faqHeaderData } from "@/app/components/NeatVideoConferencing/data";
+import { seo, faqHeaderData } from "@/app/components/NeatVideoConferencing/data";
 import { SITE, canonicalUrl, siteRobots } from "@/app/components/common/site";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
 
@@ -24,25 +24,8 @@ export const metadata: Metadata = {
     twitter: { card: "summary_large_image", title: seo.title, description: seo.description, images: [ogImage.url] },
 };
 
-// CollectionPage (every Neat device), breadcrumb and FAQ structured data
+// Breadcrumb and FAQ structured data
 const jsonLd = [
-    {
-        "@context": "https://schema.org",
-        "@type": "CollectionPage",
-        name: "Neat video conferencing systems",
-        url: URL,
-        description: seo.description,
-        mainEntity: {
-            "@type": "ItemList",
-            numberOfItems: catalogueData.products.length,
-            itemListElement: catalogueData.products.map((p, i) => ({
-                "@type": "ListItem",
-                position: i + 1,
-                name: p.title,
-                url: `${SITE}${p.href}`,
-            })),
-        },
-    },
     {
         "@context": "https://schema.org",
         "@type": "BreadcrumbList",

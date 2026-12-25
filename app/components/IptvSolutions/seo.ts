@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
-import { SITE, canonicalUrl } from "@/app/components/common/site";
+import { canonicalUrl } from "@/app/components/common/site";
 import { bannerShareImage } from "@/app/components/common/bannerShareImage";
-import { businessRef } from "@/app/components/common/businessSchema";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
 import { withVisibleFaq } from "@/app/components/common/faqSchema";
 import { bannerData, faqHeaderData } from "./data";
@@ -18,12 +17,9 @@ const DESCRIPTION =
 const OG_TITLE = "Enterprise IPTV Systems for Hotels, Hospitals & Fleets | GS IT";
 const OG_DESCRIPTION =
   "Centralize live channels, on-demand video and guest services with GS IT’s property-wide IPTV design, integration and maintenance in the UAE.";
-const NAME = "Enterprise IPTV Solutions in Dubai"; // WebPage and Service name from the handoff's schema
 // Share image alt: the banner's alt (backgroundImageAlt). The handoff's tags give "Two children watching a wall-mounted
 // television in a hotel room", which describes main.jpeg (the licensing section photo), not the mobile banner shown.
 const SHARE_ALT = bannerData.backgroundImageAlt;
-// Schema image: the page's mobile banner (920 × 765, read from the file), in place of the handoff's main.jpeg
-const IMAGE = `${SITE}${bannerData.mobbanner}`;
 
 // Share image: follows the banner by itself (mobile banner, its real size and type, via bannerShareImage).
 // Async because bannerShareImage reads the file; the page uses this as its generateMetadata.
@@ -53,48 +49,15 @@ export async function iptvDubaiMetadata(): Promise<Metadata> {
   };
 }
 
-// The ProfessionalService block is printed site-wide by the shared layout (common/BusinessJsonLd.tsx); these point at it
-// with businessRef. Every @id referenced below is on this page (#webpage, #service, #faq) or in the layout (#organization).
-// The handoff has no WebSite or BreadcrumbList block and refers to neither, so none is added.
-// The FAQPage questions follow the visible FAQ.
+// Page schema: FAQPage only, its questions follow the visible FAQ. The ProfessionalService block is printed
+// site-wide by the shared layout (common/BusinessJsonLd.tsx).
 const blocks = withVisibleFaq(
   [
-    {
-      "@context": "https://schema.org",
-      "@type": "WebPage",
-      "@id": `${URL}#webpage`,
-      url: URL,
-      name: NAME,
-      description: DESCRIPTION,
-      inLanguage: "en-AE",
-      primaryImageOfPage: { "@type": "ImageObject", url: IMAGE, caption: SHARE_ALT, width: 920, height: 765 },
-      publisher: businessRef,
-      mainEntity: { "@id": `${URL}#service` },
-      hasPart: { "@id": `${URL}#faq` },
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "Service",
-      "@id": `${URL}#service`,
-      name: NAME,
-      alternateName: ["IPTV Solutions Dubai", "Enterprise IPTV Dubai", "IPTV Installation Dubai", "Hospitality IPTV Solutions"],
-      serviceType: "Enterprise IPTV system design, integration, installation and maintenance",
-      url: URL,
-      description: DESCRIPTION,
-      provider: businessRef,
-      areaServed: [
-        { "@type": "City", name: "Dubai" },
-        { "@type": "Country", name: "United Arab Emirates" },
-      ],
-      image: IMAGE,
-      mainEntityOfPage: { "@id": `${URL}#webpage` },
-    },
     {
       "@context": "https://schema.org",
       "@type": "FAQPage",
       "@id": `${URL}#faq`,
       url: URL,
-      isPartOf: { "@id": `${URL}#webpage` },
       inLanguage: "en-AE",
     },
   ],

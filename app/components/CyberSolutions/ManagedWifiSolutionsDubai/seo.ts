@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
-import { SITE, CANONICAL_SITE, canonicalUrl, siteRobots } from "@/app/components/common/site";
+import { CANONICAL_SITE, canonicalUrl, siteRobots } from "@/app/components/common/site";
 import { bannerShareImage } from "@/app/components/common/bannerShareImage";
-import { businessRef } from "@/app/components/common/businessSchema";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
 import { withVisibleFaq } from "@/app/components/common/faqSchema";
 import { ROBOTS, ROUTES } from "../shared/it-infrastructure-shared";
@@ -57,9 +56,6 @@ export async function managedWifiSolutionsDubaiMetadata(): Promise<Metadata> {
 }
 
 const faq = page.sections.find((s) => s.type === "faq");
-// Schema image: the same banner as the share image (the mobile banner, 920 × 765, read from the file),
-// on the site where the files are served
-const IMAGE = `${SITE}${BANNER.mobbanner ?? BANNER.backgroundImage}`;
 
 // The ProfessionalService block is printed site-wide by the shared layout (common/BusinessJsonLd.tsx); these point at it
 // with businessRef. The handoff's WebPage names its WebSite inline (no #website @id), so this page has no WebSite block.
@@ -67,68 +63,6 @@ const IMAGE = `${SITE}${BANNER.mobbanner ?? BANNER.backgroundImage}`;
 // The FAQPage questions follow the visible FAQ.
 const blocks = withVisibleFaq(
   [
-    {
-      "@context": "https://schema.org",
-      "@type": "WebPage",
-      "@id": `${URL}#webpage`,
-      url: URL,
-      name: TITLE,
-      description: DESCRIPTION,
-      inLanguage: "en",
-      isPartOf: { "@type": "WebSite", name: "GS IT", url: `${CANONICAL_SITE}/` },
-      publisher: businessRef,
-      about: { "@id": `${URL}#service` },
-      mainEntity: { "@id": `${URL}#service` },
-      breadcrumb: { "@id": `${URL}#breadcrumb` },
-      primaryImageOfPage: {
-        "@type": "ImageObject",
-        url: IMAGE,
-        width: 920,
-        height: 765,
-        caption: BANNER.backgroundImageAlt,
-      },
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "Service",
-      "@id": `${URL}#service`,
-      name: "Managed Wi-Fi Solutions in Dubai",
-      serviceType: "Managed Wi-Fi",
-      description:
-        "Business and managed Wi-Fi in Dubai: wireless surveys, controller or cloud-managed access points, role-based SSIDs, guest access, authentication, RF optimization, roaming and usage visibility, with 24/7 monitoring and support.",
-      url: URL,
-      image: IMAGE,
-      mainEntityOfPage: { "@id": `${URL}#webpage` },
-      provider: businessRef,
-      areaServed: [
-        { "@type": "City", name: "Dubai" },
-        { "@type": "Country", name: "United Arab Emirates" },
-      ],
-      audience: { "@type": "BusinessAudience", name: "Businesses in the UAE that need an operated Wi-Fi network" },
-      brand: ["Cisco", "HPE Aruba Networking", "Fortinet", "Ubiquiti UniFi", "TP-Link Omada", "Huawei eKit"].map((name) => ({
-        "@type": "Brand",
-        name,
-      })),
-      isRelatedTo: [
-        { "@type": "Service", name: "Wi-Fi solutions", url: canonicalUrl(ROUTES.wifi) },
-        { "@type": "Service", name: "Switching and routing", url: canonicalUrl(ROUTES.switching) },
-        { "@type": "Service", name: "Structured cabling", url: canonicalUrl(ROUTES.cabling) },
-        { "@type": "Service", name: "IT AMC", url: canonicalUrl(ROUTES.itAmc) },
-      ],
-      hasOfferCatalog: {
-        "@type": "OfferCatalog",
-        name: "Managed Wi-Fi scope",
-        itemListElement: [
-          "Survey & design",
-          "Installation & setup",
-          "Monitoring & faults",
-          "Changes & updates",
-          "Hardware issues",
-          "Internet line coordination",
-          "Reporting",
-        ].map((name) => ({ "@type": "Offer", itemOffered: { "@type": "Service", name } })),
-      },
-    },
     {
       "@context": "https://schema.org",
       "@type": "BreadcrumbList",
@@ -144,7 +78,6 @@ const blocks = withVisibleFaq(
       "@type": "FAQPage",
       "@id": `${URL}#faq`,
       url: URL,
-      isPartOf: { "@id": `${URL}#webpage` },
     },
   ],
   faq?.type === "faq" ? faq.items : [],

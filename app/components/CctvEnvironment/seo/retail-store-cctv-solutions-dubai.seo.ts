@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import { SITE, CANONICAL_SITE, canonicalUrl, siteRobots } from "@/app/components/common/site";
-import { businessRef } from "@/app/components/common/businessSchema";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
 import { withVisibleFaq } from "@/app/components/common/faqSchema";
 import { data } from "../data/retail-store-cctv-solutions-dubai";
@@ -50,24 +49,9 @@ export const retailStoreCctvMetadata: Metadata = {
   },
 };
 
-// The ProfessionalService block is printed site-wide by the shared layout (common/BusinessJsonLd.tsx); these point at it
-// with businessRef. The handoff's WebPage doesn't refer to a #website @id, so this page has no WebSite block.
 // The FAQPage questions follow the visible FAQ. BreadcrumbList is kept and hidden site-wide by schemaFilter.
 const blocks = withVisibleFaq(
   [
-    {
-      "@context": "https://schema.org",
-      "@type": "WebPage",
-      "@id": `${URL}#webpage`,
-      url: URL,
-      name: TITLE,
-      description: DESCRIPTION,
-      inLanguage: "en",
-      publisher: businessRef,
-      primaryImageOfPage: { "@type": "ImageObject", url: IMAGE.url, width: IMAGE.width, height: IMAGE.height },
-      breadcrumb: { "@id": `${URL}#breadcrumb` },
-      mainEntity: { "@id": `${URL}#service` },
-    },
     {
       "@context": "https://schema.org",
       "@type": "BreadcrumbList",
@@ -77,38 +61,6 @@ const blocks = withVisibleFaq(
         { "@type": "ListItem", position: 2, name: "CCTV Solutions", item: `${CANONICAL_SITE}/cctv-solutions` },
         { "@type": "ListItem", position: 3, name: CRUMB, item: URL },
       ],
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "Service",
-      "@id": `${URL}#service`,
-      name: "Retail Store CCTV Solutions in Dubai",
-      serviceType: "Retail store CCTV installation",
-      description:
-        "SPC drawings and camera planning, supply and installation, POS-integrated surveillance, retail analytics, remote multi-store access, SIRA approval support and maintenance for retail stores in Dubai.",
-      url: URL,
-      image: IMAGE.url,
-      provider: businessRef,
-      areaServed: { "@type": "City", name: "Dubai", containedInPlace: { "@type": "Country", name: "United Arab Emirates" } },
-      audience: { "@type": "BusinessAudience", name: "Retailers and store owners in Dubai" },
-      isRelatedTo: [
-        { "@type": "Service", name: "CCTV Solutions and Installation in Dubai", url: canonicalUrl("/cctv-solutions") },
-        { "@type": "Service", name: "CCTV AMC services", url: canonicalUrl("/cctv-amc-services-dubai") },
-      ],
-      hasOfferCatalog: {
-        "@type": "OfferCatalog",
-        name: `${CRUMB} services`,
-        itemListElement: [
-          "SPC Drawings & Camera Plan",
-          "Supply & Installation",
-          "Recording & Remote Access",
-          "Upgrade Existing Systems",
-          "SIRA Approval Support",
-          "Maintenance & 24/7 Support",
-          "POS-integrated surveillance",
-          "Retail video analytics",
-        ].map((name) => ({ "@type": "Offer", itemOffered: { "@type": "Service", name } })),
-      },
     },
     { "@context": "https://schema.org", "@type": "FAQPage", "@id": `${URL}#faq` },
   ],

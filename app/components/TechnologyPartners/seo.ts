@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import { SITE, canonicalUrl, siteRobots } from "@/app/components/common/site";
-import { footerData } from "@/public/data/data";
-import { partners, technologyPartnersPage as page } from "./data";
+import { technologyPartnersPage as page } from "./data";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
 
 const url = `${SITE}/${page.slug}`;
@@ -29,41 +28,15 @@ export const technologyPartnersMetadata: Metadata = {
   },
 };
 
-// Organization, CollectionPage (breadcrumb + list of partners) and FAQPage, built from the page data
-// so the structured data always matches what is shown. Partners without a page here are listed without a URL.
+// FAQPage built from the page data, so it always matches what is shown; breadcrumb kept (hidden site-wide by schemaFilter)
 export const technologyPartnersJsonLd = () => {
-  const org = `${SITE}/#organization`;
   const graph = [
     {
-      "@type": "Organization",
-      "@id": org,
-      name: "GS IT",
-      legalName: "Global Surf IT Infrastructure",
-      url: `${SITE}/`,
-      logo: `${SITE}/assets/images/logo.svg`,
-      email: footerData.contact.email,
-      telephone: footerData.contact.phone.replace(/\s/g, ""),
-      address: { "@type": "PostalAddress", streetAddress: "SIT Tower, Dubai Silicon Oasis", postOfficeBoxNumber: "13653", addressLocality: "Dubai", addressCountry: "AE" },
-    },
-    {
-      "@type": "CollectionPage",
-      "@id": `${url}#page`,
-      url,
-      name: page.seo.title,
-      description: page.seo.description,
-      about: { "@id": org },
-      breadcrumb: {
-        "@type": "BreadcrumbList",
-        itemListElement: [
-          { "@type": "ListItem", position: 1, name: "Home", item: `${SITE}/` },
-          { "@type": "ListItem", position: 2, name: "Technology Partners", item: url },
-        ],
-      },
-      mainEntity: {
-        "@type": "ItemList",
-        numberOfItems: partners.length,
-        itemListElement: partners.map((p, i) => ({ "@type": "ListItem", position: i + 1, name: p.name, ...(p.href ? { url: `${SITE}${p.href}` } : {}) })),
-      },
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: `${SITE}/` },
+        { "@type": "ListItem", position: 2, name: "Technology Partners", item: url },
+      ],
     },
     {
       "@type": "FAQPage",

@@ -13,7 +13,6 @@ import Enquiry from "../sections/Enquiry";
 import type { CyberSolutionPage } from "../types";
 
 // The page joined from ./data.ts (content) and ./seo.ts (meta and schema) by app/(user)/device-management-solutions/page.tsx.
-// jsonLd arrives with the banner share image already set as the WebPage and Service image.
 // Sections in the order of data.ts: section(page, i, type) reads entry i and checks its type
 const Index = ({ page }: { page: CyberSolutionPage }) => (
   <>

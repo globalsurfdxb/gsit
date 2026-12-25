@@ -1,14 +1,9 @@
 import { portfolioData, portfolioFormatted } from "@/app/components/common/data";
 // Generated from the Microsoft pages handoff (a131-gsit-microsoft-pages), word for word.
 import type { MicrosoftPageData } from "../types";
-import { SITE, CANONICAL_SITE } from "@/app/components/common/site";
-import { businessRef } from "@/app/components/common/businessSchema";
+import { CANONICAL_SITE } from "@/app/components/common/site";
 
 const URL = `${CANONICAL_SITE}/microsoft-sharepoint-consultancy`;
-const offer = (name: string, description: string, path?: string) => ({
-  "@type": "Offer",
-  itemOffered: { "@type": "Service", name, description, ...(path ? { url: `${CANONICAL_SITE}${path}` } : {}) }
-});
 
 export const page: MicrosoftPageData = {
   slug: "microsoft-sharepoint-consultancy",
@@ -25,62 +20,7 @@ export const page: MicrosoftPageData = {
     imageAlt: "Three colleagues working together on Microsoft 365 at a laptop and monitor"
   },
   // Schema from the SEO handoff, printed by app/(user)/microsoft-sharepoint-consultancy/page.tsx (IDs on the live domain).
-  // The ProfessionalService block is printed site-wide by the shared layout (common/BusinessJsonLd.tsx); these point at it with businessRef.
   jsonLd: [
-    {
-      "@context": "https://schema.org",
-      "@type": "WebPage",
-      "@id": `${URL}#webpage`,
-      url: URL,
-      name: "SharePoint Consulting Services in Dubai, UAE | GS IT",
-      description: "SharePoint consulting in Dubai: intranets, document management, migration, permissions and Copilot readiness, designed and supported by GS IT.",
-      inLanguage: "en-US",
-      isPartOf: {
-        "@type": "WebSite",
-        "@id": `${CANONICAL_SITE}/#website`,
-        url: `${CANONICAL_SITE}/`,
-        name: "GS IT",
-        publisher: businessRef
-      },
-      about: { "@id": `${URL}#service` },
-      breadcrumb: { "@id": `${URL}#breadcrumb` },
-      publisher: businessRef,
-      primaryImageOfPage: {
-        "@type": "ImageObject",
-        url: `${SITE}/assets/images/microsoft/microsoft-sharepoint-consultancy-hero.svg`,
-        caption: "SharePoint: Intranet, Libraries, Teams sites, Permissions, Automation, Search"
-      }
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "Service",
-      "@id": `${URL}#service`,
-      name: "SharePoint Consulting in Dubai",
-      serviceType: "Microsoft SharePoint consulting",
-      category: "Microsoft 365 services",
-      url: URL,
-      description: "GS IT designs SharePoint around how your teams work: an intranet people open, document libraries they can search, and permissions you can explain to an auditor.",
-      mainEntityOfPage: { "@id": `${URL}#webpage` },
-      provider: businessRef,
-      areaServed: [
-        { "@type": "City", name: "Dubai" },
-        { "@type": "Country", name: "United Arab Emirates" }
-      ],
-      audience: { "@type": "BusinessAudience", audienceType: "Businesses using Microsoft 365" },
-      image: `${SITE}/assets/images/microsoft/microsoft-sharepoint-consultancy-hero.svg`,
-      hasOfferCatalog: {
-        "@type": "OfferCatalog",
-        name: "From a New Intranet to a Governance Review",
-        itemListElement: [
-          offer("Intranet design", "A modern intranet on SharePoint communication sites."),
-          offer("Document management", "Libraries organized for finding, sharing and keeping documents."),
-          offer("Teams and project sites", "A site structure that keeps teams and projects from sprawling."),
-          offer("SharePoint migration", "Content moved from file servers, cloud storage or SharePoint Server.", "/onedrive-sharepoint-file-migration"),
-          offer("Permissions and governance", "A review of who can see what, and rules to keep it that way."),
-          offer("Lists, forms and workflows", "Everyday processes moved off email and spreadsheets.")
-        ]
-      }
-    },
     {
       "@context": "https://schema.org",
       "@type": "BreadcrumbList",
@@ -93,7 +33,7 @@ export const page: MicrosoftPageData = {
     {
       "@context": "https://schema.org",
       "@type": "FAQPage"
-    }
+    },
   ],
   heroPhoto: true, // full-width photo banner (was a framed illustration)
   heroOverlay: true, // white fade on the left, behind the copy

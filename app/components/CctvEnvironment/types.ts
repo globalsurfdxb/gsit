@@ -277,16 +277,8 @@ export interface EnvPageData {
     ogDescription?: string; // opt-in: og:/twitter: description when it differs from the meta description
   };
   // opt-in: the SEO handoff's schema blocks, printed in place of the generated ones (envPageJsonLd in seo.ts).
-  // The FAQPage questions follow the visible FAQ; the WebPage and Service images follow the banner.
+  // The FAQPage questions follow the visible FAQ.
   jsonLd?: Record<string, unknown>[];
-  service: {
-    name: string;
-    serviceType: string;
-    description: string;
-    audience?: { type: string; name?: string; audienceType?: string }; // schema.org audience, e.g. EducationalAudience
-    related: { name: string; url: string }[];
-    offers: string[];
-  };
   banner: FeatureItem;
   bannerNoFade?: boolean; // opt-in: no fade over the desktop banner photo (1280px+); tablets keep a white fade from the left (not with bannerDark)
   bannerDark?: boolean; // opt-in: white copy and navy phone background, for dark or saturated banner photos
@@ -300,7 +292,7 @@ export interface EnvPageData {
   consult: ConsultData;
 }
 
-// A page's SEO kept in its own file under seo/: meta, OG/Twitter, schema and Service details.
+// A page's SEO kept in its own file under seo/: meta, OG/Twitter and schema.
 // The page joins it with its visible content (data/<page-slug>.ts): { ...content, ...seo }.
-export type EnvPageSeo = Pick<EnvPageData, "seo" | "jsonLd" | "service">;
-export type EnvPageContent = Omit<EnvPageData, "seo" | "jsonLd" | "service">;
+export type EnvPageSeo = Pick<EnvPageData, "seo" | "jsonLd">;
+export type EnvPageContent = Omit<EnvPageData, "seo" | "jsonLd">;

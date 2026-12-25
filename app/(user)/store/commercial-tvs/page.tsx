@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Index from "@/app/components/CommercialTvs/Index";
-import { seo, faqHeaderData, itemList, PAGE_PATH } from "@/app/components/CommercialTvs/data";
+import { seo, faqHeaderData, PAGE_PATH } from "@/app/components/CommercialTvs/data";
 import { SITE, canonicalUrl } from "@/app/components/common/site";
 
 const URL = `${SITE}${PAGE_PATH}`;
@@ -27,32 +27,8 @@ export const metadata: Metadata = {
     },
 };
 
-// Breadcrumb, collection (plain ListItems: no product pages or offers yet) and FAQ structured data
-const jsonLd = [ 
-    {
-        "@context": "https://schema.org",
-        "@type": "CollectionPage",
-        name: "Commercial TVs in Dubai",
-        url: URL,
-        description: seo.description,
-        provider: {
-            "@type": "Organization",
-            name: "GS IT",
-            url: `${SITE}/`,
-            address: { "@type": "PostalAddress", addressLocality: "Dubai", addressCountry: "AE" },
-        },
-        mainEntity: {
-            "@type": "ItemList",
-            numberOfItems: itemList.length,
-            itemListElement: itemList.map((it, i) => ({
-                "@type": "ListItem",
-                position: i + 1,
-                name: it.name,
-                url: `${URL}${it.anchor}`,
-                image: `${SITE}${it.image}`,
-            })),
-        },
-    },
+// FAQ structured data
+const jsonLd = [
     {
         "@context": "https://schema.org",
         "@type": "FAQPage",

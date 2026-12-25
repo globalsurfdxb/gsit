@@ -45,7 +45,7 @@ const page = async ({ params }: PageProps) => {
 
     return (
         <>
-            <ProductJsonLd data={data} brand="Cisco" />
+            <ProductJsonLd data={data} />
             <Index data={data} />
         </>
     );

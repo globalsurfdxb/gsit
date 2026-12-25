@@ -1,16 +1,14 @@
 import type { Metadata } from "next";
-import { contactData } from "@/app/components/common/data";
 import { SITE, canonicalUrl, siteRobots } from "@/app/components/common/site";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
 
-// Metadata and Organization / WebPage / FAQPage / BreadcrumbList structured data for a brand partner page
+// Metadata and FAQPage / BreadcrumbList structured data for a brand partner page
 export interface BrandPartnerSeo {
   url: string; // path, e.g. "/shure-partner-dubai"
   title: string;
   description: string;
   image: string;
   imageAlt: string;
-  brand: string;
   breadcrumb: string;
 }
 
@@ -31,37 +29,7 @@ export function brandPartnerMetadata(seo: BrandPartnerSeo): Metadata {
 
 export function brandPartnerJsonLd(seo: BrandPartnerSeo, faqData: { question: string; answer: string }[]) {
   const URL = `${SITE}${seo.url}`;
-  const orgId = `${SITE}/#organization`;
   const json = [
-    {
-      "@context": "https://schema.org",
-      "@type": "Organization",
-      "@id": orgId,
-      name: "GS IT",
-      legalName: "Global Surf IT Infrastructure",
-      url: SITE,
-      telephone: contactData.phone,
-      email: contactData.email,
-      address: {
-        "@type": "PostalAddress",
-        streetAddress: "SIT Tower, Dubai Silicon Oasis",
-        postOfficeBoxNumber: "13653",
-        addressLocality: "Dubai",
-        addressCountry: "AE",
-      },
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "WebPage",
-      "@id": `${URL}#webpage`,
-      url: URL,
-      name: seo.title,
-      description: seo.description,
-      inLanguage: "en-AE",
-      about: { "@type": "Brand", name: seo.brand },
-      publisher: { "@id": orgId },
-      primaryImageOfPage: ogImageOf(seo).url,
-    },
     {
       "@context": "https://schema.org",
       "@type": "FAQPage",

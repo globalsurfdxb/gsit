@@ -1,4 +1,3 @@
-import { contactData } from "@/app/components/common/data";
 import { sophosEnquiry } from "@/app/components/SophosProduct/products/sophos-shared";
 import type { SophosCategoryData } from "../Index";
 
@@ -11,59 +10,6 @@ const data: Omit<SophosCategoryData, "enquiry"> = {
     "image": "/assets/images/sophos/sophos-access-points-hero.webp"
   },
   "jsonLd": [
-    {
-      "@context": "https://schema.org",
-      "@type": "Organization",
-      "name": "GS IT",
-      "url": "https://www.gs-it.ae",
-      "telephone": contactData.phone,
-      "address": {
-        "@type": "PostalAddress",
-        "addressLocality": "Dubai",
-        "addressCountry": "AE"
-      }
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "CollectionPage",
-      "name": "Sophos Wireless Access Points in Dubai & UAE",
-      "url": "https://www.gs-it.ae/sophos-access-points",
-      "mainEntity": {
-        "@type": "ItemList",
-        "itemListElement": [
-          {
-            "@type": "ListItem",
-            "position": 1,
-            "name": "Sophos AP6 420",
-            "url": "https://www.gs-it.ae/store/wireless-access-points/sophos/ap6-420"
-          },
-          {
-            "@type": "ListItem",
-            "position": 2,
-            "name": "Sophos AP6 420E",
-            "url": "https://www.gs-it.ae/store/wireless-access-points/sophos/ap6-420e"
-          },
-          {
-            "@type": "ListItem",
-            "position": 3,
-            "name": "Sophos AP6 840",
-            "url": "https://www.gs-it.ae/store/wireless-access-points/sophos/ap6-840"
-          },
-          {
-            "@type": "ListItem",
-            "position": 4,
-            "name": "Sophos AP6 840E",
-            "url": "https://www.gs-it.ae/store/wireless-access-points/sophos/ap6-840e"
-          },
-          {
-            "@type": "ListItem",
-            "position": 5,
-            "name": "Sophos AP6 420X",
-            "url": "https://www.gs-it.ae/store/wireless-access-points/sophos/ap6-420x"
-          }
-        ]
-      }
-    },
     {
       "@context": "https://schema.org",
       "@type": "FAQPage"

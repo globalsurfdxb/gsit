@@ -54,7 +54,7 @@ export const office = {
   ],
 };
 
-// Social profiles. The page's schema lists them (sameAs); the page itself no longer has a Social section.
+// Social profiles. Not used on the page now (no Social section; the ContactPage schema that listed them was removed).
 // Brand marks as inner SVG markup (24×24), in each brand's colour
 export const socials = [
   {

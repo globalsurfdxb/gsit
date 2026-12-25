@@ -3,7 +3,6 @@ import { portfolioData, portfolioFormatted } from "@/app/components/common/data"
 import type { MicrosoftPageData } from "../types";
 import { enquiryHref } from "@/app/components/common/Sections/enquiry";
 import { CANONICAL_SITE } from "@/app/components/common/site";
-import { businessRef } from "@/app/components/common/businessSchema";
 
 // Card icons from the design (inner markup of 24×24 outline SVGs)
 const I = {
@@ -131,56 +130,7 @@ export const page: MicrosoftPageData = {
     imageAlt: BANNER_ALT,
   },
   // Schema from the SEO handoff, printed by app/(user)/cloud-migration/page.tsx (IDs on the live domain).
-  // The ProfessionalService block is printed site-wide by the shared layout (common/BusinessJsonLd.tsx); these point at it with businessRef.
   jsonLd: [
-    {
-      "@context": "https://schema.org",
-      "@type": "WebSite",
-      "@id": `${CANONICAL_SITE}/#website`,
-      url: `${CANONICAL_SITE}/`,
-      name: "GS IT",
-      inLanguage: "en",
-      publisher: businessRef,
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "WebPage",
-      "@id": `${URL}#webpage`,
-      url: URL,
-      name: SEO_TITLE,
-      description: SEO_DESC,
-      inLanguage: "en",
-      isPartOf: { "@id": `${CANONICAL_SITE}/#website` },
-      publisher: businessRef,
-      about: { "@id": `${URL}#service` },
-      mainEntity: { "@id": `${URL}#service` },
-      breadcrumb: { "@id": `${URL}#breadcrumb` },
-      // primaryImageOfPage: added by page.tsx from the mobile banner (url, real size, banner alt as caption)
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "Service",
-      "@id": `${URL}#service`,
-      name: "Cloud Migration Services in Dubai",
-      serviceType: [
-        "Cloud migration planning",
-        "Wave-based server and application migration",
-        "Data center migration",
-        "Hybrid cloud migration",
-        "Cloud-to-cloud migration",
-        "Database migration",
-        "Microsoft 365 and SaaS migration",
-      ],
-      description: SEO_DESC,
-      url: URL,
-      image: { "@id": `${URL}#primaryimage` },
-      mainEntityOfPage: { "@id": `${URL}#webpage` },
-      provider: businessRef,
-      areaServed: [
-        { "@type": "City", name: "Dubai" },
-        { "@type": "Country", name: "United Arab Emirates" },
-      ],
-    },
     {
       "@context": "https://schema.org",
       "@type": "BreadcrumbList",
@@ -195,8 +145,7 @@ export const page: MicrosoftPageData = {
       // Questions and answers are filled from the visible FAQ (withVisibleFaq), so the two always match
       "@context": "https://schema.org",
       "@type": "FAQPage",
-      "@id": `${URL}#faq`,
-      isPartOf: { "@id": `${URL}#webpage` },
+      "@id": `${URL}#faq`,
     },
   ],
   heroPhoto: true,

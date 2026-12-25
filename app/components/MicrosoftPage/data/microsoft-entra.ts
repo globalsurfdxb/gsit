@@ -1,12 +1,6 @@
 import { portfolioData, portfolioFormatted } from "@/app/components/common/data";
 // Generated from the Microsoft pages handoff (a131-gsit-microsoft-pages), word for word.
 import type { MicrosoftPageData } from "../types";
-import { SITE, CANONICAL_SITE } from "@/app/components/common/site";
-import { businessRef } from "@/app/components/common/businessSchema";
-
-// og:url and schema IDs on the live domain; images stay on SITE, where the files are served
-const URL = `${CANONICAL_SITE}/microsoft-entra`;
-const IMAGE = `${SITE}/assets/images/microsoft/microsoft-entra-mob-banner.jpeg`;
 
 export const page: MicrosoftPageData = {
   slug: "microsoft-entra",
@@ -23,45 +17,6 @@ export const page: MicrosoftPageData = {
     imageAlt: "Employee signing in with face recognition on a phone next to a laptop"
   },
   jsonLd: [
-    // From the SEO handoff. Its Organization item is the site-wide business entity (printed by the shared layout),
-    // so it is left out here and referenced with businessRef.
-    {
-      "@context": "https://schema.org",
-      "@graph": [
-        {
-          "@type": "WebPage",
-          "@id": `${URL}#webpage`,
-          name: "Microsoft Entra ID in Dubai",
-          url: URL,
-          description: "Microsoft Entra identity and access management solutions, licensing, implementation and support in Dubai.",
-          image: IMAGE,
-          publisher: businessRef,
-          mainEntity: { "@id": `${URL}#service` }
-        },
-        {
-          "@type": "Service",
-          "@id": `${URL}#service`,
-          name: "Microsoft Entra Solutions",
-          serviceType: "Microsoft Entra Identity and Access Management",
-          description: "Microsoft Entra licensing, implementation and support covering Conditional Access, MFA, identity governance and secure application access.",
-          url: URL,
-          image: IMAGE,
-          provider: businessRef,
-          areaServed: { "@type": "Country", name: "United Arab Emirates" },
-          mainEntityOfPage: { "@id": `${URL}#webpage` }
-        },
-        {
-          "@type": "Product",
-          "@id": `${URL}#product`,
-          name: "Microsoft Entra",
-          brand: { "@type": "Brand", name: "Microsoft" },
-          category: "Identity and Access Management Software",
-          description: "Microsoft identity and network access solutions for businesses.",
-          url: URL,
-          image: IMAGE
-        }
-      ]
-    },
     {
       "@context": "https://schema.org",
       "@type": "FAQPage"
@@ -89,7 +44,7 @@ export const page: MicrosoftPageData = {
           item: "https://www.gs-it.ae/microsoft-entra"
         }
       ]
-    }
+    },
   ],
   heroPhoto: true, // full-width photo banner (was a framed product shot)
   heroOverlay: true, // white fade on the left, behind the copy

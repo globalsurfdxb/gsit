@@ -4,9 +4,8 @@ import { envPageJsonLd, envShareMetadata } from "@/app/components/CctvEnvironmen
 import type { EnvPageData } from "@/app/components/CctvEnvironment/types";
 import { data as content } from "@/app/components/CctvEnvironment/data/temporary-site-surveillance-cctv";
 import { pageSeo } from "@/app/components/CctvEnvironment/seo/temporary-site-surveillance-cctv";
-import { bannerShareImage } from "@/app/components/common/bannerShareImage";
 
-// Page content (data/…) and this page's own SEO file (seo/…): meta, OG/Twitter, schema and Service details
+// Page content (data/…) and this page's own SEO file (seo/…): meta, OG/Twitter and schema
 const data: EnvPageData = { ...content, ...pageSeo };
 
 // Share image: follows the banner by itself (mobile banner, its real size and type, the banner alt)
@@ -14,11 +13,11 @@ export async function generateMetadata(): Promise<Metadata> {
   return envShareMetadata(data);
 }
 
-export default async function Page() {
-  const jsonLd = envPageJsonLd(data, await bannerShareImage(data.banner));
+export default function Page() {
+  const jsonLd = envPageJsonLd(data);
   return (
     <>
-      {/* One script per block: WebPage, Service, FAQPage (BreadcrumbList while breadcrumb schema is on) */}
+      {/* One script per block: FAQPage (BreadcrumbList while breadcrumb schema is on) */}
       {jsonLd.map((item) => (
         <script
           key={String(item["@type"])}

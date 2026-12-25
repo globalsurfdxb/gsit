@@ -12,29 +12,10 @@ export const metadata: Metadata = {
   twitter: { card: "summary_large_image" },
 };
 
-// Service, breadcrumb and an FAQPage built from the visible FAQ, so the two cannot drift
+// Breadcrumb and an FAQPage built from the visible FAQ, so the two cannot drift
 const jsonLd = {
   "@context": "https://schema.org",
   "@graph": [
-    {
-      "@type": "Service",
-      name: "Synchronized Data Storage",
-      serviceType: "File synchronization and shared storage",
-      provider: {
-        "@type": "Organization",
-        name: "GS IT",
-        url: "https://www.gs-it.ae",
-        address: {
-          "@type": "PostalAddress",
-          streetAddress: "SIT Tower, Dubai Silicon Oasis",
-          postOfficeBoxNumber: "13653",
-          addressLocality: "Dubai",
-          addressCountry: "AE",
-        },
-      },
-      areaServed: { "@type": "Country", name: "United Arab Emirates" },
-      url: seo.url,
-    },
     {
       "@type": "BreadcrumbList",
       itemListElement: [

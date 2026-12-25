@@ -2,7 +2,6 @@ import { portfolioData, portfolioFormatted } from "@/app/components/common/data"
 // Generated from the Microsoft pages handoff (a131-gsit-microsoft-pages), word for word.
 import type { MicrosoftPageData } from "../types";
 import { CANONICAL_SITE } from "@/app/components/common/site";
-import { businessRef } from "@/app/components/common/businessSchema";
 
 // Schema IDs and URLs on the live domain
 const URL = `${CANONICAL_SITE}/microsoft-teams-migration`;
@@ -61,72 +60,7 @@ export const page: MicrosoftPageData = {
     imageAlt: ALT,
   },
   // Schema from the SEO handoff, each block printed as its own script by app/(user)/microsoft-teams-migration/page.tsx.
-  // The ProfessionalService block is printed site-wide by the shared layout (common/BusinessJsonLd.tsx); these point at it with businessRef.
-  // The Service image and primaryImageOfPage are set from the banner in page.tsx.
   jsonLd: [
-    {
-      "@context": "https://schema.org",
-      "@type": "Service",
-      "@id": `${URL}#service`,
-      name: "Microsoft Teams Migration in Dubai",
-      serviceType: [
-        "Microsoft Teams migration",
-        "Teams and channels migration between Microsoft 365 tenants",
-        "Teams chat and meeting migration",
-        "Slack to Teams migration",
-      ],
-      description: DESCRIPTION,
-      url: URL,
-      mainEntityOfPage: { "@id": `${URL}#webpage` },
-      provider: businessRef,
-      areaServed: [
-        { "@type": "City", name: "Dubai" },
-        { "@type": "Country", name: "United Arab Emirates" },
-      ],
-      hasOfferCatalog: {
-        "@type": "OfferCatalog",
-        name: "What we move in Microsoft Teams",
-        itemListElement: [
-          {
-            "@type": "Offer",
-            itemOffered: {
-              "@type": "Service",
-              name: "Teams and channels migration",
-              description:
-                "Teams, channels and their content move between Microsoft 365 tenants.",
-            },
-          },
-          {
-            "@type": "Offer",
-            itemOffered: {
-              "@type": "Service",
-              name: "Chats and meetings migration",
-              description:
-                "Each user's chats and meetings move along with their mailbox and OneDrive.",
-            },
-          },
-        ],
-      },
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "WebPage",
-      "@id": `${URL}#webpage`,
-      url: URL,
-      name: "Microsoft Teams Migration Services in Dubai, UAE | GS IT",
-      description: DESCRIPTION,
-      inLanguage: "en-US",
-      isPartOf: {
-        "@type": "WebSite",
-        "@id": `${CANONICAL_SITE}/#website`,
-        url: `${CANONICAL_SITE}/`,
-        name: "GS IT",
-        publisher: businessRef,
-      },
-      about: { "@id": `${URL}#service` },
-      breadcrumb: { "@id": `${URL}#breadcrumb` },
-      publisher: businessRef,
-    },
     {
       "@context": "https://schema.org",
       "@type": "FAQPage",

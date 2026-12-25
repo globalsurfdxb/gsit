@@ -1,7 +1,7 @@
 import { portfolioData, portfolioFormatted } from "@/app/components/common/data";
 // From the Microsoft Perception handoff (gsit-microsoft-perception-update, microsoft-perception.html), word for word.
 import type { MicrosoftPageData } from "../types";
-import { SITE, CANONICAL_SITE } from "@/app/components/common/site";
+import { CANONICAL_SITE } from "@/app/components/common/site";
 
 // Canonical and schema links on the live domain; images stay on SITE, where the files are served
 const URL = `${CANONICAL_SITE}/microsoft-perception`;
@@ -33,21 +33,8 @@ export const page: MicrosoftPageData = {
     imageType: "image/jpeg",
     imageAlt: HERO_ALT,
   },
-  // Schema from the handoff: Product, FAQPage (questions follow the visible FAQ) and BreadcrumbList
+  // Schema: FAQPage (questions follow the visible FAQ) and BreadcrumbList
   jsonLd: [
-    {
-      "@context": "https://schema.org",
-      "@type": "Product",
-      name: "Microsoft Perception",
-      brand: {
-        "@type": "Brand",
-        name: "Microsoft",
-      },
-      category: "Security software",
-      description: DESCRIPTION,
-      url: URL,
-      image: `${SITE}/assets/images/microsoft/microsoft-perception-banner.jpeg`,
-    },
     {
       "@context": "https://schema.org",
       "@type": "FAQPage",

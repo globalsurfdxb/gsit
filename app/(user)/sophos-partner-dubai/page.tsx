@@ -20,24 +20,8 @@ export const metadata: Metadata = {
     },
 };
 
-// Organization, breadcrumb and FAQ structured data
+// Breadcrumb and FAQ structured data
 const jsonLd = [
-    {
-        "@context": "https://schema.org",
-        "@type": "Organization",
-        name: "GS IT",
-        legalName: "Global Surf IT Infrastructure",
-        url: `${SITE}/`,
-        logo: `${SITE}/assets/images/logo.svg`,
-        address: {
-            "@type": "PostalAddress",
-            streetAddress: "SIT Tower, Dubai Silicon Oasis",
-            postOfficeBoxNumber: "13653",
-            addressLocality: "Dubai",
-            addressCountry: "AE",
-        },
-        slogan: "One Partner. Every Layer of Your IT.",
-    },
     {
         "@context": "https://schema.org",
         "@type": "BreadcrumbList",

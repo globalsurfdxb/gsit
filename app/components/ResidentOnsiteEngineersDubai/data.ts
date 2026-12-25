@@ -3,7 +3,6 @@ import type { ManagedItPage } from "@/app/components/ManagedIt/types";
 import { SITE } from "@/app/components/common/site";
 import { portfolioData, portfolioFormatted } from "@/app/components/common/data";
 
-import { BUSINESS_ID } from "@/app/components/common/businessSchema";
 const IMG = "/assets/images/resident-onsite-engineers";
 const TITLE = "Resident & On-Site IT Engineers in Dubai | GS IT";
 const DESCRIPTION =
@@ -520,44 +519,6 @@ export const residentOnsiteEngineers: ManagedItPage = {
   jsonLd: [
     {
       "@context": "https://schema.org",
-      "@type": "WebPage",
-      "@id": `${SITE}/resident-onsite-engineers-dubai#webpage`,
-      url: `${SITE}/resident-onsite-engineers-dubai`,
-      name: "Resident & On-Site IT Engineers in Dubai | GS IT",
-      description: "Resident and on-site IT engineers in Dubai, full-time or on set days. Backed by GS IT's L2/L3 team, with leave cover and full ticket visibility.",
-      inLanguage: "en",
-      isPartOf: {
-        "@type": "WebSite",
-        "@id": `${SITE}/#website`,
-        url: `${SITE}/`,
-        name: "GS IT",
-        publisher: {
-          "@id": BUSINESS_ID
-        }
-      },
-      publisher: {
-        "@id": BUSINESS_ID
-      },
-      about: {
-        "@id": `${SITE}/resident-onsite-engineers-dubai#service`
-      },
-      breadcrumb: {
-        "@id": `${SITE}/resident-onsite-engineers-dubai#breadcrumb`
-      },
-      mainEntity: {
-        "@id": `${SITE}/resident-onsite-engineers-dubai#service`
-      },
-      primaryImageOfPage: {
-        "@type": "ImageObject",
-        "@id": `${SITE}/resident-onsite-engineers-dubai#primaryimage`,
-        url: `${SITE}/assets/images/resident-onsite-engineers/resident-onsite-engineers-dubai-og.jpg`,
-        width: 1200,
-        height: 630,
-        caption: "GS IT on-site engineer supporting staff at their desks in a Dubai office"
-      }
-    },
-    {
-      "@context": "https://schema.org",
       "@type": "BreadcrumbList",
       "@id": `${SITE}/resident-onsite-engineers-dubai#breadcrumb`,
       itemListElement: [
@@ -583,59 +544,8 @@ export const residentOnsiteEngineers: ManagedItPage = {
     },
     {
       "@context": "https://schema.org",
-      "@type": "Service",
-      "@id": `${SITE}/resident-onsite-engineers-dubai#service`,
-      name: "Resident & On-Site IT Engineers in Dubai",
-      serviceType: [
-        "Resident IT engineer",
-        "On-site IT support",
-        "IT staff augmentation",
-        "Dedicated IT engineer"
-      ],
-      description: "GS IT places resident and on-site IT engineers at client offices in Dubai and the UAE, full-time, on scheduled days or on demand, backed by L2/L3 specialists, leave cover and full ticket visibility.",
-      url: `${SITE}/resident-onsite-engineers-dubai`,
-      image: `${SITE}/assets/images/resident-onsite-engineers/resident-onsite-engineers-dubai-og.jpg`,
-      mainEntityOfPage: {
-        "@id": `${SITE}/resident-onsite-engineers-dubai#webpage`
-      },
-      provider: {
-        "@id": BUSINESS_ID
-      },
-      areaServed: [
-        {
-          "@type": "City",
-          name: "Dubai"
-        },
-        {
-          "@type": "Country",
-          name: "United Arab Emirates"
-        }
-      ],
-      isRelatedTo: [
-        {
-          "@type": "Service",
-          name: "On-Call IT Support",
-          url: `${SITE}/oncall-it-support-dubai`
-        },
-        {
-          "@type": "Service",
-          name: "IT AMC",
-          url: `${SITE}/it-amc-dubai`
-        },
-        {
-          "@type": "Service",
-          name: "Managed IT Services",
-          url: `${SITE}/managed-it-services-dubai`
-        }
-      ]
-    },
-    {
-      "@context": "https://schema.org",
       "@type": "FAQPage",
       "@id": `${SITE}/resident-onsite-engineers-dubai#faq`,
-      isPartOf: {
-        "@id": `${SITE}/resident-onsite-engineers-dubai#webpage`
-      },
       // mainEntity is filled from the visible FAQ section by managedItJsonLd (ManagedIt/seo.ts)
     }
   ],

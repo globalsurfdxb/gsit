@@ -1,12 +1,6 @@
 import { portfolioData, portfolioFormatted } from "@/app/components/common/data";
 // Generated from the Microsoft pages handoff (a131-gsit-microsoft-pages), word for word.
 import type { MicrosoftPageData } from "../types";
-import { SITE, CANONICAL_SITE } from "@/app/components/common/site";
-import { businessRef } from "@/app/components/common/businessSchema";
-
-const URL = `${CANONICAL_SITE}/sharepoint-migration`;
-// Schema image: the page's mobile banner (980 × 817, read from the file)
-const IMAGE = `${SITE}/assets/images/microsoft/microsoft-migration-mob-banner.jpeg`;
 
 export const page: MicrosoftPageData = {
   slug: "sharepoint-migration",
@@ -24,42 +18,7 @@ export const page: MicrosoftPageData = {
     imageAlt: "Engineer at a desk with two monitors showing folders being copied to the cloud"
   },
   // Schema from the SEO handoff (IDs on the live domain); the FAQPage questions follow the visible FAQ.
-  // The ProfessionalService block is printed site-wide by the shared layout (common/BusinessJsonLd.tsx); provider points at it with businessRef.
-  // The handoff's WebPage has no isPartOf (#website), so this page has no WebSite block.
   jsonLd: [
-    {
-      "@context": "https://schema.org",
-      "@type": "WebPage",
-      "@id": `${URL}#webpage`,
-      url: URL,
-      name: "SharePoint On-Premises to Online Migration in Dubai | GS IT",
-      description: "SharePoint Server 2010 to 2019 migration in Dubai to SharePoint Online. Sites, libraries and permissions moved, workflows rebuilt, all checked by GS IT.",
-      inLanguage: "en",
-      about: { "@id": `${URL}#service` },
-      breadcrumb: { "@id": `${URL}#breadcrumb` },
-      // The page's mobile banner, at its real size
-      primaryImageOfPage: {
-        "@type": "ImageObject",
-        url: IMAGE,
-        width: 980,
-        height: 817
-      }
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "Service",
-      "@id": `${URL}#service`,
-      name: "SharePoint migration to SharePoint Online",
-      serviceType: "SharePoint Server to SharePoint Online migration",
-      description: "SharePoint Server 2010 to 2019 migration in Dubai to SharePoint Online. Sites, libraries and permissions moved, workflows rebuilt, all checked by GS IT.",
-      url: URL,
-      mainEntityOfPage: { "@id": `${URL}#webpage` },
-      provider: businessRef,
-      areaServed: [
-        { "@type": "City", name: "Dubai" },
-        { "@type": "Country", name: "United Arab Emirates" }
-      ]
-    },
     {
       "@context": "https://schema.org",
       "@type": "FAQPage"
@@ -93,7 +52,7 @@ export const page: MicrosoftPageData = {
           item: "https://www.gs-it.ae/sharepoint-migration"
         }
       ]
-    }
+    },
   ],
   heroPhoto: true, // full-width photo banner
   heroOverlay: true, // white fade on the left, behind the copy

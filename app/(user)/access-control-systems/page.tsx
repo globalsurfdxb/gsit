@@ -18,21 +18,10 @@ export async function generateMetadata(): Promise<Metadata> {
   };
 }
 
-// The WebPage's primaryImageOfPage and the Service image are the same share image
-export default async function Page() {
-  const img = await shareImageOf();
-  const jsonLd = img
-    ? data.jsonLd.map((b) =>
-        b["@type"] === "WebPage"
-          ? { ...b, primaryImageOfPage: { "@type": "ImageObject", url: img.url, width: img.width, height: img.height, caption: img.alt } }
-          : b["@type"] === "Service"
-            ? { ...b, image: img.url }
-            : b,
-      )
-    : data.jsonLd;
+export default function Page() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: elvJsonLd({ ...data, jsonLd }) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: elvJsonLd(data) }} />
       <ElvService page={data} />
     </>
   );

@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Index from "@/app/components/HpPolyVideoConferencing/Index";
-import { seo, faqHeaderData, itemList, PAGE_PATH } from "@/app/components/HpPolyVideoConferencing/data";
+import { seo, faqHeaderData, PAGE_PATH } from "@/app/components/HpPolyVideoConferencing/data";
 import { SITE, canonicalUrl } from "@/app/components/common/site";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
 
@@ -23,27 +23,8 @@ export const metadata: Metadata = {
     twitter: { card: "summary_large_image", title: seo.title, description: seo.description, images: [IMAGE] },
 };
 
-// Collection (every phone), breadcrumb and FAQ structured data
+// Breadcrumb and FAQ structured data
 const jsonLd = [
-    {
-        "@context": "https://schema.org",
-        "@type": "CollectionPage",
-        name: "HP Poly Video Conferencing in Dubai",
-        url: URL,
-        description: seo.description,
-        about: { "@type": "Brand", name: "HP Poly" },
-        mainEntity: {
-            "@type": "ItemList",
-            numberOfItems: itemList.length,
-            itemListElement: itemList.map((it, i) => ({
-                "@type": "ListItem",
-                position: i + 1,
-                name: it.name,
-                url: `${URL}${it.anchor}`,
-                image: `${SITE}${it.image}`,
-            })),
-        },
-    },
     {
         "@context": "https://schema.org",
         "@type": "BreadcrumbList",

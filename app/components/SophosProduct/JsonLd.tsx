@@ -2,19 +2,9 @@ import { SITE } from "@/app/components/common/site";
 import type { SophosProductData } from "./Index";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
 
-// Product (no price), breadcrumb and FAQ structured data for a Sophos product page
+// Breadcrumb and FAQ structured data for a Sophos product page
 export default function SophosJsonLd({ data, url }: { data: SophosProductData; url: string }) {
   const jsonLd = [
-    {
-      "@context": "https://schema.org",
-      "@type": "Product",
-      name: data.name,
-      brand: { "@type": "Brand", name: "Sophos" },
-      model: data.name,
-      description: data.seo.description,
-      url,
-      image: `${SITE}${data.image}`,
-    },
     {
       "@context": "https://schema.org",
       "@type": "BreadcrumbList",

@@ -1,4 +1,3 @@
-import { contactData } from "@/app/components/common/data";
 import { sophosEnquiry } from "@/app/components/SophosProduct/products/sophos-shared";
 import type { SophosCategoryData } from "../Index";
 
@@ -11,41 +10,6 @@ const data: Omit<SophosCategoryData, "enquiry"> = {
     "image": "/assets/images/sophos/sophos-email-hero.webp"
   },
   "jsonLd": [
-    {
-      "@context": "https://schema.org",
-      "@type": "Organization",
-      "name": "GS IT",
-      "url": "https://www.gs-it.ae",
-      "telephone": contactData.phone,
-      "address": {
-        "@type": "PostalAddress",
-        "addressLocality": "Dubai",
-        "addressCountry": "AE"
-      }
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "CollectionPage",
-      "name": "Sophos Email Security in Dubai & UAE",
-      "url": "https://www.gs-it.ae/sophos-email-security",
-      "mainEntity": {
-        "@type": "ItemList",
-        "itemListElement": [
-          {
-            "@type": "ListItem",
-            "position": 1,
-            "name": "Sophos Email",
-            "url": "https://www.gs-it.ae/store/email-security/sophos/email"
-          },
-          {
-            "@type": "ListItem",
-            "position": 2,
-            "name": "Sophos Email Plus",
-            "url": "https://www.gs-it.ae/store/email-security/sophos/email-plus"
-          }
-        ]
-      }
-    },
     {
       "@context": "https://schema.org",
       "@type": "FAQPage"

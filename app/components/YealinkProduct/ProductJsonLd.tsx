@@ -2,22 +2,13 @@ import type { YealinkProductData } from "./Index";
 import { SITE } from "@/app/components/common/site";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
 
-type JsonLdData = Pick<YealinkProductData, "name" | "sku" | "seo" | "image" | "heroData" | "faqHeaderData">;
+type JsonLdData = Pick<YealinkProductData, "name" | "heroData" | "faqHeaderData">;
 
-// Product, breadcrumb and FAQ structured data for a product page (Yealink by default; Logitech pages pass their brand).
+// Breadcrumb and FAQ structured data for a product page.
 // The breadcrumb follows the product's own crumbs, so each category keeps its trail.
-export default function ProductJsonLd({ data, brand = "Yealink" }: { data: JsonLdData; brand?: string }) {
+export default function ProductJsonLd({ data }: { data: JsonLdData }) {
   const trail = data.heroData.crumbs.filter((c) => c.href);
   const jsonLd = [
-    {
-      "@context": "https://schema.org",
-      "@type": "Product",
-      name: data.name,
-      ...(data.sku && { sku: data.sku, mpn: data.sku }),
-      brand: { "@type": "Brand", name: brand },
-      description: data.seo.description,
-      image: data.image.startsWith("http") ? data.image : `${SITE}${data.image}`,
-    },
     {
       "@context": "https://schema.org",
       "@type": "BreadcrumbList",

@@ -1,4 +1,3 @@
-import { contactData } from "@/app/components/common/data";
 import { sophosEnquiry } from "@/app/components/SophosProduct/products/sophos-shared";
 import type { SophosCategoryData } from "../Index";
 
@@ -11,71 +10,6 @@ const data: Omit<SophosCategoryData, "enquiry"> = {
     "image": "/assets/images/sophos/sophos-endpoint-hero.webp"
   },
   "jsonLd": [
-    {
-      "@context": "https://schema.org",
-      "@type": "Organization",
-      "name": "GS IT",
-      "url": "https://www.gs-it.ae",
-      "telephone": contactData.phone,
-      "address": {
-        "@type": "PostalAddress",
-        "addressLocality": "Dubai",
-        "addressCountry": "AE"
-      }
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "CollectionPage",
-      "name": "Sophos Endpoint Security in Dubai & UAE",
-      "url": "https://www.gs-it.ae/sophos-endpoint-security",
-      "mainEntity": {
-        "@type": "ItemList",
-        "itemListElement": [
-          {
-            "@type": "ListItem",
-            "position": 1,
-            "name": "Sophos Endpoint",
-            "url": "https://www.gs-it.ae/store/endpoint-security/sophos/endpoint"
-          },
-          {
-            "@type": "ListItem",
-            "position": 2,
-            "name": "Sophos EDR",
-            "url": "https://www.gs-it.ae/store/endpoint-security/sophos/edr"
-          },
-          {
-            "@type": "ListItem",
-            "position": 3,
-            "name": "Sophos XDR",
-            "url": "https://www.gs-it.ae/store/endpoint-security/sophos/xdr"
-          },
-          {
-            "@type": "ListItem",
-            "position": 4,
-            "name": "Sophos MDR",
-            "url": "https://www.gs-it.ae/store/endpoint-security/sophos/mdr"
-          },
-          {
-            "@type": "ListItem",
-            "position": 5,
-            "name": "Sophos Workload Protection",
-            "url": "https://www.gs-it.ae/store/endpoint-security/sophos/workload-protection"
-          },
-          {
-            "@type": "ListItem",
-            "position": 6,
-            "name": "Sophos Mobile",
-            "url": "https://www.gs-it.ae/store/endpoint-security/sophos/mobile"
-          },
-          {
-            "@type": "ListItem",
-            "position": 7,
-            "name": "Sophos Workspace Protection",
-            "url": "https://www.gs-it.ae/store/endpoint-security/sophos/workspace-protection"
-          }
-        ]
-      }
-    },
     {
       "@context": "https://schema.org",
       "@type": "FAQPage"
