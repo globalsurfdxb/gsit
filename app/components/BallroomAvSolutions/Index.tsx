@@ -21,8 +21,30 @@ import SupportPlanSection from "@/app/components/common/AvSections/SupportPlanSe
 
 import { fillPortfolio } from "@/app/components/common/fillPortfolio";
 import rawData from "./data.json";
+import {
+  logoList,
+  videoRoomLogos,
+  audioDspLogos,
+  displayLogos,
+  controlSwitchingLogos,
+  certificationLogos as certs,
+} from "@/app/components/common/logos";
 
 const data = fillPortfolio(rawData);
+
+// Our Partners: card titles from data.json, each card's logos the full group from common/logos.ts
+const partnerGroups = {
+  "audio-dsp": audioDspLogos,
+  "displays-led": displayLogos,
+  control: controlSwitchingLogos,
+  "cameras-streaming": videoRoomLogos,
+};
+const partnersCategories: CategoryLogos[] = data.partnersCategories.map((cat) => ({
+  ...cat,
+  logos: logoList(partnerGroups[cat.id as keyof typeof partnerGroups]),
+}));
+const certTitle = "Certifications Held by Our Engineers";
+const certifications = Object.values(certs); // every certification in common/logos.ts, in its order
 
 const Index = () => (
   <>
@@ -33,7 +55,7 @@ const Index = () => (
       <RunOfShow data={data.runOfShowData as RunOfShowData} variant={"default"} subtitleClass="max-w-[56ch] lg:max-w-[40ch] 3xl:max-w-[56ch]" />
     </div>
     <EquipmentTabs data={data.equipmentData as TabsData} gridcount="4" variant={"defaultBorder"} subtitleClass="max-w-[42ch] lg:max-w-[40ch] 2xl:max-w-[49ch]" />
-    <AuthorisedPartners headerData={data.partnersHeader}   category={data.partnersCategories as CategoryLogos[]} variant={"default"} />
+    <AuthorisedPartners headerData={data.partnersHeader} category={partnersCategories} certTitle={certTitle} certifications={certifications} variant={"default"} />
      
      <IconCardGrid data={data.formatsData as IconGridData} gridcount={4} variant={"subtitle"} subtitleClass="max-w-[110ch]" />
     <ChallengesTable data={data.challengesData as ChallengesTableData} variant={"default"} subtitleClass="max-w-[40ch] lg:max-w-[52ch]" />

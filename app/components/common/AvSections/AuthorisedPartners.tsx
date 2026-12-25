@@ -3,6 +3,9 @@
 import SectionTag from "../../common/Heading/SectionTag";
 import HeadingTag from "../../common/Heading/HeadingTag";
 import Image from "next/image";
+import LogoSlider from "@/app/components/common/LogoSlider";
+import CertificationsStrip from "@/app/components/common/CertificationsStrip";
+import type { LogoItem as CertLogo } from "@/app/components/common/logos";
 
 interface BlogCard {
   tag: string;
@@ -43,12 +46,16 @@ interface BlogCardProps {
     description?: string;
     data: CertificateItem[];
   };
+  certTitle?: string; // opt-in: "Certifications Held by Our Engineers" strip (CertificationsStrip), with certifications
+  certifications?: CertLogo[];
 }
 
 export default function AuthorisedPartners({
   category,
   headerData,
   certificate,
+  certTitle,
+  certifications,
 }: BlogCardProps) {
   // if the count is odd, the last card spans the full row
   const isOdd = category.length % 2 === 1;
@@ -114,24 +121,23 @@ export default function AuthorisedPartners({
                 )}
               </div>
 
-              <div className="grid grid-cols-3 lg:grid-cols-6 gap-4 lg:gap-6 items-center justify-items-center lg:flex-1">
-                {certificate.data.map((item) => (
-                  <div
-                    key={item.id}
-                    className="w-full h-[72px] lg:h-[92px] flex items-center justify-center"
-                  >
-                    <Image
-                      src={item.src}
-                      alt={item.alt}
-                      width={218}
-                      height={92}
-                      className="w-auto h-full object-contain"
-                    />
-                  </div>
-                ))}
+              {/* The rotating logo strip "Trusted By" uses. Every badge sits in one fixed box, scaled to fit,
+                  so square and wide badges look the same size. */}
+              <div className="min-w-0 lg:flex-1">
+                <LogoSlider
+                  partnersData={certificate.data}
+                  slidecount={5}
+                  gridgap="gap-4 lg:gap-6"
+                  imgheight="h-[48px] w-[96px] max-w-full lg:h-[60px] lg:w-[120px] object-contain mx-auto"
+                />
               </div>
             </div>
           </>
+        )}
+
+        {/* Certifications Held by Our Engineers: the same strip as the meeting room page */}
+        {certTitle && certifications && certifications.length > 0 && (
+          <CertificationsStrip title={certTitle} certifications={certifications} />
         )}
       </div>
     </section>

@@ -1,14 +1,11 @@
 import type { Metadata } from "next";
 import Index from "@/app/components/BoardroomAvSolutions/Index";
-import rawData from "@/app/components/BoardroomAvSolutions/data.json";
+import { data } from "@/app/components/BoardroomAvSolutions/data";
 import { seo } from "@/app/components/BoardroomAvSolutions/seo";
 import { canonicalUrl } from "@/app/components/common/site";
 import { bannerShareImage } from "@/app/components/common/bannerShareImage";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
 import { withVisibleFaq } from "@/app/components/common/faqSchema";
-import { fillPortfolio } from "@/app/components/common/fillPortfolio";
-
-const data = fillPortfolio(rawData);
 
 // Share image: follows the banner by itself (mobile banner, its real size and type, the banner alt)
 export async function generateMetadata(): Promise<Metadata> {

@@ -20,8 +20,12 @@ import SupportPlanSection from "@/app/components/common/AvSections/SupportPlanSe
 
 import { fillPortfolio } from "@/app/components/common/fillPortfolio";
 import rawData from "./data.json";
+import { certificationLogos as certs } from "@/app/components/common/logos";
 
 const data = fillPortfolio(rawData);
+
+// Certified engineers: the title and description from data.json, the badges from common/logos.ts
+const certifications = Object.values(certs); // every certification in common/logos.ts, in its order
 
 const Index = () => (
   <>
@@ -32,7 +36,7 @@ const Index = () => (
       <RunOfShow data={data.runOfShowData as RunOfShowData} variant={"default"} subtitleClass="max-w-[56ch] lg:max-w-[40ch] 3xl:max-w-[56ch]" />
     </div>
     <EquipmentTabs data={data.equipmentData as TabsData} gridcount="4" variant={"defaultBorder"} subtitleClass="max-w-[42ch] lg:max-w-[40ch] 2xl:max-w-[49ch]" />
-    <AuthorisedPartners headerData={data.partnersHeader} certificate={data.certificateData} category={data.partnersCategories as CategoryLogos[]} variant={"default"} />
+    <AuthorisedPartners headerData={data.partnersHeader} certificate={{ ...data.certificateData, data: certifications.map((c) => ({ id: c.alt, src: c.logo, alt: c.alt })) }} category={data.partnersCategories as CategoryLogos[]} variant={"default"} />
     <JourneyTabs data={data.journeyData as JourneyTabsData} variant="default" subtitleClass=" lg:max-w-[40ch] 3xl:max-w-[53ch]"/>
      <IconCardGrid data={data.formatsData as IconGridData} gridcount={4} variant={"subtitle"} subtitleClass="max-w-[110ch]" />
     <ChallengesTable data={data.challengesData as ChallengesTableData} variant={"default"} subtitleClass="max-w-[56ch] lg:max-w-[67ch] max-w-[67ch]" />

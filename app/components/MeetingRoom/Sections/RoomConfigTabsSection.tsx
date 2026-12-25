@@ -44,6 +44,7 @@ export interface RoomConfigTabsData {
   ctaLink: string;
   ctaHideUrl?: boolean; // same-page "#…" target: a button instead of a link, so no address shows on hover
   footNote: string;
+  supportLabel?: string; // label above each scenario's support line (default "What the room should support")
 }
 
 interface RoomConfigTabsProps {
@@ -58,11 +59,13 @@ function RoomPanel({
   ctaText,
   ctaLink,
   ctaHideUrl = false,
+  supportLabel = "What the room should support",
 }: {
   room: RoomItem;
   ctaText: string;
   ctaLink: string;
   ctaHideUrl?: boolean;
+  supportLabel?: string;
 }) {
   return (
     <>
@@ -153,7 +156,7 @@ function RoomPanel({
             <p className="mt-3 text-18 text-paragraphlte lg:mt-4">{scenario.text}</p>
 
             <div className="mt-auto pt-4">
-              <p className="text-18 text-paragraph">What the room should support</p>
+              <p className="text-18 text-paragraph">{supportLabel}</p>
               <p className="mt-4 text-18 text-paragraphlte">
                 {scenario.support.includes("<a ") ? (
                   <span dangerouslySetInnerHTML={{ __html: scenario.support }} />
@@ -263,7 +266,7 @@ export default function RoomConfigTabsSection({
           tabIndex={0}
           className="hidden outline-none md:block"
         >
-          <RoomPanel room={room} ctaText={data.ctaText} ctaLink={data.ctaLink} ctaHideUrl={data.ctaHideUrl} />
+          <RoomPanel room={room} ctaText={data.ctaText} ctaLink={data.ctaLink} ctaHideUrl={data.ctaHideUrl} supportLabel={data.supportLabel} />
         </div>
 
         {/* ================= Mobile: accordion ================= */}
@@ -317,7 +320,7 @@ export default function RoomConfigTabsSection({
                     aria-labelledby={`rc-acc-btn-${item.id}`}
                     className="animate-in fade-in slide-in-from-top-2 pb-6 duration-300"
                   >
-                    <RoomPanel room={item} ctaText={data.ctaText} ctaLink={data.ctaLink} ctaHideUrl={data.ctaHideUrl} />
+                    <RoomPanel room={item} ctaText={data.ctaText} ctaLink={data.ctaLink} ctaHideUrl={data.ctaHideUrl} supportLabel={data.supportLabel} />
                   </div>
                 )}
               </div>

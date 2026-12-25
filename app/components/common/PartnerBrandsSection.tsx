@@ -1,6 +1,7 @@
 import Image from "next/image";
 import SectionTag from "@/app/components/common/SectionTag";
 import HeadingTag from "@/app/components/common/HeadingTag";
+import CertificationsStrip from "@/app/components/common/CertificationsStrip";
 
 export interface BrandLogo {
   logo: string;
@@ -91,25 +92,7 @@ export default function PartnerBrandsSection({ data }: PartnerBrandsProps) {
         </div>
 
         {/* Certifications */}
-        <div className="mt-10 border-t border-[#e5e5e5] pt-8 lg:mt-[66px] lg:pt-[66px]">
-          <h3 className="text-primary text-32 font-medium tracking-[-3%]">
-            {data.certTitle}
-          </h3>
-
-          <div className="mt-2 grid grid-cols-3 items-center gap-x-4 gap-y-8 sm:grid-cols-3 lg:mt-6 lg:grid-cols-6">
-            {data.certifications.map((cert, i) => (
-              <div key={i} className="flex h-18 items-center justify-center lg:h-[92px]">
-                <Image
-                  src={cert.logo}
-                  alt={cert.alt}
-                  width={140}
-                  height={80}
-                  className=" object-contain"
-                />
-              </div>
-            ))}
-          </div>
-        </div>
+        <CertificationsStrip title={data.certTitle} certifications={data.certifications} />
       </div>
     </section>
   );

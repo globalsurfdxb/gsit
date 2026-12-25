@@ -15,7 +15,8 @@ export interface ctatype {
   title?: string;
   description?: string;
   button: string;
-  background?: string; 
+  href?: string; // optional button target (Cta already uses it); without it the button has no target, as before
+  background?: string;
 }
 export interface cddata {
  tag: string; heading: string; highlightLast: number; subhead?: string;

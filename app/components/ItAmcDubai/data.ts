@@ -1,5 +1,6 @@
 import { portfolioFormatted } from "@/app/components/common/data";
 import { portfolioData, contactData } from "../common/data";
+import { itAmcClientLogos } from "../common/logos";
 import type { CallbackFormData } from "../common/Banner/FooterCtaWithForm";
 
 export interface ComparisonRow {
@@ -776,27 +777,9 @@ export const pricingData = [
     ],
   },
 ];
-export const TrustedbyData = [
-  { src: "/assets/images/itamc/partner1.svg", alt: "Tiger Group" },
-  { src: "/assets/images/itamc/partner2.svg", alt: "Geely" },
-  { src: "/assets/images/itamc/partner3.svg", alt: "Alef Education" },
-  { src: "/assets/images/itamc/partner4.svg", alt: "noon Minutes" },
-  { src: "/assets/images/itamc/partner5.svg", alt: "Marriott International" },
-  {
-    src: "/assets/images/itamc/partner6.svg",
-    alt: "Tasleeh Facilities Management",
-  },
-  { src: "/assets/images/itamc/partner7.svg", alt: "SEW Eurodrive" },
-  { src: "/assets/images/itamc/partner8.svg", alt: "Innovo" },
-  { src: "/assets/images/itamc/partner9.svg", alt: "Al-Futtaim" },
-  { src: "/assets/images/itamc/partner10.svg", alt: "Dubai Petroleum" },
-  { src: "/assets/images/itamc/partner11.svg", alt: "Seara" },
-  { src: "/assets/images/itamc/partner12.svg", alt: "Zajel" },
-  { src: "/assets/images/itamc/partner14.svg", alt: "SAIC" },
-  { src: "/assets/images/itamc/partner15.svg", alt: "ICBC" },
-  { src: "/assets/images/itamc/partner16.svg", alt: "Dubai Holding" },
-  { src: "/assets/images/itamc/tavira.svg", alt: "Tavira" },
-];
+// "Trusted by" strip: every IT AMC client logo, in order (the Cloud PBX page imports it too).
+// The logos and their alt text live in common/logos.ts.
+export const TrustedbyData = Object.values(itAmcClientLogos);
 export const costScopeData = {
   title: "Why your final cost is scoped",
   description:

@@ -1,4 +1,11 @@
  import { portfolioData, contactData } from "../common/data";
+import {
+  videoRoomLogos,
+  audioDspLogos,
+  displayLogos,
+  controlSwitchingLogos,
+  certificationLogos as certs,
+} from "../common/logos";
 
 export const bannerData = {
   tag: "Meeting Room Solutions Dubai, UAE · Since 2013 ",
@@ -16,15 +23,23 @@ export const bannerData = {
   points: [
     { value: `${portfolioData.years}+ Years`, desc: "Deploying AV in UAE" },
     { value: "One Touch", desc: "Instant Meeting Join" },
-    { value: "Any Room Size", desc: "From Huddle to Boardroom" },
-    { value: "Fully Certified", desc: "Teams, Zoom & Webex Hardware" },
+    { value: "Any Room Size", desc: "Huddle Spaces to Training Rooms" },
+    { value: "Certified", desc: "Teams, Zoom & Webex Hardware" },
   ],
   buttons: [
     {
-      text: "Book a meeting room audit",
+      text: "See what we offer",
       icon: "/assets/images/icons/fullarrow.svg",
       bgButton: "bg-primary",
       dark: true,
+      href: "#what-we-offer", // the What We Offer section
+      hideUrl: true,
+    },
+    {
+      text: "Get a consultation",
+      icon: "/assets/images/icons/fullarrow.svg",
+      bgButton: "bg-white",
+      dark: false,
       href: "#consultation", // the Book a Room Consultation form section
       hideUrl: true,
     },
@@ -51,15 +66,15 @@ export const rightFitData = {
       "pattern": false
     },
     {
-      titleLine1: "Platform",
-      titleLine2: "Convenience, Built In",
-      "description": "One-touch joining for Microsoft Teams, Zoom, and other enterprise platforms.",
+      titleLine1: "One-Touch Access",
+      titleLine2: "to Your Meeting Platforms",
+      "description": "Join Microsoft Teams, Zoom and other business meetings directly from the room controls.",
       "featured": true,
       "pattern": true
     },
     {
       titleLine1: "Clear Sharing",
-      titleLine2: "and Participation",
+      titleLine2: "& Participation",
       "description": "Simple presentation sharing and room-wide audio and video coverage keep in-room and remote participants involved.",
       "featured": false,
       "pattern": false
@@ -73,7 +88,7 @@ export const rightFitData = {
     },
     {
       titleLine1: "Clear Ownership",
-      titleLine2: "and Support",
+      titleLine2: "& Support",
       "description": "One accountable partner for design, installation, configuration, commissioning and ongoing support.",
       "featured": false,
       "pattern": true
@@ -91,16 +106,17 @@ export const roomConfigTabsData = {
   tag: "Room Configurations", // update, header copy wasn't in the PHP you sent
   heading: "Solutions Sized for \n Every Meeting Environment",
   highlightLast: 3,
-  subhead: "GS IT designs smart meeting room solutions based on room dimensions, participant numbers, and how the space is actually used, whether it's a daily standup or a boardroom presentation.",
-  ctaText: "Get a tailored room proposal",
+  subhead: "GS IT designs smart meeting room solutions based on room dimensions, participant numbers and how the space is actually used, whether it's a daily stand-up or a boardroom presentation.",
+  ctaText: "Get a customized room proposal",
   ctaLink: "#consultation", // the Book a Room Consultation form section
   ctaHideUrl: true,
   footNote:
     "One room can support several of these activities. We plan the equipment around the way your team actually uses the space.",
+  supportLabel: "What the room should support:",
   rooms: [
     {
       id: "huddle",
-      tab: "Huddle room",
+      tab: "Huddle Room",
       people: "2–4 people",
       label: "Huddle room, 2–4 people",
       title: ["A focused space", "for quick conversations."],
@@ -110,26 +126,25 @@ export const roomConfigTabsData = {
       image: "/assets/images/meetingroom/huddle-1.jpeg",
       imageAlt: "Huddle room setup with video conferencing display and integrated audio",
       features: [
-        { icon: "/assets/images/icons/userroundgroup.svg", title: "Make room for people", text: "Keep the table clear and equipment compact." },
-        { icon: "Laptop", title: "Include remote colleagues", text: "Frame seats close to the screen and capture quiet voices." },
-        { icon: "MonitorUp", title: "Start without a setup routine", text: "Give occasional users a simple way to connect." },
+        { icon: "/assets/images/icons/userroundgroup.svg", title: "Make Room for People", text: "Keep the table clear and equipment compact." },
+        { icon: "Laptop", title: "Include Remote Colleagues", text: "Frame seats close to the screen and capture quiet voices." },
+        { icon: "MonitorUp", title: "Start Without a Setup Routine", text: "Give occasional users a simple way to connect." },
       ],
       usedTitle: "Small groups. Focused conversations.",
-      usedText:
-        "A compact space for two to four people to catch up, speak privately or bring a remote colleague into the discussion.",
+      usedText: "",
       scenarios: [
         {
-          title: "Quick team catch-ups",
+          title: "Quick Team Catch-Ups",
           text: "A few colleagues step away from their desks to share progress, resolve a blocker and agree on the next action.",
           support: "A shared screen for updates and a simple way to bring a remote teammate into the conversation.",
         },
         {
-          title: "Interviews & one-to-one meetings",
+          title: "Interviews & One-to-One Meetings",
           text: "An interviewer and hiring manager meet a remote candidate, or a manager holds a focused check-in with a colleague.",
           support: "Close-range camera framing and clear speech so the conversation feels personal.",
         },
         {
-          title: "Short client & partner calls",
+          title: "Short Client & Partner Calls",
           text: "Two or three team members join a customer call to clarify a requirement or answer a question together.",
           support: "A compact camera and audio setup that includes everyone, with laptop sharing when needed.",
         },
@@ -142,32 +157,32 @@ export const roomConfigTabsData = {
       label: "Small meeting room, 5–8 people",
       title: ["Everyday meetings,", "with everyone involved."],
       description:
-        "A room for five to eight people to share updates, meet customers and work through ideas together.",
+        "Share updates, meet customers and work through ideas in a room that supports daily collaboration.",
       idealFor: "Team meetings, project reviews, client discussions",
       image: "/assets/images/meetingroom/small-meeting.png",
       imageAlt: "Small meeting room with conference table and wall-mounted display",
       features: [
-        { icon: "Volume2", title: "Hear the whole table", text: "Make voices clear at both the near and far seats." },
-        { icon: "Cable", title: "Welcome guests easily", text: "Support the way staff and visiting presenters connect." },
-        { icon: "/assets/images/icons/dooelock.svg", title: "Keep the room simple", text: "Make calls, presentations and sharing easy to control." },
+        { icon: "Volume2", title: "Hear the Whole Table", text: "Make voices clear at both the near and far seats." },
+        { icon: "Cable", title: "Welcome Guests Easily", text: "Support the way staff and visiting presenters connect." },
+        { icon: "/assets/images/icons/dooelock.svg", title: "Keep the Room Simple", text: "Make calls, presentations and sharing easy to control." },
       ],
       usedTitle: "Teams, clients and ideas. Around one table.",
       usedText: "",
       scenarios: [
         {
-          title: "Daily team meetings",
+          title: "Daily Team Meetings",
           text: "The team gathers around the table to review priorities, share project updates and agree on next steps, with remote colleagues joining the call.",
           support: "Camera and microphone coverage for the full table, with straightforward joining and screen sharing.",
         },
         {
-          title: "Client & partner discussions",
+          title: "Client & Partner Discussions",
           text: "Sales, account and delivery teams walk a customer through a proposal or demonstration, whether the guest is in the room or online.",
           support: "Readable presentations, clear two-way conversation and a tested connection for visiting presenters.",
         },
         {
-          title: "Brainstorming & project reviews",
+          title: "Brainstorming & Project Reviews",
           text: "A small project team shares designs, compares ideas and works through feedback on the same screen.",
-          support: "Easy content sharing, with an <a href='/interactive-display-solutions' class='font-medium no-underline text-primary transition-colors duration-200 hover:text-[#4578FF]'>interactive display</a> and saved whiteboard notes when annotation is part of the work.",
+          support: "Easy content sharing, with an interactive display and saved whiteboard notes when annotation is part of the work.",
         },
       ],
     },
@@ -178,30 +193,30 @@ export const roomConfigTabsData = {
       label: "Medium conference room, 9–12 people",
       title: ["Bring teams, locations", "and ideas together."],
       description:
-        "A room for nine to twelve people to review work across departments, present to stakeholders and run collaborative sessions.",
+        "Departments can review work, present to stakeholders and run collaborative sessions with remote teams.",
       idealFor: "Department meetings, hybrid workshops, presentations",
       image: "/assets/images/meetingroom/medium.png",
       imageAlt: "Medium conference room with integrated meeting room technology",
       features: [
-        { icon: "Armchair", title: "Reach every seat", text: "Plan microphone coverage for a longer table." },
-        { icon: "/assets/images/icons/scale.svg", title: "Keep faces and content visible", text: "Balance camera framing with presentation sightlines." },
-        { icon: "Handshake", title: "Make handovers easy", text: "Let different presenters share without interrupting the meeting." },
+        { icon: "Armchair", title: "Reach Every Seat", text: "Plan microphone coverage for a longer table." },
+        { icon: "/assets/images/icons/scale.svg", title: "Keep Faces & Content Visible", text: "Balance camera framing with presentation sightlines." },
+        { icon: "Handshake", title: "Make Handovers Easy", text: "Let different presenters share without interrupting the meeting." },
       ],
       usedTitle: "Longer tables. Wider conversations.",
       usedText: "",
       scenarios: [
         {
-          title: "Department & cross-office meetings",
+          title: "Department & Cross-Office Meetings",
           text: "A department meets colleagues from another office to review performance, coordinate work and make decisions together.",
           support: "Clear voices along the longer table and camera views that include the far seats.",
         },
         {
-          title: "Customer presentations & reviews",
+          title: "Customer Presentations & Reviews",
           text: "Several stakeholders review a proposal, project milestone or demonstration while remote customers ask questions and contribute feedback.",
           support: "Content visible from every seat, clear presenter audio and a simple way to switch between presenters.",
         },
         {
-          title: "Workshops & design discussions",
+          title: "Workshops & Design Discussions",
           text: "People from different teams map a process, review requirements or develop a plan together, including colleagues joining remotely.",
           support: "Shared content and optional digital whiteboarding, with separate views of participants and working material where useful.",
         },
@@ -209,35 +224,35 @@ export const roomConfigTabsData = {
     },
     {
       id: "large",
-      tab: "Large/Boardroom",
+      tab: "Large Room / Boardroom",
       people: "13–20 people",
       label: "Large room / boardroom, 13–20 people",
       title: ["A space for decisions that", "shape the business."],
       description:
-        "A boardroom for thirteen to twenty people, built for leadership discussions, formal reviews and meetings across locations.",
+        "Leadership discussions, formal reviews and cross-location meetings need clear sound, visible content and simple control.",
       idealFor: "Board meetings, leadership reviews, executive presentations",
       image: "/assets/images/meetingroom/large.png",
       imageAlt: "Large boardroom with a U-shaped conference table, ceiling microphones and a presentation display",
       features: [
-        { icon: "Volume2", title: "Give every voice equal presence", text: "Cover long tables and quieter speakers consistently." },
-        { icon: "MonitorCheck", title: "Make remote attendance natural", text: "Plan camera views for the table, speaker and presentation." },
-        { icon: "TvMinimal", title: "Keep the controls familiar", text: "Coordinate a complex room through a simple interface." },
+        { icon: "Volume2", title: "Give Every Voice Equal Presence", text: "Cover long tables and quieter speakers consistently." },
+        { icon: "MonitorCheck", title: "Make Remote Attendance Natural", text: "Plan camera views for the table, speaker and presentation." },
+        { icon: "TvMinimal", title: "Keep the Controls Familiar", text: "Coordinate a complex room through a simple interface." },
       ],
       usedTitle: "Big decisions. Every voice heard.",
       usedText: "",
       scenarios: [
         {
-          title: "Board & leadership meetings",
+          title: "Board & Leadership Meetings",
           text: "Directors and senior leaders review results, discuss strategy and make decisions, with some attendees joining from another location.",
           support: "Consistent voice coverage across the long table, useful camera views and simple meeting controls.",
         },
         {
-          title: "Strategic client & partner meetings",
+          title: "Strategic Client & Partner Meetings",
           text: "Senior teams host customers or partners for proposals, negotiations and detailed business reviews involving multiple presenters.",
           support: "Clear presentation sightlines and a tested guest connection to the room's displays, cameras and audio.",
         },
         {
-          title: "Cross-office business reviews",
+          title: "Cross-Office Business Reviews",
           text: "Regional teams present updates to leadership, compare performance and discuss priorities with colleagues across several offices.",
           support: "A clear view of both people and presentations, with camera coverage planned for speakers around the room.",
         },
@@ -255,25 +270,25 @@ export const roomConfigTabsData = {
       image: "/assets/images/meetingroom/training-room.png",
       imageAlt: "Training room with classroom-style tables, a wall display, ceiling microphones and cameras",
       features: [
-        { icon: "AudioLines", title: "Reach the back of the room", text: "Keep speech clear and content readable for the full audience." },
-        { icon: "Blend", title: "Connect presenters and participants", text: "Support questions as well as the presentation." },
-        { icon: "LayoutDashboard", title: "Adapt when the room changes", text: "Plan for training, events or divided-room use." },
+        { icon: "AudioLines", title: "Reach the Back of the Room", text: "Keep speech clear and content readable for the full audience." },
+        { icon: "Blend", title: "Connect Presenters & Participants", text: "Support questions as well as the presentation." },
+        { icon: "LayoutDashboard", title: "Adapt When the Room Changes", text: "Plan for training, events or divided-room use." },
       ],
       usedTitle: "Large audiences. Changing layouts.",
       usedText: "",
       scenarios: [
         {
-          title: "Training & instructor-led sessions",
+          title: "Training & Instructor-Led Sessions",
           text: "An instructor delivers a workshop while attendees follow demonstrations, ask questions and join from other locations when required.",
           support: "Readable content to the back of the room, presenter coverage and microphones for participant questions.",
         },
         {
-          title: "Town halls & company presentations",
+          title: "Town Halls & Company Presentations",
           text: "Leadership addresses a large audience, shares company updates and takes questions from employees in the room and online.",
           support: "Distributed sound, screens with suitable sightlines and camera views for the presenter and audience.",
         },
         {
-          title: "Combined & divided-room sessions",
+          title: "Combined & Divided-Room Sessions",
           text: "Two groups meet separately in partitioned rooms, then the space opens up for a larger joint session.",
           support: "Separate AV zones and agreed control presets, tested for each combined and divided configuration.",
         },
@@ -284,133 +299,41 @@ export const roomConfigTabsData = {
 
 
 export const partnerBrandsData = {
-  tag: "Authorized Partners",
+  tag: "Our Partners",
   heading: "Hardware Backed by\nDirect Manufacturer Partnerships",
   highlightLast: 3,
   aside: {
     logo: "/assets/images/meetingroom/gsav.svg",
     logoAlt: "GS.AV",
-    text: "We choose equipment for the room, not the other way round. Crestron, QSC and Yealink are brands we're authorized dealers for.",
+    text: "Working directly with manufacturers helps us recommend equipment that suits the room and support it throughout its service life.",
   },
   groups: [
     {
-      title: "Video & room systems",
-      logos: [ {
-        logo:"/assets/images/meetingroom/vr/vr1.svg",
-        alt:"Yealink",},
-        {
-        logo:"/assets/images/meetingroom/vr/vr2.svg",
-        alt:"Logitech",},
-        {
-        logo:"/assets/images/meetingroom/vr/vr3.svg",
-        alt:"Poly",},
-        {
-        logo:"/assets/images/meetingroom/vr/vr4.svg",
-        alt:"Barco",},
-        {
-        logo:"/assets/images/meetingroom/vr/vr5.svg",
-        alt:"Cisco",},
-        {
-        logo:"/assets/images/meetingroom/vr/vr10.svg",
-        alt:"Huddly",},
-        {
-        logo:"/assets/images/meetingroom/vr/vr7.svg",
-        alt:"AVer",},
-        {
-        logo:"/assets/images/meetingroom/vr/vr8.svg",
-        alt:"Jabra",},
-      ],
+      title: "Video & Room Systems",
+      logos: Object.values(videoRoomLogos),
     },
     {
       title: "Audio & DSP",
-      logos: [
-        {
-        logo:"/assets/images/meetingroom/ad/ad1.svg",
-        alt:"QSC",},
-        {
-        logo:"/assets/images/meetingroom/ad/ad2.svg",
-        alt:"Shure",},
-        {
-        logo:"/assets/images/meetingroom/ad/ad3.svg",
-        alt:"Sennheiser",},
-        {
-        logo:"/assets/images/meetingroom/ad/ad4.svg",
-        alt:"ClearOne",},
-        {
-        logo:"/assets/images/meetingroom/ad/ad5.svg",
-        alt:"Biamp",},
-        {
-        logo:"/assets/images/meetingroom/ad/ad6.svg",
-        alt:"Yamaha",},
-        {
-        logo:"/assets/images/meetingroom/ad/ad7.svg",
-        alt:"JBL by Harman",},
-
-      ],
+      logos: Object.values(audioDspLogos),
     },
     {
       title: "Displays",
-      logos: [
-        {
-        logo:"/assets/images/meetingroom/display/display1.svg",
-        alt:"Clevertouch",},
-        {
-        logo:"/assets/images/meetingroom/display/display2.svg",
-        alt:"OneScreen",},
-        {
-        logo:"/assets/images/meetingroom/display/display3.svg",
-        alt:"MAXHUB",},
-        {
-        logo:"/assets/images/meetingroom/display/display4.svg",
-        alt:"Samsung",},
-        {
-        logo:"/assets/images/meetingroom/display/display5.svg",
-        alt:"LG",},
-        {
-        logo:"/assets/images/meetingroom/display/display6.svg",
-        alt:"Sony",},
-        {
-        logo:"/assets/images/meetingroom/display/display7.svg",
-        alt:"Sharp NEC",},
-      ],
+      logos: Object.values(displayLogos),
     },
     {
-      title: "Control systems",
-      logos: [
-        {
-        logo:"/assets/images/meetingroom/cs/cs01.svg",
-        alt:"Crestron",},
-        {
-        logo:"/assets/images/meetingroom/cs/cs2.svg",
-        alt:"Q-SYS",},
-        {
-        logo:"/assets/images/meetingroom/cs/cs3.svg",
-        alt:"Extron",},
-        {
-        logo:"/assets/images/meetingroom/cs/cs4.svg",
-        alt:"AMX",},
-        {
-        logo:"/assets/images/meetingroom/cs/cs.svg",
-        alt:"Kramer",},
-      ],
+      title: "Control Systems",
+      logos: Object.values(controlSwitchingLogos),
     },
   ],
-  certTitle: "AV certifications held by our engineers",
-  certifications: [
-    { logo: "/assets/images/meetingroom/av/av1.svg", alt: "Crestron Certified Programmer" },
-    { logo: "/assets/images/meetingroom/av/av2.svg", alt: "Q-SYS Certified" },
-    { logo: "/assets/images/meetingroom/av/av3.svg", alt: "Yealink Pro Audio Technician" },
-    { logo: "/assets/images/meetingroom/av/av4.svg", alt: "Microsoft Certified Professional" },
-    { logo: "/assets/images/meetingroom/av/av5.svg", alt: "Extron Certified AV Associate" },
-    { logo: "/assets/images/meetingroom/av/av6.svg", alt: "Cisco Certified" },
-  ],
+  certTitle: "Certifications Held by Our Engineers",
+  certifications: Object.values(certs), // every certification in common/logos.ts, in its order
 };
 export const roomWalkthroughData = {
   tag: "Room Walkthrough",
   heading: "Step-by-Step:\nThe Modern Meeting Room Experience",
   highlightLast: 5,
   subhead:
-    "Experience a modern meeting room setup and see how technology works at every stage.",
+    "See how meeting room technology supports people before, during and after a call.",
   image: "/assets/images/meetingroom/roomw.jpeg",
   imageAlt:
     "Isometric illustration of a meeting room with a long table, dual wall displays, a whiteboard and a table control panel",
@@ -418,14 +341,14 @@ export const roomWalkthroughData = {
     {
       label: "Outside the door",
       title: "Availability before entry",
-      text: "A scheduling panel shows live availability while corridor screens run from the same media platform.",
+      text: "A scheduling panel at the door shows live availability before anyone enters.",
       tags: ["Meeting Room Scheduler"],
       x: 13, y: 58,
     },
     {
       label: "Walk in",
-      title: "The room wakes on arrival",
-      text: "Sensors register arrival and bring lighting, temperature, and blinds to the state the room holds.",
+      title: "The room responds on arrival",
+      text: "Sensors detect arrival and adjust lighting, temperature and blinds to preset levels.",
       tags: ["Occupancy Sensors", "Lighting Control", "HVAC"],
       x: 74, y: 74,
     },
@@ -446,8 +369,8 @@ export const roomWalkthroughData = {
     {
       label: "Around the room",
       title: "Voice pickup and camera views",
-      text: "Beamforming mics and ceiling speakers deliver clear audio; smart cameras frame all members.",
-      tags: ["Beamforming Mic Arrays", "Ceiling Speakers", "Multi-Camera Setup"],
+      text: "Beamforming microphones and ceiling speakers deliver clear audio; smart cameras frame all members.",
+      tags: ["Beamforming Microphone Arrays", "Ceiling Speakers", "Multi-Camera Setup"],
       x: 42.4, y: 61.5,
     },
     {
@@ -458,7 +381,7 @@ export const roomWalkthroughData = {
       x: 66, y: 24,
     },
     {
-      label: "Behind the rack",
+      label: "In the rack",
       title: "Processing and signal transport",
       text: "Processing and transport equipment stays out of sight while holding the whole room together.",
       tags: ["Digital Signal Processor", "AVoIP Distribution", "Network & AV Security"],
@@ -470,47 +393,47 @@ export const capabilitiesData = {
   tag: "capabilities & outcomes", // update
   heading: "What a Connected  \n Meeting Room Delivers", // update
   highlightLast: 3,
-  subhead: "Meeting room problems have a cost most organizations undercount. These are the capabilities GS IT builds into every installation, and what each one changes for your teams.", // update
+  subhead: "Reliable room technology reduces delays, improves participation and makes meeting spaces easier to manage.",
 items: [
   {
     icon: "Hand",
-    title: "One-touch meeting join",
+    title: "One-Touch Meeting Join",
     text: "Join Teams, Zoom, Webex or Google Meet from the room controller, without plugging in a laptop.",
-    outcome: "Meetings start on schedule, not five minutes late.",
+    outcome: "Less setup time for hosts and guests before scheduled calls.",
   },
   {
     icon: "CalendarSearch",
-    title: "Calendar-synced scheduling",
-    text: "Door panels sync with <a href='/microsoft-365' class='font-medium no-underline text-primary transition-colors duration-200 hover:text-[#4578FF]'>Microsoft 365</a> or Google Workspace, and occupancy sensors release no-show bookings.",
+    title: "Calendar-Synced Scheduling",
+    text: "Door panels sync with <a href='/microsoft-365' class='font-medium no-underline text-primary transition-colors duration-200 hover:text-[#4578FF]'>Microsoft 365</a> or Google Workspace, and occupancy sensors can release no-show bookings.",
     outcome: "No double bookings, and real data on how rooms are used.",
   },
   {
     icon: "Video",
-    title: "Hybrid-ready audio and cameras",
+    title: "Hybrid-Ready Audio & Cameras",
     text: "Beamforming microphones, echo cancellation and camera framing tuned to the room and its seating.",
     outcome: "Remote attendees hear and see everyone in the room.",
   },
   {
     icon: "Cast",
-    title: "Wireless sharing and BYOD",
-    text: "<a href='/wireless-presentation' class='font-medium no-underline text-primary transition-colors duration-200 hover:text-[#4578FF]'>Share a screen without cables or apps</a>, or run the call from your own laptop on the room's camera and mics.",
+    title: "Wireless Sharing & BYOD",
+    text: "<a href='/wireless-presentation' class='font-medium no-underline text-primary transition-colors duration-200 hover:text-[#4578FF]'>Share a screen without cables or apps</a>, or run the call from your own laptop on the room's camera and microphones.",
     outcome: "Presenters switch in seconds, with no cable hunt.",
   },
   {
     icon: "PictureInPicture2",
-    title: "Interactive displays",
+    title: "Interactive Displays",
     text: "Annotate on the panel and save the session notes before the meeting ends.",
-    outcome: "Workshop output is captured, not photographed off a whiteboard.",
+    outcome: "Workshop notes are saved and ready to share with the whole team.",
   },
   {
     icon: "AlignHorizontalSpaceAround",
-    title: "Centralized control and management",
+    title: "Centralized Control & Management",
     text: "One touch panel runs displays, cameras, audio, lighting and climate, with rooms managed remotely.",
     outcome: "Fewer support calls and one familiar interface in every room.",
   },
 ],
 platformStrip: {
-  title: "Certified for the platforms your teams already use",
+  title: "Works With the Platforms Your Teams Already Use",
   platforms: [
     { logo: "/assets/images/meetingroom/teams.svg", name: "Microsoft Teams" }, // update paths
     { logo: "/assets/images/meetingroom/zoom.svg", name: "Zoom" },
@@ -520,34 +443,35 @@ platformStrip: {
 },
 };
 export const problemSolutionData = {
-  tag: "Common Meeting Room Problems & Our Solutions",
-  heading: "Why Meeting\nRooms Let Teams Down",
+  tag: "Common Problems",
+  heading: "Why Meeting Rooms\nLet Your Teams Down",
   highlightLast: 4,
   subhead:
-    "Booking conflicts, slow starts and unclear audio can interrupt a meeting even when the equipment is working. We look at the whole room to identify the cause and put the right solution in place.",
+    "Booking conflicts, slow starts and unclear audio can interrupt a meeting even when the equipment is working. We look at the whole room to identify the cause and recommend the right solution.",
   footer:
     "Our work goes beyond supplying devices. We bring room design, system integration, control programming and ongoing support together to address the cause of each problem.",
+  solutionLabel: "Our Solution",
   items: [
     {
       problem: "Double bookings",
       issue:
         "No booking panel at the door, or a panel that isn’t linked to the room calendar, leaves teams unsure who has booked the space.",
       solution:
-        "We connect a room booking panel to your Microsoft 365 or Google Workspace calendar, so people can check availability at the door and bookings stay in sync.",
+        "A room booking panel linked to your calendar shows availability at the door and keeps bookings in sync, giving teams one reliable record of who has reserved the space.",
     },
     {
       problem: "Slow meeting starts",
       issue:
         "Calls wait while someone finds a cable, signs in or works out which remote to use.",
       solution:
-        "One-touch join starts scheduled Teams, Zoom or Webex calls from the table, and a tested wired or wireless connection lets laptops and guests share content straight away.",
+        "Scheduled Teams, Zoom or Webex calls start from a single table control, and tested wired or wireless connections let laptop users and guests share content immediately.",
     },
     {
       problem: "Echo on calls",
       issue:
         "The room’s microphones pick up its own speakers, hard surfaces bounce sound around, or two laptops join the call with their audio on.",
       solution:
-        "We plan microphone and speaker placement, tune echo cancellation, check whether the room needs acoustic treatment, and show users how to avoid duplicate audio connections.",
+        "Microphone and speaker placement, echo cancellation and acoustic treatment are reviewed together, and users learn how to avoid duplicate audio connections.",
     },
     {
       problem: "Remote attendees can’t hear everyone",
@@ -562,8 +486,8 @@ export const problemSolutionData = {
 
 export const offersData = {
   tag: "WHAT WE OFFER",
-  heading: "Meeting Room \n Solutions & Services We Provide",
-  highlightLast: 5,
+  heading: "Meeting Room Solutions & \n Services We Provide",
+  highlightLast: 3,
   subhead: "Each service is available as a standalone engagement or as part of a fully integrated meeting room setup. GS IT handles supply, installation, configuration, and ongoing support of smart conference room solutions from a single point of contact.",
  description: "",
   cardsitem: [
@@ -572,7 +496,7 @@ export const offersData = {
       alt: "Colleagues on a video conference shown on a wall display in a meeting room",
       titleLine1: "Video",
       titleLine2: "Conferencing Systems",
-      description: "Teams, Zoom, and Webex-certified hardware with PTZ cameras and integrated audio.",
+      description: "Teams, Zoom and Webex-certified hardware with PTZ cameras and integrated audio.",
       highlighted: false,
       url: "/video-conferencing-solutions",
 
@@ -582,7 +506,7 @@ export const offersData = {
       alt: "Presenter annotating on a wall-mounted interactive display",
       titleLine1: "Interactive",
       titleLine2: "Display Solutions",
-      description: "Touch-enabled panels for live annotation, collaboration, and wireless content sharing.",
+      description: "Touch-enabled panels for live annotation, collaboration and wireless content sharing.",
       highlighted: false,
       url: "/interactive-display-solutions",
 
@@ -590,8 +514,8 @@ export const offersData = {
     {
       image: "/assets/images/meetingroom/mr3.jpeg",
       alt: "Room scheduling panel mounted beside a meeting room door",
-      titleLine1: "Meeting",
-      titleLine2: "Room Schedulers",
+      titleLine1: "Meeting Room",
+      titleLine2: "Schedulers",
       description: "Door panels synced with Microsoft 365 or Google Workspace showing live availability.",
       highlighted: false,
       url: "/room-booking-scheduling-solutions-dubai",
@@ -602,7 +526,7 @@ export const offersData = {
       alt: "Wireless presentation dongle plugged into a laptop",
       titleLine1: "Wireless",
       titleLine2: "Presentation Systems",
-      description: "Cable-free screen sharing from any device, no app needed, on a segmented network.",
+      description: "Cable-free screen sharing for laptops and mobile devices on a segmented network.",
       highlighted: false,
       url: "/wireless-presentation",
 
@@ -632,7 +556,7 @@ export const offersData = {
       alt: "Audio mixing console and studio monitors in a sound control room",
       titleLine1: "Professional Audio",
       titleLine2: "Systems",
-      description: "Ceiling and table mic arrays with acoustic DSP tuned to room geometry and seating.",
+      description: "Microphones, speakers and DSP tuned to room geometry and seating for clearer sound.",
       highlighted: false,
       url: "/professional-audio-pa-systems",
 
@@ -642,7 +566,7 @@ export const offersData = {
       alt: "Boardroom with a touch-panel room controller on the table and two wall displays",
       titleLine1: "Meeting Room",
       titleLine2: "Automation Solutions",
-      description: "Centralized touch interfaces managing displays, audio, video, lighting, and climate.",
+      description: "Centralized touch interfaces managing displays, audio, video, lighting and climate.",
       highlighted: false,
       url: "/av-control-room-automation",
 
@@ -668,36 +592,36 @@ export const faqHeaderData = {
   {
     question: "Our organization runs Microsoft Teams. Does it matter whether the hardware we choose is Teams-certified?",
     answer:
-      "It matters considerably. MTR-certified conference room equipment unlocks one-touch calendar join, device management through the Teams Admin Center, and consistent call behavior. Uncertified meeting room systems often work initially but introduce inconsistencies over time that support teams cannot resolve remotely.",
+      "Yes, certification affects both daily use and support. Conference room equipment certified for Microsoft Teams Rooms provides one-touch calendar join, device management through the Teams Admin Center and consistent call behavior. Uncertified meeting room systems may work initially but can be harder to update and troubleshoot.",
   },
   {
     question: "What is the practical difference between a video bar and a complete conference room equipment setup?",
     answer:
-      "A video bar is an integrated unit combining camera, speaker, and microphone in one device, well-suited to rooms up to approximately eight seats. Larger rooms require separate PTZ cameras and dedicated ceiling or tabletop microphone arrays to achieve adequate coverage for all participants in the space.",
+      "A video bar is an integrated unit combining camera, speaker and microphone in one device, well-suited to rooms up to approximately eight seats. Larger rooms require separate PTZ cameras and dedicated ceiling or tabletop microphone arrays to achieve adequate coverage for all participants in the space.",
     links: [{ text: "PTZ cameras", href: "/video-conferencing-solutions" }],
   },
   {
     question: "How does GS IT handle cabling in an occupied office without disrupting staff?",
     answer:
-      "Our engineers survey the room before any work starts and plan cabling routes that minimize disruption to existing finishes and adjacent spaces. Our technicians handle structured cabling, conduit, and any wall or ceiling penetrations and complete the conference room installation on the agreed schedule.",
+      "We survey the room before installation and plan cabling routes that minimize disruption to finishes and adjacent spaces. The scope includes structured cabling, conduit and any wall or ceiling penetrations. The conference room installation follows a schedule agreed with your office team.",
     links: [{ text: "structured cabling", href: "/structured-cabling-company" }],
   },
   {
     question: "Can the room scheduler panel work with Google Workspace instead of Microsoft Exchange?",
     answer:
-      "Yes. Scheduler panels from the brands we supply are compatible with Google Workspace, Microsoft 365, and Exchange on premises. Configuration is handled during commissioning and once set up, the panel requires no ongoing management from your IT team.",
+      "Yes. Scheduler panels from the brands we supply are compatible with Google Workspace, Microsoft 365 and Exchange on premises. We connect the calendars during commissioning, and later updates can be handled under an AV maintenance contract.",
     links: [{ text: "Scheduler panels", href: "/room-booking-scheduling-solutions-dubai" }],
   },
   {
     question: "A critical board meeting is scheduled. What happens if hardware fails that morning?",
     answer:
-      "Clients on an AMC contract receive priority on-site response. GS IT engineers are Dubai-based, so same-day or next-business-morning attendance is the standard for critical failures. Quarterly preventive maintenance visits under AMC also reduce the likelihood of faults occurring close to high-priority events.",
+      "For clients on an AMC contract, remote engineers respond within 10 minutes during the agreed support hours. When the whole AV system is down, the on-site attendance target is 4 hours during business hours. Preventive maintenance visits, scheduled according to your AMC plan, also reduce the likelihood of critical failures close to an important meeting.",
     links: [{ text: "AMC contract", href: "/av-annual-maintenance-contract" }],
   },
   {
     question: "Should I go with an interactive display or a standard screen?",
     answer:
-      "If the room is used for whiteboarding, training, or multi-presenter sessions, go with interactive conference room display solutions. If it's purely for video calls and content viewing, a standard commercial display is sharper and cheaper. We'll tell you which fits based on how the room actually runs.",
+      "An interactive display suits rooms used for whiteboarding, training or multi-presenter sessions. For video calls and content viewing, a standard commercial display is usually the more economical choice. After reviewing how your team uses the room, our engineers can recommend a standard screen or interactive conference room display solutions.",
     links: [{ text: "interactive conference room display solutions", href: "/interactive-display-solutions" }],
   },
   {
@@ -708,41 +632,41 @@ export const faqHeaderData = {
   {
     question: "Is wireless presentation secure enough for a boardroom where confidential content is shared?",
     answer:
-      "Enterprise wireless meeting room solutions like presentation systems from Barco and comparable vendors support network segmentation, guest isolation, and encrypted transmission. GS IT configures them on a dedicated VLAN to ensure presentation traffic does not travel across the corporate network.",
+      "Yes, when it is configured correctly. Enterprise wireless meeting room solutions, including presentation systems from Barco and comparable vendors, support network segmentation, guest isolation and encrypted transmission. GS IT configures them on a dedicated VLAN to keep presentation traffic separate from corporate data.",
     links: [{ text: "Enterprise wireless meeting room solutions", href: "/wireless-presentation" }],
   },
   {
     question: "How long does a typical single-room installation take from design approval to a usable room?",
     answer:
-      "A single room with an approved design typically takes three to seven business days, covering hardware delivery, installation, and full commissioning. Multi-room projects are phased and scheduled to avoid affecting adjacent spaces or business operations during working hours wherever possible.",
+      "The timeline for a single-room installation depends on the size of the room, the number of technologies involved and equipment availability. GS IT confirms the schedule once the design is approved, covering hardware delivery, installation and full commissioning. Larger projects are completed in phases to limit disruption to adjacent spaces and business operations.",
   },
 ],
 };
 export const whyChooseUsData = {
   tag: "WHY GS IT",
-  heading: "What Makes GS IT \n The Right Choice for Meeting Room Solutions",
+  heading: "What Makes GS IT \n the Right Choice for Meeting Room Solutions",
   highlightLast: 7,
   subhead: `Choosing the right meeting room integrator matters as much as choosing the right meeting room device in Dubai. These are the specific reasons our clients return to us for every new room or office fit-out.`,
   points: [
     {
       title: "Entirely Dubai-Based Team",
-      description: "Every technician works right out of Dubai. Urgent repairs and visits happen fast without overseas routing delays.",
+      description: "Our AV technicians are based in Dubai, which shortens travel time when your rooms need urgent repairs or a site visit.",
     },
     {
       title: "Authorized Partner Network",
-      description: "Our direct ties with major brands guarantee full warranty support. You get genuine hardware instead of grey stock.",
+      description: "Direct manufacturer relationships provide genuine hardware and access to full warranty support for your equipment.",
     },
     {
       title: "Single Scope, One Contractor",
-      description: "We handle design and support under one contract, meaning the same dedicated team builds and maintains your system.",
+      description: "One contract covers design, installation and support, with GS AV specialists responsible for each stage.",
     },
     {
       title: "Experience Across Every Room Size",
-      description: "From huddle rooms to huge auditoriums, our team deploys every room type successfully in real UAE environments.",
+      description: "Our project experience covers huddle rooms, boardrooms, training spaces and auditoriums across the UAE.",
     },
     {
       title: "Documented Handover & Training ",
-      description: "Along with complete documentation, your office team receives hands-on training to become completely self-sufficient.",
+      description: "Hands-on training and complete documentation prepare your office team to manage daily room use confidently.",
     },
     {
       title: "Post-Installation Support Contracts",
@@ -761,11 +685,11 @@ export const whyChooseUsData = {
   steps: [
     {
       title: "Initial Consultation & Site Review",
-      description: "We assess your meeting room needs and review the site requirements.",
+      description: "We discuss how your teams meet, review the room on site or from plans, and record the technical requirements.",
     },
     {
       title: "Custom Design & Quote",
-      description: "Our engineers draft a precise layout matching your exact budget parameters.",
+      description: "One design sets out the room layout, equipment and connections, with a clear quotation that reflects your budget.",
     },
     {
       title: "Product Demo",
@@ -773,8 +697,8 @@ export const whyChooseUsData = {
         "See the proposed cameras, microphones and displays working before you commit, so you can judge picture and sound quality for yourself.",
     },
     {
-      title: "Product Selection & Procurement",
-      description: "We source the right meeting room equipment through authorized channels.",
+      title: "Equipment Procurement",
+      description: "Once the design is approved, we source the right meeting room equipment through authorized channels and arrange delivery.",
     },
     {
       title: "Professional Installation & Integration",
@@ -785,67 +709,67 @@ export const whyChooseUsData = {
     {
       title: "Programming & Tuning",
       description:
-        "Control panels programmed, DSP tuned, Teams or Zoom room accounts and calendars connected, and network quality of service applied.",
-      link: { text: "AV programming", href: "/av-programming" },
+        "We program control panels, tune the DSP, connect Teams or Zoom room accounts and calendars, and apply network quality of service.",
+      link: { text: "AV Programming", href: "/av-programming" },
     },
     {
       title: "Testing & Commissioning",
-      description: "Every room is tested on real calls, from every seat, before we sign it off.",
+      description: "Engineers test audio, video and controls on real calls and check speech pickup across the seating area before sign-off.",
     },
     {
       title: "Training & Handover",
-      description: "Your staff are trained in the room, your IT team gets admin training, and you receive full documentation.",
+      description: "Office staff learn the room controls, IT teams complete admin training, and you receive full documentation for reference.",
     },
   ],
   receive: {
     label: "At Handover",
-    title: "What you receive",
+    title: "What You Receive",
     items: [
-      { icon: "DraftingCompass", title: "CAD drawings & AV schematics", description: "How every room is built and wired" },
-      { icon: "MonitorSmartphone", title: "Equipment specifications", description: "Every device, model and location" },
-      { icon: "ShieldCheck", title: "Tested system", description: "Racks and rooms tested before you use them" },
-      { icon: "FileText", title: "User manuals", description: "For the people who use and manage the rooms" },
-      { icon: "User", title: "Staff & admin training", description: "For the people who use and manage the rooms" },
-      { icon: "Headset", title: "AV AMC contract", description: "Get 24/7 <a href='/remote-it-support-dubai' class='font-medium no-underline text-primary transition-colors duration-200 hover:text-[#4578FF]'>remote help desk</a> access and SLA-backed onsite support with AMC." },
+      { icon: "DraftingCompass", title: "CAD Drawings & AV Schematics", description: "A record of room layouts and wiring to guide future changes." },
+      { icon: "MonitorSmartphone", title: "Equipment Specifications", description: "Device models and locations recorded for easier maintenance." },
+      { icon: "ShieldCheck", title: "Tested System", description: "Racks and rooms tested before use and ready for your first meeting." },
+      { icon: "FileText", title: "User Manuals", description: "Clear reference guides that help staff and IT teams manage daily room use." },
+      { icon: "User", title: "Staff & Admin Training", description: "Practical sessions that prepare office staff and IT teams to manage the rooms." },
+      { icon: "Headset", title: "Optional AV AMC", description: "Get up to 24/7 <a href='/remote-it-support-dubai' class='font-medium no-underline text-primary transition-colors duration-200 hover:text-[#4578FF]'>remote help desk</a> access and SLA-backed on-site support with AMC." },
     ],
   },
 };
 export const supportAfterGoLiveData = {
   tag: "Support After Go-Live",
-  heading: "Your Rooms,\nNext Month and Next Year",
-  highlightLast: 5,
+  heading: "Long-Term Care\nfor Your Meeting Rooms",
+  highlightLast: 4,
   description:
-    "A meeting room is only as good as its worst week. Choose the support that fits how much your rooms matter, and grow from one room to many without starting again.",
-  note: "Want AV covered alongside the rest of your technology? It can sit inside your GS IT AMC contract.",
+    "Regular maintenance keeps calls, displays and controls working reliably after handover. An AV AMC combines preventive visits, remote support and on-site fixes in an annual contract, with plans matched to room use.",
+  note: "If you also need support for IT and other systems, AV can be included in a GS IT 360° IT AMC with one contract and one point of contact.",
   items: [
     {
       icon: "Headset",
-      title: "24/7 remote support",
-      description: "Remote diagnostics and fixes, available around the clock.",
+      title: "Remote Support",
+      description: "Remote diagnostics and fixes, available up to 24/7 depending on your plan.",
     },
     {
       icon: "MapPinCheckInside",
-      title: "On-site maintenance",
+      title: "On-Site Maintenance",
       description: "Engineers on site across the UAE when a room needs hands-on work.",
     },
     {
       icon: "CalendarCheck",
-      title: "Managed AV contract",
+      title: "AV AMC",
       description: "An AV maintenance contract with scheduled preventive visits.",
     },
     {
       icon: "UserRoundCheck",
-      title: "Dedicated AV technician",
-      description: "One technician who knows your rooms, assigned to your account.",
+      title: "Dedicated AV Engineer",
+      description: "A named engineer who knows your rooms and is assigned to your account.",
     },
     {
       icon: "RefreshCw",
-      title: "Firmware & platform updates",
+      title: "Firmware & Platform Updates",
       description: "Room systems kept current with Teams, Zoom and device releases.",
     },
     {
       icon: "CircleUserRound",
-      title: "Refresher training",
+      title: "Refresher Training",
       description: "For new staff, new rooms or new features.",
     },
   ],
@@ -856,11 +780,11 @@ export const consultationData = {
   heading: "Book a Room {{Consultation}}",
   highlightLast: 3,
   subhead:
-    "Tell us about your rooms and pick a date. A GS.AV engineer will review them with you and recommend what each room needs.",
+    "Tell us about your rooms. A GS AV engineer will review them with you and recommend what each room needs.",
   backgroundImage: "/assets/images/meetingroom/footercta.jpeg",
    mobileimage: "/assets/images/meetingroom/meeting-room-cta.jpeg",
   steps: [
-    { num: "01", title: "We call you back", desc: "Within 60 minutes during working hours" },
+    { num: "01", title: "We call you back", desc: "Within one business day" },
     { num: "02", title: "We review your rooms", desc: "On site, or from a floor plan and photos" },
     { num: "03", title: "You get a room-by-room plan", desc: "Equipment, layout and a clear quotation" },
   ],
@@ -872,17 +796,34 @@ export const consultationData = {
   },
   form: {
     title: "Request a Call Back",
-    subtitle: "Let's discuss your IT support needs",
-    button: "Request Call Back",
-    contractOptions: [
-      { label: "Within 3 months", value: "3" },
-      { label: "3 – 6 months", value: "3-6" },
-      { label: "6+ months", value: "6+" },
-    ],
-    usersOptions: [
-      { label: "1 – 25", value: "1-25" },
-      { label: "26 – 100", value: "26-100" },
-      { label: "100+", value: "100+" },
+    subtitle: "Share your meeting room requirements",
+    button: "Submit request",
+    fields: [
+      { name: "name", label: "Full name", type: "text" as const, required: true },
+      { name: "company", label: "Company", type: "text" as const },
+      { name: "email", label: "Work email", type: "email" as const, required: true },
+      { name: "phone", label: "Phone", type: "tel" as const, required: true },
+      {
+        name: "rooms",
+        label: "Number of rooms",
+        type: "select" as const,
+        placeholder: "Select Range",
+        options: ["1", "2 to 5", "6 to 15", "16 to 50", "Over 50"],
+      },
+      {
+        name: "roomType",
+        label: "Room type",
+        type: "select" as const,
+        placeholder: "Select",
+        options: ["Huddle Room", "Small Meeting Room", "Medium Conference Room", "Large Room / Boardroom", "Training / Custom", "Not sure yet"],
+      },
+      {
+        name: "message",
+        label: "What isn’t working today? (optional)",
+        type: "textarea" as const,
+        full: true,
+        placeholder: "e.g., unclear audio, slow meeting starts, room booking conflicts",
+      },
     ],
   },
 };
