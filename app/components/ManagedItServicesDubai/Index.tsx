@@ -1,4 +1,3 @@
-import { managedItJsonLd } from "@/app/components/ManagedIt/seo";
 import { section } from "@/app/components/ManagedIt/sections/pick";
 import Hero from "@/app/components/ManagedIt/sections/Hero";
 // import IntroSection from "@/app/components/ManagedIt/sections/IntroSection"; // hidden, see below
@@ -18,17 +17,17 @@ import CallbackSection from "@/app/components/ManagedIt/sections/CallbackSection
 import { managedItServicesDubai as page } from "./data";
 
 // Sections in the order of data.ts: section(page, i, type) reads entry i and checks its type
+// Head tags and JSON-LD: ./seo.ts, printed by the route's page.tsx
 const Index = () => (
   <>
-    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: managedItJsonLd(page) }} />
-    <Hero page={page} />
+    <Hero page={page} leftFade="medium" hideOverlayFrom={1450} />
     {/* Hidden: <IntroSection s={section(page, 0, "intro")} /> #understanding */}
     <StrugglingIssuesSection data={section(page, 0, "issues").data} />
     <TagCardsSection s={section(page, 2, "tagCards")} /> {/* #whats-included */}
     <ComparisonSection s={section(page, 1, "comparison")} /> {/* #amc-vs-managed */}
     <ChecklistsSection s={section(page, 4, "checklists")} /> {/* #right-fit */}
     <TiersSection s={section(page, 5, "tiers")} /> {/* #plans */}
-    <TiersSection s={section(page, 6, "tiers")} /> {/* #sla */} 
+    <TiersSection s={section(page, 6, "tiers")} /> {/* #sla */}
      <ReviewsSection s={section(page, 7, "reviews")} /> {/* #reviews */}
     <TeamSection s={section(page, 3, "team")} /> {/* #team */}
     <CtaBarSection s={section(page, 8, "ctaBar")} /> {/* #discovery-call */}

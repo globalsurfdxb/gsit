@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import Index from "../../components/BarcoClickSharePresent/Index";
 import { canonicalUrl, SITE } from "@/app/components/common/site";
+import { faqPageJsonLd } from "@/app/components/common/faqSchema";
+import { faqHeaderData } from "@/app/components/BarcoClickSharePresent/data";
 
 const TITLE = "Barco ClickShare Wireless Presentation System Dubai - GS IT";
 const DESCRIPTION =
@@ -31,7 +33,13 @@ export const metadata: Metadata = {
 };
 
 const page = async () => {
-    return <Index />;
+    return (
+        <>
+            {/* FAQPage schema built from the visible FAQ, so editing the FAQ updates the schema too */}
+            <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: faqPageJsonLd("/barco-clickshare-wireless-presentation-system", faqHeaderData.faqData) }} />
+            <Index />
+        </>
+    );
 };
 
 export default page;

@@ -17,6 +17,7 @@ export interface StrugglingIssuesData {
   highlightLast: number;
   ctaText: string;
   ctaHref: string;
+  ctaHideUrl?: boolean; // optional, for a same-page ctaHref ("#…"): no address shows on hover (default off)
   issues: IssueItem[];
 }
 interface StrugglingIssuesSectionProps {
@@ -38,7 +39,7 @@ export default function StrugglingIssuesSection({ data }: StrugglingIssuesSectio
 
              
            <div className="mt-6 lg:mt-8">
-             <CustomButton  text={data.ctaText} href={data.ctaHref} dark={true} 
+             <CustomButton  text={data.ctaText} href={data.ctaHref} hideUrl={data.ctaHideUrl} dark={true}
                           icon="/assets/images/icons/fullarrow.svg"/>
            </div>
           </div>
