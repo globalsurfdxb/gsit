@@ -5,7 +5,7 @@ interface Props {
   title: string;
   text?: string; // line beside a blue rule under the title
   checks: string[];
-  button?: { text: string; href: string };
+  button?: { text: string; href: string; shortText?: string; hideUrl?: boolean }; // shortText / hideUrl: optional, as on CustomButton
 }
 
 // Light band: a title (and a line) on the left, ticked lines in two columns, and an optional button
@@ -25,7 +25,15 @@ export default function CheckBand({ title, text, checks, button }: Props) {
           <Tick key={c}>{c}</Tick>
         ))}
       </ul>
-      {button && <CustomButton text={button.text} href={button.href} icon="ArrowRight" bgButton="bg-primary" dark />}
+      {button &&
+        (button.shortText ? (
+          // its own wrapper, so shortText measures against the button's own column
+          <div className="min-w-0">
+            <CustomButton text={button.text} shortText={button.shortText} href={button.href} hideUrl={button.hideUrl} icon="ArrowRight" bgButton="bg-primary" dark />
+          </div>
+        ) : (
+          <CustomButton text={button.text} href={button.href} hideUrl={button.hideUrl} icon="ArrowRight" bgButton="bg-primary" dark />
+        ))}
     </div>
   );
 }

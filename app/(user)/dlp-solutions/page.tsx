@@ -1,27 +1,18 @@
 import type { Metadata, Viewport } from "next";
 import Index from "@/app/components/CyberSolutions/DlpSolutions/Index";
 import { solutionMetadata } from "@/app/components/CyberSolutions/seo";
-import { SITE, canonicalUrl } from "@/app/components/common/site";
-import { dlpSolutions as data } from "@/app/components/CyberSolutions/DlpSolutions/data";
+import type { CyberSolutionPage } from "@/app/components/CyberSolutions/types";
+import { dlpSolutions as content } from "@/app/components/CyberSolutions/DlpSolutions/data";
+import { pageSeo } from "@/app/components/CyberSolutions/DlpSolutions/seo";
 
-const base = solutionMetadata(data);
-const s = data.seo;
+// Page content (data.ts) and this page's own SEO file (seo.ts): meta, OG/Twitter and schema.
+// The share image is the page's own -og.jpg (set in seo.ts), not the mobile banner.
+const page: CyberSolutionPage = { ...content, ...pageSeo };
 
-// The shared head tags plus three from the handoff's <head>: og:image:type, twitter:site and theme-color
-export const metadata: Metadata = {
-  alternates: { canonical: canonicalUrl("/dlp-solutions") },
-  ...base,
-  openGraph: {
-    ...base.openGraph,
-    images: [{ url: `${SITE}${s.image}`, type: "image/jpeg", width: s.imageWidth, height: s.imageHeight, alt: s.imageAlt }],
-  },
-  twitter: { ...base.twitter, site: "@gsituae" },
-};
+export const metadata: Metadata = solutionMetadata(page);
 
 export const viewport: Viewport = { themeColor: "#114a9f" };
 
-const page = () => (
-  <Index />
-);
-
-export default page;
+export default function Page() {
+  return <Index page={page} />;
+}

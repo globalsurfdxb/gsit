@@ -1,133 +1,11 @@
 import { portfolioData, portfolioFormatted } from "@/app/components/common/data";
 // Generated from the Microsoft pages handoff (a131-gsit-microsoft-pages), word for word.
-import type { MicrosoftPageData } from "../types";
-import { SITE, CANONICAL_SITE } from "@/app/components/common/site";
-import { businessRef } from "@/app/components/common/businessSchema";
+import type { MicrosoftPageContent } from "../types";
 
-// og:url and schema IDs on the live domain; images stay on SITE, where the files are served
-const URL = `${CANONICAL_SITE}/azure-cloud-solutions`;
-const IMAGE = `${SITE}/assets/images/microsoft/azure-cloud-solutions-photo-mob-banner.jpeg`;
+// Content for /azure-cloud-solutions. Its SEO (meta, OG/Twitter, schema) is in ../seo/azure-cloud-solutions.ts.
 
-export const page: MicrosoftPageData = {
+export const page: MicrosoftPageContent = {
   slug: "azure-cloud-solutions",
-  seo: {
-    title: "Azure Cloud Solutions in Dubai | Hosted in the UAE | GS IT",
-    description:
-      "Azure cloud solutions in Dubai: servers, virtual desktops, backup and disaster recovery in Azure UAE regions, migrated and managed by GS IT.",
-    ogTitle: "Microsoft Azure Cloud Solutions and Services | GS IT",
-    ogDescription:
-      "Build, migrate and manage your Microsoft Azure environment with GS IT. Explore cloud servers, virtual desktops, hybrid cloud and disaster recovery solutions in Dubai.",
-    // Share image: the page's mobile banner
-    image:
-      "/assets/images/microsoft/azure-cloud-solutions-photo-mob-banner.jpeg",
-    imageWidth: 980,
-    imageHeight: 817,
-    imageType: "image/jpeg",
-    imageAlt:
-      "Cloud engineer explaining a cloud architecture diagram on a monitor",
-  },
-  jsonLd: [
-    // From the SEO handoff. Its Organization item is the site-wide business entity (printed by the shared layout),
-    // so it is left out here and referenced with businessRef.
-    {
-      "@context": "https://schema.org",
-      "@graph": [
-        {
-          "@type": "CollectionPage",
-          "@id": `${URL}#webpage`,
-          name: "Azure Cloud Solutions in Dubai",
-          url: URL,
-          description:
-            "Microsoft Azure cloud solutions, migration, deployment and managed support in Dubai.",
-          image: IMAGE,
-          publisher: businessRef,
-          mainEntity: [
-            { "@id": `${URL}#service` },
-            { "@id": `${URL}#services` },
-          ],
-        },
-        {
-          "@type": "Service",
-          "@id": `${URL}#service`,
-          name: "Microsoft Azure Cloud Solutions",
-          serviceType: "Azure Cloud Implementation and Managed Services",
-          description:
-            "Azure cloud infrastructure, virtual desktops, backup, disaster recovery, networking, migration and hybrid cloud management services.",
-          url: URL,
-          image: IMAGE,
-          provider: businessRef,
-          areaServed: { "@type": "Country", name: "United Arab Emirates" },
-          mainEntityOfPage: { "@id": `${URL}#webpage` },
-        },
-        {
-          "@type": "ItemList",
-          "@id": `${URL}#services`,
-          name: "Microsoft Azure Cloud Services",
-          numberOfItems: 6,
-          itemListElement: [
-            {
-              "@type": "ListItem",
-              position: 1,
-              name: "Azure Virtual Machines",
-              url: `${URL}#virtual-machines`,
-            },
-            {
-              "@type": "ListItem",
-              position: 2,
-              name: "Azure Virtual Desktop and Windows 365",
-              url: `${URL}#virtual-desktops`,
-            },
-            {
-              "@type": "ListItem",
-              position: 3,
-              name: "Azure Backup and Site Recovery",
-              url: `${URL}#backup-dr`,
-            },
-            {
-              "@type": "ListItem",
-              position: 4,
-              name: "Azure Files and Storage",
-              url: `${URL}#storage`,
-            },
-            {
-              "@type": "ListItem",
-              position: 5,
-              name: "Azure networking and security",
-              url: `${URL}#networking`,
-            },
-            {
-              "@type": "ListItem",
-              position: 6,
-              name: "Azure Arc and Azure Local",
-              url: `${URL}#hybrid`,
-            },
-          ],
-        },
-      ],
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "FAQPage",
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "BreadcrumbList",
-      itemListElement: [
-        {
-          "@type": "ListItem",
-          position: 1,
-          name: "Microsoft",
-          item: "https://www.gs-it.ae/microsoft-partner-dubai",
-        },
-        {
-          "@type": "ListItem",
-          position: 2,
-          name: "Azure",
-          item: "https://www.gs-it.ae/azure-cloud-solutions",
-        },
-      ],
-    },
-  ],
   heroOverlay: true, // white fade on the left, behind the copy
   heroPhoto: true, // full-width photo banner (was a framed illustration)
   hero: {
@@ -140,9 +18,10 @@ export const page: MicrosoftPageData = {
     backgroundImage:
       "/assets/images/microsoft/azure-cloud-solutions-banner.jpg",
     backgroundImageAlt:
-      "Cloud engineer explaining a cloud architecture diagram on a monitor",
+      "Glass desktop monitor showing the Microsoft Azure logo on a clean white desk",
+    // JPEG (not WebP): it is also the share image, and some platforms don't show WebP previews
     mobbanner:
-      "/assets/images/microsoft/azure-cloud-solutions-banner-mobile.webp",
+      "/assets/images/microsoft/azure-cloud-solutions-banner-mobile.jpeg",
     buttons: [
       {
         text: "Explore Azure services",
@@ -236,7 +115,7 @@ export const page: MicrosoftPageData = {
               "Hosting for line-of-business apps, file and database servers",
               "Availability zones for high availability within Dubai",
               "Reserved instances and savings plans for always-on servers",
-              "Azure Hybrid Benefit to reuse eligible Windows Server and SQL Server licenses.",
+              "Azure Hybrid Benefit to reuse eligible Windows Server and SQL Server licenses",
               "Scale sets that add capacity automatically",
             ],
             licence: {
@@ -268,7 +147,7 @@ export const page: MicrosoftPageData = {
             },
             link: {
               text: "Learn more",
-              href: "/desktop-as-a-service",
+              href: "/microsoft-windows-365-cloud-pc",
             },
             enquire: {
               text: "Ask about it",
@@ -286,7 +165,7 @@ export const page: MicrosoftPageData = {
               "Backup for Azure VMs, on-premises servers, SQL and files",
               "Immutable vaults and soft delete against ransomware",
               "Site Recovery replication with tested failover",
-              "In-country failover between UAE North and UAE Central, subject to service availability and regional access.",
+              "In-country failover between UAE North and UAE Central, subject to service availability and regional access",
               "Recovery drills documented for your auditors",
             ],
             licence: {
@@ -521,6 +400,7 @@ export const page: MicrosoftPageData = {
           "Windows 365 gives each user a dedicated Cloud PC at a fixed monthly price. Azure Virtual Desktop supports pooled or personal desktops, with costs based on eligible user licenses and Azure resource usage. We size both against your users before you decide.",
         links: [
           { text: "Windows 365", href: "/microsoft-windows-365-cloud-pc" },
+          { text: "Azure Virtual Desktop", href: "/desktop-as-a-service" },
         ],
       },
       {
@@ -532,9 +412,13 @@ export const page: MicrosoftPageData = {
         question: "Do you manage Azure after migration?",
         answer:
           "Yes. We monitor performance, apply updates, manage backups, review costs every month and handle changes. Clients on a GS IT AMC contract get a 10-minute remote response on critical issues.",
-        links: [{ text: "GS IT AMC contract", href: "/it-amc-dubai" }],
+        links: [
+          { text: "monitor performance", href: "/24-7-it-monitoring-noc-dubai" },
+          { text: "GS IT AMC contract", href: "/it-amc-dubai" },
+        ],
       },
     ],
+    showAllOnMobile: true, // all 6 questions on phones, no "See All" button
   },
   enquiry: {
     tag: "Get started",

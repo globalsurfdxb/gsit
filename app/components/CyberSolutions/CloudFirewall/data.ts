@@ -1,30 +1,14 @@
 // Generated word for word from the design handoff (pages/cloud-firewall.html).
-import type { CyberSolutionPage } from "../types";
-import { SITE } from "@/app/components/common/site";
+// Page content only: meta, OG/Twitter and schema are in ./seo.ts, joined by app/(user)/cloud-firewall/page.tsx.
+import type { CyberSolutionContent } from "../types";
 import { contactData, portfolioData } from "@/app/components/common/data";
-import { CLIENT_LOGOS, CONTACTS, CRUMBS, ROBOTS, SITE_NAME, partnerLogo } from "../shared/network-security-shared";
+import { CLIENT_LOGOS, CONTACTS, partnerLogo } from "../shared/network-security-shared";
 
-import { BUSINESS_ID } from "@/app/components/common/businessSchema";
 const HERO = "/assets/images/cyber-security/cloud-firewall-dubai-hero.jpg";
 const QUOTE = "#cf-quote";
 
-export const cloudFirewall: CyberSolutionPage = {
+export const cloudFirewall: CyberSolutionContent = {
   slug: "cloud-firewall",
-  seo: {
-    title: "Cloud Firewall Dubai | Deployment & Management | GS IT",
-    description: "Cloud firewall solutions in Dubai for public, private, hybrid and multi-cloud networks. GS IT assesses, deploys and manages cloud firewall protection.",
-    robots: ROBOTS,
-    ogSiteName: SITE_NAME,
-    ogLocale: "en_AE",
-    ogTitle: "Cloud Firewall Solutions in Dubai for Public, Private & Hybrid Cloud | GS IT",
-    ogDescription: "Protect cloud networks, servers and workloads with a cloud firewall. GS IT assesses, deploys and manages cloud firewall protection for UAE businesses.",
-    image: "/assets/images/cyber-security/cloud-firewall-dubai-og.jpg",
-    imageWidth: 1200,
-    imageHeight: 630,
-    imageAlt: "Cloud Firewall – GS IT Dubai",
-    twitterTitle: "Cloud Firewall Solutions in Dubai for Public, Private & Hybrid Cloud | GS IT",
-    twitterDescription: "Protect cloud networks, servers and workloads with a cloud firewall. GS IT assesses, deploys and manages cloud firewall protection for UAE businesses.",
-  },
   hero: {
     tag: "Cloud firewall Dubai",
     heading: "Cloud Firewall Solutions &\nDeployment in Dubai",
@@ -33,23 +17,23 @@ export const cloudFirewall: CyberSolutionPage = {
       "Protect your cloud servers, applications and network connections with a firewall designed for your cloud. GS IT helps businesses in Dubai and across the UAE plan, deploy and manage cloud firewall protection across public, private, hybrid and multi-cloud environments.",
     
     buttons: [
-      { text: "Request a Cloud Firewall Quote", href: QUOTE, outline: false },
+      { text: "Request a Cloud Firewall Quote", shortText: "Request a Quote", href: QUOTE, outline: false, hideUrl: true },
       { text: `Call ${contactData.phone}`, href: contactData.phoneHref, outline: true, icon: "Phone" },
     ],
     points: [
       { value: `${portfolioData.years}+`, desc: "Years Experience" },
       { value: "Cloud & Hybrid", desc: "Network protection" },
       { value: "End-to-End", desc: "Design to deployment" },
-      { value: "Centralised", desc: "Security management" },
+      { value: "Centralized", desc: "Security management" },
     ],
     image: {
       src: HERO,
-      alt: "Cloud firewall shield blocking threats in front of cloud servers and hybrid network traffic, with the Dubai skyline",
+      alt: "Open hand presenting a white cloud and padlock icon over a faint global network grid",
       width: 1856,
       height: 630,
     },
-    // Phone banner (below 768px)
-    mobbanner: "/assets/images/cyber-security/cloud-firewall-mobile-banner.webp",
+    // Phone banner (below 768px). JPEG copy of cloud-firewall-mobile-banner.webp: it is also the share image, and some platforms don't show WebP previews
+    mobbanner: "/assets/images/cyber-security/cloud-firewall-banner-mobile.jpeg",
   },
   sections: [
     { type: "logos", label: "Trusted By", logos: CLIENT_LOGOS, small: true },
@@ -60,7 +44,7 @@ export const cloudFirewall: CyberSolutionPage = {
         tag: "What is a cloud firewall",
         heading: "What Is a\nCloud Firewall?",
         highlightLast: 2,
-        subhead: "It usually sits in a central hub network. Cloud routing sends traffic through it before it reaches your servers or the internet.",
+        subhead: "A cloud firewall usually sits in a central hub network. Cloud routing sends traffic through it before it reaches your servers or the internet.",
       },
       lead: {
         strong: "A cloud firewall controls network traffic to, from and between cloud workloads.",
@@ -76,6 +60,7 @@ export const cloudFirewall: CyberSolutionPage = {
         { label: "Coverage", text: "Depends on routing, enabled security controls and deployment design." },
       ],
       diagram: "cloud",
+      diagramScroll: true, // phones: the diagram scrolls sideways inside its card, with the slim bar (as on /next-generation-firewall)
       after: [
         {
           kind: "cards",
@@ -85,24 +70,28 @@ export const cloudFirewall: CyberSolutionPage = {
             {
               icon: "Lock",
               title: "Unrestricted server access",
+              heading: "h4",
               description: "Cloud servers often get public IP addresses with management ports such as RDP left open.",
               cost: { label: "", text: "The firewall publishes only the ports you choose." },
             },
             {
               icon: "LayoutGrid",
               title: "Flat networks with no internal checks",
+              heading: "h4",
               description: "If one server is compromised, attackers can reach the rest.",
               cost: { label: "", text: "The firewall separates networks and checks traffic between them." },
             },
             {
               icon: "Link",
               title: "Unchecked links & outbound traffic",
+              heading: "h4",
               description: "Office VPNs reach every server, and servers can reach any site.",
               cost: { label: "", text: "The firewall limits each link to the apps and domains it needs." },
             },
             {
               icon: "Eye",
               title: "No central inspection point",
+              heading: "h4",
               description: "Rules are spread across many security groups.",
               cost: { label: "", text: "The firewall inspects and logs traffic for all networks in one place." },
             },
@@ -147,8 +136,8 @@ export const cloudFirewall: CyberSolutionPage = {
           title: "Public Cloud",
           description: "Control access to workloads in public cloud virtual networks and inspect traffic between those networks, connected sites and the internet.",
         },
-        { icon: "Server", title: "Private Cloud", description: "Apply firewall policies to supported virtual infrastructure in your data centre or hosted environment." },
-        { icon: "Layers", title: "Hybrid Cloud", description: "Control traffic between offices, data centres and public cloud workloads." },
+        { icon: "Server", title: "Private Cloud", description: "Apply firewall policies to supported virtual infrastructure in your data center or hosted environment." },
+        { icon: "Layers", title: "Hybrid Cloud", description: "Control traffic between offices, data centers and public cloud workloads." },
         { icon: "Globe", title: "Multi-Cloud", description: "Coordinate security policies across more than one cloud platform, with controls adapted to each environment." },
       ],
     },
@@ -159,7 +148,7 @@ export const cloudFirewall: CyberSolutionPage = {
         tag: "Cloud firewall features",
         heading: "Key Cloud Firewall\nFeatures",
         highlightLast: 1,
-        subhead: "Choose the controls your applications need, with the right firewall platform, licence and configuration.",
+        subhead: "Choose the controls your applications need, with the right firewall platform, license and configuration.",
       },
       columns: 3,
       items: [
@@ -185,9 +174,9 @@ export const cloudFirewall: CyberSolutionPage = {
         {
           icon: "Info",
           title: "Confirmed during assessment",
-          description: "Feature availability depends on the firewall product, tier, licence, region and configuration. GS IT confirms the required capabilities during assessment.",
+          description: "Feature availability depends on the firewall product, tier, license, region and configuration. GS IT confirms the required capabilities during assessment.",
           dark: true,
-          link: { text: "Request an assessment", href: QUOTE },
+          link: { text: "Request an assessment", href: QUOTE, hideUrl: true },
         },
       ],
     },
@@ -208,16 +197,19 @@ export const cloudFirewall: CyberSolutionPage = {
             {
               logo: partnerLogo("sophos-logo-2.svg", "Sophos logo"),
               title: "Sophos Firewall",
+              titleAs: "h4",
               text: { text: "A virtual firewall option for AWS and Microsoft Azure deployments. Confirm the security subscription and management scope for the proposed solution." },
             },
             {
               logo: partnerLogo("fortinet-logo-2.svg", "Fortinet logo"),
               title: "Fortinet FortiGate-VM",
+              titleAs: "h4",
               text: { text: "A virtual next-generation firewall for supported public and private clouds. Consider it when aligning cloud security with an existing Fortinet environment." },
             },
             {
               logo: partnerLogo("palo-alto-networks-logo.svg", "Palo Alto Networks logo"),
               title: "Palo Alto Networks VM-Series",
+              titleAs: "h4",
               text: { text: "A virtual next-generation firewall for supported cloud and virtual environments. Confirm the required security subscriptions, capacity and management design." },
             },
           ],
@@ -228,11 +220,13 @@ export const cloudFirewall: CyberSolutionPage = {
             {
               logo: partnerLogo("microsoft-logo-2.png", "Microsoft logo"),
               title: "Microsoft Azure Firewall",
+              titleAs: "h4",
               text: { text: "A Microsoft-managed network firewall for Azure environments. Choose the tier to match the required filtering and inspection capabilities." },
             },
             {
               logo: partnerLogo("aws-logo.svg", "Amazon Web Services (AWS) logo"),
               title: "AWS Network Firewall",
+              titleAs: "h4",
               text: { text: "An AWS-managed network firewall for Amazon VPC environments. Design the inspection path, rule policies and logging around your workloads." },
             },
             {
@@ -240,7 +234,7 @@ export const cloudFirewall: CyberSolutionPage = {
               dark: true,
               title: "Not sure which platform fits?",
               text: { text: "Tell us where your workloads run and how you manage security today. We compare the options for your environment." },
-              button: { text: "Help Me Choose a Firewall", href: QUOTE },
+              button: { text: "Help Me Choose a Firewall", href: QUOTE, hideUrl: true },
             },
           ],
         },
@@ -330,7 +324,7 @@ export const cloudFirewall: CyberSolutionPage = {
       },
       items: [
         { title: "Assess", text: "", receive: { label: "You receive", text: "A review of cloud networks, applications, current rules and security requirements." } },
-        { title: "Recommend", text: "", receive: { label: "You receive", text: "A proposed platform, deployment model and itemised estimate." } },
+        { title: "Recommend", text: "", receive: { label: "You receive", text: "A proposed platform, deployment model and itemized estimate." } },
         { title: "Design", text: "", receive: { label: "You receive", text: "Traffic paths, access rules, capacity, resilience and logging requirements." } },
         { title: "Deploy & Test", text: "", receive: { label: "You receive", text: "A staged implementation with application tests and a rollback plan." } },
         { title: "Hand Over & Support", text: "", receive: { label: "You receive", text: "Configuration documentation and support or review services under the agreed scope." } },
@@ -343,14 +337,15 @@ export const cloudFirewall: CyberSolutionPage = {
         tag: "Cloud firewall pricing",
         heading: "Cloud Firewall Pricing\n& Licensing",
         highlightLast: 2,
-        subhead: "Your cost depends on the firewall platform, licence, cloud region, traffic volume and management scope.",
+        subhead: "Your cost depends on the firewall platform, license, cloud region, traffic volume and management scope.",
       },
       after: [
         {
           kind: "band",
-          title: "An itemised estimate for your environment",
-          text: "GS IT prepares an itemised estimate covering the applicable components, so you see the full cost before you approve. Prices are not published because each estimate depends on your cloud environment.",
-          buttons: [{ text: "Request an Itemised Cloud Firewall Quote", href: QUOTE }],
+          title: "An itemized estimate for your environment",
+          text: "GS IT prepares an itemized estimate covering the applicable components, so you see the full cost before you approve. Prices are not published because each estimate depends on your cloud environment.",
+          buttons: [{ text: "Request an Itemized Cloud Firewall Quote", shortText: "Request a Quote", href: QUOTE, hideUrl: true }],
+          fitButtons: true, // phones: the long label swaps to its shortText instead of wrapping
         },
       ],
     },
@@ -389,7 +384,7 @@ export const cloudFirewall: CyberSolutionPage = {
           columns: 4,
           plainFirst: true,
           items: [
-            { title: "Cloud solutions", text: "Build and run the cloud environment your firewall protects", href: "/azure-cloud-solutions" },
+            { title: "Cloud solutions", text: "Build and run the cloud environment your firewall protects", href: "/cloud-and-ai-solutions" },
             { title: "Cloud migration", text: "Move servers and apps to the cloud with security planned in", href: "/cloud-migration" },
             { title: "SOC as a Service", text: "Monitoring of firewall and security alerts", href: "/soc-as-a-service" },
             { title: "VPN solutions", text: "Secure links between offices, remote staff and the cloud", href: "/fortinet-zero-trust-access" },
@@ -408,16 +403,23 @@ export const cloudFirewall: CyberSolutionPage = {
         contact: true,
       },
       left: 6,
+      showAllOnMobile: true, // all 11 questions on phones, no "See All" button
       items: [
         {
           question: "What is a cloud firewall?",
           answer:
             "A cloud firewall is a firewall that runs in your cloud network instead of on hardware at your office. It checks traffic going into, out of and between your cloud servers and blocks anything your rules don't allow. GS IT deploys and manages virtual and cloud-native firewalls for businesses in Dubai, across Azure, AWS, private and hybrid cloud.",
+          links: [
+            { text: "Azure", href: "/azure-cloud-solutions" },
+          ],
         },
         {
           question: "What are the main features of a cloud firewall?",
           answer:
             "The main features are traffic rules and address translation, domain and web filtering, threat intelligence blocking, intrusion prevention, encrypted traffic inspection, high availability with automatic scaling, central management and full logging. Some products add malware scanning, application control, VPN and SD-WAN. Which features you get depends on the product, tier or license.",
+          links: [
+            { text: "SD-WAN", href: "/sd-wan-branch-connectivity-dubai" },
+          ],
         },
         {
           question: "What is the difference between a cloud firewall and a next-generation firewall?",
@@ -435,6 +437,12 @@ export const cloudFirewall: CyberSolutionPage = {
           question: "Which cloud firewall platform should I choose?",
           answer:
             "It depends on where your workloads run and how you manage security today. A cloud-native service such as Microsoft Azure Firewall or AWS Network Firewall suits workloads that run mainly in one cloud, with no firewall virtual machines to maintain. A virtual firewall such as Fortinet FortiGate-VM, Sophos Firewall or Palo Alto Networks VM-Series suits multi-cloud setups, VPN or SD-WAN in the cloud, or alignment with an existing firewall estate. GS IT reviews your setup before recommending one.",
+          links: [
+            { text: "Microsoft Azure Firewall", href: "/azure-cloud-solutions" },
+            { text: "Fortinet FortiGate-VM", href: "/fortinet-virtual-cloud-firewalls" },
+            { text: "Sophos Firewall", href: "/sophos-firewall-products" },
+            { text: "Palo Alto Networks VM-Series", href: "/palo-alto-networks-partner-dubai" },
+          ],
         },
         {
           question: "Do I need a cloud firewall if I already use network security groups?",
@@ -444,17 +452,23 @@ export const cloudFirewall: CyberSolutionPage = {
         {
           question: "How much does a cloud firewall cost in Dubai?",
           answer:
-            "Cost depends on the product, tier and traffic. Cloud-native services such as Azure Firewall and AWS Network Firewall can incur hourly and data-processing charges. Virtual firewalls are licensed through a cloud marketplace or as your own licence, and their cloud resources are billed separately by the provider. GS IT sends an itemised estimate after reviewing your environment.",
+            "Cost depends on the product, tier and traffic. Cloud-native services such as Azure Firewall and AWS Network Firewall can incur hourly and data-processing charges. Virtual firewalls are licensed through a cloud marketplace or as your own license, and their cloud resources are billed separately by the provider. GS IT sends an itemized estimate after reviewing your environment.",
         },
         {
           question: "Can a cloud firewall protect my office network as well?",
           answer:
             "It can protect traffic between your office and the cloud. When your office connects over a VPN or private link, the cloud firewall checks what each site can reach in the cloud. Your office internet connection still needs its own firewall at the edge. GS IT supplies both, so one team manages the rules.",
+          links: [
+            { text: "firewall at the edge", href: "/next-generation-firewall" },
+          ],
         },
         {
           question: "Can our data and firewall stay in the UAE?",
           answer:
             "Often, yes. Microsoft Azure has two UAE regions: UAE North in Dubai and UAE Central in Abu Dhabi. Whether a firewall can be deployed there depends on the service, SKU, subscription eligibility and any regional access restrictions. GS IT verifies regional availability and your data residency requirements during design, before anything is deployed.",
+          links: [
+            { text: "Microsoft Azure", href: "/azure-cloud-solutions" },
+          ],
         },
         {
           question: "Does GS IT manage the cloud firewall after deployment?",
@@ -483,10 +497,10 @@ export const cloudFirewall: CyberSolutionPage = {
     tag: "Get a quote",
     heading: "Planning to Secure\nYour Cloud Network?",
     highlightLast: 3,
-    text: "Tell us which cloud you use, what runs there and how your offices connect. A GS IT engineer will review it and send a recommended design with an itemised estimate.",
+    text: "Tell us which cloud you use, what runs there and how your offices connect. A GS IT engineer will review it and send a recommended design with an itemized estimate.",
     steps: [
       { title: "We review your environment", text: "A short call, or read-only access to your cloud if you prefer." },
-      { title: "You receive a design & estimate", text: "Model, tier or VM size, licence type and every cost line." },
+      { title: "You receive a design & estimate", text: "Model, tier or VM size, license type and every cost line." },
       { title: "We deploy & hand over", text: "Staged switch-over, tested flows and rule documentation." },
     ],
     image: "/assets/images/cyber-security/cloud-firewall-dubai-cta.jpg",
@@ -510,168 +524,4 @@ export const cloudFirewall: CyberSolutionPage = {
     messagePlaceholder: "We run ERP and file servers in Azure UAE North and have two offices connected by VPN.",
     submit: "Request a Cloud Firewall Quote",
   },
-  jsonLd: [
-    {
-      "@context": "https://schema.org",
-      "@type": "WebPage",
-      "@id": `${SITE}/cloud-firewall#webpage`,
-      url: `${SITE}/cloud-firewall`,
-      name: "Cloud Firewall Dubai | Deployment & Management | GS IT",
-      description: "Cloud firewall solutions in Dubai for public, private, hybrid and multi-cloud networks. GS IT assesses, deploys and manages cloud firewall protection.",
-      inLanguage: "en",
-      isPartOf: {
-        "@type": "WebSite",
-        "@id": `${SITE}/#website`,
-        url: `${SITE}/`,
-        name: "GS IT",
-        publisher: {
-          "@id": BUSINESS_ID
-        }
-      },
-      publisher: {
-        "@id": BUSINESS_ID
-      },
-      primaryImageOfPage: {
-        "@type": "ImageObject",
-        url: `${SITE}/assets/images/cyber-security/cloud-firewall-dubai-og.jpg`,
-        width: 1200,
-        height: 630
-      },
-      breadcrumb: {
-        "@id": `${SITE}/cloud-firewall#breadcrumb`
-      },
-      mainEntity: {
-        "@id": `${SITE}/cloud-firewall#service`
-      }
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "BreadcrumbList",
-      "@id": `${SITE}/cloud-firewall#breadcrumb`,
-      itemListElement: [
-        {
-          "@type": "ListItem",
-          position: 1,
-          name: "Home",
-          item: `${SITE}/`
-        },
-        {
-          "@type": "ListItem",
-          position: 2,
-          name: "Cybersecurity",
-          item: `${SITE}/cyber-security-solutions-dubai`
-        },
-        {
-          "@type": "ListItem",
-          position: 3,
-          name: "Cloud Firewall",
-          item: `${SITE}/cloud-firewall`
-        }
-      ]
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "Service",
-      "@id": `${SITE}/cloud-firewall#service`,
-      name: "Cloud Firewall Solutions and Deployment in Dubai",
-      serviceType: "Cloud firewall design, deployment and management",
-      description: "Assessment, design, deployment and management of virtual and cloud-native firewalls for public, private, hybrid and multi-cloud networks of businesses in Dubai and the UAE.",
-      url: `${SITE}/cloud-firewall`,
-      provider: {
-        "@id": BUSINESS_ID
-      },
-      areaServed: {
-        "@type": "City",
-        name: "Dubai",
-        containedInPlace: {
-          "@type": "Country",
-          name: "United Arab Emirates"
-        }
-      },
-      audience: {
-        "@type": "BusinessAudience",
-        name: "SMEs and enterprises using public, private or hybrid cloud in the UAE"
-      },
-      isRelatedTo: [
-        {
-          "@type": "Service",
-          name: "Next-generation firewall",
-          url: `${SITE}/next-generation-firewall`
-        },
-        {
-          "@type": "Service",
-          name: "Web application firewall",
-          url: `${SITE}/web-application-firewall-dubai`
-        },
-        {
-          "@type": "Service",
-          name: "Cloud solutions",
-          url: `${SITE}/azure-cloud-solutions`
-        },
-        {
-          "@type": "Service",
-          name: "Cloud migration",
-          url: `${SITE}/cloud-migration`
-        }
-      ],
-      hasOfferCatalog: {
-        "@type": "OfferCatalog",
-        name: "Cloud firewall services",
-        itemListElement: [
-          {
-            "@type": "Offer",
-            itemOffered: {
-              "@type": "Service",
-              name: "Assessment & Rule Review"
-            }
-          },
-          {
-            "@type": "Offer",
-            itemOffered: {
-              "@type": "Service",
-              name: "Architecture & Sizing"
-            }
-          },
-          {
-            "@type": "Offer",
-            itemOffered: {
-              "@type": "Service",
-              name: "Deployment & Configuration"
-            }
-          },
-          {
-            "@type": "Offer",
-            itemOffered: {
-              "@type": "Service",
-              name: "Migration & Testing"
-            }
-          },
-          {
-            "@type": "Offer",
-            itemOffered: {
-              "@type": "Service",
-              name: "Logging & Integration"
-            }
-          },
-          {
-            "@type": "Offer",
-            itemOffered: {
-              "@type": "Service",
-              name: "Ongoing Management"
-            }
-          }
-        ]
-      },
-      image: `${SITE}/assets/images/cyber-security/cloud-firewall-dubai-og.jpg`
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "FAQPage",
-      "@id": `${SITE}/cloud-firewall#faq`,
-      isPartOf: {
-        "@id": `${SITE}/cloud-firewall#webpage`
-      },
-      mainEntity: []
-    }
-  ],
 };

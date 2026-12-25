@@ -14,18 +14,19 @@ export interface CtaBandData {
   text?: string;
   button?: { text: string; href: string };
   buttons?: CtaBandButton[]; // more than one action, e.g. a consultation and a call button
+  fitButtons?: boolean; // optional (default off): below 1024px the band never grows wider than its card, so a long label swaps to its shortText instead of overflowing
 }
 
 // Light blue band with a question, a line under it and one or more buttons, at the end of a section
 export default function CtaBand({ data, className = "mt-52" }: { data: CtaBandData; className?: string }) {
   const buttons: CtaBandButton[] = data.buttons ?? (data.button ? [data.button] : []);
   return (
-    <div className={`grid items-center gap-4 rounded-2xl bg-linear-to-r from-[#eef4fd] to-[#eaf1fc] px-6 py-[22px] lg:grid-cols-[1fr_auto] lg:gap-8 lg:px-8 lg:py-[26px] ${className}`}>
-      <div>
+    <div className={`grid items-center gap-4 rounded-2xl bg-linear-to-r from-[#eef4fd] to-[#eaf1fc] px-6 py-[22px] lg:grid-cols-[1fr_auto] lg:gap-8 lg:px-8 lg:py-[26px] ${data.fitButtons ? "grid-cols-1" : ""} ${className}`}>
+      <div className={data.fitButtons ? "min-w-0" : undefined}>
         <p className={`text-[19px] font-medium leading-[1.35] tracking-[-0.02em] ${data.text ? "text-[#111]" : "text-primary"}`}>{data.title}</p>
         {data.text && <p className="mt-1 max-w-[70ch] text-18 text-paragraph">{data.text}</p>}
       </div>
-      <div className="flex flex-col gap-3 md:flex-row md:flex-wrap">
+      <div className={`flex flex-col gap-3 md:flex-row md:flex-wrap ${data.fitButtons ? "min-w-0" : ""}`}>
         {buttons.map((b) => (
           <CustomButton
             key={b.text}

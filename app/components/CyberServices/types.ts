@@ -25,6 +25,7 @@ export interface Btn {
   href: string;
   outline: boolean;
   shortText?: string; // shown instead of text when text would wrap in the button (ProcPanel)
+  hideUrl?: boolean; // optional, same-page "#…" target as a button, no address on hover (ProcPanel); default off
 }
 
 // Image beside a call-to-action panel with buttons and a checklist

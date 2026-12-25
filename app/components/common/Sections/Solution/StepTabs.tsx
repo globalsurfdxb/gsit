@@ -11,7 +11,8 @@ interface Step {
 
 // Numbered steps as tabs on the left; the picked step's detail and what you receive on the right.
 // Below lg every step shows its detail under its name.
-export default function StepTabs({ items }: { items: Step[] }) {
+// allInHtml (opt-in): every step's detail is in the page HTML, inactive ones hidden with CSS, so search engines see all of them
+export default function StepTabs({ items, allInHtml = false }: { items: Step[]; allInHtml?: boolean }) {
   const [active, setActive] = useState(0);
   const uid = useId();
   const step = items[active];
@@ -63,7 +64,19 @@ export default function StepTabs({ items }: { items: Step[] }) {
               {s.title}
             </button>
             {/* phones and tablets: the detail opens under its step */}
-            {active === i && <div className="pb-6 lg:hidden">{detail(s, i)}</div>}
+            {allInHtml ? (
+              // same smooth open as the FAQ accordion
+              <div
+                className={`grid transition-all duration-300 ease-in-out lg:hidden ${active === i ? "visible" : "invisible"}`}
+                style={{ gridTemplateRows: active === i ? "1fr" : "0fr" }}
+              >
+                <div className="overflow-hidden">
+                  <div className="pb-6">{detail(s, i)}</div>
+                </div>
+              </div>
+            ) : (
+              active === i && <div className="pb-6 lg:hidden">{detail(s, i)}</div>
+            )}
           </div>
         ))}
       </div>
@@ -73,7 +86,13 @@ export default function StepTabs({ items }: { items: Step[] }) {
         aria-labelledby={`${uid}-t${active}`}
         className="hidden rounded-2xl border border-[#e8ecf4] h-full bg-white p-8 shadow-[0_16px_40px_-24px_rgba(17,74,159,.25)] lg:block"
       >
-        {detail(step, active)}
+        {allInHtml
+          ? items.map((s, i) => (
+              <div key={s.title} className={active === i ? undefined : "hidden"}>
+                {detail(s, i)}
+              </div>
+            ))
+          : detail(step, active)}
       </div>
     </div>
   );

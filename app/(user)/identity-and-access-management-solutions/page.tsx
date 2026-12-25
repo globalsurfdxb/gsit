@@ -1,14 +1,15 @@
 import Index from "@/app/components/IdentityAccessManagement/Index";
 import { identityAccessManagementMetadata, identityAccessManagementJsonLd, identityAccessManagementViewport } from "@/app/components/IdentityAccessManagement/seo";
 
-export const metadata = identityAccessManagementMetadata;
+// Head tags and JSON-LD from ../components/IdentityAccessManagement/seo.ts; the share image follows the banner
+export const generateMetadata = identityAccessManagementMetadata;
 export const viewport = identityAccessManagementViewport;
 
-const page = () => (
-  <>
-    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: identityAccessManagementJsonLd() }} />
-    <Index />
-  </>
-);
-
-export default page;
+export default async function Page() {
+  return (
+    <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: await identityAccessManagementJsonLd() }} />
+      <Index />
+    </>
+  );
+}

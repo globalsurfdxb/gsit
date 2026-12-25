@@ -6,7 +6,7 @@ import type { SectionOf } from "./pick";
 export default function StepTabsSection({ s, w = "max-w-[52ch]" }: { s: SectionOf<"stepTabs">; w?: string }) {
   return (
     <Shell id={s.id} head={s.head} subtitleClass={w}>
-      <StepTabs items={s.items} />
+      <StepTabs items={s.items} allInHtml={s.allStepsInHtml} />
       <Extras items={s.after} />
     </Shell>
   );

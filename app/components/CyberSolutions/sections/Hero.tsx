@@ -10,6 +10,7 @@ const ARROW = "/assets/images/icons/fullarrow.svg";
 // desktopOverlay: the full-width fade over the desktop photo (default on); false uses the banner's standard side fade instead
 // sideFadeWide: with desktopOverlay false, keep that side fade on wide screens (1715px+) too
 // noFade: no fade over the desktop photo (1280px+); tablets keep a white fade from the left so the copy stays readable
+// page.hideOverlayFrom: optional, the fade over the photo is hidden from this screen width up (px); smaller screens keep it
 export default function Hero({
   page,
   art,
@@ -53,6 +54,7 @@ export default function Hero({
       descstyle="max-w-[60ch]"
       keypointsColumns={1}
       desktopOverlay={desktopOverlay}
+      hideOverlayFrom={page.hideOverlayFrom}
       sideFadeWide={sideFadeWide}
       customFade={noFade ? "none" : undefined}
       tabletOverlay={noFade}

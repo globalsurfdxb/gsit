@@ -1,31 +1,16 @@
 // Generated word for word from the design handoff (pages/next-generation-firewall.html).
-import type { CyberSolutionPage } from "../types";
-import { SITE } from "@/app/components/common/site";
+// Page content only: meta, OG/Twitter and schema are in ./seo.ts, joined by app/(user)/next-generation-firewall/page.tsx.
+import type { CyberSolutionContent } from "../types";
 import { contactData, portfolioData } from "@/app/components/common/data";
-import { CLIENT_LOGOS, CONTACTS, CRUMBS, ROBOTS, SITE_NAME, partnerLogo } from "../shared/network-security-shared";
+import { CLIENT_LOGOS, CONTACTS, partnerLogo } from "../shared/network-security-shared";
 
-import { BUSINESS_ID } from "@/app/components/common/businessSchema";
 const QUOTE = "#ngfw-quote";
 const CALL = { text: contactData.phone, href: contactData.phoneHref, outline: true, icon: "Phone" };
 
-export const nextGenerationFirewall: CyberSolutionPage = {
+export const data: CyberSolutionContent = {
   slug: "next-generation-firewall",
-  seo: {
-    title: "Next Generation Firewall Dubai | NGFW Solutions | GS IT",
-    description: "Next-generation firewall solutions in Dubai. GS IT assesses your network, sizes, supplies and configures the right NGFW and replaces end-of-life firewalls.",
-    robots: ROBOTS,
-    ogSiteName: SITE_NAME,
-    ogLocale: "en_AE",
-    ogTitle: "Next-Generation Firewall Solutions in Dubai | GS IT",
-    ogDescription: "NGFW sizing, supply, configuration and rule migration for businesses in Dubai, including replacement of end-of-life firewalls.",
-    image: "/assets/images/cyber-security/next-generation-firewall-dubai-hero-mobile.jpeg",
-    imageWidth: 990,
-    imageHeight: 741,
-    imageAlt: "Next-generation firewall solutions from GS IT in Dubai",
-    twitterTitle: "Next-Generation Firewall Solutions in Dubai | GS IT",
-    twitterDescription: "NGFW sizing, supply, configuration and rule migration for businesses in Dubai, including replacement of end-of-life firewalls.",
-  },
-  hero: { 
+  // hideOverlayFrom: 1500, // no fade over the hero photo from 1500px up; smaller screens keep it
+  hero: {
     tag: "Next generation firewall Dubai",
     heading: "Next-Generation Firewall\nSolutions in Dubai",
     highlightLast: 3,
@@ -33,7 +18,7 @@ export const nextGenerationFirewall: CyberSolutionPage = {
       "Protect your business network, users and connected systems with next-generation firewall solutions from GS IT. We assess your network, recommend the right firewall for it, and handle supply, licensing, installation, configuration and migration.",
     // keypoints: ["Firewall capacity matched to your users & internet speed", "Leading NGFW brands compared for your network", "Installation, migration & ongoing support"],
     buttons: [
-      { text: "Request a Firewall Consultation", shortText: "Get a Consultation", href: QUOTE, outline: false },
+      { text: "Request a Firewall Consultation", shortText: "Get a Consultation", href: QUOTE, outline: false, hideUrl: true },
       { text: `Call ${contactData.phone}`, href: contactData.phoneHref, outline: true, icon: "Phone" },
     ],
     points: [
@@ -44,7 +29,7 @@ export const nextGenerationFirewall: CyberSolutionPage = {
     ],
     image: {
       src: "/assets/images/cyber-security/next-generation-firewall-dubai-hero.jpeg",
-      alt: "Next-generation firewall shield protecting a Dubai business network",
+      alt: "Fortinet, Palo Alto Networks, Sophos and Cisco firewall appliances stacked in a server room",
       width: 1500,
       height: 934,
     },
@@ -63,21 +48,21 @@ export const nextGenerationFirewall: CyberSolutionPage = {
       },
       layout: "five",
       tiles: [
-        { variant: "photo", image: "/assets/images/cyber-security/next-generation-firewall-services.jpeg", alt: "Next-gen firewall shield with AI threat prevention and data protection", title: "", dim: "", text: [] },
+        { variant: "photo", image: "/assets/images/cyber-security/next-generation-firewall-services.jpeg", alt: "Fortinet FortiGate, Palo Alto Networks, Sophos XGS and Cisco Secure Firewall appliances", title: "", dim: "", text: [] },
         {
           variant: "light",
           icon: "Gauge",
           title: "Firewall assessment & sizing",
           dim: "",
           text: ["We assess your network before recommending anything: users, internet bandwidth, the current firewall and the protection you need."],
-          list: ["User count & internet bandwidth", "Current rules, logs & licence status", "Security requirements & end-of-support check"],
+          list: ["User count & internet bandwidth", "Current rules, logs & license status", "Security requirements & end-of-support check"],
         },
         {
           variant: "light",
           icon: "KeyRound",
           title: "Firewall supply & licensing",
           dim: "",
-          text: ["We supply the firewall with the licences it needs, and align terms so renewals are predictable."],
+          text: ["We supply the firewall with the licenses it needs, and align terms so renewals are predictable."],
           list: ["Appliance or virtual firewall", "Security subscription bundle", "Brand support & renewal terms"],
         },
         {
@@ -128,9 +113,9 @@ export const nextGenerationFirewall: CyberSolutionPage = {
         subhead: "You see the sizing and the design before anything is ordered, and the old firewall stays ready until the new one is proven.",
       },
       items: [
-        { title: "Review your network & current firewall", text: "We look at users, sites, internet links, existing rules, logs and licence expiry dates.", receive: { label: "You receive", text: "Current firewall assessment, with users, bandwidth & security needs" } },
+        { title: "Review your network & current firewall", text: "We look at users, sites, internet links, existing rules, logs and license expiry dates.", receive: { label: "You receive", text: "Current firewall assessment, with users, bandwidth & security needs" } },
         { title: "Size the firewall & design the policy", text: "We size for throughput with protection turned on, and plan zones, VPN and high availability with you.", receive: { label: "You receive", text: "Recommended model, subscription bundle & network design" } },
-        { title: "Supply & licence", text: "We order the firewall, the security bundle and the support term, and register them to your company.", receive: { label: "You receive", text: "Hardware or virtual firewall, subscriptions & brand support" } },
+        { title: "Supply & license", text: "We order the firewall, the security bundle and the support term, and register them to your company.", receive: { label: "You receive", text: "Hardware or virtual firewall, subscriptions & brand support" } },
         { title: "Configure, migrate & cut over", text: "We build the policy, migrate the rules you still need and switch over in an agreed window.", receive: { label: "You receive", text: "Configured policies, VPN & NAT, plus a migration plan" } },
         { title: "Test, document & hand over", text: "We test connectivity, apps and filtering, and walk your team through the dashboard and reports.", receive: { label: "You receive", text: "Test results, configuration backup & handover notes" } },
       ],
@@ -161,8 +146,9 @@ export const nextGenerationFirewall: CyberSolutionPage = {
         {
           kind: "band",
           title: "Planning a firewall upgrade or new deployment?",
+          fitButtons: true, // phones: long labels swap to their short label instead of running past the card
           text: "Whether you need a new business firewall, a replacement for an out-of-support appliance or a multi-site deployment, we’ll assess your requirements and recommend a suitable solution.",
-          buttons: [{ text: "Discuss Your Firewall Requirements", shortText: "Discuss Requirements", href: QUOTE }, CALL],
+          buttons: [{ text: "Discuss Your Firewall Requirements", shortText: "Discuss Requirements", href: QUOTE, hideUrl: true }, CALL],
         },
       ],
     },
@@ -183,6 +169,7 @@ export const nextGenerationFirewall: CyberSolutionPage = {
         "A traditional firewall only checks where a connection comes from, where it goes and which port it uses. Most business traffic now runs over the same few web ports and is encrypted, so port rules alone cannot tell Microsoft 365 from a file-sharing app or a malware download.",
       ],
       diagram: "ngfw",
+      diagramScroll: true, // phones: the diagram scrolls sideways inside its card, with the slim bar
       after: [
         {
           kind: "compare",
@@ -223,25 +210,25 @@ export const nextGenerationFirewall: CyberSolutionPage = {
       },
       columns: 3,
       items: [
-        { icon: "LayoutGrid", title: "Application control", description: "Identifies apps such as Microsoft 365, Zoom or file-sharing tools, whatever port they use, so rules allow or limit the app itself.", badge: { text: "Depends on brand & licence" } },
+        { icon: "LayoutGrid", title: "Application control", description: "Identifies apps such as Microsoft 365, Zoom or file-sharing tools, whatever port they use, so rules allow or limit the app itself.", badge: { text: "Depends on brand & license" } },
         { icon: "ScanSearch", title: "Intrusion prevention (IPS)", description: "Inspects traffic for exploit attempts against servers, PCs and devices, and blocks known attack patterns before they land.", badge: { text: "Security subscription", tone: "blue" } },
         { icon: "LockKeyhole", title: "TLS inspection", description: "Decrypts web traffic for inspection, with exceptions for banking and health sites. It uses more processing, so it shapes sizing.", badge: { text: "Usually included", tone: "green" } },
         { icon: "Filter", title: "Web & DNS filtering", description: "Blocks malicious, phishing and unwanted website categories for staff, by user group and time of day.", badge: { text: "Security subscription", tone: "blue" } },
-        { icon: "Box", title: "Malware & sandboxing", description: "Scans downloads and sends unknown files to an isolated sandbox for analysis, depending on licence and configuration.", badge: { text: "Security subscription", tone: "blue" } },
-        { icon: "Globe", title: "VPN & zero trust access", description: "Connects remote staff and partners securely, with site-to-site tunnels between offices and ZTNA where the brand supports it.", badge: { text: "Depends on brand & licence" } },
+        { icon: "Box", title: "Malware & sandboxing", description: "Scans downloads and sends unknown files to an isolated sandbox for analysis, depending on license and configuration.", badge: { text: "Security subscription", tone: "blue" } },
+        { icon: "Globe", title: "VPN & zero trust access", description: "Connects remote staff and partners securely, with site-to-site tunnels between offices and ZTNA where the brand supports it.", badge: { text: "Depends on brand & license" } },
         { icon: "Grid2x2", title: "Network segmentation", description: "Separates servers, staff, guest Wi-Fi, CCTV and IoT into zones, which limits how far an infected device can reach.", badge: { text: "Usually included", tone: "green" } },
         { icon: "Split", title: "SD-WAN", description: "Uses two or more internet links together, steers each app to the best link and fails over automatically.", badge: { text: "Usually included", tone: "green" } },
-        { icon: "ChartColumn", title: "Visibility & reporting", description: "Shows who uses which apps and bandwidth, which threats were blocked, and keeps logs for reviews and audits.", badge: { text: "Depends on brand & licence" } },
+        { icon: "ChartColumn", title: "Visibility & reporting", description: "Shows who uses which apps and bandwidth, which threats were blocked, and keeps logs for reviews and audits.", badge: { text: "Depends on brand & license" } },
       ],
       after: [
         {
           kind: "cards",
           columns: 4,
           items: [
-            { kicker: "AI features", icon: "Sparkles", dark: true, title: "AI-assisted threat protection", description: "Some NGFW brands add AI and machine learning to catch threats that have no known signature yet.", badge: { text: "Depends on brand & licence" } },
+            { kicker: "AI features", icon: "Sparkles", dark: true, title: "AI-assisted threat protection", description: "Some NGFW brands add AI and machine learning to catch threats that have no known signature yet.", badge: { text: "Depends on brand & license" } },
             { title: "New & unknown threats", description: "Machine learning can flag new malware and exploit patterns before a signature exists." },
             { title: "Threats in encrypted traffic", description: "Traffic patterns reveal suspicious encrypted sessions without decrypting all of them." },
-            { title: "Faster protection updates", description: "Cloud threat services analyse new attacks and push updated protection to your firewall." },
+            { title: "Faster protection updates", description: "Cloud threat services analyze new attacks and push updated protection to your firewall." },
           ],
         },
       ],
@@ -253,7 +240,7 @@ export const nextGenerationFirewall: CyberSolutionPage = {
         tag: "Firewall deployment options",
         heading: "NGFW Deployment Options:\nHardware & Virtual",
         highlightLast: 3,
-        subhead: "Most offices use a hardware appliance. A virtual firewall suits server and data centre networks.",
+        subhead: "Most offices use a hardware appliance. A virtual firewall suits server and data center networks.",
       },
       columns: 3,
       groups: [
@@ -270,7 +257,7 @@ export const nextGenerationFirewall: CyberSolutionPage = {
               icon: "Server",
               title: "Virtual firewall",
               text: { text: "The same firewall software on your own servers, such as VMware, Hyper-V or KVM." },
-              rows: [{ label: "Choose this when", checks: ["You run an on-premises data centre", "You need to segment server traffic", "You want to scale by licence, not hardware"] }],
+              rows: [{ label: "Choose this when", checks: ["You run an on-premises data center", "You need to segment server traffic", "You want to scale by license, not hardware"] }],
             },
             {
               icon: "Cloud",
@@ -307,7 +294,7 @@ export const nextGenerationFirewall: CyberSolutionPage = {
               logo: partnerLogo("fortinet-logo.svg", "Fortinet logo"),
               partner: "Partner",
               title: "Fortinet FortiGate",
-              text: { text: "FortiGate NGFWs run on FortiOS and Fortinet’s own security processors, with models from small branch units to data centre chassis." },
+              text: { text: "FortiGate NGFWs run on FortiOS and Fortinet’s own security processors, with models from small branch units to data center chassis." },
               rows: [
                 { label: "Forms", text: "Appliance, virtual, cloud & FortiGate-as-a-Service" },
                 { label: "Security subscriptions", text: "FortiGuard bundles, such as UTP or Enterprise Protection, or individual services" },
@@ -322,7 +309,7 @@ export const nextGenerationFirewall: CyberSolutionPage = {
               text: { text: "Sophos Firewall runs on XGS Series appliances with the Xstream architecture, and is also available as a virtual or cloud firewall." },
               rows: [
                 { label: "Forms", text: "XGS appliance, virtual, software & cloud" },
-                { label: "Security subscriptions", text: "Base Licence plus a protection bundle, such as Xstream Protection, or individual modules" },
+                { label: "Security subscriptions", text: "Base License plus a protection bundle, such as Xstream Protection, or individual modules" },
                 { label: "Often a fit when", text: "Businesses already using Sophos Endpoint (Synchronized Security)", blue: true },
               ],
               button: { text: "Sophos firewall products", href: "/sophos-firewall-products" },
@@ -331,19 +318,19 @@ export const nextGenerationFirewall: CyberSolutionPage = {
               logo: partnerLogo("palo-alto-networks-logo.png", "Palo Alto Networks logo"),
               partner: "Partner",
               title: "Palo Alto Networks",
-              text: { text: "Palo Alto Networks NGFWs run PAN-OS, from PA-Series appliances for branch offices to data centre models, with central management in Panorama or Strata Cloud Manager." },
+              text: { text: "Palo Alto Networks NGFWs run PAN-OS, from PA-Series appliances for branch offices to data center models, with central management in Panorama or Strata Cloud Manager." },
               rows: [
                 { label: "Forms", text: "PA-Series appliance, VM-Series virtual, CN-Series container & Cloud NGFW" },
                 { label: "Security subscriptions", text: "Cloud-Delivered Security Services added by subscription, such as Advanced Threat Prevention, Advanced URL Filtering and Advanced WildFire" },
-                { label: "Often a fit when", text: "Offices, data centre and cloud firewalls managed from one platform", blue: true },
-              ], 
+                { label: "Often a fit when", text: "Offices, data center and cloud firewalls managed from one platform", blue: true },
+              ],
               button: { text: "Palo Alto Partner", href: "/palo-alto-networks-partner-dubai" },
             },
             {
               logo: partnerLogo("cisco-logo.svg", "Cisco logo"),
               partner: "Partner",
               title: "Cisco Firewall",
-              text: { text: "Cisco Secure Firewall runs Threat Defense software, on models from small branch units to data centre appliances." },
+              text: { text: "Cisco Secure Firewall runs Threat Defense software, on models from small branch units to data center appliances." },
               rows: [
                 { label: "Forms", text: "Appliance, private cloud (virtual) & public cloud" },
                 { label: "Security subscriptions", text: "Essentials, plus IPS, Malware Defense & URL Filtering subscriptions" },
@@ -358,8 +345,9 @@ export const nextGenerationFirewall: CyberSolutionPage = {
         {
           kind: "band",
           title: "Not sure which fits?",
-          text: "We compare two brands side by side for your network, with sizing and licence costs for each.",
-          buttons: [{ text: "Request a Firewall Consultation", shortText: "Get a Consultation", href: QUOTE }],
+          text: "We compare two brands side by side for your network, with sizing and license costs for each.",
+          fitButtons: true, // phones: the button swaps to its short label instead of running past the card
+          buttons: [{ text: "Request a Firewall Consultation", shortText: "Get a Consultation", href: QUOTE, hideUrl: true }],
         },
       ],
     },
@@ -381,15 +369,15 @@ export const nextGenerationFirewall: CyberSolutionPage = {
           "Remote VPN users & site-to-site tunnels",
           "Number of offices & SD-WAN needs",
           "High availability: one unit or a pair",
-          "Ports needed: 10G, fibre, PoE or Wi-Fi",
-          "Expected growth over the licence term",
+          "Ports needed: 10G, fiber, PoE or Wi-Fi",
+          "Expected growth over the license term",
         ],
         tip: { label: "Tip:", text: "datasheets list several throughput figures. Size on the threat protection figure, which is measured with protection turned on." },
       },
       table: {
         title: "What a firewall quote is made of",
         rows: [
-          { label: "Firewall appliance or virtual licence", text: "Bought once, or as a subscription for some virtual and as-a-service options." },
+          { label: "Firewall appliance or virtual license", text: "Bought once, or as a subscription for some virtual and as-a-service options." },
           { label: "Security subscription bundle", text: "IPS, web filtering, sandboxing and threat intelligence updates, for a fixed term." },
           { label: "Brand support", text: "Firmware updates, technical support from the brand and hardware replacement terms." },
           { label: "Management & logging (optional)", text: "Central management or extended log storage for multiple firewalls." },
@@ -464,7 +452,7 @@ export const nextGenerationFirewall: CyberSolutionPage = {
         {
           variant: "light",
           icon: "FileText",
-          title: "Transparent, itemised quotations",
+          title: "Transparent, itemized quotations",
           dim: "",
           text: ["Hardware, subscriptions, brand support and our work are listed separately, so you can compare options like for like."],
         },
@@ -488,22 +476,43 @@ export const nextGenerationFirewall: CyberSolutionPage = {
         contact: true,
       },
       left: 7,
+      showAllOnMobile: true, // all 14 questions on phones, no "See All" button
       items: [
         { question: "What is a next-generation firewall?", answer: "A next-generation firewall (NGFW) is a network firewall that controls traffic by application, user and content, not just by IP address and port. It combines stateful filtering with intrusion prevention, application control and threat inspection in one device. GS IT supplies and configures NGFWs for businesses in Dubai." },
-        { question: "Which NGFW brands does GS IT provide?", answer: "GS IT provides Fortinet FortiGate, Sophos Firewall, Palo Alto Networks NGFWs and Cisco Secure Firewall. Each brand offers models from small offices to large networks, in hardware and virtual form. Working with four brands lets us recommend the platform that fits your network, existing tools and budget, rather than one product for every site." },
-        { question: "How much does a next-generation firewall cost in Dubai?", answer: "Cost depends on the model size your traffic needs, the security subscription bundle, the term length, brand support and the configuration work involved, so a small office and a multi-site business can differ widely. After reviewing your users, sites and internet links, GS IT sends an itemised quotation with each part listed separately." },
-        { question: "Can GS IT replace or upgrade our existing firewall?", answer: "Yes. We review your current firewall, its rules and licence status, then recommend an upgrade or a replacement. We migrate the rules you still need, using the brand’s own migration tools where they help, test the new policy and switch over in an agreed window." },
-        { question: "Does GS IT provide firewall installation and configuration?", answer: "Yes. GS IT installs the firewall and configures security policies, NAT, VPN access, network zones, SD-WAN, web filtering and TLS inspection to suit your network. Where two appliances are used, we set up high availability. Every configuration is tested with your applications before handover, and your team is shown the dashboard and reports." },
+        { question: "Which NGFW brands does GS IT provide?", answer: "GS IT provides Fortinet FortiGate, Sophos Firewall, Palo Alto Networks NGFWs and Cisco Secure Firewall. Each brand offers models from small offices to large networks, in hardware and virtual form. Working with four brands lets us recommend the platform that fits your network, existing tools and budget, rather than one product for every site.",
+          links: [
+            { text: "Fortinet FortiGate", href: "/fortinet-firewall-products" },
+            { text: "Sophos Firewall", href: "/sophos-firewall-products" },
+            { text: "Palo Alto Networks NGFWs", href: "/palo-alto-networks-partner-dubai" },
+            { text: "Cisco Secure Firewall", href: "/cisco-firewall-products" },
+          ],
+        },
+        { question: "How much does a next-generation firewall cost in Dubai?", answer: "Cost depends on the model size your traffic needs, the security subscription bundle, the term length, brand support and the configuration work involved, so a small office and a multi-site business can differ widely. After reviewing your users, sites and internet links, GS IT sends an itemized quotation with each part listed separately." },
+        { question: "Can GS IT replace or upgrade our existing firewall?", answer: "Yes. We review your current firewall, its rules and license status, then recommend an upgrade or a replacement. We migrate the rules you still need, using the brand’s own migration tools where they help, test the new policy and switch over in an agreed window." },
+        { question: "Does GS IT provide firewall installation and configuration?", answer: "Yes. GS IT installs the firewall and configures security policies, NAT, VPN access, network zones, SD-WAN, web filtering and TLS inspection to suit your network. Where two appliances are used, we set up high availability. Every configuration is tested with your applications before handover, and your team is shown the dashboard and reports.",
+          links: [{ text: "SD-WAN", href: "/sd-wan-branch-connectivity-dubai" }],
+        },
         { question: "Can GS IT support a firewall we already own?", answer: "Yes. We can review and reconfigure firewalls you already own, renew their subscriptions, apply firmware updates and troubleshoot problems. If a model has reached end of support, we explain the risk and the replacement options. Ask us for the support scope that suits you, as it is quoted per firewall and site." },
         { question: "How long does firewall installation and migration take?", answer: "It depends on the number of sites, the size of the existing rule set, VPN and SD-WAN needs, and whether high availability is required. A single office with a simple policy takes far less time than a multi-site migration. We agree a schedule and a cutover window in the quotation, so work is planned around your business hours." },
-        { question: "Does a next-generation firewall need annual licensing or renewal?", answer: "Yes, in most cases. The hardware or base licence runs the firewall, but intrusion prevention, web filtering, sandboxing and threat updates need a security subscription, and firmware updates need brand support. These are sold for one year or longer terms and must be renewed, so we align renewal dates across your firewalls." },
-        { question: "What is the difference between Fortinet, Sophos, Palo Alto Networks and Cisco firewalls?", answer: "All four offer full NGFW protection. FortiGate has a very wide model range with built-in SD-WAN. Sophos Firewall shares threat information with Sophos endpoint products and is managed from a cloud console. Palo Alto Networks manages hardware, virtual and cloud firewalls from one platform. Cisco Firewall uses Talos threat intelligence and fits well in networks built on Cisco. The right choice depends on your environment." },
+        { question: "Does a next-generation firewall need annual licensing or renewal?", answer: "Yes, in most cases. The hardware or base license runs the firewall, but intrusion prevention, web filtering, sandboxing and threat updates need a security subscription, and firmware updates need brand support. These are sold for one year or longer terms and must be renewed, so we align renewal dates across your firewalls." },
+        { question: "What is the difference between Fortinet, Sophos, Palo Alto Networks and Cisco firewalls?", answer: "All four offer full NGFW protection. FortiGate has a very wide model range with built-in SD-WAN. Sophos Firewall shares threat information with Sophos endpoint products and is managed from a cloud console. Palo Alto Networks manages hardware, virtual and cloud firewalls from one platform. Cisco Firewall uses Talos threat intelligence and fits well in networks built on Cisco. The right choice depends on your environment.",
+          links: [
+            { text: "FortiGate", href: "/fortinet-firewall-products" },
+            { text: "Sophos Firewall", href: "/sophos-firewall-products" },
+            { text: "Palo Alto Networks", href: "/palo-alto-networks-partner-dubai" },
+            { text: "Cisco Firewall", href: "/cisco-firewall-products" },
+          ],
+        },
         { question: "How is an NGFW different from a traditional firewall?", answer: "A traditional firewall allows or blocks connections by IP address, port and protocol. An NGFW also identifies the application and user behind the traffic, inspects content for exploits and malware, and can decrypt TLS traffic for inspection. That lets you write rules such as “allow Microsoft 365, block file-sharing apps” instead of opening ports." },
         { question: "Does a small business in Dubai need a next-generation firewall?", answer: "Most businesses whose staff use the internet, cloud apps or remote access benefit from one. Each brand we supply makes entry-level models for small offices that include VPN, web filtering and intrusion prevention when licensed. We size the firewall to your users and internet speed, so you do not pay for capacity you will not use." },
         {
           question: "Can a next-generation firewall stop ransomware?",
           answer: "It reduces the risk, but no firewall can guarantee prevention on its own. An NGFW can block malicious sites and files, detect exploit attempts, sandbox unknown files and limit an infected device’s access to other network zones. Ransomware protection also needs endpoint security, email security, patching and backups.",
-          links: [{ text: "endpoint security", href: "/endpoint-security" }],
+          links: [
+            { text: "endpoint security", href: "/endpoint-security" },
+            { text: "email security", href: "/email-security" },
+            { text: "backups", href: "/backup-as-a-service" },
+          ],
         },
         { question: "When should a business replace its firewall?", answer: "Replace it when the model reaches end of support, when it slows down with inspection turned on, or when you need features it cannot run. Unsupported firewalls receive no security fixes, so known weaknesses stay open. We check the end-of-support date for your model as part of the assessment." },
         {
@@ -528,11 +537,11 @@ export const nextGenerationFirewall: CyberSolutionPage = {
     tag: "Firewall consultation",
     heading: "Replacing or Adding\na Firewall?",
     highlightLast: 2,
-    text: "Tell us your current firewall model and licence expiry date, how many users and sites you have, and your internet links. A GS IT engineer will review it and send sizing options with an itemised quote.",
+    text: "Tell us your current firewall model and license expiry date, how many users and sites you have, and your internet links. A GS IT engineer will review it and send sizing options with an itemized quote.",
     steps: [
       { title: "Send your details", text: "Use the form, call or email us." },
       { title: "We review & size", text: "We may ask for a configuration export or a short call." },
-      { title: "You receive options", text: "Recommended model, bundle, term & itemised cost." },
+      { title: "You receive options", text: "Recommended model, bundle, term & itemized cost." },
     ],
     image: "/assets/images/cyber-security/next-generation-firewall-cta.webp",
     contacts: CONTACTS,
@@ -546,7 +555,7 @@ export const nextGenerationFirewall: CyberSolutionPage = {
       options: [
         "New next-generation firewall",
         { label: "Replace an end-of-life firewall", value: "Replace end-of-life firewall" },
-        { label: "Licence or subscription renewal", value: "Firewall license renewal" },
+        { label: "License or subscription renewal", value: "Firewall license renewal" },
         { label: "Configuration or rule migration", value: "Firewall configuration or migration" },
         { label: "Support for an existing firewall", value: "Firewall support" },
         "Other",
@@ -556,172 +565,4 @@ export const nextGenerationFirewall: CyberSolutionPage = {
     messagePlaceholder: "FortiGate 60F, subscription ends in March. 120 users, 2 offices, two 500 Mbps links.",
     submit: "Request a Firewall Consultation",
   },
-  jsonLd: [
-    {
-      "@context": "https://schema.org",
-      "@type": "WebPage",
-      "@id": `${SITE}/next-generation-firewall#webpage`,
-      url: `${SITE}/next-generation-firewall`,
-      name: "Next Generation Firewall Dubai | NGFW Solutions | GS IT",
-      description: "Next-generation firewall solutions in Dubai. GS IT assesses your network, sizes, supplies and configures the right NGFW and replaces end-of-life firewalls.",
-      inLanguage: "en",
-      isPartOf: {
-        "@type": "WebSite",
-        "@id": `${SITE}/#website`,
-        url: `${SITE}/`,
-        name: "GS IT",
-        publisher: {
-          "@id": BUSINESS_ID
-        }
-      },
-      publisher: {
-        "@id": BUSINESS_ID
-      },
-      primaryImageOfPage: {
-        "@type": "ImageObject",
-        url: `${SITE}/assets/images/cyber-security/next-generation-firewall-dubai-hero-mobile.jpeg`,
-        width: 990,
-        height: 741
-      },
-      breadcrumb: {
-        "@id": `${SITE}/next-generation-firewall#breadcrumb`
-      },
-      mainEntity: {
-        "@id": `${SITE}/next-generation-firewall#service`
-      }
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "BreadcrumbList",
-      "@id": `${SITE}/next-generation-firewall#breadcrumb`,
-      itemListElement: [
-        {
-          "@type": "ListItem",
-          position: 1,
-          name: "Home",
-          item: `${SITE}/`
-        },
-        {
-          "@type": "ListItem",
-          position: 2,
-          name: "Cybersecurity",
-          item: `${SITE}/cyber-security-solutions-dubai`
-        },
-        {
-          "@type": "ListItem",
-          position: 3,
-          name: "Next-Generation Firewall",
-          item: `${SITE}/next-generation-firewall`
-        }
-      ]
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "Service",
-      "@id": `${SITE}/next-generation-firewall#service`,
-      name: "Next-Generation Firewall Solutions in Dubai",
-      serviceType: "Next-generation firewall (NGFW) sizing, supply, configuration, migration and support",
-      description: "Assessment and sizing, supply and licensing, installation, configuration and rule migration, and ongoing support for next-generation firewalls for businesses in Dubai.",
-      url: `${SITE}/next-generation-firewall`,
-      image: `${SITE}/assets/images/cyber-security/next-generation-firewall-dubai-hero-mobile.jpeg`,
-      provider: {
-        "@id": BUSINESS_ID
-      },
-      areaServed: {
-        "@type": "City",
-        name: "Dubai",
-        containedInPlace: {
-          "@type": "Country",
-          name: "United Arab Emirates"
-        }
-      },
-      audience: {
-        "@type": "BusinessAudience",
-        name: "Businesses and IT teams in Dubai"
-      },
-      brand: [
-        {
-          "@type": "Brand",
-          name: "Fortinet"
-        },
-        {
-          "@type": "Brand",
-          name: "Sophos"
-        },
-        {
-          "@type": "Brand",
-          name: "Palo Alto Networks"
-        },
-        {
-          "@type": "Brand",
-          name: "Cisco"
-        }
-      ],
-      isRelatedTo: [
-        {
-          "@type": "Service",
-          name: "Cloud firewall",
-          url: `${SITE}/cloud-firewall`
-        },
-        {
-          "@type": "Service",
-          name: "Web application firewall",
-          url: `${SITE}/web-application-firewall-dubai`
-        },
-        {
-          "@type": "Service",
-          name: "AI application security",
-          url: `${SITE}/ai-application-security-dubai`
-        },
-        {
-          "@type": "Service",
-          name: "VPN Solutions",
-          url: `${SITE}/fortinet-zero-trust-access`
-        }
-      ],
-      hasOfferCatalog: {
-        "@type": "OfferCatalog",
-        name: "Next-generation firewall services",
-        itemListElement: [
-          {
-            "@type": "Offer",
-            itemOffered: {
-              "@type": "Service",
-              name: "Firewall assessment and sizing"
-            }
-          },
-          {
-            "@type": "Offer",
-            itemOffered: {
-              "@type": "Service",
-              name: "Firewall supply and licensing"
-            }
-          },
-          {
-            "@type": "Offer",
-            itemOffered: {
-              "@type": "Service",
-              name: "Firewall installation, configuration and migration"
-            }
-          },
-          {
-            "@type": "Offer",
-            itemOffered: {
-              "@type": "Service",
-              name: "Firewall support, renewals and policy reviews"
-            }
-          }
-        ]
-      }
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "FAQPage",
-      "@id": `${SITE}/next-generation-firewall#faq`,
-      isPartOf: {
-        "@id": `${SITE}/next-generation-firewall#webpage`
-      },
-      mainEntity: []
-    }
-  ],
 };

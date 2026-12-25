@@ -1,30 +1,14 @@
 // Generated word for word from the design handoff (pages/web-application-firewall-dubai.html).
-import type { CyberSolutionPage } from "../types";
-import { SITE } from "@/app/components/common/site";
+// Page content only: meta, OG/Twitter and schema are in ./seo.ts, joined by app/(user)/web-application-firewall-dubai/page.tsx.
+import type { CyberSolutionContent } from "../types";
 import { contactData, portfolioData } from "@/app/components/common/data";
-import { CLIENT_LOGOS, CONTACTS, CRUMBS, ROBOTS, SITE_NAME, partnerLogo } from "../shared/network-security-shared";
+import { CLIENT_LOGOS, CONTACTS, partnerLogo } from "../shared/network-security-shared";
 
-import { BUSINESS_ID } from "@/app/components/common/businessSchema";
 const HERO = "/assets/images/cyber-security/cyber-waf-hero.webp";
 const QUOTE = "#waf-quote";
 
-export const webApplicationFirewall: CyberSolutionPage = {
+export const webApplicationFirewall: CyberSolutionContent = {
   slug: "web-application-firewall-dubai",
-  seo: {
-    title: "Web Application Firewall Dubai | WAF Solutions UAE | GS IT",
-    description: "Web application firewall solutions in Dubai. GS IT assesses, deploys, tunes and supports cloud, virtual and physical WAFs for websites, portals and APIs.",
-    robots: ROBOTS,
-    ogSiteName: SITE_NAME,
-    ogLocale: "en_AE",
-    ogTitle: "Web Application Firewall (WAF) Solutions in Dubai | GS IT",
-    ogDescription: "Protect websites, portals and APIs with the right cloud, virtual or physical WAF. Multi-brand assessment, deployment, tuning and support from GS IT in Dubai.",
-    image: "/assets/images/cyber-security/cyber-waf-og.jpg",
-    imageWidth: 1200,
-    imageHeight: 630,
-    imageAlt: "Web Application Firewall – GS IT Dubai",
-    twitterTitle: "Web Application Firewall (WAF) Solutions in Dubai | GS IT",
-    twitterDescription: "Protect websites, portals and APIs with the right cloud, virtual or physical WAF. Multi-brand assessment, deployment, tuning and support from GS IT in Dubai.",
-  },
   hero: { 
     tag: "WAF solutions · Dubai",
     heading: "Web Application Firewall\nSolutions in Dubai",
@@ -33,7 +17,7 @@ export const webApplicationFirewall: CyberSolutionPage = {
       "Stop attacks on your website, customer portal and APIs before they cost you sales, data or downtime. GS IT recommends the right WAF for your hosting and traffic, then deploys, tunes and supports it for you.",
     // keypoints: ["Multi-brand advice, not a single-product pitch", "Cloud, virtual or physical WAF to suit your hosting", "Itemised quote before you commit"],
     buttons: [
-      { text: "Get a WAF Recommendation", href: QUOTE, outline: false },
+      { text: "Get a WAF Recommendation", shortText: "Get WAF Advice", href: QUOTE, outline: false, hideUrl: true },
       { text: `Call ${contactData.phone}`, href: contactData.phoneHref, outline: true, icon: "Phone" },
     ],
     points: [
@@ -44,7 +28,8 @@ export const webApplicationFirewall: CyberSolutionPage = {
     ],
     image: {
       src: HERO,
-      alt: "Web application firewall shield blocking malicious traffic and bots before they reach websites, APIs, cloud services and servers",
+      // one alt for the banner and the share image (SEO handoff)
+      alt: "Shield with padlock blocking attack traffic before it reaches a website, cloud service and server, with the Dubai skyline behind",
       width: 1500,
       height: 920,
     },
@@ -58,10 +43,11 @@ export const webApplicationFirewall: CyberSolutionPage = {
         tag: "WAF capabilities",
         heading: "Key Features of a\nWeb Application Firewall",
         highlightLast: 3,
-        subhead: "Most WAFs share a core feature set. Advanced features vary by brand, product and licence, so we check them for every proposal.",
+        subhead: "Most WAFs share a core feature set. Advanced features vary by brand, product and license, so we check them for every proposal.",
       },
       columns: 3,
       items: [],
+      allTabsInHtml: true, // the Advanced Features cards are in the page HTML too, hidden until their tab is picked
       tabs: [
         {
           label: "Core Features",
@@ -77,11 +63,11 @@ export const webApplicationFirewall: CyberSolutionPage = {
         },
         {
           label: "Advanced Features",
-          sub: "Depend on the product and licence",
+          sub: "Depend on the product and license",
           items: [
             { title: "Bot Management", description: "Separates good bots from bad ones beyond simple rate limits." },
             { title: "API Discovery & Schema Rules", description: "Finds API endpoints and enforces their expected structure." },
-            { title: "Machine-Learning Detection", description: "Learns normal application behaviour to catch unknown attacks." },
+            { title: "Machine-Learning Detection", description: "Learns normal application behavior to catch unknown attacks." },
             { title: "Malware Scanning of Uploads", description: "Scans files uploaded through forms and portals." },
             { title: "Payment Page Script Protection", description: "Monitors browser scripts on checkout pages for tampering." },
             { title: "Reverse-Proxy Authentication", description: "Asks users to log in at the WAF before reaching the app." },
@@ -120,6 +106,7 @@ export const webApplicationFirewall: CyberSolutionPage = {
     {
       id: "waf-services",
       type: "stepTabs",
+      allStepsInHtml: true, // steps 02 to 05 are in the page HTML too, hidden until each is picked
       head: {
         tag: "WAF services in Dubai",
         heading: "WAF Assessment,\nDeployment & Support",
@@ -135,11 +122,11 @@ export const webApplicationFirewall: CyberSolutionPage = {
         {
           title: "Multi-Brand Recommendation",
           text: "We compare cloud, virtual and physical options from leading WAF brands against your hosting, traffic and budget.",
-          receive: { label: "You receive", text: "Written recommendation and itemised quote" },
+          receive: { label: "You receive", text: "Written recommendation and itemized quote" },
         },
         {
           title: "Supply & Deployment",
-          text: "We supply the hardware, VM licence or cloud subscription and place the WAF in front of your applications.",
+          text: "We supply the hardware, VM license or cloud subscription and place the WAF in front of your applications.",
           receive: { label: "You receive", text: "WAF live in front of your applications" },
         },
         {
@@ -149,7 +136,7 @@ export const webApplicationFirewall: CyberSolutionPage = {
         },
         {
           title: "Ongoing Support",
-          text: "We adjust rules when your applications change, review alerts with you and manage licence renewals.",
+          text: "We adjust rules when your applications change, review alerts with you and manage license renewals.",
           receive: { label: "You receive", text: "Support scope agreed in your proposal" },
         },
       ],
@@ -163,7 +150,7 @@ export const webApplicationFirewall: CyberSolutionPage = {
             "Login, payment or API features",
             "Any compliance target, such as PCI DSS",
           ],
-          button: { text: "Start with an assessment", href: QUOTE },
+          button: { text: "Start with an assessment", shortText: "Start Assessment", href: QUOTE, hideUrl: true },
         },
       ],
     },
@@ -174,7 +161,7 @@ export const webApplicationFirewall: CyberSolutionPage = {
         tag: "Web application attacks",
         heading: "What a WAF\nProtects Against",
         highlightLast: 2,
-        subhead: "The common attacks a WAF can detect and block. Exact protection depends on the product and licence.",
+        subhead: "The common attacks a WAF can detect and block. Exact protection depends on the product and license.",
       },
       columns: 3,
       items: [
@@ -246,9 +233,10 @@ export const webApplicationFirewall: CyberSolutionPage = {
         {
           kind: "band",
           title: "Not sure which WAF fits your applications?",
-          text: "Tell us what you need to protect and where it is hosted. We’ll recommend an option and send an itemised quote.",
+          text: "Tell us what you need to protect and where it is hosted. We’ll recommend an option and send an itemized quote.",
+          fitButtons: true, // phones: a long label swaps to its shortText instead of wrapping
           buttons: [
-            { text: "Get a WAF Recommendation", href: QUOTE },
+            { text: "Get a WAF Recommendation", shortText: "Get WAF Advice", href: QUOTE, hideUrl: true },
             { text: `Call ${contactData.phone}`, href: contactData.phoneHref, outline: true, icon: "Phone" },
           ],
         },
@@ -283,7 +271,7 @@ export const webApplicationFirewall: CyberSolutionPage = {
               title: "Virtual WAF",
               text: { text: "Runs on your VMware, Hyper-V or KVM hosts, or in your own Microsoft Azure subscription." },
               rows: [
-                { label: "Choose this when", text: "Applications run in your data centre or Azure subscription and inspection must stay inside your environment." },
+                { label: "Choose this when", text: "Applications run in your data center or Azure subscription and inspection must stay inside your environment." },
                 { label: "Keep in mind", text: "The VM needs CPU and memory sized to your traffic, plus updates and monitoring." },
               ],
             },
@@ -374,7 +362,7 @@ export const webApplicationFirewall: CyberSolutionPage = {
           ],
         },
       ],
-      after: [{ kind: "band", title: "Not sure which brand fits?", buttons: [{ text: "Ask for a recommendation", href: QUOTE }] }],
+      after: [{ kind: "band", title: "Not sure which brand fits?", fitButtons: true, buttons: [{ text: "Ask for a recommendation", shortText: "Ask for Advice", href: QUOTE, hideUrl: true }] }],
     },
     {
       id: "waf-licensing",
@@ -389,8 +377,8 @@ export const webApplicationFirewall: CyberSolutionPage = {
       table: {
         rows: [
           { label: "Appliance & Yearly Subscriptions", text: "Buy the hardware once, then renew security services and support each year." },
-          { label: "Term Licence for a VM", text: "A licence for a set VM size, renewed each term. Larger sizes cost more." },
-          { label: "Cloud Marketplace", text: "Run the WAF in your cloud account and bring a licence or pay as you go." },
+          { label: "Term License for a VM", text: "A license for a set VM size, renewed each term. Larger sizes cost more." },
+          { label: "Cloud Marketplace", text: "Run the WAF in your cloud account and bring a license or pay as you go." },
           { label: "SaaS Plan", text: "A monthly or yearly plan, with features set by the plan tier." },
         ],
       },
@@ -403,7 +391,7 @@ export const webApplicationFirewall: CyberSolutionPage = {
           "Add-ons such as bot or API protection",
           "Support level after go-live",
         ],
-        foot: "You receive an itemised quote that separates hardware, licences and services.",
+        foot: "You receive an itemized quote that separates hardware, licenses and services.",
       },
     },
     { id: "client-reviews", type: "reviews", head: { tag: "Client reviews", heading: "Trusted by\n1,500+ Dubai Businesses", highlightLast: 3, subhead: "" } },
@@ -438,7 +426,7 @@ export const webApplicationFirewall: CyberSolutionPage = {
           kind: "links",
           columns: 3,
           items: [
-            { title: "Next-Generation Firewall", text: "Protects your office and data centre edge with application control, intrusion prevention and VPN.", href: "/next-generation-firewall", more: "Explore NGFW" },
+            { title: "Next-Generation Firewall", text: "Protects your office and data center edge with application control, intrusion prevention and VPN.", href: "/next-generation-firewall", more: "Explore NGFW" },
             { title: "Cloud Firewall", text: "Network security for workloads and traffic in Microsoft Azure.", href: "/cloud-firewall", more: "Explore cloud firewall" },
             {
               title: "AI Application Security",
@@ -462,6 +450,7 @@ export const webApplicationFirewall: CyberSolutionPage = {
         contact: true,
       },
       left: 4,
+      showAllOnMobile: true, // all 8 questions on phones, no "See All" button
       items: [
         {
           question: "What is a web application firewall (WAF)?",
@@ -472,16 +461,26 @@ export const webApplicationFirewall: CyberSolutionPage = {
           question: "What is the difference between a WAF and a network firewall?",
           answer:
             "A network firewall controls which traffic can enter or leave your network, based on ports, addresses, applications and users. A WAF looks inside web requests to your own applications and blocks attacks hidden in allowed HTTPS traffic. They solve different problems, so most businesses with public web applications use both.",
+          links: [
+            { text: "network firewall", href: "/next-generation-firewall" },
+          ],
         },
         {
           question: "Do I need a WAF if my website is hosted by a provider or in the cloud?",
           answer:
             "Usually, yes. Hosting providers secure their servers, but your application code, plugins and logins remain your responsibility. A cloud WAF works in front of almost any host through a DNS change. For applications in your own Microsoft Azure subscription, a virtual WAF is another option.",
+          links: [
+            { text: "Hosting providers", href: "/web-hosting" },
+            { text: "Microsoft Azure subscription", href: "/azure-cloud-solutions" },
+          ],
         },
         {
           question: "Which WAF should I choose: FortiWeb, FortiAppSec Cloud, Sophos or Cloudflare?",
           answer:
             "It depends on where your applications run and what you already use. FortiWeb suits several applications or APIs that you host yourself. FortiAppSec Cloud and Cloudflare WAF suit sites on any host. Sophos Web Server Protection suits businesses already on Sophos Firewall. GS IT compares them for your setup first.",
+          links: [
+            { text: "Sophos Firewall", href: "/sophos-firewall-products" },
+          ],
         },
         {
           question: "Will a WAF slow down my website or block real customers?",
@@ -496,12 +495,12 @@ export const webApplicationFirewall: CyberSolutionPage = {
         {
           question: "How is a WAF licensed, and how much does it cost in Dubai?",
           answer:
-            "It depends on the form factor. Appliances need yearly security and support subscriptions, virtual WAFs use term or pay-as-you-go licences, and cloud WAFs use monthly or annual plans. Cost depends on the number of applications, traffic, add-ons and support. GS IT provides an itemised quote after a short assessment.",
+            "It depends on the form factor. Appliances need yearly security and support subscriptions, virtual WAFs use term or pay-as-you-go licenses, and cloud WAFs use monthly or annual plans. Cost depends on the number of applications, traffic, add-ons and support. GS IT provides an itemized quote after a short assessment.",
         },
         {
           question: "Can GS IT manage our WAF after deployment?",
           answer:
-            "Yes. After go-live, GS IT can review WAF events, adjust rules when your applications change, add exceptions for new features and handle licence renewals. The support scope, including how changes are requested, is agreed with you and written into your proposal before any work starts.",
+            "Yes. After go-live, GS IT can review WAF events, adjust rules when your applications change, add exceptions for new features and handle license renewals. The support scope, including how changes are requested, is agreed with you and written into your proposal before any work starts.",
         },
       ],
     },
@@ -510,11 +509,11 @@ export const webApplicationFirewall: CyberSolutionPage = {
     tag: "Get a WAF quote",
     heading: "Get the Right WAF for\nYour Applications",
     highlightLast: 2,
-    text: "Tell us which websites, portals or APIs you need to protect and where they are hosted. We’ll recommend the best-fit WAF and send an itemised quote covering hardware, licences and services.",
+    text: "Tell us which websites, portals or APIs you need to protect and where they are hosted. We’ll recommend the best-fit WAF and send an itemized quote covering hardware, licenses and services.",
     steps: [
       { title: "Share your applications", text: "Use the form, call or email us." },
       { title: "Short assessment", text: "We review hosting, traffic and requirements with you." },
-      { title: "Recommendation & quote", text: "You receive the proposed option, licences and services, itemised." },
+      { title: "Recommendation & quote", text: "You receive the proposed option, licenses and services, itemized." },
     ],
     image: HERO,
     contacts: CONTACTS,
@@ -535,7 +534,7 @@ export const webApplicationFirewall: CyberSolutionPage = {
         show: ["consultation"],
         empty: "Select hosting",
         options: [
-          { label: "On-premises or own data centre", value: "On-premises or own data center" },
+          { label: "On-premises or own data center", value: "On-premises or own data center" },
           { label: "Public cloud", value: "Public cloud (AWS, Azure, Google Cloud)" },
           "Hosting provider or managed hosting",
           "Mixed or not sure",
@@ -546,161 +545,4 @@ export const webApplicationFirewall: CyberSolutionPage = {
     messagePlaceholder: "Online store and customer portal, plus an API for our mobile app.",
     submit: "Request a WAF Recommendation",
   },
-  jsonLd: [
-    {
-      "@context": "https://schema.org",
-      "@type": "WebPage",
-      "@id": `${SITE}/web-application-firewall-dubai#webpage`,
-      url: `${SITE}/web-application-firewall-dubai`,
-      name: "Web Application Firewall Dubai | WAF Solutions UAE | GS IT",
-      description: "Web application firewall solutions in Dubai. GS IT assesses, deploys, tunes and supports cloud, virtual and physical WAFs for websites, portals and APIs.",
-      inLanguage: "en",
-      isPartOf: {
-        "@type": "WebSite",
-        "@id": `${SITE}/#website`,
-        url: `${SITE}/`,
-        name: "GS IT",
-        publisher: {
-          "@id": BUSINESS_ID
-        }
-      },
-      publisher: {
-        "@id": BUSINESS_ID
-      },
-      primaryImageOfPage: {
-        "@type": "ImageObject",
-        url: `${SITE}/assets/images/cyber-security/cyber-waf-og.jpg`,
-        width: 1200,
-        height: 630
-      },
-      breadcrumb: {
-        "@id": `${SITE}/web-application-firewall-dubai#breadcrumb`
-      },
-      mainEntity: {
-        "@id": `${SITE}/web-application-firewall-dubai#service`
-      }
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "BreadcrumbList",
-      "@id": `${SITE}/web-application-firewall-dubai#breadcrumb`,
-      itemListElement: [
-        {
-          "@type": "ListItem",
-          position: 1,
-          name: "Home",
-          item: `${SITE}/`
-        },
-        {
-          "@type": "ListItem",
-          position: 2,
-          name: "Cybersecurity",
-          item: `${SITE}/cyber-security-solutions-dubai`
-        },
-        {
-          "@type": "ListItem",
-          position: 3,
-          name: "Web Application Firewall",
-          item: `${SITE}/web-application-firewall-dubai`
-        }
-      ]
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "Service",
-      "@id": `${SITE}/web-application-firewall-dubai#service`,
-      name: "Web Application Firewall (WAF) Solutions in Dubai",
-      serviceType: "Web application firewall assessment, deployment, configuration and support",
-      description: "Assessment of public websites, portals and APIs, recommendation of a cloud, virtual or physical WAF, supply, deployment, configuration, tuning and ongoing support for businesses in Dubai.",
-      url: `${SITE}/web-application-firewall-dubai`,
-      provider: {
-        "@id": BUSINESS_ID
-      },
-      areaServed: {
-        "@type": "City",
-        name: "Dubai",
-        containedInPlace: {
-          "@type": "Country",
-          name: "United Arab Emirates"
-        }
-      },
-      audience: {
-        "@type": "BusinessAudience",
-        name: "Businesses in Dubai with public websites, portals and APIs"
-      },
-      isRelatedTo: [
-        {
-          "@type": "Service",
-          name: "Next-Generation Firewall",
-          url: `${SITE}/next-generation-firewall`
-        },
-        {
-          "@type": "Service",
-          name: "Cloud Firewall",
-          url: `${SITE}/cloud-firewall`
-        },
-        {
-          "@type": "Service",
-          name: "AI Application Security",
-          url: `${SITE}/ai-application-security-dubai`
-        }
-      ],
-      hasOfferCatalog: {
-        "@type": "OfferCatalog",
-        name: "WAF services",
-        itemListElement: [
-          {
-            "@type": "Offer",
-            itemOffered: {
-              "@type": "Service",
-              name: "WAF Assessment",
-              description: "We list your public websites, portals and APIs, check how each is hosted and identify what needs protecting first."
-            }
-          },
-          {
-            "@type": "Offer",
-            itemOffered: {
-              "@type": "Service",
-              name: "Multi-Brand Recommendation",
-              description: "We compare cloud, virtual and physical options from leading WAF brands against your hosting, traffic and budget."
-            }
-          },
-          {
-            "@type": "Offer",
-            itemOffered: {
-              "@type": "Service",
-              name: "Supply & Deployment",
-              description: "We supply the hardware, VM licence or cloud subscription and place the WAF in front of your applications."
-            }
-          },
-          {
-            "@type": "Offer",
-            itemOffered: {
-              "@type": "Service",
-              name: "Configuration & Tuning",
-              description: "We set up rules, certificates and exceptions, test them on your real traffic and then switch on blocking."
-            }
-          },
-          {
-            "@type": "Offer",
-            itemOffered: {
-              "@type": "Service",
-              name: "Ongoing Support",
-              description: "We adjust rules when your applications change, review alerts with you and manage licence renewals."
-            }
-          }
-        ]
-      },
-      image: `${SITE}/assets/images/cyber-security/cyber-waf-og.jpg`
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "FAQPage",
-      "@id": `${SITE}/web-application-firewall-dubai#faq`,
-      isPartOf: {
-        "@id": `${SITE}/web-application-firewall-dubai#webpage`
-      },
-      mainEntity: []
-    }
-  ],
 };
