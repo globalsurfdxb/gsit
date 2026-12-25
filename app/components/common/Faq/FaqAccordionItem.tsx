@@ -38,7 +38,7 @@ export default function FaqAccordionItem({ number, question, answer, links, isOp
   );
 
   return (
-    <div className="border-b border-[#D3D3D3] ptfst pt-4">
+    <div className="border-b border-[#D3D3D3] ptfst ">
       {heading ? <h3>{button}</h3> : button}
 
       <div
@@ -46,9 +46,15 @@ export default function FaqAccordionItem({ number, question, answer, links, isOp
         style={{ gridTemplateRows: isOpen ? "1fr" : "0fr" }}
       >
         <div className="overflow-hidden">
-          <p className="text-paragraph text-[14px] md:text-[16px]  leading-[1.86] md:leading-[1.625] pb-4 pl-7  3xl:pl-8 max-w-[66ch]">
-            <Linked value={{ text: answer, links }} />
-          </p>
+          {/* A line break ("\n") in the answer starts a new paragraph */}
+          {answer.split("\n").map((para, i, all) => (
+            <p
+              key={i}
+              className={`text-paragraph text-[14px] md:text-[16px]  leading-[1.86] md:leading-[1.625] pl-7  3xl:pl-8 max-w-[66ch] ${i === all.length - 1 ? "pb-4" : "pb-3"}`}
+            >
+              <Linked value={{ text: para, links }} />
+            </p>
+          ))}
         </div>
       </div>
     </div>

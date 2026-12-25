@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { Fragment, useState } from "react";
 import FaqAccordionItem from "./FaqAccordionItem";
 import Link from "next/link";
 import SectionHeader from "@/app/components/common/Heading/SectionHeader";
@@ -9,6 +9,15 @@ interface FaqItem {
   question: string;
   answer: string;
   links?: { text: string; href?: string }[]; // phrases in the answer that link to another page
+  // opt-in: the question's group; a subheading with it shows above the first question of each group
+  category?: string;
+}
+
+// Group subheading, shown before a question whose category differs from the one before it (in the same list)
+function CategoryHeading({ list, i }: { list: FaqItem[]; i: number }) {
+  const c = list[i].category;
+  if (!c || (i > 0 && list[i - 1].category === c)) return null;
+  return <h3 className={`text-[18px] md:text-[20px] leading-[1.3] font-semibold text-[#111] pb-1 ${i > 0 ? "pt-8" : "pt-6 lg:pt-0"}`}>{c}</h3>;
 }
 
 interface FaqHeaderProps {
@@ -75,8 +84,9 @@ export default function FaqSection({
           <div className="lg:hidden">
             {/* Always visible first 5 */}
             {alwaysVisible.map((item, i) => (
+              <Fragment key={i}>
+              <CategoryHeading list={faqData} i={i} />
               <FaqAccordionItem
-                key={i}
                 number={String(i + 1).padStart(2, "0")}
                 question={item.question}
                 answer={item.answer}
@@ -85,6 +95,7 @@ export default function FaqSection({
                 isOpen={openIndex === i}
                 onToggle={() => toggle(i)}
               />
+              </Fragment>
             ))}
 
             {/* Animated hidden items */}
@@ -112,8 +123,9 @@ export default function FaqSection({
                     {hiddenItems.map((item, i) => {
                       const globalIndex = MOBILE_LIMIT + i;
                       return (
+                        <Fragment key={globalIndex}>
+                        <CategoryHeading list={faqData} i={globalIndex} />
                         <FaqAccordionItem
-                          key={globalIndex}
                           number={String(globalIndex + 1).padStart(2, "0")}
                           question={item.question}
                           answer={item.answer}
@@ -122,6 +134,7 @@ export default function FaqSection({
                           isOpen={openIndex === globalIndex}
                           onToggle={() => toggle(globalIndex)}
                         />
+                        </Fragment>
                       );
                     })}
                   </div>
@@ -159,8 +172,9 @@ export default function FaqSection({
           <div className="hidden lg:grid grid-cols-2 gap-x-10 lg:gap-x-[70px] lg:pt-6.5">
             <div className="fistsec">
               {leftColumn.map((item, i) => (
+                <Fragment key={i}>
+                <CategoryHeading list={leftColumn} i={i} />
                 <FaqAccordionItem
-                  key={i}
                   number={String(i + 1).padStart(2, "0")}
                   question={item.question}
                   answer={item.answer}
@@ -169,14 +183,16 @@ export default function FaqSection({
                   isOpen={openIndex === i}
                   onToggle={() => toggle(i)}
                 />
+                </Fragment>
               ))}
             </div>
             <div>
               {rightColumn.map((item, i) => {
                 const globalIndex = sliceList + i;
                 return (
+                  <Fragment key={globalIndex}>
+                  <CategoryHeading list={rightColumn} i={i} />
                   <FaqAccordionItem
-                    key={globalIndex}
                     number={String(globalIndex + 1).padStart(2, "0")}
                     question={item.question}
                     answer={item.answer}
@@ -185,6 +201,7 @@ export default function FaqSection({
                     isOpen={openIndex === globalIndex}
                     onToggle={() => toggle(globalIndex)}
                   />
+                  </Fragment>
                 );
               })}
             </div>

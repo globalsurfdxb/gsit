@@ -903,9 +903,9 @@ export const sectionEightData = {
       url: "#",
     },
     {
-      label: "Switching provider?",
+      label: "Structured Handover",
       dark: true,
-      title: "Structured Handover",
+      title: "Switching provider?",
       description:
         "Already under AMC elsewhere? GS IT runs the handover in 3 business days with no gap in coverage. <a class='font-medium text-primary'>How switching works.</a>",
       url: "#",
@@ -1605,12 +1605,12 @@ export const slaEscalationData = {
 
 export const pricingPlansData = {
   tag: "Our IT AMC Plans",
-  heading: "How Much Does IT AMC \nCost in Dubai? 2026",
+  heading: "How Much Does IT AMC \nCost in Dubai?",
   highlightLast: 2,
   subhead:
-    "IT AMC pricing depends on your team size, device count, SLA tier, and compliance needs. Here's what to expect.",
+    "IT AMC pricing depends on your team size, device count, SLA tier, and compliance needs. Here's what to expect. Every plan includes a priority-based SLA with 0–10 minute remote response. Support hours and AV, ELV and SIRA coverage are scoped to your needs.",
   bannerText:
-    "Every plan includes a priority-based SLA with 0–10 minute remote response. Support hours and AV, ELV and SIRA coverage are scoped to your needs.",
+    "",
 
   plans: [
     {

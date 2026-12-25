@@ -87,6 +87,7 @@ export interface Choice {
   rows?: { label: string; text?: string; checks?: string[]; blue?: boolean }[];
   link?: { text: string; href: string; hideUrl?: boolean }; // text link with an arrow at the bottom; hideUrl: same-page "#…" target as a button, no address on hover
   button?: { text: string; href: string; hideUrl?: boolean }; // outline pill button at the bottom; hideUrl: optional, same-page "#…" target as a button, no address on hover
+  chips?: LinkItem[]; // optional small outline link pills under the link (e.g. the Wi-Fi sub-pages on /network-solutions)
   dark?: boolean; // navy card
   checks?: Rich[]; // ticked lines under a rule (e.g. sector cards on the SD-WAN page)
   buttons?: { text: string; href: string }[]; // full-width outline pill buttons stacked at the bottom (e.g. two Cisco product pages)
@@ -188,7 +189,8 @@ export interface RiskItem {
 }
 
 // Partner tile: a logo, or a brand name in text when there is no logo; href links the tile to the partner page
-export type PartnerTile = (Img | { text: string }) & { href?: string };
+// displayWidth (optional): the logo's width in px, to balance logos of different shapes (capped by the tile)
+export type PartnerTile = ((Img & { displayWidth?: number }) | { text: string }) & { href?: string };
 
 // One service on the "services" section
 export interface ServiceRow {
@@ -257,7 +259,7 @@ export type Section =
       flush?: boolean; // navy panel inside the table, not rising above its top edge
       overlap?: { title: string; items: (string | Rich)[] }; // Rich: a line with linked or bold phrases
     })
-  
+
   // plain: no boxes, large number above each title, three to a row
   // columns 5: three to a row from 768px, five from 1280px (web hosting migration); 4: two from 768px, four from 1280px
   | (Base & { type: "steps"; plain?: boolean; columns?: 4 | 5; items: { number: string; title: string; description: string; links?: LinkItem[] }[] })

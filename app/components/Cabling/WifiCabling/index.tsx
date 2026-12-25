@@ -20,9 +20,9 @@ export default function WifiCabling() {
     <>
       <BannerMain
         bannerData={data.hero}
-        contentWidthLg="55"
-        contentWidth3xl="55"
-        contentClass="md:!max-w-[55.25%]"
+       contentWidthLg="60"
+        contentWidth3xl="60"
+        contentClass="md:w-[65%]"
         subtitleClassName="!font-medium"
         descriptionClassName="!font-normal !text-[18px] !leading-[1.444]"
         desktopOverlay
