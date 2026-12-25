@@ -62,9 +62,24 @@ const blocks: Record<string, unknown>[] = [
     "@type": "BreadcrumbList",
     "@id": `${SCHEMA_URL}#breadcrumb`,
     itemListElement: [
-      { "@type": "ListItem", position: 1, name: "Home", item: canonicalUrl("/") },
-      { "@type": "ListItem", position: 2, name: "IT Services", item: canonicalUrl("/it-services-dubai") },
-      { "@type": "ListItem", position: 3, name: "Managed IT Services", item: SCHEMA_URL },
+      {
+        "@type": "ListItem",
+        position: 1,
+        name: "Home",
+        item: canonicalUrl("/"),
+      },
+      {
+        "@type": "ListItem",
+        position: 2,
+        name: "IT Services",
+        item: canonicalUrl("/it-services-dubai"),
+      },
+      {
+        "@type": "ListItem",
+        position: 3,
+        name: "Managed IT Services",
+        item: SCHEMA_URL,
+      },
     ],
   },
   {
@@ -77,32 +92,76 @@ const blocks: Record<string, unknown>[] = [
     url: SCHEMA_URL,
     description:
       "GS IT provides managed IT services in Dubai and across the UAE, taking ownership of running your IT with 24/7 monitoring, managed security, Microsoft cloud, tested recovery and a dedicated vCIO, under one SLA and one fixed monthly fee.",
-    provider: businessRef,
+    provider: {
+      "@type": "Organization",
+      name: "GS IT",
+      url: "https://www.gs-it.ae/",
+    },
     areaServed: [
       { "@type": "City", name: "Dubai" },
       { "@type": "Country", name: "United Arab Emirates" },
     ],
     audience: {
       "@type": "BusinessAudience",
-      audienceType: "Growing SMEs, enterprises and multi-location businesses in the UAE",
+      audienceType:
+        "Growing SMEs, enterprises and multi-location businesses in the UAE",
     },
     hasOfferCatalog: {
       "@type": "OfferCatalog",
       name: "Managed IT Services",
       itemListElement: [
-        ["24/7 Monitoring", "System health checked continuously, so most issues are caught before users notice."],
-        ["Patching & Maintenance", "Updates applied after hours to close gaps without disrupting work."],
-        ["Helpdesk & On-Site", "Qualified engineers handle requests, remote first and on-site when needed."],
-        ["Cybersecurity Management", "Firewalls, endpoints and email run together to detect and contain threats early."],
-        ["Vulnerability Management", "Weak points found and closed on a schedule, not after an incident."],
-        ["Network & Connectivity", "Stable connectivity across users, floors and branches."],
-        ["Microsoft 365 & Azure", "Tenants set up, secured and managed for stable cost and performance."],
-        ["Identity & Access", "Access is granted on a new hire's first day and removed on their last."],
-        ["Backup & Disaster Recovery", "Backups verified daily and recovery tested, so restoring is routine."],
-        ["IT Strategy & vCIO", "A dedicated vCIO aligns technology with business goals and budget."],
-        ["Reporting & Compliance", "Clear monthly evidence of performance, incidents and security status."],
-        ["Asset & Lifecycle", "Know what you own, what it costs and when it needs replacing."],
-      ].map(([name, description]) => ({ "@type": "Offer", itemOffered: { "@type": "Service", name, description } })),
+        [
+          "24/7 Monitoring",
+          "System health checked continuously, so most issues are caught before users notice.",
+        ],
+        [
+          "Patching & Maintenance",
+          "Updates applied after hours to close gaps without disrupting work.",
+        ],
+        [
+          "Helpdesk & On-Site",
+          "Qualified engineers handle requests, remote first and on-site when needed.",
+        ],
+        [
+          "Cybersecurity Management",
+          "Firewalls, endpoints and email run together to detect and contain threats early.",
+        ],
+        [
+          "Vulnerability Management",
+          "Weak points found and closed on a schedule, not after an incident.",
+        ],
+        [
+          "Network & Connectivity",
+          "Stable connectivity across users, floors and branches.",
+        ],
+        [
+          "Microsoft 365 & Azure",
+          "Tenants set up, secured and managed for stable cost and performance.",
+        ],
+        [
+          "Identity & Access",
+          "Access is granted on a new hire's first day and removed on their last.",
+        ],
+        [
+          "Backup & Disaster Recovery",
+          "Backups verified daily and recovery tested, so restoring is routine.",
+        ],
+        [
+          "IT Strategy & vCIO",
+          "A dedicated vCIO aligns technology with business goals and budget.",
+        ],
+        [
+          "Reporting & Compliance",
+          "Clear monthly evidence of performance, incidents and security status.",
+        ],
+        [
+          "Asset & Lifecycle",
+          "Know what you own, what it costs and when it needs replacing.",
+        ],
+      ].map(([name, description]) => ({
+        "@type": "Offer",
+        itemOffered: { "@type": "Service", name, description },
+      })),
     },
   },
   {
