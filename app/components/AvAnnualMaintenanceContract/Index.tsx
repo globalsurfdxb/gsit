@@ -20,7 +20,7 @@ const data = fillPortfolio(rawData);
 // AV annual maintenance contract (AMC) page. Same layout family as the AV consulting and AV programming pages.
 const Index = () => (
   <>
-    <BannerMain bannerData={data.bannerData as BannerData} descstyle="max-w-[82ch]" desktopOverlay />
+    <BannerMain bannerData={data.bannerData as BannerData} descstyle="max-w-[47ch] lg:max-w-[62ch]" desktopOverlay mobileImageHeight={340} mobileImagePosition="center top" />
     <TrustedBy TrustedbyData={TrustedbyData} />
     <OverviewBento data={data.overviewData as BentoData} variant={"subtitleBorder"} subtitleClass="max-w-[110ch]" />
     <CoverageTabs data={data.coverageData as CoverageTabsData} variant={"subtitle"} subtitleClass="max-w-[110ch]" />

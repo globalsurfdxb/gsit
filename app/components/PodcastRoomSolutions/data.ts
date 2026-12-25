@@ -1,4 +1,11 @@
 import { portfolioData } from "../common/data";
+import {
+  logoList,
+  videoRoomLogos,
+  audioDspLogos,
+  displayLogos,
+  controlSwitchingLogos,
+} from "../common/logos";
 
 export const bannerData = {
   tag: "Podcast Room Solutions · Dubai, UAE",
@@ -121,14 +128,17 @@ export const partnersHeaderData = {
   heading: "Brands We Integrate ",
   highlightLast: 1,
 }
-export const partnerslogoData = [
-  { src: "/assets/images/podcast-room-solutions/partner1.svg", alt: "" },
-  { src: "/assets/images/podcast-room-solutions/partner2.svg", alt: "" },
-  { src: "/assets/images/podcast-room-solutions/partner3.svg", alt: "" },
-  { src: "/assets/images/podcast-room-solutions/partner4.svg", alt: "" },
-  { src: "/assets/images/podcast-room-solutions/partner5.svg", alt: "" },  
-  { src: "/assets/images/podcast-room-solutions/partner5.svg", alt: "" },  
-];
+// Our Partners: each logo picked one by one from common/logos.ts, in this order
+export const partnerslogoData = logoList([
+  controlSwitchingLogos.qsys,
+  controlSwitchingLogos.extron,
+  controlSwitchingLogos.crestron,
+  audioDspLogos.biamp,
+  audioDspLogos.shure,
+  audioDspLogos.sennheiser,
+  displayLogos.sony,
+  videoRoomLogos.aver,
+]);
 export const whyChooseUsData = {
   tag: "WHY GS IT",
   heading: "Built Around \n Your Recording Needs",

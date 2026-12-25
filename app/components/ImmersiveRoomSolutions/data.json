@@ -731,15 +731,7 @@
    "certificateData": {
   "title": "Certified engineers",
   "description":
-    "The engineers who design, program and support your room hold industry and manufacturer certifications.",
-  "data": [
-    { "id": "cts", "src": "/assets/images/video-conf/tech-partner/ce1.svg", "alt": "AVIXA CTS" },
-    { "id": "crestron", "src": "/assets/images/video-conf/tech-partner/ce2.svg", "alt": "Crestron Certified Programmer" },
-    { "id": "biamp", "src": "/assets/images/video-conf/tech-partner/ce3.svg", "alt": "Biamp Certified" },
-    { "id": "amx-ace", "src": "/assets/images/video-conf/tech-partner/ce4.svg", "alt": "AMX Certified Expert" },
-    { "id": "anp", "src": "/assets/images/video-conf/tech-partner/ce5.svg", "alt": "AVIXA ANP" },
-    { "id": "qsys", "src": "/assets/images/video-conf/tech-partner/ce6.svg", "alt": "Q-SYS Control 101" }
-  ]
+    "The engineers who design, program and support your room hold industry and manufacturer certifications."
 },
   "deploymentData": {
     "tag": "How We Work",

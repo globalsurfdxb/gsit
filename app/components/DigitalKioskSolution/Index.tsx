@@ -32,7 +32,8 @@ const Index = () => {
       <WhoWeSupport data={IndustriesHeaderData} variant={'subtitle'} subtitleClass="max-w-[134ch]" />
       <WhyChooseUs data={whyChooseUsData} variant={'subtitle'} subtitleClass="max-w-full" />
       <Testimonials data={testimonialsData.review} header={testimonialsData.Header} />
-      <TechPartners headerData={partnersHeaderData} variant={'subtitle'} logo={partnerslogoData} />
+      {/* every logo in the same box, scaled to fit, so wide (Sony) and square (JBL) logos look the same size (Bose and Shure: see partnerslogoData) */}
+      <TechPartners headerData={partnersHeaderData} variant={'subtitle'} logo={partnerslogoData} imgheight="h-[32px] w-[110px] max-w-full lg:h-[44px] lg:w-[150px] 2xl:h-[52px] 2xl:w-[170px] object-contain mx-auto" />
       <FooterCta data={recomData} descclass="max-w-[67ch]"   />
       <FaqSection faqHeaderData={faqHeaderData} faqData={faqHeaderData.faqData} variant={'default'} />
 

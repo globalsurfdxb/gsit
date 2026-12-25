@@ -134,6 +134,9 @@ interface BannerProps {
   // mobileImagePosition picks the part kept (CSS object-position, e.g. "center 25%"). Left off: the photo at its own shape.
   mobileImageRatio?: string;
   mobileImagePosition?: string;
+  // Phones, opt-in: a fixed height in px for the mobile photo (e.g. 340), cropped to fill the width; mobileImagePosition
+  // picks the part kept. Left off: the photo at its own shape (at least 340px tall), or mobileImageRatio when set.
+  mobileImageHeight?: number;
 }
 // Partner badge: label above a logo on a white card
 function HeroBadge({
@@ -281,6 +284,7 @@ export default function BannerMain({
   art,
   mobileImageRatio,
   mobileImagePosition = "center",
+  mobileImageHeight,
 }: BannerProps) {
   const descW = parseMaxW(descstyle);
   // Dark on phones too, unless darkModeDesktopOnly keeps phones light
@@ -356,6 +360,22 @@ export default function BannerMain({
   // overlayFade: the soft white fade, its stops set per screen width (white desktopOverlay only)
   const fade = overlayFade?.length && desktopOverlay && !toneFade && !darkMode ? overlayFadeCss(overlayFade) : null;
 
+  // White ("bg-white") light buttons turn transparent wherever no overlay covers the photo behind the copy,
+  // so they don't sit on the photo as a white box. clearFrom: the screen width (px) from which that holds, 0 for never.
+  // Not on phones (the copy sits on a panel under the photo), dark banners, art or product shots.
+  const clearFrom = (() => {
+    if (art || productShot || darkMode) return 0;
+    let from: number;
+    if (customFade === "none") from = blackOverlay ? Infinity : tabletOverlay ? 1280 : 768; // tablet overlay: 768–1279px
+    else if (customFade || desktopOverlay || blackOverlay) from = Infinity;
+    else from = sideFadeWide ? Infinity : hideSideFade1300 ? 1300 : 1715; // default side fade ends at 3xl (1715px)
+    if (hidePx) from = Math.min(from, hidePx); // hideOverlayFrom removes every overlay from that width
+    // The tablet photo carries its own white fade up to xl (1280px), which hideOverlayFrom leaves in place
+    from = Math.max(from, bannerData.tabletImage ? 1280 : 768);
+    return Number.isFinite(from) ? from : 0;
+  })();
+  const clearCls = clearFrom ? `banner-btn-clear-${clearFrom}` : "";
+
   return (
     <section className={`rounded-2xl ${productShot ? "bg-white" : art ? "bg-white lg:bg-transparent" : ""}`}>
       {/* Phones: image on top, fading into the content below. Tablet and up use the background image. */}
@@ -378,8 +398,14 @@ export default function BannerMain({
             sizes="(max-width: 767px) 100vw, 1px"
             quality={imageQuality}
             alt={(useMobbannerAlt ? bannerData.mobbannerAlt : undefined) ?? bannerData.backgroundImageAlt ?? ""}
-            className={`w-full rounded-t-2xl object-cover ${mobileImageRatio ? "" : "min-h-[340px]"}`}
-            style={mobileImageRatio ? { aspectRatio: mobileImageRatio, objectPosition: mobileImagePosition } : undefined}
+            className={`w-full rounded-t-2xl object-cover ${mobileImageRatio || mobileImageHeight ? "" : "min-h-[340px]"}`}
+            style={
+              mobileImageHeight
+                ? { height: `${mobileImageHeight}px`, objectPosition: mobileImagePosition }
+                : mobileImageRatio
+                ? { aspectRatio: mobileImageRatio, objectPosition: mobileImagePosition }
+                : undefined
+            }
           />
 
           <div
@@ -489,6 +515,10 @@ export default function BannerMain({
         {hideCls && (
           // React puts this in <head> once per width, however many banners use it
           <style href={hideCls} precedence="default">{`@media (min-width: ${hidePx}px) { .${hideCls} { display: none !important; } }`}</style>
+        )}
+        {clearCls && (
+          // Once per width, like the overlay one above; unlayered, so it wins over Tailwind's bg-white
+          <style href={clearCls} precedence="default">{`@media (min-width: ${clearFrom}px) { .${clearCls} { background-color: transparent; } }`}</style>
         )}
         {fade && (
           <style href={fade.cls} precedence="default">
@@ -619,7 +649,7 @@ export default function BannerMain({
                         shortText={btn.shortText}
                         mobileText={btn.mobileText}
                         icon={btn.icon}
-                        bgButton={btn.bgButton}
+                        bgButton={clearCls && !btn.dark && btn.bgButton === "bg-white" ? `${btn.bgButton} ${clearCls}` : btn.bgButton}
                         dark={btn.dark}
                         href={btn.href}
                         hoverScroll={btn.hoverScroll}

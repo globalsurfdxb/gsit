@@ -1,33 +1,27 @@
-import BannerMain, { type FeatureItem as BannerData } from "@/app/components/common/Banner/BannerMain";
-import Overview, { type ITArchitectureData } from "@/app/components/common/Boxgrid/GridwithImageCard";
-import EquipmentAccordionTabs, { type EquipmentAccordionTabsData } from "@/app/components/common/AvSections/EquipmentAccordionTabs";
-import IconCardGrid, { type FeatureItem as IconGridData } from "@/app/components/common/IconCardGrid";
+import BannerMain from "@/app/components/common/Banner/BannerMain";
+import Overview from "@/app/components/common/Boxgrid/GridwithImageCard";
+import EquipmentAccordionTabs from "@/app/components/common/AvSections/EquipmentAccordionTabs";
+import IconCardGrid from "@/app/components/common/IconCardGrid";
 import TrustedBy from "@/app/components/common/TrustedBy";
 import Testimonials from "@/app/components/common/Testimonials";
 import { TrustedbyData, testimonialsData } from "@/app/components/common/data";
-import ChallengesTable, { type ChallengesTableData } from "@/app/components/common/AvSections/ChallengesTable";
-import WhyChooseUs, { type WhyDataType } from "@/app/components/common/AvSections/WhyChooseUs";
-import SizingGuide, { type SizingGuideData } from "@/app/components/common/AvSections/SizingGuide";
-import AuthorisedPartners, { type CategoryLogos } from "@/app/components/common/AvSections/AuthorisedPartners";
-import { type DeploymentDataType } from "@/app/components/common/AvSections/DeploymentStages";
+import ChallengesTable from "@/app/components/common/AvSections/ChallengesTable";
+import WhyChooseUs from "@/app/components/common/AvSections/WhyChooseUs";
+import SizingGuide from "@/app/components/common/AvSections/SizingGuide";
+import AuthorisedPartners from "@/app/components/common/AvSections/AuthorisedPartners";
 import HowWeWork from "@/app/components/common/AvSections/HowWeWork";
 import FaqSection from "@/app/components/common/Faq/FaqSection";
-import ContactCta, { type FeatureItem as CtaData } from "@/app/components/common/Banner/FooterCta";
+import ContactCta from "@/app/components/common/Banner/FooterCta";
 
-import RelatedServicesSection, { type RelatedServicesData } from "@/app/components/common/AvSections/RelatedServicesSection";
-
-
-import { fillPortfolio } from "@/app/components/common/fillPortfolio";
-import rawData from "./data.json";
-
-const data = fillPortfolio(rawData);
+import RelatedServicesSection from "@/app/components/common/AvSections/RelatedServicesSection";
+import { data } from "./data";
 
 const Index = () => (
   <>
     {/* customFade="none": no white overlay over the banner photo (the desktop banner photo has its own light fade behind the copy).
         tabletOverlay: white fade from the left on md to xl only (768–1279px), so the copy stays readable over the photo */}
     <BannerMain
-      bannerData={data.bannerData as BannerData}
+      bannerData={data.bannerData}
       contentWidthLg="60"
       customFade="none"
       tabletOverlay
@@ -36,21 +30,21 @@ const Index = () => (
     <TrustedBy TrustedbyData={TrustedbyData} />
     {/* Overview cards: on phones the grey of the card gradient starts top left (mirrored angle); tablet and up keep the default (top right) */}
     <Overview
-      data={data.overviewData as ITArchitectureData}
+      data={data.overviewData}
       bgColor="bg-[linear-gradient(103.31deg,#F6F6F6_-142.56%,#FFFFFF_108.03%)] md:bg-[linear-gradient(256.69deg,#F6F6F6_-142.56%,#FFFFFF_108.03%)]"
       variant={"defaultBorder"}
       subtitleClass="max-w-[47ch]"
     />
     <div id="sizing" className="scroll-mt-8">
       <SizingGuide
-        data={data.sizingData as SizingGuideData}
+        data={data.sizingData}
         renderAllTiers
         variant={"default"}
         subtitleClass="max-w-[56ch] lg:max-w-[40ch] 3xl:max-w-[56ch]"
       />
     </div>
     <EquipmentAccordionTabs
-      data={data.systemData as EquipmentAccordionTabsData}
+      data={data.systemData}
       gridcount="4"
       groupTitleTag="p"
       variant={"defaultBorder"}
@@ -58,30 +52,32 @@ const Index = () => (
     />
     <AuthorisedPartners
       headerData={data.partnersHeader}
-      category={data.partnersCategories as CategoryLogos[]}
+      category={data.partnersCategories}
+      certTitle={data.certTitle}
+      certifications={data.certifications}
       variant={"default"}
     />
 
     <IconCardGrid
-      data={data.formatsData as IconGridData}
+      data={data.formatsData}
       gridcount={4}
       variant={"subtitle"}
       subtitleClass="max-w-[110ch]"
     />
     <ChallengesTable
-      data={data.challengesData as ChallengesTableData}
+      data={data.challengesData}
       variant={"default"}
       subtitleClass="lg:max-w-[40ch] 2xl:max-w-[52ch]"
     />
     <Testimonials data={testimonialsData.review} header={data.reviewsHeader} />
     <WhyChooseUs
-      data={data.whyData as WhyDataType}
+      data={data.whyData}
       variant={"default"}
       subtitleClass=" lg:max-w-[40ch] 2xl:max-w-[55ch]"
     />
 
     <HowWeWork
-      data={data.deploymentData as DeploymentDataType}
+      data={data.deploymentData}
       listTitleTag="h3"
       variant={"subtitle"}
       subtitleClass=""
@@ -94,7 +90,7 @@ const Index = () => (
     />
     <div id="contact" className="scroll-mt-8">
       <ContactCta
-        data={data.ctaData as CtaData}
+        data={data.ctaData}
         descclass="max-w-[65ch]"
         hideOverlay
         sectionspace="pt-[393px] pb-4 md:py-82 2xl:py-[100px]  3xl:py-[135.5px]"
@@ -102,7 +98,7 @@ const Index = () => (
     </div>
 
     <RelatedServicesSection
-      data={data.relatedServicesData as RelatedServicesData}
+      data={data.relatedServicesData}
       variant={"defaultBorder"}
       subtitleClass=" lg:max-w-[40ch] 3xl:max-w-[53ch]"
     />

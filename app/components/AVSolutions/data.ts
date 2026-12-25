@@ -1,5 +1,6 @@
 import type { EnquiryTabsData } from "@/app/components/common/Sections/enquiry";
 import { portfolioData } from "../common/data";
+import { certificationLogos } from "../common/logos";
 export const bannerData = {
   tag: "AV COMPANY IN DUBAI DELIVERING ACROSS UAE SINCE 2013",
   heading: "Audio Video Solutions \n Company in Dubai",
@@ -565,6 +566,11 @@ export const partnersHeaderData = {
   heading: "Trusted Technology Alliances",
   highlightLast: 1 ,
   };
+// Shown under the partner logos in TechPartner: every certification in common/logos.ts, in its order
+export const certificationsData = {
+  title: "Certifications Held by Our Engineers",
+  logos: Object.values(certificationLogos),
+};
    export const TechnologyAlliancesData = [ 
   { src: "/assets/images/avsolution/partner2.svg", alt: "QSC" },  
   { src: "/assets/images/avsolution/partner3.svg", alt: "Bose" },  

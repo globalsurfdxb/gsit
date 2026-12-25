@@ -19,7 +19,7 @@ const Index = () => {
     <>
       <BannerMain bannerData={bannerData} useMobbannerAlt desktopOverlay classpointdes="lg:max-w-[210px] 2xl:max-w-[216px]" descstyle="max-w-[59ch]" padding={'pt-[336px]   pb-4 md:py-[82px]  lg:py-[80px] 2xl:py-[128px]  3xl:py-[136.5px]'} />
       <TrustedBy TrustedbyData={TrustedbyData} />
-      <Overview data={overviewData} headingAs="h2" spacey="pt-[333px] pb-4 md:py-82 2xl:py-[152px] 3xl:py-[165px]" maxw="max-w-[64.3ch]" />
+      <Overview data={overviewData} headingAs="h2" spacey="pt-[333px] pb-4 md:py-82 2xl:py-[152px] 3xl:py-[165px]" maxw="max-w-[64.3ch] md:max-w-[50.3ch]  lg:max-w-[64.3ch]" />
       {/* The hero's "Explore our services" button scrolls here (#services) */}
       <div id="services" className="scroll-mt-8">
         <OurServices data={servicesData} gridcount={3} variant={'subtitleBorder'} subtitleClass="lg:max-w-full" />
