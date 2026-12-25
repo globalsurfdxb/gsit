@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import LucideIcon from "@/app/components/common/LucideIcon";
+import HashButton from "@/app/components/common/HashButton";
 import { Linked } from "@/app/components/common/TextLinks";
 import type { InfoPanel, Tag } from "./types";
 import { DARK, TINT, Tick } from "./ui";
@@ -95,17 +96,28 @@ function Panel({ p }: { p: InfoPanel }) {
           <Linked value={p.text} className={d ? "font-medium text-white underline underline-offset-[3px]" : "font-medium text-primary underline underline-offset-[3px] hover:no-underline"} />
         </p>
       )}
-      {p.button && (
-        <Link
-          href={p.button.href}
-          className={`group/more mt-1.5 inline-flex items-center gap-2 self-start rounded-full border px-5 py-2.5 text-16 font-medium transition-colors duration-300 ${
+      {p.button &&
+        (() => {
+          const cls = `group/more mt-1.5 inline-flex items-center gap-2 self-start rounded-full border px-5 py-2.5 text-16 font-medium transition-colors duration-300 ${
             d ? "border-white bg-white text-primary hover:bg-white/90" : "border-primary bg-white text-primary hover:bg-primary hover:text-white"
-          }`}
-        >
-          {p.button.text}
-          <ArrowRight aria-hidden="true" strokeWidth={1.5} className="size-4 transition-transform duration-300 group-hover/more:translate-x-1" />
-        </Link>
-      )}
+          }`;
+          const inner = (
+            <>
+              {p.button.text}
+              <ArrowRight aria-hidden="true" strokeWidth={1.5} className="size-4 transition-transform duration-300 group-hover/more:translate-x-1" />
+            </>
+          );
+          // hideUrl on a same-page "#…" target: a button, so no address shows on hover
+          return p.button.hideUrl && p.button.href.startsWith("#") && p.button.href.length > 1 ? (
+            <HashButton href={p.button.href} className={cls}>
+              {inner}
+            </HashButton>
+          ) : (
+            <Link href={p.button.href} className={cls}>
+              {inner}
+            </Link>
+          );
+        })()}
     </div>
   );
 }

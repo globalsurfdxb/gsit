@@ -1,9 +1,20 @@
 import Index from "@/app/components/CyberSolutions/SdWanBranchConnectivityDubai/Index";
-import { solutionMetadata } from "@/app/components/CyberSolutions/seo";
-import { sdWanBranchConnectivityDubai } from "@/app/components/CyberSolutions/SdWanBranchConnectivityDubai/data";
+import {
+  sdWanBranchConnectivityDubaiMetadata,
+  sdWanBranchConnectivityDubaiJsonLd,
+} from "@/app/components/CyberSolutions/SdWanBranchConnectivityDubai/seo";
 
-export const metadata = solutionMetadata(sdWanBranchConnectivityDubai);
+// Async: the share image is read from the banner file (bannerShareImage)
+export const generateMetadata = sdWanBranchConnectivityDubaiMetadata;
 
-const page = () => <Index />;
+const page = () => (
+  <>
+    <script
+      type="application/ld+json"
+      dangerouslySetInnerHTML={{ __html: sdWanBranchConnectivityDubaiJsonLd() }}
+    />
+    <Index />
+  </>
+);
 
 export default page;

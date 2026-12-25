@@ -1,45 +1,24 @@
 // Generated word for word from the design handoff (pages/sd-wan-branch-connectivity-dubai.html).
-import type { CyberSolutionPage } from "../types";
-import { SITE } from "@/app/components/common/site";
+// Visible content only: the head tags and JSON-LD are in ./seo.ts (AGENTS.md "SEO files: one per page").
+import type { CyberSolutionContent } from "../types";
 import { contactData, portfolioData, portfolioFormatted } from "@/app/components/common/data";
-import { CLIENT_LOGOS, CONTACTS, ROBOTS, ROUTES, SITE_NAME, partnerLogo } from "../shared/it-infrastructure-shared";
+import { CLIENT_LOGOS, CONTACTS, ROUTES, partnerLogo } from "../shared/it-infrastructure-shared";
 
-import { BUSINESS_ID } from "@/app/components/common/businessSchema";
 const QUOTE = "#sdwan-quote";
-const PAGE = `${SITE}${ROUTES.sdWan}`;
-const OG = "/assets/images/network-solutions/sd-wan-branch-connectivity-dubai-og.jpg";
+// Phone banner, also the social-share image (mobile banner stays JPEG)
+const MOBILE = "/assets/images/network-solutions/sd-wan-branch-connectivity-dubai-og.jpg";
 
-export const sdWanBranchConnectivityDubai: CyberSolutionPage = {
+export const sdWanBranchConnectivityDubai: CyberSolutionContent = {
   slug: "sd-wan-branch-connectivity-dubai",
-  seo: {
-    title: "SD-WAN Solutions in Dubai | Branch Connectivity | GS IT",
-    description: "SD-WAN in Dubai for multi-branch businesses: WAN design, dual-link failover, MPLS and 4G/5G integration, Cisco, Fortinet, Aruba and Sophos, and managed support.",
-    robots: ROBOTS,
-    ogSiteName: SITE_NAME,
-    ogLocale: "en_AE",
-    ogTitle: "SD-WAN & Branch Connectivity in Dubai | GS IT",
-    ogDescription: "GS IT designs, installs and supports SD-WAN for businesses with several offices, stores or sites in Dubai, with automatic failover and central management.",
-    image: OG,
-    imageWidth: 1200,
-    imageHeight: 630,
-    imageAlt: "Diagram of a head office, data center and branch sites connected by an SD-WAN network",
-    twitterTitle: "SD-WAN & Branch Connectivity in Dubai | GS IT",
-    twitterDescription: "GS IT designs, installs and supports SD-WAN for businesses with several offices, stores or sites in Dubai, with automatic failover and central management.",
-  },
+  pageName: "SD-WAN & Branch Connectivity", // the enquiry form's product_page (was read from the breadcrumb schema)
   hero: {
     tag: "SD-WAN Dubai",
     heading: "SD-WAN Solutions &\nBranch Connectivity in Dubai",
     highlightLast: 4,
     description:
       "Connect your branches, data centers and cloud services over multiple WAN links, so every office, store and warehouse keeps working when a line fails. GS IT handles SD-WAN solution design, appliance rollout, migration, policy configuration, testing and managed support for multi-site businesses in Dubai.",
-    keypoints: [
-      "Better branch uptime with dual-link failover",
-      "Teams, ERP and card payments come before less urgent traffic",
-      "Simpler operations with central policy for every site",
-      "Better use of internet, broadband, MPLS and 4G/5G links",
-    ],
     buttons: [
-      { text: "Request an SD-WAN Assessment", href: QUOTE, outline: false },
+      { text: "Request an SD-WAN Assessment", shortText: "Request assessment", href: QUOTE, outline: false, hideUrl: true },
       { text: `Call ${contactData.phone}`, href: contactData.phoneHref, outline: true, icon: "Phone" },
     ],
     points: [
@@ -50,12 +29,13 @@ export const sdWanBranchConnectivityDubai: CyberSolutionPage = {
     ],
     image: {
       src: "/assets/images/network-solutions/sd-wan-branch-connectivity-dubai-hero.webp",
-      alt: "Network engineer monitoring branch connectivity across UAE sites on an SD-WAN central console in a Dubai office",
+      // One alt for every screen (desktop and phone banner) and the share image, from the SEO handoff
+      alt: "Network engineer at a desk monitoring branch connectivity across UAE sites on an SD-WAN console, with a network switch and server racks behind",
       width: 1856,
       height: 630,
     },
     // Phone banner (below 768px): the social-share image
-    mobbanner: OG,
+    mobbanner: MOBILE,
   },
   sections: [
     { type: "logos", label: "Trusted By", logos: CLIENT_LOGOS, small: true },
@@ -169,8 +149,8 @@ export const sdWanBranchConnectivityDubai: CyberSolutionPage = {
           icon: "Activity",
           title: "Monitoring, Maintenance & Support",
           dim: "",
-          text: ["We monitor link and application performance and keep appliances, licences and firmware up to date."],
-          list: ["Branch performance monitoring", "Firmware and licence renewals", "Fault handling with providers"],
+          text: ["We monitor link and application performance and keep appliances, licenses and firmware up to date."],
+          list: ["Branch performance monitoring", "Firmware and license renewals", "Fault handling with providers"],
           link: { text: "Compare support models", href: "#managed-sd-wan" },
         },
       ],
@@ -333,7 +313,7 @@ export const sdWanBranchConnectivityDubai: CyberSolutionPage = {
                 values: [
                   { text: "Internet lines and firewalls" },
                   { text: "Access circuits and bandwidth per site, usually on multi-year terms" },
-                  { text: "Edge devices, subscription licences, internet links and management" },
+                  { text: "Edge devices, subscription licenses, internet links and management" },
                 ],
               },
             ],
@@ -344,7 +324,7 @@ export const sdWanBranchConnectivityDubai: CyberSolutionPage = {
           icon: "Info",
           title: "It is not either/or.",
           text: {
-            text: "SD-WAN can run over an existing MPLS circuit, and MPLS still suits some latency-sensitive sites. SD-WAN is not automatically cheaper either: the total depends on the links, licences and support you choose, which is why we price each design site by site.",
+            text: "SD-WAN can run over an existing MPLS circuit, and MPLS still suits some latency-sensitive sites. SD-WAN is not automatically cheaper either: the total depends on the links, licenses and support you choose, which is why we price each design site by site.",
           },
         },
       ],
@@ -390,7 +370,7 @@ export const sdWanBranchConnectivityDubai: CyberSolutionPage = {
                   { text: "switching & routing", href: ROUTES.switching },
                 ],
               },
-              button: { text: "Request an Assessment", href: QUOTE },
+              button: { text: "Request an Assessment", href: QUOTE, hideUrl: true },
             },
           ],
         },
@@ -402,36 +382,42 @@ export const sdWanBranchConnectivityDubai: CyberSolutionPage = {
             {
               icon: "Store",
               title: "Retail Chains",
+              titleAs: "h4", // H4 under the group title (SEO handoff)
               text: { text: "Keep POS, payments and stock systems online in every store." },
               checks: [{ text: "Backup link for card payments" }, { text: "Guest Wi-Fi kept separate", links: [{ text: "Wi-Fi", href: ROUTES.managedWifi }] }],
             },
             {
               icon: "Warehouse",
               title: "Warehouses & Logistics",
+              titleAs: "h4", // H4 under the group title (SEO handoff)
               text: { text: "Connect warehouse systems, scanners and cameras across yards and depots." },
               checks: [{ text: "Stable links for WMS and ERP" }, { text: "4G/5G for yards and remote sites" }],
             },
             {
               icon: "Hotel",
               title: "Hotels & Hospitality",
+              titleAs: "h4", // H4 under the group title (SEO handoff)
               text: { text: "Link property systems, bookings and back office to head office and the cloud." },
               checks: [{ text: "Guest internet separate from operations" }, { text: "Priority for PMS and booking traffic" }],
             },
             {
               icon: "BriefcaseMedical",
               title: "Healthcare Groups",
+              titleAs: "h4", // H4 under the group title (SEO handoff)
               text: { text: "Connect clinics and pharmacies to shared patient and booking systems." },
               checks: [{ text: "Segmented networks for medical devices" }, { text: "Failover for clinical applications" }],
             },
             {
               icon: "Building2",
               title: "Head Office & Branch Offices",
+              titleAs: "h4", // H4 under the group title (SEO handoff)
               text: { text: "Give every office the same access to ERP, files, Microsoft 365 and voice." },
               checks: [{ text: "One policy for all offices" }, { text: "Direct, secure cloud access" }],
             },
             {
               icon: "Signal",
               title: "Temporary & Remote Sites",
+              titleAs: "h4", // H4 under the group title (SEO handoff)
               text: { text: "Bring construction sites, pop-up stores and new branches online quickly." },
               checks: [{ text: "Start on 4G/5G while fixed lines arrive" }, { text: "Same security as permanent sites" }],
             },
@@ -602,7 +588,8 @@ export const sdWanBranchConnectivityDubai: CyberSolutionPage = {
           kind: "band",
           title: "Not sure which platform fits?",
           text: "We confirm the vendor and product after a site survey and a review of WAN availability, security policy and support-SLA requirements.",
-          buttons: [{ text: "Request an Assessment", href: QUOTE }],
+          buttons: [{ text: "Request an Assessment", shortText: "Request now", href: QUOTE, hideUrl: true }],
+          fitButtons: true, // phones: the label swaps to its shortText instead of wrapping
         },
       ],
     },
@@ -767,7 +754,7 @@ export const sdWanBranchConnectivityDubai: CyberSolutionPage = {
         {
           question: "How much does SD-WAN cost in Dubai?",
           answer:
-            "Cost depends on the number of sites, the edge device each site needs, licence terms, the internet links you choose and whether you want managed support. Licences are often sold as subscriptions. After a short review of your sites, GS IT sends an itemized proposal covering hardware, licences, installation and support.",
+            "Cost depends on the number of sites, the edge device each site needs, license terms, the internet links you choose and whether you want managed support. Licenses are often sold as subscriptions. After a short review of your sites, GS IT sends an itemized proposal covering hardware, licenses, installation and support.",
         },
         {
           question: "How long does an SD-WAN implementation take?",
@@ -778,6 +765,7 @@ export const sdWanBranchConnectivityDubai: CyberSolutionPage = {
           question: "Do you offer managed SD-WAN services in Dubai?",
           answer:
             "Yes. After rollout, GS IT can monitor link health and branch performance, apply policy and firmware changes, and handle faults with your internet providers. You can hand us the day-to-day running, share it with your IT team, or run the network yourself after a documented handover.",
+          links: [{ text: "monitor link health and branch performance", href: "/24-7-it-monitoring-noc-dubai" }],
         },
         {
           question: "What is the difference between SD-WAN and MPLS?",
@@ -803,6 +791,7 @@ export const sdWanBranchConnectivityDubai: CyberSolutionPage = {
           question: "Do we still need a firewall if we have SD-WAN?",
           answer:
             "Usually, yes. Encryption protects traffic between sites, but it does not inspect it for threats. Some SD-WAN platforms, such as Fortinet FortiGate Secure SD-WAN and Sophos Firewall (XGS), combine SD-WAN and next-generation firewall functions, so one device does both jobs. Others pair the SD-WAN edge with a separate firewall or a cloud security service.",
+          links: [{ text: "next-generation firewall", href: ROUTES.ngfw }],
         },
         {
           question: "What is the difference between SD-WAN and SASE?",
@@ -812,7 +801,11 @@ export const sdWanBranchConnectivityDubai: CyberSolutionPage = {
         {
           question: "Which is better for SD-WAN, Fortinet or Cisco?",
           answer:
-            "Neither is best for every network. Fortinet FortiGate Secure SD-WAN suits branches that need integrated security and WAN control, while Cisco Catalyst SD-WAN and Meraki MX suit Cisco or Meraki branch estates. We also evaluate HPE Aruba Networking EdgeConnect for larger multi-site and hybrid WANs, and Sophos Firewall (XGS) for security-led, Sophos-standardised branches. We recommend a platform after a site survey and a review of your applications.",
+            "Neither is best for every network. Fortinet FortiGate Secure SD-WAN suits branches that need integrated security and WAN control, while Cisco Catalyst SD-WAN and Meraki MX suit Cisco or Meraki branch estates. We also evaluate HPE Aruba Networking EdgeConnect for larger multi-site and hybrid WANs, and Sophos Firewall (XGS) for security-led, Sophos-standardized branches. We recommend a platform after a site survey and a review of your applications.",
+          links: [
+            { text: "Fortinet FortiGate Secure SD-WAN", href: "/fortinet-firewall-products" },
+            { text: "Sophos Firewall (XGS)", href: "/sophos-firewall-products" },
+          ],
         },
         {
           question: "Will SD-WAN make our internet faster?",
@@ -839,7 +832,7 @@ export const sdWanBranchConnectivityDubai: CyberSolutionPage = {
     steps: [
       { title: "We review your sites", text: "A GS IT engineer looks at your locations, links and applications." },
       { title: "We suggest a design", text: "You receive a recommended platform, link mix and pilot site." },
-      { title: "You get an itemized proposal", text: "Hardware, licences, links, installation and support, listed separately." },
+      { title: "You get an itemized proposal", text: "Hardware, licenses, links, installation and support, listed separately." },
     ],
     image: "/assets/images/network-solutions/sd-wan-branch-connectivity-cta.webp",
     contacts: CONTACTS,
@@ -864,88 +857,4 @@ export const sdWanBranchConnectivityDubai: CyberSolutionPage = {
     messagePlaceholder: "Head office in Business Bay and 8 stores. Each store has one fiber line and card payments drop when it fails.",
     submit: "Request an SD-WAN Assessment",
   },
-  jsonLd: [
-    {
-      "@context": "https://schema.org",
-      "@type": "WebPage",
-      "@id": `${PAGE}#webpage`,
-      url: PAGE,
-      name: "SD-WAN Solutions in Dubai | Branch Connectivity | GS IT",
-      description: "SD-WAN in Dubai for multi-branch businesses: WAN design, dual-link failover, MPLS and 4G/5G integration, Cisco, Fortinet, Aruba and Sophos, and managed support.",
-      inLanguage: "en",
-      isPartOf: {
-        "@type": "WebSite",
-        "@id": `${SITE}/#website`,
-        url: `${SITE}/`,
-        name: "GS IT",
-        publisher: { "@id": BUSINESS_ID },
-      },
-      publisher: { "@id": BUSINESS_ID },
-      primaryImageOfPage: {
-        "@type": "ImageObject",
-        url: `${SITE}${OG}`,
-        width: 1200,
-        height: 630,
-      },
-      breadcrumb: { "@id": `${PAGE}#breadcrumb` },
-      mainEntity: { "@id": `${PAGE}#service` },
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "BreadcrumbList",
-      "@id": `${PAGE}#breadcrumb`,
-      itemListElement: [
-        { "@type": "ListItem", position: 1, name: "Home", item: `${SITE}/` },
-        { "@type": "ListItem", position: 2, name: "Network Solutions", item: `${SITE}${ROUTES.networkSolutions}` },
-        { "@type": "ListItem", position: 3, name: "SD-WAN & Branch Connectivity", item: PAGE },
-      ],
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "Service",
-      "@id": `${PAGE}#service`,
-      name: "SD-WAN and Branch Connectivity Solutions in Dubai",
-      serviceType: "SD-WAN design, implementation and managed support",
-      description:
-        "SD-WAN solution design, appliance rollout, migration, policy configuration, testing and managed support for multi-site businesses in Dubai, covering multi-site WAN design, dual-link failover, application-aware routing, encrypted overlays, central policy, branch security and performance monitoring over internet, broadband, MPLS and 4G/5G links.",
-      url: PAGE,
-      provider: { "@id": BUSINESS_ID },
-      areaServed: {
-        "@type": "City",
-        name: "Dubai",
-        containedInPlace: { "@type": "Country", name: "United Arab Emirates" },
-      },
-      audience: {
-        "@type": "BusinessAudience",
-        name: "Businesses with multiple offices, branches or sites in Dubai",
-      },
-      isRelatedTo: [
-        { "@type": "Service", name: "Next-generation firewall", url: `${SITE}${ROUTES.ngfw}` },
-        { "@type": "Service", name: "Switching and routing", url: `${SITE}${ROUTES.switching}` },
-        { "@type": "Service", name: "Business and managed Wi-Fi", url: `${SITE}${ROUTES.managedWifi}` },
-        { "@type": "Service", name: "IT AMC", url: `${SITE}${ROUTES.itAmc}` },
-        { "@type": "Service", name: "Structured cabling", url: `${SITE}${ROUTES.cabling}` },
-      ],
-      hasOfferCatalog: {
-        "@type": "OfferCatalog",
-        name: "SD-WAN services",
-        itemListElement: [
-          { "@type": "Offer", itemOffered: { "@type": "Service", name: "SD-WAN Assessment & Design" } },
-          { "@type": "Offer", itemOffered: { "@type": "Service", name: "SD-WAN Implementation & Rollout" } },
-          { "@type": "Offer", itemOffered: { "@type": "Service", name: "Connectivity Integration" } },
-          { "@type": "Offer", itemOffered: { "@type": "Service", name: "Security Integration" } },
-          { "@type": "Offer", itemOffered: { "@type": "Service", name: "Centralized Management" } },
-          { "@type": "Offer", itemOffered: { "@type": "Service", name: "Monitoring, Maintenance & Support" } },
-        ],
-      },
-      image: `${SITE}${OG}`,
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "FAQPage",
-      "@id": `${PAGE}#faq`,
-      isPartOf: { "@id": `${PAGE}#webpage` },
-      mainEntity: [],
-    },
-  ],
 };

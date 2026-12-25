@@ -138,7 +138,7 @@ export interface InfoPanel {
   dots?: string[];
   feats?: { icon: string; title: string; text: string }[];
   text?: Rich;
-  button?: { text: string; href: string };
+  button?: { text: string; href: string; hideUrl?: boolean }; // hideUrl: optional, same-page "#…" target as a button, no address on hover
 }
 
 // Small link card: title, a short line and an arrow

@@ -15,7 +15,7 @@ const Index = ({ data }: { data: SecurityPartnerData }) => (
     <BannerMain
       bannerData={data.bannerData}
       descstyle="max-w-[60ch]"
-      darkMode={data.heroStyle === "dark"}
+      darkMode={data.heroStyle === "dark"} darkModeDesktopOnly
       productShot={data.heroStyle === "inset"}
       desktopOverlay={data.heroStyle === "light"}
     />

@@ -12,7 +12,7 @@ export interface ButtonItem {
   title: string;
   description: string;
   featured: boolean;
-  href: string;
+  href?: string; // optional: a card without one is a plain box, no link
   group?: string;
 }
 export interface ctaItem {

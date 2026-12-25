@@ -76,6 +76,7 @@ export default function Wherewestart({ approachData,gridcount,arrow, iconbg,grid
                    arrow={arrow}
                    gridcount={gridcount}
                    iconbg={iconbg}
+                   titleAs="h4"
                  />
           </div>
           {approachData.cta && (  <Cta items={approachData.cta} classdesc={classdesc} classcta="mt-52"/>

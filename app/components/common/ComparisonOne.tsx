@@ -29,16 +29,17 @@ interface BannerProps {
   theme?: "light" | "dark"; 
   gridclass?:string;
   headerAs?: "h3" | "p"; // tag of the table's two column labels (default h3)
+  rowTitleAs?: "h3" | "h4"; // optional: tag of each row title in the table (default h3)
 }
 
-export default function ComparisonOne({ competitorData, variant, subtitleClass, theme = "light" , gridclass, headerAs}: BannerProps) {
+export default function ComparisonOne({ competitorData, variant, subtitleClass, theme = "light" , gridclass, headerAs, rowTitleAs}: BannerProps) {
   return (
     <section className="bg-white py-82 rounded-2xl">
       <div className="container ">
         <SectionHeader data={competitorData} variant={variant} subtitleClass={subtitleClass} />
         <ComparisonOneTable 
         
-        data={competitorData.table}  cta={competitorData.cta} headers={competitorData.headers} theme={theme} gridclass={gridclass} headerAs={headerAs} />
+        data={competitorData.table}  cta={competitorData.cta} headers={competitorData.headers} theme={theme} gridclass={gridclass} headerAs={headerAs} rowTitleAs={rowTitleAs} />
       </div>
     </section>
   );

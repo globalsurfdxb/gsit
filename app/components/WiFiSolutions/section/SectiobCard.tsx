@@ -27,8 +27,9 @@ interface BoxwithArrowProps {
   gridcount?:number;
   bg?: string;
   iconbg?: string;
+  titleAs?: "h3" | "h4"; // tag of each card title (default h3)
 }
-export default function SectiobCard({ SectionHeaderData, redtheme = false ,arrow ,gridcount=3, bg, iconbg}: BoxwithArrowProps) {  
+export default function SectiobCard({ SectionHeaderData, redtheme = false ,arrow ,gridcount=3, bg, iconbg, titleAs}: BoxwithArrowProps) {  
 
   const [hoveredIndex, setHoveredIndex] = useState<number>(0);
   return (
@@ -45,6 +46,7 @@ export default function SectiobCard({ SectionHeaderData, redtheme = false ,arrow
           gridcount={gridcount}
           bg={bg}
           iconbg={iconbg}
+          titleAs={titleAs}
         />
       ))}
     </div>

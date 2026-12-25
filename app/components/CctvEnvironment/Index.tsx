@@ -20,7 +20,7 @@ const Index = ({ data: raw }: { data: EnvPageContent }) => {
         desktopOverlay
         customFade={data.bannerNoFade ? "none" : undefined}
         tabletOverlay={data.bannerNoFade && !data.bannerDark}
-        darkMode={data.bannerDark}
+        darkMode={data.bannerDark} darkModeDesktopOnly
         darkAccentPrimary={data.bannerAccentPrimary}
         hideOverlayFrom={data.bannerOverlayHideFrom}
       />
