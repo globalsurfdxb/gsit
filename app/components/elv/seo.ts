@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { SITE, CANONICAL_SITE, canonicalUrl } from "@/app/components/common/site";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
-import { businessSchema, businessRef } from "@/app/components/common/businessSchema";
+import { businessRef } from "@/app/components/common/businessSchema";
 import { faqHeaderData } from "./data";
 
 // Head tags and JSON-LD for /elv-company-in-dubai, from the SEO handoff
@@ -46,8 +46,6 @@ const offers: [string, string][] = [
 ];
 
 const blocks = [
-  // Business entity: shared data in common/businessSchema.ts
-  businessSchema("ProfessionalService"),
   {
     "@context": "https://schema.org",
     "@type": "Service",

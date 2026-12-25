@@ -1,9 +1,20 @@
 import Index from "@/app/components/CyberSolutions/LargeHomeWifiSolutions/Index";
-import { solutionMetadata } from "@/app/components/CyberSolutions/seo";
-import { largeHomeWifiSolutions } from "@/app/components/CyberSolutions/LargeHomeWifiSolutions/data";
+import {
+  largeHomeWifiSolutionsMetadata,
+  largeHomeWifiSolutionsJsonLd,
+} from "@/app/components/CyberSolutions/LargeHomeWifiSolutions/seo";
 
-export const metadata = solutionMetadata(largeHomeWifiSolutions);
+// Async: the share image is read from the banner file (bannerShareImage)
+export const generateMetadata = largeHomeWifiSolutionsMetadata;
 
-const page = () => <Index />;
+const page = () => (
+  <>
+    <script
+      type="application/ld+json"
+      dangerouslySetInnerHTML={{ __html: largeHomeWifiSolutionsJsonLd() }}
+    />
+    <Index />
+  </>
+);
 
 export default page;

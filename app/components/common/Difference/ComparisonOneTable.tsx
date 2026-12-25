@@ -34,6 +34,7 @@ cta?: {
   theme?: "light" | "dark";  
   gridclass?:string;
   headerAs?: "h3" | "p"; // tag of the two column labels (default h3); same look either way
+  rowTitleAs?: "h3" | "h4"; // optional: tag of each row title (scenariotitle / withtittle), default h3; same look either way
 }
 
 const THEME_CLASSES = {
@@ -60,6 +61,7 @@ export default function ComparisonOneTable({
   theme = "light",
   gridclass="grid-cols-2 xl:grid-cols-[528px_auto]",
   headerAs: HeaderTag = "h3",
+  rowTitleAs: RowTitle = "h3",
 }: ComparisonTableProps) {
   const t = THEME_CLASSES[theme];
 
@@ -137,7 +139,7 @@ export default function ComparisonOneTable({
           <div className="divide-y divide-[#D3D3D3]">
             {data.map((row, i) => (
               <div key={i} className="p-2 md:p-4  rowheight" ref={setRowRef(i)}>
-                {row.scenariotitle &&(<h3 className="text-18 text-primary mb-2 3xl:!leading-[1.778] font-medium">{row.scenariotitle}</h3>)}
+                {row.scenariotitle &&(<RowTitle className="text-18 text-primary mb-2 3xl:!leading-[1.778] font-medium">{row.scenariotitle}</RowTitle>)}
                 <p className="text-18 text-paragraph">{row.scenario}</p>
               </div>
             ))}
@@ -167,7 +169,7 @@ export default function ComparisonOneTable({
                   {data.map((row, i) => (
                     <div key={i} className="p-2 md:p-4  rowheight" ref={setRowRef(i)}>
 
-                 {row.withtittle &&(<h3 className={` font-medium 3xl:!leading-[1.778] text-18 mb-2 ${t.rowText}`}>{row.withtittle}</h3>)}
+                 {row.withtittle &&(<RowTitle className={` font-medium 3xl:!leading-[1.778] text-18 mb-2 ${t.rowText}`}>{row.withtittle}</RowTitle>)}
                       <p className={`text-18 ${t.rowText}`}>{row.with}</p>
                     </div>
                   ))}
@@ -194,7 +196,7 @@ export default function ComparisonOneTable({
                 ref={setRowRef(i)}
                 className="py-2 md:py-6    px-2 md:px-4 rowheight flex flex-col gap-2 justify-center "
               >
-                 {row.scenariotitle &&(<h3 className="text-18 text-primary 3xl:!leading-[1.778] font-medium">{row.scenariotitle}</h3>)}
+                 {row.scenariotitle &&(<RowTitle className="text-18 text-primary 3xl:!leading-[1.778] font-medium">{row.scenariotitle}</RowTitle>)}
                 <p className="text-18 text-paragraph">{row.scenario}</p>
               </div>
             ))}
@@ -215,7 +217,7 @@ export default function ComparisonOneTable({
                 ref={setRowRef(i)}
                 className="p-2 md:p-4 py-2 md:py-6  rowheight flex flex-col gap-2"
               >
-                 {row.withtittle &&(<h3 className={`text-18 text-primary font-medium 3xl:!leading-[1.778] ${t.rowText}`}>{row.withtittle}</h3>)}
+                 {row.withtittle &&(<RowTitle className={`text-18 text-primary font-medium 3xl:!leading-[1.778] ${t.rowText}`}>{row.withtittle}</RowTitle>)}
                 <p className={`text-18 ${t.rowText}`}>{row.with}</p>
               </div>
             ))}

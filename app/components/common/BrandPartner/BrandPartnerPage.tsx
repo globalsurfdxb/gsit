@@ -22,7 +22,7 @@ export interface BrandPartnerPageData {
 
 const BrandPartnerPage = ({ data }: { data: BrandPartnerPageData }) => (
   <>
-    <BannerMain bannerData={data.bannerData} darkMode descstyle="max-w-[62ch]" />
+    <BannerMain bannerData={data.bannerData} darkMode darkModeDesktopOnly descstyle="max-w-[62ch]" />
     <OverviewBento data={data.overviewData} variant={"defaultBorder"} subtitleClass="max-w-[52ch]" />
     <CategoryGroups data={data.rangeData} variant={"defaultBorder"} subtitleClass="max-w-[52ch]" />
     <ServicesGrid data={data.servicesData} variant={"defaultBorder"} subtitleClass="max-w-[52ch]" />

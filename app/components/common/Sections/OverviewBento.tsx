@@ -17,6 +17,7 @@ export interface BentoTile {
   dim: string;
   dimAsText?: boolean; // opt-in: the dim line sits under the <h3> as plain text, not inside the heading (same look)
   dimSpaced?: boolean; // opt-in: a space between the title and the dim line, so the <h3> text reads as one sentence (same look)
+  noHeading?: boolean; // opt-in: no <h3> at all, for a photo tile with no caption (no empty heading in the HTML; same look)
   text: string[];
   chips?: string[]; // small tags under the text
   note?: string; // footnote at the bottom of the tile, above a rule
@@ -164,7 +165,7 @@ export default function OverviewBento({ data, variant, subtitleClass, children }
                 )}
 
                 <div className={isPhoto ? "grid p-4" : `flex flex-col gap-2.5 ${tile.list ? "" : "h-full justify-between"}`}>
-                  {(() => {
+                  {!tile.noHeading && (() => {
                   const titleCls = `text-[20px] font-medium leading-[1.4] tracking-[-0.03em] lg:text-[24px] lg:leading-[1.35] ${
                     isDark ? "text-white" : "text-[#111]"
                   }`;

@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Index from "../../../../components/BarcoProduct/Index";
 import { c5Data } from "../../../../components/BarcoProduct/products/c5";
 import { canonicalUrl, SITE } from "@/app/components/common/site";
+import { faqPageJsonLd } from "@/app/components/common/faqSchema";
 
 const TITLE = "Barco ClickShare C-5 Wireless Presentation System in Dubai - GS IT";
 const DESCRIPTION =
@@ -32,7 +33,13 @@ export const metadata: Metadata = {
 };
 
 const page = async () => {
-    return <Index data={c5Data} />;
+    return (
+        <>
+            {/* FAQPage schema built from the visible FAQ, so editing the FAQ updates the schema too */}
+            <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: faqPageJsonLd("/barco/wireless-presentation/clickshare-c-5", c5Data.faqHeaderData.faqData) }} />
+            <Index data={c5Data} />
+        </>
+    );
 };
 
 export default page;

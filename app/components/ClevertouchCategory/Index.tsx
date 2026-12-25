@@ -8,7 +8,7 @@ import { bannerData, rangeData, choosingData, servicesData, faqHeaderData, ctaDa
 // Clevertouch category page: the display range by tier, how to choose, our services, FAQs and a closing CTA
 const Index = () => (
   <>
-    <BannerMain bannerData={bannerData} darkMode descstyle="max-w-[60ch]" />
+    <BannerMain bannerData={bannerData} darkMode darkModeDesktopOnly descstyle="max-w-[60ch]" />
     <TierRange data={rangeData} />
     <FeatureGrid data={choosingData} variant={"defaultBorder"} subtitleClass="max-w-[52ch]" />
     <FeatureGrid data={servicesData} variant={"defaultBorder"} subtitleClass="max-w-[52ch]" />

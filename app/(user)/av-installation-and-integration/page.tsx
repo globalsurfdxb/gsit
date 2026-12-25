@@ -3,7 +3,7 @@ import Index from "@/app/components/AvInstallationIntegration/Index";
 import rawData from "@/app/components/AvInstallationIntegration/data.json";
 import { fillPortfolio } from "@/app/components/common/fillPortfolio";
 import { SITE, canonicalUrl } from "@/app/components/common/site";
-import { businessSchema, businessRef } from "@/app/components/common/businessSchema";
+import { businessRef } from "@/app/components/common/businessSchema";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
 
 // Same data the page renders ({years}-style tokens filled), so the schema matches what visitors see
@@ -46,13 +46,12 @@ export const metadata: Metadata = {
   },
 };
 
-// LocalBusiness, Service and FAQPage, as in the SEO handoff. The FAQ comes from the visible FAQ, so the two cannot drift.
+// Service and FAQPage (the business block is the shared ProfessionalService from the layout). The FAQ comes from the visible FAQ, so the two cannot drift.
 const areaServed = [
     { "@type": "City", name: "Dubai" },
     { "@type": "Country", name: "United Arab Emirates" },
 ];
 const jsonLd = [
-    businessSchema("LocalBusiness"),
     {
         "@context": "https://schema.org",
         "@type": "Service",

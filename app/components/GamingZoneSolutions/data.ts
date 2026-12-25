@@ -24,7 +24,7 @@ export const bannerData = {
     {
       text: "Talk to an expert",
       icon: "/assets/images/icons/fullarrow.svg",
-      bgButton: "bg-transparent border border-white",
+      bgButton: "bg-primary md:bg-transparent border md:border-white", // phones: light banner, so a solid blue button
       dark: true,
       href: "/",
     },

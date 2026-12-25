@@ -1,9 +1,20 @@
 import Index from "@/app/components/CyberSolutions/ManagedWifiSolutionsDubai/Index";
-import { solutionMetadata } from "@/app/components/CyberSolutions/seo";
-import { managedWifiSolutionsDubai } from "@/app/components/CyberSolutions/ManagedWifiSolutionsDubai/data";
+import {
+  managedWifiSolutionsDubaiMetadata,
+  managedWifiSolutionsDubaiJsonLd,
+} from "@/app/components/CyberSolutions/ManagedWifiSolutionsDubai/seo";
 
-export const metadata = solutionMetadata(managedWifiSolutionsDubai);
+// Async: the share image is read from the banner file (bannerShareImage)
+export const generateMetadata = managedWifiSolutionsDubaiMetadata;
 
-const page = () => <Index />;
+const page = () => (
+  <>
+    <script
+      type="application/ld+json"
+      dangerouslySetInnerHTML={{ __html: managedWifiSolutionsDubaiJsonLd() }}
+    />
+    <Index />
+  </>
+);
 
 export default page;

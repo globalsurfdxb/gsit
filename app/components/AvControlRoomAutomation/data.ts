@@ -52,7 +52,7 @@ export const bannerData: BannerData = {
       text: "See what we automate",
       icon: "ArrowRight",
       hoverScroll: true,
-      bgButton: "bg-transparent !border-white/55",
+      bgButton: "bg-primary md:bg-transparent md:!border-white/55", // phones: light banner, so a solid blue button
       hoverBg: "bg-white/10",
       dark: true,
       href: "#included",

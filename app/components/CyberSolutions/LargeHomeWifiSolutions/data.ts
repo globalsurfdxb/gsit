@@ -1,20 +1,13 @@
-
-import type { CyberSolutionPage } from "../types";
-import { SITE } from "@/app/components/common/site";
-import { contactData, portfolioData } from "@/app/components/common/data";
-import { CONTACTS, ROBOTS, ROUTES, SITE_NAME } from "../shared/it-infrastructure-shared";
+// Visible content only: the head tags and JSON-LD are in ./seo.ts (AGENTS.md "SEO files: one per page").
+import type { CyberSolutionContent } from "../types";
+import { portfolioData } from "@/app/components/common/data";
+import { CONTACTS, ROUTES } from "../shared/it-infrastructure-shared";
 
 const SLUG = "villa-wifi-solutions";
 const FORM = "#home-wifi-enquiry";
 const IMG = "/assets/images/large-home-wifi";
 const HERO = `${IMG}/large-home-wifi-hero.webp`;
 const HERO_ALT = "Man working on a laptop in a bright double-height villa living room with a garden and pool beyond";
-
-const TITLE = "Large Home & Villa Wi-Fi Solutions in Dubai | GS IT";
-const DESCRIPTION =
-  "GS IT designs and installs Wi-Fi for large homes in Dubai: survey-led access point layouts, Cat6A cabling and weather-rated outdoor units under one contract.";
-const OG_TITLE = "Large Home Wi-Fi Solutions for Multi-Floor Houses and Estates | GS IT";
-const OG_DESCRIPTION = "Survey-led Wi-Fi design, cabling and access point setup for large homes across the UAE.";
 
 // Icons from the design (inner markup of 24×24 outline SVGs)
 const I = {
@@ -45,31 +38,16 @@ const I = {
 
 const SOLUTION = "Our Solution";
 
-export const largeHomeWifiSolutions: CyberSolutionPage = {
+export const largeHomeWifiSolutions: CyberSolutionContent = {
   slug: SLUG,
-  seo: {
-    title: TITLE,
-    description: DESCRIPTION,
-    robots: ROBOTS,
-    ogSiteName: SITE_NAME,
-    ogLocale: "en_AE",
-    ogTitle: OG_TITLE,
-    ogDescription: OG_DESCRIPTION,
-    image: HERO, // share image: no mobile banner, so the desktop banner
-    imageWidth: 1926,
-    imageHeight: 817,
-    imageType: "image/webp",
-    imageAlt: "Bright villa living room with a garden and pool, for GS IT large home Wi-Fi",
-    twitterTitle: OG_TITLE,
-    twitterDescription: OG_DESCRIPTION,
-  },
+  pageName: "Large Home Wi-Fi Solutions", // the enquiry form's product_page (was read from the breadcrumb schema)
   hero: {
     crumbs: [{ label: "Home", href: "/" }, { label: "Wi-Fi Solutions", href: ROUTES.wifi }, { label: "Large Home Wi-Fi" }],
     tag: "Large home Wi-Fi · Dubai, UAE · Since 2013",
-    heading: "Large Home Wi-Fi Solutions\nfor Multi-Floor Houses & Estates",
+    heading: "Large Home & Villa Wi-Fi Solutions\nfor Multi-Floor Houses & Estates",
     highlightLast: 5,
     description:
-      "GS IT designs and installs Wi-Fi systems for large homes across the UAE, covering the signal survey, cabling and access point setup under one in-house team.",
+      "GS IT designs and installs Wi-Fi systems for villas and large homes across Dubai and the UAE, covering the signal survey, cabling and access point setup under one in-house team.",
     buttons: [
       { text: "Explore our solutions", href: "#solutions", outline: false, hideUrl: true },
       { text: "Talk to home Wi-Fi experts", shortText: "Talk to our experts", href: FORM, outline: true, hideUrl: true },
@@ -218,7 +196,8 @@ export const largeHomeWifiSolutions: CyberSolutionPage = {
           kind: "band",
           title: "Managed Wi-Fi Solutions",
           text: "Remote monitoring and scheduled health checks keep your network performing under a managed services agreement.",
-          buttons: [{ text: "Explore managed Wi-Fi", href: ROUTES.managedWifi }],
+          buttons: [{ text: "Explore managed Wi-Fi", shortText: "Managed Wi-Fi", href: ROUTES.managedWifi }],
+          fitButtons: true, // phones: the label swaps to its shortText instead of wrapping
         },
       ],
     },
@@ -377,6 +356,7 @@ export const largeHomeWifiSolutions: CyberSolutionPage = {
           question: "Will installing a mesh Wi-Fi system for large homes damage our walls?",
           answer:
             "Rarely, because we route cables through existing voids, service risers or painted trunking. Any wall or ceiling work that cannot be avoided is agreed with you first, then repaired and repainted before handover.",
+          links: [{ text: "we route cables through existing voids", href: "/villa-cabling" }],
         },
         {
           question: "Can the design cover a garden, pool deck and staff building?",
@@ -392,11 +372,13 @@ export const largeHomeWifiSolutions: CyberSolutionPage = {
           question: "Will the same network carry our cameras and home automation?",
           answer:
             "Yes. Cameras, lighting and climate controls can all share one physical network. Each group of devices runs on its own isolated segment, so one system never slows down another. Planning a single large house Wi-Fi system this way also lets you add smart devices later without running new cables.",
+          links: [{ text: "Cameras", href: "/home-cctv-camera" }],
         },
         {
           question: "Is mesh Wi-Fi enough for a three-story home?",
           answer:
             "Yes, as long as the mesh nodes are connected to each other by cable. Concrete floors weaken wireless signal, so a node that relies on a wireless link loses speed for every floor the signal has to cross. A cabled link avoids that loss and keeps speeds consistent on every floor, which is why our mesh Wi-Fi for large home installations is always cabled.",
+          links: [{ text: "cabled link", href: "/wifi-cabling" }],
         },
         {
           question: "Can Wi-Fi equipment bought overseas be used in the UAE?",
@@ -412,6 +394,7 @@ export const largeHomeWifiSolutions: CyberSolutionPage = {
           question: "Do you provide support after the project is handed over?",
           answer:
             "All hardware is covered by the standard manufacturer warranty. Even the best Wi-Fi for big house setups needs tuning as devices and usage change, so we also offer an optional managed service agreement with remote monitoring, scheduled health checks, site visits and faster response.",
+          links: [{ text: "managed service agreement", href: ROUTES.managedWifi }],
         },
       ],
     },
@@ -444,44 +427,4 @@ export const largeHomeWifiSolutions: CyberSolutionPage = {
     engineer: "Wi-Fi engineer",
     submit: "Book consultation",
   },
-  jsonLd: [
-    {
-      "@context": "https://schema.org",
-      "@type": "Service",
-      name: "Large Home Wi-Fi Solutions",
-      serviceType: "Wi-Fi design and installation for large homes, villas and estates",
-      description: "Survey-led Wi-Fi design, Cat6A cabling, access point installation and outdoor coverage for multi-floor homes and estates in the UAE.",
-      url: `${SITE}/${SLUG}`,
-      areaServed: { "@type": "Country", name: "United Arab Emirates" },
-      provider: {
-        "@type": "Organization",
-        name: "GS IT",
-        legalName: "Global Surf IT Infrastructure",
-        url: `${SITE}/`,
-        telephone: contactData.phoneTel,
-        email: contactData.email,
-        address: {
-          "@type": "PostalAddress",
-          streetAddress: "901, SIT Tower, Dubai Silicon Oasis",
-          postOfficeBoxNumber: "13653",
-          addressLocality: "Dubai",
-          addressCountry: "AE",
-        },
-      },
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "BreadcrumbList",
-      itemListElement: [
-        { "@type": "ListItem", position: 1, name: "Home", item: `${SITE}/` },
-        { "@type": "ListItem", position: 2, name: "Wi-Fi Solutions", item: `${SITE}${ROUTES.wifi}` },
-        { "@type": "ListItem", position: 3, name: "Large Home Wi-Fi Solutions", item: `${SITE}/${SLUG}` },
-      ],
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "FAQPage",
-      mainEntity: [], // rebuilt from the visible FAQ by solutionJsonLd
-    },
-  ],
 };

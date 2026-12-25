@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Index from "../../../../components/BarcoProduct/Index";
 import { hubProData } from "../../../../components/BarcoProduct/products/hubPro";
 import { canonicalUrl } from "@/app/components/common/site";
+import { faqPageJsonLd } from "@/app/components/common/faqSchema";
 
 export const metadata: Metadata = {
     alternates: { canonical: canonicalUrl("/barco/room-systems/clickshare-hub-pro") },
@@ -11,7 +12,13 @@ export const metadata: Metadata = {
 };
 
 const page = async () => {
-    return <Index data={hubProData} />;
+    return (
+        <>
+            {/* FAQPage schema built from the visible FAQ, so editing the FAQ updates the schema too */}
+            <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: faqPageJsonLd("/barco/room-systems/clickshare-hub-pro", hubProData.faqHeaderData.faqData) }} />
+            <Index data={hubProData} />
+        </>
+    );
 };
 
 export default page;

@@ -376,7 +376,7 @@ function HeroSection({ section }: { section: AnySection }) {
       classpointdes={section.classpointdes || ""}
       contentWidthLg={section.contentWidthLg || "65"}
       contentWidth3xl={section.contentWidth3xl || "57"}
-      darkMode={!!section.darkMode}
+      darkMode={!!section.darkMode} darkModeDesktopOnly
     />
   );
 }

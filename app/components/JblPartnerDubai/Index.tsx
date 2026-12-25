@@ -12,7 +12,7 @@ import { bannerData, overviewData, rangeData, servicesData, spacesData, whyData,
 // JBL partner page: JBL Professional range, our services, the spaces we equip, FAQs and a dark closing CTA
 const Index = () => (
   <>
-    <BannerMain bannerData={bannerData} darkMode descstyle="max-w-[62ch]" />
+    <BannerMain bannerData={bannerData} darkMode darkModeDesktopOnly descstyle="max-w-[62ch]" />
     <OverviewBento data={overviewData} variant={"defaultBorder"} subtitleClass="max-w-[52ch]" />
     <CategoryGroups data={rangeData} variant={"defaultBorder"} subtitleClass="max-w-[52ch]" />
     <ServicesGrid data={servicesData} variant={"defaultBorder"} subtitleClass="max-w-[52ch]" />
